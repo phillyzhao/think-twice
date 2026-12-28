@@ -1,0 +1,332 @@
+title: The Drive Home
+id: the-drive-home
+region: auditory
+role: parent
+level: 2
+minutes: 5
+skills: focus, notice, empathy, calm
+cast: cal
+set: car, evening
+notes: none
+story: Cal | 1
+logline: You're driving your 15-year-old home from school, and he just let something slip that he didn't mean to tell you.
+before: Cal is your son. He's 15. For about two weeks now, all you've gotten out of him is "fine." You asked if something happened, and he said no. He stayed late at school today, so you're picking him up on your way home from work.
+goal: You want to find out what's going on with him, and you've got a twelve-minute drive to do it.
+strict: You lean strict, so you'll probably want to talk about grades, or call somebody and get this handled. That can wait. Listen for the part that sounds a little off, and ask about that.
+easy: You lean easygoing, so it's easy to say "aw, that's too bad" and turn some music on. Stay on it a little longer than that. One small question is enough.
+away: You lean hands-off, and you've had a long day, so it'd be easy to miss what he just told you. You don't have to fix it. Just keep driving, and keep listening.
+steady: You usually ask him how he's doing, and that's a good habit. In the car it works better if you ask a little less than you want to.
+principle: Keep it small
+why: Asking about the little thing a person just said shows them you were listening. Teenagers also seem to talk more when you're sitting next to them and not looking at them, so the car's a pretty good place for it. And if nobody's in danger, letting them handle it makes it easier to tell you the next thing.
+takeaway: He told you because you didn't make a big deal out of it.
+mission: Today, when somebody mentions something in passing, ask them one small question about it. Keep doing whatever you were doing while they answer.
+ifthen: When somebody lets something real slip out | I will keep doing what I'm doing and ask about something small
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice embarrassed: Okay. Why are you being weird?
+ask tired: I don't know. Can we not do twenty questions?
+joke neutral: Ha. Okay.
+off confused: What are you even talking about?
+quiet neutral: You can like, say something.
+--
+(wide)
+[CAL slump]
+[sound door]
+CAL neutral: Hey. Can we just go?
+> It's ten to six, and it's already dark out. He drops his backpack by his feet and pulls his hood up. Most days his friend Wes gets in, too.
+{style_strict} > Usually you go over his homework on the way. You think he's already waiting for it.
+{style_easy} > Usually he picks the music and you don't bug him about anything. Today he doesn't even touch the radio.
+{style_away} > Usually you're on a work call this whole drive. Today you're not.
+{style_steady} > Usually you give him a few minutes before you ask him anything.
+? He got in, and he hasn't looked at you yet. What do you say?
+* "Sure. How'd the chem test go?" <ask>
+  ~ how did the test go | do you have homework | did you hand in the project | what'd you get in chem | did you get your chem test back
+  = notice 1, empathy 1; cal -1; +chem, ^strict
+  CAL tired: Oh my god, can I just have like one minute?
+  # You remembered the test, and that's nice. But he asked you for one thing, and it wasn't a conversation.
+* "There's a pretzel in the bag, but it's kinda cold." <comfort>
+  ~ are you hungry | I got you a pretzel | there's food in that bag | I saved you some of mine | eat something
+  = notice 1, empathy 2, calm 2; cal +1; +pretzel, ^easy
+  > He finds it and eats it, looking out the window.
+  CAL neutral: Yeah, it's pretty cold.
+  > A block later:
+  CAL neutral: Thanks, though.
+  # You fed him, and you didn't ask for anything back. That's a pretty good first minute.
+* "Yep. Seat belt." <comply>
+  ~ sure, let's go | okay, we're going | yep | alright, buckle up | I just start driving | yeah, let's go
+  = calm 3, empathy 2, notice 1; cal +1; +justgo, ^steady
+  > He clicks it in, and you pull out.
+  # "Can we just go?" So you went. He was all ready for questions, and there weren't any.
+* "Sure. Does Wes need a ride?" <ask>
+  ~ where's wes | isn't wes coming | are we taking wes home | is your friend coming
+  = notice 2, calm 1; cal +0; +askwes, +heard_wes
+  CAL cold: No, he's got a ride.
+  > Wes is his best friend. You've been driving the two of them home since they were six.
+  # You couldn't have known. But that "no" came out really fast, so hang on to it.
+* "What's with the face?" <confront>
+  ~ rough one, huh | what's wrong | you look upset | you look really tired | why the long face | something's up, I can tell | you alright?
+  = notice 2; cal -1; +face
+  [CAL turnaway]
+  CAL annoyed: I'm fine, that's just what my face looks like.
+  # You saw it right away. But he's been in the car for ten seconds, and now he has to explain his face to you.
+--
+{justgo} > Nobody says anything for about five blocks, and it's fine. Then you stop at a red light.
+{pretzel} > You stop at a red light. He's got salt all over his sweatshirt.
+{askwes} > He looks out his side for a while. Then you stop at a red light.
+{chem} > You give him his minute. It's more like five. Then you stop at a red light.
+{face} > He looks out his window for about five blocks. Then you stop at a red light.
+
+== machine
+[CAL turnaway]
+CAL neutral: You know that vending machine by the wrestling room? If you kick it, it gives you two.
+> He says it to his window. He's got two packs of peanut butter crackers in his hoodie pocket. The wrestling room's at the far end of the school, nowhere near the cafeteria. And Cal doesn't wrestle.
+?type He's been way over by the wrestling room, and he's telling you about crackers. What do you say?
+* "What were you doing over there?" <ask>
+  ~ wait, what were you doing all the way over there? | why were you down there | that's nowhere near the cafeteria | who were you with | wait, why the wrestling room | is that your lunch
+  = notice 3; cal -1; +straight, ^strict
+  CAL nervous: Nothing. I was just getting crackers.
+  # You caught it, and that's the hard part. But he said it to the window for a reason, and you went right at it. Now he wishes he hadn't said anything.
+* "Does it work on the chips, too?" <deflect>
+  ~ what else does it have | does it do that with the candy | does it do it every time | haha what about the good stuff | nice, free crackers
+  = calm 3, focus 2, notice 2; cal +2; +chips, ^easy
+  [CAL turnback]
+  CAL neutral: I don't know. I just get the crackers, it's kinda my lunch.
+  # It sounds like you missed it. You didn't. You asked about the machine, and he told you the rest by himself.
+* "Does Wes know? You two would clean that thing out." <ask>
+  ~ did you tell your friends | does the whole gang go there | what does wes get | did you tell wes
+  = notice 3, empathy 1, calm 1; cal +0; +heard_wes, ^steady
+  CAL neutral: I don't know. Wes wouldn't care.
+  {askwes} > That's twice now that he doesn't want to talk about Wes.
+  {!askwes} > Wes is his best friend. He's never said anything like that about Wes.
+  # You didn't go right at it. You just asked about his friend, and now you know this has something to do with Wes.
+* "They've got a camera in that hallway." <inform>
+  ~ you know there's a camera, right | there's a camera in there | you're gonna be on camera | they've got you on video
+  = calm 1; cal -1; +caught, ^strict
+  CAL bored: I didn't even kick it that hard.
+  # You were looking out for him. But he just told you where he's been eating lunch, and you answered the part about the kicking.
+* "Okay, give me one. I haven't eaten since eleven." <invite>
+  ~ can I have one | ooh, share | haha nice, hand me one | what else has it got, I'm starving
+  = calm 3, empathy 3; cal +1; +shared
+  > He opens a pack with his teeth and puts one in your hand.
+  CAL neutral: They're kinda stale, cause nobody ever goes down there.
+  # You didn't jump on it, and now you're eating crackers together. He said a little more, and you noticed.
+--
+
+== wes
+[music tender]
+{chips} > The light turns green. His lunch. You keep your eyes on the road, and you don't say anything about it yet.
+{shared} > The light turns green, and you've both got crumbs all over you.
+{caught} > The light turns green. He zips his pocket shut.
+{straight} > The light turns green. He's got his hood pulled down pretty far now.
+{heard_wes} > Two blocks later, there he is. Wes is outside the pizza place with a bunch of guys in lacrosse jackets, and they're all laughing. Two of them are huge.
+{!heard_wes} > Two blocks later, you both see Wes, his best friend. He's outside the pizza place with a bunch of guys in lacrosse jackets, and they're all laughing. Two of them are huge.
+[CAL slump]
+(close CAL)
+CAL neutral: Wes kinda sits with the lacrosse guys now.
+HOLD 8 He means at lunch. The two of them have had lunch together every day since they were six. Can you keep your eyes on the road and not look over at him?
+held:
+  = focus 3, calm 3; cal +2
+  > You keep looking at the road.
+  CAL sad: He didn't even say anything, he just went and sat with them one day, and I was like, okay. And then he did it again the next day. And now that's just like, where he sits.
+  CAL neutral: It's whatever.
+  # It's a lot easier to say this stuff when nobody's looking at you. So he kept going.
+left:
+  = focus 1, empathy 1; cal -1
+  > You look over at him. He sees you looking.
+  [CAL turnaway]
+  CAL embarrassed: It's not a big deal. Can you not make that face?
+  {style_easy} CAL embarrassed: You always get all sad about stuff.
+  # You look worried, because you are. But now he has to deal with you being worried, so he stopped talking.
+--
+? His best friend eats lunch with somebody else now. What do you say?
+* "So who've you been eating with?" <ask>
+  ~ you're eating alone? | who do you sit with | where do you eat now | so what do you do at lunch
+  = notice 3, empathy 1; cal -1; +said_alone
+  CAL embarrassed: I mean, nobody, cause Jonah has the other lunch. It's fine, it's like really quiet down there.
+  # That's what you really wanted to know, and now you know it. He just had to say it out loud before he was ready to.
+* "That's gotta hurt, bud. You two go way back." <validate>
+  ~ ouch | that must feel awful | I'm so sorry, that hurts | that's really sad, you've been friends forever | aw, cal
+  = empathy 2, notice 1; cal -1; +ouch, ^steady
+  CAL embarrassed: It's just lunch. It's not that deep.
+  # You're right, and it was kind. But he's making it as small as he can so he can say it out loud, and you made it big.
+* "Who are the two tall ones?" <ask>
+  ~ which lacrosse guys | who does he sit with | do I know those guys | wait who are they | who's the big one
+  = focus 2, empathy 2, calm 2; cal +2; +small
+  CAL tired: The Hendersons. There's like two of them. And they're actually really nice, which is so annoying.
+  # It sounds like you're not listening. But it's the one question he can answer without saying how he feels, so he kept going.
+* "Well, that's his loss. You've got all the crackers." <comfort>
+  ~ you're better off without him | forget him | some friend he turned out to be | he doesn't know what he's missing
+  = empathy 2; cal -1; +loss, ^easy
+  CAL annoyed: How is it his loss? He's literally having a great time.
+  # You were sticking up for him, and it was kind of funny. But he just watched Wes laughing his head off without him.
+* "Go sit down with them tomorrow. They'd move over." <fix>
+  ~ you could just go sit with them | why don't you join them | can't you just go sit with them | make some new friends | you have to put yourself out there
+  = calm 1; cal -3; +pushed, ^strict
+  CAL cold: You can't just go sit with people, that's not how it works.
+  # It sounds easy to you, and they probably would move over. He's been looking at that table for two weeks, trying to figure out how to do that.
+--
+{small} CAL neutral: One of them gave me his chips once. Like, for no reason.
+{small} > So that's what the wrestling room is. He's been eating lunch down there by himself. And your street's the next left.
+{ouch} > He goes quiet. So that's what the wrestling room is. He's been eating down there by himself, and your street's the next left.
+{said_alone} > Two weeks of that, and every day you asked him how lunch was, and he said "fine." Your street's the next left.
+{loss} > So that's what the wrestling room is. He's been eating by himself, out of a vending machine, for two weeks. And you're almost home.
+{pushed} > He puts his earbuds in. So that's what the wrestling room is. He's been eating down there by himself. And you're almost home.
+
+== corner
+?12 Once you're home, he'll go straight to his room. What do you do?
+* Pull over by the park, and don't say anything. <stay>
+  ~ I stop the car | let's sit here for a minute | we're not in a hurry, so I pull over | I pull over so we can talk
+  = empathy 2, calm 1; cal -2; +pounced, ^steady
+  [car park]
+  CAL afraid: Wait, why are we stopping? What are you doing?
+  > He won't say anything else. After a minute you start the car again.
+  # You weren't pushing him. You just stopped. But a minute ago you were only driving, and now it's a serious talk and he can't leave.
+* Go get gas first. <lie>
+  ~ keep driving | miss the turn | go past our street | take the long way | drive past the house | say we need gas
+  = notice 3, empathy 3, calm 2; cal +1
+  > You drive right past your street.
+  [CAL turnback]
+  {cal>=3 & !pushed} [remember long]
+  {long} CAL neutral: Um, you missed the turn.
+  {long} YOU: We need gas.
+  {long} > He looks at the gauge. It's almost full. He doesn't say anything about it.
+  {long & style_strict} CAL confused: What about homework?
+  {long & style_strict} YOU: It can wait.
+  {long & style_steady} CAL amused: You did this when the hamster died, too.
+  {long & style_away} CAL confused: Don't you have like a call or something?
+  {long & style_away} YOU: Nope.
+  {!long} CAL annoyed: That was our street. Can we just go home? I have so much homework.
+  {!long} > So you go around the block.
+  # You didn't need gas. He talks when you're driving, so you kept driving. If he's done, he'll tell you, and it never hurts to try.
+* "You wanna go back and get a slice? I'm buying." <invite>
+  ~ are you hungry, let's get pizza | want to go get food | let's go get a slice | should we eat first
+  = empathy 2, calm 1; cal -1; ^easy
+  CAL nervous: No. No, I'm good. I've got homework.
+  > You look in the mirror. Wes and those guys are still standing right outside the pizza place.
+  # Food's usually a great idea with him. There's just one place he can't go right now, and you picked it.
+*! Pull into the driveway and leave the heat on. <wait>
+  ~ go home | I turn into our street | we're home | park | I park and wait a minute
+  = calm 2, empathy 1; cal +0; ^away
+  > You park, and you don't turn the car off. For a second neither of you moves.
+  # It was a nice thought. But he was only talking because you were driving, and now his room's right there.
+--
+
+== ask
+{long} [car drive]
+{long} [light night]
+{long} > You pass two gas stations. You end up way out past the reservoir, and there's nothing out here. He doesn't talk for a while, and you don't either.
+{long} [CAL headdown]
+{long} CAL tired: I'm not even mad at him. I just don't know what I'm supposed to say. Like, hey, are we still friends? You can't say that.
+{!long} [car park]
+{!long & !pounced} > You're in the driveway. He's got one hand on the door, and he hasn't opened it.
+{pounced} > You're in the driveway. He's had his hand on the door for the last three blocks.
+{long} CAL nervous: You're not gonna do anything, right? Like, don't call his mom.
+{pounced} CAL angry: See, this is why I didn't say anything.
+{!long} CAL nervous: So are you gonna like, call somebody now? Don't call his mom.
+GUT call Wes's mom | promise | hug him | ask why
+?key He's been eating lunch by himself for two weeks, and he's asking you not to do anything about it. What do you say?
+* "I can't promise that. Are you okay?" <honest>
+  ~ i can't promise that, cause i need to know you're okay | I can't promise | I'm your parent, I have to do something | not if you're eating alone every day | we'll see
+  = empathy 2, calm 1; cal -3; +nopromise
+  CAL cold: I am okay. Oh my god. Forget it.
+  # You said it because you're worried. But nobody's hurting him, and he asked you for one thing. Now he's sorry he told you.
+* "Okay. But if it's still like this after Thanksgiving, I'm calling somebody." <boundary>
+  ~ okay, for now | I'll give it two weeks | not yet, but if it goes on I will | fine, but there's a limit
+  = calm 2, empathy 2; cal -1; +deadline, ^steady
+  CAL cold: Okay, so you're gonna.
+  # That's what a really reasonable parent would say. All he heard was the date.
+* "Okay. I won't." <comply>
+  ~ I won't call anybody | okay, I promise | I'll stay out of it | got it, no calls | it's your call
+  = empathy 3, calm 3, notice 1; cal +3; +kept, ^easy
+  CAL suspicious: Like, for real? You're not just saying that?
+  # It's his friend, and nobody's in danger, so he gets to decide. It's just really hard to do nothing.
+* "Okay, so what do you want me to do?" <ask>
+  ~ what would help | how can I help | is there anything I can do | what do you need from me
+  = empathy 2, calm 2; cal +0; +askedwhat
+  CAL annoyed: Nothing. I literally just said that.
+  # Usually that's a good question. He'd already answered it, though.
+* "What if I called her and didn't say it came from you?" <fix>
+  ~ I could talk to his parents | let me handle it | I'll text her tonight | I'm calling his mom
+  = empathy 1; cal -4; +meddled, ^strict
+  [CAL slam]
+  CAL furious: No! Oh my god, {Parent}! Do not call his mom!
+  # You'd be doing it for him. But there's only one kid she'd be calling about, so Wes would know in about a second.
+--
+{kept} -> test
+{meddled} -> password
+{nopromise} -> password
+{cal<-2} -> password
+-> home
+
+== test
+CAL suspicious: Cause you said that about my coach, too. And then you wrote him like a whole email.
+> That was in sixth grade. He's kind of smiling, though.
+{style_strict} CAL suspicious: You sent it twice.
+{style_away} CAL neutral: I mean, you don't usually do stuff like that. But you did it that time.
+? He's bringing up an email from four years ago. What do you say?
+* "I mean, he had you on the bench for a month." <defend>
+  ~ somebody had to say something | I was sticking up for you | he deserved it | that was different | it worked, didn't it
+  = empathy 1; cal -2; +defended, ^strict
+  CAL cold: Okay, so you'd do it again.
+  # You were probably right about the coach. But he's asking if you'll leave Wes alone, and that sounded like a no.
+* "It was a really good email, though." <joke>
+  ~ that was my best work | hey, I worked hard on that | lol it was a great email | he never wrote back
+  = calm 3, empathy 2, notice 1; cal +2; ^easy
+  [CAL laugh]
+  CAL amused: It had bullet points!
+  YOU: I'm not calling her.
+  # You could've argued about it. You let him make fun of you, and then you said it one more time.
+* "Yeah, I did do that, and I shouldn't have." <own>
+  ~ that was a mistake | I know, I'm sorry about that | you're right, I did | I won't do it again
+  = empathy 3, calm 2; cal +2; ^steady
+  CAL surprised: Oh. Yeah. It was so embarrassing.
+  > He checks your face to see if you mean it. You do.
+  # He's been carrying that email around for four years. You didn't argue with him about it, so he believed the rest.
+* "That was four years ago, bud." <minimize>
+  ~ I said I won't, so I won't | that was a long time ago | I told you already | you have to trust me | I'm not going to | cal, I said no
+  = calm 2, empathy 1; cal +0
+  CAL neutral: Okay. Okay, fine.
+  # It was, and he's fine with that. But he wasn't asking about sixth grade. He was asking if you're going to do it again.
+--
+{defended} -> home
+{long} -> deer
+
+== home
+{long} > You turn around. It's almost seven when you get home.
+{long} [car park]
+{askedwhat} CAL tired: I mean, you could just like, pick me up sometimes. That was fine.
+CAL neutral: Thanks for picking me up.
+[CAL exit]
+> There's a pack of peanut butter crackers on his seat. He left you the second one.
+{kept} LATER: You don't call anybody. He tells you a little more on Thursday, and a little more the week after that. It's always in the car.
+{deadline} LATER: The Monday before Thanksgiving he tells you lunch is totally fine now. He says it before you've asked. You don't know if it's true.
+{!kept & !deadline} LATER: He tells you a little more on Thursday. It's always in the car, and he always checks first. "Don't call anybody, okay?"
+END He left you some crackers
+
+== deer
+[music hopeful]
+CAL sad: It's just been like nine years, you know? I don't know. It's so dumb.
+> He talks about Wes for a while, and then about some game. Then he just looks out the window, and it's fine.
+CAL warm: Can we go get actual food now? I'm starving.
+{pretzel} CAL amused: That pretzel was so cold.
+{shared & !pretzel} CAL amused: You ate like half my crackers.
+LATER: You don't call anybody, and it's a lot harder than you thought. Wes never comes back to that table. But most weeks Cal asks if you need gas.
+END You took the long way
+
+== password
+{long} > He doesn't talk to you the whole way home.
+[set hallway evening]
+{pounced & !meddled} CAL cold: I knew you were gonna make it a whole thing.
+{meddled} CAL cold: Just don't call his mom. Like, please.
+{!meddled} CAL cold: I'm just gonna go to my room.
+[CAL exit]
+[sound door]
+{!meddled} > He doesn't slam the door or anything. He just closes it.
+{meddled} > You stand in the hallway. You can hear him texting, really fast.
+{meddled} LATER: You never call Wes's mom. But he's scared that you will, so he stops telling you things. You ask how school was, and he says "fine," every single day.
+{!meddled} LATER: You ask how school was on Tuesday, and Wednesday, and Thursday. He says "fine" every time. He doesn't bring up Wes again.
+END He says he's fine

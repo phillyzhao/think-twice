@@ -1,0 +1,443 @@
+title: The Form
+id: the-form
+region: hippocampus
+role: child
+level: 3
+minutes: 6
+skills: perspective, candor, empathy, judgment
+cast: val, doctor(Dr. Amsel: coat gray glasses), mom, ray
+set: icu, night
+notes: A decision about resuscitation for a very sick parent.
+logline: The doctor needs to know what to do if your mom's heart stops, and you and your sister don't agree.
+before: Your mom has dementia, and now she's got pneumonia. She came in from the nursing home nine days ago, and she keeps getting worse. Your sister Val's been there the whole time. You were in Denver for work. You kept saying you'd fly home tomorrow, and you got here yesterday. You two have never talked about what your mom would want.
+goal: You want to do what's right for your mom, and you want you and Val to still be okay after.
+whatif: In this one, it's a few years from now, and your dad's gone.
+story: Mom's memory | 5
+principle: Go by what she said
+why: When somebody can't talk, your job is to say what they'd pick, even if it's not what you'd pick. Go by what they've said, what they've signed, and what they'd never put up with. A do-not-resuscitate order is only about one thing. They still get all the other care.
+takeaway: Nobody wanted you to decide for her. They wanted you to remember what she told you.
+mission: Ask somebody you love what they'd want if they couldn't talk. Write down exactly what they say. Then tell them what you'd want.
+ifthen: When I have to choose for somebody who can't | I'll ask what they'd say before I say what I want
+---
+
+== start
+SPARE VAL
+rude hurt: Don't. Don't talk to me like that in here.
+huh tired: What? I can't, I haven't slept.
+nice tired: Okay. Thanks. I just need to get through this.
+ask tired: I don't know. I don't know! That's why she's asking us.
+joke annoyed: How is that funny right now?
+off confused: What does that have to do with anything?
+quiet afraid: Say something. Please.
+--
+[MOM lie]
+[VAL sit]
+[DOCTOR sit]
+[show papers table]
+[sound monitor]
+DOCTOR calm: So tonight we're gonna keep going with the antibiotics and the oxygen. This form isn't about any of that. It's just about one thing. If her heart stops, do you want us to try and start it again?
+[VAL stand]
+VAL afraid: Yes. Yes! Obviously. We want everything. Tell her. Tell her we want everything.
+> That's Val, your big sister. She's slept in that chair next to your mom's bed for nine nights.
+? It's 1:40 in the morning. Val's looking at you, and so is Dr. Amsel. What do you say?
+* "She wouldn't want to live like this, Val." <honest>
+  ~ maybe it's time to let her go | she's suffering | we should let her go | I think it's time
+  = candor 1, empathy 0; val -3; +letgo
+  [VAL turnaway]
+  VAL furious: Are you serious? You just got here!
+  # You might be right. But she's been here nine nights and you've been here one, and you went straight to the end.
+* "What do you do to her, exactly?" <interrogate>
+  ~ what does everything mean | what happens if you do it | explain what that means | what does it actually look like
+  = judgment 3, candor 2; val -1; +asked
+  VAL annoyed: Why does that even matter? They do whatever they do!
+  DOCTOR calm: I'm really glad you asked me that. Most people don't.
+  # You need to know that, and the doctor was just about to tell you. But Val asked you to say one thing, and you said something else.
+* "Yeah. What she said." <comply>
+  ~ yes, everything | we want everything | whatever val wants | do everything you can
+  = empathy 3, perspective 3; val +3; +backed
+  VAL relieved: Thank you.
+  # "Tell her," she said, so you told her. Nobody's signed anything yet. She's been the only one saying yes in here for nine nights, and now there's two of you.
+* "What would you do, if it was your mom?" <ask>
+  ~ what do you recommend | you're the expert | whatever you think is best | what would you do
+  = judgment 2, candor 1; val +0; +asked_her
+  DOCTOR thoughtful: Honestly, I don't know. I mean, I know what her lungs look like. You two know her.
+  # Everybody asks that. She can tell you what usually happens, but she can't tell you what your mom would want.
+--
+{!asked} DOCTOR calm: Is it okay if I tell you what "everything" looks like?
+{backed} [remember saw_it]
+{letgo} [remember saw_it]
+{saw_it} VAL afraid: I know what it looks like, okay? They did it to the man across the hall on Sunday, and the door was open, and I saw the whole thing.
+{saw_it} VAL pleading: And he's alive! He's right over there. He's on the breathing machine.
+{saw_it} DOCTOR calm: I can't talk about anybody else in here. But with your mom we'd probably break some ribs, and then she'd be on one of those, too. And most people who are this sick don't come off it.
+{!saw_it} DOCTOR calm: It's not like it is on TV. For somebody as sick as your mom, it means we push on her chest, hard enough that it usually breaks some ribs, and then we put her on a breathing machine.
+{!saw_it} DOCTOR calm: And I have to be honest with you. Most people who are this sick don't make it through that. Some do, but not a lot of them get to go home.
+DOCTOR thoughtful: I'm asking you tonight because her blood pressure keeps dropping. I don't think this waits till the morning.
+
+== nights
+{letgo} > You're just looking at your mom, and you're not saying anything. Val hasn't sat back down.
+{backed} > You're just looking at your mom, and you're not saying anything. "What?" Val says. "You just said yes."
+{!letgo & !backed} > You're just looking at your mom, and you're not saying anything.
+[VAL armscrossed]
+VAL cold: It's easy for you. You got here yesterday.
+{moving_mom:tab} VAL tired: And I know you did your weekends. I know you did. But this time it was just me.
+{moving_mom:snapped} VAL cold: And don't say nobody asked me to, cause you already used that one.
+> There's an empty pretzel bag on the arm of her chair. That was dinner. She's had the same sweater on since you got here.
+? She's got her arms crossed, and she's looking right at you. What do you say?
+* "I'm here now. Go home for an hour." <comfort>
+  ~ go home and take a shower | go get some rest, I've got this | take a break, I'll sit with her | go home for an hour | you need to get out of here for a bit
+  = empathy 2, judgment 1; val -1; +shower
+  VAL cold: I'm not leaving her.
+  # She does need a break, and you were trying to give her one. But the doctor just said this could be tonight, and you asked her to be somewhere else.
+* "I know. I kept saying tomorrow." <own>
+  ~ you're right | I should have come sooner | I'm so sorry, val | I left you alone with this
+  = candor 3, empathy 3; val +2; +sorry
+  VAL tired: I called you on the second. It's the eleventh.
+  # You didn't explain, and there was no "but." She's still mad. She just doesn't have to prove it to you anymore.
+* "It should be up to you, Val." <comply>
+  ~ you know her better, you decide | it's up to you | I'll go with whatever you say | I don't feel I have the right | you decide
+  = empathy 2, judgment 0; val -1; +dumped
+  VAL tired: Oh, great. Yeah, no, I'll do that one too.
+  # You meant it in a nice way, because she's the one who's been here. But she's been the one who decides everything since she was a kid, and you just gave her the worst one.
+* "Is that all you ate?" <ask>
+  ~ I've got half a sandwich in my bag | you want half my sandwich | here, eat something | when did you last eat | I have food, do you want it
+  = empathy 3, perspective 3; val +3; +fed
+  [VAL sit]
+  VAL annoyed: I'm not hungry. I had some pretzels.
+  > You've got half a sandwich in your bag. You hold it out, and she takes it anyway. She's still looking at the pretzel bag.
+  VAL crying: She asked me for one. On Thursday, when she could still talk. And I told her no, cause of the salt.
+  # You saw the bag. You didn't argue about when you got here, and you didn't make her say anything back. Somebody finally noticed what she had for dinner.
+--
+{sorry} -> ray
+{dumped} -> ray
+
+== purse
+{fed} > She eats the whole thing in about four bites.
+{shower} > She pulls her chair about an inch closer to the bed.
+{asked_her} DOCTOR thoughtful: You asked me what I'd do. I'd want to know this.
+{asked} DOCTOR calm: Okay. You asked me one, so I'm gonna ask you one.
+{letgo} > Val won't look at you. She only looks at the doctor.
+{backed} > Val looks at you first, to make sure you're still on her side. Then she looks at the doctor.
+DOCTOR calm: Did she ever talk to you about anything like this? Even just once?
+VAL ashamed: They gave me a form when she moved into the home. It was like page nineteen. I just checked the box that said do everything. I didn't even read it.
+[show bag right]
+[show letter table]
+[show photo table]
+[show pills table]
+{fed} > She wipes the mustard off her hands and gives you your mom's purse. She's been carrying it around for nine days. "There's gotta be something in there," she says.
+{!fed} > Your mom's purse is on the chair next to you. Val's been carrying it around for nine days.
+LOOK 3 You dump it out on the table. Is there anything in here that tells you what she'd want?
+* The form from the nursing home, with the box checked. @papers
+  # That box says do everything. But Val's the one who checked it. She just told you. Your mom never saw it.
+* Her old driver's license. ! @bag
+  = notice 3
+  # See the little heart? She's an organ donor. Somebody at the DMV asked her, and she said yes. So she's thought about it at least once.
+* A picture of your dad, with the corner torn off. @photo
+  # She tore it so it would fit in her wallet. That's all that is.
+* A note in her handwriting. ! @letter
+  = notice 2; +lilies
+  # It's for her funeral. NO LILIES, underlined twice. So she's thought about this kind of thing. She just never told either of you.
+* A card that says to call Val in an emergency. @bag
+  # That tells you who to call. It doesn't tell you what she'd say.
+* A little card with Aunt Carol's picture on it. ! @bag
+  = notice 3; +carol
+  # That's from her funeral. It's all worn out, because your mom's been carrying it around ever since.
+--
+{carol} > You pick up the card from Aunt Carol's funeral. Carol was your uncle Ray's wife, and your mom's best friend. She was on machines for nineteen days before she died, and your mom was there every single day.
+{!carol} > You almost missed that worn-out little card. It's from Aunt Carol's funeral. Carol was your uncle Ray's wife, and she was on machines for nineteen days before she died. You pick it up.
+-> car
+
+== ray
+[remember ray_up]
+{sorry} [sound buzz]
+{sorry} [show phone table]
+{sorry} > Her phone's buzzing on the arm of the chair. It's almost two in the morning.
+{sorry} VAL tired: That's Uncle Ray. He calls every night. Every single night.
+{dumped} VAL annoyed: You know what, I'm calling Uncle Ray. He had to do this. He can tell me.
+{dumped} [sound calling]
+{dumped} > It rings one time, and he picks up. He wasn't asleep either.
+[DOCTOR stand]
+[DOCTOR back]
+[DOCTOR turnaway]
+[show phone hand VAL]
+> She puts him on speaker. Dr. Amsel goes over and looks at the machines, so it's just family.
+[RAY speaker]
+VAL nervous: Uncle Ray, they want to know about the machines. Like, if her heart stops, do we want them.
+RAY stern: Yes. You tell them yes. That's my sister. I said yes for Carol every time they asked me, and they asked me like four times.
+{letgo} > Val looks right at you when he says it.
+> Carol was his wife, and your mom's best friend. She was on those machines for nineteen days, and then she died.
+RAY tired: And your mother was there with me, you know, the whole time. All nineteen days. She brought the sandwiches.
+? He quit talking, but he hasn't hung up. You can hear his TV. What do you say?
+* "Would you do it again, Ray?" <ask>
+  ~ do you wish you'd said no | would you still say yes | was it the right thing to do | do you regret it
+  = candor 3, judgment 1; val -1; +would_he
+  RAY tired: I don't know. Don't ask me that. I still don't know.
+  # That took guts, and he told you the truth. But it's two in the morning, and now he's got that to lie there with. And it still isn't what your mom would say.
+* "What did Mom say about it, back then?" <ask>
+  ~ did mom say anything | what did my mother think | how was mom about it | what'd she say when it was carol
+  = perspective 3, judgment 3; val +1; +mom_quiet
+  RAY thoughtful: Linda? Nothing. Nineteen days, and she never said one word to me about it. And you know your mother, she's got something to say about my shoes.
+  # He'd just told you she was there for all of it. Everybody's been saying what they'd do, and you asked about her.
+* "It's two o'clock, Ray. Go to bed." <comfort>
+  ~ get some sleep, ray | we'll call you in the morning | go lie down, ray | you should be asleep
+  = empathy 3, judgment 0; val +1; +sent_to_bed
+  RAY tired: Yeah. Okay. You two call me, though. I don't care what time it is.
+  # He's old, and he's up in the middle of the night, so that was nice of you. But he was still on the line. He had more to tell you.
+* "You did everything you could for her." <validate>
+  ~ you did right by her | you did the right thing, ray | nobody could've done more | carol was lucky she had you
+  = empathy 2, judgment 1; val +0; +did_right
+  RAY sad: That's what everybody says.
+  # He's heard that one a lot, so there's nothing for him to say to it. He told you he said yes four times. He didn't tell you it was right.
+--
+[RAY exit]
+[DOCTOR turnback]
+[DOCTOR closer]
+[show phone table]
+{mom_quiet} > Val puts her phone down. "She never told him," she says. She's looking at your mom.
+{would_he} > Val puts her phone down. "Why would you ask him that?" she says. But she's thinking about it. You can tell.
+{sent_to_bed} > Val puts her phone down. "He's not gonna sleep," she says.
+{did_right} > Val puts her phone down. "See?" she says. "Four times. He said yes four times."
+DOCTOR calm: Did she ever talk to either one of you about it? After that?
+> Val shakes her head.
+
+== car
+[music tender]
+[VAL stand]
+[VAL lean]
+> You drove your mom home the night Carol died. In the car she said, "Don't you ever let them do that to me." It was just the two of you. You forgot all about it till right now.
+{fed} > Val's leaning on the wall. She looks a little better, now that she's had something to eat.
+{shower} > Val's leaning on the wall with her eyes closed. She won't go home, but she can hardly stand up.
+{sorry} > Val's leaning on the wall. She keeps rubbing her eyes.
+{dumped} > Val's leaning on the wall, looking at the form from far away.
+GUT tell her | let her sleep first | ask her | say nothing
+?key Your mom said that to you, and nobody else heard it. What do you do?
+* "Go lie down for an hour. I'll wake you up at three." <comfort>
+  ~ get some sleep first | you need to rest | we'll talk about it after you sleep | go close your eyes for a bit
+  = empathy 2, judgment 0; val +1; +waited
+  VAL tired: Okay. Okay, yeah. Just an hour.
+  [VAL sit]
+  [VAL headdown]
+  > She's asleep before you find her a blanket.
+  # She needed it so badly, and you were trying to be good to her. But the doctor told you this doesn't wait till the morning, and only one of you knows what your mom said.
+* "I just remembered something." <inform>
+  ~ she told me in the car she never wanted that | mom said don't let them do that to me | she didn't want the machines, she told me | she said something to me after carol died
+  = perspective 3, candor 3; val +2; +words
+  > You tell her what your mom said, word for word. Val doesn't say anything for a second. Then she kind of laughs.
+  [VAL laugh]
+  VAL amused: Okay, but she says that about everything. She said that about line dancing.
+  YOU: Yeah, but she meant it about line dancing.
+  {ray_up} > Val looks at her phone. She doesn't call him back.
+  {!ray_up} > Val picks up Carol's card, and she looks at it for a while.
+  # You didn't tell her what to do. You told her what your mom said, and now you both have to live with knowing it.
+{ray_up} * "Never? She never said anything to you?" <ask>
+  ~ not even once | she never talked to you about it | are you sure she never said anything | nothing, not even back then
+  = perspective 2, candor 1; val +0; +asked_back
+  VAL tired: No. Never. Why, did she say something to you?
+  # She'd just told you no, and you already know the answer. You were hoping she'd say it, so you wouldn't have to.
+{!ray_up} * "Did Mom ever say anything to you?" <ask>
+  ~ did she ever tell you what she wanted | did mom talk to you about it | what did she say to you when carol died | do you know what she'd want
+  = perspective 2, candor 1; val +0; +asked_back
+  VAL tired: No. Never. Why, did she say something to you?
+  # You already know the answer to that, it was just you two in that car. You were hoping she'd say it, so you wouldn't have to.
+* Ask Dr. Amsel to step out in the hall with you for a second. <withdraw>
+  ~ talk to the doctor alone first | tell the doctor in private | can I talk to you outside | tell dr. amsel, not val
+  = judgment 2, candor 2; val -2; +late, +hall
+  [VAL stand]
+  > You tell her what your mom said, and she writes it down. When you come back in, Val's standing right by the door.
+  VAL hurt: What did you tell her? Why can't you tell me?
+  # The doctor does need to know. But Val's been in this room for nine days, and you just went and had the most important part of it without her.
+--
+{waited} -> everything
+{asked_back} -> did_she
+-> parking
+
+== did_she
+? She's asking you straight out. What do you tell her?
+* "I don't wanna get it wrong, Val." <deflect>
+  ~ I don't want to put words in her mouth | I don't want to speak for her | I shouldn't guess | I don't want to say it wrong | it wouldn't be fair to her
+  = candor 0, judgment 1; val +0; +dodged
+  VAL sad: Yeah. Me neither. Okay. So we do everything.
+  # You're being careful, and Val's scared of the same thing. But you've got your mom's words, and Val just asked you for them.
+* "Yeah. I forgot all about it till just now." <honest>
+  ~ yeah, one time, she was pretty mad about it | yes, she did | she told me never to do that to her | she said don't let them do that to me | yeah, in the car
+  = candor 3, perspective 3; val +1; +late
+  > So you tell her the whole thing.
+  VAL hurt: Why didn't you just say that?
+  # It took you two tries, and you still said it. She's going to be a little mad about the first one.
+* "Nothing she ever wrote down. What do you think she'd say?" <ask>
+  ~ not really, what do you think she'd want | no, what about you | I don't know, what do you think | not that I remember, did she tell you | nothing clear, you?
+  = candor 0, perspective 1; val +1; +dodged
+  VAL sad: Okay. So then we do everything. Right? If we don't know, we do everything.
+  # That's true, she never wrote it down. She said it out loud, and she said it to you. Val just told you she doesn't know. You do.
+* "Kind of. But Carol had just died, so I don't know if it counts." <minimize>
+  ~ she was upset that night, I don't know if she meant it | she said something but she was upset | she was crying, I don't know | maybe, she was really upset | kind of, but it was a bad night
+  = candor 2, perspective 1; val +0; +late
+  > "If what counts?" Val says. So then you have to tell her.
+  VAL hurt: And you're just telling me that now?
+  # You got there. But before she'd even heard it, you'd already told her it might not count.
+--
+{dodged} -> everything
+
+== parking
+{words} > So now you both know what she said. The form's still on the table.
+{late & !hall} > So now you both know what she said. Val's still mad about how she found out.
+{hall} > So you tell her, too. That makes it the second time in five minutes. Val heard it second.
+{letgo} VAL suspicious: You wanted to stop since you walked in here. And now all of a sudden she told you something in the car?
+{backed} > "But you said yes," Val says. "You were like, what she said."
+{asked} > "They break her ribs," Val says. She's not really saying it to you.
+{asked_her} > Dr. Amsel doesn't say anything. She already told you, you're the ones who know her.
+{ray_up & !letgo} VAL sad: So she was mad at him the whole time? And she still brought him sandwiches.
+? Val's looking at your mom, and she's not saying anything. What do you say?
+* "Look at her hands." <reflect>
+  ~ she looks so little | look how small she is | she's so thin | she doesn't look like herself
+  = empathy 2, perspective 1; val +0; +hands
+  VAL crying: I know. I've been looking at them for nine days.
+  # That's what you both see. But looking at her like that, neither of you can hear what she'd say.
+* "She'd be so mad at you for sleeping in that chair." <joke>
+  ~ she'd be yelling at you to go home | mom would tell you to go take a shower | she'd hate that sweater | she'd say you look terrible
+  = perspective 3, empathy 3; val +3; +her_voice
+  VAL amused: Valerie, go home and wash your hair.
+  > She does a really good Mom.
+  VAL amused: How much are they charging you for parking?
+  > Dr. Amsel's smiling.
+  [VAL cry]
+  VAL crying: She'd say no. She'd be like, oh, no, thank you. And then she'd ask them if they ate.
+  # Val's been trying to figure out what she can live with. You got her talking like your mom, and your mom knew.
+* "What do you want, Val?" <ask>
+  ~ what do you need | how do you feel about it | what are you hoping for | forget about mom for a second, what do you want
+  = empathy 3, perspective 0; val +1; +what_she_wants
+  VAL crying: I just want her to wake up and be mad at me about something.
+  # That was a really kind thing to ask, and she told you the truth. It's just not what the form's asking.
+* "Let's call Nico. He's her kid, too." <fix>
+  ~ we should ask nico | let's call our brother | let's all decide together | the three of us should vote
+  = judgment 1, perspective 1; val -1; +nico_called
+  VAL tired: Nico's gonna say whatever the last person said. That's what he always does.
+  > He says it's up to you guys, and then he cries for a while.
+  # He should know what's going on, and it's good you called him. But your mom already said what she wants, and he wasn't in that car either.
+--
+{letgo} -> split
+{val<=-4} -> split
+
+== pen
+{hands} > Val takes one of your mom's hands and puts it under the blanket. "It's cold," she says. "She hates being cold."
+{what_she_wants} > "She'd be so mad," Val says. She's looking at the machines when she says it.
+{nico_called} > You hang up. Val hasn't stopped looking at your mom.
+{!her_voice} VAL sad: But she did say it. She said, don't let them do that to me.
+> Dr. Amsel slides the form over a little. If somebody signs it, they won't try to restart your mom's heart.
+DOCTOR calm: Just so you know, she still gets everything else. The antibiotics, the oxygen, and we keep her comfortable. That doesn't change. It's really just the one thing.
+VAL afraid: Okay, but if I sign it, then it's me. Then I'm the one who did it.
+{dumped} VAL tired: And you said I should be the one, and I can't. I can't be the one.
+> She picks up the pen, and then she puts it back down.
+? There's one line on the form, and the pen's right there. What do you say?
+* "Can we both sign it?" <invite>
+  ~ can we both sign | I'll sign it with you | put both our names on it | let's do it together
+  = empathy 3, candor 3; val +3; +both
+  [DOCTOR nod]
+  DOCTOR warm: Yeah. Of course you can.
+  # Now neither of you is the only one who did it. But she'd just told you she didn't want to be the one, and she still had to write her name on there.
+* "Do we have to do this tonight?" <wait>
+  ~ can this wait | can we have more time | we'll decide tomorrow | not tonight
+  = judgment 2, candor 1; val +1; +more_time
+  DOCTOR calm: No, you don't. But if nobody signs it, then we do everything. I just want to make sure you know that.
+  # You can take more time. She told you what happens if you do, so now you're really choosing it.
+* "Okay, give it to me. You go sit with her." <act>
+  ~ let me do it | I'll sign it | you don't have to | I'll be the one
+  = empathy 3, perspective 3; val +2; +alone
+  VAL thoughtful: Really? You'd do that?
+  > You sign it. Your hand's shaking.
+  # She's signed every single thing for your mom since the day she moved, and tonight she didn't have to. But now it's only your name on there, and you're going to be the one who remembers it.
+* "Who's gonna blame you, Val?" <comfort>
+  ~ it's not your fault | no one will think that | don't feel guilty | you're doing the right thing
+  = empathy 1, candor 0; val +0; +no_blame
+  VAL sad: I am. I'm gonna blame me.
+  > She pushes the form back across the table.
+  # You're right about everybody else, and she knows it. She wasn't talking about everybody else.
+--
+{both} -> margin
+{alone} -> copy
+-> eight
+
+== margin
+[VAL write]
+> There's only one line, so your name goes up the side of the page. Val checks the spelling on both of them. She keeps looking at hers. "I really didn't want to do that," she says.
+{ray_up} > Then she calls Ray back and tells him. He's quiet for so long that she checks if he's still there. "Good," he says. "Okay. Good."
+{her_voice} DOCTOR warm: I think I would've really liked her.
+{her_voice} VAL amused: Oh, she'd be telling you to sit up straight.
+{!her_voice} DOCTOR calm: I'm here till eight, okay? You can both just sit with her.
+[DOCTOR exit]
+[VAL sit]
+> You sit down on one side of the bed, and Val sits on the other. Nobody turns the light on.
+{nico_called} > Nico texts you at four. "what did you guys do." You write back that you did what Mom said.
+{lilies} LATER: Her heart doesn't stop that night. The pneumonia clears up, and she goes back to her room at the nursing home and complains about the hospital food. She lives until January. When she dies it's quiet, and nobody breaks her ribs. You make sure there aren't any lilies.
+{!lilies} LATER: Her heart doesn't stop that night. The pneumonia clears up, and she goes back to her room at the nursing home and complains about the hospital food. She lives until January. When she dies it's quiet, and nobody breaks her ribs.
+END You both signed it
+
+== copy
+[VAL sit]
+{backed} > An hour ago you said yes. You said everything. Now it's your name on there.
+> Val reads the whole thing, and then she reads it again.
+VAL tired: Okay. Okay. So that's done.
+{fed} > She pulls her chair up next to your mom. There's mustard on her sleeve. After a while she's asleep.
+{!fed} > She pulls her chair up next to your mom, and she holds her hand, and after a while she's asleep.
+[DOCTOR exit]
+> It's 3:15. You're the only one awake. You keep looking at your name on that piece of paper.
+{ray_up} > Val's phone buzzes, and it's Ray. You take it out in the hall and tell him what you signed. He doesn't say anything for a while. "You're a good kid," he says.
+{nico_called} > Nico texts you at four. "what did you guys do." You write back that you did what Mom said.
+LATER: Val wakes up at six. It's the longest she's slept in nine days. She looks at the screen first, and then she looks at you. "Were you up this whole time?" she says. You say yeah.
+END You signed it by yourself
+
+== split
+{her_voice} > "I know what she'd say, okay? I know," Val says. Then she looks at the form, and she shakes her head.
+{!her_voice} > She looks at the form, and she shakes her head.
+{hall & !letgo} > "You told the doctor before you told me," she says.
+{asked_back & !letgo} > "You only told me because I asked," she says.
+[VAL turnaway]
+VAL cold: I'm not signing that. Not tonight, and not just because you want it to be over.
+{dumped} VAL cold: You told me to decide. So this is me deciding.
+{ray_up & !dumped} > "Uncle Ray said yes," she says. "He said it four times."
+DOCTOR calm: Nobody has to sign anything tonight. But if nobody does, and her heart stops, we do everything.
+[DOCTOR exit]
+[VAL stand]
+> You sit on one side of the bed, and Val stands on the other. Every time a number changes on that screen, you both look up.
+[show coffee hand VAL]
+> Nothing happens that night. At seven Val comes back with one coffee, and it's for her.
+[DOCTOR enter]
+> Then Dr. Amsel pulls up a chair and asks the two of you the same question again.
+END Val wouldn't sign it
+
+== eight
+[DOCTOR write]
+> Nobody signs it. Dr. Amsel writes the date and the time at the top of the form.
+DOCTOR calm: Okay. So for tonight, we do everything. And you don't have to figure it all out in one talk. I'm here till eight, so come find me.
+[DOCTOR exit]
+{words} VAL thoughtful: Wait, so when she said that, in the car. Was she crying, or was she mad?
+{words} YOU: She was mad. She was yelling at the seat belt.
+{more_time} > You both sit there and watch the numbers on the screen. Every time one changes, you both look up.
+{no_blame} > The form's on the table between you all night, with the pen on top of it. Nobody moves it.
+[show coffee hand VAL]
+> Nothing happens that night. At seven Val comes back with two coffees. "Okay," she says. "I think we should sign it. I think we both should."
+END You didn't sign it yet
+
+== everything
+{dodged} > So nobody signs it. Val goes to find some coffee, and Dr. Amsel writes the date at the top of the form.
+{waited} > You sit there and watch the numbers on the screen. It's 2:15, and then it's 2:30. You're going to wake her up at three, like you said, and you're going to tell her.
+[sound alarm]
+{waited} > At 2:40 your mom's heart stops. A lot of people come in at once, and somebody asks you both to wait in the hall.
+{dodged} > At ten after five, your mom's heart stops. A lot of people come in at once, and somebody asks you both to wait in the hall.
+[set hallway night]
+[VAL hugself]
+{saw_it} > The door across the hall's still open. There's a man in there on a machine, and his wife's asleep in the chair.
+> It takes the doctors eleven minutes.
+[DOCTOR enter]
+DOCTOR tired: We got her back. She's on the breathing machine. I don't know what tomorrow's gonna look like.
+VAL crying: Oh my god. Okay. Okay. They got her back. Did you hear that? They got her back.
+{letgo} VAL cold: And you wanted to let her go.
+{backed} VAL crying: And you said yes. You said everything. Oh my god, thank you.
+{fed} > She's still got mustard on her sleeve.
+{ray_up} > She calls Ray from the hall. "They got her back," she tells him. "We said yes, and they got her back."
+{shower} VAL crying: You told me to go home. If I'd gone home, I would've missed it.
+{sorry} > You kept saying you'd fly home tomorrow. Now you're putting this off, too.
+{dumped} > "You said I should decide," she says. "I'm so glad we said everything."
+{waited} > That was going to happen tonight, no matter who was sitting there. But Val doesn't know what your mom asked you for. It's five to three.
+{dodged} > She asked you if your mom ever said anything. You think about that night in the car, and Carol's nineteen days.
+[remember never_told]
+END You still haven't told her

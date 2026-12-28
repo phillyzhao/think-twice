@@ -1,0 +1,395 @@
+title: The Group Chat
+id: the-group-chat
+region: occipital
+role: parent
+level: 2
+minutes: 6
+skills: judgment, calm, empathy, courage
+cast: cal
+set: kitchen, evening
+notes: A private photo of a classmate is being passed around a school. It is never shown or described.
+logline: Somebody sent a private photo of a girl to your son's whole group chat. He came and told you.
+before: Cal is your son. He's 15, and he's always been a pretty private kid. Tonight he hardly ate any dinner, and then he went upstairs without saying anything. That was an hour ago. Now you're in the kitchen making lunches for tomorrow.
+goal: You want to help him with this, and you want him to come to you again the next time something goes wrong.
+caution: Taking his phone away usually isn't the best move here. He came to you on his own, and kids who get punished for telling usually stop telling. What works better is staying calm, not looking at the picture, and getting somebody on the phone tonight. You can still take the phone in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so your first thought might be to take the phone. He's not the one who sent it, and he came to you on his own. You can talk about phone rules some other day.
+easy: You lean easygoing, so you might want to tell him it's okay and not to worry about it. It's not okay, and he knows that. Let him see you take it seriously.
+away: You lean hands-off, so it'd be easy to leave this for the school to figure out tomorrow. This one can't really wait. One phone call tonight is enough.
+steady: You'll probably be good with Cal. Keep the girl in the picture in mind, too. It's easy to get so busy helping him that you forget about her.
+principle: Don't look at it, and tell somebody
+why: When a lot of people can see a problem, everybody figures somebody else is dealing with it (Fischer, 2011). A group chat is a lot of people, and they can all see that nobody's saying anything. If this ever happens for real, Take It Down is a free service that helps get pictures of kids off the internet.
+takeaway: Coming to tell you was the hard part, and he did it. Your job was to pick up the phone tonight.
+mission: Tell a kid or a friend today, before anything happens: if you ever get sent something awful, you can bring it to me and I won't be mad at you.
+ifthen: When someone tells me about something awful they got sent | I will not look at it, and I will call somebody the same night
+help: childhelp
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay. I shouldn't have told you.
+huh confused: What?
+nice tired: I'm okay. I'm not the one it's about.
+ask nervous: I don't know. I don't know anything else.
+joke shocked: That's not funny. At all.
+off confused: What does that have to do with it?
+quiet nervous: Can you say something? Please?
+--
+(wide)
+[CAL stand]
+[show boxes counter]
+[sound buzz]
+CAL anxious: Don't take it out. Please don't take it out.
+> You just opened the bread box to make sandwiches. His phone's in there, buzzing. He's in the doorway in his socks.
+CAL nervous: Okay, I have to tell you something, and you can't be weird about it.
+CAL nervous: There's this picture going around of a girl in my grade. Like, a private one. And somebody put it in the group chat, and it just came up on my phone.
+{style_strict} > The last time he got in trouble with his phone, you took it for a month. He hasn't told you anything about it since.
+{style_easy} > You never really made any rules for his phone. You told him you trust him, and that was about it.
+{style_away} > You didn't even know he was in a group chat.
+{style_steady} > When he got the phone, you told him he could always bring you the bad stuff. You weren't sure he was listening.
+{style_easy} CAL nervous: And don't just say it's fine, okay?
+[sound buzz]
+?type The phone's still buzzing in the bread box. What do you say?
+* "Okay. I'll hold on to your phone till tomorrow." <escalate>
+  ~ I'm gonna hold on to this phone for a while | this is what happens with phones | no more phone | that's it, I'm taking the phone away | you're grounded | you'll get it back tomorrow
+  = calm 1; cal -3; +took, +texted, ^strict
+  [show phone hand]
+  CAL cold: Okay. Never mind.
+  {style_strict} CAL cold: I knew you were gonna do that.
+  {i_hate_you:took} CAL cold: You always do that.
+  # You want it out of his hands, and that makes sense. But he told you something scary, and it cost him his phone. He'll remember that the next time something happens.
+* "I'm really glad you told me." <validate>
+  ~ thank you for telling me | you did the right thing | good, I'm glad it was me you told | that took guts
+  = empathy 3, calm 2; cal +2; +glad, +texted, ^steady
+  > He finally comes all the way into the kitchen.
+  CAL tired: I just didn't know what to do with it.
+  {style_away} CAL tired: And I didn't know if you were like, busy.
+  {style_steady} CAL tired: And you said I could bring you stuff like that, so.
+  # He's been upstairs for an hour trying to guess how you'd take it. Now he knows.
+* "Did you send it to anybody?" <interrogate>
+  ~ what did you do | are you involved in this | tell me you didn't forward it | who else has seen this | did you look at it
+  = judgment 1; cal -3; +accused, ^strict
+  CAL hurt: What? No! Why would I tell you about it if I did it?
+  # You'll need to know that in a few minutes. But he came to you for help, and the first thing you asked was if he did it.
+* Shut the bread box. <comply>
+  ~ okay, it can stay in there | okay, I won't touch it | leave it where it is | close the lid | nobody needs to look at that | put the bread on top of it
+  = calm 3, judgment 3, empathy 1; cal +3; +bread, ^steady
+  YOU: Okay. It can stay in there.
+  > You put the bread on top of it first. It keeps buzzing, but nobody has to look at it.
+  CAL relieved: Okay. Yeah, good.
+  # He asked you for one thing, and you did it. Nobody's looking at it, nobody's answering it, and nothing got deleted. That's a really good first minute.
+* "Okay. Let me see how bad it is." <interrogate>
+  ~ show me | how bad is it | I need to see what it is | let me see it
+  = calm 1, judgment 0; cal -1; +reached, +texted
+  > You reach for the phone. He runs over and holds the lid shut.
+  CAL shocked: No! {Parent}, no, that's the whole point! She's fifteen!
+  # You wanted to know what you're dealing with. But every person who looks makes it worse for her, and he got that before you did.
+--
+{accused} -> stairs
+{took} -> stairs
+{texted} -> she_texts
+-> tess
+
+== stairs
+[set hallway evening]
+[CAL sit]
+> He walks out. You hear him go up the stairs, and then he stops about halfway and sits down.
+? He came down to get your help, and now he's sitting on the stairs. What do you do?
+* "You came to me for help and I went after you, and I'm sorry." <own>
+  ~ I'm sorry, I blew it | that was wrong of me | you asked me not to be weird and I was weird | I messed that up
+  = empathy 3, courage 2, judgment 1; cal +3; +sorry, ^steady
+  {took} YOU: And you can have your phone back.
+  {took} [show phone hand CAL]
+  CAL tired: Okay.
+  > It takes him a minute to get up, but he comes back down with you.
+  # That's a good, honest sorry, and he heard it. But he still has the same problem he had five minutes ago, and you haven't asked about it yet.
+* "I got scared. You see how this looks." <defend>
+  ~ sorry, I just got scared | I'm only worried about you | I didn't mean it like that | you have to understand, I'm your parent | I got scared, okay
+  = calm 1, courage 1; cal -1; ^easy
+  CAL cold: I know how it looks.
+  # You were scared, and that's normal. But the second half took back the first half, and now he's supposed to make you feel better.
+* Go sit on the stair below his. Don't say anything. <stay>
+  ~ I sit with him | I go up and sit next to him | I wait on the stairs | say nothing and sit
+  = empathy 3, calm 3; cal +3; +sat
+  > It's a small staircase. After a while he moves his foot over so you have more room.
+  CAL tired: Can I just like, start over?
+  # You went to him, and you didn't push. So he started talking again when he was ready.
+* "Okay, do-over. I'm gonna shut up, and you tell me." <invite>
+  ~ start over, I'm listening | can we try that again | I'll be quiet this time | take two, go ahead
+  = empathy 3, calm 2, judgment 2; cal +4; +sorry, ^steady
+  {took} YOU: And here's your phone.
+  {took} [show phone hand CAL]
+  > He doesn't say anything for a second.
+  CAL tired: I just didn't know who you're supposed to tell.
+  # You didn't make a speech about how wrong you were. You gave him back the thing he came for, which was somebody to tell.
+* "Come on back down, bud. We have to deal with this." <escalate>
+  ~ get back here | don't walk away from me | I'm still talking to you | come down right now | come back down here, please
+  = judgment 1; cal -2; ^strict
+  > He comes back down and stands there with his arms crossed.
+  # You're right that somebody has to deal with it. He came back because you're his parent. That doesn't mean he's going to tell you anything.
+--
+[set kitchen evening]
+{sorry} CAL neutral: And I didn't send it to anybody. I would've told you.
+{sat} CAL tired: And I didn't send it to anybody. I would've told you.
+{accused & !sorry & !sat} CAL cold: And no, I didn't send it to anybody. Since you asked.
+{!accused & !sorry & !sat} CAL tired: And I didn't send it to anybody. I would've told you.
+{!texted} -> tess
+
+== she_texts
+[music tender]
+[sound buzz]
+{took & !sorry} [show phone hand]
+{took & !sorry} > His phone buzzes in your hand. It's not the group chat this time. You hold it out so he can see.
+{glad} > The bread box buzzes again. It's not the group chat this time. He lifts the lid about an inch and looks.
+{reached} > It buzzes again, right under his hand. It's not the group chat this time. He lifts the lid about an inch, so only he can see it.
+{took & sorry} [show phone hand CAL]
+{took & sorry} > He's only had his phone back for about ten seconds when it buzzes. It's not the group chat this time.
+CAL shocked: Oh my god, it's her. It's Tess. That's who it is.
+> She's in his chemistry class. She let him borrow her calculator for basically the whole year. "hey do you know why everyones being weird," it says. "my moms asleep and im kinda freaking out"
+[show phone hand CAL]
+CAL anxious: What do I say? What do I say to her?
+? "What do I say to her?" he says, and he's looking at you. What do you tell him?
+* "Tell her the truth. She should hear it from a friend." <honest>
+  ~ be honest with her | tell her about the picture | she deserves to know | just tell her what's going around
+  = courage 2, empathy 1, candor 1; cal -1
+  CAL afraid: In a text?
+  > He types something, and he deletes it. He does that three times. Then he puts the phone down.
+  # She does deserve to know, and he does like her. But he's fifteen, and she's up there by herself, and that's a lot to put in a text.
+* "Say you don't know. Ask her about homework or something." <lie>
+  ~ act normal | say nothing's going on | tell her you have no idea | change the subject
+  = calm 1, empathy 1; cal +0; +played_dumb, ^easy
+  CAL tired: But I do know, though.
+  > He sends it anyway. "lol ok," she says.
+  # You wanted her to have one more normal night. But she's gonna find out, and then she's gonna scroll back up and see what he said.
+* "Tell her to go wake her mom up." <ask>
+  ~ she needs her mom | have her get her mom | tell her to wake up her mom and call us | she shouldn't be by herself, get her mom
+  = judgment 3, empathy 3, calm 1; cal +3; +her_mom, ^steady
+  CAL confused: And say what?
+  YOU: Say it's important. Her mom can call me.
+  > He types it. "ok," she says. Then, "nvm she had a long day. ill ask her tmrw"
+  # He doesn't have to be the one who tells her, and she shouldn't be alone when somebody does. She didn't do it. But you were thinking about her, and Cal saw that.
+* "Let me answer her." <fix>
+  ~ I'll write to her | let me talk to her | give it here, I'll do it | I'll take care of it
+  = judgment 2, courage 1; cal -2; +you_typed, ^strict
+  [show phone hand]
+  > You type, "This is Cal's {parent}. Go wake up your mom, please." She reads it. She doesn't write back.
+  # You got to the right thing really fast. But now there's somebody's {parent} on her phone at night telling her to get her mom, and she's more scared than she was.
+* "Don't answer it. Stay out of it." <withdraw>
+  ~ leave it alone | put it back in the box | ignore it for now | don't get involved
+  = calm 1, judgment 1; cal -1; +no_answer, ^away
+  > He puts it down. But she can see that he read it.
+  # You didn't want him to say the wrong thing, and that's fair. But now he's one more person who's being weird.
+--
+[show phone table]
+> You ask him who sent it around.
+CAL angry: It was Henry. He's been to our house like a hundred times!
+-> owen
+
+== tess
+[music tender]
+[CAL sit]
+> He sits down at the kitchen table.
+CAL thoughtful: It's Tess, from chem. She's like, actually really nice. She let me borrow her calculator for basically the whole year.
+CAL sad: And she posted something about her dog like an hour ago. So I don't think she knows yet.
+> There's a letter from the school on the fridge, from September. It's about phones, and you only remember one line of it. "Tell us who and when."
+? You remember Tess. She came over once to work on a project. Twenty-six people in that chat have her picture. What do you do first?
+* "If you were her, what would you want right now?" <ask>
+  ~ put yourself in her shoes | what do you think she needs | how would you want people to act | what would help her
+  = empathy 3, judgment 2, calm 1; cal +2; +normal, ^steady
+  CAL thoughtful: For it to be gone. And for like one person to just act normal.
+  # The adults can work on the first part. He could do the second part himself, and he just figured that out.
+* "Get a screenshot of the chat." <fix>
+  ~ take a screenshot, so there's proof | screenshot it before they delete it | we need evidence | save it so we can show the school | send me a copy
+  = courage 1; cal -2; +shot, ^strict
+  CAL shocked: But then she's in the screenshot.
+  > He's right. You tell him to forget you said that.
+  # Everybody thinks of that, and it feels like the smart thing to do. But any copy of that picture is one more copy, and having one can get you both in real trouble. Names and times are enough.
+* "Who sent it? Like, what time?" <act>
+  ~ get a pen, who sent it and what time | write down the names | let's make a note of who and when | we need to know who posted it | who posted it
+  = judgment 3, calm 3, courage 1; cal +2; +wrote, ^steady
+  [show papers table]
+  > You get a pen. He takes the pad off the fridge and writes it all down under the grocery list, who and what time. He doesn't even have to look at his phone.
+  # It sounds like you're looking for somebody to be mad at. But the school can use names and times, and nobody needs the picture, not even for proof. So don't take a screenshot of it, and don't send it to anybody.
+* "Delete it, and get out of that chat." <withdraw>
+  ~ just delete it | delete the whole chat | leave the group and forget about it | get rid of it | don't get involved
+  = calm 1, judgment 1; cal -1; +deleted, ^away
+  CAL thoughtful: But it's still on everybody else's phone.
+  # You were getting him out of there. But then it's gone for you, and it's not gone for her. And the school's going to need to know who sent it and when.
+* "One of you has to say something in there. Could it be you?" <confront>
+  ~ somebody has to say something, and it could be you | stand up to them | tell them to stop | call them out | say something in the chat | tell them it's disgusting
+  = courage 2; cal -1; +speakup
+  CAL afraid: To everybody? Right now?
+  CAL anxious: There's like twenty-six people in there. A couple of the guys are being really gross about it, and everybody else is just reading it and not saying anything.
+  # You're right that somebody should, and it'd be really brave. But then they'd go after him, too, and the picture would still be on everybody's phone.
+--
+{wrote} > You look at the pad. The first name on it is Henry, 6:52. You used to drive Henry home from practice.
+{deleted} > He's right, so you leave it alone. You ask him who sent it.
+{shot} > You ask him who sent it. You don't write it down.
+{speakup} > He's not going to do that, and you don't push it. You ask him who sent it.
+{normal} > You ask him who sent it, and it takes him a second to answer.
+{wrote} CAL sad: I've known him since like, T-ball.
+{!wrote} CAL sad: It was Henry who sent it. I've known Henry since like, T-ball.
+
+== owen
+[CAL sit]
+{!texted} > There's a magnet on the fridge with the school's number on it, for nights and weekends. Cal sees you looking at it.
+{texted} CAL nervous: Are you gonna call the school?
+{texted} > There's a magnet on the fridge with a number on it, for nights and weekends. He's looking right at it.
+CAL afraid: Everybody's gonna know it was me.
+{cal_fifteen:swore} CAL nervous: You didn't tell anybody about Jonah, so can you do it like that?
+GUT call the school | call Henry's mom | wait till morning | hug him
+?key It's 8:50 at night. Tess is at school in eleven hours. What do you do?
+* "I'll call the school first thing in the morning." <withdraw>
+  ~ it's late, so tomorrow | deal with it tomorrow | let's sleep on it | the school can handle it tomorrow | it can wait till morning
+  = calm 1; cal -2; +waited, ^away
+  CAL nervous: But she's gonna be at school in the morning.
+  > You tell him it'll be okay, and you set your alarm.
+  # You're tired, and nothing about it feels like a nighttime phone call. But the picture's still going around tonight, and Tess still doesn't know.
+* Call the school. "They don't need to know who told me." <act>
+  ~ I can leave you out of it | I'll make the call and keep your name private | they won't hear it from me | call the school but don't say it was him
+  = judgment 3, empathy 3, courage 2; cal +3; +no_name, ^steady
+  CAL surprised: Wait, you can do that?
+  # You can. He asked you for one thing, and you could do it. They need to know who sent it and when. They don't need to know who told.
+* Call the school. "They won't find out. I promise." <lie>
+  ~ nobody's gonna find out it was you | they'll never find out | it's completely anonymous | no one will know it was you | I promise nobody will know
+  = judgment 2, courage 1, empathy 1; cal +0; +promised, ^easy
+  CAL suspicious: You can't promise that, though.
+  # You made the call, and that's the big thing. But there are twenty-six people in that chat, so somebody could figure it out, and he knows it.
+* Call Henry's mom. You've known her for nine years. <fix>
+  ~ I'm calling his parents | talk to henry's mom first | parent to parent | I'll handle it with his mother
+  = courage 1, judgment 1; cal -2; +owen_mom, ^strict
+  CAL afraid: No, no, no. Then he'll know it was me in like two seconds.
+  # It feels like the decent thing to do, and you'd want somebody to call you. But now Henry knows who told, and he's got the whole night to delete things.
+* Call the school. "Some people might figure it out. I'll be here if they do." <honest>
+  ~ maybe, and I'll be with you | I can't promise they won't | it might be rough for a while, you won't be alone | I'm calling, and I've got you
+  = courage 3, empathy 2, judgment 2; cal +3; +honest, ^steady
+  CAL tired: Henry's gonna hate me.
+  YOU: He might. For a while.
+  # You didn't lie to him about it, and you'll be there. But you could've just left his name out, and that's what he was asking for.
+--
+{waited} -> saw
+
+== call
+{owen_mom} [sound phone]
+{owen_mom} > Henry's mom starts crying, and then she hangs up to go find him. Ten minutes later your phone rings. It's the vice principal. Henry's mom just called her, and Henry just deleted the whole chat.
+{!owen_mom} [sound calling]
+{wrote & !owen_mom} > You call from the kitchen table, so he can hear all of it. The vice principal picks up. You read it to her right off the grocery pad: Henry, 6:52, twenty-six people. She doesn't have to ask you anything twice.
+{!wrote & !owen_mom & !texted} > You call from the kitchen table, so he can hear all of it. The vice principal picks up. You tell her what's going around, and that Henry sent it. She asks what time, and how many people have it. Cal has to go think.
+{texted & !owen_mom} > You both sit down at the kitchen table, and you call from there. The vice principal picks up. You tell her what's going around, and that Henry sent it, and that Tess is still up and her mom's asleep. "Okay," she says. "That helps."
+{no_name} > She asks how you found out. "A kid told me," you say. Cal looks up. "Tell that kid thank you," she says. "I'm going over to Tess's house right now. She's not going to find out at school."
+{honest} > She asks how you found out. You look at Cal, and he nods. "My son told me," you say. "Tell him thank you," she says. "I'm going over to Tess's house right now. She's not going to find out at school."
+{promised} > "Don't send me the picture. Don't send it to anybody," she says. "I'm going over to Tess's house right now." Then she asks if it was Cal who told you. She's known him since sixth grade.
+{owen_mom} > "I'm going over to Tess's house right now," she says. "I just wish I had the chat."
+
+== saw
+{waited} > You tell him to go to bed. He says okay, and he doesn't go.
+{no_name} > You hang up. He sits back in his chair for the first time all night.
+{honest} > You hang up. He puts his head down on the table for a second.
+{promised} > You hang up. He's chewing on his sleeve.
+{owen_mom} > You hang up. He hasn't looked at you since you called Henry's mom.
+[CAL headdown]
+{!texted} CAL ashamed: I did see it, though. Like for a second. It just pops up, and I didn't know what it was, and then I did, and I felt so sick.
+{texted} CAL ashamed: And I saw it. Like, she's asking me why everybody's being weird, and I saw it. It was like a second, it just popped up, and I feel so sick.
+?type He's still thinking about the picture. What do you say?
+* "It's okay, bud. You only saw it for a second." <comfort>
+  ~ it's fine | don't worry about it | don't think about it anymore | you didn't do anything | forget about it | these things happen
+  = empathy 2; cal +0; ^easy
+  CAL confused: It's not okay, though.
+  # You wanted him to feel better right away. But a second was plenty. Now he's got a picture in his head, and he thinks it's not supposed to bother him.
+* "And then you put it in the bread box and came and got me." <reflect>
+  ~ and what did you do next | you put it away and came to me | what matters is what you did after | you did the right thing after that
+  = empathy 2, judgment 3, calm 1; cal +2; ^steady
+  CAL tired: Yeah. It was like the only thing with a lid.
+  # He couldn't help seeing it. What he did after that was up to him, and it's good that you said so. He told you he felt sick, though, and he still does.
+* "You want some toast?" <comfort>
+  ~ you didn't eat anything | are you hungry | let me make you something | sit down, I'll make you a sandwich | want some tea
+  = empathy 2, calm 2; cal +1; +toast, ^easy
+  CAL tired: No. I still feel kinda sick.
+  # That's a really parent thing to say, and it's nice. But he told you something he feels terrible about, and you talked about toast.
+* "How come you opened it?" <interrogate>
+  ~ you shouldn't have looked | why would you look at that | you know better than that | why'd you open it, though
+  = judgment 1; cal -3; +opened, ^strict
+  CAL hurt: I didn't open it! It was just there!
+  # It popped up on his phone. He already feels awful about it, and now it sounds like you think he wanted to see it.
+* "It might stick in your head for a while. Wake me up if it does." <honest>
+  ~ if it bothers you later, come talk to me | it might stick, that's normal | you can always wake me up | come get me, I don't care how late it is
+  = empathy 3, judgment 2, calm 3; cal +3; +any_time, ^steady
+  CAL embarrassed: Even if it's like three in the morning?
+  YOU: Even then.
+  # It sounds like bad news, and it's what he needed. He felt sick, so you didn't tell him he shouldn't. Now he knows what to do tonight if it comes back.
+--
+{waited} -> too_late
+{owen_mom & cal>=-3} -> three_others
+{owen_mom} -> door
+{cal>=8} -> calculator
+{cal>=0} -> three_others
+-> door
+
+== calculator
+{any_time} > Around two in the morning he knocks on your door. The two of you come back down to the kitchen and have toast.
+{toast} > Around two in the morning you hear the toaster.
+[set hallway morning]
+[music hopeful]
+> In the morning he's up before his alarm, going through his desk. He's looking for Tess's calculator, so he can give it back to her. He's had it all year.
+{normal} CAL embarrassed: I'm just gonna act normal.
+{honest & !took} [show phone hand CAL]
+{honest & !took} > His phone buzzes. It's Henry.
+{honest & took & sorry} [show phone hand CAL]
+{honest & took & sorry} > His phone buzzes. It's Henry.
+{honest & took & !sorry} > His phone buzzes on the counter. You still have it. It's Henry.
+{honest} CAL neutral: Henry texted me, but I'm not gonna answer it yet. I just wanted to tell somebody.
+{no_name} CAL thoughtful: You can tell them it was me, if they need that. I don't really care anymore.
+{promised} CAL tired: They know it was me. I told you you couldn't promise that.
+{!sat} > He gets all the way to the front door, and then he turns around.
+{sat} > He gets all the way to the front door, and then he turns around. "Thanks for just sitting there last night," he says.
+{glad} CAL neutral: You weren't weird, by the way.
+{bread} CAL neutral: My phone smells like bread now.
+{sorry} CAL neutral: You were weird for like two minutes, but then you were fine.
+{reached} CAL neutral: I'm glad you didn't look at it, cause you almost did.
+{her_mom} > You've got a text from a number you don't know. "This is Tess's mom," it says. "Thank you for trying to wake me up."
+LATER: Tess is out for four days. When she comes back, nobody knows what to say to her. Cal sits where he always sits, and he hands her the calculator. "You've had that for like a year," she says.
+END He gave the calculator back
+
+== three_others
+[set car morning]
+{took & !sorry} > He's quiet in the car the next morning. You still have his phone, and he hasn't asked for it.
+{!took} > He's quiet in the car the next morning. His phone's in the glove compartment. That was his idea.
+{took & sorry} > He's quiet in the car the next morning. His phone's in the glove compartment. That was his idea.
+CAL tired: Do I have to go today?
+YOU: Yeah. But if it gets bad, go to the office and call me, and I'll come get you.
+{promised} CAL tired: They know it was me. I told you you couldn't promise that.
+{owen_mom} CAL tired: Henry knows it was me. His mom told him.
+{opened} CAL cold: I didn't open it. Just so you know.
+{reached} CAL neutral: I'm glad you didn't look at it, cause you almost did.
+{glad & !opened} CAL neutral: You were only like a little bit weird.
+{sorry} CAL neutral: What you said on the stairs was good, though.
+{played_dumb} > There's a text from Tess on there from last night. "you said you didnt know," it says. He hasn't answered it.
+{no_answer} > Tess's text is still on there from last night. He never did answer it.
+{you_typed} > There's one more text from Tess on there. "tell your {parent} my mom's up," it says.
+{her_mom} > You've got a text from a number you don't know. "This is Tess's mom," it says. "Thank you for trying to wake me up."
+{no_name} LATER: The vice principal calls you around three. So far nobody's asked her who told. It turns out three other kids in that chat told somebody last night, too. They all thought they were the only one.
+{!no_name} LATER: Henry walks right past him twice that day. Around three the vice principal calls you. It turns out three other kids in that chat told somebody last night, too. They all thought they were the only one.
+END Three other kids told somebody
+
+== too_late
+[set kitchen day]
+[CAL sit]
+> The next day, Cal gets home from school and sits down at the table with his backpack still on.
+CAL sad: Somebody showed her. Like, in the hallway, before first period.
+> You called the school at 7:45. By the time the vice principal found Tess, she'd already seen it.
+{wrote} [show papers counter]
+{wrote} > The pad's still on the counter. Henry, 6:52. You had it written down the whole time.
+{texted} [show phone hand CAL]
+{texted} > He's got her text open. "do you know why everyones being weird," it says, from last night at 8:40.
+CAL hurt: We knew last night. We could've told somebody.
+LATER: That night he texts her. "do you want your calculator back," it says. She reads it, and she doesn't answer. When he goes up to bed he leaves his phone on the kitchen table, so you'll hear it if she does.
+END You waited till morning
+
+== door
+> He goes upstairs and shuts his door. The school's handling it now, and that's good. He just doesn't want to talk to you about it.
+[CAL exit]
+{owen_mom} > By breakfast everybody knows it was him. That's what he was scared of.
+{took & !sorry} [show phone hand]
+{took & !sorry} > You still have his phone. He hasn't asked for it back.
+{shot} > He doesn't say anything else to you about Tess, either.
+LATER: On Friday another mom tells you Tess is back at school. "Cal didn't tell you?" she says. That night you go up and knock on his door. You start with, "I messed up, the other night with the phone."
+END You heard the rest from another mom

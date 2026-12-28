@@ -1,0 +1,1694 @@
+# Made-up situations, only for teaching the reader (reader_train.py). None of them is in the game.
+# "@ your role | the question", then the options: "kind of move + the option ~ another way to say it | another way".
+# Then typed answers: what the game may do with it, "|", what somebody typed. 1, 2, 3: that option. ?: asking is fine.
+# rude, huh, nice, ask, joke, off, quiet: a short reaction of that kind.
+
+@ friend | Your friend Mia got a bad haircut, and she's asking what you think. What do you say?
+honest + "It's short. But it'll grow, and your face is still your face." ~ it's a little short | not my favorite but it grows back | it's shorter than usual
+lie + "I love it! It's so you!" ~ looks amazing | it's perfect | i love your hair
+ask + "Do you like it?" ~ how do you feel about it | what do you think | are you happy with it
+joke + "Did you lose a bet?" ~ who did that to you | did you fight a lawnmower | lol what happened
+1 | um well its not the best one you had
+1 | im gonna be honest its kinda short
+2 | wow gorgeous!!
+2 | tell her shes beautiful
+3 | are you ok with it?
+3 | that depends, do you like it
+4 | which barber do i need to sue
+nice ? | hair grows. come here
+? | i know a good hairdresser
+? | can they fix it
+
+@ boss | A new guy on your team broke the coffee machine on his first day. He just told you. What do you say?
+minimize + "It's just a coffee machine. Don't even think about it." ~ no big deal | it's only a machine | forget about it
+validate + "Thanks for telling me. Most people would've just walked away." ~ thank you for being honest | i'm glad you said something | good that you told me
+blame + "On your first day? Seriously?" ~ are you kidding me | already | first day and you break stuff
+fix + "Okay, let's go look at it together." ~ show me | maybe we can fix it | let me see what happened
+1 | who cares its a coffee machine
+2 | appreciate you coming to me
+3 | wow great start
+3 | unbelievable
+4 | lets go see if we can save it
+4 | where is it, come on
+joke ? | tea it is then
+? | did you burn yourself
+? | put a note on it
+rude ? | what an idiot
+
+@ child | Your dad calls and says he fell off a ladder, but he's fine. What do you say?
+lecture + "Dad, you're seventy. You can't be on a ladder." ~ you're too old for ladders | what were you thinking | no more ladders
+ask + "What do you mean, fell? How far?" ~ how high were you | what happened exactly | how did you fall
+act + "I'm coming over." ~ i'm on my way | stay there i'm coming | i'll be there in 20
+joke + "Did the ladder make it?" ~ how's the ladder | who won | poor ladder
+1 | youre not thirty anymore dad
+1 | stay off the damn ladder
+2 | did you hit your head? how high up
+3 | dont move ill be right there
+4 | is the ladder ok lol
+? | put mom on the phone
+? | go to the hospital
+nice ? | oh my god are you ok
+nice ? | im glad youre ok
+
+@ partner | Your partner forgot your anniversary. They just noticed the flowers you bought. What do you say?
+dismiss + "It's fine. It's just a day." ~ don't worry about it | doesn't matter | it's nothing
+honest + "I'm a little hurt, honestly." ~ that kinda hurts | i was hoping you'd remember | i'm sad about it
+joke + "These are from my other husband." ~ my boyfriend sent them | secret admirer | from the mailman
+blame + "You forget every year." ~ every single time | you always forget | of course you forgot
+1 | its ok really its just a date
+2 | i wish you had remembered
+2 | ouch. a bit
+3 | the neighbor has a crush on me
+4 | same as last year
+4 | shocker
+? | happy anniversary
+? | its the 14th you know
+? | theyre for you
+nice ? | i love you anyway
+
+@ parent | Your son didn't make the basketball team. He's staring at the ceiling. What do you say?
+minimize + "There's always next year." ~ next year | you'll make it next time | it's not the end of the world
+blame + "Did you practice enough?" ~ maybe you should've practiced more | well how much did you practice | did you really try
+stay + Sit down on the end of his bed. ~ sit with him | lie down next to him | just be there
+validate + "That sucks. You really wanted it." ~ that sucks | i know how much you wanted that | i'm sorry bud
+1 | youll get them next season
+2 | you did skip a lot of practices
+3 | sit on the floor next to his bed and say nothing
+4 | man that really sucks
+4 | you worked so hard for that spot
+? | want to go shoot some hoops
+? | who made it
+? | im making tacos
+nice ? | im proud of you for trying
+
+@ colleague | Somebody ate your lunch out of the office fridge again. It had your name on it. Your coworker Pete has sauce on his shirt. What do you say?
+confront + "Pete, was that my pasta?" ~ did you eat my lunch | that's my pasta on your shirt | pete did you take it
+deflect + "Nice shirt." ~ like your shirt | interesting stain | what's for lunch pete
+withdraw + Go buy a sandwich. ~ forget it and get something else | say nothing and buy lunch | walk out and get food
+escalate + "Hey everybody! Pete's a thief!" ~ everyone look at pete | announce it to the office | pete stole my lunch!!
+1 | thats marinara on your collar and i had marinara
+2 | you got a little something there pete
+3 | just get a burrito and let it go
+4 | send an all staff email about pete
+? | put up a camera
+? | im so hungry
+rude 1 ? | give me my food you pig
+
+@ citizen | An old man in front of you at the ATM is reading his PIN out loud. What do you do?
+inform + "Sir, everybody can hear your number." ~ don't say it out loud | sir be careful with that | people can hear you
+act + Cough really loudly. ~ make noise | drown him out | start humming
+withdraw + Look the other way. ~ look away | mind my business | turn around
+joke + "Is that also your birthday?" ~ i'd change that one | good number | thanks for the pin lol
+1 | tell him quietly to keep it to himself
+2 | sing over it
+3 | face the street
+4 | mine's 1234 too
+? | help him type it
+? | is he alone
+
+@ sibling | Your sister's getting married to a guy you don't like. She asks if you're happy for her. What do you say?
+lie + "So happy! He's great!" ~ of course | i love him | he's the best
+honest + "I'm happy you're happy. I'm still getting used to him." ~ i'm working on it | i'm not sure about him yet | i want to like him
+ask + "Are YOU happy?" ~ are you sure about this | is this what you want | do you love him
+deflect + "What are you wearing?" ~ tell me about the dress | where's the party | who's doing the food
+1 | duh!! yes!
+2 | im trying to get to know him better
+2 | i dont love him but i love you
+3 | what matters is how you feel about it, how do you
+4 | is there gonna be an open bar
+? | he scares me a little
+? | im happy youre getting married
+nice ? | i love you so much
+
+@ date | It's your third date, and they just told you they have a kid. What do you say?
+ask + "What's their name?" ~ how old | tell me about them | boy or girl
+blame + "You could've told me before." ~ why didn't you tell me sooner | that's kind of big | three dates and now you say it
+withdraw + "Oh. Okay. Wow." ~ oh | i need a second | hm
+validate + "Thanks for telling me. That can't be easy to bring up." ~ i'm glad you told me | thank you for saying that | that's brave
+1 | aw how old are they
+2 | this shouldve been in your profile
+3 | wait. ok. um.
+4 | i appreciate you being upfront
+? | me too actually
+? | i dont want kids
+? | do they like dinosaurs
+nice ? | thats awesome
+
+@ self | Your alarm went off, and you've got a run planned with nobody but yourself. It's raining. What do you do?
+act + Put your shoes on before you can think. ~ get up and go | shoes on | just start
+withdraw + Hit snooze. ~ five more minutes | go back to sleep | snooze
+fix + Move it to tonight, and put it in your calendar. ~ reschedule | i'll go after work | do it later today
+lie + Tell yourself it counts as a rest day. ~ rest day | my body needs rest | i earned a break
+1 | out the door in a raincoat
+2 | nope. back under the blanket
+3 | go at six instead when its dry
+4 | recovery is important right
+? | do some pushups inside
+? | make coffee first
+
+@ friend | Your friend Sam owes you fifty dollars and just posted a picture of new sneakers. What do you do?
+confront + "Nice shoes. Is that my fifty bucks?" ~ so that's where my money went | cool, my fifty dollars look good on you | i see you spent my money
+wait + Say nothing, and wait for him to bring it up. ~ let it go for now | don't mention it | give him time
+invite + "Hey, can you send me the fifty when you get a chance?" ~ can i get my money back | could you venmo me | whenever you can, the fifty
+blame + "You're so bad with money." ~ you're terrible with money | grow up | typical you
+1 | lol those look like they cost 50 dollars
+3 | no rush but i need that money back
+3 | just ask him for it
+2 | keep quiet about it
+4 | this is why youre always broke
+? | like the picture
+? | unfriend him
+? | where did you get those i want some
+
+@ boss | One of your people cries in your office. You only asked about the schedule. What do you do?
+stay + Push the tissues over and wait. ~ give her a tissue | just wait | let her cry
+interrogate + "What's wrong? What happened? Is it work?" ~ what's going on | is it something i said | tell me what happened
+fix + "Take the rest of the day off." ~ go home | take the day | do you want to leave early
+deflect + "We can do the schedule another time." ~ we'll do this later | let's reschedule | forget the schedule
+1 | hand her the box of kleenex and be quiet
+2 | whoa did somebody do something
+3 | go home and rest, ill cover for you
+4 | the schedule can wait
+? | close the blinds
+nice ? | its ok to cry
+nice ? | hey hey im here
+? | is it your mom
+
+@ parent | Your daughter says she hates her new glasses and nobody will like her. What do you say?
+comfort + "You look so cute in them!" ~ you look great | they're adorable | i love them on you
+ask + "Did somebody say something?" ~ did anybody laugh | what did the kids say | who said that
+minimize + "You'll get used to them." ~ you won't notice them in a week | it's just glasses | everybody wears glasses
+disclose + "I cried when I got mine." ~ i hated mine too | i used to hide mine in my bag | mine were huge
+1 | youre beautiful with them and without them
+2 | was somebody mean to you about it
+3 | give it a few days
+4 | when i was eight mine were purple and gigantic
+? | we can pick different ones
+? | but you can see the birds now
+nice ? | come here honey
+? | thats not true
+
+@ colleague | In a meeting, your boss says your idea like it was his. What do you do?
+confront + "That's what I said last week." ~ that was my idea | i said that | didn't i just say that
+wait + Talk to him about it after. ~ bring it up in private | wait until after the meeting | talk later
+appease + "Great idea!" ~ love it | so smart | brilliant
+withdraw + Write it down and say nothing. ~ take notes | let it go | make a note of it
+1 | funny, i remember saying exactly that
+2 | catch him in the hallway afterwards
+3 | clap
+4 | keep a list of every time he does this
+? | roll my eyes at my friend
+? | thanks for bringing up my idea
+? | quit
+
+@ child | Your mom wants you to come home for the holidays. You already booked a trip. How do you tell her?
+honest + "I'm not coming this year, Mom. I booked a trip." ~ i won't be there | i've got other plans | i'm going away
+lie + "I have to work." ~ i can't get time off | work's crazy | my boss won't let me
+appease + "Maybe I can cancel it." ~ i'll see what i can do | i could change it | i'll come, i'll cancel
+invite + "Can we do our own thing the week after?" ~ let's celebrate in january | how about new year's | i'll come the weekend after
+1 | dont be mad but i wont make it
+2 | the office needs me mom sorry
+3 | ill try to get my money back
+4 | what if we have a second christmas
+? | how mad are you going to be
+? | come with me
+nice ? | i love you mom
+? | ask my brother to come
+
+@ friend | Your roommate left the door unlocked all night again. What do you say in the morning?
+confront + "The door was open again. All night." ~ you left the door unlocked | the door was open | did you know the door was unlocked
+fix + "Let's put a sticky note on the door." ~ how about a reminder | let's get one of those automatic locks | put a sign up
+escalate + "Do you WANT us to get robbed?" ~ are you trying to get us killed | what is wrong with you | somebody could've walked in
+minimize + "Well, nobody came in." ~ no harm done | we're still alive | it's fine, nothing happened
+1 | hey it wasnt locked when i got up
+2 | what if we get a keypad
+3 | great way to end up on the news
+4 | we survived so whatever
+? | i didnt sleep
+? | were you drunk
+? | give me your key
+1 | hey so when i came out this morning the front door was just hanging there unlocked
+1 | did you forget something last night? like maybe the lock? because it was open when i got up
+2 | ok what if we put a note right above the handle so neither of us forgets
+2 | i'm gonna order one of those locks that locks itself, ok? that way we dont have to think about it
+3 | are you out of your mind?? anybody could have walked right in while we were asleep
+3 | seriously what is WRONG with you, thats like the third time this month
+4 | well nobody took the tv so i guess we're fine, forget about it
+? | i always check the door before i go to bed, i dont know why its so hard for you
+? | i heard you come in at like two, were you alone?
+nice ? | hey good morning, want some coffee? i made extra
+? | my sister got robbed once and it took her a year to sleep again
+
+@ partner | They burned dinner, and now they're scraping the pan and not talking. What do you do?
+joke + "I like it crunchy." ~ extra crispy | smoky flavor | call it barbecue
+act + Order pizza without saying anything. ~ get pizza | order something | call for takeout
+comfort + "Hey. It's one dinner." ~ it's okay | it happens | don't be hard on yourself
+lecture + "You have to turn it down when it boils." ~ next time lower the heat | the flame was too high | you left it on too long
+1 | mmm charcoal
+2 | open the delivery app
+3 | come on its just food, you tried
+4 | medium heat, always medium heat
+? | open a window
+? | help scrape
+nice ? | i love you
+quiet ? | say nothing
+1 | honestly the crunch is my favorite part, dont throw it out
+2 | i'll grab my phone and get us two large pepperonis, dont even worry about it
+3 | hey its ok, come here, its one dinner and it was really sweet that you tried
+4 | you know if you'd just turn it down once it starts boiling this wouldnt happen
+4 | see thats why i always tell you to set a timer
+? | i take the pan out of your hand and do the dishes myself
+? | why arent you talking to me, are you mad at me or at the pan
+? | last time i cooked i set off the smoke alarm so
+nice ? | thank you for cooking, really
+rude ? | i cant believe you ruined it again
+
+@ parent | Your teenager wants to dye her hair green for school pictures. What do you say?
+refuse + "Not before picture day." ~ no | after the pictures | wait till next week
+comply + "It's your head." ~ go for it | sure | do what you want
+ask + "Why green?" ~ what made you pick green | is that a thing now | who else has green hair
+lecture + "People will judge you, you know." ~ what will your teachers think | people are going to stare | you'll regret it
+1 | nope. wait till the photos are done
+2 | fine by me
+3 | huh, how come green
+4 | grandma will faint and everyone will talk
+? | can i do it with you
+? | how long does it last
+joke ? | like broccoli
+? | id do blue
+1 | i dont mind the green but the pictures are thursday, so not until after that ok
+1 | after picture day you can go purple for all i care, but not before
+2 | you know what, its hair, it grows back, go ahead
+3 | ok hold on, green? is that from a show or something? tell me about it
+4 | your principal is gonna have a fit and everyone's gonna be looking at you all day
+4 | in ten years youre gonna look at that picture and want to die
+? | only if you pay for it with your own money
+? | have you talked to your mom about it because she's the one who bought the pictures
+? | i dyed mine blue when i was your age and grandpa didnt talk to me for a week
+nice ? | you'd look great with any color honestly
+
+@ colleague | Your desk neighbor hums all day. Today it's the same four notes since nine o'clock. What do you say?
+honest + "Hey, I can hear you humming, and I can't focus." ~ your humming's distracting me | could you not hum | i can't think when you hum
+act + Put on headphones. ~ headphones | listen to music | earplugs
+mock + "Do you know any other songs?" ~ new song please | is there a second verse | change the record
+ask + "What's that song?" ~ what are you humming | is that beethoven | what song is it
+1 | hate to say it but the humming is driving me nuts
+2 | noise cancelling on
+3 | any chance of a fifth note
+4 | whats that tune
+? | hum louder
+? | switch desks
+rude ? | shut up
+1 | hey this is kind of awkward but when you hum i really cant concentrate on anything
+1 | i know you probably dont notice it but youre humming, and its getting to me a little
+2 | i put my headphones in and turn it up until i cant hear her
+3 | do you take requests? because id love to hear literally anything else
+4 | ok i have to know, what is that song, its been stuck in my head since nine
+? | i start humming along really loud
+? | i go to my manager and ask if i can work from home tomorrow
+? | is everything ok? you seem kind of nervous today
+nice ? | youre in a good mood today huh
+rude ? | oh my god stop it before i lose my mind
+
+@ citizen | The person behind you in line has one item, and you have a full cart. What do you do?
+invite + "You go ahead." ~ go first | after you | you've only got one thing
+withdraw + Pretend you don't see them. ~ look at my phone | don't look back | ignore
+joke + "Trade you." ~ want my cart | you win | race you
+wait + Stay where you are. You were here first. ~ i was first | keep my place | just wait my turn
+1 | wave them in front of me
+2 | stare at the gum
+3 | swap?
+4 | not my problem, im next
+? | is that all you need
+? | go to another register
+1 | oh you just have that one thing? go on, go ahead of me
+2 | i act like im really into the magazines so i dont have to look at him
+2 | i just keep my eyes on the belt and hope he doesnt say anything
+3 | haha wanna trade? you take my cart and ill take your milk
+4 | i was here first and ive got a whole family to feed so he can wait
+? | i tell him there's a self checkout over there that's way faster
+? | offer to pay for his thing with my stuff
+? | i complain to the cashier that they should open another register
+nice ? | hi, how's your day going
+
+@ child | Your dad shows you a painting he made. It's not good. He's never painted before. What do you say?
+praise-work + "You did the water really carefully. Look at all those lines." ~ i can see how long you worked on the water | the sky took you a while huh | you really looked at that tree
+lie + "Dad, this should be in a museum!" ~ it's a masterpiece | you're so talented | wow you're an artist
+ask + "What made you start?" ~ since when do you paint | how'd you get into it | what got you painting
+mock + "Is that a dog or a cloud?" ~ what is it | is it upside down | what am i looking at
+1 | i like how you got the light on the lake
+2 | amazing!! hang it in the louvre
+3 | when did you start doing this
+4 | um is that a horse?
+? | can i have it
+? | will you teach me
+nice ? | im proud of you
+? | its nice
+1 | i can tell you spent forever on those waves, look how the light hits them right there
+1 | the way you did all those tiny leaves one by one, that must have taken hours dad
+2 | oh my god dad its amazing you should totally sell these, youre like picasso
+3 | i didnt know you painted! when did that start?
+4 | ok so is that supposed to be a horse or did you spill something
+? | can we hang it up in the living room next to grandma's picture
+? | i used to paint in college you know, maybe we could do it together sometime
+? | does mom like it
+nice ? | i love that youre doing this dad, seriously
+? | its nice but maybe you should take a class
+
+@ sibling | Your brother borrowed your car and brought it back with an empty tank. What do you say?
+confront + "You brought it back empty." ~ there's no gas in it | the tank's empty | you used all my gas
+boundary + "Next time you fill it up, or you don't get it." ~ fill it or walk | no gas no car | that's the last time unless you fill it
+dismiss + "It's whatever." ~ don't worry about it | never mind | forget it
+blame + "You're so selfish." ~ you only think of yourself | typical | you never think
+1 | hey the light was on this morning, zero miles
+2 | new rule, you drive it you fill it
+3 | eh ill get gas on the way
+4 | must be nice having a brother who pays for everything
+? | venmo me twenty bucks
+? | where did you even go
+? | did you at least wash it
+1 | so the car's completely empty, i almost didnt make it to work this morning
+1 | did you notice the little light? the one that says theres no gas left?
+2 | from now on if you borrow it you bring it back full, or thats it, no more car
+2 | im fine with you taking it but the deal is you fill it up, every time, or i keep the keys
+3 | ah dont worry about it ill fill it up on my way to work
+4 | this is just like you, you only ever think about yourself and somebody else pays
+? | you owe me forty bucks and an apology
+? | mom said you were at the beach again, was that with my car?
+? | i had to push it to the gas station in the rain
+nice ? | hope you had fun at least
+
+@ date | They're forty minutes late, and they just sat down. "Sorry, traffic." What do you say?
+minimize + "No worries!" ~ it's fine | all good | don't worry
+honest + "I was about to leave." ~ i almost went home | i thought you weren't coming | five more minutes and i'd be gone
+ask + "Is everything okay?" ~ was it bad | what happened | are you alright
+joke + "I'm on dessert." ~ i've aged a year | i already got married to the waiter | i ate all the bread
+1 | totally ok, i know how it is
+2 | i had my coat on already
+3 | rough drive?
+4 | the breadsticks and i are very close now
+? | text me next time
+? | you look nice
+? | whats good here
+1 | oh dont even worry about it, i was just looking at the menu
+2 | to be honest i had my coat on already, ten more seconds and id have been in a cab
+2 | i really thought you werent coming, i was sitting here feeling pretty stupid
+3 | you look kinda stressed, did something happen on the way?
+4 | i finished the bread, the butter and half of the napkin so
+? | you could have texted me, you know, that thing in your pocket is a phone
+? | i was late too actually, i only got here five minutes ago
+? | lets just order, im starving
+nice ? | im just really glad youre here
+rude ? | forty minutes. wow. my ex was like that too
+
+@ self | You said something dumb at a party three hours ago, and you're lying in bed thinking about it. What do you do?
+disclose + Text your friend. "Did I sound crazy tonight?" ~ ask a friend if it was bad | text someone who was there | check with my friend
+act + Get up and make tea. ~ get out of bed | do something else for ten minutes | make some tea
+dismiss + "Nobody remembers." ~ nobody cares | they've all forgotten | tell myself nobody noticed
+interrogate + Go through the whole night again, minute by minute. ~ replay it | think about what everybody's face looked like | go over it again
+1 | message jen and ask if i was weird
+2 | kettle on
+3 | everyone else is thinking about their own dumb stuff
+4 | analyze every second of it
+? | write an apology
+? | never go to a party again
+quiet ? | stare at the ceiling
+1 | i text jess and ask her if i was being weird tonight
+1 | ill just ask the friend who was there if it was as bad as i think it was
+2 | im getting up, making some chamomile and sitting in the kitchen till it goes away
+3 | everybody was drunk, nobody even remembers what i said
+4 | i play it back in my head again and try to remember what his face looked like after
+? | i text the person and say sorry for what i said
+? | i turn on a podcast and try to fall asleep to it
+? | i laugh about it, it was kind of funny
+? | i look up if anybody posted a video of it
+
+@ boss | Two of your people aren't speaking to each other. The whole team can feel it. What do you do?
+confront + Get them both in a room. "What's going on with you two?" ~ sit them down together | talk to both of them | we need to talk about this
+wait + Give it a week. ~ let them work it out | wait and see | it'll pass
+ask + Talk to each of them alone first. ~ one on one | ask them separately | hear both sides
+joke + "Do I need to separate you two?" ~ kids, play nice | don't make me turn this car around | kiss and make up
+1 | both of you, conference room, five minutes
+2 | adults can sort it out themselves
+3 | get coffee with one, then with the other
+4 | am i running a kindergarten
+? | move their desks
+? | ask the team what happened
+1 | ok you two, my office, now. whatever this is we're gonna talk about it
+1 | id put them at the same table and ask them straight out what happened
+2 | give it a few days, people fight, they'll figure it out
+3 | id take each one for a coffee separately and hear what they have to say first
+4 | do i have to put you in opposite corners like my kids or what
+? | id write an email to the whole team about respect
+? | whoever started it can go home for the day
+? | i tell them that its hurting the team and it has to stop today
+? | id ask hr to deal with it, thats what theyre there for
+
+@ friend | Your friend asks you to be a reference for a job. You wouldn't hire him. What do you say?
+honest + "I don't think I'm the right person for that." ~ i'd rather not | i'm not comfortable with it | ask somebody else
+lie + "Sure, I'll say great things!" ~ of course | i'll make you sound amazing | no problem
+ask + "What do you want me to say?" ~ what should i tell them | what's the job | what would they ask me
+deflect + "Doesn't your old boss do that?" ~ what about your last manager | ask your teacher | wouldn't somebody else be better
+1 | im sorry man but i cant do it
+2 | absolutely! youre the best worker i know
+3 | tell me what to say and ill think about it
+4 | did you try your old supervisor
+? | only the true parts
+? | when do they call
+? | youre late all the time dude
+1 | i dont think i'm the best person for this, you'd be better off with somebody else
+1 | look i like you but i cant put my name on that, im sorry
+2 | yeah of course, i'll tell them you're the best thing that ever happened to that office
+3 | what kind of stuff would they ask me? and what would you want me to say?
+4 | wouldn't your last boss be a better person to ask? he saw you work every day
+? | i'll do it but i'm gonna tell them about you being late all the time
+? | ok but you owe me one, a big one
+? | why did you leave the last place anyway
+nice ? | i hope you get it man, i really do
+
+@ parent | Your four-year-old won't put on shoes. You're already late. What do you say?
+invite + "Red shoes or blue shoes?" ~ which ones, red or blue | you pick | do you want the boots or the sneakers
+escalate + "Shoes. NOW." ~ put your shoes on right now | i'm counting to three | this is the last time
+act + Carry her out barefoot, and take the shoes along. ~ pick her up and go | we'll do shoes in the car | bring the shoes
+appease + "If you put them on, you get a cookie." ~ cookie if you do it | i'll give you candy | you can watch a show if
+1 | frog boots or sparkly ones
+2 | SHOES!!
+3 | fine, no shoes, get in the car
+4 | theres a treat for kids with shoes on
+joke ? | put the shoes on my own hands
+? | why dont you want to
+? | race you
+1 | ok do you want the red ones or the ones with the dinosaurs? you choose
+2 | put your shoes on right now, i am not asking you again
+2 | one. two. dont make me say three.
+3 | i just scoop her up like a football and throw the shoes in my bag
+4 | if your shoes are on by the time i find my keys you can have a cookie in the car
+? | what's going on, do the shoes hurt your feet?
+? | ok then we're not going to the park at all
+? | i sit down on the floor and put on my own shoes really slowly
+nice ? | i know, shoes are annoying, i dont like them either
+joke ? | oh no the floor is lava, only shoes can save us
+
+@ partner | Your partner's phone lights up during your movie for the fifth time. What do you say?
+ask + "Who keeps texting you?" ~ who is it | who's that | is something going on
+boundary + "Can we put the phones away till it's over?" ~ no phones during the movie | put it on silent | phones in the kitchen
+mock + "Tell them I say hi." ~ say hi from me | popular tonight | should i leave you two alone
+withdraw + Pause the movie and go get snacks. ~ get up and make popcorn | pause it | leave the room
+1 | everything ok? thats a lot of texts
+2 | can you turn that thing off till the credits
+3 | wow youre famous
+4 | hit pause and get a drink
+? | is it your mom
+? | give me that
+nice ? | come cuddle
+1 | somebodys really trying to reach you, who is that?
+2 | hey can we leave our phones in the other room till the movie's done? both of us
+3 | wow say hi to your fan club from me
+4 | i hit pause, get up and get us some more popcorn without saying anything
+? | do you want me to rewind it, you missed the best part
+? | if its work they can wait till tomorrow
+? | im turning mine off too, look
+nice ? | is everything ok? you can take it if you need to
+rude ? | why dont you go marry your phone
+
+@ colleague | A coworker asks how much you make. What do you say?
+honest + Tell her. ~ say the number | tell her what i make | give her the real number
+refuse + "I don't really talk about that." ~ i'd rather not say | that's private | none of your business, sorry
+ask + "Why, what's going on?" ~ why do you ask | are you asking for a raise | what's this about
+deflect + "Not enough!" ~ too little | ha, not enough | ask my landlord
+1 | 58 thousand
+2 | sorry i keep that to myself
+3 | is this about your review
+4 | peanuts lol
+? | you first
+? | are we allowed to talk about this
+1 | i make sixty two, what about you
+1 | sure, i dont mind, its about 25 an hour before taxes
+2 | id rather keep that to myself if thats ok, nothing personal
+3 | how come youre asking, did you find something out?
+4 | ha, not nearly enough, thats for sure
+? | i think we should all just put it on the whiteboard honestly
+? | a little more than last year
+? | you should ask for a raise, you deserve it
+? | less than josh, and he started after me
+
+@ citizen | A kid is crying alone in the toy aisle. What do you do?
+stay + Kneel down. "Hey, are you lost? I'll wait with you." ~ stay with him | sit down next to him | wait here with him till they come
+act + Go find somebody who works there. ~ get an employee | tell the front desk | find a clerk
+withdraw + Look around for a parent and keep walking. ~ his mom's probably close | walk on | someone else will help
+fix + Take his hand and go look for his mom. ~ walk him around the store | look for his parents with him | take him to find his mom
+1 | get down on his level and stay put with him
+2 | flag down a guy in a vest
+3 | not my kid, keep shopping
+4 | come on lets find your mommy
+? | what does your mom look like
+? | give him a toy
+nice ? | its ok buddy dont cry
+1 | i crouch down next to him and tell him i'm not going anywhere till we find somebody
+2 | im going to get someone who works here so they can call his mom on the speaker
+3 | theres probably a mom right around the corner, id just keep walking
+4 | come on buddy hold my hand, we're gonna go find her together
+? | i ask him what his name is and what his mom looks like
+? | i give him a stuffed animal off the shelf so he calms down
+? | i yell really loud whose kid is this
+? | id call the police
+nice ? | hey sweetie, its gonna be okay
+
+@ friend | Your friend's cat died. She posted a picture of it. What do you write?
+minimize + "You can get another one!" ~ get a new cat | there are lots of cats at the shelter | time for a kitten
+comfort + "Oh no. I'm so sorry. He was such a weird little guy." ~ i'm so sorry | rip, he was the best | i loved that cat
+ask + "What happened?" ~ was he sick | how did he die | how old was he
+withdraw + Put a sad face on it. ~ like it | send an emoji | react with a heart
+1 | the shelter has kittens right now btw
+2 | im sorry, i loved him, he always bit me
+3 | oh no was it sudden
+4 | crying emoji
+? | can i bring you dinner
+? | call her
+nice ? | thinking of you
+1 | im sorry, but you know theres a really cute one at the shelter right now
+1 | at least you can finally get a dog now
+2 | oh no, im so so sorry, i loved that grumpy little guy, he always sat on my coat
+3 | oh my god what happened? was he sick or did it come out of nowhere
+4 | i put a crying emoji under it and scroll on
+? | im coming over with ice cream, dont argue with me
+? | my dog died last year so i know how you feel
+? | how old was he again, like nineteen? thats a good long life
+? | i call her right away because writing feels wrong
+nice ? | thinking about you today
+
+@ child | Your mom keeps sending you articles about dangerous mosquitoes. What do you write back?
+joke + "I've already been bitten. Tell my story." ~ too late mom | they got me | remember me
+boundary + "Mom, can you stop sending me these?" ~ no more articles please | please stop | this is a lot of articles
+appease + "Thanks, Mom! I'll be careful!" ~ good to know | thanks mom | ok i'll wear bug spray
+ask + "Are you worried about something?" ~ what's on your mind | are you ok | is this about my trip
+1 | goodbye cruel world
+2 | mom youre scaring me, enough
+3 | will do!!
+4 | is everything alright over there
+? | send her a picture of a mosquito
+? | ignore it
+nice ? | love you mom
+1 | too late mom, they already carried me off, tell dad he can have my bike
+2 | mom i love you but please stop sending me these, theyre stressing me out
+3 | ok thanks mom ill put on bug spray, promise!
+4 | mom, is something going on? you only send me these when youre worried
+? | i block her for a day
+? | you know those articles are mostly made up right
+? | send her an article about how moms worry too much
+nice ? | miss you, talk on sunday?
+? | why dont you call me instead, id rather hear your voice
+
+@ sibling | Your sister posts a photo where you look terrible. What do you do?
+confront + "Take that down, please." ~ delete that | can you take it off | remove it
+joke + "I look like I sell used cars." ~ wow i look great | who is that monster | my good side
+escalate + Post a worse one of her. ~ revenge | put up her prom picture | two can play
+withdraw + Untag yourself. ~ remove the tag | pretend i didn't see it | ignore it
+1 | pls get rid of it
+2 | is that me or a potato
+3 | time for that one of you with the braces
+4 | click untag and move on
+? | ask her to crop me
+? | call mom
+1 | hey can you please take that picture down? i look awful and people from work can see it
+2 | who is that swamp creature and why is she wearing my shirt
+3 | i dig out the picture of her from eighth grade with the headgear and post that
+4 | i just take my name off it and act like it never happened
+? | i call her and yell at her
+? | can you at least put a filter on it
+? | i report the photo so it gets deleted
+nice ? | haha that was such a good night though
+
+@ boss | Your best worker asks to leave early every Friday. What do you say?
+ask + "What's going on Fridays?" ~ what do you need it for | what happens on friday | how come friday
+comply + "Sure. You've earned it." ~ yes | no problem | go ahead
+refuse + "I can't do that. Everybody would want it." ~ no | then everyone will ask | i can't make exceptions
+fix + "How about you start earlier on Fridays?" ~ come in earlier then | make up the time | what if you do seven to three
+1 | is everything ok at home
+2 | fine with me, you do more than anyone
+3 | sorry, its not fair to the rest
+4 | could you shift your hours
+? | how early
+? | let me think about it
+1 | whats happening on fridays? is it something with your kids?
+2 | yeah, go for it, you're always the first one here anyway
+3 | if i say yes to you then i have to say yes to everyone, so no, sorry
+4 | could you come in at seven on fridays? then you can go at three
+? | lets try it for a month and see how it goes
+? | i'll have to ask my boss about that first
+? | ok but then you have to stay later on thursday, and no more sick days
+? | are you looking for another job
+
+@ self | You find a letter you wrote to yourself ten years ago. It asks if you're happy. What do you answer?
+honest + "Some days." ~ sometimes | not every day | on and off
+lie + "Of course!" ~ yes, totally | super happy | never better
+deflect + "Did you really think we'd be rich?" ~ lol we never got that boat | you had terrible handwriting | nice list, dreamer
+disclose + "I'm lonelier than you thought I'd be." ~ i miss people | it's lonely sometimes | i thought there'd be more people around
+1 | on tuesdays yes
+2 | yep all good here
+3 | you spelled million wrong
+4 | nobody calls anymore
+? | put it back in the box
+? | cry
+? | write a new one for ten years from now
+1 | not always, but there's days when it's really good, like last saturday
+2 | absolutely, couldnt be happier, everything worked out
+3 | you really thought we'd have a boat by now huh
+3 | your handwriting was terrible, i can barely read this
+4 | its quieter than you thought itd be. most people moved away or stopped calling
+? | i dont know. what does that even mean
+? | ask me again in ten years
+? | i write back "are you?"
+? | i tear it up
+
+@ friend | Your friend is about to text her ex at one in the morning. She shows you the message. What do you say?
+refuse + "Give me the phone." ~ hand it over | no. phone. now | don't you dare
+ask + "What do you want him to write back?" ~ what are you hoping for | what do you want to happen | what if he answers
+comply + "Send it." ~ do it | hit send | go for it
+fix + "Sleep on it. If you still want to at ten, I'll help you write it." ~ wait till morning | tomorrow, ok? | save it as a draft
+1 | im taking that away from you
+2 | and then what? he says hi and then what
+3 | yolo send it
+4 | not tonight. in the morning well see
+? | you misspelled "miss"
+? | he has a girlfriend
+nice ? | oh honey
+joke ? | send it to my ex instead
+1 | nope, give me that phone right now, you're gonna thank me tomorrow
+2 | ok and what are you hoping he says? like whats the best thing that could happen here
+3 | you know what, send it. what's the worst that can happen
+4 | write it in your notes and look at it again after breakfast, and if its still good we send it together
+? | he doesnt deserve you, he never did
+? | do you want to come sleep at my place tonight
+? | youve had like four glasses of wine
+? | he blocked you, remember?
+nice ? | i know you miss him, come here
+
+@ partner | You both forgot to pick up the kids' cake, and the shop is closed. What do you say?
+blame + "I thought YOU were getting it." ~ that was your job | you said you'd do it | i told you to get it
+fix + "Okay. Brownies. We've got a box." ~ let's bake something | is there a store still open | i'll make cupcakes
+own + "That's on me. I said I'd go." ~ my fault | i forgot, i'm sorry | i messed up
+joke + "Who needs cake? We have crackers." ~ cake is overrated | let them eat toast | candles in a sandwich
+1 | seriously, you had one thing to do
+2 | the gas station has donuts, lets go
+3 | i was supposed to do that. sorry
+4 | stick a candle in a banana
+? | what time does the party start
+? | dont tell the kids
+? | call my mom, she bakes
+1 | i told you this morning, YOU said youd pick it up on the way home
+2 | ok dont panic, we have flour and eggs, ill have something in the oven in ten minutes
+2 | lets check if the big grocery store is still open, they have those sheet cakes
+3 | no that was me, i said i would do it and i totally forgot, im sorry
+4 | what if we just stick candles in a pile of crackers and call it modern
+? | what do we tell the kids
+? | call the shop owner, maybe she'll open up for us
+? | i cant believe this is happening again, every single birthday
+? | its fine they're five they wont notice
+
+@ parent | Your son got caught copying homework. He says everybody does it. What do you say?
+lecture + "I don't care what everybody does. It's cheating." ~ cheating is cheating | that's wrong | you don't copy, period
+ask + "What was so hard about that one?" ~ what didn't you get | which part was hard | why that homework
+escalate + "You're done with that phone for a month." ~ no phone | you're grounded | no games for a month
+minimize + "Just don't get caught next time." ~ be smarter about it | everybody does it, true | whatever, it's homework
+1 | that doesnt make it ok
+2 | did you not understand it
+3 | hand me the phone
+4 | lol i did that too
+? | who did you copy from
+? | what did the teacher say
+? | do it again, by yourself, now
+1 | if everybody jumped off a bridge would you do it too? copying is cheating, end of story
+2 | ok so what was it about this one, was it too hard or did you just not feel like it
+3 | thats it, phone, laptop, all of it, on the table, for a month
+4 | next time change a couple of words at least so nobody notices
+? | you're gonna go to your teacher tomorrow and tell her yourself
+? | im not mad about the homework, im mad that you lied to me
+? | who's everybody? give me names
+? | i copied once in school and it still bothers me
+nice ? | youre smart enough to do it yourself you know
+
+@ colleague | You hear a coworker call another one "sweetheart," and she makes a face. What do you do?
+confront + "Her name's Dana." ~ use her name | don't call her that | she has a name
+ask + Ask her later if she's okay with it. ~ check in with her after | talk to her | ask dana how she feels about it
+withdraw + Keep typing. ~ stay out of it | none of my business | pretend not to hear
+joke + "Aw, you never call me sweetheart." ~ what about me | am i not your sweetheart | jealous
+1 | dude its dana, not sweetheart
+2 | catch her at lunch, "was that weird for you?"
+3 | eyes on my screen
+4 | can i be sweetheart too
+? | tell hr
+? | make the same face
+rude 1 ? | shut up creep
+1 | hey man, she's got a name, its dana
+2 | id wait till he's gone and ask her if that bothers her
+3 | i just look at my screen and act like i was busy
+4 | how come you never call ME sweetheart, im hurt
+? | id write it down with the date in case she needs it later
+? | i go sit next to her so she isnt alone with him
+? | sweetheart? what is this, 1955?
+rude ? | hey creep, leave her alone
+? | i ask him if he calls his boss sweetheart too
+
+@ citizen | Your upstairs neighbor's dog barks every time they leave. You meet them in the elevator. What do you say?
+honest + "Your dog barks a lot when you're gone. I thought you'd want to know." ~ he barks all day | i can hear your dog | he cries when you leave
+deflect + "Hot today, huh?" ~ nice weather | going up? | how about this elevator
+escalate + "Shut that dog up, or I'm calling somebody." ~ i'll call the landlord | do something about that dog | that dog has to go
+invite + "I'm home all day. I could walk him sometimes." ~ want me to take him out | i like dogs, i could help | i could watch him
+1 | just so you know, he howls from nine to five
+2 | is it friday yet
+3 | one more week of that and i call animal control
+4 | hey does he need company? i work from home
+? | what kind of dog is he
+? | have you tried a crate
+? | press my floor
+1 | i dont know if you know this but your dog cries pretty much all day when youre at work
+2 | wow this elevator is slow today huh
+3 | if that dog doesnt stop im going to the landlord, im done
+4 | im home most days, if you want i could take him for a walk at lunch or something
+? | aw whats his name
+? | did you ever try leaving the tv on for him
+? | i leave a note on their door instead
+? | is he ok? he sounds really sad when youre gone
+nice ? | hey how are you, long time no see
+
+@ child | Your mom says your cousin already bought a house. Again. What do you say?
+joke + "Tell him I need a couch to sleep on." ~ does he have a spare room | good, i'm moving in | ask if he needs a butler
+boundary + "Mom, please stop comparing us." ~ don't compare me | can we not | i don't want to hear about him
+appease + "Good for him." ~ that's nice | wow, great | happy for him
+defend + "He got money from his parents." ~ his dad paid for it | must be nice having rich parents | he had help
+1 | is there a guest room? asking for me
+2 | every time i call you tell me about that house
+3 | cool
+4 | yeah with uncle's money
+? | how's your knee
+? | do you want me to buy a house
+? | im happy where i am
+1 | great, ask him which room is mine
+2 | mom you do this every time and it doesnt make me feel good, can you please not
+3 | oh thats great, good for him, tell him congrats
+4 | yeah and who paid for it? his parents did, not him
+? | do you wish i was more like him?
+? | im never gonna be able to buy a house, you know what they cost now?
+? | and how are you mom? how's the garden
+? | he also got divorced twice
+
+@ sibling | Your brother just told you he's going to be a dad. He looks terrified. What do you say?
+praise-person + "You're gonna be such a good dad!" ~ you'll be great | best dad ever | you were made for this
+ask + "How are you feeling about it?" ~ are you happy | is this good | how do you feel
+joke + "You can't even keep a plant alive." ~ you killed a cactus | poor kid | who's gonna raise you
+invite + "I'm babysitting. Every Friday. That's settled." ~ i'll help | i'll watch the baby | uncle duty, i'm in
+1 | that baby is so lucky
+2 | you look scared. good scared or bad scared
+3 | remember the goldfish
+4 | put me down for diapers
+? | when is it due
+? | does mom know
+nice ? | congratulations!!
+nice ? | come here, big hug
+1 | oh man you're gonna be the best dad in the world, i mean it
+2 | wow, ok. and how are you feeling, like really? you look a little pale
+3 | you? you forgot to feed your fish for a week
+4 | ok im taking every friday night, i dont care, thats my night with the kid
+? | was it planned or
+? | are you guys gonna get married now
+? | does this mean i get your motorcycle
+nice ? | oh my god congratulations, im so happy for you both
+? | dad was scared too you know, he told me once
+
+@ date | They ask why your last relationship ended. What do you say?
+honest + "I worked all the time, and she got tired of waiting." ~ i was never home | i put work first | it was mostly me
+blame + "She was crazy." ~ he was a psycho | my ex was a nightmare | she lost it
+deflect + "How long have you got?" ~ long story | let's order first | ask me on date five
+boundary + "I'd rather not get into that tonight." ~ not tonight | can we skip that one | i don't want to talk about it yet
+1 | i forgot her birthday twice. that kind of thing
+2 | he was a cheating liar
+3 | haha another drink first
+4 | maybe another time ok
+? | why did yours
+? | we grew apart
+? | she moved to spain
+1 | i was working seventy hours a week and at some point she just didnt want to wait for me anymore
+2 | because she was a complete lunatic, thats why
+3 | how about we get some food first and i tell you on date number four
+4 | thats still kind of fresh so id rather not talk about it tonight if thats ok
+? | we wanted different things, she wanted kids and i didnt
+? | it ended pretty well actually, we're still friends
+? | what about you, how long have you been single
+? | he cheated on me with my cousin so that was fun
+
+@ self | You've been scrolling for an hour, and it's two in the afternoon. What do you do?
+act + Put the phone in a drawer and go outside. ~ go for a walk | phone away | leave the house
+withdraw + Five more minutes. ~ keep scrolling | just a bit more | one more video
+fix + Delete the app. ~ uninstall it | get rid of the app | set a time limit
+dismiss + "It's my day off." ~ i deserve this | whatever, it's sunday | who cares
+1 | shoes on, out the door, no phone
+2 | till the end of this one
+3 | bye bye app
+4 | im allowed to be lazy
+? | call somebody
+? | feel bad about it
+1 | i leave my phone in the kitchen drawer and go walk around the block
+2 | just one more, this ones only like three minutes
+3 | im deleting it. right now. gone.
+4 | i worked all week, im allowed to do nothing
+? | i text a friend and see if they want to hang out
+? | i look at how many hours i was on it this week and feel sick
+? | i take a nap
+? | i start cleaning the kitchen while listening to it
+
+@ boss | You promised your team a day off after the launch. Now your boss says no. What do you tell them?
+honest + "I promised you something, and I can't keep it. I'm sorry." ~ i can't give you the day off | they said no, and i shouldn't have promised | i was wrong to promise that
+blame + "Corporate killed it. Don't look at me." ~ it's not my fault | blame upstairs | my boss said no, talk to him
+fix + "You can each take a half day this month. I'll cover." ~ take a half day, i'll cover it | we'll do it quietly, a few hours each | pick an afternoon
+lie + "It's just postponed." ~ next month for sure | we'll do it soon | it's coming, be patient
+1 | bad news. no day off. that was my promise and i broke it
+2 | wasnt me, ask the bosses
+3 | leave early on friday, i never saw you
+4 | soon!! just not yet
+? | ill buy pizza
+? | lets all call in sick
+1 | hey guys, i said you'd get a day off and it turns out i cant do it, and im really sorry
+1 | i shouldn't have promised you that without checking first. thats on me. theres no day off
+2 | it was corporate, i did everything i could, if you wanna be mad be mad at them
+3 | heres what we'll do, everybody picks one afternoon this month and i cover for you
+4 | its coming, we just have to push it back a little, dont worry
+? | i go back to my boss and fight for it
+? | i dont tell them anything until somebody asks
+? | pizza on me tomorrow, all you can eat
+? | you all did an amazing job on this launch
+
+@ friend | Your friend keeps canceling on you. Today he did it again, ten minutes before. What do you write back?
+withdraw + "k" ~ ok | fine | whatever
+honest + "That's the third time, and I was already here." ~ i'm sitting here already | third time this month | i was looking forward to it
+ask + "Is something going on with you?" ~ are you ok | everything alright | what's up with you lately
+minimize + "No worries, next time!" ~ all good | don't worry about it | another time
+1 | k.
+2 | dude im literally at the table
+3 | youve been weird lately, what is it
+4 | np!
+? | you owe me a beer
+? | when then
+? | dont text back
+rude ? | youre such a flake
+1 | ok.
+2 | dude im sitting here with two beers and this is the third time this month
+3 | hey honestly, are you ok? you've been canceling a lot lately
+4 | all good man, we'll do it some other time
+? | youre buying next time and im ordering the lobster
+? | i dont answer and i order food for one
+? | next time tell me in the morning at least
+rude ? | you know what, find somebody else to flake on
+? | how about i come to you instead? im already dressed
+
+@ partner | Your partner wants to go to bed, and you want to finish the argument. What do you say?
+escalate + "No. We're finishing this." ~ we're not done | you can't just leave | sit back down
+fix + "Okay. Tomorrow after breakfast. Promise?" ~ let's talk tomorrow | morning then | we'll finish it in the morning
+withdraw + "Fine. Good night." ~ whatever, night | goodnight | go then
+honest + "I can't sleep when we're like this." ~ i'll lie awake | i won't be able to sleep | i hate going to bed mad
+1 | you always walk away in the middle
+2 | coffee and round two at eight
+3 | night.
+4 | ill just stare at the ceiling all night
+? | can i at least get a hug
+? | sleep on the couch
+nice ? | i love you even when im mad
+1 | no, you always do this, you always go to bed when it gets hard, we're talking about this now
+2 | ok youre tired. can we sit down with coffee tomorrow morning and finish it?
+3 | fine. go. good night.
+4 | i wont sleep a second if we leave it like this, i hate going to bed angry
+? | can you just tell me youre not leaving me
+? | ill sleep on the couch then
+? | i follow you into the bedroom and turn the light on
+? | im sorry i yelled, that wasnt ok
+nice ? | i love you, even when we fight
+
+@ parent | Your kid asks if Santa's real. She's eight. What do you say?
+ask + "What do you think?" ~ what do you believe | what did you hear | why do you ask
+honest + "It's me. I eat the cookies." ~ it's us | your parents do it | no, we put the presents there
+lie + "Of course he is!" ~ yes | sure he is | a hundred percent
+deflect + "Did you brush your teeth?" ~ bedtime | who wants hot chocolate | ask your father
+1 | hmm why, what are the kids saying
+2 | no sweetie, its mom and dad
+3 | duh, who else brings the presents
+4 | go wash your hands
+? | hes as real as you want him to be
+? | do you want him to be
+1 | hm, what do YOU think? did somebody at school say something?
+2 | no honey, its me and your dad, and now that you know you get to help us with your brother's presents
+3 | of course he's real, who do you think ate all those cookies
+4 | hey look at the time, go brush your teeth
+? | ill tell you when youre ten
+? | some people believe in him and some people dont and thats ok
+? | are you gonna be sad if he isnt
+nice ? | youre getting so big
+
+@ colleague | The new manager wants everybody to share a "fun fact." It's your turn. What do you say?
+joke + "I'm fun at parties. That's a lie, but it's a fact." ~ i once ate nine hot dogs | i can burp the alphabet | i have eleven toes
+disclose + "I play the accordion. Badly." ~ i collect stamps | i was in a band | i used to be a lifeguard
+refuse + "Can I skip this one?" ~ pass | i'd rather not | next
+deflect + "I was hoping we'd run out of time." ~ let's hear from tom | is it lunch yet | oh look at the time
+1 | ive never lost a staring contest with a pigeon
+2 | i raise bees
+3 | pass please
+4 | wow is it eleven already
+? | whats yours
+? | i hate these
+1 | i can fit my whole fist in my mouth and i wont be showing you
+2 | um ok so i play the accordion, not well, but i play it every sunday
+2 | when i was nineteen i drove a truck across canada for a summer
+3 | could you skip me? im really not good at these
+4 | oh wow is that the time, didnt we want to talk about the budget
+? | my fun fact is that i hate fun facts
+? | i dont know, im pretty boring
+? | why dont you start, whats yours
+? | i have two kids and a dog
+
+@ citizen | A tourist asks you for directions, and you're not sure. What do you say?
+honest + "I'm not sure. Let me look it up." ~ i don't know, let me check my phone | not sure, hang on | let's look at the map
+lie + "Yeah, two blocks that way." ~ straight and then left | that way, i think | just keep going
+refuse + "Sorry, I'm not from here." ~ no idea, sorry | can't help you | i'm in a hurry
+invite + "I'm going that way. Walk with me." ~ come on, i'll take you | follow me | i'll show you
+1 | uh hold on ill google it
+2 | sure its just around the corner probably
+3 | sorry gotta run
+4 | im headed there anyway
+? | where are you from
+? | ask that guy
+? | take a cab
+1 | hm i dont really know, hold on, let me check on my phone for you
+2 | yeah totally, just go straight and its on your left, cant miss it
+3 | sorry, im not from around here either
+4 | im actually going that direction, come on, ill take you there
+? | whats the name of the place again?
+? | theres a nicer one two streets over if you want coffee
+? | ask the lady at the kiosk, she knows everything
+? | where are you guys visiting from
+nice ? | welcome! i hope you like it here
+
+@ child | Your dad's hearing is getting worse, and he just yelled at the waiter for mumbling. What do you say?
+honest + "Dad, I don't think it's him. I think it's your ears." ~ you need a hearing test | it's your hearing dad | he's not mumbling
+fix + Repeat what the waiter said, louder. ~ tell dad what he said | repeat it for him | i'll order for you
+apologize + "Sorry about my dad." (to the waiter) ~ i'm sorry about him | he doesn't mean it | sorry, he's hungry
+minimize + "It's loud in here." ~ this place is noisy | terrible music | i can't hear anything either
+1 | he spoke fine. when did you last get your ears checked
+2 | HE SAID SOUP OR SALAD
+3 | whisper sorry to the waiter
+4 | yeah its so loud today
+? | leave a big tip
+? | dad stop yelling
+rude ? | youre embarrassing me old man
+1 | dad he wasnt mumbling, i heard him fine. i think we should get your ears checked
+2 | he asked if you want soup or salad, dad. SOUP or SALAD
+3 | im so sorry about my dad, he doesnt mean it
+4 | its really loud in here today, i can barely hear anything myself
+? | i make sure to leave him a huge tip
+? | dad, can you say sorry to him please
+? | lets switch seats, this ear is better right?
+? | i text my sister that its getting worse
+
+@ sibling | Your sister asks you to lie to your parents about where she was. What do you say?
+refuse + "No. Leave me out of it." ~ i'm not lying for you | nope | don't put me in the middle
+comply + "Fine. You were with me." ~ ok, you were at my place | sure | i'll cover for you
+ask + "Where were you?" ~ what did you do | why, what happened | who were you with
+blame + "You always drag me into this stuff." ~ again? | every time | you're going to get me in trouble
+1 | tell them yourself
+2 | we watched a movie at mine, got it
+3 | first tell me where you really were
+4 | why is it always me
+? | what do i get
+? | are you ok
+1 | im not gonna lie to them for you, figure it out yourself
+2 | ok fine, you were at my place, we watched a movie, and you owe me
+3 | wait, where were you actually? tell me first
+4 | why do you always pull me into your stuff, last time i got in more trouble than you did
+? | just tell them the truth, its not gonna be that bad
+? | what's in it for me
+? | they already know, dad called me an hour ago
+? | are you safe? thats all i want to know
+
+@ friend | A friend asks if you want to join her book club. You hate book clubs. What do you say?
+refuse + "Not my thing, but thank you." ~ no thanks | i don't really like book clubs | i'll pass
+lie + "I'm so busy this month." ~ i've got no time | maybe when work slows down | i'm swamped
+comply + "Sure, why not!" ~ ok | i'll come | sign me up
+ask + "Is there wine?" ~ what do you read | who's in it | is there food
+1 | that sounds like homework. no thank you
+2 | oh i wish, too much going on
+3 | fine ill try it once
+4 | depends, are there snacks
+? | invite me when its movies
+nice ? | thats so nice of you to ask
+? | what book
+1 | thats really sweet but book clubs arent my thing, thanks for asking though
+2 | i would love to but this month is just insane, maybe in the spring?
+3 | you know what, ok, im in, when's the first one
+4 | that depends, is it more of a wine club or do you actually read the book
+? | i havent finished a book since high school lol
+? | can i just come for the food and not read anything
+? | who else is going, is mark still in it
+? | id rather do a movie club, you want to do a movie club?
+
+@ friend | Your friend quit her job this morning without telling anybody. She's calling you from the parking lot. What do you say?
+ask + "What happened?" ~ why today | tell me everything | what did they do
+praise-person + "You're so brave." ~ i could never do that | i'm proud of you | good for you
+lecture + "You can't just quit. You've got rent." ~ how will you pay your bills | you should have waited till you had something else | that wasn't smart
+invite + "Stay there. I'm coming with tacos." ~ i'll pick you up | don't move, i'm on my way | come to my place
+1 | wait slow down, what made you do it today of all days
+2 | honestly good for you, that takes guts, i've been wanting to do that for years
+3 | ok but how are you gonna pay for your apartment, did you even think about that
+4 | dont drive anywhere, im getting in the car right now, what do you want to eat
+? | did you at least give them two weeks
+? | can you go back in and tell them you didnt mean it
+? | i always hated that boss of yours
+? | you're not going to regret it, i promise
+nice ? | oh honey, i'm so sorry, how are you doing
+joke ? | so can i have your stapler
+1 | did something happen with your boss again
+? | what are you gonna do now
+1 | ok back up a little, you were fine yesterday, what happened between then and now
+2 | im gonna be honest i think thats the coolest thing you ever did
+3 | you have rent due on friday, you cant just walk out of a job like that
+4 | stay in the car, dont go anywhere, i'll be there in ten minutes with a burrito
+? | i told you that place was gonna drive you crazy
+? | did you say anything to your boss or did you just leave your badge on the desk
+? | well my cousins hiring if you want, it's not great but its money
+nice ? | whatever happens now youre gonna be alright, i know you
+
+@ partner | Your partner bought a motorcycle without asking you. It's in the driveway. What do you say?
+confront + "We said we'd talk about big stuff first." ~ you didn't ask me | we agreed to decide together | you should have talked to me
+ask + "How much was it?" ~ what did you pay | what did that cost | where did you get the money
+joke + "Is this a midlife thing?" ~ are you turning fifty | does it come with a ponytail | most guys just buy a drum kit
+comfort + "I'm just scared you'll get hurt." ~ i'm worried about you on that thing | those things are dangerous and i need you | i don't want to lose you
+1 | didnt we say anything over 200 bucks we decide together? what happened to that
+2 | please tell me you didnt take that out of the savings, how much is it
+3 | oh wow is this instead of therapy
+4 | i keep thinking about your cousin and his accident, thats all, i want you in one piece
+? | take it back
+? | can i ride it
+? | you look ridiculous on it
+rude ? | you are such a selfish idiot
+? | i'm going to my mom's tonight
+1 | you should have told me before, not after
+? | do you even have a license for that
+nice ? | its kind of beautiful actually
+1 | remember when we said the big stuff gets talked about first? cause i remember it
+2 | ok i need a number. how many thousand dollars is standing in our driveway right now
+3 | some guys grow a beard, you know
+4 | i dont care about the money, i care that people die on those and i need you around
+? | well i guess im buying a boat then
+? | you are not taking the kids on that
+? | how long were you thinking about this without telling me
+nice ? | ok i have to admit it looks really good
+
+@ parent | Your daughter says she's the only one who wasn't invited to the sleepover. What do you say?
+comfort + "Oh, sweetie. That hurts." ~ come here | that's a really bad feeling | i'm so sorry
+fix + "I'll call her mom." ~ i can talk to her mother | let me find out what happened | i'll sort it out
+minimize + "It's just one sleepover." ~ there'll be others | you'll forget about it by monday | it's not a big deal
+invite + "Then we're having our own. You, me, and way too much popcorn." ~ let's do something fun ourselves | movie night, just us | we'll have a better party here
+1 | that sucks so much baby, im sorry, come sit with me
+2 | i have her moms number, want me to ask her whats going on
+3 | youre gonna have a hundred more of those, this one doesnt matter
+4 | ok new plan, blankets, pizza and any movie you want, you and me
+? | did you two have a fight or something
+? | maybe she could only invite a few people
+? | what did you do to her
+? | you didn't invite her to yours either, remember
+? | who else is going
+1 4 | oh no im so sorry honey. how about we make our own sleepover in the living room
+? | do you want to talk about it or do you want to be alone
+? | i never liked that kid
+1 | oh honey come here, thats an awful feeling, id be sad too
+2 | i could give her mom a call and just ask what happened, would you want that
+3 | trust me next week nobody's even gonna be talking about it
+4 | you know what, forget them, tonight its just us, and we're making the good popcorn
+? | were you mean to her at school this week
+? | when i was nine nobody came to my birthday
+? | maybe she thought you were busy
+
+@ colleague | You get to work, and somebody's parked in the spot you pay for. It's the new intern. What do you do?
+confront + Go find him. "You're in my spot." ~ tell him it's my spot | ask him to move his car | hey, that's my parking space
+escalate + Call a tow truck. ~ have it towed | get his car towed | call the towing company
+withdraw + Park three blocks away and walk. ~ park somewhere else | find another spot | park on the street
+inform + Leave a note. "Hey! This one's paid for. Ask Kim about a spot." ~ put a note on his windshield | write him a friendly note | leave a message on his car
+1 | i go up to him and say hey i think youre parked in my space, could you move it
+2 | tow it. he'll learn
+3 | i drive around till i find something else, it isnt worth it
+4 | piece of paper under the wiper, "this is a paid spot, kim can get you one"
+? | park right behind him so he cant leave
+? | tell my boss about it
+? | i ask everybody whose car that is
+joke ? | i let the air out of his tires, just a little
+? | i just let him have it today since hes new
+? | who gave him that spot
+? | key it
+1 | i walk up to him and tell him hey, that spot belongs to me, can you move
+2 | ok thats it im calling the tow company
+3 | i go around the block a few times and park somewhere else and walk
+4 | i stick a post-it on his window saying this one's reserved and who to ask
+? | i park on the grass
+? | i ask kim why the intern gets my spot
+? | id let it go once but if hes there again tomorrow ill say something
+
+@ citizen | A man on the bus is watching a video at full volume. A few people are rolling their eyes. What do you do?
+ask + "Hey, could you use headphones?" ~ can you turn that down | would you mind lowering it | do you have headphones
+mock + "Thanks for the concert." ~ great show | is there an encore | can we vote on the next video
+withdraw + Move to the back. ~ go sit somewhere else | change seats | get away from him
+wait + Sit through it. It's four stops. ~ put up with it | don't say anything | just wait till my stop
+1 | sorry to bother you but could you maybe turn it down a little, its really loud in here
+2 | oh nice, movie night on the bus
+3 | i get up and go to the other end of the bus
+4 | im getting off soon anyway so i let it go
+? | i play my own music even louder
+? | tell the driver
+rude ? | turn that crap off
+? | what are you watching
+? | i film him
+? | i look at the other people and roll my eyes too
+1 | excuse me, can you please use earbuds
+? | offer him my headphones
+
+@ child | Your mom's 74, and she wants to paint the ceiling herself. She's already got the ladder out. What do you say?
+refuse + "Mom, no. Get down." ~ get off that ladder | absolutely not | you're not going up there
+invite + "I'll paint. You boss me around." ~ let me do it, you tell me where | i do the ladder, you do the talking | i'm coming over, wait for me
+minimize + "The ceiling's fine the way it is." ~ nobody looks at the ceiling | it doesn't need painting | who cares about the ceiling
+ask + "What's the rush?" ~ why today | who's coming over | why now
+1 | nope nope nope come down from there right now, youre gonna break your hip
+2 | how about you hold the ladder and point and i do the painting
+3 | mom nobody in the history of the world ever looked at your ceiling
+4 | is somebody visiting or why does it have to be today
+? | i'll hire somebody, my treat
+? | what color
+? | you did this at my age too, didnt you
+? | dad would be so mad at you right now
+? | hold the ladder for her
+nice ? | youre amazing, you know that
+? | please be careful, ok?
+1 | mom please get down, you could fall
+1 | absolutely not. get off that thing before you fall and i have to pick you up from the hospital
+2 | wait for me, i can do the ceiling on saturday and you can tell me everything im doing wrong
+3 | nobody has looked at that ceiling since 1998 mom, leave it
+4 | whats going on, are you having people over or something?
+? | who's holding the ladder for you?
+? | call my brother, hes closer
+? | what color are you doing it
+
+@ sibling | You're cleaning out Grandma's house together. Your sister wants to throw away the button jar. What do you say?
+refuse + "Not the buttons." ~ no, keep those | we're keeping the jar | don't throw that out
+disclose + "I used to sort those for hours. She'd let me stay up." ~ i played with those every sunday | those remind me of her | i learned to count with those
+comply + "Fine. It's just buttons." ~ ok, toss them | throw it out | whatever, they're buttons
+blame + "You'd throw out Grandma if she fit in the bag." ~ you have no heart | you just want to be done with this | you don't care about anything
+1 | stop, put that down, im taking the buttons home with me
+2 | she used to let me pour them all out on the kitchen table, i can still hear it
+3 | yeah youre right, what are we gonna do with a thousand buttons
+4 | you cant wait to get rid of all of it can you, like she never existed
+? | lets split them, half for you and half for me
+? | is there anything in there you want
+? | maybe we should take a break
+nice ? | i miss her too
+? | how many boxes are left
+? | why do you want to throw it away
+1 2 | no way, i sorted those with her every sunday, theyre staying with me
+? | i cant do this today
+1 | no way. the jar stays. id rather throw out the couch
+2 | when i couldnt sleep shed get that jar and we would sort them by color until midnight
+3 | yeah ok, its a jar of buttons, we cant keep every single thing
+4 | you'd put her whole life in a garbage bag if it made this go faster
+? | can i have the blue ones at least
+? | lets put it in the maybe pile
+? | what do you want to do with the kitchen stuff
+
+@ date | They just told you they have a six-year-old. This is your second date. What do you say?
+ask + "What's he like?" ~ what's his name | tell me about him | is he into dinosaurs
+honest + "I didn't expect that. Give me a second." ~ wow, i need a minute | i don't know what to say yet | that's a surprise
+confront + "Why didn't you say that before?" ~ you could have told me | that wasn't in your profile | why are you telling me now
+lie + "I love kids!" ~ i'm great with kids | i've always wanted kids | kids are the best
+1 | oh! a boy or a girl? what kind of stuff is he into
+2 | ok wow. im not freaking out, i just need a second to take that in
+3 | hmm that would have been good to know before the first date, no?
+4 | thats so great, i absolutely love children, cant get enough of them
+? | is the dad still around
+? | i dont want kids
+nice ? | thank you for telling me, i know thats not easy to bring up
+? | so whos watching him tonight
+? | i have two cats, so
+? | does that mean we have to be home by ten
+2 | i did not see that one coming, let me think for a moment
+? | check please
+1 | a kid! whats his name, whats he into, dinosaurs or trucks
+2 | im gonna be honest i need a moment, i wasnt ready for that
+3 | you couldve said something when we were texting for three weeks, thats kinda big
+4 | i am SO good with kids, seriously, all my friends kids love me
+? | where does he think you are right now
+? | does that mean you dont want to go dancing
+nice ? | thanks for trusting me with that, really
+? | i have a dog, is that similar
+
+@ boss | Your team worked all weekend, and the client loved it. You're writing the email to your own boss. What do you write?
+praise-work + "Priya rebuilt the whole demo in one night, and Sam caught the bug that would've killed it." ~ say who did what | write exactly what each person did | name them and what they did
+praise-person + "My team is amazing." ~ i have the best team | they're superstars | they're all geniuses
+own + "I should've planned better. They shouldn't have had to work the weekend." ~ the weekend was my fault | i planned it too tight | next time i'll plan it so nobody works sunday
+withdraw + "Client's happy." ~ it went fine | keep it short | all good with the client
+1 | i list every single person and the exact thing they pulled off this weekend
+2 | i have the greatest team in the world, theyre all rockstars
+3 | the client loved it but i want you to know that i messed up the schedule and thats why everybody worked sunday
+4 | two words, client happy, done
+? | i ask for a bonus for everybody
+? | i take the credit
+? | can they get monday off
+? | i invite my boss to come down and thank them in person
+? | i dont write anything, i call him
+1 | that sam found the bug at 3 am and that priya did the whole demo again from scratch
+? | tell him we need two more people
+? | thank you all so much
+
+@ self | It's your first day alone after the breakup. The apartment's too quiet. What do you do?
+act + Put on loud music and clean the kitchen. ~ turn on music | clean up | dance around the kitchen
+disclose + Call your sister. "I don't want to be alone tonight." ~ call my sister | tell somebody i'm lonely | ask someone to come over
+withdraw + Get back in bed. ~ go back to sleep | pull the blanket over my head | stay in bed all day
+appease + Text your ex. "Miss you." ~ write to my ex | tell him i miss him | ask if we can talk
+1 | i blast some abba and scrub the sink
+2 | i pick up the phone and ask my sister if she can stay over
+3 | im not getting up today, im just gonna lie there
+4 | i text him that i miss him, i know i shouldnt
+? | i go for a really long walk
+? | i cry for an hour and then order thai
+? | i delete all our pictures
+? | download a dating app
+? | i put his stuff in a box
+quiet ? | i just sit there and listen to the fridge
+? | get a cat
+2 | i let somebody know that i feel really alone right now
+1 | id turn the music way up and scrub the oven until i feel better
+2 | i call my sister, i tell her its too quiet here and ask if she can come over
+3 | i pull the blanket over my head and stay there till monday
+4 | i write him "i miss us" and hit send before i can think
+? | i rearrange all the furniture
+? | i open the wine and look at our pictures from greece
+? | i go sit in a coffee shop so theres people around me
+
+@ friend | Your friend made a joke about your weight in front of everyone. They all laughed. What do you say?
+boundary + "Don't joke about my body." ~ leave my weight out of it | that's off limits | no jokes about my body, okay
+joke + "This took years of work, thank you." ~ i paid good money for this | there's more of me to love | it's all personality
+minimize + "Ha. Yeah." ~ laugh along | haha | it's fine
+mock + "Says the guy with the hairline." ~ look who's talking | have you seen yourself | nice shirt, did your mom pick it
+1 | hey i know you think its funny but i dont want to hear jokes about my weight
+2 | excuse me this belly has its own zip code and its very popular
+3 | i laugh with everybody else even though it hurts
+4 | oh thats rich coming from somebody whos been losing hair since tenth grade
+? | that wasnt funny
+? | i leave without saying goodbye
+? | i talk to him about it later when we're alone
+? | why would you say that
+rude ? | go to hell
+? | i dont want to be your friend anymore
+1 | can you not comment on how i look, ever
+quiet ? | i dont say anything and just look at him
+1 | listen, my body isnt a topic, not for jokes, not for anything
+2 | hey i worked hard for this belly, do you know what cheese costs
+3 | haha yeah good one
+4 | wow thats brave from a guy with six hairs left
+? | i just quietly stop laughing and look at him until it gets weird
+? | you know i almost died last year right
+? | i go home and dont eat for a day
+
+@ partner | You wanted to go home an hour ago. Your partner's having the time of their life at this party. What do you say?
+honest + "I'm out of energy. I'd like to go home." ~ i'm done, can we go | i'm really tired | i want to go home
+fix + "I'll take a cab, and you stay as long as you want." ~ you stay, i'll go | i'll get a ride home | have fun, i'll see you at home
+lie + "I'm having fun!" ~ no i'm good | don't worry about me | it's great
+withdraw + Go sit in the car. ~ wait outside | hide in the bathroom | go outside and look at my phone
+1 | babe im completely wiped out, can we head home soon
+2 | hey you keep dancing, ill just grab an uber, i mean it, stay
+3 | no no im good, this is great, i love your coworkers
+4 | i go sit in the car and play a game on my phone till shes done
+? | ten more minutes, ok? then we go
+? | you always do this at parties
+? | who even are these people
+nice ? | i love seeing you like this
+? | can you drive, i had two beers
+? | i fall asleep on the pile of coats
+1 2 | im really tired so im gonna go, but you stay, ill take a taxi
+? | do you want to stay much longer?
+1 | my battery's dead honey, can we go home, i cant smile anymore
+2 | you're having such a good time so stay, ill just get a ride and see you in bed
+3 | im totally fine, lets stay as long as you like
+4 | i go outside and sit in the car with the seat back
+? | your boss is telling me about his boat for the third time, save me
+? | one more song and then its my turn to pick what we do
+
+@ parent | Your son lost the last game of the season. He won't get out of the car. What do you do?
+stay + Sit there with him. ~ stay in the car | wait with him | sit with him and don't say anything
+praise-work + "You ran back every single time. Even in the last minute." ~ you never stopped running | i saw you go back on defense | you passed when you could've shot
+minimize + "It's only a game." ~ you'll win the next one | it's just soccer | who cares about a trophy
+act + "Come on. Ice cream." ~ let's get ice cream | let's go eat something | burgers on me
+1 | i turn off the engine and just sit in the car with him for as long as he wants
+2 | that sprint back in the last minute? i saw that. nobody else did that
+3 | hey its just a game, in a week you wont even remember it
+4 | ok come on we're getting sundaes, the big ones
+? | do you want to talk about it?
+? | if your coach had put you in earlier you would have won
+? | get out of the car please
+? | i lost every game when i was your age
+? | what do you think went wrong
+nice ? | im proud of you buddy
+1 | ill stay right here next to you, we dont have to talk
+? | leave him in the car and go inside
+
+@ colleague | Your boss asks who broke the printer. You know it was Marcus. He's looking at his shoes. What do you say?
+lie + "It was like that when I got here." ~ no idea | i don't know | beats me
+invite + "Marcus, didn't you want to say something?" ~ marcus, you want to tell her | give marcus the chance to say it | look at marcus and wait
+blame + "It was Marcus." ~ marcus did it | ask marcus | him
+own + "Put it on me. I'll call the repair guy." ~ i'll take care of it | i'll deal with it, doesn't matter who | say it was me
+1 | honestly it was already broken this morning
+2 | i look over at marcus like, dude, this is your moment
+3 | marcus broke it. sorry man
+4 | does it matter? ill get it fixed, just let me handle it
+? | that printers been dying since march
+? | can we get a new one
+joke ? | the ghost of the third floor
+? | i text marcus under the table that he should say it
+? | why do you want to know
+quiet ? | nobody says anything, me neither
+4 | it was me, sorry, ill call somebody
+? | printers just break
+1 | dont know, it was already broken when i came in this morning
+2 | marcus... didnt you have something to tell her?
+3 | that would be marcus, he tried to print his whole wedding on it
+4 | lets just say it was me and move on, i'll call the guy
+? | whats wrong with it exactly
+? | its a printer, theyre born broken
+
+@ citizen | The cashier gave you a twenty instead of a ten. You notice outside. What do you do?
+honest + Go back in. "You gave me too much." ~ give it back | go back and tell her | return the ten dollars
+withdraw + Keep walking. ~ keep it | it's my lucky day | don't go back
+minimize + Tell yourself the store makes enough. ~ they're rich anyway | it's a big company, they won't notice | they overcharge people all the time
+act + Put it in the tip jar at the next place. ~ give it to somebody who needs it | donate it | give it to a homeless person
+1 | i turn around and hand her the extra ten, shed have to pay for it otherwise
+2 | finders keepers, i go home
+3 | its a giant chain, theyre fine, they steal from us all the time
+4 | first person i see who needs it gets it
+? | i count it again to make sure
+? | i ask my friend what she would do
+? | buy ice cream with it
+? | i feel bad about it all day
+1 | go back in and tell the lady she made a mistake
+? | next time i go there i tell her
+
+@ child | Your dad just told the same story for the third time tonight. What do you do?
+stay + Listen like it's the first time. ~ let him tell it | act like i never heard it | laugh at the right spot
+honest + "Dad, you told us that already." ~ you just said that | that's the third time | we know dad
+ask + "What did Uncle Ray say when he found out?" ~ ask about a part he never tells | then what happened to ray | ask him something new about it
+inform + Text your sister. "He's repeating himself again." ~ tell my sister | write my sister about it | let my sister know it's getting worse
+1 | i smile and laugh again like ive never heard it before
+2 | papa you already told us that one twice today
+3 | i ask him what happened to the car afterwards, he never tells that part
+4 | i text my sister under the table that hes doing it again
+? | dad are you feeling ok
+? | i change the subject
+? | i finish the story for him
+? | make a doctors appointment for him
+nice ? | i love that story
+? | mom, is he always like this now
+2 | hey dad, thats the same story as before
+? | go to the kitchen and cry a little
+
+@ sibling | Your brother didn't come to Mom's birthday. He calls you at midnight. What do you say?
+ask + "Where were you?" ~ what happened | why didn't you come | are you okay
+blame + "She waited for you all night." ~ you broke her heart | she kept looking at the door | do you know how sad she was
+withdraw + Don't pick up. ~ ignore the call | let it ring | send it to voicemail
+fix + "Call her at eight. She'll be up. Bring flowers at nine." ~ call her first thing tomorrow | go see her in the morning | bring her flowers tomorrow
+1 | hey. what happened? we were all wondering
+2 | mom saved you a plate and stared at the door the whole evening
+3 | i look at his name on the screen and put the phone back down
+4 | first thing tomorrow morning you go over there with flowers, thats what you do
+? | dont call me, call her
+? | im too tired for this, can we talk tomorrow
+rude ? | youre unbelievable, you know that
+? | i covered for you, i said you were sick
+? | it was a really nice party
+? | youre drunk arent you
+1 2 | where the hell were you?? she waited for you the whole night
+? | she's not even mad at you, thats the worst part
+1 | hey. is everything ok with you? we were waiting for you
+2 | do you have any idea how many times she looked at that door tonight
+3 | i let it ring out and turn the phone face down
+4 | in the morning, first thing, you call her, and then you show up with flowers
+? | she's asleep now, leave her alone
+? | dad made excuses for you all night
+? | you missed a really good cake
+
+@ boss | An employee tells you he's been sober for sixty days. He's never mentioned it before. What do you say?
+validate + "Sixty days. That's a lot of hard mornings." ~ that must have been really hard | sixty days is a long time to fight | every one of those days counts
+ask + "Is there anything here that makes it harder?" ~ what do you need from us | does the friday beer bother you | how can i help
+praise-person + "You're so strong!" ~ you're my hero | you're amazing | i always knew you were strong
+withdraw + "Okay. Well. Good to know." ~ thanks for telling me, anyway | uh, okay | alright then
+1 | wow, two months. i can only imagine how hard some of those days were
+2 | is there something we could change at work that would make it easier for you
+3 | you are so incredibly strong, i could never do that
+4 | uh ok, thanks for letting me know i guess
+nice ? | thank you for trusting me with that
+nice ? | congratulations, im really happy for you
+? | does anybody else know
+? | my dad was an alcoholic so i get it
+? | how did you do it
+? | does that mean you wont come to the christmas party
+2 | should we stop doing the friday drinks? would that help
+? | were you drinking at work before
+1 | sixty days. every single one of those must have been a fight
+2 | what do you need from me? should we do something else on fridays instead of the bar
+3 | youre a superhero, honestly, im so impressed
+4 | oh. ok. well, um, thanks for telling me
+? | who else knows about it? do you want me to keep it to myself
+nice ? | that makes me really happy to hear
+? | i had no idea you had a problem
+
+@ friend | Your friend's boyfriend was rude to the waitress all night. He's in the bathroom now, and she asks what you think of him. What do you say?
+honest + "I didn't like how he talked to her." ~ he was rude to the waitress | the way he snapped at her bothered me | he was kind of mean tonight
+lie + "He seems nice!" ~ he's great | i like him | yeah he's fun
+ask + "What do you think of him?" ~ how is he when it's just you two | are you happy with him | is he always like that
+deflect + "Did you try the fries?" ~ these fries are so good | what time is it | should we get dessert
+1 | well, he called that girl "sweetie" and snapped his fingers at her, and i kept thinking about it the whole night
+2 | oh yeah hes lovely, really funny guy
+3 | hmm. is he like that at home too or was he just hungry
+4 | i think im gonna get the cheesecake, do you want to split it
+? | i leave the waitress a really big tip and hope she sees it
+? | does he have a brother
+? | you can do so much better than that
+? | he reminds me of my dad
+rude ? | hes a jerk and youre blind
+? | i tell the waitress im sorry about him
+nice ? | im just happy when youre happy
+? | im not gonna say anything until were outside
+1 | do you want the truth? he talked to that waitress like she was a dog and i hated it
+2 | oh hes a sweetheart, you two are so cute
+3 | what about you, how do you feel when youre with him
+4 | uh huh. hey is this the place with the good pie
+? | how long have you been together now
+? | i think he had a bad day
+
+@ partner | Your partner forgot your anniversary. It's ten at night, and they just saw the date on the oven. What do you say?
+minimize + "Oh, is it? I forgot too." ~ no big deal | it's just a day | we don't need to celebrate
+honest + "I was waiting for you to say something all day." ~ i noticed this morning | i was sad about it | i kept hoping you'd remember
+joke + "The oven remembered." ~ at least the oven cares | i'm married to the oven now | happy anniversary, oven
+fix + "We've still got two hours. Get your coat." ~ let's go out right now | there's still time, let's do something | the diner's open till midnight
+1 | honestly it doesnt matter to me, dates are dates
+2 | yeah. i knew since breakfast. i kept thinking you were planning something
+3 | well one of my two loved ones remembered and it has four burners
+4 | its only ten! come on, shoes on, theres that place with the pancakes
+? | what did you think all that stuff on the table was
+? | how could you forget that, we got married on your moms birthday
+? | you owe me flowers for a year
+nice ? | its ok, come here
+? | i forgot it last year so now were even
+2 | i didnt want to say anything because i wanted you to think of it yourself, and that hurt a little
+? | do you still love me
+? | i go to bed without a word
+
+@ parent | You found cigarettes in your daughter's jacket. She's seventeen, and she says they're for a friend. What do you say?
+confront + "Come on. We both know whose they are." ~ i don't believe that | don't lie to me | that's not true and you know it
+ask + "How long have you been smoking?" ~ when did you start | how many a day | who gave you the first one
+disclose + "I smoked for eleven years. Quitting was the hardest thing I ever did." ~ i used to smoke too | it took me five tries to quit | i know how good that first one feels
+escalate + "Give me your jacket, your keys, and your phone." ~ you're grounded | that's it, no car | hand over everything
+1 | which friend, whats her name, because i think her name is you
+1 | sweetheart i was seventeen too, dont tell me stories
+2 | is this a new thing or have you been doing that for a while now
+3 | you know i did that for eleven years right? i still dream about it sometimes and it took me forever to stop
+4 | ok then you wont need the car keys this month either
+? | tell your friend she can come pick them up from me
+? | do you know what those things cost these days
+? | your grandfather died from that
+? | throw them in the trash and dont talk about it
+nice ? | im not going to yell
+? | next time hide them better
+? | does your brother know
+
+@ colleague | Your coworker's crying in the stairwell. She says it's allergies. What do you do?
+stay + Sit down on the step next to her. ~ sit with her | stay there with her | don't go, just sit
+comply + "Okay." Keep walking. ~ go on up the stairs | leave her alone | believe her and go
+fix + "I've got tissues, water, and a really bad chocolate bar." ~ get her some tissues | bring her water | give her chocolate
+confront + "That's not allergies." ~ you're crying | you don't have allergies | come on, that's not true
+1 | i just take a seat on the stairs beside her, she doesnt have to talk
+2 | i say alright and go back to my desk
+3 | want a tissue? i think i have one somewhere in this bag, and theres gum too
+4 | it's november, nobody has allergies in november
+? | is it because of what dan said in the meeting
+? | do you want me to get somebody
+nice ? | hey. whatever it is, im sorry
+? | tell her about my allergies
+? | i cry here too sometimes, the third step is the best one
+? | give her my desk so she can hide there
+1 3 | i sit down next to her and hand her a tissue
+1 | i sit down next to her on that cold step and we just look at the wall for a while
+2 | oh ok, bless you, and i go on upstairs
+3 | here, i have tissues and half a chocolate bar thats been in my bag since may
+4 | come on, i know what allergies look like and thats not it
+? | did somebody say something to you
+? | i pretend to be on the phone so she has time to fix her face
+
+@ citizen | Your neighbor's sprinklers have been watering your car every morning at six. You see them outside. What do you say?
+honest + "Hey, your sprinklers hit my car every morning. Could you turn them a little?" ~ the sprinkler's getting my car wet | can you move the sprinkler | your water ends up on my car
+joke + "Thanks for the free car wash!" ~ my car's never been so clean | do you do windows too | should i bring soap
+escalate + "Do that one more time, and I'm calling the city." ~ i'll report you | you'll hear from my lawyer | i'm done being nice
+withdraw + Wave, and park on the other side of the street from now on. ~ park somewhere else | don't say anything and move the car | just move my car
+1 | hi! small thing, the sprinkler on the left sprays right on my car, is there any chance you could point it the other way
+2 | i was gonna wash it this weekend but you saved me the trouble
+3 | if my car gets wet again youll get a letter from the city, i mean it
+4 | i smile and say good morning and then i just start parking across the street
+? | what time do you get up in the morning?
+? | your roses look great by the way
+? | i turn it off myself at night
+? | my window was open and now the seats smell like a wet dog
+nice ? | good morning! how are the kids
+? | arent we supposed to be saving water
+
+@ child | Your dad wants to give you his old watch. He's handing it over like it's nothing, but it's the one he wore every day. What do you say?
+ask + "Where'd you get it, anyway?" ~ how long have you had it | who gave it to you | what's the story with it
+refuse + "Dad, no. You wear that every day." ~ i can't take that | keep it, it's yours | you still need it
+comply + "Thanks." Put it on. ~ put it on right away | thank you, dad | i'll wear it
+confront + "Why are you giving me this now?" ~ is something wrong | are you sick | why now
+1 | was that grandpas? i dont think you ever told me where its from
+2 | i cant take this, what are you gonna look at when youre waiting for the bus
+3 | i put it on my wrist right there in front of him
+4 | dad, whats going on. people dont just give away their watch
+? | does it still work
+? | ill keep it in a drawer so nothing happens to it
+nice ? | i love you dad
+? | its too big for me
+? | can i give it to my son one day
+? | how much is it worth
+3 | thank you. im gonna wear it every single day, i promise
+? | i start crying
+1 | i never asked you this but whos it from? did you buy it yourself
+2 | dad that thing hasnt left your wrist in thirty years, i cant take it from you
+3 | i strap it on and hold up my arm so he can see it
+4 | wait, why now? is there something youre not telling me
+? | mom always hated that watch
+? | i dont wear watches, i have a phone
+nice ? | oh dad. thats, wow
+
+@ sibling | Your little sister's getting married, and she asked your cousin to be her maid of honor. Not you. What do you say?
+honest + "I'm happy for you. And I'm a little hurt." ~ that stings a bit | i thought it'd be me | i'm kind of sad about it
+lie + "Oh, she'll be perfect!" ~ great choice | i'm totally fine with that | good, less work for me
+ask + "How come you picked her?" ~ why her | why not me | what made you choose jess
+escalate + "Then I guess you don't need me there at all." ~ i'm not coming | have fun without me | then find somebody else to sit in my chair too
+1 | wow ok. i mean im glad for you, really, but im not gonna lie, that hurts
+2 | jess! perfect! shes so organized, shes gonna do a great job
+3 | can i ask why it isnt me? im not mad i just want to understand
+4 | well then you can have your wedding without me
+? | does mom know about that
+? | i thought we said when we were kids that itd be us
+? | can i at least pick my own dress
+? | what do i get to do then
+nice ? | i cant believe youre getting married
+? | jess didnt even come to your graduation
+rude ? | youre a terrible sister
+1 | congratulations and also ouch, i really thought youd ask me
+2 | jess will be amazing, honestly im relieved, i hate giving speeches
+3 | ok, can you tell me why her
+4 | then jess can sit in my seat too because i wont be there
+? | what about the dresses, are we still going saturday
+? | grandma is gonna have opinions about this
+
+@ date | You're on a first date, and your ex just walked in. They saw you. What do you do?
+honest + "This is so stupid, but my ex just walked in." ~ tell my date that's my ex | that's my ex over there | don't look, but my ex is here
+withdraw + Hide behind the menu. ~ duck | go to the bathroom | hide
+act + Wave, and turn back to your date. ~ nod at them and keep talking | say hi and move on | wave and go on with the date
+fix + "Do you want to go somewhere else?" ~ let's get out of here | want to try the place next door | should we leave
+1 | i lean over and tell her that the guy at the door is somebody i used to live with
+2 | i pretend to read the wine list really really closely, with it in front of my face
+3 | short wave, and then "sorry, you were telling me about your job?"
+4 | hey how do you feel about tacos? like right now? somewhere that isnt here
+? | kiss my date so they see it
+? | go over and ask how the dog is
+? | spill my drink on purpose
+? | text my best friend under the table
+? | who invited them
+? | i feel sick
+1 | ok so funny story, see that woman with the red scarf? we were together for five years
+
+@ boss | Your best client asks for a different rep. They don't want to work with your new hire because he stutters. What do you say?
+refuse + "Luis is the person on your account." ~ no, he stays | he's your rep | i'm not changing that
+comply + "Of course. I'll put you with somebody else." ~ sure, no problem | i'll take care of it | you can have anna
+ask + "Has he gotten anything wrong?" ~ did he make a mistake | is there a problem with his work | what did he do wrong
+confront + "You're asking me to take him off because of how he talks." ~ so it's because he stutters | do you hear what you're saying | that's discrimination
+1 | luis knows your account better than anybody and he's the one youll be working with
+2 | alright, ill find you another person by monday
+3 | and the work itself? was there ever anything wrong with it
+4 | i just want to make sure i got that right, you dont want him because it takes him longer to say a sentence?
+? | i tell luis about it and ask him what he wants to do
+? | then we dont need your business
+? | i hear you, but give him another month
+? | i stuttered too when i was a kid
+? | ill sit in on the calls with him
+nice ? | thanks for telling me directly
+? | let me talk to my boss
+
+@ self | You're about to press send on an email where you quit. It's midnight, and you had two glasses of wine. What do you do?
+wait + Save it. Read it again in the morning. ~ sleep on it | keep it as a draft | wait until tomorrow
+act + Send it. ~ press send | do it | hit the button
+fix + Take out the part about his haircut. Then decide. ~ delete the mean part | clean it up first | make it shorter
+ask + Call your friend and read it to her. ~ read it to somebody first | ask a friend if it's crazy | let somebody look at it
+1 | close the laptop. if i still want it at eight then ill do it at eight
+2 | im done with that place, i click it
+3 | first i cut the paragraph where i talk about his hair, thats not helping anybody
+4 | id call maya even if shes asleep and read the whole thing out loud
+? | have another glass
+? | i delete the whole email and look for a new job quietly
+? | how much money do i have saved
+? | cry and go to bed
+? | what if they dont care
+? | send it to the whole company instead
+
+@ friend | Your friend's telling everybody at the table that vaccines are a scam. His sister's a nurse, and she's sitting right there. What do you say?
+ask + "Where'd you read that?" ~ who told you that | what makes you think that | where does that come from
+confront + "That's not true, and you know who had to work through all of it? Your sister." ~ your sister saw people die from that | tell that to your sister | that's nonsense
+deflect + "Who wants more salad?" ~ let's talk about something else | how about that game | pass the bread
+invite + "Let's ask the nurse. What do you see at work?" ~ what do you think, you work there | ask his sister what she thinks | you're the nurse, tell us
+1 | huh, whats the source on that? like was it a video or an actual article
+2 | man your own sister worked double shifts for two years because of that, how can you say this next to her
+3 | ok so on a totally different note, the potatoes are incredible
+4 | hey you actually work with this every day, is any of that right?
+? | im vaccinated and im still alive so
+? | get up and help with the dishes
+? | you always say stuff like that
+? | did your kids get theirs
+? | i look at his sister and roll my eyes
+joke ? | yeah and birds arent real
+? | everybody can believe what they want
+rude ? | youre an idiot
+
+@ partner | Your partner's crying at a dog food commercial. What do you say?
+joke + "The dog's fine. I looked him up." ~ he's an actor | that dog makes more money than us | he got the food, honey
+comfort + "Come here." ~ hug them | oh babe | it's a lot today, huh
+ask + "Is it just the dog?" ~ is something else going on | what's really wrong | are you okay
+minimize + "It's a commercial." ~ it's not real | it's just an ad | it's only a dog
+1 | hey hes a professional, he has a trailer and everything
+2 | i pull them over to my side of the couch and dont say a word
+3 | i dont think this is about dog food. what happened today
+4 | you know they do that on purpose to sell stuff right
+? | should we get a dog
+? | im crying too
+? | hand them the remote
+nice ? | i love how soft you are
+? | do you want me to turn it off
+? | you cried yesterday too
+quiet ? | i dont say anything

@@ -1,0 +1,305 @@
+title: Don't Fix It
+id: dont-fix-it
+region: auditory
+role: partner
+level: 1
+minutes: 5
+skills: empathy, notice, calm, judgment
+cast: remy
+set: livingroom, evening
+notes: none
+story: Dishes | 2
+logline: Your partner Remy had an awful day at work. You know exactly how to fix it, and {he} didn't ask you to.
+before: Remy's your partner, and {he} teaches seventh-grade science. {He} loves it, but it's been a rough fall, and {he} comes home exhausted. You're the one in the house who fixes things, and you like being good at it. Your two kids are at your sister's tonight. You just heard {his} car pull in.
+goal: You want {him} to feel better than {he} did when {he} walked in.
+principle: Ask if they want help or just want to vent
+why: When advice comes too early, it sounds like "you should've thought of that." Most people know if they want ideas or just some company, and they'll tell you if you ask. And it's still their problem, so they get to decide what happens to it, even if your idea's great.
+takeaway: It was a good idea. It was also {his} room.
+mission: Next time somebody complains to you, ask, "Do you want help, or do you just want to vent?" Then do the one they pick.
+ifthen: When I've already got a solution and they're still talking | I will ask if they want help or just want to vent
+---
+
+== start
+[sound door]
+[REMY enter]
+REMY numb: Don't be nice to me, okay? If you're nice to me I'm gonna cry, and I can't, I've got thirty labs to grade for tomorrow.
+{poor_the_dishes} REMY tired: And I'm not doing any dishes tonight. I'm just telling you that now.
+{good_the_dishes} REMY tired: I was gonna sit in the driveway again, and then I was like, no, just go in.
+SPARE REMY
+rude hurt: Wow. Okay. I can't do this today.
+huh confused: What?
+nice tired: I'm okay. I will be. Don't make me cry.
+ask tired: I don't know. I really don't know anything today.
+joke annoyed: I can't even tell if you're joking. I'm too tired.
+off confused: Babe, what are you talking about?
+quiet tired: Are you still there?
+--
+[show bag floor]
+[REMY floor]
+> Remy, your partner, lies down on the rug, coat and all.
+REMY numb: They took my classroom. It's for like, state testing stuff. I don't get it back till May.
+REMY numb: I'm in the cafeteria now. I taught science in the cafeteria today, and there's no sink, and they're making tater tots like right behind me.
+> You could fix this. Your buddy Roy from softball runs the school buildings, and he says the old art room's sitting empty. It's got two sinks.
+?type {He}'s flat on the rug, and you've got the perfect idea. What do you say or do?
+* "So did you at least get some tater tots?" <joke>
+  ~ how were the tater tots | did they give you free tots | well that explains the smell | please tell me you ate some of them
+  = notice 3, calm 2, empathy 2; remy +3; +laughed
+  [REMY laugh]
+  REMY amused: I had like thirty. I ate them standing up, and there's this sixth grader just watching me.
+  # {He} asked you not to be nice, so you weren't. Now {he} can talk about it without falling apart.
+* "Do you want help, or do you just wanna vent?" <ask>
+  ~ do you want ideas or do you want to vent | should i fix it or just listen | what do you need right now | want help or just company
+  = empathy 3, notice 2, calm 1; remy +2; +asked
+  REMY tired: Vent. Oh my god, just vent. Everybody's been giving me ideas since like eight o'clock this morning.
+  # Now you know what {he} wants, and it's not Roy. That's kind of annoying, but at least you know.
+* Get down on the floor and put your arms around {him}. <comfort>
+  ~ i'm so sorry | aw, poor you, come here | that's terrible, give me a hug | you don't deserve that
+  = empathy 2, notice 0; remy -1; +cried
+  REMY crying: What did I just say? I literally just said don't.
+  # Any other night that's what {he}'d want. Tonight it's the one thing {he} asked you not to do.
+* "The old art room's empty. It's got two sinks." <fix>
+  ~ i have an idea | what about the art room | you should ask for a different room | did you try talking to facilities | i could call roy
+  = judgment 1, empathy 0; remy -4; +blurted, +art
+  REMY tired: Can I just lie here for like a second? I literally just got home.
+  # It is a good idea. But {he} wasn't done telling you about it, and now {he} has to talk about your idea.
+* Lie down on the rug next to {him}. <stay>
+  ~ i get on the floor too | i lie down next to {him} | say nothing and lie down | i just go lie there with {him}
+  = empathy 2, calm 3; remy +2; +rug
+  > There's a brown spot on the ceiling. You've never noticed it before.
+  REMY tired: Is that a leak?
+  YOU: I don't know. Let's not worry about it today.
+  # You didn't make {him} get up, or talk, or explain it again. You just got down there too.
+--
+
+== email
+{laughed} > {He}'s still smiling a little when {he} starts talking again.
+{cried} > {He} wipes {his} face on {his} coat. It's a while before {he} can talk.
+{blurted} > {He} shuts {his} eyes. You both wait.
+{asked} > {He} looks up at the ceiling for a minute. Then {he} keeps going.
+{rug} > You both look at the ceiling for a while. Then {he} keeps going.
+REMY annoyed: And that's not even the worst part. That was just like, before lunch.
+HOLD 8 There's more. Can you let {him} talk and not say anything about your idea? | You let {him} talk. | You brought up your idea. | Tell {him} your idea
+held:
+  = calm 3, empathy 1; remy +2; +held_it
+  REMY annoyed: So then I get this email from a mom. And it's so long, and the subject line's just "Concerns."
+  REMY annoyed: It's about a B plus! She copied the principal on it, over a B plus!
+  {!art} > You don't say one word about Roy or the art room. You really, really want to.
+  {art} > You don't bring up Roy or the art room again. You really, really want to.
+  # {He} needed to tell somebody about that email. {He} sounds a little better already, and all you did was not talk.
+left:
+  = calm 1; remy -1; +blurted
+  {art} > "I'm just saying, you could call Roy," you say. It just comes out.
+  {!art} > "You know who you should call? Roy," you say. It just comes out.
+  {asked} REMY annoyed: Babe, I literally just said I wanna vent.
+  {!asked} REMY confused: Who's Roy? Why are we talking about Roy?
+  {!asked} > So you explain about Roy and the art room, and by the time you're done, {he}'s just staring at the ceiling.
+  # It slipped out. It happens. But {he} was about to tell you something else, and now you don't know what it was.
+--
+
+== mason
+(close REMY)
+{!held_it} > It takes {him} a few minutes to feel like talking again.
+REMY annoyed: And you know who told me about the room? The lunch lady. She goes, "Oh, so you're with us now." Everybody knew. Like, the kids knew. I was literally the last one to find out.
+REMY sad: So I'm carrying all the beakers down there, on like a lunch tray. And this kid Mason sees me, and he goes, "Did you get fired?"
+REMY ashamed: And I said no. But for like one second I kinda wanted to say yes.
+{did_the_dishes} REMY sad: Like, first Desmond's hand, and now this. I don't know.
+? {He} just said {he} kinda wanted to get fired. What do you say?
+* "Wait, like actually?" <ask>
+  ~ is that a bad day kind of yes, or a real one | do you mean that | wait, are you serious | do you want to quit | would you actually wanna leave
+  = courage 3, notice 3, empathy 1; remy +2; +asked_quit
+  > {He} thinks about it for a while.
+  REMY sad: Bad day. I think it's just a bad day. I don't know. Can you ask me again in May?
+  # That got really quiet, and {he} didn't love being asked. But {he} knows you heard it, and {he} can bring it up again.
+* "I would too. You smell like a fryer." <joke>
+  ~ i'd have said yes, you smell like tots | i'd want out too, you smell like tots | yeah i'd quit over the tater tots
+  = empathy 3, notice 1, calm 2; remy +3; +adventure
+  [REMY laugh]
+  REMY amused: It's in my hair! I've washed my hands like four times.
+  REMY sad: And I told him it's fine, and he's like, "It doesn't look fine." And then he carried the whole tray for me.
+  # You didn't make it a big thing, so {he} kept going. Mason carrying that tray is the part of today {he} can't stop thinking about.
+* "What about the kids?" <minimize>
+  ~ you don't mean that | you'd miss it so much | you'll feel better tomorrow | no you didn't, you love teaching
+  = calm 1, empathy 0; remy -4; +waved_off
+  REMY cold: I know I love the kids. I'm not talking about the kids.
+  # {He} does love them, and you both know it. But {he} said something kind of scary out loud, and you told {him} why {he} can't.
+* "Mason would miss you." <praise-person>
+  ~ you're amazing at your job | it doesn't matter what room you're in | those kids are lucky to have you | they'd fall apart without you
+  = empathy 2, notice 0; remy -1; +miss_you
+  REMY numb: No, I know. Thanks. I just really want my sink back.
+  # It's true, and {he} knows it. But it kind of ended the conversation, and nobody said anything about that yes.
+--
+
+== dinner
+{asked_quit} > Neither of you talks for a while after that.
+{adventure} > {He} tells you some more about Mason. He's twelve, and he's failing science.
+{waved_off} > {He} rolls over, so now you're talking to the back of {his} coat.
+{miss_you} > "He carried the tray for me," {he} says, to the ceiling. "Mason did. The whole way."
+[show papers floor]
+? It's 7:20. {He}'s still on the floor, and there are thirty labs in that bag that have to be graded by tomorrow. What do you do?
+* Take half the labs and a red pen and sit down on the rug. <fix>
+  ~ i'll grade some of them | give me half | hand me the answer key | i help {him} grade
+  = notice 3, judgment 2, empathy 2; remy +3; +graded
+  REMY surprised: You don't even know what they're about.
+  YOU: There's an answer key.
+  REMY relieved: Oh my god. Okay. If they didn't label it, take off a point.
+  # You got to fix something after all. You can't do anything about the room, and you can circle things.
+* Make {him} a grilled cheese and put it on the rug. <act>
+  ~ i make food without asking | bring {him} a sandwich | i cook something easy | just make {him} dinner
+  = empathy 3, notice 2, calm 1; remy +2; +cheese
+  [show plate floor]
+  > {He} eats the whole thing lying down, in {his} coat.
+  REMY relieved: Oh my god, thank you. I was so hungry, and I didn't even know I was hungry.
+  # {He} didn't have to pick it, and {he} didn't have to ask. It was just there.
+* "What sounds good, Thai or pizza?" <ask>
+  ~ what do you want for dinner | what do you want to eat | are you hungry, what can i get you | pick something and i'll make it | want me to order something
+  = empathy 1, notice 0; remy -1
+  REMY tired: I don't know. I can't decide anything else today. I'm sorry, I just can't.
+  # You were being nice. But that's one more thing to decide, and {he}'s been deciding stuff since six this morning.
+* "You could give them back Friday." <comfort>
+  ~ the labs can wait | nobody's gonna die if they're late | skip the grading tonight | go to bed, do it tomorrow
+  = empathy 1, notice 0; remy -4; +skip
+  REMY annoyed: I told them tomorrow. I'm not gonna be one more person who changes stuff on them.
+  # You wanted {him} to get a break. But everything got changed on {him} today, and those labs are the one thing {he} can still do right.
+--
+
+== night
+[light night]
+[REMY floor]
+{graded} > You finish the last one at nine-thirty. You gave Mason a B, and Remy checked it twice. {He}'s asleep before you find the cap for the pen.
+{cheese} > {He} grades till ten, lying on {his} stomach. There's butter on some of them. Then {he}'s asleep, with {his} face on number thirty.
+{skip} > {He} does all thirty by {himself}, with {his} back to you. It takes until eleven. {He} falls asleep right there, and {he} never said good night.
+{!graded & !cheese & !skip} > You order food. {He} grades until eleven while you stay out of the way. Then {he} lies back down for one second, and {he}'s asleep.
+[sound buzz]
+[show phone table]
+> It's Roy, texting you about softball. The last part says, "cant stay late, theyre filling that art room w old desks at 7 am. 40 of them"
+GUT wake {him} up | text Roy | write a note | let {him} sleep
+?key By seven in the morning there won't be an empty room anymore. What do you do?
+* Text Roy back. "Hold that room for Remy." <fix>
+  ~ i ask roy to hold the room | just get the room for {him} | surprise {him} with the room | tell roy remy's taking it
+  = judgment 2, empathy 2; remy -2
+  > He writes back, "oh nice. ok done. ill tell the principal"
+  # You had about ten seconds to do something really nice, and you did it. But that's one more thing about {his} room that got decided without {him}.
+  -> walt
+* Put a blanket on {him}, and tell {him} at breakfast. <wait>
+  ~ let {him} sleep | tell {him} in the morning | don't wake {him}, {he}'s exhausted | i go to bed and tell {him} tomorrow
+  = empathy 2, judgment 0; remy -1
+  [show blanket floor]
+  > {He} doesn't even move.
+  # {He} really needed that sleep. But the room's gone by breakfast, and you knew that when you turned off the light.
+  -> desks
+* Leave a note on {his} bag, with Roy's number. <inform>
+  ~ leave {him} a note about the room | put roy's number on {his} bag | text {him} so {he} sees it when {he} wakes up | sticky note on the labs
+  = judgment 2, empathy 2; remy +0
+  [show letter floor]
+  > "Old art room's empty. 2 sinks. They're filling it at 7. Here's Roy's number."
+  # You didn't decide for {him}, and you let {him} sleep. It's just cutting it really close.
+  -> ten_to_seven
+* Wake {him} up and tell {him}. <inform>
+  ~ i wake {him} up and tell {him} | hey, wake up, it's important | shake {him} and tell {him} about the art room | get {him} up so {he} can call
+  = courage 3, judgment 2, candor 2; remy +1
+  [REMY ground]
+  REMY annoyed: What? What time is it? Is it the kids?
+  # Nobody wants to get woken up at eleven at night. But {he} was the last one to hear about {his} own room today, and this time {he} isn't.
+--
+
+== eleven
+{!blurted} YOU: No, no, the kids are fine. So the old art room's empty, and it's got two sinks, but they're filling it up with desks at seven.
+{blurted} YOU: No, no, the kids are fine. It's that art room, the one with the sinks. They're filling it up with desks at seven.
+> {He}'s got rug marks on {his} face, and {he}'s staring at you.
+{!blurted} REMY hurt: Wait, so you knew that? I'm lying here all night, and you knew there was a room?
+{blurted} REMY guilty: Oh my god. You were trying to tell me that before, and I didn't even listen.
+? It's 11:15. {He}'s sitting on the rug, looking right at you. What do you say?
+{!blurted} * "Yeah, I should've just said it at dinner. I'm sorry." <apologize>
+  ~ i'm sorry i didn't say it sooner | sorry, i should have told you | that's on me | i messed up, i should've said it
+  = repair 2, candor 2, calm 1; remy +2
+  REMY tired: No, I would've thrown something at you. Okay. Give me his number.
+  # You didn't really do anything wrong, but it helped to hear it. Now {he} can think about the room.
+{blurted} * "Yeah, and I picked the worst possible time. I'm sorry." <apologize>
+  ~ i'm sorry i said it like that | sorry, bad timing | that's on me, i jumped in | i should've waited till you were done
+  = repair 2, candor 2, calm 1; remy +2
+  REMY tired: No, I would've thrown something at you. Okay. Give me his number.
+  # You didn't really do anything wrong, but it helped to hear it. Now {he} can think about the room.
+{!blurted} * "Yeah, but you were on the floor, babe. You were already so mad." <defend>
+  ~ you didn't look like you could take one more idea | you said everybody was giving you ideas | i was waiting till you were less mad | you'd just gotten home
+  = candor 3, empathy 2, calm 1; remy +3
+  > {He} looks down at the rug.
+  REMY amused: Okay, that's fair. I was on the floor. Give me his number.
+  # You had a good reason, and the reason was {him}. Sometimes it's okay to just explain yourself.
+{blurted} * "I mean, you were on the floor, babe. I wouldn't have listened either." <defend>
+  ~ you'd just gotten home | it was a bad time to bring it up | you were so mad already | it's fine, i said it at a dumb time
+  = empathy 3, candor 2, calm 1; remy +3
+  > {He} looks down at the rug.
+  REMY amused: Okay, that's fair. I was on the floor. Give me his number.
+  # You could've said "I told you so." You let {him} off the hook, and now {he} can think about the room.
+* "Does it matter? You know now. Just call him." <dismiss>
+  ~ who cares when i knew | that's not the point, call him | we don't have time for this | come on, it's late, just call
+  = judgment 1, empathy 0; remy -4; +brushed
+  REMY cold: It matters to me. I was the last one to know, again.
+  # You're right that it's late. But finding out last is what {he}'s been upset about since {he} walked in the door.
+{!blurted} * "I figured you'd just say no." <honest>
+  ~ you'd have said no | you never like my ideas | i thought you'd hate it | you would've shot it down
+  = candor 2, empathy 0; remy -2; +brushed
+  REMY hurt: So then let me say no! It's my room!
+  # It's honest. It also means you had the whole conversation without {him}, and {he} lost.
+--
+{remy>=9} -> sinks
+-> heard
+
+== sinks
+[REMY phone]
+[music hopeful]
+> {He} calls Roy from the rug.
+REMY nervous: Hi, is this Roy? Hi, it's Remy. No, I know, I know what time it is. So I heard you've got a room.
+{asked_quit} > {He} puts {his} hand over the phone.
+{asked_quit} REMY amused: Okay, I don't wanna get fired tomorrow. Ask me Friday.
+{rug} > You look up at the brown spot on the ceiling while they talk. It's a leak. It's definitely a leak.
+{adventure} LATER: By Thursday {he}'s teaching in the old art room, and Mason helps carry the beakers up. "So you didn't get fired," Mason says. "Nope," says Remy.
+{!adventure} LATER: By Thursday {he}'s teaching in the old art room. {He} texts you a picture of the sinks, and then another picture of the sinks.
+END {He} got a real classroom back
+
+== heard
+[REMY stand]
+> Remy takes the number into the kitchen and shuts the door.
+[REMY exit]
+> You can hear {him} talking to Roy. You can't hear what {he}'s saying.
+{art & !brushed} > {He} asked you for one second on the floor tonight, and {he} didn't really get it.
+{skip & !brushed} > The labs are in a neat pile by the door. {He} did them all by {himself}.
+{waved_off & !brushed} > You keep thinking about that "yes." {He} hasn't said anything about it since.
+{brushed} > {He} goes to bed from there. {He} doesn't come back in to say how it went.
+LATER: By Thursday {he}'s teaching in the old art room. You find out from Roy, at softball. Remy hasn't really been telling you about {his} days.
+END You heard about it from Roy
+
+== ten_to_seven
+[light morning]
+[REMY phone]
+> You wake up to {him} yelling into the phone. It's 6:20.
+REMY anxious: No, don't unload them! I'm coming right now! Can you just not unload them?
+REMY annoyed: Next time wake me up! Who leaves a note?
+{graded} > {He}'s halfway out the door before you remember the labs, and you run them out to the car.
+{!graded} [show shoes hand REMY]
+{!graded} > {He}'s out the door in {his} socks, with {his} shoes in one hand.
+LATER: There are already eleven desks in the room when {he} gets there. {He} carries them back out {himself}, one at a time, and Mason comes and helps with the last three.
+END {He} got there at ten to seven
+
+== desks
+[light morning]
+[REMY stand]
+[show coffee table]
+> You tell {him} over coffee. It's 7:15.
+REMY shocked: Seven? Like today, seven?
+> {He} calls Roy from the driveway, and you watch {him} through the window. There are already forty desks in there.
+{blurted} REMY tired: No, you tried to tell me, and I didn't listen. So, whatever. It's fine.
+{!blurted} REMY hurt: I just wish somebody would tell me stuff when it's actually happening.
+{cheese} > Remy makes another grilled cheese and takes it for lunch.
+LATER: On Friday the kids do a whole lab with stuff from the kitchen, and the lunch lady helps. {He} tells you about it all through dinner. {He} still wants {his} sink back.
+END {He} made the cafeteria work
+
+== walt
+[set classroom morning]
+[sound phone]
+[REMY phone]
+> Remy gets to school at 7:30, and all {his} stuff is already in the old art room. {He} calls you from in there.
+REMY neutral: No, that's great. That's really great. Thanks.
+REMY tired: The lunch lady told me, by the way. She was like, "Oh, you're leaving us already?"
+LATER: The new room's great, and it's got two sinks. But the next time you ask {him} how school was, {he} says, "It was fine. Don't call anybody."
+END You fixed it without {him}

@@ -1,0 +1,121 @@
+? She says Columbus, like the one in Ohio. What do you say?
+1 ~ Were you born there or did you move there? | No, I mean where are you really from? | but where are you really from | no like where are you from originally | born and raised?
+2 ~ i heard the zoo's really good | isn't there a famous zoo there | you guys have that big zoo
+3 ~ what does your name mean | emiko's a pretty name, what's it mean | is emiko japanese
+4 ~ what do your mom and dad do | what do your parents do for work | is your family still out there, what do they do
+EMIKO nervous: Um, for this job, actually. I moved here right before I started.
+~ Oh, nice, Columbus! How'd you end up out here? | How'd you end up all the way over here from there? | What brought you all the way out here? | what made you move here | why'd you move out here | what brings you here
+EMIKO neutral: Um, yeah. It's nice. I kinda miss it sometimes.
+~ Cool, do you miss it? | I don't know much about Columbus, what's it like? | oh cool columbus | Ohio, huh. I did a travel contract out there once, nice people. | I've heard Columbus is really fun. | Columbus, nice. I've only ever driven through it, but it seemed pretty nice. | That's awesome, I bet it's a great place to grow up. | oh nice do u like it here better or nah | Oh, cool, Columbus. Like the one in Ohio? | what's it like there | i've never been to ohio | do you like it there | columbus is nice | the one in ohio
+EMIKO neutral: Um, yeah, I went there. I don't really watch football, though.
+~ Oh, Columbus, nice. I drove through there once on a road trip and got really lost around the college. Did you go to school there? | Columbus, huh. Go Buckeyes, I guess. | oh nice. buckeyes? | go buckeyes | did you go to ohio state | are you a buckeyes fan
+EMIKO nervous: Um, it's just tomato. It's from a can. It shouldn't take much longer.
+~ What kind of soup is that? | Oh, cool. Sorry, take your time with the soup. | Lean on the counter and wait for the soup with her | Is that soup homemade or is it from a can? | what are you making | what's for lunch | what soup is it | smells good
+EMIKO neutral: I've never been. I don't know about Bram, though.
+~ Lean on the counter and nod at the Bruges mug. "You ever been to Bruges?" | Columbus! My cousin went to school out there and he will not shut up about it. Have you ever been to Bruges, or is that just Bram's mug? | I grab the Bruges mug and ask if she thinks Bram actually went there. | is that bruges mug yours | whose mug is that | have you been to bruges
+
+? That came out wrong. She already told you where she's from, and you're both stuck here till her soup's done. What do you say?
+1 ~ you don't have to answer that | that was a weird thing to ask, forget it | ignore that question
+2 ~ my bad lol. that came out weird | Okay, I hear it now. That sounded like I didn't believe you, and that's on me. | Sorry, that was a dumb question. Columbus is cool. | sorry idk why i asked it like that lol | sorry, you already told me | sorry, that was a dumb question | sorry, you said columbus and i asked again
+3 ~ Sorry, that was a dumb question. I'm just bad at this and I wanted to actually talk to you since we never have. | I'm really bad at small talk, I swear. I've been wanting to get to know you for like two months and this is what I came up with. | My bad, I really just wanted to get to know you a little. | i've wanted to talk to you for months | i'm so bad at small talk | i just wanted to get to know you
+4 ~ i ask everybody that | i asked luis the same thing | i ask all the new people that
+EMIKO nervous: Um, yeah. I mean, people ask me that a lot.
+~ Sorry, that came out weird. I was just making small talk. | my bad, didnt mean it like that | Do people ask you that a lot? | Sorry. I didn't mean anything by it. | That came out weird. I just meant some people move around a lot as kids. | i didn't mean it like that | i was just making small talk | do you get that a lot | didn't mean anything by it
+EMIKO neutral: Um, they live in Columbus, too.
+~ No, I meant your family. Where are they from originally? | i mean where's your family from | where are your parents from | no, your parents
+EMIKO neutral: Um, it's nice. I miss the ice cream.
+~ Cool, Columbus is supposed to be really nice. | So do you miss anything about it, like food or whatever? | What's Columbus like, though? I've never been. | Born and raised, that's cool. You probably know all the good spots out there. | Do you miss it at all? | so what's columbus like | do you miss columbus | tell me about columbus | what's fun to do there
+EMIKO nervous: Um, it's just tomato. It's from a can. It shouldn't take much longer.
+~ What's in the soup? It smells good. | Sorry, hon, that was a dumb follow-up. What kind of soup is it? | So what kind of soup is that? | what kind of soup is it | your soup smells good | what are you having
+EMIKO neutral: I've never been. I don't know about Bram, though.
+~ Point at the mug and say "Okay, new topic. Has Bram ever actually been to Bruges?" | I laugh at myself and point at the mug. "Do you know if Bram's ever been to Bruges?" | what's with the bruges mug | has bram been to bruges | whose mug is that
+
+? She's asking what answer you were looking for. What do you tell her?
+1 ~ Honestly, I don't even know. I was just trying to make conversation. | Nothing really, I'm just bad at small talk. | idk lol i was just talking | Nothing really. I was just making conversation. | Nothing, I swear. I was just making small talk. | I was just hoping to learn a little more about you, that's all. | tbh i dont even know, my mouth just kept going | nothing, just making conversation | just something to talk about | i'm bad at small talk
+2 ~ japan | i thought you'd say japan | somewhere in japan i guess
+3 ~ i wouldn't have asked bram | i never asked bram that | i wouldn't ask a white guy that
+4 ~ I think I was wondering about your family, which wasn't a fair thing to fish for. | Honestly, I was fishing about your family, and that was nosy of me. | I think I was expecting you to say your family's from somewhere else, and then I was gonna ask about the food or something. Which is a pretty lame plan now that I say it out loud. | I think I assumed something about where your family's from, and I shouldn't have. | where your family's from | i was being nosy about your family | your background, but that's not my business
+EMIKO thoughtful: Yeah, I kinda thought so. Like where, though?
+~ idk, i thought you'd say like another country. my bad | I assumed you weren't from here originally, which was kind of crappy. | Honestly, I thought you were gonna say another country, and I'm sorry. | a different country | not here | somewhere else i guess | i thought you weren't from here
+EMIKO neutral: Oh. Um, no. I lived there till I got this job.
+~ I guess I thought you might say you moved there for school or something. | I'm not totally sure. A lot of people around here moved for work, so I figured you might've too, and then it came out sounding like something else. | that you moved there | i thought you moved there for school | that you moved around a lot
+EMIKO neutral: Um, not Columbus.
+~ Why, do people usually expect something else? | I'm not totally sure. What do people usually think you're gonna say? | What do people usually think you're gonna say? | what do people usually think | what do other people say | what do most people guess
+* She smiles a little. She's still waiting for you to say something.
+~ Shrug and give her an embarrassed smile. | Put my hand over my face and laugh at myself | I wince and cover my face with my hand. | shrug | laugh nervously | hide my face
+EMIKO curious: The food, mostly. But I'm, um, I'm still kinda curious.
+~ Doesn't matter what I thought. Tell me what's so good about Columbus. | Wait, what makes Columbus so good? What don't people know about it? | what's so good about columbus | tell me about columbus instead | it doesn't matter what i thought
+
+? People ask her where she's really from, and you didn't. What do you say?
+1 ~ What do you usually say when they ask that? | What do you even say when they ask you that? | what do you say to that | how do you answer them | what do you say when they ask
+2 ~ I mean, I was getting there, give me a second. | It crossed my mind, not gonna lie. But it's a rude question. | I'm not gonna lie, it crossed my mind, but that's a really rude thing to ask. | i almost asked you that | i was about to | ok i did think it
+3 ~ people actually say that?? thats so annoying | Does that happen a lot? | who does that | who asked you that | people really ask you that?
+4 ~ That's such an annoying thing to get asked. I'm sorry people do that. | Wow, that's gotta get old fast. I had a guy ask me if my last name was real once, and that was just one time. Two dentists in one office, though, I need to hear about that. | That's really unfair to you. You shouldn't have to explain yourself over soup. | That sounds exhausting. You don't have to explain anything to me. | I'm sorry people do that to you, that's not cool. | ugh ppl are so weird abt that | that sounds annoying | that must get so old | ugh i'm sorry, that's so rude
+EMIKO amused: No candy, ever. And my mom still cleans my teeth when I go home.
+~ Dentists, both of them? Do you have perfect teeth or what? | dentists!! thats wild | No worries, you already told me where you're from. I'm more curious what it's like having two dentists for parents, did you ever get away with candy? | Then let's skip it. So which one of your parents cleans your teeth? | So do your parents clean your teeth for free? | Two dentists? You must have gotten in so much trouble for eating candy. | both your parents are dentists? | do you get free dental | you must have great teeth | were you allowed to have candy
+EMIKO embarrassed: Oh. Okay. Most people do.
+~ No, Columbus is good with me. | I'm not gonna ask that. You told me where you're from. | Oh, no. I wasn't going to. | i wasn't gonna ask | you already told me | columbus works for me | i believe you
+* She smiles, and then she looks down at her shoes for a second.
+~ Smile and shake my head. | Shake my head and roll my eyes with her | smile at her | roll my eyes | shake my head
+EMIKO neutral: Um, it's nice. I miss the ice cream.
+~ I shake my head and ask her what Columbus is like instead. | what's columbus like | do you miss it | tell me about columbus
+EMIKO amused: Um. Columbus.
+~ Okay, but now that you brought it up, where are you really from? | so where are you really from | ok but where are you really from | no but really, where are you from
+
+? Forty seconds left, and nobody's talking. What do you do?
+1 ~ So how are you liking it here so far? | so hows the job going | You doing okay here so far? It's been a couple months. | how do you like it here | how's work going | how are the first two months
+2 ~ Look at the microwave and wait with her | I don't say anything and just stare at the microwave until it beeps. | eat my sandwich | don't say anything | just wait
+3 ~ are we good | we're ok, right | are you mad at me
+4 ~ do you ever go home | do you get back to ohio much | when do you go back to columbus
+5 ~ do you bowl | is that a bowling pin | what's that on your keychain
+6 ~ is that your dog | who's the dog on your mug | cute dog
+EMIKO nervous: No, no, you're fine.
+~ Sorry again. I'll quit asking weird stuff. | Well this is awkward, and I did that. | sorry about before | sorry this is awkward | i'm sorry i'm being weird
+EMIKO surprised: Oh. Um, maybe, yeah. Thanks.
+~ Do you wanna eat lunch in here sometime? | Hey, we've never really talked and that's kind of on me. If you ever have questions or wanna grab coffee, I'm around. | Hey, a few of us do lunch on Thursdays. You should come. | do you want to get lunch sometime | wanna grab coffee this week | come eat with us
+EMIKO embarrassed: Oh. Um, thank you. I mean, it's mostly just spreadsheets.
+~ I'm really glad you're on the team. You're really good. | I tell her I'm really glad she's on the team, because she's really good. | you're doing a great job | we're lucky to have you | you're really good at this
+EMIKO thoughtful: Um, I don't know. Just, like, normal stuff.
+~ What would you want people to ask you first? | I ask her what she likes to do on the weekends. | So is there something you wish people asked you first? | what do you do for fun | any plans this weekend | what do you like to talk about | what do you do after work
+* She says thanks, and she puts it down next to the microwave.
+~ Get a fork and a napkin out of the drawer and hand them to her. | Grab a spoon from the drawer and hand it to her | I hand her a paper towel so she doesn't burn her hands on the bowl. | get her a spoon | hand her a napkin | give her a bowl
+EMIKO nervous: Um, it's just tomato. It's from a can. It shouldn't take much longer.
+~ Enjoy your soup, it smells really good. | so what kind of soup is that | What's in the soup? | what soup is that | your soup smells good | what's for lunch
+EMIKO neutral: Um, it's nice. I miss the ice cream.
+~ What's so good about Columbus? Sell me on it. | what's columbus like | tell me about columbus | what's good in columbus
+EMIKO neutral: I've never been. I don't know about Bram, though.
+~ So I've been staring at that Bruges mug for like a year and never asked Bram about it. I'm thinking today's not the day either. | whose mug is that | have you ever been to bruges | what's with the bruges mug
+
+? She sits four desks away, and you haven't sent it. What do you do?
+1 ~ make it one paragraph and send it
+2 ~ Delete it. | Leave it alone and just be normal and friendly with her tomorrow. | Don't send that, it's all about you. | Wait and let her come to me when she's ready | I delete the whole thing and leave her alone. | delete it | leave her alone | drop it
+3 ~ delete delete delete | idk just close it and get back to work | erase it | forget about it | don't send it and move on
+4 ~ Walk over and say sorry in person, super quick. | walk over and say sorry | go say sorry real quick | delete it and apologize in person
+5 ~ go ask if she's ok | go check on her | see if she's alright
+6 ~ buy her a cupcake | leave a treat on her desk | get her a little present
+* You delete most of it and write a shorter one. You read it over about six times, and it's still sitting there.
+~ Cut it way down to just a short sorry and send that. | I'd delete the whole thing and write two lines. Sorry if I made it awkward earlier, I'm glad you're on the team. That's plenty. | Delete it. Send one line asking if she wants to get lunch. | Cut it down to two sentences: "Sorry if I was weird earlier. I'd love to get lunch sometime, no interview, I promise." Then send that and get back to work. | I cut it down to two lines that say sorry if I made it weird, and I'm glad you're here. | just write sorry | make it two sentences | write a really short one | rewrite it
+* You look over at her. She's got her headphones on, she's in the middle of something, and you can't really tell how she's doing.
+~ Ask her, Hey, was that weird earlier in the break room? | Walk over and ask her if she wants coffee tomorrow | Did she seem upset when she went back to her desk, or was she normal? | I walk over and ask her if she wants to get lunch with the team Friday. | see if she looks upset | go ask her to lunch | look over at her | go talk to her
+* You leave it there and do something else. Ten minutes later you're reading it again.
+~ Save it in drafts and go get a coffee. | Save it as a draft and leave it alone | Close the laptop and go get some water | I save it as a draft and wait till tomorrow to see if it still seems like a good idea. | save it for later | sleep on it | go for a walk | save it as a draft
+* You read it one more time. Your mom's in there four times.
+~ Ask myself why I need her to read all that | Would I want to get five paragraphs from somebody I barely know? | read it again | is it too much | why am i sending this
+* Your finger's right on the button. Then you scroll up to check it one more time, and it just keeps going. You can't do it.
+~ I send it just like it is. | Send it, who doesn't love five paragraphs about somebody else's childhood at three in the afternoon. | just send it | send it to her | hit send
+
+? She already told him where she's from, and Pete's still asking. What do you do?
+1 ~ Change the subject and ask Pete how the drive in was. | pete how was parking | ask pete about the drive | talk to pete about something else
+2 ~ Pete, she just told you, she's from Columbus. Anyway, let me show you the conference room. | She's from Columbus, Pete. | pete shes from ohio lol | Cut in: "Pete, she just told you. Columbus. Come see the demo." | yo pete she said columbus lol | Pete, that's kind of a weird thing to keep asking. | I tell Pete she just told him, she's from Columbus, and ask him how the drive in was. | omg pete stop | she said columbus, pete | pete she just told you | emiko you don't have to answer
+3 ~ Stay out of it unless she looks like she needs help, then check on her after. | Wait, then ask her after if she's okay | I stay out of it and let her handle it herself. | stay quiet | let her deal with it | wait and see what she says
+4 ~ she found the mistake in your order | emiko caught that error for you guys | she's the one who fixed your last order
+MAN warm: Oh, I'm sure she is! I was just asking her where she's from.
+~ Emiko's one of the best people on my team, Pete, and she's from Columbus. Come on, I want you to see what we've been working on. | "Emiko's from Columbus, and she's the one who's been making your account look good. You ever been out there, Pete? I hear it's a great city." | I say Emiko's one of the best people we've got and we're lucky to have her. | she's great at her job | emiko's our best person | we're so lucky to have her
+MAN amused: Me? I'm from Cleveland. Born and raised.
+~ Where are YOU from, Pete? Like really from? | "Pete, where are you really from?" | where are you from pete | what about you, where are you from | where's your family from, pete
+MAN warm: Oh, I'm just curious! I love hearing about that stuff.
+~ "Why do you ask, Pete?" | why does it matter | why do you want to know | what do you mean by originally
+MAN warm: Oh, one second, we're just chatting here!
+~ Emiko, didn't you have that thing you needed to get to? | Step in between them a little and wave Pete toward the meeting room. | "Pete, the conference room's ready, let me walk you in." | Step in between them and shake Pete's hand again | I walk up and say, "Emiko, can I borrow you for a sec?" | the meeting's starting | come on pete, let's go in | emiko i need you for a minute | let me show you around
+* She looks at you for a second, and then she looks back at Pete.
+~ Catch her eye and give her a little look | I catch her eye first to see if she wants help before I jump in. | Did she look like she wanted me to step in? | look at emiko | see if she's ok | check if she wants help

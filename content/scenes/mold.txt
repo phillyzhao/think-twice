@@ -1,0 +1,285 @@
+title: Mold
+id: mold
+region: broca
+role: citizen
+level: 2
+minutes: 6
+skills: language, number, limits, notice
+cast: landlord(Mr. Varga: old vest)
+set: hallway, day
+notes: none
+logline: There's black mold on the ceiling over your bed. Your landlord finally came up to fix it, and all he brought is a can of paint.
+before: There's black mold growing on your bedroom ceiling. You told your landlord about it in January, and in March you emailed him pictures. He never wrote back. You've been sleeping on the couch for weeks, and today he finally came upstairs.
+goal: You want him to really fix it this time, so you can sleep in your own bed.
+whatif: In this one, you live by yourself in an apartment.
+principle: Get one job and one day
+why: It's hard to argue with an exact line, a date and a number, and it's pretty easy to say yes to them. As for the ceiling, paint covers up mold but it doesn't stop it. Somebody has to find out where the water's getting in, and "soon" isn't a day.
+takeaway: He was always going to fix it. Nobody had ever given him a day.
+mission: Find the part about repairs in your lease, or the part about claims in an insurance policy. Read it twice, and write down one number from it.
+ifthen: When somebody says they'll do it "soon" | I'll ask which day, and put it somewhere they'll see it
+---
+
+== start
+(wide)
+SPARE LANDLORD
+rude angry: You talk to me like this? In my building?
+huh confused: What?
+nice warm: Yes, yes. You're a good kid.
+ask thoughtful: This I don't know. I only know the building.
+joke annoyed: This is funny to you?
+off confused: What does this have to do with the ceiling?
+quiet neutral: So? Say something.
+--
+[sound knock]
+[show tools floor]
+[LANDLORD enter]
+LANDLORD warm: Show me, where is it? Ah, but this is nothing! I thought it was something bad. I brought the good paint, ten minutes and it's finished.
+> That's Mr. Varga. He owns the building. In January that spot was as big as a quarter, and now it goes from your bed all the way to the window. Your pillow's wet again.
+GUT yell at him | let him paint it | say you've got a lawyer | show him it's wet
+? He's opening the paint, and he's going to go right over the mold. What do you say?
+* "It was as big as a quarter in January. Look at it now." <inform>
+  ~ it's gotten so much bigger | it keeps spreading | this used to be tiny | it's ten times bigger than in january
+  = candor 2, calm 1, notice 1; landlord +0; +size
+  LANDLORD thoughtful: Yes, yes, this is bigger. So I bring two cans.
+  # That's true, and he could see it. But he thinks it's a paint job, so you just told him it's a big paint job.
+* "Feel my pillow." <inform>
+  ~ it's wet, touch it | the pillow's soaked, feel it | it's dripping on my bed | there's water coming through, feel it
+  = candor 3, calm 2, notice 2; landlord +1; +leak
+  > He picks up your pillow with two fingers. Then he climbs on your chair and puts his whole hand on the ceiling. He keeps it there for a while.
+  LANDLORD thoughtful: Okay, yes, so it's a little bit wet.
+  # You can't paint water. You didn't tell him that. You had him hold it.
+* "I'm getting sick up here." <confront>
+  ~ that's black mold | this is dangerous | I could get really sick from that | are you kidding me
+  = candor 2, courage 1; landlord -1; +sick
+  LANDLORD annoyed: Sick? I'm living in this building forty-one years, and do I look sick to you?
+  # That could really be the mold, and you're right to say it. But now he's sticking up for his building, and nobody's looking at the ceiling anymore.
+* "Can you hold off till somebody looks at the roof?" <boundary>
+  ~ I think it's a leak from the roof | don't paint it yet, let's get a roofer | shouldn't we check the roof first | the water's coming from above
+  = limits 2, calm 2; landlord -1; +the_roof
+  LANDLORD annoyed: The roof? The roof is good. I was on that roof in September.
+  # You're right about the roof, and you'll be right about it later, too. But he doesn't know there's any water yet, so all he heard is that his roof's no good.
+* "Okay. You know the building better than I do." <comply>
+  ~ alright, go ahead | thanks, that's fine | let's try the paint | whatever you think is best
+  = calm 1, limits 0; landlord +1; +painted
+  > He paints over the whole thing. He's really careful, and he does all the edges. It looks great.
+  LANDLORD proud: You see? It's like new! And you were so worried about it.
+  # He does know the building. But there's water getting in from somewhere, and it's going to look great until the next time it rains.
+--
+
+== clause
+{painted} > You're both standing there looking at it when a drop of water comes right through the new paint and lands on your pillow.
+{leak} > He gets down off the chair and wipes his hand on his vest.
+{sick} > He goes to start painting. The brush comes back wet, and it's not from the paint.
+{size} > He goes to start on the corner by the window. The brush comes back wet, and it's not from the paint.
+{the_roof} > He goes to start painting anyway. A drop lands on his hand, and he looks at it.
+LANDLORD annoyed: But it's from the steam! You cook, and you take the hot shower, and you never open the window, so of course it's wet! And why do you tell me now? You should tell me in January!
+> You did tell him, on January 6, down by the mailboxes. Then you emailed him on March 3, with pictures. Today is April 7.
+> You figured this would happen, so you've got your lease with you. The part about repairs is number 12.
+> "Landlord will begin repairs within 14 days of getting written notice. Email is written notice. A conversation is not."
+> "If repairs have not begun by the 14th day, and a room cannot be used, rent is reduced by 25 percent from that day until the work is done. Tenant will keep paying the rest."
+? He says it's your fault because you told him too late. What do you tell him the lease says?
+* "I told you January sixth. So you owe me for ninety days." <confront>
+  ~ you've known since January | the clock started when I told you | you owe me from January
+  = language 1, candor 2; landlord -1; +mailboxes
+  LANDLORD sarcastic: We talk by the mailboxes every day! How am I supposed to know which one is the important one?
+  # You did tell him. But the lease says a conversation doesn't count. It has to be in writing.
+* "It says you had to have it fixed by March seventeenth." <inform>
+  ~ it had to be fixed in two weeks | you had 14 days to repair it | the repair is overdue
+  = language 2, reasoning 2; landlord +0; +begin
+  LANDLORD stern: No, no, look, it says "begin." It doesn't say finished, it says "begin."
+  > He's right, it does. But he hasn't begun, either.
+  # You've got the right day, and that's most of it. He only had to start by then, though, and he's the one who caught it.
+* "I emailed you March third. You had till the seventeenth to start." <inform>
+  ~ the notice was the email, and 14 days from that was the 17th | the reduction starts March 17 | you had until the 17th to begin
+  = language 3, reasoning 3, calm 2; landlord +2; +clause
+  > He puts his glasses on and takes the lease from you. He reads it really slowly.
+  LANDLORD embarrassed: "Email is written notice." Huh. Okay, so the email counts.
+  # That's exactly what it says. You gave him the line and the dates, and you weren't yelling, so he didn't have anything to yell about.
+* "It says I don't pay rent after March seventeenth, till it's fixed." <confront>
+  ~ I can stop paying rent | I'm withholding my rent | no repairs, no rent
+  = language 1, limits 0; landlord -2; +not_one_dollar
+  LANDLORD stern: Where does it say that? Show me where it says that, because I don't see it.
+  > You look, and it doesn't say that. It says, "Tenant will keep paying the rest."
+  # A lot of people think that, and it's how people get evicted. This lease takes a quarter off your rent. It doesn't take off all of it.
+--
+
+== lid
+{clause} > So he owes you a discount, starting on March 17. He gets out his phone and counts the weeks on the calendar with his finger.
+{begin} > So he hadn't begun by March 17, and that's when the discount starts. You both agree on that.
+{mailboxes} > You go through it together, one line at a time. The email was March 3, and he had fourteen days to start. He didn't, so he owes you a discount, starting on March 17.
+{not_one_dollar} > He makes you go through it with him, one line at a time, out loud. The email was March 3, and he had fourteen days to start. So he owes you a discount, starting on March 17.
+CALC March 17 to April 7 is 3 weeks. You both agree to call that 3/4 of a month. Your rent is $1,600 a month, and it goes down by 25%. How much comes off so far? | 300 | dollars
+right:
+  = number 3; landlord +1
+  > He does the math himself, in pencil, on the lid of the paint can. Then he underlines it.
+  LANDLORD thoughtful: Okay, yes, so it's three hundred.
+  > He stands there for a minute, looking at the number.
+wrong:
+  = number 0
+  > He does the math himself, in pencil, on the lid of the paint can. Then he turns the lid around so you can see it.
+  LANDLORD thoughtful: No, look, it's three hundred. It's four hundred for the whole month, and this is not the whole month.
+  > He looks kind of proud that he caught it. Then he just keeps standing there with the lid.
+  # 25% of 1,600 is 400, and that's for a whole month. Three quarters of that is 300. He showed you how he got it, so you both know it's fair.
+--
+LANDLORD tired: You know, my wife did all of this, the papers and the email and everything. If she was here, you have a man on the roof in two days. I saw your email, and I just, I didn't know what to do with it.
+> His wife died in October. The sign in the lobby about the recycling is still in her handwriting.
+?type He just told you why he never wrote back. You still can't sleep in your own bed. What do you say?
+* "I'm sorry about Mrs. Varga. I did email you five weeks ago, though." <honest>
+  ~ I'm sorry for your loss, but this has to be fixed | I know it's hard, and I still need the repair | I'm really sorry, but I can't keep sleeping on the couch
+  = candor 3, empathy 1, limits 1; landlord +1; +both
+  LANDLORD sad: I know, I know how long it's been.
+  # You're sorry about his wife, and you need your ceiling fixed. They're both true, so you said both. He still doesn't know what to do about it.
+* "How long were you two married?" <ask>
+  ~ tell me about her | what was she like | how did you meet | how long were you together
+  = empathy 3, notice 1; landlord +2; +married
+  LANDLORD warm: Forty-four years. She painted this hallway. You see the yellow? She picked this.
+  > He shows you some other things she picked. It takes a while, and it's nice, and the paint's drying in the can.
+  # He needed somebody to ask him that. You still don't have anybody for the roof, and neither does he.
+* "So who would she call for the roof?" <ask>
+  ~ did she have a roofer she trusted | how did she handle it | did she keep a list of people
+  = empathy 2, notice 3, limits 2; landlord +3; +cards
+  > He goes downstairs and comes back with a box of index cards, all in her handwriting. She's got two roofers in there. One card says "cheap," and one says "honest."
+  LANDLORD warm: This one, look, she put a line under it. She always liked this one.
+  # He told you she'd have had a man up there in two days. So there had to be a man.
+* "I'm sorry. Take your time, I'm okay on the couch." <comfort>
+  ~ forget about it, it's fine | take all the time you need | please don't worry about the ceiling | don't even worry about any of this
+  = empathy 2, limits 0; landlord +2; +let_go
+  LANDLORD relieved: You're a good kid, you know that? You're a good kid.
+  # You felt bad for him, and anybody would. But you're not okay on the couch, and he believed you.
+--
+
+== want
+{let_go} > He's halfway out the door when he looks up at your ceiling again, and he stops.
+{both} > He's quiet for a while. Then he gets the pencil out again.
+{married} > He puts the lid back on the paint. Then he takes it off again, and he gets the pencil out.
+{cards} > He puts the card in his vest pocket. Then he gets the pencil out again.
+{painted} > Another drop comes through the paint. You both hear it land.
+{sick} > He looks at your couch, with the blanket on it. "You're really sick?" he says.
+[LANDLORD armscrossed]
+LANDLORD neutral: Okay, so tell me what you want.
+?key He's got the pencil and the lid of the paint can, and he'll write down whatever you say. What do you tell him?
+* "The roof. I don't even care about the money." <appease>
+  ~ forget the money | keep the three hundred, just fix it | all I want is the roof | I don't need the discount
+  = empathy 2, limits 1; landlord +2; +no_date
+  LANDLORD relieved: The roof, yes. Of course. Soon.
+  > He writes "ROOF" on the lid.
+  # That was generous, and he knows it. But all he wrote down is "ROOF," and there's no day next to it.
+* "Same as Mrs. Varga would've done it, two days." <invite>
+  ~ two days, like you said | what would she do? two days | a man on the roof in two days | do it like your wife would have
+  = limits 3, notice 3, courage 1; landlord +1; +two_days, +date
+  LANDLORD hurt: Two days.
+  > He looks at the pencil for a while. You can't tell if you just did something terrible.
+  LANDLORD thoughtful: Yes. She would say two days.
+  # He told you himself how she would've done it, and you were listening. That was a risk. It's his wife.
+* "Three hundred off of May, and we're good." <honest>
+  ~ just the three hundred | give me the discount and we're even | take it off my rent | I want what the lease says
+  = language 1, number 1; landlord +1; +money_only
+  LANDLORD relieved: Three hundred, yes. This is fair.
+  > He writes it on the lid, he underlines it, and he looks really happy. Neither of you looks up.
+  # It is fair, and it's right out of the lease. But you told him you'd be good, and there's still water coming in.
+* "A roofer up there by Friday, and three hundred off of May." <boundary>
+  ~ fix the leak by Friday and take 300 off the rent | roof first, then the ceiling, and the money the lease says | a roofer by friday and three hundred off next month
+  = limits 3, language 2, number 1; landlord +2; +deal, +date
+  LANDLORD thoughtful: By Friday?
+  YOU: Yeah. By Friday.
+  # It's one job, one day and one number, and the number's right out of the lease. He can say yes to that.
+* "I want it fixed, and I'm having the city come look at it, too." <escalate>
+  ~ I'll report you to the housing department | the city will make you fix it | I'm filing a complaint | I'm calling an inspector
+  = courage 2, limits 2; landlord -3; +city
+  LANDLORD angry: So call them! Call them! You think I'm afraid of the city?
+  # You're allowed to do that, and it works. But he just asked you what you want, and he was ready to write it down.
+--
+{city} -> stairs
+
+== shake
+{landlord>-3} LANDLORD warm: Good, good, so we shake hands. Me and my wife, we never needed all this paper, not with good people.
+{landlord<=-3} > He's still mad at you, and he just wants this to be over.
+{cards} > You can still see the top of that index card in his vest. It says "honest."
+{married} > He's got his other hand flat on the yellow wall.
+> He holds his hand out for you to shake. You can see his phone in his vest pocket. There's a little red number on it. It says 214.
+? He's got his hand out, and he's got 214 emails he hasn't read. What do you do?
+* "Can we tape it up in the lobby, next to the recycling sign?" <act>
+  ~ let's hang it up downstairs | put it on the wall where everybody can see | let's post it by the mailboxes | stick it next to your wife's sign
+  = notice 1, limits 1; landlord -2; +in_lobby
+  LANDLORD hurt: No. That one is my wife's.
+  > He doesn't say anything for a minute. You didn't mean it like that.
+  # You wanted it somewhere he'd have to see it, and that's the right idea. But that's the last thing in the building with her handwriting on it.
+* Shake his hand. "Okay. Deal." <comply>
+  ~ I shake on it | deal | that's good enough for me | okay, we have a deal
+  = empathy 2, calm 1; landlord +2; +handshake
+  > He shakes your hand for a really long time.
+  # He means it. He meant it in January, too, by the mailboxes.
+* "Can you leave the lid on your kitchen table?" <fix>
+  ~ put it where you'll see it | write it on the lid and keep it on the table | can you stick it on your fridge | put the lid by your front door
+  = limits 2, notice 3, judgment 3; landlord +1; +on_lid
+  LANDLORD suspicious: On the table? Where I eat?
+  YOU: Yeah. So you see it every time you eat.
+  > He thinks about that. Then he gets the pencil and goes over all of it again, really big.
+  # He's not a liar, and he's not lazy. He doesn't read his email. So you put it where he'd have to move it to eat his soup.
+* "Let me email you all of that first, so we both have it." <inform>
+  ~ let me put it in writing first | I'll write it down so we both have it | I'll send you a message right now | can I email you what we said
+  = language 2, limits 1; landlord +0; +emailed
+  > You send it while he's standing there. His vest buzzes. He doesn't look down. Now it says 215.
+  # With anybody else, that's exactly what you'd do. And if you ever end up in front of a judge, you'll be glad you did. He's still not going to read it.
+* "Can you sign something, with a witness? It's nothing personal." <boundary>
+  ~ I want a signature | handshakes don't count | I don't do verbal agreements | let's get somebody to witness it
+  = limits 2, judgment 1; landlord -2; +signed
+  LANDLORD hurt: A witness? I live right downstairs from you, and you need a witness?
+  > He signs it, but he doesn't look at you when he does it.
+  # You got it in writing, and that's good. It was personal to him, though, and you both heard it.
+--
+{landlord<=-3} -> stairs
+{date & on_lid & !let_go} -> honest_roof
+{date & signed & !let_go} -> honest_roof
+-> couch
+
+== honest_roof
+[set hallway morning]
+[music hopeful]
+{deal} > It's Friday, 7:55 in the morning.
+{two_days} > It's two days later, 7:55 in the morning.
+> Somebody's coming up the stairs with a ladder, and it's banging into everything.
+[LANDLORD enter]
+{cards} LANDLORD proud: This is Ernie, he's the one on the card! My wife really liked him.
+{!cards & deal} LANDLORD proud: You see? I told you Friday, so it's Friday!
+{!cards & two_days} LANDLORD proud: You see? Two days!
+{leak} > The roofer puts his hand on the ceiling, just like Mr. Varga did. "Yep," he says. "That's wet."
+{painted} > The roofer looks at the new paint. "Who did this?" he says. Mr. Varga looks at the floor.
+{on_lid} > Mr. Varga's got the lid of the paint can under his arm. There's a soup stain on it.
+{signed} > Mr. Varga's got the paper you made him sign. He shows it to the roofer, and he shows it to you. "Signed," he says.
+{two_days} > The roofer says he had to move two other jobs to be here. Mr. Varga told him it was for his wife.
+{deal} > Your rent for May is thirteen hundred dollars. He took off the whole three hundred, and he didn't even argue about it.
+{two_days} > He took the three hundred off of May, too. You never even asked him. It was on the lid.
+LATER: It was one cracked piece of metal by the chimney, and it cost him eighty-five dollars. You're sleeping in your own bed. He still doesn't read his email. When you need something, you write it on something big.
+END The roof got fixed
+
+== couch
+[LANDLORD exit]
+[weather rain]
+> It rains on Thursday. You lie there on the couch and listen to it.
+{painted} > By the weekend there's a bubble in the new paint. By Monday it's as big as a dinner plate.
+{money_only} > Your rent for May is thirteen hundred dollars. He was right on time with that.
+{no_date} > You run into him by the mailboxes. "The roof," he says, and he points at you, and he keeps walking.
+{let_go & !no_date} > You run into him by the mailboxes. "You said you're okay on the couch," he says, and he's not being mean. He really thought you were.
+{let_go & no_date} > The next time you see him, he goes, "You said you're okay on the couch," and he's not being mean. He really thought you were.
+{cards} > The roofer's card is on his kitchen table, under some other stuff. He keeps meaning to call.
+{handshake} > He remembers that you shook on it. He tells people about it. He just can't really remember what it was you agreed on.
+{emailed} > Your email's in there somewhere. It says 231 now.
+{in_lobby} > The recycling sign's got a piece of plastic over it now, so nobody can touch it.
+{married} > He waves at you when he sees you. He always stops to talk now. He never brings up the roof.
+[LANDLORD enter]
+LANDLORD warm: Soon, soon! I didn't forget about it, don't worry!
+LATER: The next time it rains, a piece of the ceiling comes down, right where your pillow goes. It doesn't hit you. You're on the couch.
+END You're still on the couch
+
+== stairs
+[set hallway day]
+[music dark]
+{!city & date} > The day he wrote down comes and goes, and there's no roofer. He won't answer your emails or your knocks. So you end up calling the city.
+{!city & !date} > Two weeks go by, and he won't answer your emails or your knocks. So you end up calling the city.
+> The city sends an inspector on a Wednesday. He's really polite. He writes stuff down for forty minutes, and he takes a lot of pictures.
+{cards} > He asks Mr. Varga if he's got a roofer. Mr. Varga gets an index card out of his vest, and then he puts it back.
+[LANDLORD turnaway]
+LANDLORD cold: Now you have your ceiling.
+LATER: It gets fixed, and it gets fixed right, and it costs him eleven hundred dollars. You're back in your own bed. When he sees you in the lobby now, he turns around and goes up the back stairs. He's seventy-six, and it takes him a really long time.
+END It's fixed, and he won't talk to you

@@ -1,0 +1,395 @@
+title: Your Review
+id: your-review
+region: amygdala
+role: colleague
+level: 2
+minutes: 5
+skills: calm, perspective, candor, judgment
+cast: gwen, farah
+set: bossoffice, day
+notes: none
+logline: It's your yearly review. Your manager has to read you something your coworkers said about you, and it's not nice.
+before: You're the one at work who catches all the mistakes, and you're kind of proud of that. You run a small team, and Farah's the best person on it. She used to send you all her slides before they went out. She hasn't sent you any in a while, but you figured she was just busy.
+goal: You want to get through this without losing it, and you want to know if any of it's true.
+principle: Find the part that's true
+why: You can't do much with a word like "difficult." You can do something with one thing you really did. And when it stings, it helps to talk to yourself as "you," the way you'd talk to a friend (Kross, 2014). After that, skip the big apology. Do the next one differently, and let them notice.
+takeaway: You can be right about the chart and still be kind of a jerk about it.
+mission: Ask someone you work with, "What's one thing I do that makes your job harder?" Then say thank you, and that's it.
+ifthen: When someone tells me something bad about myself | I'll find one thing I really did, and do that one thing differently the next time
+---
+
+== start
+[GWEN sit]
+SPARE GWEN
+rude cold: Okay. I'm not gonna write that down.
+huh confused: Sorry, what?
+nice tired: Thank you. I hate doing these.
+ask neutral: I can't answer that. I'm sorry.
+joke amused: Ha. Okay. We still have to do this, though.
+off confused: I'm not sure what that has to do with it.
+quiet curious: You okay? We can take a minute.
+--
+{the_compliment:kept} GWEN warm: And you're really good with Harlow. I already told you that, so I'm not gonna say it twice.
+GWEN neutral: This is the part nobody likes, so I'm just gonna read it to you.
+> Gwen's got a form in front of her with what people wrote about you this year. Nobody signs it, and she's not allowed to help you guess.
+{far_gwen} GWEN neutral: And I know you and I haven't had the best couple of months. That's not in here, okay?
+GWEN neutral: It says, "People find you difficult."
+> Your face gets really hot.
+?type Somebody at work said you're difficult, and your boss just read it out loud. What do you say?
+* "That's fair. I can work on that." <own>
+  ~ got it, I'll do better | thanks for the feedback | noted | I'll fix that | okay, I'll work on it
+  = calm 2, candor 0; gwen +0; +file
+  GWEN confused: I mean, what are you gonna work on, though?
+  > You don't know. You just want this to be over.
+  # It sounds like you took it well. But you don't know what you said yes to, so there's nothing you can really do about it.
+* "Can you give me an example?" <ask>
+  ~ what did I do, specifically | like when | when was I difficult | like what?
+  = perspective 2, calm 2; gwen +0; +file
+  GWEN tired: I can't, cause if I give you one, you're gonna know who it was.
+  # It's a good question, and most of the time it's the right one. She just isn't allowed to answer it.
+* "Do you think I'm difficult?" <ask>
+  ~ is that what you think | what about you, gwen | do you think that's true | am I difficult to work with, for you
+  = perspective 3, candor 2, calm 1; gwen +1; +asked_her
+  > She wasn't expecting that. She takes her glasses off.
+  GWEN pained: Sometimes. Yeah.
+  # That one hurt. But she can't talk about anybody else on that form, and she can talk about herself.
+* "I'm the one who reads the slides." <defend>
+  ~ I have high standards | somebody has to say it | I'm not difficult, I'm careful | I'm the only one who actually reads stuff before the meeting
+  = candor 2, calm 0; gwen -1; +only_one
+  GWEN thoughtful: Yeah, and that might be true, too.
+  # It might be. But she said "too." There's something else she's trying to tell you, and you went right past it.
+--
+{file} -> water
+
+== comments
+{asked_her} GWEN thoughtful: Okay, so this isn't on here, but I'll tell you something I saw.
+{only_one} GWEN neutral: Okay, so let's talk about something you read.
+GWEN neutral: So a couple weeks ago Farah sent around her slides, and you sent her back forty-one comments.
+> There was a pie chart on slide nine, and it added up to a hundred and seven percent. It was eleven o'clock on a Friday night when you did those, and she was showing them on Monday at nine. Gwen's looking for that one.
+? She's about to read it out loud, and you remember it. What did you write on Farah's pie chart?
+* "No." <refuse>
+  ~ just no | nope | wrong | no.
+  = perspective 0, candor 1; gwen -1; +wrote_no
+  GWEN neutral: And on number twelve, all you wrote was, "No."
+  # It's short, and you were right. But it doesn't tell her what's wrong, and it sounds a lot worse when somebody else reads it.
+* "Can we look at this one together?" <invite>
+  ~ want me to help you with this one | let's go over this one | hey, can we talk about slide nine | I can help with this, let me know
+  = perspective 3, candor 1; gwen +0; +wrote_nice
+  GWEN neutral: And number twelve was actually really nice. It's more like, the other forty.
+  # You were trying to be nice about it. But you didn't tell her what was wrong, so she had till Monday to wonder.
+* "This is 107%. Fix please." <inform>
+  ~ adds up to 107 | fix this | the math is off | needs to be 100
+  = perspective 2, candor 3; gwen +0; +wrote_fix
+  GWEN neutral: And on number twelve you wrote, "This is a hundred and seven percent. Fix please."
+  # It's not cute, but she knew exactly what was wrong, and it took her ten seconds to fix. That one was fine. There were forty more.
+* "Did you even check this?" <blame>
+  ~ who checked this | did anybody look at this | come on farah | seriously?
+  = perspective 0, candor 1; gwen -1; +wrote_check
+  GWEN neutral: And on number twelve you wrote, "Did you even check this?"
+  # You were asking about the chart. What she read is that she's bad at her job.
+--
+{wrote_no} > She turns the page around so you can see it. It's just sitting there by itself.
+{wrote_check} > You remember typing that. You thought it was a normal question.
+{wrote_fix} > You still don't really see what's wrong with that one.
+{wrote_nice} > She turns the page. Number thirteen just says "font."
+GWEN thoughtful: So she fixed it, and it's a way better chart now. But then she stopped sending them to you.
+GWEN thoughtful: She sends them to Bram now, and Bram just tells her they're great.
+GWEN neutral: And she never said anything about it, by the way, I just saw it in the file.
+-> pie
+
+== water
+[show laptop table]
+[GWEN stand]
+GWEN neutral: Okay. So I'm gonna go get some water. Farah's slides from a couple weeks ago are open on there, with all the comments, and I'm gonna be gone for like four minutes.
+> She turns her laptop around so you can see it, and then she leaves.
+[GWEN exit]
+> You scroll through them. You were right, every single time.
+LOOK 3 Farah's slides are on Gwen's screen, and the comments are all from you. Pretend you're Farah, and you just opened these. What would make you stop sending them?
+* You're right in every one of them. @laptop
+  # You are. You check a few again, just to make sure. Nobody ever said you were wrong, though.
+* There are forty-one of them. ! @laptop
+  = perspective 2
+  # You remember ten. You were just going through it, and you typed whatever you saw.
+* She never answered any of them. @laptop
+  # It looks like she's mad. She just fixed them, one at a time, till two in the morning.
+* They're all from the same Friday night. ! @laptop
+  = perspective 2
+  # The first one's from 11:04, and the last one's from 11:52. She was showing these to people on Monday at nine, so that was her whole weekend.
+* About half of them are questions. @laptop
+  # Real ones, like "Is this from May?" Nobody minds those.
+* Number twelve is one word long. ! @laptop
+  = perspective 2, notice 1
+  # It says "No." It's on a pie chart that adds up to a hundred and seven percent, and it doesn't tell her that.
+> All you wrote on number twelve was "No." It's on a pie chart that added up to a hundred and seven percent. She fixed it, and it's a way better chart now.
+> There's a newer set of slides on there, too, from last week, and she never sent you those. There's one comment, and it's from Bram. "Looks great!!"
+[GWEN enter]
+> Gwen comes back. She forgot the water.
+GWEN curious: So, um, did you see anything? She never said a word about it, by the way.
+[GWEN sit]
+
+== pie
+(close GWEN)
+? Farah sends her slides to Bram now, because of those comments. What do you say to Gwen?
+* "I'll go tell her I'm sorry. She's in till five." <apologize>
+  ~ I'll apologize to her today | I need to go talk to farah | let me go make it right with her | I feel awful, I'm gonna tell her
+  = candor 1, judgment 0; gwen -1; +going
+  {!file} GWEN nervous: Okay, just, don't make it a whole thing, cause she doesn't know I'm telling you this.
+  {file} GWEN nervous: Okay, just, don't make it a whole thing, cause I was getting water.
+  # You feel bad and you want to fix it today. But she never told anybody it bothered her, so now she's going to wonder who's been talking about her.
+* "In my defense, it was a hundred and seven percent." <joke>
+  ~ in my defense, the pie was wrong | that's too much pie | well somebody had to say it | I was right though
+  = candor 2, calm 2; gwen +1; +joked
+  [GWEN laugh]
+  GWEN amused: I know! I know it was.
+  > You both laugh a little longer than it deserves.
+  # It's funny, and she needed that. But she already knows you were right about the chart.
+* "Forty-one's kind of a lot, right?" <reflect>
+  ~ that was too many | I overdid it | I should've just talked to her | I can see how that was a lot
+  = candor 2, perspective 3, calm 1; gwen +2; +owned
+  GWEN amused: It's a lot! And she got them all at once, on a Friday night.
+  # You didn't take back the chart, and you didn't beat yourself up. You just found the part that's true.
+* "I'm way harder on my own stuff." <deflect>
+  ~ I'm a perfectionist | I have high standards for everyone | I just want the work to be good | I'm like that with everybody
+  = candor 1, perspective 0; gwen -1; +own_stuff
+  GWEN tired: I hear that one a lot.
+  # It's probably true. A lot of people say it, though, and it doesn't do anything for Farah.
+--
+
+== second_box
+{going} > She looks a little worried. Then she looks at the clock.
+{joked} > She waits a second, in case you've got anything else. Then she looks at the clock.
+{owned} GWEN amused: You wanna know what mine said this year?
+{owned} > Her boss does hers. His name's Hollis, and he reads them out loud.
+{owned} GWEN tired: It said I'm cold. And I'm like, okay, when? And he had a list.
+{owned} > She's laughing. Then she looks at the clock.
+{own_stuff} > She writes something down. You can't read it from here. Then she looks at the clock.
+GWEN neutral: All right, and then there's one more. It says, "Negative in meetings."
+> You know what that one is. Bram wanted everybody to get a new app for receipts, and you asked who was paying for it. That's all you said.
+GWEN tired: And HR wants these by five, so.
+? It's 4:40, and you don't think that one's fair. What do you say?
+* "Can I come back to that one tomorrow?" <wait>
+  ~ let me think about it | can we talk about it tomorrow | I'd like some time before I respond | give me a day
+  = calm 3, judgment 1; gwen +1; +later, +practice
+  GWEN surprised: Sure. Yeah, of course. Nobody ever asks me that.
+  > She has to turn it in tonight, though, so it goes in the way it is. She says you can add a note.
+  # Most of the time that's a smart thing to ask for. But she told you it's due at five, and it isn't even true.
+* "That's not fair. I asked who was paying for the app." <defend>
+  ~ I just asked one question about the app | is that about the app? all I did was ask about the money | let me explain that one | I only asked who was paying
+  = candor 3, judgment 2, calm 1; gwen +1; +thorough
+  > She doesn't answer right away. She's looking at the form. That one's in her own handwriting.
+  GWEN embarrassed: You know what, somebody else did that exact same thing, and I put "thorough."
+  # You explained yourself, and this time you should have. It was one plain fact, and she was in that meeting, so she could check it.
+* "I was a little short with Bram that day." <own>
+  ~ yeah, that's probably true | okay, I'll be more positive | you're right, I'll work on it | I can be kind of negative
+  = calm 1, candor 0; gwen +0; +took_it_all, +practice
+  GWEN confused: Were you? Cause I was in that meeting.
+  > You say yeah, probably. So she leaves it.
+  # It feels good to admit to something. But you just admitted to something that didn't happen, and it's going to be on there all year.
+* "That one's bullshit. I asked one question." <confront>
+  ~ that's completely unfair | I totally disagree | that's not true and I can prove it | no way
+  = candor 2, calm 0; gwen -1; +bs
+  GWEN neutral: Well, I'm not gonna write that down.
+  # You're right about this one. But all she heard is that you're mad, and she needs something she can put on a form.
+--
+{practice} -> practice_run
+
+== thursday
+[set office evening]
+[music none]
+[show printer]
+SPARE FARAH
+rude cold: Okay. I'm gonna go home.
+huh confused: Sorry?
+nice neutral: Oh. Thank you.
+ask neutral: I'm not sure. You'd have to ask Bram.
+joke confused: Was that a joke? Sorry. It's been a long day.
+off confused: Sorry, I think I missed something.
+quiet nervous: Um. Is there something wrong?
+--
+{going} > You told Farah you were sorry on Tuesday. "Oh! No, it's fine," she said. Then she asked you if Gwen said something.
+{thorough} > It's Thursday, almost six. Gwen changed it to "thorough," and you've been thinking about that word for two days.
+{bs} > It's Thursday, almost six. "Negative in meetings" went in on Tuesday, exactly like that, and you keep thinking about it.
+> Farah's packing up. She's showing her slides to Harlow, your biggest customer, at nine tomorrow, and she's going straight there from home. There's a copy sitting on the printer, and Bram wrote "looks great!!" on it.
+> You're just there to get your own stuff. Slide six adds up to a hundred and twelve percent.
+[FARAH stand]
+GUT tell her | tell Bram | fix it | leave it alone
+?key You got told you're difficult two days ago, and she didn't show you these. What do you do about slide six?
+* Text Bram a picture of slide six. <deflect>
+  ~ text bram, he can call her | let bram handle it | tell bram about the mistake | have bram tell her | she trusts bram, so go to him
+  = judgment 1, calm 1; +via_bram
+  > "Oh, good catch," Bram writes back. "I'll let her know."
+  # You found a way for nobody to be mad at you. Now it's up to Bram, though, and you know how Bram is with stuff you found.
+* Fix the number, and put the slides back. <fix>
+  ~ just change it myself | quietly correct it | open the file and fix slide six | fix it and don't tell anybody
+  = judgment 1, candor 0, calm 1; +fixed
+  > You fix it in the file, and you print it again. It takes you two minutes. Nobody's going to get hurt, and nobody's going to call you difficult.
+  # You were trying to spare her. But it's her name on those slides, and she doesn't know what they say anymore.
+* Circle it in red, and leave it on her desk. <act>
+  ~ put a sticky note on it | mark it and put it on her keyboard | leave her a note about slide six | write it on the printout
+  = candor 2, judgment 1; +red_circle
+  [FARAH exit]
+  > You circle it, and you wait till she's gone. Then you put it right in the middle of her keyboard. That's one comment. It feels pretty good.
+  # It's clear, and it's only one. But she's going straight to Harlow in the morning, so she won't see her desk till noon.
+* Tell her she's gotta fix slide six. <confront>
+  ~ tell farah about slide six | just say it, one sentence | hey farah, slide six is off | let her know the numbers don't add up | go over there and tell her
+  = candor 3, perspective 2, calm 1; +told_her
+  > "Slide six adds up to a hundred and twelve," you say. She stops with one arm in her coat.
+  # It's one thing, and you said it to her face. That's a lot better than forty-one.
+* Tell her good luck tomorrow, and go home. <withdraw>
+  ~ say nothing about it | bram already signed off on it | leave it | it's not my business | let it go out like that | she sent it to bram, not me
+  = calm 1, candor 0; +left_it
+  > You pick up your stuff, and you tell her good luck on your way out. "Oh! Thank you," she says. She looks surprised.
+  # You got told you're too much, so this time you were nice. But Harlow's going to see that slide at nine in the morning, and you're the only one who knows.
+--
+{left_it} -> smiley
+{via_bram} -> bram_still
+{fixed} -> bram_still
+{red_circle} -> bram_still
+-> resist
+
+== practice_run
+[set meeting evening]
+[music none]
+[FARAH stand]
+SPARE FARAH
+rude cold: Okay. I'm gonna go home.
+huh confused: Sorry?
+nice neutral: Oh. Thank you.
+ask neutral: I'm not sure. You'd have to ask Bram.
+joke confused: Was that a joke? Sorry. It's been a long day.
+off confused: Sorry, I think I missed something.
+quiet nervous: Um. Is there something wrong?
+--
+{going} > You told Farah you were sorry on Tuesday. "Oh! No, it's fine," she said. Then she asked you if Gwen said something.
+{later} > It's Thursday, ten after five. You've been working on your note about the app thing for two days. It's three pages now.
+{took_it_all} > It's Thursday, ten after five. You haven't said anything in a meeting for two days. Nobody's asked you why.
+> Farah's showing her slides to Harlow, your biggest customer, at nine in the morning, so she's practicing on six of you. Slide six comes up. It adds up to a hundred and twelve percent.
+> "Love it," Bram says. He's got his feet up on a chair.
+FARAH nervous: Okay, so, um, that's it. Does anybody see anything?
+> She looks at everybody except you.
+?key She asked if anybody sees anything, and nobody's saying a word. What do you do about slide six?
+* "Slide six adds up to a hundred and twelve." <inform>
+  ~ the numbers on slide six are off | slide six doesn't add up | I think there's a mistake on six | check slide six, it's over a hundred
+  = candor 3, perspective 0; +in_front
+  FARAH neutral: Okay. Thank you.
+  > "I was just about to say that," Bram says.
+  # You were right, and she did ask. But that's six people watching her get one more comment from you.
+* Text Bram under the table. "Slide six?" <deflect>
+  ~ text bram, he can tell her | let bram handle it | send bram a message about it | she trusts bram, so go to him
+  = judgment 1, calm 1; +via_bram
+  > Bram looks at his phone. Then he looks at slide six for a really long time. He gives you a thumbs-up.
+  # You found a way for nobody to be mad at you. Now it's up to Bram, though, and you know how Bram is with stuff you found.
+* Wait till they're all out the door, and then tell her. <wait>
+  ~ tell her after, when it's only us | hang back and tell her alone | catch her when everybody's gone | say it to her in private after the meeting
+  = candor 2, perspective 3, calm 1; +told_her
+  > It takes them forever to leave. "Slide six adds up to a hundred and twelve," you say. She stops with one arm in her coat.
+  # It's one thing, and nobody heard it but her. That's a lot better than forty-one.
+* "That was really good. Good luck tomorrow." <praise-work>
+  ~ looks great | nope, it's perfect | great job, farah | say it's good and go home
+  = calm 1, candor 0; +left_it
+  FARAH surprised: Oh! Thank you.
+  # You got told you're negative in meetings, so this time you were nice. But Harlow's going to see that slide at nine in the morning, and you already saw it.
+* Fix it in the file tonight, after she goes home. <fix>
+  ~ I'll quietly correct it later | open the file tonight and fix slide six | fix it and don't tell anybody | change the number myself
+  = judgment 1, candor 0, calm 1; +fixed
+  > It takes you two minutes. Nobody's going to get hurt, and nobody's going to call you negative.
+  # You were trying to spare her. But it's her name on those slides, and she doesn't know what they say anymore.
+--
+{left_it} -> smiley
+{via_bram} -> bram_still
+{fixed} -> bram_still
+{in_front} -> bram_still
+
+== resist
+(two FARAH)
+FARAH neutral: Oh! No, thank you. Bram already looked at it. He said it's great.
+{wrote_no} FARAH cold: Last time you just wrote "No."
+{file} FARAH cold: Last time you just wrote "No."
+{wrote_check} FARAH cold: And I did check it this time. Twice.
+{wrote_fix} FARAH cold: Is it just the one? Or is there, like, a list?
+{wrote_nice} FARAH cold: You really don't have to look at it with me, I know you're super busy.
+? She's being very polite, and she isn't looking at you. What do you say?
+* "Bram didn't add it up." <blame>
+  ~ bram tells everybody it's great | bram didn't even look at it | you can't go by bram | did bram check the math?
+  = candor 1, perspective 0; farah -2
+  FARAH cold: He's been really helpful, actually.
+  # It's true. But he's been nice to her for two weeks, so now she's sticking up for him.
+* "I can show you. It's two minutes." <fix>
+  ~ let me show you | I can fix it with you right now | want me to help | scoot over, I'll show you
+  = calm 1, perspective 1; farah -1
+  FARAH neutral: No, I'm good! I've got it. Thank you, though.
+  # You wanted to help. But she's had forty-one helpful things from you already, and she's trying to go home.
+* "Okay. It's just slide six. I'll let you go." <withdraw>
+  ~ that's all, have a good night | it's up to you, I just wanted you to know | it's your call, good night | just the one, see you tomorrow
+  = perspective 3, calm 2, judgment 1; farah +2; +let_her
+  > You go back to your desk. A few minutes later her coat's on her chair again, and she's got slide six open.
+  # You told her, and then you let it be hers. She still didn't say thank you, and that's okay.
+* "I was kind of a jerk about the last ones." <own>
+  ~ forty-one was too many, sorry | I know I was a lot last time | I was rude about it before, this is only slide six | sorry about last time, it's just one thing
+  = candor 3, perspective 2; farah +1; +let_her
+  FARAH surprised: Oh. Um. Okay.
+  > She sits back down, and she opens the file. She waits till you're gone to look at it.
+  # That was hard to say, and it's true. Now you both know it, so neither of you has to be so polite.
+--
+{going} -> bram_still
+{let_her & thorough} -> slides
+{let_her} -> on_paper
+-> bram_still
+
+== slides
+[set office day]
+[music hopeful]
+> Harlow loves it. Farah doesn't say anything to you about slide six. On Tuesday there's an email from her, though, with nine slides in it.
+> You get your copy of the review back, too. "Negative" is crossed out, and Gwen wrote "thorough."
+[GWEN enter]
+GWEN amused: I left "difficult" on there, by the way. But I wrote "worth it" next to it.
+{owned} YOU: Does yours still say cold?
+{owned} GWEN amused: Oh, yeah. That one's staying.
+{wrote_no} LATER: You write four comments on Farah's slides. Her email had said, "Please use full sentences."
+{file} LATER: You write four comments on Farah's slides. Her email had said, "Please use full sentences."
+{wrote_fix} LATER: You write four comments on Farah's slides. Her email had said, "Please use full sentences."
+{wrote_check} LATER: You write four comments on Farah's slides. Her email had said, "Yes, I checked it. Twice."
+{wrote_nice} LATER: You write four comments on Farah's slides. Her email had said, "Ten comments, max."
+END Farah sends you her slides again
+
+== on_paper
+[set office day]
+[music none]
+> Harlow loves it. On Tuesday there's an email from Farah with nine slides in it. You write four comments, and you count them.
+> You get your copy of the review back, too. It still says "Negative in meetings," and it's going to say that all year.
+{later} > You did write a note. HR stapled it to the back.
+[GWEN enter]
+{bs} GWEN tired: I didn't know what to put. You just said it was bullshit.
+{took_it_all} GWEN confused: You told me it was fair, though. And I'm sitting there like, say something.
+{later} GWEN tired: I don't think anybody actually reads the notes. I should've told you that, I'm sorry.
+LATER: That Friday Harlow wants somebody to run their meetings, and Gwen's boss picks Bram. "He's so positive," he says.
+END It's still on your review
+
+== bram_still
+[set office day]
+[music none]
+{fixed} > At nine-thirty somebody from Harlow asks about slide six. Farah looks at it for a really long time. "I don't know," she says. "That's not my number."
+{fixed} FARAH cold: Next time can you please just tell me?
+{via_bram} > Bram tells Farah about slide six that night. He tells her he caught it.
+{via_bram} FARAH happy: Bram's so good at this stuff.
+{in_front} > She fixes it that night, and Harlow loves it. Bram tells everybody how you two caught it.
+{told_her & going} > She fixes it, and Harlow loves it. She thanks you, very politely. She was very polite about the apology, too.
+{red_circle} > Harlow catches it at nine-thirty. She gets back to her desk around noon, and there's your red circle.
+{red_circle} FARAH cold: You could've just told me. I was right there.
+{told_her & !going} > She fixes it, and Harlow loves it. You only find out because Bram's telling everybody how great it went.
+{fixed} LATER: She puts a password on her slides after that. She gives it to Bram.
+{via_bram} LATER: She sends all of them to Bram now. He tells her they're great, and then he comes over and asks you, real quick, if the numbers look right.
+{red_circle} LATER: She still sends her slides to Bram. The one with the red circle is pinned up over her desk.
+{told_her} LATER: She still sends her slides to Bram. He still tells her they're great.
+{in_front} LATER: She does another practice run the next week. You hear about it from Bram. He says it went great.
+END She still sends them to Bram
+
+== smiley
+[set meeting day]
+[music dark]
+{!practice} > Harlow catches it at nine-thirty, in front of nine people. Farah asks Bram how he missed it. She doesn't ask you, because nobody knows you saw it.
+{practice} > Harlow catches it at nine-thirty, in front of nine people. "Did nobody see that?" Farah asks all of you. Nobody says anything, and you don't, either.
+> You're not difficult anymore. You say "love this" in meetings. You put smiley faces on everything.
+GWEN thoughtful: You've been really quiet lately. Is everything okay?
+LATER: The next time you see a wrong number, you don't even slow down. It gets pretty easy.
+END You stopped saying anything

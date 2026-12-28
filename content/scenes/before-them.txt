@@ -1,0 +1,356 @@
+title: Who Were You Before
+id: before-them
+region: precuneus
+role: partner
+level: 2
+minutes: 6
+skills: candor, courage, perspective, notice
+cast: dev, remy
+set: bar, evening
+notes: none
+logline: Your friend Dev asks what you do that's just for you. You can't think of anything.
+before: You and Remy, your partner, have two kids, Cal, who's 15, and Dot, who's 7. You used to play guitar in a band with Dev, your oldest friend, and you haven't really played in ten years. Tonight Remy's home with the kids, and it's just you and Dev, for the first time in months.
+goal: You want to figure out what you even like anymore, and get a little of it back.
+principle: Say that you want it
+why: Most people who give things up for their family do it a little bit at a time, so nobody notices, including them. Then one day they add it all up and look for somebody to blame. It's a lot easier to say yes to one specific thing, with what it'll cost, than to a complaint.
+takeaway: Nobody took it from you. You're the one who gave it up, so you're the one who has to ask for it back.
+mission: Pick one hour this week to do something that's just for you. Tell the person who'll have to cover for you.
+ifthen: When I catch myself adding up everything I gave up | I will ask for one specific thing back
+---
+
+== start
+[show beer table]
+{far_dev} DEV neutral: I didn't think you were actually gonna come, honestly.
+DEV playful: Okay, question. Forget the kids, forget work, forget Remy. What do you do?
+YOU: What do you mean, what do I do?
+DEV curious: Like for you. What do you do that's just for you?
+> You start to answer, and you've got nothing.
+SPARE DEV
+rude hurt: Damn. Okay.
+huh confused: What?
+nice warm: Aw, man. Love you too. You're buying.
+ask amused: Dude, how would I know?
+joke amused: Okay, that's pretty good.
+off confused: What are you talking about right now?
+quiet curious: Hello? You still with me?
+--
+? "What do you do that's just for you?" Dev says. What do you tell him?
+* "I mean, I listen to podcasts in the shower. Does that count?" <joke>
+  ~ I take long showers | does sleeping count | I watch TV standing up | I sleep, sometimes | podcasts, I guess
+  = candor 2, courage 1; dev +1; +podcasts
+  DEV curious: Okay, that's something. Podcasts about what?
+  YOU: Parenting.
+  # It's funny, and it's also kind of sad, and he heard both. You did kind of answer so you wouldn't have to think about it, though.
+* "I've been getting back into running." <lie>
+  ~ I run | I go to the gym | I've been meaning to paint | I read a lot | I've been running
+  = candor 0; dev -1; +i_run, +ducked
+  DEV suspicious: Since when do you run?
+  # You ran twice in March. You just said it because saying "nothing" felt bad.
+* "I used to have a really good answer for that." <deflect>
+  ~ I used to do stuff | I used to play | I had hobbies once | I was more fun before
+  = candor 2, courage 2; dev +1; +used_to
+  DEV sad: Yeah. I remember.
+  # He does remember. It was a good line, and it kind of let you skip the question. He asked about now.
+* "Huh." <wait>
+  ~ I don't know | nothing, I think | I can't think of anything | wow, I don't know | nothing
+  = candor 3, notice 2; dev +1; +blank
+  > You sit there for a really long time.
+  DEV surprised: Whoa. Okay. Dude, I was just making conversation.
+  # You had nothing, so that's what you said. Most people would've come up with something.
+* "I've got kids, Dev. That's kinda how it works." <defend>
+  ~ I don't have time for that | that's what having kids is | you'll understand when you have kids | I'm a parent
+  = candor 1; dev -1; +got_kids, +ducked
+  DEV neutral: My sister's got three kids and she plays softball.
+  # Nobody can really argue with "I have kids." But he wasn't saying anything bad about your kids. He was asking about you.
+--
+
+== band
+{i_run} > He looks at your shoes. You change the subject.
+{podcasts} DEV sad: That's the saddest thing I ever heard, man.
+{got_kids} > You both drink your beer for a while.
+{used_to} > He turns his bottle around a couple of times.
+{blank} > He slides the peanuts over to you.
+{!ducked} DEV sad: You used to play, though. You used to play like all the time.
+{ducked} DEV sad: You used to show up at my house at like ten at night with a guitar.
+> You two had a band, a long time ago. You did two weddings and a bowling alley.
+{!ducked} DEV proud: We were so bad, man. We were so, so bad. It was the best.
+{!ducked} DEV curious: So what happened? Like, who made you quit?
+{ducked} DEV curious: I never got that. Like, who made you quit?
+> Ten years ago you told him it was your wrist. There's never been anything wrong with your wrist.
+?type "Who made you quit?" Dev says. What do you tell him?
+* "Nobody. I missed one practice, and then I kept missing them." <minimize>
+  ~ it just happened | that's growing up | I got busy, that's all | life got in the way | it's just life, you know
+  = candor 2, perspective 1; dev +0; +just_life, +excuse
+  DEV thoughtful: Okay, but ten years, though?
+  # That's how it went, and it sounds like it just happened to you. He's been wondering about it for ten years, and he still doesn't know.
+* "I had two kids. I sold my amp, and that was it." <blame>
+  ~ the kids, I guess | the kids came along | parenthood took over | Cal and then Dot | we had kids
+  = candor 2, perspective 1; dev +0; +blame_kids, +excuse
+  DEV amused: Dude, Dot's seven. I don't think Dot even knows you had a band.
+  # You did sell it, and nobody asked you to. When you tell it like that, though, it's the kids' fault.
+* "There's nothing wrong with my wrist." <honest>
+  ~ it wasn't my wrist | it was never my wrist | I told you it was my wrist, and it wasn't | the wrist thing was a lie
+  = candor 3, courage 3; dev +2; +wrist
+  DEV confused: What? I bought you a brace.
+  YOU: I know. I just kinda stopped.
+  # You've been telling people it was your wrist for ten years. It's embarrassing, but if nobody made you stop, nobody has to let you start.
+* "Remy, kinda. I mean, {he} never said I had to. But you could tell." <blame>
+  ~ it was Remy, really | things changed when I got married | {he} didn't like the noise | Remy, I guess
+  = candor 1; dev -1; +villain, +excuse
+  DEV confused: Remy? Remy sold T-shirts for us! {He} came to the bowling alley!
+  # It felt good to blame somebody. But Dev was there, and he's Remy's friend, too.
+--
+{wrist} DEV amused: Ten years, man. I told everybody about that wrist.
+{just_life} > You don't really have an answer to that.
+{villain} [show phone hand DEV]
+{villain} > He looks at you kind of funny. Then he gets out his phone and looks something up.
+{villain} [hide phone]
+{blame_kids} > You think about that. He's right. You never told her.
+{!excuse} DEV excited: Okay, so here's the thing. My cousin's getting married in June and she needs a band, and I kinda already told her we'd do it.
+{!excuse} DEV excited: We'd practice Tuesdays, seven to nine. But you gotta ask at home first.
+{excuse} DEV playful: Okay, well, I'm about to mess up your whole life. My cousin's getting married in June, and I told her she's got a band.
+{excuse} DEV playful: It's Tuesdays, seven to nine. So go home and ask.
+> You want to do it so bad that it kind of surprises you. But Tuesday's bath night for Dot, and you're the one who does it.
+
+== home
+[set bedroom night]
+[music none]
+[show guitar floor]
+[show photo floor]
+[show envelope floor]
+[show papers bed]
+{wrist} > It's 10:15, and you're on the bedroom floor. Your wrist feels great. You just pulled your old guitar case out from behind all the wrapping paper. There's a pick taped inside the lid, and the brace Dev bought you is still in there.
+{!wrist} > It's 10:15, and you're on the bedroom floor. You just pulled your old guitar case out from behind all the wrapping paper. There's a pick taped inside the lid, and the wrist brace Dev bought you is still in there.
+LOOK 2 You haven't opened that case in ten years. What should you have seen a long time ago?
+* Somebody taped a guitar pick inside the lid. @guitar
+  # That was you, so you wouldn't lose that one, too. You've lost about a hundred.
+* There's a pack of brand-new strings in there. ! @envelope
+  = notice 3; +saw_strings
+  # You haven't opened it in ten years, so somebody else put those in. There's a tag on it. It says, "For when you want to. R."
+* Remy's in the band picture, too. ! @photo
+  = notice 2, perspective 1; +saw_photo
+  # {He} wasn't in the band. {He}'s way in the back, holding up a T-shirt. You did three shows, and {he} sold shirts at all three.
+* All the wrapping paper was stacked in front of it. @room
+  # It looks like somebody was hiding it. That's just where the wrapping paper goes, and you put it there yourself.
+* The wrist brace has never been worn. @said
+  # You knew that one already. There was never anything wrong with your wrist.
+--
+[sound door]
+[REMY enter]
+{!villain} REMY amused: Um. Whose birthday is it?
+{villain} [show phone hand REMY]
+{villain} REMY confused: Dev just texted me. He goes, "no hard feelings about the band thing." What band thing?
+{villain} > {He} looks at the guitar, and then at the phone again.
+{villain} [hide phone]
+{!villain} > {He}'s looking at all the wrapping paper.
+[REMY sit]
+SPARE REMY
+rude hurt: What did I do?
+huh confused: What?
+nice warm: Aw. Come sit up here. You're gonna hurt your back.
+ask confused: I don't know. Why are you asking me that right now?
+joke amused: You're so weird tonight.
+off confused: Okay, how many beers did you guys have?
+quiet curious: Hey. Are you okay down there?
+--
+?type You're on the floor with your old guitar, and {he}'s waiting for you to say something. What do you tell {him}?
+* "Would it be okay if I got this fixed?" <appease>
+  ~ would you be okay with it if I started playing again | is it okay if I start playing again | I don't want to be a bother, but | you can say no | would you mind if I played again
+  = candor 1, courage 1; remy +0; +permission
+  REMY confused: Yeah? Why wouldn't it be okay?
+  # It's nice to ask. But {he} thinks you quit because you wanted to, so {he} has no idea why you'd need permission.
+* "I gave up kind of a lot, huh." <blame>
+  ~ I gave this up and nobody noticed | I gave up everything | I've sacrificed so much | I gave up a lot of stuff | I lost myself | nobody ever asks what I want
+  = candor 1; remy -3; +blew
+  REMY hurt: What did I do? I'm literally just sitting here!
+  # It's sad, and it's how it feels. But {he}'s the only other person in the room, so {he} figures it's about {him}.
+* "Dev asked me a weird question tonight." <disclose>
+  ~ I realized I don't do anything for me | I couldn't think of one thing | I don't know what I like anymore | Dev asked what I do for fun and I had nothing
+  = candor 3, courage 3; remy +2; +told
+  > {He} moves {his} papers out of the way.
+  YOU: He goes, "What do you do that's just for you?" And I had nothing.
+  REMY sad: What, like nothing?
+  # You just told {him} what happened. Nobody got blamed for anything, so {he} could just feel bad for you.
+* "I was looking for tape." <withdraw>
+  ~ nothing, I was just looking for tape | nobody's | never mind | I was just tidying up | no reason | it's nothing
+  = candor 0; remy -1; +tape
+  REMY neutral: It's in the kitchen. It's in the drawer with all the other tape.
+  # This is how it happened in the first place. It was late, and {he} was busy, so you didn't say anything.
+{saw_strings} * "When did you put these strings in here?" <ask>
+  ~ are these from you | you bought me strings | what's this tag | did you put these in here | for when you want to?
+  = notice 3, courage 2, candor 2; remy +2
+  REMY embarrassed: Oh my god. Those've been in there for like three years.
+  YOU: I never opened it.
+  REMY embarrassed: Yeah, I kinda figured.
+  # You could've started with the band, or with you. You started with what {he} did, and {he}'s been waiting three years for somebody to notice it.
+--
+
+== wall
+{blew} > Nobody says anything for a while. Then {he} looks at the guitar in your lap.
+{tape} > {He} doesn't go anywhere, though. {He} looks at the guitar in your lap.
+{permission} > {He} looks at the guitar in your lap, like {he}'s trying to figure something out.
+{told} > {He} looks at the guitar in your lap.
+{permission} REMY curious: Wait, you wanna play again? I thought you were over it. You said so in the car. You said, "Yeah, really."
+{tape} REMY curious: Wait, are you playing again? I thought you were over it. You said so in the car. You said, "Yeah, really."
+{!permission & !tape} REMY confused: I thought you were over it, though. You told me that. We were in the car, and I said, "Really?" and you said, "Yeah, really."
+> {He} means ten years ago, the week you quit the band.
+{!blew} REMY warm: I used to listen to you practice. At the old place. You'd be in the bedroom and you'd play the same part like forty times.
+{blew} REMY sad: I used to listen to you practice. At the old place. You'd be in the bedroom and you'd play the same part like forty times.
+? "The same part like forty times," {he} says. You never knew {he} was listening. What do you say?
+* "How come you didn't ask me why I quit?" <blame>
+  ~ why didn't you say something | you never brought it up again | you should have noticed | you never asked | you could've asked me
+  = candor 1; remy -2; +never_asked
+  REMY hurt: I did ask you! I said, "Really?" That's asking!
+  # {He} did ask. You said yeah, really, and {he} took your word for it.
+* "Oh my god. Did that drive you crazy?" <ask>
+  ~ was it awful | what was that like | did you hate it | was it annoying | forty times?
+  = perspective 3, notice 2, courage 1; remy +3; +dishes
+  REMY warm: Oh, totally. I'd be doing the dishes and I'd be like, come on, come on, you've almost got it.
+  REMY amused: And then you'd get it, and I'd be so happy.
+  # You could've skipped right to what you want. But now you know somebody was in the next room rooting for you the whole time.
+* "I'm not over it at all. So what do we do about it?" <confront>
+  ~ I want it back | something has to change around here | this can't go on | we need to figure out what we're gonna do
+  = candor 2, courage 1; remy -1; +what_now
+  REMY confused: What do you mean, what do we do? I'm in my pajamas. What's happening right now?
+  # {He} was telling you something sweet, and all of a sudden it's a problem {he} has to fix. You haven't even told {him} what you want yet.
+* "I wasn't over it. I just said that cause it was easier." <honest>
+  ~ I was sad about it | I was pretending | I didn't want you to feel bad | I lied, I wasn't over it
+  = candor 3, courage 2; remy +2; +missed
+  REMY sad: Oh. Well, I believed you.
+  # {He} didn't miss some big sign. You told {him} you were fine, and {he} believed you.
+--
+
+== ask
+{never_asked} [show papers hand REMY]
+{never_asked} > {He} picks up a stack of papers and starts grading.
+{dishes} > {He}'s kind of humming it. {He} still knows how it goes.
+{what_now} > {He}'s just waiting for you to say it.
+{missed} > You both look at the guitar for a second.
+GUT never mind | "what do you think?" | just say it | blame Dev
+?key Practice is every Tuesday, seven to nine. That's bath night, and you're the one who does bath night. What do you tell {him}?
+* "Dev asked me to do the band again. It's Tuesdays, so I'd miss baths. What do you think?" <ask>
+  ~ do you think I should | would that be weird | what would you say if I joined the band again | should I do it
+  = candor 2, perspective 1; remy +0; +what_think
+  REMY confused: I don't know. Do you want to?
+  YOU: I don't know. Maybe.
+  REMY neutral: I mean, it's up to you.
+  # It sounds really fair. But {he} thinks you're over it, {he} just told you that, and you still didn't say you want it.
+* "So Dev's doing the band again. It's on bath night, though, so I'm gonna tell him no." <withdraw>
+  ~ never mind | forget it | it's not practical | there's no time for it | it's fine, forget it | it's on bath night anyway
+  = candor 1; remy -1; +never_mind
+  REMY confused: Oh. I mean, okay. If you don't want to.
+  # You were kind of hoping {he}'d say, "No, you should do it." But you told {him} you'd already decided, and {he} believed you. {He} believed you in the car, too.
+* "I want Tuesdays for the band. Can you do baths?" <honest>
+  ~ I want Tuesday nights for the band and you'd have to do bath time | can I have Tuesdays, it means you do bedtime | I want to play with Dev again, every Tuesday | I want to do it, and I need you to do baths
+  = candor 3, courage 3; remy +3; +tuesdays
+  {blew} REMY tired: Why didn't you just say that in the first place? That's like, easy.
+  REMY thoughtful: Tuesday's when we wash Dot's hair, though.
+  > You don't say "never mind." You really want to.
+  REMY warm: Okay. No, okay, I can do the hair.
+  # Last time you told {him} you were over it, and {he} believed you. This time you told {him} you want it, and {he} believed that, too.
+* "I really wanna do the band again. I'd move baths to Wednesdays, so you wouldn't have to do anything." <fix>
+  ~ it won't cost you anything | I'll work around it | I'll still do baths, just a different night | I'll do bath night on Wednesdays, you won't even notice
+  = candor 2, perspective 2; remy +1; +tuesdays, +no_cost
+  REMY neutral: Oh. Okay. Sure.
+  # You said you want it, and that part's great. But then you told {him} it wouldn't cost {him} anything, and {he} believed that, too.
+--
+{!tuesdays} -> under_bed
+{no_cost} -> one_night
+{villain} -> not_my_fault
+{remy>=4} -> mine
+-> one_night
+
+== not_my_fault
+[show papers hand REMY]
+> {He} picks up {his} papers. Then {he} puts them down again.
+[show papers bed]
+REMY hurt: I never told you to quit, though. Did you tell Dev I made you quit?
+> There's not really a good way to answer that. You say you're sorry. {He} says it's fine.
+-> one_night
+
+== mine
+[show papers hand REMY]
+> {He} starts grading. Then {he} stops.
+REMY thoughtful: Can I have one too? Like a night?
+YOU: Yeah, of course. What do you wanna do?
+REMY confused: Um...
+> {He} starts to answer, and {he}'s got nothing. That was you about three hours ago.
+? {He} wants a night too, and {he} can't think of one thing to do with it. What do you say?
+* "What about that choir at the library? I think it's Thursdays." <fix>
+  ~ let me think of something for you | you should try yoga | what about a book club | you could take a class | you'd be so good in a choir
+  = perspective 2; remy -1; +choir
+  REMY tired: I don't wanna be in a choir.
+  # You're trying to help. But if Dev had said "pottery" to you tonight, you would've hated it.
+* "You kinda like grading, though. You hum." <minimize>
+  ~ you love the science club | you have your work friends | but you like teaching | you've got your grading | you have your work stuff | you've got science club
+  = candor 1; remy -3; +grading
+  REMY sad: Grading's not for me! That's work! I'm literally working right now!
+  # Three hours ago somebody asked you this and you felt awful. You already forgot what that's like.
+* "Just take Thursdays, and like, go sit in the car if you want." <invite>
+  ~ you don't have to know yet | have the night anyway | you'll figure it out | take the time first | just take a night, you don't need a plan
+  = perspective 3, candor 2, courage 2; remy +3; +thursdays
+  REMY afraid: What if I don't come up with anything?
+  YOU: Then you get two hours of nothing. I've got the kids.
+  # It's not much of a plan. But {he} asked you for a night, and you gave {him} one, and {he} doesn't have to know what it's for yet.
+* "That's the face I made at Dev tonight. I had nothing, either." <validate>
+  ~ I know that face | same here | that was me earlier | yeah, me too | that's what happened to me at the bar | Dev asked me that and I couldn't think of anything
+  = candor 3, perspective 3; remy +2; +same
+  [REMY laugh]
+  REMY sad: How did we both do that? Like, we live in the same house!
+  # You both quit stuff for each other, and you both thought the other one was fine with it. It's a little bit funny. {He} did ask you for a night, though.
+--
+{thursdays} -> both
+{same} -> both
+-> one_night
+
+== both
+[set porch evening]
+[music hopeful]
+[show guitar floor]
+> It's Tuesday. You're out front with your guitar, waiting for Dev to pick you up.
+{saw_strings} > You put the new strings on last night. It took you an hour, and you had to look up how.
+[REMY enter]
+> Remy comes out, and {his} sleeves are soaking wet. Dot's hair is not going great.
+> {He} tells you to have a good time, and {he} says {he}'s got Dot.
+{dishes} > Dev pulls up. You're halfway to the car when Remy yells after you.
+{dishes} REMY playful: Hey! Don't come home till you get that part right!
+{missed} REMY warm: And next time don't tell me you're over it if you're not over it, okay?
+{saw_photo} > The picture from the bowling alley's on the fridge now.
+> The calendar on the fridge says "band" on Tuesdays. On Thursdays it says Remy, with a question mark.
+LATER: You get home at nine-thirty, and your fingers hurt. On Thursday it's Remy's turn. {He} sits in the car in the driveway for two hours and eats a sandwich. {He} says it was great.
+END You both got a night
+
+== one_night
+[set porch evening]
+[show guitar floor]
+> It's Tuesday. You're out front with your guitar, waiting for Dev to pick you up.
+[REMY enter]
+{no_cost} [show bag hand REMY]
+{no_cost} > Dot needs a costume for school, and there's no milk, and Cal's not answering his phone. Remy comes out. {He}'s still got {his} school bag on.
+{no_cost} REMY tired: Wait, that's tonight? I thought you said I wouldn't have to do anything.
+{!no_cost} > Remy comes out, and {his} sleeves are soaking wet. Dot's hair is not going great.
+{villain} REMY neutral: Tell Dev I said hi. Tell him no hard feelings.
+{grading & !villain} REMY sarcastic: Go, have fun. I've got my grading, right?
+{choir & !villain} REMY amused: Go, go. Maybe I'll join a choir.
+{!no_cost & !villain & !grading & !choir} > {He} tells you to have a good time. {He} doesn't come out to the car.
+{dishes & !grading & !no_cost} > You can hear {him} humming your part when {he} goes back in.
+> The calendar on the fridge just says "band."
+{choir} LATER: You get home at nine-thirty. Your fingers hurt, and you haven't felt this good in years. Remy's asleep on the couch with a stack of papers. {He} asked you for a night, too, and you talked about choirs, and nobody's said anything about it since.
+{grading} LATER: You get home at nine-thirty. Your fingers hurt, and you haven't felt this good in years. Remy's asleep on the couch with a stack of papers. {He} asked you for a night, too, and you said {he} had grading, and nobody's said anything about it since.
+{!choir & !grading} LATER: You get home at nine-thirty. Your fingers hurt, and you haven't felt this good in years. Remy's asleep on the couch with a stack of papers. You never did ask {him} what {he}'s got that's just for {him}.
+END You got a night, and {he} didn't
+
+== under_bed
+[light night]
+{what_think} > It's up to you, so you think about it. You think about it until {he} turns off the lamp.
+{never_mind} > {He} goes back to grading. {He} looks up at you a couple of times.
+[hide guitar]
+[hide photo]
+[hide envelope]
+> You put the guitar back under the bed, and you put the wrapping paper back in front of it.
+{told} REMY sad: Is there something I'm supposed to be doing?
+{told} YOU: No. No, go to sleep.
+{blank} > You think about Dev asking what you do that's just for you, and how long you just sat there.
+{saw_strings} LATER: You tell Dev you can't, and he says okay, he'll ask this other guy he knows. On Saturday Dot needs the wrapping paper, for a birthday party. "What's in the big black case?" she says.
+{!saw_strings} LATER: You tell Dev you can't. On Saturday Dot needs the wrapping paper, for a birthday party, and she opens the big black case. "There's already a present in here," she says. It's a pack of guitar strings. The tag says, "For when you want to. R."
+END The guitar's still under the bed

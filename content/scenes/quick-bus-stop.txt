@@ -1,0 +1,105 @@
+title: Ten Minutes Till the Bus
+id: quick-bus-stop
+region: motor
+role: citizen
+level: 1
+minutes: 2
+quick: yes
+skills: notice, empathy, candor
+cast: woman(A woman on the bench: young brown)
+set: street, morning
+notes: none
+logline: Somebody at your stop just told her mother she's totally fine. She's not.
+before: Your car's in the shop, so you've been taking the bus to work, and it's always late. You've never talked to anybody here.
+goal: You want to do something for her, and you don't want to make it weird.
+principle: Don't make them say they're fine
+why: "Are you okay?" has one polite answer, and people give it even when they're crying. Something small and practical is easier to take from a stranger. And if somebody asks you a real question while there's still time, a real answer helps more than a nice one.
+takeaway: She'd already told one person she was fine. She didn't need to tell you, too.
+mission: Next time somebody near you is having a bad day, say one useful thing. Don't ask them anything.
+ifthen: When a stranger's upset near me | I'll say something small that they don't have to answer
+---
+
+== start
+SPARE WOMAN
+rude hurt: Wow. Okay, forget it.
+huh confused: Sorry, what?
+nice embarrassed: Thanks. Sorry.
+ask sad: I don't know, sorry.
+joke confused: Um, okay.
+off confused: Um, I don't know what to do with that.
+quiet embarrassed: Sorry. I'm sorry, just ignore me.
+--
+[WOMAN sit]
+[WOMAN phone]
+WOMAN warm: No, Mom, I'm totally fine, I'm just waiting for the bus. Okay, love you, bye.
+[WOMAN cry]
+> She puts her phone away, and then she starts crying. You can tell it's not the first time today. You two are the only people on the bench, and it's another ten minutes at least.
+? She's about two feet away from you. What do you do?
+* Hold out a tissue. "I've got a whole pack." <act>
+  ~ give her a tissue | offer her a napkin | hand her a kleenex | find her something to wipe her face
+  = empathy 3, notice 1; woman +1
+  > She takes it. "Thanks," she says. "I'm fine."
+  # That was kind, and she needed one. But now she has to look at you and say she's fine, and she already did that with her mom.
+* "It's always late. You've got time." <inform>
+  ~ the bus won't be here for a while | you've got like ten minutes | this bus is always late, no rush | take your time, it's never on time
+  = notice 3, empathy 2; woman +2; +time
+  WOMAN amused: To do what, cry?
+  YOU: I mean, yeah.
+  # You didn't ask her for anything. You told her she had time, and she laughed.
+* "Are you okay?" <ask>
+  ~ you alright? | is everything okay | hey, what's wrong | it's gonna be okay
+  = empathy 2, notice 1; woman +0
+  WOMAN embarrassed: I'm fine, sorry, I'm totally fine.
+  # It's a nice thing to ask. But "I'm totally fine" is what she just told her mom, too, word for word.
+* "Was that your mom?" <ask>
+  ~ is your mom okay | who was that on the phone | I couldn't help hearing that | what's going on with your mom
+  = empathy 1, notice 0; woman -1; +heard
+  WOMAN ashamed: Oh my god, could you hear all that?
+  # You were being friendly. But now she knows you heard her tell her mom she's fine, and you both know she isn't.
+--
+{heard} > She looks at the ground for a while. Then she leans over anyway.
+{!heard & !time} > It's quiet for a minute. Then she tells you anyway.
+WOMAN nervous: My mom's having surgery at eleven, and if she sees me like this she's gonna freak out.
+WOMAN nervous: Do I look like I've been crying?
+?key Her eyes are really red. What do you tell her?
+* "Yeah. She's your mom. She'd want to know." <honest>
+  ~ moms can tell | you can't hide it from your mom | let her see it | she'd rather you told her
+  = candor 3, empathy 0, notice 0; woman -1
+  WOMAN sad: Not right before they put her under.
+  # That's good advice on most days. But her mom's having surgery this morning, and she told you she doesn't want to scare her.
+* "Yeah. Hold my water on your eyes." <fix>
+  ~ a little, try some cold water | yeah, but it goes away, here | hold my water bottle on your eyes | kinda, here's something cold
+  = candor 3, empathy 3, notice 2; woman +2; +cold
+  > It's still cold from your fridge. She holds the bottle on one eye, and then on the other one.
+  # She asked because there's still time to do something. So you told her, and you gave her something to do.
+* "Yeah. Take my sunglasses." <fix>
+  ~ put these on | you can have my sunglasses | wear my shades | hide it with sunglasses
+  = candor 3, empathy 1, notice 0; woman +1; +shades
+  [WOMAN shades]
+  WOMAN thoughtful: Like, inside the hospital?
+  # You told her the truth, and you gave her your own sunglasses. But she's going to be sitting by a hospital bed, and people don't wear those in there unless something's wrong.
+* "Yeah. It's gone in ten minutes." <comfort>
+  ~ it'll fade | give it a few minutes | it goes away in ten minutes | it'll be gone before the bus comes
+  = candor 2, empathy 1, notice 0; woman +0
+  WOMAN anxious: It hasn't gone away all morning.
+  # It usually does. But you could see she'd been at it for a while before you sat down.
+--
+[sound brakes]
+{cold & heard} -> back
+{cold} -> tired
+
+== window
+> The bus pulls up, and she sees herself in the window.
+{shades} WOMAN sad: I look like I'm hiding from somebody.
+{!shades} WOMAN sad: Oh my god.
+END She saw it in the bus window
+
+== tired
+WOMAN nervous: How about now?
+YOU: Now you just look tired.
+WOMAN relieved: Perfect, I always look tired.
+END She just looked tired
+
+== back
+> She looks a lot better. She says thank you, and she gives you your water back, and she goes and sits in the last row by herself.
+END She sat in the back

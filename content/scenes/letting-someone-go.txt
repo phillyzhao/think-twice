@@ -1,0 +1,431 @@
+title: Letting Someone Go
+id: letting-someone-go
+region: broca
+role: boss
+level: 3
+minutes: 6
+skills: candor, calm, limits, empathy
+cast: bram
+set: bossoffice, day
+notes: You fire someone.
+whatif: In this one, Bram works for you.
+logline: You have to fire Bram today. You've never liked him, and part of you has kind of been looking forward to it.
+before: Bram's worked for you for five years. He takes credit for other people's work, and he's always sure he's right. He's also the one who got you Harlow, your biggest customer. He got two written warnings about not checking his numbers, and last week he sent Harlow the wrong price. So you and HR decided to let him go.
+goal: You want to get this over with, and you want to feel okay later about how you did it.
+principle: Say it in the first sentence
+why: People remember how they got fired for years. It does less damage if you say it right away, give a short reason they've already heard, and don't promise anything you can't do. A gentle start just makes them guess. And what you say about them after they've left the building counts, too.
+takeaway: You don't have to like somebody to be fair to them.
+mission: Think of somebody you have a hard time with. Write down one true thing they're good at.
+ifthen: When I have bad news for somebody | I'll say it in the first sentence
+---
+
+== start
+[sound knock]
+[BRAM enter]
+SPARE BRAM
+rude surprised: Whoa. Okay. What'd I do?
+huh confused: Huh?
+nice happy: Aw, thanks! I'm having a really good week.
+ask curious: I don't know. Is this about the Harlow thing?
+joke amused: Ha! You're in a good mood.
+off confused: Wait, what?
+quiet nervous: Is everything okay?
+--
+BRAM happy: Hey, I got you a coffee!
+[show coffee table]
+> He's never brought you anything. The last time you fired somebody, you said, "I don't think this is working," and the guy thought you meant the printer.
+[BRAM sit]
+BRAM excited: So Lukas got his first shutout on Saturday! Like, nobody scored on him the entire game. He was crying, I was crying, it was a whole thing. Anyway, what's up?
+> Lukas is his son, the goalie.
+?type Bram's smiling at you, and he just asked what's up. What do you say?
+* "A shutout? Wow. How old is he now?" <deflect>
+  ~ that's great about lukas | tell me about the game | wow, good for him | aw how old is he | a shutout wow
+  = candor 0, empathy 1; bram +1; +chat
+  BRAM proud: He's nine! And like six weeks ago he couldn't stop anything.
+  > He talks about it for four minutes.
+  # You were putting it off, and you were being nice. When he thinks about this later, he'll remember that you already knew.
+* "I'm so sorry, Bram, this isn't working. It hasn't been since July." <disclose>
+  ~ this isn't working out | it's not good news, bram | I have something hard to tell you | I think we need to make a change
+  = candor 2, calm 1; bram +0; +vague
+  BRAM nervous: Oh, god. Is it Harlow? I called them, okay? I already fixed it.
+  # It feels like you said it. But he heard that something isn't working, and he thinks you mean Harlow. The last guy thought you meant the printer.
+* "I'm letting you go, Bram. I'm so sorry. It's today." <honest>
+  ~ I'm ending your job today | you're being let go, today | you're fired | I'm letting you go | today's your last day
+  = candor 3, calm 2, empathy 1; bram +1; +said
+  > He just looks at you. He's still got the lid of his coffee in his hand.
+  BRAM confused: Wait, what?
+  # There's no nice way to say it. But now he knows, and he's not sitting there trying to guess.
+* "I have to let you go, Bram. I know it's right before the holidays." <apologize>
+  ~ I'm sorry, I have to let you go | I hate the timing of this, but you're being let go | I'm so sorry, today's your last day | I wish it wasn't right before the holidays, but I have to let you go
+  = candor 3, empathy 1; bram +0; +said, +timing
+  BRAM hopeful: So could we do it in January? After the holidays?
+  YOU: No. It's today.
+  # You said it, and you were trying to be human about it. But you brought up the holidays, so that's what he tried to fix, and then you had to say it again.
+--
+{chat} [show phone hand BRAM]
+{chat} > Then he turns his phone around so you can watch the last save. You can't put it off anymore.
+{vague} [show phone hand BRAM]
+{vague} > He's already calling Harlow, so you can hear it from them. It's on speaker.
+{vague} [sound calling]
+{vague} YOU: Bram, hang up. I'm letting you go. Today's your last day.
+{vague} [show phone table]
+{vague} > He hangs up. He puts the phone down on your desk really carefully.
+{chat} YOU: Bram, I'm letting you go. Today's your last day.
+{chat} BRAM hurt: You just let me sit here and talk about Lukas.
+{timing} [show calendar wall]
+{timing} > He looks at the calendar on your wall. He's still doing the math.
+{said & !timing} BRAM confused: So this is happening right now? Like, today?
+{said & !timing} YOU: Yeah. I'm sorry.
+
+== why
+SPARE BRAM
+rude hurt: Okay. Wow. You're really gonna do that right now?
+huh confused: What? What does that mean?
+nice numb: Yeah. Thanks. I don't really know what to say to that.
+ask tired: I don't know. You tell me.
+joke cold: I'm not really in the mood.
+off confused: What are you talking about?
+quiet nervous: Can you just say something?
+--
+[hide phone]
+[BRAM stand]
+BRAM angry: Why, though? Give me one reason that makes any sense.
+[show papers table]
+> He's out of his chair now. HR has it all on one page: a warning in July, a warning in September, and last week, when he sent Harlow the wrong price and it cost forty thousand dollars. He signed the first two. All the other stuff you've wanted to say to him for years isn't on there. The ad for his job goes up on Monday.
+? He just asked you for one reason. What do you tell him?
+* "They're cutting one position, and it's yours." <lie>
+  ~ it came down on friday, they're cutting your job | it's budget cuts | it's restructuring | your position is being eliminated | it's not about you, bram | the company's changing direction
+  = candor 0, empathy 1; bram +0; +cover
+  BRAM suspicious: So you're not gonna hire somebody else to do my job?
+  > You are. The ad goes up on Monday.
+  # You're trying to make it hurt less. On Monday he'll see that ad, and then he'll know you lied to him.
+* "You put your name on Luis's work in March. You did it to Farah in June." <confront>
+  ~ you take credit for people's work | you steal people's work and they all know it | nobody trusts you | the whole team's tired of it
+  = candor 2, empathy 0; bram -3; +nobody
+  BRAM hurt: Who said that? No, I wanna know who said that.
+  # It's true, and you've waited years to say it. But nobody ever warned him about that, and it's not on the page. Now he has to walk out past both of them.
+* "It's what we talked about in July, and then again in September." <honest>
+  ~ july, september, and now harlow | the two warnings and harlow | you were warned twice and then the price went out wrong | you've had this in writing | we talked about this in july and september | the harlow price was wrong
+  = candor 3, calm 3; bram +1; +facts
+  > He doesn't say anything for a while.
+  BRAM numb: So it's because of the Harlow thing.
+  # He's got both of those warnings in writing. He still hates it, but it's not coming out of nowhere.
+* "You sent Harlow the wrong price last week, Bram. That's forty thousand dollars." <inform>
+  ~ it's because of what happened with harlow | that mistake cost us forty grand | it's about last week | the harlow price was the last straw
+  = candor 2, calm 2; bram -1; +one_mistake
+  BRAM angry: That was one mistake! I've been here five years, and that was one mistake!
+  # It's true, and he can check it. But it sounds like he's getting fired for one bad day. It was three, and he signed for the first two.
+--
+{nobody} -> out_there
+{cover} -> pay_cut
+
+== never
+{facts} [show papers hand BRAM]
+{facts} > He reads the page. He reads July, and he reads September.
+{one_mistake} > You show him July, and you show him September. He's not looking at the page.
+BRAM contempt: You know what, you've been waiting for this. You never liked me, like from day one you never liked me.
+? He's right. You never did. What do you say?
+* "That's not true, Bram. I like you fine." <lie>
+  ~ of course I like you | don't be silly | I've always liked you | that's not true | what no I like you
+  = candor 0, empathy 1; bram -1; +liked_you
+  BRAM tired: Oh, come on. We both know it is.
+  # It's a kind thing to say, and he's known for years. If you'll lie about that, he won't believe you about anything else.
+* "No, I never did. I should've told you that years ago." <disclose>
+  ~ you're right, I could've been a lot nicer to you | I haven't been fair to you | that's on me, I should've tried harder | I'm sorry I was cold to you | I know, and I feel bad about it
+  = candor 3, empathy 1; bram -1; +sorry_now
+  BRAM angry: So it is about that! I knew it!
+  # It's true, and it wasn't easy to say. But what he's really asking is if that's why, and it sounded like you said yes.
+* "No, I never did. That's not why, though." <honest>
+  ~ you're right, we never got along, but that's not the reason | I don't have to like you to be fair | true, and it's still about the work | yeah I haven't liked working with you but that's not why | true but that's not the reason
+  = candor 3, calm 3; bram +2; +straight
+  > He kind of laughs.
+  BRAM thoughtful: Huh. Well, at least you finally said it.
+  # He already knew that. You admitted it, so now he can believe you about the rest.
+* "I'd be doing this if you were my best friend." <boundary>
+  ~ it's strictly business | it's not personal | this has nothing to do with whether I like you | it'd be the same for anybody
+  = limits 2, candor 1; bram -1; +best_friend
+  BRAM cold: Wow, okay, so that's how we're gonna do this.
+  # That's true, and it even sounds nice. But he said something real to you, and he noticed that you went around it.
+--
+-> jerseys
+
+== out_there
+[door open]
+> He opens the door, and twelve people look up.
+BRAM angry: Luis! Did you tell them I steal your stuff? Did you?
+> Luis has a sandwich halfway to his mouth. He never told you anything. You just noticed. He looks at Bram, and then he looks at you.
+? Nobody out there knows that Bram just got fired. They're all looking at you two. What do you do?
+* "You guys, go get lunch. It's on me." <fix>
+  ~ everybody take a break | go to lunch, everybody | can you all give us the room | take an early lunch, I'm paying
+  = calm 1, empathy 1, limits 1; bram +0; +early_lunch
+  > It takes them about four minutes to find their coats. Bram stands there by the printer the whole time.
+  # That's a nice way to clear a room. But it's ten-thirty in the morning, so now they know something's up. And Luis still thinks you told Bram it was him.
+* "Luis didn't say anything, that was me." <own>
+  ~ it wasn't luis, it was me | nobody told me, I saw it myself | leave luis alone, I'm the one who said it | that came from me, not him
+  = limits 2, candor 2, empathy 1; bram -1; +cleared_luis
+  > Luis puts his sandwich down. Bram looks around at all of them.
+  # You're the one who dragged Luis into this, so you got him out of it. It only took one sentence.
+* "Come on, Bram, get back in here right now." <boundary>
+  ~ bram, inside, now | get back in here | come sit down, bram | we're not doing this out there
+  = limits 2; bram -2; +told_all
+  BRAM angry: Or what? What are you gonna do, fire me again?
+  > So now they all know. Somebody's phone rings, and nobody picks it up.
+  # You wanted to get him out of there, and that's right. But he just lost his job, so there's nothing you can tell him to do anymore.
+* Let Luis answer him. <wait>
+  ~ don't say anything | let luis talk | wait and see what luis says | luis can speak for himself
+  = candor 1; bram -2; +luis_said
+  > "I mean, you did," Luis says. His whole face is red. "In March."
+  # It's true, and Luis has wanted to say it for a long time. But it's not why Bram got fired, and now he thinks Luis did this to him.
+--
+-> jerseys
+
+== pay_cut
+BRAM hopeful: Okay, so what if I took less? Like, twenty percent less. Or I could do four days.
+[show phone hand BRAM]
+> He's got the calculator open on his phone. He turns it around so you can see the number.
+? You told him it's the money, and he just showed you a number. What do you say?
+* "It's not really the money, Bram. It's this." <own>
+  ~ I lied, it's not the budget | it isn't a cut, it's the warnings | that wasn't true, here's the real reason | it's not about money, look at this page
+  = candor 3, calm 1, empathy 1; bram -1; -cover, +took_back
+  > You turn the page around. July, September, Harlow.
+  BRAM angry: So you just made that up? Like, just now?
+  # That's hard to take back, and he's going to remember that you had to. But he's not going to find out on Monday, from an ad.
+* "I already asked them about that, and they said no." <lie>
+  ~ I tried, they won't do it | I asked for you already | I fought for you and they said no | it's final, I already tried
+  = calm 1, candor 0; bram +2; +fought
+  BRAM sad: Wait, you asked them? Like, for me? Thank you.
+  # You wanted him to stop doing math. Now there are two things that aren't true, and he thanked you for one of them.
+* "Let me ask HR, and I'll call you at five." <wait>
+  ~ let me check with hr | let me see what they say, I'll call you by five | I can ask about the twenty percent | give me till five
+  = calm 1, empathy 1, candor 0; bram +1; +false_hope
+  BRAM hopeful: Yeah? Okay, yeah, ask them, cause I'm serious about the twenty percent.
+  # It got you through the next ten minutes. But there's nothing to ask, and now he's going to sit by his phone at five.
+* "I don't think twenty percent's gonna do it." <minimize>
+  ~ that's not enough, I'm sorry | it wouldn't be enough | they need more than that | the numbers don't work
+  = candor 1; bram -1; +thirty
+  BRAM nervous: Okay, so thirty. I could do thirty, we'd be fine on thirty.
+  # You were trying to let him down easy. But you made it sound like there's a number that would work, so he keeps going.
+--
+
+== jerseys
+[show papers table]
+[BRAM sit]
+[music tender]
+{straight} > He sits back down. He looks a little less mad, and a lot more tired.
+{nobody} > He comes back in, and you shut the door. He sits down. He's not yelling anymore.
+{cover} [hide phone]
+{cover} > He sits back down, and he puts his phone away.
+{!straight & !nobody & !cover} > He sits back down. He's not yelling anymore.
+(close BRAM)
+BRAM numb: What about the jerseys? Lukas's whole team has our logo on their jerseys. Do they have to give those back?
+> The company pays for Lukas's team, because Bram set that up. It's fifteen nine-year-olds. The jerseys are paid for. Next year's ice time isn't, and finance decides that in January.
+? He just lost his job, and he's asking you about the kids' jerseys. What do you say?
+* "They keep them. And we'll cover the ice time next year, too." <fix>
+  ~ we'll still sponsor them | don't worry, nothing changes for the kids | the company will keep covering it | they can keep them and we'll pay for next year
+  = empathy 2, limits 0; bram +3; +kept, +promised
+  BRAM relieved: Really? You can do that?
+  > You don't actually know if you can do that.
+  # That was the nicest thing you could think of. It's not your money, though, and somebody else decides that in January.
+* "I'll find out today, and I'll call you tonight either way." <inform>
+  ~ let me check and call you tonight | I'll ask and let you know by six | I have to ask somebody, but you'll know tonight | let me find out and get back to you today
+  = candor 2, limits 1, calm 1; bram -1; +checking
+  BRAM numb: Okay, yeah, so just let me know, I guess.
+  # You were being careful, and you gave him a time. But he has to go home and look at his kid, and the jerseys were already paid for.
+* "What are you gonna tell Lukas?" <ask>
+  ~ how's lukas gonna take it | is lukas gonna be okay | are you worried about lukas | how do you think he'll be
+  = empathy 2, notice 1; bram +0; +asked_teddy
+  BRAM hurt: I don't know. He thinks I'm like the boss here.
+  # You heard what was under it, and you asked about the kid. He still doesn't know about the jerseys.
+* "No. God, no. They can keep the jerseys." <act>
+  ~ of course not | the kids keep them | they're theirs | tell lukas to keep his | no they can keep them
+  = empathy 3, candor 2, limits 1; bram +2; +kept
+  [BRAM nod]
+  > He nods for a while. He doesn't say anything.
+  # He couldn't really ask about himself, so he asked about the jerseys. You said yes to that, and you didn't say yes to anything else.
+--
+{nobody} -> past_luis
+{cover} -> reference
+
+== quit
+{promised} > He's sitting up a little straighter. He's already thinking about how he's going to tell Lukas.
+{asked_teddy} [show phone hand BRAM]
+{asked_teddy} > He gets his phone out to see what time it is, and it's Lukas on the front, in his goalie pads. He turns it over.
+{asked_teddy} [hide phone]
+{!promised & !asked_teddy} > He looks at the door. Everybody's out there at their desks, and they can tell something's going on.
+BRAM pained: Can you just tell everybody I quit?
+> HR told you one thing about that this morning. If it says he quit, he probably can't get unemployment. He doesn't know that.
+? He just asked you to say he quit. What do you tell him?
+* "Of course. I'll tell them you got a better offer." <comfort>
+  ~ sure, you quit | I'll tell them you quit | whatever you want, bram | okay, that's what we'll say
+  = empathy 2, candor 0; bram +2; +said_quit
+  BRAM relieved: Thank you. Seriously. Thank you.
+  # It didn't cost you anything, and it made him feel better. You also know something about it that he doesn't, and you didn't say it.
+* "I can't lie for you, Bram. I won't say anything bad, either." <boundary>
+  ~ I won't tell them something that isn't true | I'm not gonna lie about it | that wouldn't be honest | I can't say that
+  = limits 2, candor 2; bram -2; +wont_lie
+  BRAM cold: I'm not asking you to lie. I'm asking you to be nice.
+  # You're allowed to say no to that. But he thinks you're being stiff with him, and there's a better reason that he'd want to know.
+* "Tell them whatever you want. I'm not changing the paper, though." <boundary>
+  ~ if it says you quit you won't get unemployment | say you quit if you want, just don't sign that | what you tell them is up to you, but on paper it's us | you'd lose your unemployment if we wrote that
+  = candor 3, empathy 2, limits 1; bram +1; +paper
+  BRAM hurt: Seriously? You can't even do that?
+  > So you tell him about the unemployment. He thinks about it.
+  BRAM thoughtful: Oh. Okay. Yeah, no, leave it, then.
+  # It sounded mean until you told him why. He gets to tell it his own way, and he gets the money, too.
+* "Okay. How do you want me to say it?" <ask>
+  ~ what do you want me to tell them | what should I say | it's up to you, what do you want them to hear | tell me what to say and I'll say it
+  = empathy 2, notice 1; bram +1; +asked_him
+  BRAM tired: I don't know. That I got a better offer or something.
+  # You gave him a say in it, and he hasn't had much of a say today. But there's something he needs to know before he picks, and you're the one who knows it.
+--
+[hide phone]
+[show photo hand BRAM]
+{said_quit} > He shakes your hand, and he takes his picture of Lukas off his desk. He leaves his plant.
+{wont_lie} > He takes his picture of Lukas off his desk, and he doesn't look at you when he goes. He leaves his plant.
+{paper} [hide papers]
+{paper} > He folds the page up really small and puts it in his pocket, and he goes and gets his picture of Lukas. He leaves his plant.
+{asked_him} > You write down "better offer." He gets his picture of Lukas off his desk, and he goes. He leaves his plant.
+-> kitchen
+
+== past_luis
+{cleared_luis} > He has to walk out past Luis and Farah. He stops at Luis's desk. "No hard feelings, man," he says, and he holds out his hand. Luis shakes it.
+{luis_said} > He has to walk out past Luis and Farah. "Nice, Luis," he says. "Really nice." Farah doesn't look up from her keyboard.
+{told_all} > He has to walk out past all of them. Twelve people are typing really hard.
+{early_lunch} > Everybody's still at lunch when he goes. Nobody gets to say bye, and he turns off his own lamp.
+[show photo hand BRAM]
+> He takes his picture of Lukas. He leaves his plant.
+-> kitchen
+
+== reference
+{fought} > "At least you tried," he says. He says it twice.
+{false_hope} > He looks at the clock. It's ten forty-five, and you said five.
+{thirty} > "Thirty percent, though," he says. "Just think about it."
+BRAM hopeful: So you'd be my reference, though, right? I mean, if it's just the money.
+> He still thinks it's the budget. And if somebody calls you about him, the first thing they'll ask is if he checks his work.
+? "So you'd be my reference, though, right?" he says. What do you tell him?
+* "I can't, HR doesn't let us do those." <deflect>
+  ~ we're not allowed to | it's company policy | I can't, it's an hr thing | they don't let managers do that
+  = limits 1; bram -1; +ref_no
+  BRAM suspicious: Since when? Cause you did one for the last guy. I was here.
+  # It's an easy thing to hide behind. But he was here when you did it for somebody else.
+* "Yeah, put me down. I'll tell them you got us Harlow." <honest>
+  ~ sure, I'll tell them about harlow | yes, and I'll tell them you landed harlow | I can say that you got us harlow | I'll talk about harlow, that part's true
+  = candor 2, limits 2, empathy 1; bram +1; +ref_harlow
+  BRAM relieved: Yeah, okay, say that. That's good.
+  # That's true, and you could say it to anybody. He still doesn't know why he's really going home, though.
+* "Of course. You're gonna be fine." <comfort>
+  ~ sure, anytime | of course, happy to | put my name down | yes, whatever you need
+  = empathy 2, candor 0; bram +2; +ref_any
+  BRAM relieved: Thank you. Seriously. Thank you.
+  # You'd both feel better if that were true. But somebody's going to call and ask you if he checks his numbers.
+* "What about Pam at Harlow? You guys go way back." <fix>
+  ~ ask somebody at harlow | harlow would do it for you | pam likes you, ask her | use harlow as a reference
+  = empathy 1, candor 1; bram +0; +ref_pam
+  BRAM happy: Oh, yeah. Pam loves me.
+  # It sounds like a really good idea. But he sent Pam the wrong price last week, and he doesn't know that's why he's here.
+--
+[show photo hand BRAM]
+{!ref_no} > He shakes your hand, and he takes his picture of Lukas off his desk. He leaves his plant.
+{ref_no} > You don't have an answer for that. He looks at you for a second, and then he goes and gets his picture of Lukas off his desk. He leaves his plant.
+
+== kitchen
+[BRAM exit]
+[set breakroom day]
+[music none]
+(wide)
+{said_quit} > It's four o'clock, and there are six people in the kitchen. "He told me he got a better offer," somebody says. "From who?" somebody else says, and now they're all smiling.
+{asked_him} > It's four o'clock, and there are six people in the kitchen. "I heard he got a better offer," somebody says. "From who?" somebody else says, and now they're all smiling.
+{wont_lie} > It's four o'clock. There are six people in the kitchen, and they all know by now. Somebody goes, "Well, finally."
+{paper} > It's four o'clock. There are six people in the kitchen. "Did he quit?" somebody says, and somebody else goes, "Well, who cares. Finally."
+{nobody} > It's four o'clock. There are six people in the kitchen, and they all heard him this morning. "Luis! Do I steal your stuff?" somebody says, and now they're all smiling.
+{cover} > It's four o'clock, and there are six people in the kitchen. "He said it's budget cuts," somebody says. "So who's next?" Nobody knows. "Well, at least it was him," somebody else says.
+> One of them does the voice he does when he talks about Lukas's games. Then they all look at you to see if it's okay to laugh. You kind of want to.
+GUT laugh | defend him | change the subject | walk out
+?key9 They're about to start making fun of Bram, and everybody's looking at you. What do you do?
+* "Guys. He's got a nine-year-old." <confront>
+  ~ come on, he's got a kid | think about his family | he has a son, you guys | that's somebody's dad
+  = empathy 2, candor 0; +laughed, +about_teddy
+  > "Shutout!" somebody yells, in the voice, and they all lose it.
+  # You meant it, and it should've worked. But they were already doing the voice. You gave them the kid.
+* "Who do you think got us Harlow?" <defend>
+  ~ you guys know he got us harlow, right | he was good at some things | he landed our biggest account | let's be fair to him | he got us harlow though | hey he did bring in harlow
+  = candor 3, limits 2, empathy 1; +fair
+  > "Wait, that was Bram?" somebody says. Nobody knew that. They all go back to making their coffee.
+  # He did, and you didn't really feel like bringing it up. Now they know what you'll say about them when they're not in the room.
+* "I'm not gonna talk about Bram." <boundary>
+  ~ not in here | let's drop it | that's private | I'm not talking about bram | guys not cool
+  = limits 3, calm 2
+  > Somebody changes the subject.
+  # That's clear, and nobody can be mad about it. They might wonder what you really think, and that's okay.
+*! Don't laugh. Rinse your mug out, and go. <wait>
+  ~ go back to my desk | say nothing | walk out | pretend I didn't hear | go back to work | stay out of it
+  = limits 1, calm 1; +laughed
+  > They wait till you're out the door. It takes about two seconds, and then everybody cracks up.
+  # You didn't laugh, and you didn't join in. But they were asking you if it was okay, and that's how they took it.
+--
+{laughed} -> plant
+{kept & facts & !liked_you & !said_quit & !promised} -> nineone
+{kept & facts} -> but_you
+{kept & straight} -> but_you
+{kept & took_back} -> but_you
+-> coffee
+
+== nineone
+[music hopeful]
+[show phone hand]
+> It's March, and Bram texts you a picture. It's Lukas's whole team in your company's jerseys. The scoreboard says they lost nine to one. Lukas is the one in the goalie pads, and he's got a huge smile on his face.
+{straight} > Under the picture he wrote, "still don't like you either lol"
+{!straight} > Under the picture he wrote, "lukas sleeps in his"
+{fair} > You show it to somebody at work. "He did get us Harlow," they say.
+{paper} > He got his unemployment, and then in January he got a job. He tells people he's the one who built your sales team. He isn't.
+LATER: You print the picture out and put it up in the kitchen. Nobody asks you why.
+END The kids got to keep their jerseys
+
+== but_you
+[music none]
+[show phone hand]
+> It's March, and somebody at work shows you a picture on their phone. It's Lukas's whole team in your company's jerseys. The scoreboard says they lost nine to one.
+> "He sent it to everybody," they say. Then they look at you, and they stop. He didn't send it to you.
+{said_quit} > He tried to get unemployment the next week. It said he quit, because he asked you to say that, and nobody told him what it meant.
+{promised} > In January somebody in finance stopped paying for the team. You'd told him that wouldn't happen.
+{wont_lie} > "All I asked was if we could say I quit," he tells people.
+{took_back} > "First it was the budget, and then it wasn't," he tells people.
+{one_mistake} > "I made one mistake," he tells people.
+{sorry_now} > "I knew it was personal," he tells people. "I got it straight from the boss."
+{liked_you} > "He told me he always liked me," he tells people. He does your voice.
+{best_friend} > "'I'd be doing this if you were my best friend,'" he tells people. He does your voice.
+LATER: You did a lot of it right. You look at the picture one more time before you give the phone back.
+END He sent it to everybody but you
+
+== plant
+[music dark]
+{about_teddy} > Then you see Bram in the hallway. He came back for his plant. He heard you say he's got a kid, and he heard the voice, and then he heard everybody laughing.
+{!about_teddy} > You get about ten feet, and Bram's in the hallway. He came back for his plant. He heard his name, and he heard the voice, and then he heard everybody laughing.
+[BRAM enter]
+[BRAM turnaway]
+{kept} > This morning you told him the kids could keep their jerseys. That's not the part he's going to remember.
+{!kept} > This morning he asked you about the kids' jerseys, and you never really gave him an answer.
+LATER: He takes the plant and leaves. He never comes back for his mug. It's still in the cabinet, and nobody uses it.
+END He heard everybody laughing
+
+== coffee
+[set bossoffice evening]
+[show coffee table]
+> It's six o'clock, and the coffee he got you is still sitting on your desk. You never drank it.
+{nobody} > That night he texts three people from work to ask if everybody thinks he steals their stuff. Nobody writes back.
+{false_hope} > He called you at five to find out what HR said about the twenty percent. You let it ring.
+{cover} > On Monday he sees the ad for his job, so he knows it was never about the budget.
+{fought} > He'd already told his brother how hard you fought for him.
+{thirty} > "I said thirty percent," he tells his brother. "I would've done it for half."
+{ref_any} > In January somebody calls you about him. They ask if he checks his work. You don't say anything for a second, and that's all they needed to hear.
+{ref_harlow} > In January somebody calls you about him, and you tell them he got you Harlow. They hire him. He never says thank you, and you don't really blame him.
+{ref_pam} > He calls Pam to ask her for a reference. She asks him if this is about the price.
+{ref_no} > He puts your name down anyway. When they call, you tell them HR doesn't let you do those.
+{took_back} > "First it was the budget, and then it wasn't," he tells his brother.
+{one_mistake} > "Five years, and I made one mistake," he tells his brother. His brother's heard it four times already.
+{said_quit} > The next week he finds out he can't get unemployment, because it says he quit.
+{promised} > In January somebody in finance stops paying for Lukas's team.
+{checking} > You called him that night, and you said the kids could keep the jerseys. He'd already told them to turn them in.
+{asked_teddy} > Nobody ever told him about the jerseys. The kids gave them all back, just in case.
+LATER: He tells people about it for years. He always starts with, "So I walk in there with a coffee."
+END He tells everybody how you fired him

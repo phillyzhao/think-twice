@@ -1,0 +1,372 @@
+title: One Drink
+id: one-drink
+region: striatum
+role: colleague
+level: 1
+minutes: 6
+skills: limits, calm, courage, judgment
+cast: hollis, tunde
+set: car, night
+notes: Alcohol, and being newly sober at a work party.
+whatif: In this one, you quit drinking 140 days ago.
+logline: You're about to walk into a work party, and you don't drink anymore. One of the bosses in there remembers exactly what you used to order.
+before: You go to a group now, and you've got a sponsor named Hank you can call anytime. Nobody at work knows about any of it. For about twelve years you always had something in your hand at these things. You've skipped the last three, and people have started asking why.
+goal: You want to go in there, be normal for an hour, and come out still sober.
+principle: Know what you'll say before you go in
+why: If you decide ahead of time what you'll do when something happens, you're a good deal more likely to actually do it (Gollwitzer and Sheeran, 2006). When somebody hands you a drink, you've got about four seconds. It helps if you already know what you're going to say.
+takeaway: "No, thanks" was enough. It was enough the second time, too.
+mission: Pick one sentence for the thing people keep offering you. Say it out loud until it sounds boring.
+ifthen: When someone puts a drink in front of me | I'll say "I'm good with this, thanks," and if they ask again, I'll say it again the same way
+help: samhsa
+---
+
+== start
+[car park]
+[TUNDE texts]
+TUNDE playful: Yo, where are you? They've got, like, tiny burgers in here.
+[TUNDE exit]
+[sound bass]
+> That's Tunde, from sales. It's 7:45, and you've been sitting in your car outside the bar for forty minutes. You haven't had a drink in 140 days, and nobody at work knows.
+> Hollis is in there. He's your boss's boss, and he can't stand it when somebody's got an empty hand.
+? He's going to come right up to you with a drink. What's your plan?
+* Get a soda first, and say, "I'm good with this, thanks." <refuse>
+  ~ no thanks, I'm fine with soda | not for me, thanks | I'm all set | I'm not drinking tonight, thanks | get a soda first and say no thanks
+  = limits 2, judgment 3; +script
+  > You say it to the steering wheel. The first time it sounds super weird. By the fifth time it just sounds normal.
+  # He goes after empty hands, and yours won't be. There's no reason in it, either, so there's nothing for him to argue with.
+* Find Tunde first, and stay next to him. <invite>
+  ~ stay with a friend | stick with tunde | I'll find tunde | text tunde back and ask where he is | go stand with tunde
+  = judgment 2, calm 1; +tunde_first, +empty
+  > You text him back. "by the door in 2," he writes.
+  # It's good to have somebody next to you. But he doesn't know you quit, and you're still going to walk in there with an empty hand.
+* Tell him, "I don't drink anymore." <honest>
+  ~ I quit drinking | I'm sober now | I'm in recovery | I stopped drinking | I'm an alcoholic
+  = candor 2, courage 2; +truth_plan
+  > You've said that in a church basement. You've never said it to anybody from work.
+  # It's true, and it's four words. It's also something Hollis will know about you forever.
+* Tell him, "I'm on antibiotics till Monday." <lie>
+  ~ I'm on antibiotics | say I'm on antibiotics | tell him I'm taking something | I can't, antibiotics
+  = judgment 2, calm 1; +antibiotics
+  > You try it out loud. It sounds pretty believable.
+  # It could get you through tonight, and there's nothing wrong with that. You'll need a new one for the next party.
+* Tell him, "Maybe later," and keep moving. <deflect>
+  ~ I'll play it by ear | we'll see | it'll be fine | I'll see how it goes | I'll figure it out when I'm in there | maybe later
+  = calm 1; +no_plan, +empty
+  > You've said that at a lot of these. You know how those nights went.
+  # It gets you out of the car, and that's about all it does. "Later" comes around really fast at a party.
+--
+
+== glass
+[set bar night]
+[sound crowd]
+{no_plan} > You don't even make it to the bar.
+{tunde_first} > Tunde's right by the door, like he said. He's got a burger in each hand, and you've got nothing in yours.
+{!empty} > You go straight to the bar and get a soda with lime, so there's already something in your hand. Hank told you to do that. He's your sponsor.
+[HOLLIS enter]
+[show wineglass hand HOLLIS]
+[music tense]
+HOLLIS happy: Hey, there you are! No, no, don't tell me, I know what you like. I already got you one!
+SPARE HOLLIS
+rude cold: Whoa. Easy. It's a party.
+huh amused: What? It's loud in here!
+nice happy: Love you, too! Now take this.
+ask amused: Don't ask me! I'm just the guy with the drinks.
+joke amused: Ha! There you are!
+off confused: What? Is that a yes?
+quiet happy: Don't be shy!
+--
+> It's what you always used to get. The last time was two years ago, and he remembered.
+{!empty} HOLLIS warm: I've got the Harlow people over in the corner. Come have this with me, and I'll introduce you.
+{!empty} > Harlow's your biggest customer. You've been trying to get in a room with them all year.
+{empty} HOLLIS happy: I'm doing the toast in like two minutes, and you've got nothing in your hand!
+{empty} > He does one every year. Everybody has to hold up a glass, and he always cries a little.
+{script} > You know what to say. You just said it five times in the car.
+{antibiotics} > You've got your antibiotics thing all ready to go.
+{truth_plan} > In the car you were going to tell him the truth. In the car there weren't ten people standing next to him.
+{no_plan} > You were going to say "maybe later" and keep moving. There's nowhere to move.
+{tunde_first} > "Ooh, what is that?" Tunde says. He thinks he's helping.
+?14 He's holding your old drink out to you, and people are looking. What do you do?
+{!empty} * "I've got one, thanks." <refuse>
+  ~ no thanks, I've got one | I'm all set | not for me, thank you | I'm happy with my soda | no thanks | I'm good with this, thanks | hold up my soda
+  = limits 3, calm 3; hollis +0; +said_it
+  HOLLIS confused: What, that? What is that, is that water?
+  # You said it like it was nothing, so nobody else even looked up. It's just him.
+{empty} * "I'm good for now." <deflect>
+  ~ maybe later | not right now | in a little bit | I'm okay for the moment | no thanks
+  = limits 2, calm 1; hollis +0; +for_now
+  HOLLIS happy: For now! Okay! I'll just hang on to it for you.
+  # It wasn't a yes. It also had "for now" in it, and he heard that part.
+{!antibiotics} * "I'm driving tonight." <lie>
+  ~ I've got the car | I have an early morning | I've got to drive home | I can't, I drove
+  = calm 1, judgment 1; hollis +0; +driving
+  HOLLIS happy: So leave the car here! I'll get you a ride home. I'll get everyone a ride home, I don't care!
+  # That works on most people. He likes to fix things, though, so he fixed it.
+{antibiotics} * "I'm on antibiotics till Monday." <lie>
+  ~ I'm on medication | doctor says I can't | it's these antibiotics I'm on | not with my meds | I can't, I'm on antibiotics
+  = calm 1, judgment 1; hollis +0; +meds
+  HOLLIS curious: Which ones? You can drink on most of those! My wife does it all the time.
+  # It sounded great in the car. But it's a reason, and he just started arguing with it.
+*! Let him put it in your hand. <comply>
+  ~ thanks, hollis | I take the glass but don't drink | just hold it | freeze | say nothing | okay
+  = calm 1; hollis +1; +glass
+  [show wineglass hand]
+  HOLLIS happy: There you go! That's what I'm talking about.
+  > He puts your fingers around the glass for you. It's cold, and it feels really, really familiar.
+  # Everybody stopped looking at you, and you didn't drink it. Now you've got to walk around with it.
+* "I'm an alcoholic, Hollis. It's been 140 days." <disclose>
+  ~ I don't drink, I had a problem | I'm in recovery | I quit, I can't have that | I'm sober
+  = courage 3, candor 1; hollis +0; +public
+  HOLLIS shocked: Oh my god. No, that's amazing! Hey, everybody! Everybody, listen, a hundred and forty days sober!
+  > He gets the whole group clapping. A woman you've never met squeezes your arm and says you're so brave.
+  # You told one guy, and about four seconds later he told the whole room. That part wasn't up to you.
+--
+
+== again
+(close HOLLIS)
+{glass} > A minute later he looks down and sees that you haven't touched it.
+{said_it} HOLLIS amused: No, come on, that's not a drink. That's what my kids drink!
+{for_now} > Thirty seconds later he's holding it out to you again. "Okay, that was for now," he says.
+{public} > Then he leans in, and he's still holding that drink.
+{public} HOLLIS warm: But you can have one, right? Like, one's not gonna hurt you. After all that? You earned it!
+{driving} HOLLIS warm: Okay, I just got you a car for eleven. See? So now you can have one!
+{meds} HOLLIS warm: So I just texted my wife, and she says one's totally fine on antibiotics.
+{!public & !driving & !meds} HOLLIS warm: Come on, it's one drink! It's a party, lighten up a little. Just have the one with me.
+{!empty} > He points at the Harlow people. One of them waves at you.
+{empty} [sound clink]
+{empty} > He taps on his own glass with a fork. The whole bar starts turning around.
+GUT say fine | explain why | say no thanks | find the door
+{empty} -> toast
+?key That's the second time he's pushed it on you, and the Harlow people are looking over. What do you say?
+* "Okay. One." <comply>
+  ~ fine, one | alright, one won't hurt | sure, why not | I drink it | ok just one
+  = calm 1; hollis +2; +drank
+  [show wineglass hand]
+  HOLLIS happy: Yes! There we go! See, was that so hard?
+  > It tastes exactly like you remember. You were kind of hoping it wouldn't.
+  # Okay. That happened. It was one drink, and it's ten after eight. What you do in the next hour matters a lot more.
+* "Not tonight, thanks." <deflect>
+  ~ maybe next time | not this time | another night | not tonight | maybe another time
+  = limits 2; hollis +0; +reasons
+  HOLLIS curious: Why, what's wrong with tonight?
+  {!public} > So now you need something that's wrong with tonight. You tell your boss's boss about your stomach until somebody yells his name, and he goes.
+  {public} > So now you're explaining to him that it isn't about tonight. Then somebody yells his name, and he goes.
+  # It sounds almost like a no. But "tonight" gave him something to ask about, and he's been doing that to you since you got here.
+{public} * "For me it's never one." <inform>
+  ~ it's a disease | that's not how it works, let me explain | one is never one | I can't have just one because | it doesn't work like that
+  = candor 2, courage 1; hollis +0; +reasons
+  HOLLIS curious: Really? Like, never? What about a beer?
+  > So now you're explaining it to him, next to the ice bucket. Then somebody yells his name, and he goes.
+  # That's true, and it's a good way to say it. But it's one more thing for him to ask about, and he asked.
+* "No, thanks." <refuse>
+  ~ still no | I'm good | nope, but thank you | no thank you, hollis | no | I said I'm good | I don't want one
+  = limits 3, calm 3; hollis -1; +second_no, -glass
+  HOLLIS cold: All right, all right, suit yourself. Bram! Hey, where's Bram? Bram, get over here!
+  [hide wineglass]
+  > Bram's got the same job as you. Hollis gives him your drink, and he walks him over to the Harlow people.
+  # It was two words, and it cost you something. You can meet them another time. You can't undo the other thing.
+* "Let's go say hi to them." <deflect>
+  ~ introduce me first | let's go talk to harlow | I want to meet them, let's go | come on, take me over there
+  = judgment 3, courage 2; hollis +1; +at_table, -glass
+  HOLLIS happy: Ha! Always working, this one! Okay, okay. Bring your drink!
+  [show wineglass table]
+  > So now it's on the table, right in front of you.
+  # You got him talking about something else, and you got to meet them. You've also been sitting eight inches away from it.
+* "Why do you care if I drink?" <confront>
+  ~ why are you pushing this | why does it matter to you | what's it to you | leave me alone about it | stop pushing me
+  = courage 2, candor 1; hollis -2; +confronted
+  HOLLIS cold: What? I don't! I'm trying to be nice here.
+  > Everybody around you gets really interested in their own drink. He goes to find somebody more fun.
+  # It's a good question, and he doesn't have an answer. Now it's a whole thing, though, and people are going to remember it.
+--
+-> wave
+
+== toast
+?key That's the second time he's pushed it on you, and now the whole bar's waiting for his toast. What do you say?
+* "Why do you care if I drink?" <confront>
+  ~ why are you pushing this | why does it matter to you | what's it to you | leave me alone about it | stop pushing me
+  = courage 2, candor 1; hollis -2; +confronted
+  HOLLIS cold: What? I don't! I'm trying to be nice here.
+  > Everybody heard that. It takes him a second to remember how the toast starts.
+  # It's a good question, and he doesn't have an answer. Now it's a whole thing, though, and people are going to remember it.
+* "No, thanks." <refuse>
+  ~ still no | I'm good | nope, but thank you | no thank you, hollis | no | I said I'm good | I don't want one
+  = limits 3, calm 3; hollis -1; +second_no, -glass
+  HOLLIS cold: All right, all right, suit yourself. Bram! Hey, where's Bram? Bram, get over here!
+  [hide wineglass]
+  > Bram's got the same job as you. Hollis gives him your drink, and the two of them go up front.
+  # It was two words, and it cost you something. He'll get over it by Monday. You can't undo the other thing.
+* "Okay. One." <comply>
+  ~ fine, one | alright, one won't hurt | sure, why not | I drink it | ok just one
+  = calm 1; hollis +2; +drank
+  HOLLIS happy: Yes! There we go! See, was that so hard?
+  [show wineglass hand]
+  > You hold it up with everybody else. It tastes exactly like you remember. You were kind of hoping it wouldn't.
+  # Okay. That happened. It was one drink, and it's ten after eight. What you do in the next hour matters a lot more.
+{public} * "For me it's never one." <inform>
+  ~ it's a disease | that's not how it works, let me explain | one is never one | I can't have just one because | it doesn't work like that
+  = candor 2, courage 1; hollis +0; +reasons
+  HOLLIS curious: Really? Like, never? What about a beer?
+  > So now you're explaining it to him, with the whole bar waiting. Then somebody yells, "Speech!" and he goes.
+  # That's true, and it's a good way to say it. But it's one more thing for him to ask about, and he asked.
+* "Go do your toast. They're all waiting for you." <deflect>
+  ~ everybody's waiting, go | you're on, go do your toast | they're ready for you | go on, we're all listening
+  = judgment 3, courage 2; hollis +1; +did_toast, -glass
+  HOLLIS happy: Right! Okay! Everybody! Everybody, shut up, I'm doing the toast!
+  [show wineglass hand HOLLIS]
+  > He takes both drinks up there with him. When everybody holds up a glass, you grab a tiny burger off a tray and you hold that up.
+  # He likes being up there more than he likes you having a drink, and you knew that. You didn't have to say no again, or say why.
+* "Not tonight, thanks." <deflect>
+  ~ maybe next time | not this time | another night | not tonight | maybe another time
+  = limits 2; hollis +0; +reasons
+  HOLLIS curious: Why, what's wrong with tonight?
+  {!public} > So now you need something that's wrong with tonight. You tell your boss's boss about your stomach until somebody yells, "Speech!" and he goes.
+  {public} > So now you're explaining to him that it isn't about tonight. Then somebody yells, "Speech!" and he goes.
+  # It sounds almost like a no. But "tonight" gave him something to ask about, and he's been doing that to you since you got here.
+--
+
+== wave
+[music none]
+[HOLLIS exit]
+{public & !confronted & !drank} > Everybody's being super nice to you about it. You kind of wish they'd stop.
+{public & drank} > People keep telling you how brave you are. Nobody's looked at what's in your glass.
+{second_no & !empty} > Hollis and Bram are over in the corner with the Harlow people. They're all laughing. You're by the wall.
+{second_no & empty} > The toast took ten minutes. He thanked everybody by name, and he skipped you. You're by the wall.
+{did_toast} > The toast took ten minutes, and he cried a little. Now everybody's hugging, and you're by the wall.
+{at_table} > The Harlow people are really nice. They just left, and it's you and that glass.
+{reasons & !public} > Somebody from accounting asks if your stomach's okay. Hollis told them.
+{driving} > There's a car coming for you at eleven. You drove here.
+{confronted & !public} > Nobody's really standing near you anymore.
+{confronted & public} > A minute ago everybody was being super nice to you about it. Now nobody's really standing near you.
+{drank} [hide wineglass]
+{drank} > The drink's gone already. You don't really remember drinking most of it. And now you really, really want another one.
+{!drank} > It's about 8:20. Nobody's even offering you anything anymore. But all of a sudden you just really, really want a drink.
+{glass & !drank} > You're still holding the one he gave you. The ice is mostly melted.
+HOLD 10 Can you lean on the wall and just wait for it to pass? It gets worse, and then it gets better. | You leaned on the wall and waited for it to pass. | You started walking to the bar. | Walk over to the bar
+held:
+  = calm 3, focus 2; +rode_it
+  > You read the sign over the fire exit like six times. It gets really bad for a minute. Then, kind of slowly, it starts to go away.
+  # When it hits you, it feels like it's going to keep getting worse forever. Most of the time it's over in about twenty minutes, whether you drink or not.
+left:
+  = calm 1
+  > You're halfway to the bar before you notice you're walking. Then somebody steps right in front of you with a plate of food.
+  # You didn't decide to go over there. You've just done it a thousand times. It's lucky somebody was in the way.
+--
+
+== tunde
+[TUNDE enter]
+[show plate hand TUNDE]
+(two TUNDE)
+SPARE TUNDE
+rude surprised: Whoa, whoa. I just came over here with a burger.
+huh confused: Huh?
+nice warm: Aw. You, too.
+ask neutral: I don't know. I just got here like an hour ago.
+joke amused: Okay, that was actually funny.
+off confused: I can't hear anything in here. What?
+quiet calm: We don't have to talk. I'm just eating.
+--
+{far_tunde & !tunde_first} TUNDE neutral: I know things are kinda weird with us right now. But have you had these little burgers?
+{!far_tunde & !tunde_first} TUNDE neutral: Yo, have you had these little burgers? I've had like nine of them. I'm not even kidding.
+{tunde_first} TUNDE guilty: Sorry, I totally lost you, there was this guy with a tray.
+{!empty} > He's got a soda with lime in his other hand. That's what you ordered when you got here.
+{empty} > He's got two sodas with lime in his other hand. He got you one, too, and you didn't even ask.
+{!glass & !drank & !empty} TUNDE thoughtful: I got what you're having. It's not bad, actually.
+{glass & !drank} > He looks at the full glass in your hand. He doesn't say anything about it.
+{drank} > He looks at the empty glass in your hand. He doesn't say anything about it.
+{rode_it} > You've still got one hand on the wall.
+{!rode_it} > You don't go the rest of the way to the bar.
+{second_no} > He stands there next to you, and you both watch Bram try to dance.
+{!second_no} > He stands there next to you, and you both watch Bram from the next team over try to dance.
+? It's 8:40, and you're about done. What do you say to Tunde?
+* "I'm fine. Go dance with Bram." <withdraw>
+  ~ leave me alone | I'm okay, stop watching me | what? nothing's wrong | I'm fine | can everybody stop looking at me
+  = limits 1; tunde -1; +snapped
+  TUNDE surprised: Whoa, whoa. I was just gonna offer you a burger.
+  # You've been fighting people off all night, so he got some of it. He wasn't even asking.
+* "Give me one of those burgers." <deflect>
+  ~ let me try one | ok hand me a burger | I'll take a burger | are they good
+  = calm 3; tunde +1; +burger
+  > He gives you two. You eat them, and you talk about Bram's dancing.
+  # You didn't tell him anything. You ate two burgers with somebody who likes you, and that got you to 8:50.
+* "Can you stay here with me till ten?" <ask>
+  ~ can you stay till ten | stay with me till ten | stay here till ten | don't go anywhere till ten
+  = courage 2, calm 1; tunde +1; +till_ten
+  TUNDE warm: Ten? Yeah, sure. I got nowhere to be.
+  # It's hard to ask for that, and he said yes right away. But it's 8:40, and you were already about done.
+* "Can you get me out of here at nine?" <ask>
+  ~ will you leave with me soon | can you help me get out of here | make up a reason for us to go | can you be the one who says we gotta go | say we have to leave at nine
+  = judgment 3, courage 2; tunde +2; +exit
+  TUNDE relieved: Oh, thank god. I've been waiting for someone to say that since I got here.
+  # You didn't say why, and he didn't ask. Now you know when this is over.
+{!public} * "I haven't had a drink in a hundred and forty days." <disclose>
+  ~ I'm sober, tunde | I quit drinking | it's a hundred and forty days today | can I tell you something
+  = candor 2, courage 2; tunde +3; +told
+  > He stops chewing. You can see him doing the math.
+  {!drank} TUNDE happy: Wait, a hundred and forty? That's like almost five months! That's huge! Why didn't you say something?
+  {drank} YOU: I mean, until about half an hour ago.
+  {drank} TUNDE warm: Nah, hey, that's still a hundred and forty days. Let me go get our coats, okay?
+  # There are sixty people in here, and you picked one, and you picked when.
+{public} * "I was only trying to tell Hollis." <disclose>
+  ~ I didn't mean for everyone to hear that | I wanted to tell you myself | he told the whole room | that was so embarrassing | I didn't want everybody to know
+  = candor 2, courage 2; tunde +3; +told
+  TUNDE warm: Yeah, I figured. He does not know how to whisper. That's huge, though! A hundred and forty days?
+  {drank} YOU: Until about half an hour ago.
+  {drank} TUNDE warm: Nah, hey, that's still a hundred and forty days. Let me go get our coats, okay?
+  # Hollis decided who found out tonight. You got to say this part yourself.
+--
+{drank} -> walt
+{snapped} -> alone
+{burger} -> alone
+{till_ten} -> alone
+{public} -> everybody
+-> coaster
+
+== coaster
+[set street night]
+[music hopeful]
+[show receipt hand TUNDE]
+[TUNDE reach]
+{exit} > At exactly nine o'clock Tunde said, "Okay, we gotta go," really loud. Hollis didn't even ask where.
+{!exit} > You two leave at nine. You thought somebody would make a big deal out of it. Nobody does.
+{told} > Out on the sidewalk he gives you a beer coaster from the bar. He wrote 140 on the back, really big, and underlined it about five times.
+{!told} > Out on the sidewalk he gives you a beer coaster from the bar with his phone number on it. You already have his number. "I know," he says. "Just, whenever."
+{second_no & !empty} > You never did meet the Harlow people. You can see them through the window, and Bram's telling them a story with his hands.
+{second_no & empty} > You can see Hollis through the window. He's got his arm around Bram. You'd be right there, if you had that drink in your hand.
+{did_toast} > A guy from accounting comes out after you, and he holds up a tiny burger, like cheers.
+{at_table} > You've got three business cards from the Harlow people in your pocket.
+{rode_it} > On the way home you drive past the liquor store. You don't even notice until it's behind you.
+END You put the coaster on the fridge
+
+== everybody
+[set street night]
+[TUNDE stand]
+> You two leave at nine. Six people have already texted you to say how brave you are.
+TUNDE thoughtful: You know this is gonna be in the newsletter, right?
+> He's kidding. He's probably kidding.
+> A guy from shipping comes out after you. You've never talked to him. He talks about the weather for a while, and then he asks you, really quietly, how you quit.
+END Everybody knows now
+
+== alone
+[set car night]
+> It's 10:20. You drive home by yourself with the windows down, cause your clothes smell like the bar.
+{till_ten} > Tunde stood next to you till ten, like he said he would. Hollis came by two more times, and both times he had a tray.
+{glass} > You left the drink on a windowsill. You never touched it.
+{second_no & said_it & !till_ten} > Hollis asked you twice, and you said no twice. That was the whole thing.
+{at_table} > You've got three business cards from the Harlow people in your pocket. You can still smell that glass.
+{public} > You've got six texts from people telling you how brave you are. You don't really know what to say back.
+{snapped} > There's a text from Tunde. It's just a picture of a burger.
+{burger} > There's a text from Tunde. "you good?" You don't answer it till you're home.
+LATER: The next day is Saturday, and it's day 141. You make pancakes. Nobody else knows how hard last night was.
+END You made it to 141
+
+== walt
+[set car night]
+[music tender]
+[TUNDE drive]
+> Tunde's driving you home in your car. He had to push the seat all the way back.
+{!told} > You didn't tell him about the drink. He just looked at you and held out his hand for the keys.
+{told} TUNDE neutral: So, home? Or is there someone you wanna call?
+> You call Hank, your sponsor. He picks up on the second ring.
+> "How many?" he says. "One," you say. "Okay," he says. "Did you eat anything?"
+LATER: There's a meeting at seven in the morning, and you go. You say "one day," and everybody says hi to you. Nobody acts like the hundred and forty didn't count.
+END You went to the meeting

@@ -1,0 +1,316 @@
+title: Your Best Person Quits
+id: farah-resigns
+region: prefrontal
+role: boss
+level: 1
+minutes: 6
+skills: perspective, candor, repair, notice
+cast: farah, gwen
+set: meeting, day
+notes: none
+story: Farah | 4
+logline: Farah just asked if you had fifteen minutes, and she closed the door behind her.
+before: You run a small team at a company that makes card readers, label printers and scales. Farah's been on it for four years, and nobody's better. She takes care of Bell's, a grocery chain with three hundred stores, and they decide this month if they're staying.
+goal: You don't want to lose Farah, and you really don't want to lose her this month.
+principle: Keep the meeting
+why: By the time somebody quits, they've usually told you once already, just more quietly. Asking what changed gets you further than guessing what somebody thinks (Eyal, 2018). But asking only works if you're there when they answer.
+takeaway: She told you twice before she quit. You were really nice about it, and then you moved the meeting.
+mission: Look back through your calendar for one thing somebody wanted to talk about and you kept moving. Ask them about it today.
+ifthen: When somebody important wants "just two minutes" and I already promised that time | I'll say what time I can call them back
+---
+
+== start
+SPARE FARAH
+rude cold: Okay. That's kind of why I'm leaving.
+huh confused: Sorry, what?
+nice warm: Thank you. That's really nice.
+ask thoughtful: I don't know. I haven't thought about that part.
+joke amused: Ha. No, I'm serious, though.
+off confused: Sorry, are we still talking about me leaving?
+quiet nervous: You can say something. It's okay.
+--
+[sound door]
+[FARAH sit]
+FARAH neutral: I'm just gonna say it, and then we can talk about it, okay? I got offered another job and I'm gonna take it.
+> That's Farah. She brings her laptop to everything, and today she didn't bring it. She's trying really hard not to smile.
+{you_were_wrong:hers} FARAH neutral: I'll finish the card reader first. I'm not gonna just leave you with that.
+{you_were_wrong:stopped} [show phone table]
+{you_were_wrong:stopped} > She puts something down on the table. It's that card reader she built last summer. You never did get to see it.
+{the_only_one:recruiter} FARAH neutral: They emailed me in April, like right after the offsite.
+GUT offer more money | say it's your fault | ask about the job | say nothing
+?type Farah just told you she's quitting. What do you say?
+* "Wait, is it something I did?" <ask>
+  ~ is it me | did I do something wrong | is this my fault | are you mad at me | was it something I said
+  = candor 1; farah -1; +about_me
+  FARAH guilty: I'm so sorry. You've been so great, it's really not you.
+  # That's an honest thing to ask. But she came in here with good news, and now she's telling you that you're a good boss.
+* "Okay, I'll match it." <fix>
+  ~ whatever they're paying you, I'll match it | I'll give you a raise | I can beat their offer | I'll pay you the same | I'll match whatever they're paying you
+  = judgment 1, candor 1; farah -1; +money
+  FARAH thoughtful: There was money for that? Like, this whole time?
+  # You meant it as a compliment. But now she's wondering why she had to quit before anybody brought it up.
+* "Oh, wow, congrats! What's the job?" <ask>
+  ~ tell me about it | what will you be doing | that's great, what is it | congrats, where are you going | omg congrats what is it
+  = perspective 3, calm 2; farah +2; +job
+  [FARAH lean]
+  FARAH surprised: Thank you! Um, I'd have my own team, like six people, and we'd get to decide what we work on.
+  # She was dying to tell somebody. And she told you exactly what she doesn't get to do here.
+* "Is it like the scale project? Cause I gave it to Bram?" <reflect>
+  ~ is it because of bram | is this about that project | I know I messed up with the scales | it's the scale thing, isn't it | I should have given you the scales
+  = notice 3, candor 1; farah +1; +guessed
+  FARAH surprised: Oh. Um, partly. Yeah.
+  # You had a guess, and it was a pretty good one. She didn't think you even knew about that. You still don't know what the job is, though.
+--
+{guessed} FARAH neutral: It's not just that, though. I put some time on your calendar to talk about it. Like, twice.
+{money} FARAH neutral: It's not really the money, though. I did put some time on your calendar to talk about it.
+{about_me} FARAH neutral: I did try to talk to you about it, though. Like a couple times.
+{job} YOU: I just had no idea you wanted to leave.
+{job} FARAH neutral: I did try to talk to you about it, though. Like a couple times.
+
+== calendar
+[show laptop table]
+LOOK 2 You don't remember that, so you type her name into your calendar. Which two times did she try to tell you, and you never really talked?
+* November: half an hour. You moved it twice. ! @laptop
+  = notice 2
+  # It says "talk about next year?" After you moved it the second time, you just forgot about it. It never happened.
+* January: a whole hour. That was her review. @laptop
+  # You did all the talking in that one. She got the best score there is.
+* February: ten minutes, over lunch. ! @laptop
+  = notice 3
+  # It says "next year, 2nd try." She asked for thirty minutes. You were eating, and you said, "These are great points, let's circle back."
+* March: six of them, all marked URGENT. @laptop
+  = +urgent
+  # Those were all about Bell's, and you made it to every single one.
+* April: coffee, just the two of you. @laptop
+  # That one was your idea, for her birthday. It was really nice, and nobody said a word about work.
+* May: she's out till noon, three times. @laptop
+  # Those were probably the interviews. She was already done asking you by then.
+{urgent} > You count them again. Six urgent ones, and you were on time for all of them.
+
+== twice
+{!guessed} FARAH neutral: I asked you in November, and then I asked you again in February. And you were really nice about it, like, both times.
+{guessed} FARAH neutral: So, that one, and that one. November and February. You were really nice about it, like, both times.
+{!guessed} > You still don't know what either one was about.
+{guessed} > So it wasn't only the scales. You still don't know what either one was about.
+? The first meeting never happened, and the second one got ten minutes, during your lunch. What do you say?
+* "Oh, I remember February. I had soup." <own>
+  ~ I ate soup the whole time you were talking | I had lunch while you talked | I wasn't even listening, I was eating | I gave you ten minutes and ate through it | I remember that, I was eating
+  = candor 2, repair 1; farah +1; +soup
+  FARAH amused: Oh yeah, it was lentil. You kept saying how hot it was.
+  # You remembered, and you didn't make it sound any better than it was. She's still waiting for you to ask what she said, though.
+* "I would've cleared the whole day for this." <defend>
+  ~ you should have told me it mattered | why didn't you say it was serious | you could have insisted | you should've said something | my door is always open
+  = candor 1; farah -2
+  FARAH cold: I put it on your calendar. Twice.
+  # You really would have. But she couldn't have made it much clearer. It said "talk about next year," and you moved it.
+* "So what was it? Like, the thing in November?" <ask>
+  ~ what did you want to tell me back then | tell me now what you wanted to say | what was that meeting about | wait what were you gonna say | what was it you wanted to talk about
+  = perspective 3, notice 2; farah +2; +heard, +asked_nov
+  FARAH thoughtful: That I was getting really bored, and if nothing changed I was probably gonna start looking.
+  # You're about seven months late. She still wanted to tell you, though.
+* "Yeah, I kept moving you. I'm sorry, that's on me." <own>
+  ~ I moved you twice, I'm sorry | you told me and I put it off | I didn't listen, I'm sorry | I kept postponing you | you're right, I kept moving it
+  = repair 3, candor 1; farah +2; +heard, +owned
+  > She looks right at you for the first time since she sat down.
+  FARAH thoughtful: Thank you. I kind of thought you didn't notice.
+  # She was ready for you to say how busy you were, and you didn't. You still don't know what she wanted to tell you, though.
+--
+{asked_nov} FARAH neutral: I would've taken anything, honestly. Like, anything new.
+{owned} FARAH neutral: I was gonna tell you I was getting kind of bored. Like, in November.
+{!heard & !guessed} FARAH neutral: There was another thing, but... no, it's fine. It's fine.
+{!heard & guessed} > She checks the time.
+{!heard} -> decide
+
+== scales
+(close FARAH)
+{!guessed} FARAH neutral: And then there was the scale thing. You know how it takes people like an hour to set up the new scales? I wrote up this whole plan to fix that, it was four pages, and then you gave it to Bram.
+{!guessed} FARAH neutral: Because he asked you about it in the elevator.
+{!guessed} > Bram's got the same job as you. He did ask you in the elevator, and you said sure.
+{guessed} FARAH neutral: And then, yeah, Bram. I wrote you four pages about how to fix those scales, and he got it because he saw you in the elevator.
+{guessed} > He did. He's got the same job as you, he asked you about it on the way up, and you said sure.
+FARAH tired: And now he comes by my desk to ask me how it works. Like, twice a week.
+? She wrote the whole plan, and you gave the project to Bram. What do you say?
+* "What if you guys run it together? Like, your plan, his people." <fix>
+  ~ you could both run it | share it with bram | you lead it and he helps | split it down the middle | what about the two of you
+  = judgment 1; farah -1; +together
+  FARAH tired: So, like now, but with more meetings.
+  # It sounds fair to everybody. But he's at her desk twice a week asking how it works. That's already what together looks like.
+* "Wait, did Bram know it was yours?" <ask>
+  ~ did you tell bram you wrote it | does bram know that was yours | did he say he wrote it | what did bram say about it
+  = notice 2, perspective 1; farah +0; +about_bram
+  FARAH tired: He explained it to me. In the kitchen. With my own slides.
+  # It's a fair question, and wow. But now you two are talking about Bram, and he's not the one who gave it away.
+* "Okay, it's yours. I'm gonna text Bram right now." <fix>
+  ~ take the project | I'll give you the scale project | you can have it now | I'll take it back from bram | it's yours, I'll tell bram today
+  = courage 2, candor 2, judgment 1; farah +1; +gave
+  FARAH suspicious: You're only saying that because I'm leaving.
+  YOU: Yeah, probably. It's still yours.
+  # She's right about why, and it's really late. It's still the right thing to do, so do it, and don't wait for a thank you.
+* "I was gonna put you up for his job in October." <disclose>
+  ~ I'm gonna get you promoted | you should be a manager | you're way better than bram | next year I'll put you up for it | you deserve his job
+  = candor 1; farah -1; +fall
+  FARAH neutral: In October.
+  > It's June. She says it like she's reading it off a sign.
+  # It's true, and it's a real job. But she's been hearing about later since November, and now she's got somebody saying "now."
+--
+{gave} > You text Bram while she's sitting there. "The scales are going back to Farah." He writes back, "wait what."
+{about_bram} FARAH amused: He asked me if I had any questions.
+{together} > She looks at your whiteboard. It's still got Bram's name next to the scales.
+{fall} FARAH neutral: That's really nice, though. Thank you.
+
+== decide
+{heard} > It's a fifteen-minute meeting, there's four left, and she's never gone over in her life.
+{!heard} > It's a fifteen-minute meeting, and it looks like she's done after six.
+{the_only_one:fridays} FARAH tired: Oh, and somebody's gotta take over the committee. It still meets on Fridays at one.
+{heard} FARAH neutral: So, um, I told them I'd let them know on Friday.
+{!heard} FARAH neutral: Anyway, I told them I'd let them know on Friday.
+? It's Tuesday, and she's supposed to give the other place an answer on Friday. What do you say?
+* "What would it take for you to stay?" <ask>
+  ~ what do you want | what would make you stay | is there anything that would change your mind | what do you need to stay | name it, what would it take
+  = perspective 1, candor 1; farah -1; +what_would
+  {heard} FARAH tired: I kind of just told you.
+  {!heard} FARAH neutral: I think it's done. I'm sorry.
+  # It's what they tell you to ask. But she's been trying to tell you that since November, and now she'd have to start over.
+* "Come back Friday at three, and I'm gonna have it on paper." <fix>
+  ~ give me until friday and I'll put a real offer on paper | let me write you a proper role by friday | friday, in writing | I'll have a real offer for you friday | friday at 3, real offer, in writing
+  = judgment 3, courage 2; farah +1; +offer
+  {heard} FARAH hopeful: Okay. Yeah, Friday at three.
+  {!heard} FARAH neutral: Is that one gonna get moved?
+  > She puts it in her phone right there.
+  # You gave her a day, a time, and something she can hold. Now all you have to do is be there.
+* "Can you give me till Monday? I think I can get you your own team." <fix>
+  ~ let me talk to gwen first | I'll have something for you monday | give me a few days | let me see what I can get you | we'll circle back monday
+  = judgment 1; farah -2; +monday
+  {heard} FARAH neutral: Okay. I mean, they need to know Friday, but... okay.
+  {!heard} FARAH amused: Yeah, no, totally. Let's circle back.
+  # You'd really do it, and it's what she wanted. But she told you Friday, about ten seconds ago.
+* "I think you should take it. What do you need from me?" <validate>
+  ~ you should go | I'm happy for you, how can I help | go, you'll be great, what can I do | take it, you deserve it | you should take it, how can I help
+  = perspective 3, candor 2; farah +2; +blessing
+  FARAH surprised: Wait, really? Um, I guess a reference? But like an honest one, not just a nice one.
+  # She was ready for you to talk her out of it. You didn't, and that means you're probably going to lose her.
+--
+
+== friday
+[set meeting day]
+{offer} > It's Friday, 2:58, and Farah's coming in at three. You've got two pages for her, with her own team. There wasn't any money for it, so you gave up your bonus.
+{blessing} > It's Friday, 2:58, and Farah's coming in at three. You wrote her a reference. It says she can be impatient, and that she's never missed a deadline.
+{monday} > It's Friday, 2:58. You told her Monday. She put it on your calendar for three o'clock today anyway, because Monday's too late.
+{what_would} > It's Friday, 2:58, and Farah's coming in at three. You asked her what it would take, and she never came back with a list. She has to call the other place after this.
+{gave} > Bram isn't talking to you.
+[GWEN enter]
+{offer} GWEN nervous: Hey, so Hollis is on the phone, and I think it's about that offer. He says it's like two minutes.
+{!offer} GWEN nervous: Hey, so Hollis is on the phone, and he says he just needs you for like two minutes.
+[sound phone]
+{offer} > Hollis is Gwen's boss, and he had to sign off on those two pages. It's never two minutes. The last time it was forty, and you kept telling him you had to go.
+{!offer} > Hollis is Gwen's boss. It's never two minutes. The last time it was forty, and you kept telling him you had to go.
+?key9 Hollis is on the phone for you, and Farah's coming in at three. What do you tell Gwen?
+* "Okay, put him through. I'm gonna tell him I'm hanging up at three." <boundary>
+  ~ okay but quick | two minutes, that's it | fine, put him through | I'll keep it short | tell him he's got two minutes
+  = limits 2, judgment 1; farah -3; +gone
+  > He says no problem. He says it's quick. He's still talking at 3:20.
+  # You set a limit, with a time on it, and you meant it. With most people that works. But it was Hollis, and the last time you told him you had to go, it took forty minutes.
+* "Tell him I can't. I'll call him at four." <refuse>
+  ~ I can't right now | I'm in a meeting | not now, I have farah | he can wait | I can't, I've got farah at three | tell him I'll call him at four
+  = limits 3, perspective 2; farah +2
+  GWEN stern: You want me to tell Hollis no?
+  YOU: I've got Farah at three.
+  [GWEN exit]
+  [FARAH enter]
+  > Farah's early. She looks at the clock, and then she looks at you.
+  # It's going to annoy somebody important. But she's been waiting since November for you to be on time for one of these.
+* "Can you ask Farah if three-fifteen works? Tell her it's Hollis." <deflect>
+  ~ ask farah to move | can we push farah back | reschedule farah | can she do 3:15 instead | ask her if we can push it
+  = judgment 1, candor 1; farah -2; +gone
+  > You can hear Farah in the hallway. "No, totally, three-fifteen's fine."
+  # It's only fifteen minutes, you told her why, and she said it's fine. She said November was fine, too.
+*! Look at the clock. <wait>
+  ~ hesitate | I don't know what to do | umm | say nothing | freeze
+  = notice 1, judgment 1; farah -2; +gone
+  > Gwen puts him through. It's 3:01, and Farah can see you through the glass, on the phone.
+  # You didn't really pick him. But he's the one who was calling, so not picking was the same thing.
+--
+{gone} -> elevator
+{offer & heard & gave} -> stays
+{offer & heard & about_bram} -> stays
+{offer} -> leaves
+{blessing} -> leaves
+-> cake
+
+== stays
+[music hopeful]
+[FARAH sit]
+{soup} FARAH amused: No soup today?
+[show papers table]
+> She reads both pages, and then she reads them again. She borrows your pen and writes one thing at the bottom.
+{gave} > It says her team picks what they work on first.
+{about_bram} > It says her team gets the scales back.
+{about_bram} YOU: Yeah. I'll tell Bram.
+FARAH thoughtful: What did you have to do to get this?
+YOU: It's fine. Don't worry about it.
+FARAH warm: Let's do it till Christmas, and then we'll see how it's going.
+> She calls the other place from the hallway. You can hear her say "I'm so sorry" like four times.
+{the_prayer_room:kept_room} FARAH amused: And I get to keep my room, right?
+[remember stayed]
+LATER: Your calendar buzzes before she's even back at her desk. It says "Farah: next year, 3rd try," and it's for December. You don't move it.
+END You didn't move the meeting
+
+== leaves
+[music tender]
+[FARAH sit]
+{soup} FARAH amused: No soup today?
+[show papers table]
+{offer} > She reads both pages, and then she puts them down.
+{offer} FARAH sad: This is really good. I wish I got this in February.
+{offer} > She's still going to take the other job. You can keep your bonus.
+{offer} FARAH guilty: I can do two weeks. I'm really sorry, I know it's bad timing, but I'll make it a really good two weeks.
+{blessing} > She reads the reference.
+{blessing} FARAH amused: Impatient?
+{blessing} YOU: You said honest.
+FARAH amused: Just please don't give it all to Bram.
+{the_prayer_room:kept_room} FARAH warm: And, um, thank you for the room. I don't think I ever really said that.
+{the_prayer_room:lost_room} FARAH warm: I'm gonna miss Walt. He, like, already signed my card.
+> She's never gone over in her life. Today she stays till four, and Hollis has to wait.
+[remember left_well]
+LATER: On her last day she sends you a list of everything she does, and three names for her old job. Next to the first one it says, "She's really good. Don't move her meetings."
+END She sent you somebody good
+
+== elevator
+[remember on_the_phone]
+[set hallway day]
+[FARAH stand]
+[show bag hand FARAH]
+{offer} > It wasn't about the offer. It's 3:26, and you come out with your two pages, and she's waiting for the elevator with her bag.
+{!offer} > It's 3:26. She's in the hallway with her bag, waiting for the elevator.
+{!blessing} FARAH warm: Oh, hey! It's fine, I called them. I didn't want to bother you guys.
+{blessing} FARAH warm: Oh, hey! I told them yes. You said I should, so.
+{offer} YOU: I had something for you, though.
+{offer} > She reads the first page standing up. The elevator comes, and it goes away again.
+{offer} FARAH sad: I already said yes.
+{blessing} YOU: I've got your reference.
+{blessing} FARAH warm: Oh, thank you! They didn't end up needing it.
+{what_would} FARAH neutral: I told them two weeks, so, like, the nineteenth. I just kind of picked one.
+{monday} FARAH amused: So I guess we don't need Monday.
+{fall} FARAH amused: You should put Emiko up for that thing in October. She'd be really good.
+{gave} FARAH neutral: And you can give Bram the scales back. Like, I don't want it to be weird.
+{the_prayer_room:kept_room} FARAH warm: And, um, thank you for the room. I don't think I ever really said that.
+[remember left_quiet]
+{offer} LATER: She takes the two pages with her. She says she's going to keep them. You get your bonus on the fifteenth, and you don't really feel like spending it.
+{!offer} LATER: Hollis just wanted to know how you say the guy's name at Bell's. It really was a two-minute question. He told you about his boat for the rest of it.
+END You were on the phone
+
+== cake
+[set breakroom day]
+[show cake table]
+> You were right on time on Friday, but you didn't have anything to tell her. So she called the other place and said yes.
+> It's her last day now, and there's a cake. Somebody spelled her name wrong on it.
+[FARAH stand]
+FARAH warm: It's just a really great opportunity, you know? Thank you guys so much for everything.
+{the_prayer_room:lost_room} > Walt from the vending machine signed her card. He's known for two weeks.
+{monday} > Gwen signed it on Monday. It's a really good offer. It's on your desk.
+{what_would} > You still don't know what it would've taken. You asked her one more time, at the cake, and she said she liked the cake.
+{gave} > Bram's got the scales again. He already asked you about it, in the elevator.
+{!gave} > Bram has a piece of cake. He's getting most of her work.
+[remember left_quiet]
+LATER: She tells everybody the same thing, and it isn't the whole story, and you're the only one in there who knows that. You eat your cake.
+END She said it was a great opportunity

@@ -1,0 +1,319 @@
+title: Three Gray Dots
+id: three-grey-dots
+region: faces
+role: date
+level: 2
+minutes: 5
+skills: limits, calm, candor, judgment
+cast: dev
+set: bedroom, night
+notes: none
+whatif: In this one, you're single, and Sasha stopped texting you back.
+logline: It's almost midnight, you can't stop checking your phone, and your friend Dev has some ideas.
+before: You met somebody on an app, and you thought it was going great. Then {he} just stopped answering. Dev's been your friend since eighth grade, and he picks up no matter how late it is. If you get serious on him, though, he suddenly has to go.
+goal: You want {him} to answer you, and you want to stop checking your phone all the time.
+principle: No answer is an answer
+why: When somebody doesn't text back, you keep checking, because maybe this time they did. Slot machines hook people the same way. If you send one nice, final text, you can stop checking. Muting it is just for you, and nobody else has to know.
+takeaway: You were waiting for an answer, and you kinda already had one.
+mission: Pick one chat you keep checking and mute it tonight.
+ifthen: When somebody stops texting me back | I will send one nice, final text and then mute it
+---
+
+== start
+SPARE DEV
+rude annoyed: Dude. Why are you mad at me?
+huh confused: What? You're cutting out.
+nice happy: Aw. Love you too, man.
+ask thoughtful: I don't know, man. I don't know anything.
+joke amused: See, that's funny. Put that in the text.
+off confused: Okay, wait, what are we talking about?
+quiet curious: Hello? Are you still there?
+--
+[DEV call]
+[show phone bed]
+DEV amused: I'm back, I had to get cereal. Read it to me again, exactly how you wrote it.
+YOU: It says, "Haha definitely!! Thursday??"
+DEV sad: Oh, no. Two question marks? Dude.
+> That's a text to Sasha. You went on five dates. {He} hasn't written back in nineteen days, and now it's 11:41 at night.
+{far_dev} > Dev almost didn't pick up tonight. It's been a little weird with him.
+DEV excited: All right, here's what you do. You send {him} a dog video. You don't say anything, you just send the dog. And then we wait.
+? The first thing you told Dev tonight was, "Don't let me text {him}." What do you do?
+* Send the dog. <comply>
+  ~ dog video | do what dev says | okay the dog | fine send the dog
+  = calm 1, candor 1; dev +2; +dog, +sent
+  > Sent, 11:44. It's a golden retriever falling off a couch.
+  DEV proud: That's so good. There's no way {he} doesn't answer that.
+  # It's a really good dog. But you called him so you wouldn't text anybody, and he forgot, and then you forgot.
+* Send, "did I do something wrong?" <ask>
+  ~ was it something I said | what did I do | are you mad at me | did i mess up
+  = candor 2; dev +0; +sent, +asked_why
+  > Sent, 11:44.
+  DEV anxious: Wait, you sent it? You already sent it? Okay. No, that's fine. That's fine.
+  # That's what you really want to know. But now {he} gets to decide if you did something wrong, and {he} hasn't said a word in nineteen days.
+* Send, "I miss talking to you." <disclose>
+  ~ I miss you | I really like you | I had such a good time with you | I've been thinking about you
+  = candor 2; dev +0; +sent, +miss
+  > Sent, 11:44. You turn the phone over so you can't see it. Then you turn it back.
+  DEV sad: Aw, dude.
+  # It's true, and that's a hard thing to type. But an hour ago you knew you'd want to do this, and you asked Dev to stop you.
+* "If it was you, what would you wanna get?" <ask>
+  ~ what would you want me to say | would you answer a dog | does that ever work on you | what would make you text back
+  = calm 2, judgment 1, candor 1; dev +1; +asked_dev
+  DEV excited: Me? The dog.
+  # It's a smart question, and you asked the wrong guy. You still didn't send anything, though.
+* "No. No dog." <refuse>
+  ~ I'm not sending anything | don't send anything | wait | put the phone down | not tonight
+  = calm 2, judgment 1, limits 3; dev +0
+  DEV sad: It's a really good dog, though.
+  > You put the phone down on the bed. You don't send anything.
+  # Dev means well. But you told him not to let you do this, and he forgot in about an hour. You didn't.
+--
+
+== dots
+[sound heartbeat]
+{dog} > 11:52. {He} watched the dog. Then there are three dots on the screen. Sasha's typing.
+{asked_why} > 11:52. It says "Read." Then there are three dots on the screen. Sasha's typing.
+{miss} > 11:52. You look at the screen, and there are three dots. Sasha's typing.
+{!sent} > 11:52. You look at the screen one more time, and there are three dots. You didn't even send anything, and Sasha's typing.
+> The dots go away. Then they come back. Then they go away again.
+HOLD 9 Sasha keeps starting and stopping. Can you leave the phone alone and wait to see what {he} says?
+held:
+  = calm 3, limits 2
+  > The dots don't come back. You keep looking at the screen for a while.
+  DEV curious: What'd {he} say?
+  YOU: Nothing. {He} was typing and then {he} stopped.
+  # {He} started typing and then decided not to send it. It's not what you wanted, but it does tell you something.
+left:
+  = calm 1; +hi
+  > You type "hi!!" and hit send. The dots don't come back.
+  DEV suspicious: I heard that. Did you just text {him} again?
+  YOU: I said hi.
+  # Pretty much everybody would do that. But {he} was typing, and now you'll never know what it was.
+--
+
+== gorgeous
+{!dog} DEV stern: Okay, so new plan. We post a picture of you, and you're out somewhere, and you're laughing, and you're with somebody really hot. I can be there in twenty minutes, I'll be the hot one.
+{dog} DEV excited: Okay, so we send another dog. There's this one on a skateboard, it's so good.
+{!dog} > You can hear him looking for his keys. He's serious.
+> Around ten you put your phone in the kitchen so you'd quit looking at it. That lasted fifteen minutes.
+? When you ask {him} something, you're up till two in the morning waiting for the answer. What do you text Sasha?
+* "I'm not mad. I hope you're okay." <validate>
+  ~ hope you're okay, no rush | just checking in | no pressure, text me whenever | hey no worries if ur busy!!
+  = calm 2, candor 2; dev +0; +chill
+  DEV excited: See, you sound so chill. You sound like you forgot {he} even existed.
+  # It's nice, and it might even be true. But nothing in there says you're done, so you're going to keep looking to see if {he} read it.
+* "If I did something, you can tell me." <invite>
+  ~ please just tell me why | I deserve an explanation | what went wrong | can you at least tell me what happened
+  = candor 2, calm 1; dev +0; +why
+  DEV embarrassed: Yeah, but {he}'s not gonna tell you, though. Like, people don't tell you that stuff.
+  # It doesn't have a question mark, but it's a question. So now you're waiting for an answer again.
+* "You could've told me." <confront>
+  ~ I would never treat somebody like this | you're a coward | ghosting is pathetic | grow up | learn how to talk to people like an adult
+  = candor 2, limits 1; dev +2; +burned
+  DEV excited: YES! Oh my god, yes, send it. Put it in all caps!
+  # You're not wrong. {He} should've said something. But if Dev's this excited, maybe read it one more time first.
+* "I'm guessing Thursday's a no! Have a good one!" <boundary>
+  ~ never mind about thursday! have a good one | I enjoyed our time, I'll take this as a no, all the best | I'm guessing you're not interested, that's fine | it was nice getting to know you, take care | ok i'll take that as a no. take care
+  = limits 3, candor 3, calm 2; dev +0; +closed
+  DEV thoughtful: Wow, okay, that's actually really good. I'm kinda mad how good that is.
+  # It sounds like you don't care, and you do. But {he} never told you about Thursday, so you just answered it yourself. Now there's nothing to stay up for.
+* Don't text {him} anything. <withdraw>
+  ~ nothing | I'm not sending anything | delete it and don't send | leave it alone
+  = calm 3, limits 1, judgment 1; dev +0; +quiet
+  DEV confused: Nothing? Like, nothing at all?
+  # Nothing you send at midnight is going to fix it, so that's not a bad call. But you haven't said goodbye, so part of you is still waiting.
+--
+
+== hypothetical
+[music tender]
+{closed} > You hit send. You feel weird, and then you feel kind of okay. Dev got quiet, too.
+{burned} > You don't put it in all caps. You do hit send. Then Dev gets really quiet.
+{chill} > You hit send. It says "Read." Nothing else happens. Dev got quiet, too.
+{why} > You hit send. It says "Read." Nothing else happens. Dev got quiet, too.
+{quiet} > You leave it alone, and the dots don't come back. Dev got quiet, too.
+{asked_dev} DEV nervous: So you know how you asked me what I'd wanna get?
+DEV nervous: Okay, so, hypothetically. Say a guy didn't text somebody back for like five weeks.
+DEV embarrassed: And she was really nice, like really nice, and he just didn't know what to say, and then it'd been a week, and then it was weird cause it'd been a week.
+DEV embarrassed: And then he almost texts her on Sunday, but it's only cause he's bored.
+? "Hypothetically," Dev says. If you get serious on him, he'll say he has to go. What do you say?
+* "It's been nineteen days, Dev. I'm not even sleeping." <disclose>
+  ~ how could you do that to someone | that's so mean | do you know how that feels | that's exactly what happened to me
+  = candor 3; dev -1; +mad
+  DEV ashamed: I know, I know! I've been on the phone with you for an hour, I get it.
+  # That's true, and it's good for him to hear. But he's not the one who did it to you, and now you're both feeling bad.
+* "Five weeks isn't that long." <comfort>
+  ~ it happens | don't worry about it | everyone does it | it's not a big deal | people get busy
+  = calm 1; dev +1; +excused
+  DEV relieved: Right? Yeah. People get busy.
+  # You made him feel better. But if it's no big deal that he did it, then it's no big deal that Sasha did it, and you don't believe that.
+* "What's her name?" <ask>
+  ~ who is she | tell me about her | who are we talking about | wait who
+  = empathy 3, calm 1; dev +0; +named
+  DEV nervous: Whose name? It's hypothetical.
+  # You were nice about it, and you really wanted to know. But now it's a serious phone call, and he's really bad at those.
+* "Are you talking about you?" <ask>
+  ~ is this about you | wait, is it you | you did that? | who's the guy
+  = candor 3; dev -1; +caught
+  DEV embarrassed: What? No. It's a guy I know.
+  # You're right, and he knows you know. But you asked him straight out, so he got out of there.
+* "Oh my god. You're one of THEM?" <joke>
+  ~ oh my god you're a ghoster | you're the bad guy | you've been giving me advice this whole time | you hypocrite
+  = candor 3, calm 2, judgment 2; dev +3; +teased
+  DEV embarrassed: No! I mean, yeah. But that's why I'm so good at this!
+  YOU: Who is she?
+  DEV ashamed: Nadia. And she's so nice, dude, like she drove me to the airport at five in the morning. And I just never texted her back.
+  # You gave him a hard time about it, like you always do. So he laughed, and then he told you the whole thing.
+--
+{excused} > And that's the end of that. He says he's got work in the morning.
+{excused} -> mute
+{mad} > Neither of you says anything for a second.
+{named} > You can hear him eating his cereal.
+{caught} > He says he should probably get going. He doesn't hang up, though.
+{!teased} > Then he tells you. It's him, and her name's Nadia. They went on three dates, and she drove him to the airport at five in the morning. He didn't text her back.
+> You ask him if he wants to go out with her again. "I mean, she's great," he says. "But no."
+DEV nervous: So what do I even say to her? Like, now. Hypothetically.
+{dog} YOU: Not the dog.
+{dog} DEV embarrassed: I did send her the dog! I sent it three weeks ago and she didn't even answer!
+? He's tried to write it like nine times, he says, and it always ends up being six paragraphs. What do you tell him?
+* "Tell her it's a no. Like, right away." <inform>
+  ~ tell her the truth, short and nice | just say you're not interested and say sorry | two honest sentences and you're done | apologize and be honest
+  = candor 3, judgment 3, limits 1; dev +2; +priya
+  > You can hear him type, and delete it, and type again.
+  DEV anxious: Okay, how's this. "Hey, I'm sorry I disappeared. You didn't do anything wrong, I just don't think we're a match." Can I send a dog with it?
+  YOU: No. No dog.
+  # That's the text you've been waiting nineteen days for. It took him one minute to write.
+* "Tell her what you told me." <invite>
+  ~ tell her the whole story | explain what happened | be honest with her | tell her about the airport and everything
+  = candor 2, judgment 2; dev +1; +paragraphs
+  DEV proud: Okay. It's kinda long, but it's really honest.
+  # It is, and that's nice. But she has to read the whole thing to find out it's a no, and she's been waiting five weeks for that part.
+* "Ask how she's been, first." <ask>
+  ~ say hi first | start with how are you | see how she's doing | ask her how her month was
+  = calm 1, empathy 1; dev +1; +crazy
+  DEV proud: Okay, how's this. "Hey!! Sorry, crazy month!! How are you??"
+  # It sounds polite. But if he asks how she's been, she's going to think he's back.
+* "Leave her alone, man. It's been five weeks." <withdraw>
+  ~ too late now | she's moved on | don't bring it up again | let it go | she's over it by now
+  = judgment 1, calm 1; dev +0
+  DEV thoughtful: Yeah. She's probably over it. I mean, are you? Over it?
+  YOU: No.
+  # It would be easier for him, and maybe you were trying to protect her. But it's been nineteen days for you, and you'd still like to know.
+--
+
+== mute
+[DEV exit]
+[music none]
+{priya} > 12:31. Dev hung up. He says he's going to send it. You're still looking at Sasha's name.
+{!priya} > 12:31. Dev went to bed. You're still looking at Sasha's name.
+{hi} > Your "hi!!" is just sitting there under it.
+[sound buzz]
+> Then it buzzes, and you grab it so fast you almost drop it. It's Dev. "you asleep?" it says.
+? You've got work in the morning, your alarm's on your phone, and you can't stop looking at it. What do you do?
+* Put it in the kitchen. <act>
+  ~ phone in the other room | leave it in the living room | put it far away | hide the phone
+  = calm 2, limits 1; dev +0; +kitchen
+  > You go and get it at 12:50.
+  # That works for a lot of people. You already tried it at ten, though, and it's a really short walk.
+* Mute {him}. <boundary>
+  ~ silence it | mute it and go to sleep | turn off notifications | mute the chat
+  = limits 3, calm 3, judgment 1; dev +0; +muted
+  > It takes like four seconds. You feel better pretty much right away.
+  # {He} won't ever know you did that. And if it can't buzz, you don't have to go and check.
+* Turn it off. <act>
+  ~ power it down | turn off the phone | airplane mode | shut it off completely
+  = limits 2, calm 1; dev +0; +turned_off
+  > You lie there for ten minutes. Then you remember your alarm. You turn it back on, and you look.
+  # It's a good idea, and it'd work if you had an alarm clock. You need that phone to wake you up, so you were always going to turn it back on.
+* Delete the chat. <act>
+  ~ block them | erase it all | delete the number | delete everything
+  = limits 2, calm 1, judgment 1; dev +0; +gone
+  > It's all gone. Then you realize you know the number by heart.
+  # It feels really good right now. But {he} can still text you, so you're still going to listen for it.
+--
+
+== sunday
+[set kitchen day]
+[show plate table]
+{!muted} [sound buzz]
+[show phone hand]
+> It's a Sunday, two weeks later, and you're making a sandwich. There's a text from Sasha. "Hey!! Sorry, crazy month!! How are you??"
+{muted} > It came in this morning. {He}'s still on mute, so you only just saw it.
+{gone} > There's no name on it, just a number. You know whose number it is.
+{kitchen} > Your phone's been sleeping in the kitchen for two weeks. You've been sleeping on the couch, cause it's closer.
+{turned_off} > You turn your phone off every night now. You turn it back on every night, too, to set the alarm.
+{crazy} > You know that text. That's the one Dev sent to Nadia.
+{closed} > You already said goodbye to {him}. It's like {he} didn't even read it.
+{burned & gone} > You deleted what you wrote that night. {He} doesn't say anything about it.
+{burned & !gone} > Right above it there's what you wrote that night. "You could've told me." {He} put a laughing face on it.
+{priya} > There's one from Dev, too. He finally sent that text to Nadia. "she wrote me back!! she said thank you for telling me. she said THANK YOU"
+GUT text back right now | ignore it | say no thanks | call Dev
+?key It's Sunday, and it's Sasha, after all this time. What do you do?
+* "Hey!! No worries!! How are you??" <appease>
+  ~ omg hi!! | no worries how have you been | hey! wanna hang out this week | text back right away
+  = calm 1; dev +0
+  > {He} answers in two minutes. "good!! drinks this week??"
+  # It feels amazing that {he} texted you. But {he} didn't say why {he} disappeared, and you didn't ask. So nothing's different.
+  -> month
+* "Hey. That really hurt." <honest>
+  ~ what happened to you | why did you stop texting me | where have you been | you just disappeared on me | I was really sad
+  = candor 3; dev +0
+  > {He} answers in two minutes. "omg im the worst!! let me make it up to you. drinks this week??"
+  # It's true, and it was hard to write. But now you two are talking again, and this is the part {he}'s good at.
+  -> month
+* Don't answer {him}. <withdraw>
+  ~ I don't text back | ignore it | leave it | put the phone down | finish making my sandwich
+  = limits 3, calm 3; dev +0
+  [show phone table]
+  > You put the phone down.
+  # You're not doing it to get back at {him}. You just already know how it goes, and you don't have to explain that to anybody.
+  -> sandwich
+* "Hey! I'm good. Take care." <boundary>
+  ~ no thanks, take care | I'm gonna pass | I had fun but it's a no for me | I don't want to start this up again | I already said goodbye
+  = limits 3, candor 3, calm 2; dev +0
+  > It takes {him} about four seconds. "haha ok fair!! take care!!"
+  # {He} asked how you are, and you're good. You were nice about it, and there's nothing left to wait for.
+  -> goodbye
+* Call Dev and read it to him. <ask>
+  ~ ask dev what to do | send dev a screenshot | what would dev say | call dev
+  = judgment 2, calm 1, candor 1; dev +1
+  [sound calling]
+  [DEV call]
+  DEV sad: Oh, no. Dude, I've sent that text. Like that exact text. It doesn't mean {he} misses you, it means it's Sunday and {he}'s bored.
+  [show phone table]
+  > You look at it again. He's probably right. You put the phone down.
+  # For once he actually knows what he's talking about. He's been the other guy.
+  -> sandwich
+
+== sandwich
+[music hopeful]
+> You eat your sandwich. Your phone's right there the whole time.
+{muted} > You don't pick it up.
+{!muted} > You pick it up twice. You put it back down twice.
+{!closed} > You didn't say no. You just didn't say anything. {He}'d know what that's like.
+{priya & closed} [sound buzz]
+{priya & closed} > Then it buzzes. It's just Dev. "nadia says im a good person now," it says, and then there's a dog on a skateboard.
+{closed & priya} END You said goodbye, and so did Dev
+{closed} END You said goodbye, and you meant it
+END You didn't text back
+
+== goodbye
+[music hopeful]
+> That's it. That's the whole conversation.
+[sound buzz]
+{priya} > Your phone buzzes again. It's just Dev. "nadia says im a good person now," it says, and then there's a dog on a skateboard.
+{crazy} > Your phone buzzes again. It's just Dev. Nadia finally wrote him back. She said, "who is this?"
+{paragraphs} > Your phone buzzes again. It's just Dev. He sent Nadia all six paragraphs. She wrote back, "k."
+{!priya & !crazy & !paragraphs} > Your phone buzzes again. It's just Dev. He sent you a dog on a skateboard.
+{closed & priya} END You said goodbye, and so did Dev
+{closed} END You said goodbye, and you meant it
+END You finally said no
+
+== month
+[set bedroom night]
+> You go on two more dates, and they're great. Then you don't hear from {him} for three weeks.
+[show phone bed]
+> So now it's almost midnight, and you're back in bed with your phone.
+[DEV call]
+DEV amused: I'm back, I had to get cereal. Read it to me again, exactly how you wrote it.
+> You read it to him again. It ends with two question marks.
+END {He} did it again

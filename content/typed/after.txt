@@ -1,0 +1,139 @@
+? {He}'s watching you read the list. What do you say first?
+1 ~ how could you | how could you do that to us | what were you thinking
+2 ~ Is it over? | is it over or not | Before the list, I need to know if it's done. If you're still talking to them, none of this other stuff matters. | Is it over? Tell me that first. | is it done or not | I wrote these at four in the morning and one in the pickup line, so they're a mess. The first one's whether you're still talking to them. | Start with when it started and if it's still going on. | r u still talking to them | is it done | are you still seeing them | did you end it
+3 ~ tell me about the first time | tell me everything from the start | i want to know every single thing
+4 ~ did you use anything | should i get tested | could i have caught something
+REMY ashamed: I keep trying to figure that out. I don't have a good answer.
+~ Why did you do it? | why | why'd you do it | what made you do it | i just wanna know why
+REMY ashamed: Since the conference. So, like four months.
+~ How long was it going on? | how long | how long has it been going on | when did it start
+REMY ashamed: No. It wasn't like that. I know that sounds awful.
+~ Do you love them? | Do you love him? | did you love them | are you in love | do you have feelings for them
+REMY ashamed: Somebody from the conference. You don't know them. They know I've got kids, and that's it.
+~ Who is it? | Who is it, and do they know about the kids? | who was it | do i know them | what's their name | do they know about us
+REMY nervous: Okay. That's okay. We've got till nine.
+~ I don't know if I wanna ask these. Can we just sit a minute? | Before we start, let's agree we stop if either of us needs to. | I don't wanna know anything, I can't do this tonight. | i need a minute | i can't do this | can we just sit here | i don't wanna know
+REMY ashamed: Don't thank me. Please. I should've told you way before I did.
+~ Thank you for being willing to answer. I know this is hard for you too. | I appreciate you being willing to be honest with me. | thank you for being honest | thanks for doing this | i'm glad you told me
+REMY nervous: I promise. Even if it sounds really bad.
+~ Before the list, I need you to promise you won't make it sound better than it was. | don't lie to me | don't make it sound better | promise you'll tell me the truth
+REMY crying: How are you? I wanted to ask you that. I didn't think I was allowed to.
+~ Ask me one first. Ask me how I've been. | ask me how i am | you haven't even asked how i'm doing | ask me something first
+* You fold up the list and look at {him}. {He} looks back at you for about a second.
+REMY nervous: What? Just say it.
+~ fold the list up and just look at her | just look at her | just look at him | stare | put the list away
+* {He} reads the first line, and then {he} gives it back to you.
+REMY ashamed: I don't even know where to start.
+~ hand her the list | give {him} the list | here, you read it | show {him} the questions
+* You start to tear it, and then you stop. You were up till four writing it.
+~ i tear the list up and just look at her | tear up the list | rip it in half | throw the list away
+
+? "It was never about you," {he} says. What do you say?
+1 ~ Then why'd you do it? | Then what was it about? | So what were you looking for? | If it wasn't about me, then what was it about? | what was it about then | then why | so what was it
+2 ~ It sure feels like it was about me. | How could it not be about me? | You don't get to decide that part. I'm the one sitting here picturing a balcony. | It was about me. You're married to me and you did it anyway. | You can't say it's not about me when there's a balcony and I was home doing bedtime with Dot. It happened to me, whether you were thinking about me or not. | Maybe not to you. It's about me now, though. | it's about me too | well it is about me | it happened to me
+3 ~ was it something i did | is it because i was working so much | was it my fault
+4 ~ dont say that | Oh good, I wasn't even in it. That's so much better. | dont give me that | that doesn't make me feel better | how is that supposed to help | oh great, that helps so much
+REMY crying: It's true. I swear it's true.
+~ bullshit | that's a lie | i don't believe you | yeah right
+REMY ashamed: Okay. Sorry. I'm sorry. I'll stop talking.
+~ Stop. I can't hear about the hotel. | Okay. I don't wanna hear any more right now. | Don't ever mention a balcony to me again. | stop | i don't wanna hear it | please stop talking | shut up
+* You get up, and {he} gets up, too, like {he} doesn't know if {he}'s allowed to. Then you sit back down.
+~ put the list down and go to the window | get up and get a glass of water | i get up and go out on the porch | walk away | get up | go outside for a minute | go to the kitchen
+REMY nervous: Like, together? Or just me?
+~ I think we need a counselor before we go any further. | we need therapy | i want us to see a counselor | we should talk to somebody
+REMY crying: I know. I know it does. I'm so sorry.
+~ I believe you weren't trying to hurt me. It still hurts so bad. | it still hurts | you really hurt me | that hurts so much
+REMY nervous: Really? You don't have to say that.
+~ Okay, that makes me feel a little better. | that helps a little | ok, that's good to know | thanks for saying that
+REMY crying: I want that, too. So bad.
+~ I wanna believe you, and I want us to get through this. | i want us to be ok | i want to get through this | i want to believe you
+REMY ashamed: Yeah. All the time. And then I did it anyway.
+~ Did you think about me at all? | did you even think about me | did you think about the kids | did you feel bad
+REMY ashamed: It was more than once. I'll tell you how many, if you wanna know.
+~ Was it just the one hotel, or more than that? | how many times | was it just once | how often did you see them
+
+? Your son's fifteen, and he's never done the dishes without being asked. What do you tell Remy?
+1 ~ can we not talk about cal now | i can't think about cal tonight | one thing at a time, please
+2 ~ Don't bring the kids into it, he's fine. | leave him out of it | let him do them | just let him be, he's fine
+3 ~ You're the one who did it, so you tell him. | you tell him what you did | you should be the one to tell him | tell cal the truth, all of it
+4 ~ i'll tell him in the car saturday | let me tell him | i'll talk to cal myself
+5 ~ He's not dumb, he's fifteen and you've been on that couch ten nights. We should tell him it's not his fault and that we're working some stuff out, without the details. | He's scared. Let's figure out together what we tell him, without the details. | let's tell him together tonight | we'll both tell him it's not his fault | we should sit down with him tonight
+REMY ashamed: You think? All he ever asks about is my back.
+~ He knows something's wrong. | he knows | he knows rem | he knows. hes not dumb rem | he's not stupid | cal knows something's up
+REMY nervous: Like what, though? What do we even say?
+~ We're gonna have to tell the kids something. | He's not stupid, he can tell. We need to figure out what we're saying to him before he figures it out on his own. | He knows something's wrong. We need to decide what we're telling him. | We have to tell him something, because he knows something's wrong. | we have to say something to him | we can't keep lying to him | we need to figure out what to tell the kids
+REMY crying: I know. He wiped down the stove and everything.
+~ Poor kid. I don't know what to do. | He's trying to fix your mess by doing dishes. | He's a sweet kid. He's trying to help you. | He's such a good kid, we need to be gentle with him. | he's trying to help | he's such a good kid | poor cal | he's worried
+REMY ashamed: I said I pulled something. And he was like, for ten days?
+~ What did you tell him? | What did you tell him about your back? | What did you say when he asked? | what did you say | what'd you tell him | what does he think it is
+REMY hurt: I know. I didn't ask him to, I swear.
+~ Don't put this on him. He's just a kid. | don't make him do that | that's not his job | he's just a kid
+REMY nervous: In our bed? Is that what you want?
+~ You need to sleep in the bed or they'll keep asking. | then come sleep upstairs | stop sleeping on the couch | the couch is making them ask
+REMY nervous: What are you gonna say if he asks you?
+~ I'll take him for a drive tomorrow and check on him. | i'll check on him | i'll go for a drive with him | i'll see how he's doing
+REMY sad: She asked if she could sleep on the couch with me. I don't think she gets it.
+~ Is Dot noticing anything too? | what about dot | does dot know | has dot said anything
+* You put your hands over your face. When you look up, {he}'s still waiting.
+~ put my face in my hands | i put my face in my hands for a second | cover my face | start crying | close my eyes
+* You look over at the kitchen. The dish rack's full, and everything's lined up.
+~ look toward the kitchen | go look at the dishes | look at the kitchen | look at the sink
+
+? You've been looking at number nine for a while now. What do you do?
+1 ~ Ask her number nine. | was it better? | Ask her, "Was it better?" and don't look away. | I ask number nine, right now. | was it better. just tell me | ask number nine | show {him} number nine | were they better
+2 ~ cross out number nine. i don't actually want to know that | I don't think I actually want the answer to that one. I ask her if it's really over instead. | Cross out nine. I hate nine. | Cross out number nine. | tear number nine off the list | I tell her there's one on here I'm scared to ask. I don't think I wanna carry that answer around, so I'm skipping it for tonight. | I ask myself if any answer would help, and then I cross it out. | skip number nine | scribble it out | i don't wanna know that one
+3 ~ ask all of them | keep going till we're done | answer every one of these
+4 ~ Turn the list back over and fold it up. | Tell her I can't do this right now. | put the list away | Fold it up and stick it in my pocket. | I put the list down and tell her I need a break. | I tell her we don't have to do all of this tonight. | i fold the list and put it in my pocket | i'm done for tonight | put it away for now | that's enough
+* You crumple it up. Then you flatten it out again on your knee. Number nine's still there.
+~ crumple up the list and throw it away | crumple it up | rip up the list | throw it in the trash
+* You get some water. When you come back, the list's right where you left it.
+~ Get up and get some water. | I go get us both a glass of water. | get a drink | go get some water | go to the kitchen for a second
+* You put the list down, and you breathe. You can still read number nine from here.
+~ Put the list down and take a breath. | take a deep breath | close my eyes for a second | put it down for a minute
+REMY ashamed: No. No, it wasn't that.
+~ Did you love them? | did you love them | was it love
+REMY nervous: I'd tell you. I said I would.
+~ "If I ask you number nine, will you tell me the truth?" | Would you even tell me the truth if it was yes? | will you tell me the truth
+REMY sad: I'm okay. I'll stay up as long as you want.
+~ Tell her she can go lie down, it's been a lot for both of us. | you can go lie down | are you tired | go rest for a bit
+REMY afraid: Kind of. Not really. I don't know.
+~ Do you want to know what's on here? | do you wanna see the list | wanna know what it says
+
+? "Are you gonna leave?" {he} says. You've thought yes and you've thought no, and that was just today. What do you say?
+1 ~ if you do the work i'll stay | depends on what you do | not if you fix this
+2 ~ Yeah, I think I am. | yes | yeah, i'm leaving | i think i am
+3 ~ I don't want to, but I'm really hurt. | No. I want to try. | no, i wanna stay | i'm staying but i'm so mad | i'm so angry but i don't want to go
+4 ~ I don't know yet. | idk remy | I can't promise you forever right now. I'll tell you if it changes, so you don't have to listen for me on the stairs. | I don't know yet. I'm not leaving tonight. | idk. not tonight | I don't know. Can we not do this right now? | Some hours I'm packing a bag in my head and some hours I'm thinking about the kids' breakfast and you. I don't have an answer, and I won't pretend I do. | I can't promise either way, but I won't just disappear. I'll tell you first. | idk rem. honestly idk | i don't know | maybe, i'm not sure | ask me tomorrow
+5 ~ I've thought about it. You did this, so you get to wonder. | you don't get to ask that | that's none of your business right now | how dare you ask me that
+REMY crying: Okay. And, like, after tonight?
+~ Not tonight. I'm not going anywhere tonight. | not tonight | i'm here tonight | i'm not going anywhere right now
+REMY crying: Yes. Yeah. I know I don't get to say that, but yes.
+~ Do you want me to stay? | do you want me to | would you even care | what do you want
+* You sit down next to {him}. {He} holds really still.
+~ sit down next to her on the couch | i sit down on the couch next to her | sit next to {him} | sit down on the couch
+REMY nervous: I know. I know you're probably just up. I still lie there and listen.
+~ I was going to the bathroom, mostly. | i was just getting water | i was going to the bathroom | i was checking on the kids
+REMY nervous: I'd go. I'd totally go. But is that a no?
+~ Let's get a counselor before anybody decides anything. | let's see a counselor first | we should talk to a therapist | i want to go to counseling
+REMY crying: I don't know how to do this, either.
+~ I can tell you're scared. I don't wanna leave, I just don't know how to do this. | i don't know how to do this | this is so hard | i don't know what to do
+REMY crying: I love you, too. I never didn't.
+~ I still love you, and that's all I know right now. | i love you | i still love you | i hate that i still love you
+REMY crying: I don't know. I don't even know what we'd say to Dot.
+~ What would you tell the kids if I did? | what would we tell the kids | what about the kids | what happens to the kids
+
+? You don't have to figure out the rest of your life. But where do you want Remy tonight?
+1 ~ on the couch, and no more tea | stay downstairs and quit being nice
+2 ~ I don't know. Wherever you want. | i don't care | wherever | sleep where you want
+3 ~ Come back to bed. | Come back to bed. We don't have to talk or touch. | u can come upstairs | hand her the pillow from the couch and point upstairs | The kids are gonna be home any minute and Cal's already watching your back. Sleep upstairs, on your side, and if I can't stand it I'll say so. | I know you've been hurting down here too. Come up, we'll figure out tomorrow tomorrow. | i take her hand and bring her upstairs | come to bed | you can sleep upstairs tonight | come up, but no talking
+4 ~ I need you to go stay somewhere else tonight. | I want you out of the house tonight. | go to your brother's | sleep somewhere else | i need you to leave for a few days
+REMY nervous: Upstairs. But I don't think I get to pick.
+~ Where do you wanna be? | Wherever you feel okay, I just want us both to get some sleep. | where do you want to sleep | what do you want | where would you go
+* You hand {him} the tea, and you hold on to yours. Neither of you drinks any.
+~ hand her the tea and sit with mine | drink the tea | sit and have tea | give {him} the tea back
+REMY nervous: I don't know. Cal didn't believe me the first time.
+~ What do we tell the kids about your back? | what do we tell the kids | what about your back | what do i tell cal
+REMY ashamed: No, no, don't do that. You should have the bed.
+~ You take the bed, and I'll sleep in Dot's room. | i'll take the couch | you take the bed | i'll sleep in dot's room
+REMY nervous: Okay. Yeah. Do you want your tea, at least?
+~ Stay on the couch for now. | I want you here, just not in our bed yet. | couch still | I want you home when the kids get here, but I'm not ready to sleep next to you. Couch tonight, and we talk again after they're asleep tomorrow. | Couch. I'm not ready. | Stay on the couch tonight, and let's book a counselor tomorrow. | You can stay on the couch for now. | I want you close but not in the bed yet, and we'll see how next week goes. | couch 4 now ok | the couch | the couch for now

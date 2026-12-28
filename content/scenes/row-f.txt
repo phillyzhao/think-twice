@@ -1,0 +1,354 @@
+title: The Parking Garage
+id: row-f
+region: motor
+role: citizen
+level: 3
+minutes: 6
+skills: courage, calm, judgment, perspective
+cast: man(The man: he coat), woman(The woman: she coat)
+set: garage, night
+notes: In a parking garage, a man will not let go of a woman's wrist. No one is hit. Skipping this one is always allowed.
+logline: Late at night, a man's got a woman by the wrist and won't let go. There's nobody else around, just you.
+before: You ran out to get ice cream before the store closed, and now you can't remember where you parked. You're tired, and you just want to go home.
+goal: You want to help her get away from him, without making him madder and without getting hurt yourself.
+principle: Stay where they can see you
+why: People act different when somebody's watching, and if you're calm and boring, there's nobody for him to fight. When you talk to her and not to him, she gets to decide. People help less when others are around (Fischer, 2011). Up here there's nobody else. It's just you. If it doesn't feel safe, stay back and call 911. That's helping too.
+takeaway: You don't have to know what it's about. Stay where they can both see you, and talk to her.
+mission: Next time you park, say the level and the row out loud. It's the first thing 911 would ask you.
+ifthen: When somebody's being held and they don't want to be | I'll stay where they can both see me, and talk to her
+help: dv
+---
+
+== start
+SPARE WOMAN
+rude hurt: Please don't. Please, just don't.
+huh nervous: What? Sorry, what?
+nice nervous: Thank you. Um. Thank you.
+ask nervous: I don't... I can't really talk right now.
+joke numb: I can't laugh right now. Sorry.
+off confused: What? I don't know what you mean.
+quiet nervous: Are you still there?
+--
+(wide)
+[MAN holdwrist WOMAN]
+[WOMAN footup]
+WOMAN afraid: Danny, let go. Let go of me.
+MAN angry: Just get in the car. Just get in the car and we'll talk about it at home.
+> It's 11:10, and you've been walking around in here for nine minutes with a bag of ice cream. They're about thirty feet away, next to a car with the door open, and she's got one foot against it. They haven't seen you.
+LOOK 3 It sounds like she's already said it a few times. What matters right now?
+* This is Row F, on Level 3. ! @room
+  = notice 2
+  # If you call 911, that's the first thing they're gonna ask you.
+* She isn't screaming. @sound
+  # A lot of people don't. They get really quiet. It doesn't mean it's okay.
+* You can read the license plate from here. ! @room
+  = notice 3, memory 1; +plate
+  # If you say it in your head three times, you won't forget it.
+* There's a security camera on the wall. @room
+  # Nobody's watching it right now. It can show somebody what happened. It can't stop it.
+* Her foot's up against the car. ! @body
+  = notice 3
+  # That's so he can't pull her in. She doesn't want to get in. You don't know anything else about these two, and you don't have to.
+* It sounds like they live together. @said
+  # They probably do. That's what makes people keep walking. It doesn't change what you're looking at.
+--
+(close WOMAN)
+GUT run at him | keep walking | get your phone out | say something
+?type He still won't let go of her. What do you do?
+* "Let go of her." <confront>
+  ~ leave her alone | what the hell are you doing | back off | get your hands off her | hey, let her go
+  = courage 3, calm 0; man -3, woman +0; +sheriff
+  MAN furious: Mind your own business! Mind your own damn business!
+  > He pulls her, and she has to go two steps with him, because he's still got her wrist.
+  # Anybody would want to say that. But now he's got somebody to fight with, and he hasn't let go of her.
+* Stay back where they can't see you, and call 911, really quietly. <inform>
+  ~ I call the police | I dial 911 and whisper | I call for help from where I am
+  = judgment 3, courage 3, calm 3; woman +0; +called
+  > You whisper it. Level 3, Row F, he's got her by the wrist and she keeps saying let go. "Somebody's on the way," they say. "If it's safe, keep them in sight."
+  # That's always a good answer, and if you're scared, it's the only one you need. She still doesn't know you're there, though, and neither does he.
+* "Hey, sorry. Is this Level 3? I can't find my car." <deflect>
+  ~ hi, can you help me, I can't find my car | do you know what level this is | excuse me, do you have the time
+  = courage 3, calm 3, judgment 2; man +1, woman +2; +lost
+  MAN confused: What?
+  > His hand opens up a little. He's looking at you now and not at her.
+  # It's a dumb question, and that's why it works. He knows somebody's here, and you didn't tell him to do anything.
+* Drop your keys, and take your time picking them up. <act>
+  ~ I make some noise | I cough so they hear me | I slam a car door | I let them see me but I don't say anything
+  = judgment 2, calm 2, courage 1; woman +1; +dropped
+  [show keys floor]
+  > It's really loud in there. He looks over at you, and he doesn't let go.
+  # Now he knows somebody's here, and you didn't have to say a word. She can't tell if you're staying or leaving, though.
+* "Is everything okay over there?" <ask>
+  ~ are you guys okay | everything all right | you two good | is she okay
+  = courage 2, calm 2; man +0, woman +0; +asked_him
+  > They both look up. He moves in front of her a little.
+  # That's what most people would say, and it was brave. But it's a really easy question to say yes to, and he's the one who's gonna answer it.
+--
+
+== fine
+{dropped} [show keys hand]
+{dropped} > You've got your keys back, and your ice cream, so there's nothing left to pick up.
+{dropped} [hide keys]
+{called} > You're putting your phone away when the ice cream slips and hits the floor. You pick it up, and he turns around.
+{sheriff} > You don't go anywhere. So he takes a breath, and he tries being nice about it.
+{lost} [show keys hand]
+{lost} > You hold up your keys, like, see? You push the button. Nothing beeps.
+{lost} [hide keys]
+{asked_him} > She opens her mouth, and he answers for her.
+> He looks at you, and then at your ice cream. He's still holding on to her.
+MAN cold: We're fine, okay, we're just talking.
+WOMAN numb: Yeah, we're fine.
+? She doesn't look at you when she says it. What do you do?
+* Write down his plate, so he can see you doing it. <inform>
+  ~ I take a picture of his license plate | I take out my phone and film him | I tell him I've got his plate | it doesn't look fine to me
+  = courage 2, judgment 2, calm 0; man -2, woman +0; +hero
+  MAN angry: Oh, so you wanna be a hero? You wanna be a hero? Come here, then.
+  # You wanted him to know he's not getting away with it. But now he has to show you he's not scared of you, and she's the one standing next to him. Say the plate in your head. He doesn't need to know.
+* Look at her, not at him. "Do you want me to stay?" <ask>
+  ~ are you okay? I'm asking you | do you need anything | is it all right if I wait here | do you want me to get somebody
+  = perspective 3, courage 3, calm 1; woman +3; +asked_her
+  > "She's fine," he says. You keep looking at her.
+  {lost} WOMAN nervous: So, um, what color is it? Your car?
+  {!lost} WOMAN nervous: Did you lose your car? Cause people lose their car in here like all the time.
+  {lost} YOU: It's gray.
+  {!lost} YOU: Yeah, it's gray.
+  WOMAN nervous: I mean, they're all gray.
+  # She couldn't say yes with him standing there. So she kept you talking. That was her saying yes.
+* Stay where you are, and open the ice cream. <stay>
+  ~ I just stand there | I'll just be over here | don't mind me, I'm just gonna wait here | I keep looking for my car, really slowly
+  = courage 2, calm 3, judgment 3; woman +2; +slow
+  > You didn't get a spoon, so you use the lid. He stares at you. You keep eating.
+  # He can't make you leave a parking garage, and there's nothing here for him to fight with. You're eating ice cream, and you're not going anywhere.
+* "Okay. Have a good night, you guys." <appease>
+  ~ alright, sorry | okay, good night | sorry to bother you | no problem, I'll leave you to it
+  = calm 2, courage 0; woman -3; +left
+  MAN warm: You too. Drive safe.
+  > She watches you walk away.
+  # You were being polite to him, and he was polite right back. She said it was fine, too. But you saw her say it.
+--
+{left} -> gone
+{hero} > You don't go over there. You don't leave, either.
+{asked_her} > He's not holding on as tight now. He's trying to figure out what you two are talking about.
+{slow} > He keeps looking over at you. Every time he does, he stops talking.
+-> boring
+
+== gone
+> You get to the elevator and push the button. You can still hear them from there.
+WOMAN afraid: Danny, let go. Let go of me.
+?key The elevator's coming. What do you do?
+* Go back, and stand where they can both see you. <stay>
+  ~ I turn around | I go back over there | walk back to them | go back and stay close
+  = courage 3, judgment 2, calm 2; woman +5, man -1; +back
+  MAN angry: I thought you were leaving!
+  > He lets go of her so he can point at you. And she just walks. She walks right past him, over to you.
+  # You'd already said good night, so that's a really hard thing to do. All you did was come back, and that was enough.
+  -> walks
+* Get on. You asked, and she said she was fine. <withdraw>
+  ~ go home | keep going | it's not my problem | look for my car on another floor
+  = calm 1, courage 0; woman -2; +home
+  > The doors close, and you can't hear them anymore.
+  # She did say it, and you can't make somebody want help. But she's been telling him to let go of her the whole time you've been here.
+  -> memorized
+* Go down and get the security guard. <inform>
+  ~ find somebody who works here | I tell the guard | get help from downstairs | tell security
+  = judgment 2, courage 2, calm 2; +guard
+  {!called} > The guard shuts the gate so nobody can drive out, and then he calls 911.
+  {called} > The guard shuts the gate so nobody can drive out, and then he calls 911 too.
+  # You didn't want to do this by yourself, so you went and got somebody. That still counts.
+  -> the_plate
+* Stay by the elevator, and tell 911 what you see. <inform>
+  ~ I call the police | dial 911 | I call it in | call for help | wait for the police and watch the car
+  = judgment 3, courage 3, calm 2; +reported
+  {!called} > You tell them Level 3, Row F, and that she keeps saying let go. While you're talking, the car goes right past you with her in it. You read them the plate.
+  {called} > You call them back. While you're talking, the car goes right past you with her in it, and the cops aren't here yet. You read them the plate.
+  # You didn't have to go back over there. You stayed close enough to see what happened, and you told somebody while there was still time.
+  -> the_plate
+--
+
+== boring
+[music tense]
+HOLD 10 He's staring right at you. Can you just stand where they can both see you, and not say anything? | You stood there and didn't say anything. | You told him to take it easy. | Tell him to take it easy
+held:
+  = calm 3, courage 2, focus 2; woman +2, man +1
+  {!slow} > You read the sign about lost tickets. You read it again. You push the button on your key.
+  {slow} > You read the sign about lost tickets while you eat. You read it again.
+  > He lets go of her so he can wave you away. He doesn't grab her again.
+  # You stood there for ten seconds with a guy staring at you, and you didn't do anything. That's really hard. And he let go of her.
+left:
+  = calm 0, courage 1; man -1
+  > You tell him to take it easy, and you take a step toward him. He takes a step toward you, and he pulls her along with him.
+  [show phone hand WOMAN]
+  > Then her phone rings, and he lets go of her to see who's calling. It's her sister.
+  [hide phone]
+  # It's hard to just stand there. Getting closer feels like helping, but it made him hold on tighter. The phone was luck.
+--
+
+== judge
+(over MAN)
+{sheriff} MAN sarcastic: What are you, like a cop or something?
+MAN pleading: You don't know what she did, okay? Two years! Two years, and I find out she's got a bag packed at her sister's house!
+> She's a few feet away from him now, rubbing her wrist. The car door's still open.
+?key10 He's not holding her anymore, and he's talking to you. What do you do?
+* "You can't grab people like that." <confront>
+  ~ I don't care what she did | that's no excuse | you can't put your hands on her | nothing makes that okay
+  = candor 3, courage 2, calm 0; man -2; +argued
+  MAN angry: I didn't grab her! Did I grab you? Tell them! Did I grab you?
+  # You're right. But he wanted somebody to argue with, and now he's yelling at her again.
+* "Two years? What happened?" <validate>
+  ~ tell me what happened | man, that sounds like a rough night | two years, that's a long time | talk to me
+  = calm 3, judgment 3, perspective 3; man +3, woman +2; +heard
+  MAN suspicious: What do you care?
+  > Then he tells you anyway, and it takes him a while. Behind him, she's backing up a little bit at a time.
+  # You don't have to agree with any of it. While he was busy telling you, she got all the way to the next row.
+* Ask her, "Can you help me find my car?" <invite>
+  ~ come with me, let's look for my car | could you walk me to the elevator | can you give me a hand over here | my ice cream's melting, can you help me
+  = perspective 2, courage 3, judgment 2; woman +3; +invited
+  MAN cold: She's not helping you with anything.
+  > She looks at him. Then she looks at your ice cream. It's dripping on the floor.
+  WOMAN anxious: Um, yeah. It's gray, right?
+  # You gave her a way to walk off, and he'd have to grab her again to stop her. It was close, though. For a second he was right in between you two.
+{called} * "The cops are already on their way, so you better think about what you do next." <inform>
+  ~ the cops are on their way | I called 911 on you | the police are coming
+  = courage 2, judgment 0, calm 0; man -2; +threat
+  MAN afraid: You what? Get in the car. Get in the car right now!
+  # You wanted him to stop, and sometimes that does it. Sometimes it just makes him hurry. Tell 911 everything. Don't tell him anything.
+{!called} * "I'm calling the cops right now, so you better let her go home." <inform>
+  ~ I'm calling 911 | I'm gonna call the police on you | the police are coming
+  = courage 2, judgment 0, calm 0; man -2; +threat
+  MAN afraid: You what? Get in the car. Get in the car right now!
+  # You wanted him to stop, and sometimes that does it. Sometimes it just makes him hurry. Tell 911 everything. Don't tell him anything.
+*! Don't say anything. Stay there. <wait>
+  ~ I don't know what to say | I say nothing | I just stay standing there | I freeze
+  = calm 2, courage 2; woman +1; +froze
+  MAN embarrassed: What? What are you looking at?
+  # You couldn't think of anything to say, and you still didn't leave. He's talking to you now, and not to her.
+--
+{invited} -> walks
+{heard} -> walks
+{threat} -> drives
+{woman>=5} -> walks
+-> drives
+
+== walks
+[MAN back]
+[WOMAN closer]
+{invited} > She walks over to you. He takes one step after her, and then he looks at you, and he doesn't take another one.
+{heard} > When he's done talking, he goes and sits on his car. She comes around the other way, over to you.
+{!invited & !heard & !back} > She doesn't wait for him to finish. She walks right past him, over to you.
+WOMAN anxious: Don't turn around. Is he coming? Please tell me he's not coming.
+> She's got her back to him, so you look for her.
+YOU: No, he's just sitting there on his car.
+{back} WOMAN tired: I thought you left. Like, I saw you leave.
+{back} YOU: Yeah, I came back.
+? You're waiting for the elevator with her, and she can't stop shaking. What do you say?
+* "My cousin left a guy like him. She kept a bag in her car." <disclose>
+  ~ you have to leave him | don't go back to him | he's dangerous, you should break up | you need to get away from that guy
+  = candor 2, perspective 1; woman -2
+  WOMAN tired: That's what the bag was for.
+  # You wanted her to know she's not the only one. But she'd already packed. She was leaving him before you ever got here, and what she needs right now is help with the next twenty minutes.
+* "Did he hurt you?" <ask>
+  ~ are you okay, what was that about | what happened back there | why was he so angry | what's going on
+  = empathy 2, perspective 2; woman -2
+  WOMAN ashamed: No, it's nothing, it's stupid, I'm so sorry you had to see that.
+  # Of course you want to know. But she's been explaining herself to him all night, and now she feels like she has to explain it to you.
+* "My car's up here somewhere. I'll drive you home." <fix>
+  ~ you want a ride home | let me give you a ride | where do you live, I'll take you | come on, let's get you home
+  = empathy 2, judgment 1; woman -1
+  WOMAN nervous: Um, no, I don't... I don't know you.
+  # You want her to get home, and anybody would. But she just got away from a guy who was telling her to get in the car. And home is where he's going, too.
+* "There's a guard on the first floor. Wanna go down there?" <invite>
+  ~ you wanna go down to the guard with me | who can I call for you | is there somewhere safe I can take you | I'll come downstairs with you | should I call your sister
+  = judgment 3, perspective 3, empathy 2; woman +2; +desk
+  WOMAN relieved: Yeah. Yes, please. Can you just, like, talk? About anything?
+  # She didn't have to explain anything or decide anything big. There's a guard down there, and lights, and a phone, and all she had to do was say yes.
+--
+{desk} -> level_five
+
+== stairs
+[WOMAN exit]
+[music tender]
+> The elevator opens. She gets on, and she pushes the button before you can get in with her. "I'm okay," she says. "Thank you. I'm okay." The doors close.
+> So you take the stairs. By the time you get down there, it's just the guard.
+LATER: He says a woman came through here crying and made a phone call, and ten minutes later a woman in a blue car picked her up. You hope it was her sister.
+END Somebody picked her up
+
+== drives
+[MAN closer]
+{froze} > You don't say anything, so he turns back around to her. "Come on," he says. "We're leaving."
+{argued} > "Tell them," he says again. She looks at you, and she looks at him.
+WOMAN numb: No, it's okay, we're okay. Thank you, though.
+[WOMAN exit]
+> She gets in the car. She looks at you one more time before the door shuts.
+[sound door]
+[MAN exit]
+? She got in, and he's starting the car. What do you do?
+* Stand behind the car so he can't back out. <escalate>
+  ~ I block the car | I get in front of them | I don't let them leave
+  = courage 2, judgment 0; man -2
+  [sound horn]
+  > The brake lights go off, and the car starts moving. You get out of the way. Anybody would.
+  # That took guts. But he's really mad and he's driving a car. You could've gotten hurt, and it wouldn't have helped her.
+* Write your number on the receipt, and hand it to her through the window. <invite>
+  ~ call me if you need help | I slip her my number | here's my phone number, just in case
+  = empathy 2, courage 1; woman -1
+  > He reaches over and takes it. "Thanks," he says, and he puts it in his pocket. Then they're gone.
+  # You wanted her to have somebody to call. But if you hand her something in front of him, he's got it now, not her.
+* Call 911. Give them the plate, and tell them she's in the car. <inform>
+  ~ I call the police and give them the license plate | I report it right away | I phone 911 with the details | I call them back
+  = judgment 3, courage 2, calm 2; +reported
+  {called} > They were on their way to Level 3, so it's good that you called back.
+  > "Can you say that plate one more time?" they ask. You can.
+  {plate} > You've been saying it in your head this whole time.
+  {!plate} > You're looking right at it.
+  # You told them where, who, which car, and what you saw. She couldn't say any of that in front of him. You could.
+* Let them go. She said they're okay, and she's an adult. <withdraw>
+  ~ she made her choice | it's not my place | I can't do anything more | I respect her decision
+  = perspective 2, courage 0; woman -1
+  > You watch the car go down the ramp.
+  # She did say that. She also said "we're fine" earlier, and she couldn't look at you when she said it.
+--
+{reported} -> the_plate
+{called} -> late
+-> memorized
+
+== level_five
+[set hallway night]
+[WOMAN sit]
+[music hopeful]
+> The security guard only has one chair, and he gives it to her. She said to talk about anything, so you talked about your car the whole way down. It's gray. Your last one was gray, too.
+{called} > The cops you called show up a few minutes later. One of them talks to her by herself, and she takes the card with the hotline number on it.
+{slow} WOMAN amused: That was really smart, the thing with the ice cream.
+{slow} YOU: I didn't know what to do with my hands.
+{!slow & heard} WOMAN tired: How'd you do that? Like, you just stood there and listened to him.
+{!slow & !heard} WOMAN tired: So did you really lose your car? Like, that was real?
+{!slow & !heard} YOU: Yeah, no, I really did lose my car.
+LATER: Her sister comes to get her at midnight. The bag she packed is already in her sister's car. You find your car at 12:40. It was on Level 5 the whole time.
+END Her sister came and got her
+
+== late
+> About a minute later a police car comes up the ramp, because you called. They ask you which car it was.
+{plate} > You tell them the plate. You've been saying it in your head this whole time.
+{plate} -> the_plate
+> It was gray. So is every other car in here. You saw the plate, but now you can't remember it. They go look for it anyway.
+-> memorized
+
+== the_plate
+[WOMAN exit]
+[MAN exit]
+[sound siren]
+{reported} > You stay on the phone till you've told them everything twice. Then you have to go sit down for a minute.
+{guard} > You sit down by the guard's desk. Your hands are shaking.
+{guard} LATER: The car gets as far as the gate, and then the cops are there. An officer talks to her by herself for a long time. She doesn't say much. She takes the card with the hotline number on it.
+{reported} LATER: They stop the car at the bottom of the ramp, because you told them which one it was. An officer talks to her by herself for a long time. She doesn't say much. She takes the card with the hotline number on it.
+{!reported & !guard} LATER: They stop the car a few blocks away, because you knew the plate. An officer talks to her by herself for a long time. She doesn't say much. She takes the card with the hotline number on it.
+END She took the card
+
+== memorized
+[WOMAN exit]
+[MAN exit]
+{home} > You find your car on Level 5. You sit in it for a minute before you start it.
+{!home} > It's really quiet up there now. You push the button on your key, and nothing beeps.
+{!called} LATER: You check the news for a week, and there's nothing. You keep thinking about it. Later on somebody tells you that you could've still called 911, even after you couldn't see them anymore.
+{called & home} LATER: The cops call you back that night. There was nobody on Level 3 when they got there. You check the news for a week, and there's nothing.
+{called & !home} LATER: They never find the car. You check the news for a week, and there's nothing. You keep thinking about how you could see the plate the whole time.
+END You don't know what happened to her

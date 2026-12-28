@@ -1,0 +1,437 @@
+title: The Nine O'Clock Rule
+id: the-nine-oclock-rule
+region: prefrontal
+role: boss
+level: 1
+minutes: 6
+skills: judgment, reasoning, limits, empathy
+cast: luis, bram
+set: office, morning
+notes: none
+story: Luis | 2
+logline: Bram made a spreadsheet of every time Luis was late. It's your rule, so now he wants to know what you're going to do about it.
+before: You run a small team, and Luis has been on it for six years. Everybody on it has to be in by nine. If somebody isn't, you can write them up, and two of those can get them fired. Luis has been late a lot this month. Bram has the same job as you.
+goal: You want to be fair to Luis, and you don't want everybody else to think the rules don't count.
+principle: Ask why before you enforce it
+why: A rule is usually an old answer to an old problem. If you ask what it was for, and what's getting in somebody's way, you can usually keep the point of it and just change the time. Then tell everybody what the new rule is, and keep the private part private.
+takeaway: You can tell everybody what somebody's new hours are without telling them why.
+mission: Pick one rule you enforce, at work or at home. Find out what it was for in the first place.
+ifthen: When everybody wants to know why somebody gets something different | I'll say it was my call, and leave it there
+---
+
+== start
+[show letter wall]
+[show papers hand BRAM]
+BRAM smug: So I'm not trying to make this a thing.
+SPARE BRAM
+rude hurt: Wow. Okay. Super professional.
+huh confused: Sorry, what was that?
+nice neutral: I'm fine. I'm just saying.
+ask neutral: I mean, it's all on the printout.
+joke annoyed: I'm being serious, though.
+off confused: That's not really what we're talking about.
+quiet annoyed: So is that a no, or...?
+--
+{luis_is_slipping:lost_harlow} BRAM annoyed: I mean, I already got stuck with Harlow because of him.
+{did_luis_is_slipping & !luis_is_slipping:lost_harlow} BRAM annoyed: And I know you guys already had that whole thing with the plans.
+> Bram runs the team next to yours. It's 9:21, everybody's here except Luis, and Bram's got a spreadsheet. He printed it in color.
+BRAM annoyed: But Luis has been late five times in three weeks, and we have a nine o'clock rule. And I didn't make the rule. You made the rule.
+> You did. There's a sign over Luis's empty chair that says NINE MEANS NINE. In August his youngest, Elias, stuck googly eyes on it. There's a sticky note on his screen, too. It says "Wojcik calls at 9."
+LOOK 3 Bram gives you the spreadsheet. What do you notice?
+* Luis is the only person on the whole thing. @papers
+  # It looks like Bram's out to get him. But everybody else gets here by nine.
+* He's about twenty minutes late every time. ! @papers
+  = notice 3
+  # When people oversleep, it's a different time every day. This is the same twenty minutes, so something's making him late.
+* It says he's late a third of the time. @papers
+  # That's five days out of fifteen. It's what Bram just told you, and this way it sounds worse.
+* Every late day has a little "W" next to it. ! @papers
+  = notice 3; +saw_w
+  # That's for Wojcik. He's a customer, a butcher, and he calls right at nine to yell about his scale. When nobody on your team's here, the phone rings over at Bram's.
+* Luis's name is in red, all the way down. @papers
+  # That's just how Bram does spreadsheets. His own name's in red on the one for the holiday party.
+* There's nothing for the week of the 8th. ! @papers
+  = notice 3; +noschool
+  # There was no school that week. Luis was here by 8:45 every day, and Bram didn't write that part down.
+--
+[sound phone]
+> The phone on Luis's desk rings four times. Then it stops, and the one on Bram's desk starts. He lets it ring.
+? "So what are you gonna do about it?" Bram says. What do you tell him?
+{saw_w} * "Have you been getting our phone?" <ask>
+  ~ how many times did you have to pick up our phone | so you're the one who gets wojcik | you've been answering our calls | is this about wojcik | you're picking up for us | wait, you've been getting our phone this whole time
+  = perspective 3, judgment 3; bram +2; +phones
+  BRAM annoyed: Every single time he's late! There's this guy Wojcik, he's a butcher, he bought one of our scales, and he calls at like nine-oh-one to scream about it. And guess who has to talk to him.
+  # He's been counting minutes, and that's not even what he's mad about. He gets yelled at every time Luis is late.
+{!saw_w} * "What happens at nine, though?" <ask>
+  ~ what's the actual problem | who does it affect | what happens when he's late | why does it matter to you | what's the big deal if he's 20 minutes late | what happens at nine when he's not here
+  = judgment 3, reasoning 2; bram +2; +phones
+  BRAM annoyed: The phones happen! There's this guy Wojcik, he's a butcher, he bought one of our scales, and he calls at like nine-oh-one every single day to scream about it. And guess who has to talk to him.
+  # You've both been counting minutes. What he's really mad about is getting screamed at, and you didn't know that.
+* "Let me talk to him first. Give me till lunch." <wait>
+  ~ I'll talk to him today | let me find out what's going on first | give me a couple hours | let me hear his side | I'll get back to you by lunch
+  = judgment 3, calm 1; bram +0; +lunch
+  BRAM neutral: Okay. Lunch. And then I'm sending it to Gwen.
+  > Gwen's your boss, and his.
+  # That's fair to Luis, and you still don't know why Bram's the one who's mad. Now there's a clock on it, too. Gwen's your boss.
+* "It's my rule, so he gets the warning." <comply>
+  ~ I'll write him up | you're right, I'll deal with him | nine means nine | he gets a warning | yeah he's getting written up | you're right, same as anybody else
+  = limits 1; bram +1, luis -1; +warned
+  BRAM warm: Thank you. That's all I'm asking for.
+  # You're not playing favorites, and Bram liked that. But Luis isn't even here yet, and you already decided.
+{!noschool} * "Why are you keeping track of my team?" <confront>
+  ~ mind your own business | don't you have your own work to do | why are you tracking him | worry about your own team | why do you even have this
+  = limits 2; bram -2; +mine
+  BRAM hurt: Because I'm the one who's here!
+  # Luis is on your team, and you stood up for him. Bram's got a real problem in there somewhere, and now he's mad at both of you.
+{noschool} * "What about the week of the 8th?" <confront>
+  ~ you left out a week | why is that week blank | he was on time that week | there's nothing here for the 8th | what happened the week of the 8th
+  = reasoning 2; bram -2; +mine, +the_8th
+  BRAM hurt: Okay, so he was on time for, like, one week. I'm on time every week!
+  # You caught him leaving something out. He's got a real problem in there somewhere, though, and now you two are arguing about a spreadsheet.
+--
+
+== truck
+[LUIS enter]
+LUIS nervous: Sorry, sorry! Traffic was insane, there was this truck.
+> That's the third truck this month.
+{warned} > Bram doesn't go back to his desk. He leans on yours and waits.
+{lunch} > Bram looks at his watch.
+{mine} > Bram goes back to his desk, and he turns his chair so he can see yours.
+{phones} [sound phone]
+{phones} > Over on Bram's side, the phone's ringing again. He looks at you, and then he goes to get it.
+? Nine people have stopped typing, and they're all looking at you two. What do you say to Luis?
+* "I'm getting coffee. Come carry it." <invite>
+  ~ come get a coffee with me | come on, let's go get coffee | help me with the coffee | can you help me carry coffee | I was just going down to get coffee, come with me | coffee?
+  = judgment 3, empathy 2; luis +2; +walked
+  > He looks over at Bram, and then back at you.
+  LUIS embarrassed: Yeah, okay. I'll buy.
+  # You didn't need any help with the coffee. He knows that, and nobody else does.
+* "Sit down for a second. You want some water?" <comfort>
+  ~ no problem | it's fine, don't worry | traffic's awful, forget it | you're good | it's all good, sit down | you're fine, catch your breath
+  = empathy 3; luis +1, bram -2; +easy
+  LUIS relieved: Thank you. Seriously, you're the best.
+  > Bram writes something down.
+  # He looked like he was going to throw up, and now he doesn't. But everybody who got here at nine was watching, and Bram heard it, too.
+* "Come find me at ten." <wait>
+  ~ come see me in a little bit | we'll talk later | find me later | let's talk at ten | see me in my office later
+  = limits 2; luis -1; +called
+  > Somebody in the back goes, "Ooh."
+  # You didn't ask him about it in front of everybody. They all heard you, though, and now he's got forty minutes to think about what you're going to say.
+* "Which road was it?" <ask>
+  ~ another truck? | that's a lot of trucks | wow, so many trucks | was it the same truck | you said that last time | there was a truck on tuesday, too
+  = candor 1; luis -2, bram +1; +trucks
+  > Somebody in the back laughs. Luis's whole face goes red.
+  LUIS embarrassed: Yeah. No, it's, um. It's a really bad road.
+  # It's his third truck, so everybody in here knew. Now he had to make up a road, too, and you still don't know why he's late.
+--
+{easy} -> stairs
+{trucks} -> stairs
+
+== cart
+[set street morning]
+[show coffee hand LUIS]
+(two LUIS)
+{walked} > You go down to the coffee cart on the corner. Nobody from work can hear you out here.
+{called} > At ten he's already standing at your desk, and he's still got his coat on. You take him down to the coffee cart on the corner.
+SPARE LUIS
+rude hurt: Okay. I guess I had that coming.
+huh confused: Huh?
+nice embarrassed: Thanks. That's, um. Thanks.
+ask tired: I don't know. We're still kind of figuring that out.
+joke tired: Ha. Yeah.
+off confused: Sorry, what do you mean?
+quiet nervous: So, um. Are you mad?
+--
+{luis_is_slipping:leaked} LUIS nervous: Can this one stay between us, though? Like, for real this time?
+{luis_is_slipping:owned} LUIS embarrassed: You already did that whole invoice thing for me, so I didn't wanna come ask you for something else.
+{walked} LUIS embarrassed: Okay. So, there wasn't a truck.
+{called} LUIS nervous: So I was sitting there for like forty minutes trying to figure out how to say it, and, um, there wasn't a truck.
+LUIS embarrassed: The truck was Elias. He's six. He's like, Dad, just say there was a truck.
+LUIS embarrassed: It's my middle kid. He won't go to school. Like, we get all the way there and then he can't get out of the car, so we just sit there. Sometimes it's four minutes and sometimes it's like half an hour.
+LUIS tired: And I can't rush him, because if I rush him it just starts all over again.
+{did_luis_is_slipping} LUIS tired: You know how my mother-in-law gets up at night? She got out of the house in September, and he's the one who found her. So now he doesn't wanna leave.
+{!did_luis_is_slipping} LUIS tired: My mother-in-law lives with us, she's got dementia. She got out of the house one night in September, and he's the one who found her. So now he doesn't wanna leave.
+> So on a good day he still makes it by nine. The bad days are the ones on Bram's list. His wife, Ana, starts at seven, so it's always him in the car.
+{noschool} > And that's the week of the 8th. There was no school.
+{walked} LUIS nervous: He asked me last night if my boss is mad at me.
+{walked} > His son's ten. He's talking about you.
+{called} LUIS embarrassed: And now I gotta go home, and the first thing he's gonna ask me is if my boss is mad.
+{called} > His son's ten. You're the boss he's talking about.
+?type The school doesn't open till 8:30, and his son can't get out of the car. What do you say?
+* "What if you did nine-thirty to six?" <fix>
+  ~ let's change your hours | start later and finish later | could you do nine-thirty if we made it official | just start at 9:30 | what if you come in at 9:30 and stay till 6 | okay so come in later and stay later | I can move your start time
+  = judgment 3, empathy 2; luis +3; +offer
+  LUIS surprised: Wait, can you just do that?
+  > It's your sign. So, yeah, you can.
+  # You can't get his son out of the car. The nine o'clock part you can do something about, and it took one sentence.
+* "Tell your son I'm not mad." <comfort>
+  ~ I'm not mad at you | tell him I said I'm not mad at you | I'm not mad, okay? tell him that | tell him his dad's not in trouble | it's okay, I'm not angry with you
+  = empathy 3, perspective 1; luis +2; +not_mad
+  LUIS tired: Okay. He's gonna ask me like nine more times, but okay.
+  # That's for his son, and it's going to help tonight. Tomorrow at nine, Luis is still going to be sitting in that car.
+* "What if I cover for you till Christmas?" <appease>
+  ~ I'll look the other way | just don't tell anyone | this stays between us, come in when you can | come in whenever, I won't say anything | just between us, don't worry about 9 | come in late, nobody has to know | don't worry about it, come in when you get here | just get here when you can and I'll cover for you | come in late, I'll pretend I didn't see it
+  = empathy 2; luis +2; +secret
+  LUIS relieved: Oh my god, thank you. I won't tell anybody.
+  # That's really nice of you, and he could cry. But now it's a secret, and there's a guy upstairs writing down when everybody gets in.
+* "Could Ana take him Mondays and Tuesdays?" <fix>
+  ~ can ana drop him off | could ana do it some days | can your wife take him | could your wife take him for a while | is there any way ana could drive him
+  = judgment 1; luis -1; +ana
+  LUIS tired: She starts at seven.
+  # It sounds so doable. But she's at work before that school even opens, and after two months he already thought of the first thing you thought of.
+--
+-> back
+
+== stairs
+[set hallway morning]
+[LUIS phone]
+SPARE LUIS
+rude hurt: Okay. I guess I had that coming.
+huh confused: Huh?
+nice embarrassed: Thanks. That's, um. Thanks.
+ask tired: I don't know. We're still kind of figuring that out.
+joke tired: Ha. Yeah.
+off confused: Sorry, what do you mean?
+quiet nervous: So, um. Are you mad?
+--
+{easy} > At ten his chair's empty again. You find him at the end of the hall by the stairs, on the phone. He doesn't see you.
+{trucks} > He won't look at you after that. At ten his chair's empty again, and you find him at the end of the hall by the stairs, on the phone. He doesn't see you.
+LUIS tired: I know, buddy. But you got out of the car, right? So that's it, that was the hard part. You did it.
+LUIS tired: No, Grandma's home. She's asleep. I put the new lock on, remember? She can't get out.
+> His mother-in-law lives with them, and she's got dementia. One night in September she got out of the house. His middle kid's the one who found her. He's ten, and that's him on the phone. He's calling from the school office.
+LUIS embarrassed: No, my boss isn't mad. I said there was a truck, like Elias told me to. Yeah, it kinda worked.
+> So that's why he's late. The school opens at 8:30, his wife's at work by seven, and some days his son can't get out of the car.
+{noschool} > There wasn't any school the week of the 8th. That's why Bram's got nothing for that one.
+[LUIS stand]
+> He turns around, and you're standing right there. He hangs up.
+LUIS nervous: Um. How much of that did you hear?
+?type "How much of that did you hear?" he says. What do you tell him?
+* "Nothing. I'm looking for my charger." <lie>
+  ~ I didn't hear anything | hear what | nothing, I just got here | I was just walking by
+  = empathy 2; luis +1; +pretended
+  LUIS relieved: Okay. Okay, cool.
+  # You let him keep it to himself, and he can breathe again. But tomorrow at nine he's still going to be sitting in that car, and now you can't bring it up.
+* "Pretty much all of it. You wanna start at nine-thirty?" <fix>
+  ~ all of it, let's change your hours | enough, what if you came in at nine-thirty | I heard, and you could do nine-thirty to six | everything, so let's move your start time
+  = judgment 3, empathy 2; luis +3; +offer
+  LUIS surprised: Wait, can you just do that?
+  > It's your sign. So, yeah, you can.
+  # You didn't act like you hadn't heard. And you can't get his son out of the car, but the nine o'clock part you can do something about.
+* "The part about the truck. Tell him I'm not mad." <comfort>
+  ~ I heard, and I'm not mad at you | enough to know I'm not mad | tell your son his dad's not in trouble | all of it, and it's okay, I'm not mad
+  = empathy 3, perspective 1; luis +2; +not_mad
+  LUIS tired: Okay. He's gonna ask me like nine more times, but okay.
+  # That's for his son, and it's going to help tonight. Tomorrow at nine, Luis is still going to be sitting in that car.
+* "All of it. I can cover for you till Christmas." <appease>
+  ~ enough, and I won't tell anybody | come in whenever, I'll cover | I heard, and nobody has to know | this stays between us, come in when you can
+  = empathy 2; luis +2; +secret
+  LUIS relieved: Oh my god, thank you. I won't tell anybody.
+  # That's really nice of you, and he could cry. But now it's a secret, and Bram's writing down when everybody gets in.
+--
+
+== back
+[set office morning]
+[show letter wall]
+[show papers hand BRAM]
+{offer} > Luis says thank you about five times on the way back.
+{not_mad} [show phone hand LUIS]
+{not_mad} > Luis texts his son on the way back. He smiles at something, and then he puts his phone away.
+{not_mad} [hide phone]
+{secret} > On the way back Luis puts a finger on his lips. You both kind of laugh.
+{ana} > Neither of you says much on the way back.
+{pretended} > Luis helps you look for your charger. It's on your desk, right where it always is.
+{phones} > Bram's at your desk when you get there. He's got the spreadsheet in one hand and your phone in the other. "Please hold," he says, and he puts the phone down.
+{lunch} > It's not even lunch yet. Bram's standing at your desk, and he printed another copy.
+{warned} > Bram's waiting at your desk. He's got a warning form with him, and he already filled in the name.
+{mine & !the_8th} > Bram's standing at your desk. He printed another copy, and he put your name on the top of it.
+{the_8th} > Bram's standing at your desk. He printed another copy. The week of the 8th is on there now, in gray.
+SPARE BRAM
+rude hurt: Wow. Okay. Super professional.
+huh confused: Sorry, what was that?
+nice neutral: I'm fine. I'm just saying.
+ask neutral: I mean, it's all on the printout.
+joke annoyed: I'm being serious, though.
+off confused: That's not really what we're talking about.
+quiet annoyed: So is that a no, or...?
+--
+{warned} BRAM neutral: So did you give him the warning?
+{!warned} BRAM neutral: So what's the deal?
+> He says it pretty loud, and the whole room turns around.
+GUT explain it | keep it private | make Bram happy | send everybody away
+?key Luis is right next to you, looking at the floor. What do you tell Bram?
+* "His son can't get out of the car in the morning." <disclose>
+  ~ it's a family thing with his son | his kid is having trouble at school | it's his kid, go easy on him | his son's having a hard time | his kid's having a really hard time right now | his son won't go to school
+  = empathy 1; luis -3; +leaked
+  [LUIS turnaway]
+  BRAM embarrassed: Oh, jeez. Yeah, of course.
+  {pretended} LUIS hurt: You said you didn't hear anything.
+  {luis_is_slipping:leaked & !pretended} LUIS cold: Again. Okay.
+  {!luis_is_slipping:leaked & !pretended} > Luis doesn't say anything. He turns around and walks off.
+  # It worked. Nobody's mad at Luis anymore. But that wasn't yours to tell, and now nine people know about his son.
+* "You were right to tell me, and it's handled." <validate>
+  ~ it's taken care of | you were right, thanks for telling me | I dealt with it | it's handled, bram | thanks for flagging it, it's done | we worked it out | it's all worked out | good catch, it's taken care of
+  = calm 1, limits 1; bram +2, luis -1; +handled
+  BRAM warm: Thank you. That's all I wanted.
+  # Bram's happy. Everybody thinks Luis just got written up, including Luis. And nobody knows what time he's supposed to be here tomorrow.
+* "He's nine-thirty to six now, because I said so." <inform>
+  ~ we changed his schedule, it's official | he starts at nine-thirty now | I approved different hours for him | he's 9:30 to 6 now | I changed his hours | so he's nine-thirty to six now, and I okayed it | he works a different schedule now
+  = candor 3, limits 3; luis +2, bram -1; +open
+  {!offer} LUIS surprised: Wait, I am?
+  BRAM annoyed: So he's late for a month, and now he gets to come in later?
+  YOU: Yep.
+  # That's going to bug people for about a week, and they'll be mad at you and not at him. You didn't tell them why. You don't have to.
+* "That's between me and him, Bram." <boundary>
+  ~ it's private | none of your concern, bram | that's private | don't worry about it bram | I can't talk about that | mind your business | that's personal | that's kind of between me and him
+  = limits 3, judgment 1; luis +1, bram -1; +private
+  BRAM smug: Huh. Okay.
+  # You didn't give anything away, and Luis can breathe. But nobody knows what the deal is, so they're all going to guess.
+{!pretended} * "Luis, do you wanna tell him, or should I?" <invite>
+  ~ luis, you wanna take this one | do you want to say it or should I | luis, tell him | it's up to luis | ask luis | that's for luis to say
+  = perspective 2; luis -2; +put_on
+  LUIS nervous: Um. No, there was, like, a truck.
+  {trucks} > Nobody laughs this time.
+  {!trucks} > Nobody says anything.
+  # You were trying to be nice, and let him decide. But he was looking at the floor with nine people staring at him, so he went and got the truck again.
+--
+{leaked} -> at_printer
+{put_on} -> at_printer
+
+== seven_forty
+{private} > He doesn't leave.
+{handled} > He starts to go. Then he turns around.
+{open} > Somebody in the back says, "Huh," and goes back to typing. Bram doesn't.
+{phones} BRAM annoyed: Okay, but what about Wojcik? He's still gonna call at nine-oh-one.
+{!phones} BRAM annoyed: And who's gonna get the phones? There's this guy Wojcik, he's a butcher, he bought one of our scales, and he calls at like nine-oh-one every single day to scream about it. Guess who always gets him.
+(close BRAM)
+BRAM hurt: I'm here at seven-forty. Like every single day, I'm here at seven-forty, and nobody ever says anything about that.
+> It's true. He's the last one out at night, too. He does the lights.
+? Everybody can hear you two. What do you say to him?
+* "Okay, I'll take Wojcik, and he can yell at me." <act>
+  ~ I'll cover the phones at nine | send him to me | I'll answer the nine o'clock calls | I'll talk to wojcik | give me wojcik
+  = judgment 3, courage 2; bram +2; +wojcik
+  BRAM surprised: You're gonna take Wojcik? Like, you?
+  # The only point of the rule was for somebody to pick up the phone at nine. Now somebody does, and he knows you heard him.
+* "Luis can take Wojcik from now on." <fix>
+  ~ luis will handle wojcik | luis can call him back | give wojcik to luis | luis, you take wojcik | that's luis's customer now
+  = limits 1; bram -1, luis -1; +luis_takes
+  BRAM annoyed: He calls at nine-oh-one! Is Luis gonna be here at nine-oh-one?
+  # It sounds like the fair thing. But the phone rings at nine-oh-one, and Luis is still in the car.
+* "Why do you come in that early?" <ask>
+  ~ why so early | why do you come in at seven-forty | what do you do here at seven-forty | why seven-forty
+  = empathy 2; bram -1; +pried
+  BRAM cold: It's just quieter.
+  # You want to know, and that's nice. But there are nine people listening, and he didn't want to talk about his mornings in front of them. Luis didn't, either.
+* "Seven-forty? I didn't know that. Thank you." <validate>
+  ~ you're a hard worker | thank you for your dedication | we're lucky to have you | we really appreciate you | thanks for everything you do | I had no idea you were here that early
+  = empathy 3, judgment 1; bram +1; +appreciated
+  BRAM neutral: Okay. Thanks.
+  # Nobody's ever said that to him, and he liked it. But at nine-oh-one tomorrow, it's still his phone that rings.
+* "Then go home at four." <fix>
+  ~ you can leave early | so leave earlier | go home early then | then leave at four | take off at four
+  = limits 1; bram -2; +four
+  BRAM cold: I don't wanna go home at four.
+  # The math works. But he's here before everybody and he turns off the lights, so it probably isn't about the hours.
+--
+-> where_to
+
+== at_printer
+[BRAM exit]
+[show printer]
+{leaked} > Bram goes back to his side. He's being really quiet, and so is everybody else, and they're all looking at Luis.
+{put_on} > Bram shakes his head, and he goes back to his side. Nobody's typing.
+> Luis is over at the printer with his back to everybody. It isn't printing anything.
+{leaked & walked} LUIS cold: I told you that. Like, just you.
+{leaked & called} LUIS cold: I told you that. Like, just you.
+{leaked & easy} > He doesn't turn around when you walk up.
+{leaked & trucks} > He doesn't turn around when you walk up.
+{put_on} LUIS embarrassed: I said there was a truck. Like, again. I just panicked.
+? He won't look at you, and tomorrow at nine he's going to be late again. What do you say to Luis?
+* "I'm sorry. I was trying to get him off your back." <apologize>
+  ~ I shouldn't have done that, I'm sorry | I'm so sorry luis | that was my fault | I was trying to help you
+  = empathy 2, candor 1; luis +0; +said_sorry
+  LUIS tired: Yeah. No, I know.
+  # It's true, and he knows that. He still doesn't know what happens at nine tomorrow.
+* "Take the rest of the day, okay? Go home." <comfort>
+  ~ go home, I'll cover for you | you can leave early today | take a break, get out of here | go be with your family
+  = empathy 1; luis -1; +sent_home
+  LUIS embarrassed: I just got here.
+  # You wanted to get him out of that room, and that's nice. But everybody would watch him get his coat, and he was already late once today.
+* "You're nine-thirty to six now. That's all anybody needs to know." <inform>
+  ~ I'm changing your hours, and I'll tell everybody just that | nine-thirty to six, it's official | I'll put your new hours on the schedule and nothing else | your start time is nine-thirty from now on
+  = judgment 3, limits 2; luis +1; +open
+  LUIS neutral: Okay. But just the hours, though, right? Nothing else.
+  # You can't take back what just happened. You can fix tomorrow, and this time you're only telling them the part that's theirs.
+* "Bram's not gonna say anything, okay? He felt bad." <minimize>
+  ~ don't worry about bram | nobody's mad at you | it's fine, they get it | he'll leave you alone now
+  = candor 1; luis -2; +bram_felt_bad
+  > "Okay," he says. He's still looking at the printer.
+  # You wanted him to stop worrying about Bram. He's not worrying about Bram. He's thinking about what he's going to tell his son.
+--
+
+== where_to
+{leaked} -> mad
+{open & wojcik & !warned} -> wall
+{open} -> second
+{offer} -> second
+{secret} -> second
+-> mad
+
+== wall
+[set office morning]
+[show letter wall]
+[music hopeful]
+> The next morning you're in early, and it's just you and Bram. So you ask him why he comes in at seven-forty every day.
+BRAM embarrassed: I don't know, like, coffee, email. My ex has the kids during the week now, so it's just me at the house. It's kind of better here.
+> At 9:01 the phone rings, and you pick it up. Wojcik yells at you about his scale for six minutes, and then he hangs up on you.
+BRAM amused: Wait, he hung up on you? He's never hung up on me!
+[hide letter]
+> At lunch the old sign comes down. The new one says SOMEBODY ANSWERS THE PHONE AT NINE. Bram laminates it himself, and he puts the googly eyes back on.
+> Gwen stops by. She's your boss, and she wants to know why one guy gets nine-thirty. You tell her it was your call, and she writes that down.
+> Two weeks later it's ten to nine, and Luis walks in. He just kind of stands there.
+[LUIS enter]
+LUIS surprised: He got out. He just, like, got out of the car.
+{not_mad} LUIS amused: And he told me to tell you he's not mad at you either.
+[remember nine_thirty]
+END Somebody answers the phone at nine
+
+== second
+[set office morning]
+[show papers hand BRAM]
+> Two weeks later, Bram's got another spreadsheet.
+{open} > This one starts at nine-thirty. Luis hasn't been late once. Bram's still keeping track.
+{!open & offer} > You told Luis he could start at nine-thirty, and then you never told anybody else. So this time you're on there, too.
+{!open & secret} > You told Luis you'd cover for him, and then you never told anybody else. So this time you're on there, too.
+BRAM smug: Again, I'm not trying to make this a thing.
+{warned} BRAM annoyed: You told me he was getting a warning.
+{open & !wojcik} > There's a W next to every single day. That's Wojcik, calling at 9:01 to yell about his scale. You never did anything about that part.
+{appreciated} > Bram got Wojcik again this morning. You can hear him telling somebody how much you appreciate him getting here at seven-forty.
+{four} > Bram's desk is empty at four now, like you said. You can see his car in the parking lot till about six.
+{luis_takes} > Wojcik has Luis's number now. At 9:01 it rings and rings, and then he calls Bram.
+{open & pried} > Bram gets in at 8:59 now. He heard people were wondering about his mornings.
+{!open} > Bram already sent it to Gwen, your boss. She wants to see you at eleven, and she wants you to bring the sign.
+{open} [remember nine_thirty]
+END Bram made another spreadsheet
+
+== mad
+[set office morning]
+[show letter wall]
+{leaked} > By lunch, everybody's heard about his son. People keep coming up to him and asking how it's going.
+{leaked & offer & !open} > You told him he could start at nine-thirty. He never does.
+{leaked & open} > It says nine-thirty on the schedule now, right next to his name. He never uses it.
+{leaked & secret} > You told him you'd cover for him till Christmas. He never needs it.
+{pretended & !leaked} > You never told him what you heard, so he never asks you for anything.
+{!leaked & !pretended} > You never told Luis he could start any later, so he figures it out by himself.
+> After that he's at his desk by 8:55 every single day. He doesn't tell you how he's doing it.
+{wojcik} > You've got Wojcik now. He calls at 9:01, and he yells for about six minutes.
+{luis_takes} > He's got Wojcik now, too. It's 9:01, and Luis is saying "yes, sir" over and over.
+{four} > Bram goes home at four now, like you said. You can see his car in the parking lot till about six.
+{appreciated} > Bram still gets here at seven-forty. He says good morning to you now, like he's waiting for something.
+{pried} > Bram gets in at 8:59 now. He heard people were wondering about his mornings.
+{said_sorry} > You ask him if you two are okay. "Yeah, no, we're good," he says. He says it every time.
+{sent_home} > He hasn't taken a day off since.
+{bram_felt_bad} > Bram brings him a coffee every morning now. Luis says thank you, and he doesn't drink it.
+LUIS happy: Hey! Nine means nine, right?
+{ana} LATER: You asked if his wife could do it, so now she does. She gave up her morning shifts. You find that out from their son, when they come by to pick Luis up. He asks you if you're still mad at his dad.
+{!ana & !not_mad} LATER: His wife gave up her morning shifts so she can take their son to school. You find that out from the kid himself, when they come by to pick Luis up. He asks you if you're still mad at his dad.
+{not_mad} LATER: His wife gave up her morning shifts so she can take their son to school. You find that out from the kid himself, when they come by to pick Luis up. "My dad said you said you're not mad," he says. "Are you, though?"
+END His son thinks you're still mad

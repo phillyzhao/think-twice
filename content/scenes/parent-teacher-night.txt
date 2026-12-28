@@ -1,0 +1,477 @@
+title: Parent-Teacher Night
+id: parent-teacher-night
+region: auditory
+role: colleague
+level: 1
+minutes: 6
+skills: calm, empathy, limits, notice
+cast: customer(Mr. Dunleavy: cap coat)
+playing: remy
+set: classroom, evening
+notes: none
+logline: In this one, you're Remy. You teach seventh-grade science, it's parent-teacher night, and the next dad comes in already yelling about his son's D.
+before: You're Remy. You teach seventh-grade science, and you've been at school since seven this morning. One of your kids is Adam Dunleavy. He's quiet and he's smart, and he eats lunch in your room most days. You had to give him a D, because there are three labs he never turned in. You've never met his dad.
+goal: You want Adam to turn in those labs, and that's a lot easier if his dad's on your side. You also really want to go home.
+principle: Keep the grade, ask about the rest
+why: When somebody's yelling about something small, a lot of the time they're scared about something bigger. You can take the worry seriously and leave the grade right where it is. And when somebody finally gets their real question out, the best time to answer it is right then.
+takeaway: He came in yelling about the D. The D was the last thing on his list.
+mission: Next time somebody's mad at you about something small, ask them one question about the rest of it.
+ifthen: When somebody says "never mind, you're busy" | I'll ask them for the first one right now
+---
+
+== start
+(wide)
+SPARE CUSTOMER
+rude furious: Excuse me? You talk to my kid like that?
+huh annoyed: What?
+nice suspicious: Okay. Thanks, I guess.
+ask tired: I don't know. That's why I came in here.
+joke annoyed: Is that supposed to be funny?
+off confused: What's that got to do with Adam?
+quiet annoyed: Well? Say something.
+--
+[sound door]
+[show papers hand CUSTOMER]
+[CUSTOMER enter]
+CUSTOMER angry: Are you the science teacher?
+YOU: Yeah, hi. That's me.
+> It's 8:10, and he's your ninth one tonight. This is Mr. Dunleavy, Adam's dad.
+[CUSTOMER sit]
+> He sits down at one of the kids' desks, and he barely fits. He turns around to look at the clock, and then he does it again. He's got Adam's report card with him, and there's pen all over the back of it.
+CUSTOMER furious: You gave him a D! Adam's a smart kid, okay? He's a smart kid! What do you people even do in here all day? He comes home with a coloring thing about volcanoes, and then you give him a D?
+LOOK 2 He's really loud. How can you tell he's not just mad?
+* He keeps turning around to look at the clock. ! @said
+  = notice 3
+  # It looks like he can't wait to get out of here. He's got to be at work by ten, and he came here first.
+* He's still got his cap on. @clothes
+  # It looks kind of rude. He just forgot it's there.
+* There's pen on the back of the report card. ! @papers
+  = notice 2; +list
+  # It's a list, one through nine. He wrote down his questions so he wouldn't forget them. He hasn't asked you a single one yet.
+* He was already mad when he walked in. @said
+  # There's a line in that hallway. He's been standing out there since 7:30, getting madder.
+* He called you "you people." @said
+  # That's him being mad. You're just the one who's sitting here.
+--
+> The name on his jacket says Stan, and he keeps pulling it closed over the name. He turns around to look at the clock again.
+GUT explain the grade | offer him some points | ask him to quiet down | let him finish
+?type He's yelling at you about Adam's D, and he finally stops to breathe. What do you say?
+* "Who's Stan?" <ask>
+  ~ is that your jacket | your jacket says stan | whose jacket is that | is your name stan
+  = notice 1; customer -2; +who_is_rick
+  CUSTOMER cold: It's a jacket. It's a guy I work with, okay? What about it?
+  > He pulls it closed again.
+  # You noticed it, and you were trying to talk about something else. But he borrowed a clean one so he'd look nice for you, and he was hoping you wouldn't see the name.
+* "Yeah, he is." <validate>
+  ~ you're right, he's a smart kid | I agree, he's really bright | I know he's smart | yeah, adam's great
+  = empathy 2, candor 2; customer -1; +he_is
+  CUSTOMER angry: So why's he got a D?
+  > You kind of walked into that one.
+  # You agreed with him, and you meant it. But a smart kid with a D is exactly what he came in here yelling about.
+* "Are you on your way to work right now?" <reflect>
+  ~ you're going to work after this, huh | you're dressed for work | did you have to drive far | long day? | you came all this way tonight
+  = calm 3, notice 2, empathy 2; customer +3; +saw_him
+  > He looks at the clock, and then he looks at you.
+  CUSTOMER tired: Yeah. Yeah, it's like fifty minutes.
+  # He's got somewhere to be, and he came here first. You noticed that part. It's hard to keep yelling after that.
+* "Say that again, but quieter." <boundary>
+  ~ please don't shout | I can't talk to you like this | you gotta stop yelling | lower your voice, please
+  = limits 3, calm 1; customer -1; +quieter
+  CUSTOMER angry: This is my voice! This is how I talk!
+  # You're allowed to say that, and some nights you have to. But he already feels like he's in trouble at school, and now a teacher's telling him to be quiet.
+* "What if I found him four more points?" <appease>
+  ~ maybe I can bump it up | let me see what I can do about the grade | I could take another look at it
+  = limits 0, calm 1, empathy 1; customer +0; +points
+  CUSTOMER suspicious: Wait, so you got it wrong? He didn't get a D?
+  YOU: No, he did. I'm just saying, maybe there's a way to...
+  # You wanted the yelling to stop. But now he thinks the D was a mistake, or that you made it up.
+--
+
+{who_is_rick} -> volcano
+{he_is} -> volcano
+-> nights
+
+== volcano
+{who_is_rick} > He sits there with his arms crossed over the jacket for a while. Then he unfolds something else.
+{he_is} > You both look at the D for a second. Then he unfolds something else.
+CUSTOMER annoyed: And what's with the volcano? He's twelve! What's he coloring a volcano for?
+> He brought it with him. It says "COLOR ME!" at the top. "I work nights," he says. "I could be asleep right now, and I'm looking at a volcano."
+[show letter table]
+? Your volcano worksheet's on the desk between you. What do you say?
+* "It's a diagram. They have to label all the layers." <defend>
+  ~ it's not really coloring | it's about the parts of a volcano | it's part of the unit | there's a point to it
+  = candor 1, calm 1; customer -2; +diagram
+  CUSTOMER cold: It says "color me."
+  > It does say that.
+  # It really is a diagram, and you really did have a reason. But he read it, and he's right about what it says.
+* "I've got a hundred and twenty kids. I needed something easy to grade." <honest>
+  ~ I have too many papers to grade | it was quick to grade | I don't have time for fancy lessons | there are a lot of kids, sir
+  = candor 2, calm 1; customer -1; +too_many
+  CUSTOMER cold: I've got one.
+  # That's the real reason, and you just told him. But he came in here about one kid, and you told him about the other hundred and nineteen.
+* "Yeah. That was a Friday, and I was really tired." <own>
+  ~ I just needed an easy day | not my best lesson | yeah, that one was filler | we all have days like that
+  = candor 3, repair 2, courage 1; customer +3; +friday
+  CUSTOMER surprised: Huh.
+  > He looks at you for a second. "Yeah, okay," he says. "I've had some Fridays."
+  # You could've told him about the layers. He's been yelling at "you people" since he walked in, and that's the first thing you said that sounded like a person.
+* "Did you see what he did with it, though?" <praise-work>
+  ~ he did a great job on it | look at his labels | look what he wrote | look how careful he was
+  = notice 2, empathy 2; customer +2; +gray
+  > You turn it around. Adam colored the whole volcano gray, and next to it he wrote, "this is the real color."
+  CUSTOMER amused: Yeah. That's him.
+  # You showed him his kid. He'd been so mad at the worksheet that he hadn't really looked at it.
+--
+-> grade
+
+== nights
+{saw_him} > He's a lot quieter after that. Then he looks down at the report card again.
+{quieter} > He does try to say the next part quieter. It doesn't really work.
+{points} > You don't finish that sentence. He holds up the report card.
+{!saw_him} CUSTOMER angry: You know what happens to a kid that gets a D? Do you know what happens?
+{saw_him} CUSTOMER tired: You know what happens to a kid that gets a D?
+(close CUSTOMER)
+CUSTOMER numb: He works nights, that's what. I've been working nights for like nineteen years.
+> Your radiator bangs, and he looks over at it. He looks at it like he knows it.
+? He's talking about himself now. He's not yelling anymore. What do you say?
+* "I've been here since seven this morning, so I kinda get it." <disclose>
+  ~ I'm tired too | I've had a long day myself | teachers work long hours too | I work late a lot
+  = candor 1, empathy 1; customer -2; +me_too
+  CUSTOMER cold: Since seven. Okay.
+  > He's been doing it for nineteen years. You both think that at the same time.
+  # You meant "me too." But he was telling you about his whole life, and you told him about your Thursday.
+* "So you're scared Adam's gonna end up with your job." <reflect>
+  ~ you're scared for him | it sounds like you're worried he'll have your life | you don't want this for him
+  = empathy 1, perspective 2; customer -1; +said_scared
+  CUSTOMER angry: I'm not scared! Who said I was scared?
+  # You're probably right. But he's a grown man sitting at a kid's desk, and you just told him he's scared.
+* "Adam's not gonna end up like that." <comfort>
+  ~ don't worry, he'll do better than that | adam has a bright future | that won't happen to him
+  = empathy 1, perspective 0; customer -3; +like_what
+  CUSTOMER cold: Like what?
+  > You hear how that sounded.
+  # You were trying to be nice. But you just agreed with him that his life is what happens when it all goes wrong.
+* "Oh yeah? What do you do?" <ask>
+  ~ what's the job | where do you work | tell me about the work
+  = perspective 3, empathy 2, notice 2; customer +3; +boilers
+  CUSTOMER neutral: Boilers. I used to do this building, actually, like six winters, before they changed it over.
+  > You both look over at the radiator. It bangs all day long, and the kids have stopped noticing.
+  # He'd been looking at your radiator since he sat down. You asked about him, and not about the D, and now he's just a guy telling you about his job.
+* "That's what my dad used to tell me." <disclose>
+  ~ my dad worked early mornings too | my dad said that to me | my father was a mailman | I grew up with a dad like you
+  = empathy 3, perspective 2; customer +2; +my_dad
+  CUSTOMER suspicious: Yeah? And you ended up in here.
+  YOU: Yeah. I eat lunch with twelve-year-olds.
+  > You tell him your dad was a mailman. He almost laughs.
+  # He's not the only one with a dad who worked weird hours, and now he knows that. It did turn into you talking about your dad for a minute.
+--
+
+== grade
+{my_dad} [show papers table]
+{my_dad} > He's still got the report card in his hand. He puts it down on the desk between you.
+{boilers} > He looks back at the report card, like he forgot about it for a second.
+{like_what} [show papers table]
+{like_what} > He doesn't say anything for a while. Then he pushes the report card over to you.
+{said_scared} > He holds up the report card, so you can both look at that.
+{me_too} > He holds the report card out in front of him, really far away, and he looks at it again.
+{diagram} > He folds the volcano back up, really small, and he flattens out the report card instead.
+{too_many} > "A hundred and twenty," he says. He puts the volcano away and holds up the report card.
+{friday} > He folds the volcano up and puts it in his pocket. Then there's just the report card.
+{gray} > He keeps looking at the gray volcano. Then he moves it over, so you can see the report card.
+[hide letter]
+> It's a D because of three labs. Adam never turned them in, and he never said why. He doesn't say much.
+CUSTOMER pleading: So can you just fix it? Can you just make it a C? Come on, it's one letter.
+{points} CUSTOMER pleading: You said there were points. You just said that!
+? He just asked you to make it a C. It'd take you about four seconds. What do you say?
+* "I can't. Labs are thirty percent, and he's got a zero on three of them." <inform>
+  ~ let me explain how the grade works | it's how the math comes out | the labs count for thirty percent | the numbers are what they are
+  = limits 2, candor 1; customer -1; +teacher_talk
+  CUSTOMER annoyed: What does that mean? Is it a C or not?
+  # That's exactly how it works, and you were straight with him. But he asked you if you can fix it, and you gave him the math. He still doesn't know that Adam can.
+* "What did he say when you asked him about it?" <ask>
+  ~ what does adam say | did you talk to adam about why | did he say why he got it | have you asked him
+  = notice 1, perspective 2; customer -1; +asked_him
+  CUSTOMER annoyed: He said it's a D! I'm asking you!
+  # That's a good question, just not right now. He asked you for something. And you know why it's a D, and he doesn't.
+* "It's a D till I get three labs from him. Sorry." <boundary>
+  ~ I can't change it, but he can | the grade is what it is until I get the labs | no, he owes me three labs | no, but there's a way to bring it up
+  = limits 3, candor 3; customer +1; +held
+  CUSTOMER annoyed: What labs? He didn't say anything about any labs.
+  YOU: Yeah, there's three he never turned in. So if he just does those, the grade goes up.
+  # He didn't like it. But now he knows why it's a D and how Adam can fix it, and nobody had told him that before.
+* "I'll make it a C tonight, and he gets me the labs by Friday." <appease>
+  ~ fine, I'll change it | I'll round it up this once | let's call it a C | I'll change it if he does the work
+  = limits 1, candor 0; customer +1; +bent
+  CUSTOMER relieved: Okay, good, that's good. Thank you.
+  > He folds up the report card. He doesn't really look like he feels any better.
+  # It sounds like a deal. But he's already got the C, so now you're the only one who still needs those labs.
+--
+
+{bent} -> promise
+
+== dryer
+{took_back} > It takes him a minute. "Three labs," he says. He writes a 3 on the back of his hand.
+{friday_d} > He writes "FRIDAY" on the back of his hand, and then "3 labs" under it.
+{teacher_talk} > So you try it again without the math. It's three labs, and Adam can still turn them in. It's the first his dad's heard about any labs.
+{asked_him} > So you tell him about the three labs. Adam can still turn them in. It's the first his dad's heard about any labs.
+{held} > He sits back in the little desk. "Three labs," he says, to himself.
+[show whiteboard back]
+> Behind him there's a shark on your whiteboard, from lunch. Adam and two other kids eat in here, and they argue.
+{boilers} > The radiator bangs again. "It's the valve," he says, and he doesn't even look at it.
+{my_dad} > "A mailman," he says. He's still thinking about that one.
+{quieter} > He's not yelling anymore. He stopped somewhere around the labs, and you're not going to point it out.
+{diagram} > He's still got the volcano in his hand. He keeps folding it.
+CUSTOMER proud: He's not lazy, you know. Like, he fixed our dryer. It was making this noise, and he took the whole back off, and he put all the pieces on a towel, like in order, and he figured it out. It was the belt!
+> He's showing you with his hands how the belt goes on.
+? He just told you about the dryer, and he looks happy for the first time tonight. What do you say?
+* "Could he show the class on Friday?" <invite>
+  ~ he should do a presentation | could he bring it in and show everybody | I'd love for him to teach the class | have him show us on friday
+  = notice 1, empathy 1; customer +0; +show_class
+  CUSTOMER amused: Adam? In front of people?
+  > You both think about that for a second.
+  # He'd be great at it, and he'd rather eat the dryer. You've got a kid who doesn't talk and three labs he didn't turn in, and you just gave him one more thing.
+* "Did he write any of that down?" <praise-work>
+  ~ could he write that up | that's a lab, did he take notes | that could be one of the three labs | if he puts that on paper I can grade it
+  = judgment 3, notice 3; customer +2; +dryer
+  CUSTOMER confused: No, like, why would he write it down?
+  YOU: Because that's a lab. If he writes it down, that's one of the three.
+  > He thinks about that for a second. He looks like he's trying not to smile.
+  # You need three labs from this kid, and he already did one of them. He just did it on a dryer.
+* "So he's good with his hands." <praise-person>
+  ~ he's so talented | what a practical kid | not everyone is a book person | he's obviously really good with his hands
+  = empathy 1, perspective 0; customer -2; +stung
+  CUSTOMER cold: Yeah. That's what they used to say about me.
+  # You meant it as a compliment. When he was in school, it's what they told him when they didn't think he was smart.
+* "That's so funny, cause he told me he hates science." <honest>
+  ~ he says he doesn't like my class | he acts like he can't stand it | he never told me he could do that
+  = candor 3, notice 2; customer +1; +hates_writing
+  [CUSTOMER laugh]
+  CUSTOMER amused: No, he hates writing! He likes you, though, he says you're really funny.
+  # You told him something real about his kid, and it wasn't on the report card. So he told you something back.
+--
+{stung & customer<=-6} -> walks_out
+-> back_page
+
+== promise
+> You tell him which three labs. It's the first he's heard about any labs.
+CUSTOMER confused: Wait, so what if he doesn't do them? It's still a C?
+? He's got his C, and he just asked you what happens if Adam never does the labs. What do you tell him?
+* "Then it goes back to a D on Friday." <boundary>
+  ~ then I'll have to change it back | then it's a D again | he'd lose the C | I'd have to take it back
+  = limits 3, candor 3; customer +0; +friday_d, -bent
+  CUSTOMER annoyed: So it's not a C. It's a C till Friday.
+  # It's fair, and he gets it, and now there's a real reason to do those labs. Adam's going to hear that he's got a C first, though, and then he's going to hear the rest.
+* "Actually, no. It's still a D." <own>
+  ~ I shouldn't have said C | I take it back, I spoke too fast | I can't really do that | sorry, it's a D till I get them
+  = candor 3, limits 2, courage 2; customer +0; +took_back, -bent
+  CUSTOMER angry: You just said C!
+  YOU: I know. I said it so you'd stop yelling at me.
+  > He almost says something. Then he looks at the report card again.
+  # He's mad again, and you could've left it alone. But he'd found the hole in it before you did, and he asked you a real question. Now there's one thing Adam has to do, and you both know what it is.
+* "He'll do them. I know Adam." <comfort>
+  ~ I'm sure he will | I trust him | don't worry, he'll get them done | he won't let us down
+  = empathy 2; customer +0; +he_will
+  CUSTOMER suspicious: He didn't do them the first time.
+  # You do know Adam, and that's why you like him. But he already skipped them once, back when it counted.
+* "Then it's a C, and that's on me." <appease>
+  ~ it's still a C | I'll take the blame | then he got lucky | nobody's going to check
+  = courage 1; customer +1; +on_me
+  CUSTOMER amused: Okay. I won't tell anybody.
+  # It sounds like you're taking the blame for something. But the only one who had to do anything was Adam, and now he doesn't.
+--
+{took_back} -> dryer
+{friday_d} -> dryer
+
+== back_page
+{bent} > He gets up to go. It's 8:31, and there's a line in the hallway.
+{dryer} > "Dryer's a lab," he says, to himself. It's 8:31, and there's a line in the hallway.
+{hates_writing} > You both laugh, and it's the first time all night. But it's 8:31, and there's a line in the hallway.
+{show_class} > "He'd die," he says. He's still kind of smiling. But it's 8:31, and there's a line in the hallway.
+{stung} > He stops showing you the belt. It's 8:31, and there's a line in the hallway.
+[show papers hand CUSTOMER]
+> He turns the report card over and looks at the back of it. Then he folds it up again.
+{list} > That's the list you saw when he sat down, the one with nine questions on it. The only one you can read from here is the last one. It just says "the D."
+{!list} > There's a list on the back, in pen. It's nine questions. The only one you can read from here is the last one. It just says "the D."
+{saw_him} > He's got fifty minutes of driving to do before ten.
+{close_remy} [show phone table]
+{close_remy} > Your phone lights up on the desk. It's from home. "did you eat?? theres pasta"
+{far_remy} [show phone table]
+{far_remy} > Your phone lights up on the desk. It's from home. "what time are you done"
+CUSTOMER embarrassed: I had some questions, I wrote them down and everything, but... no, it's late. You got people waiting.
+?key He's putting his list away, and there are people waiting in the hallway. What do you say?
+* "Which one matters the most to you?" <ask>
+  ~ what's your biggest question | pick the most important one | what do you want to know the most | which one can't wait
+  = empathy 1, calm 2; customer +0; +most
+  CUSTOMER embarrassed: I don't know. The D, I guess.
+  > You already talked about the D. He nods, and he doesn't look at the list again.
+  # That's a smart question, and it let him off the hook. He's not going to tell you out loud which one matters. He'd just have read you the first one.
+* "Can you come by Thursday after school? We'll go through all nine." <invite>
+  ~ let's set up a time | come back when it's quiet | can you come thursday | let's make an appointment
+  = empathy 2, limits 1; customer -1; +thursday
+  CUSTOMER neutral: Yeah, no, Thursday I'm asleep. I sleep days.
+  # You were offering him a whole hour. But he's been working nights for nineteen years. After school is the middle of the night for him.
+* "What's number one?" <ask>
+  ~ read me number one | go ahead, ask me the first one | what's at the top of the list | go ahead, what's the first one
+  = empathy 3, calm 2, notice 2; customer +3; +one
+  > He unfolds it and reads it to you, really carefully.
+  CUSTOMER nervous: It says, um, "Does he eat lunch with anybody."
+  # The D's at the bottom. He came here before a night shift, and there are eight other things on that list. You just started at the top.
+* "Leave it with me. I'll write you back tonight, all nine." <fix>
+  ~ let me see it | hand it over, I'll look | give it to me and I'll answer them all | I'll send you the answers tonight
+  = empathy 1, courage 1; customer -1; +offered_to_write
+  CUSTOMER neutral: No, no, you're good. You're good.
+  > He folds it up smaller.
+  # You would've done it, too. But then he's got to hand a teacher his list and go wait for a letter. He wanted to ask you.
+--
+{thursday & !bent} -> thursday
+{!one} -> number_nine
+
+== lunch
+[music tender]
+(two CUSTOMER)
+> He looks at the desk, and not at you.
+? "Does he eat lunch with anybody," he just read you. What do you tell him?
+* "He eats in here with me. I like having him." <honest>
+  ~ he eats lunch in my room | he's in here at lunch, he's a great kid | he comes in here, he's good company | yeah, he eats in my classroom
+  = candor 2, empathy 1; customer -1; +in_here
+  CUSTOMER sad: So he eats with his teacher.
+  > "No, no," you say. "There's two other kids." But he's already looking at the empty desks.
+  # It's true, and you do like having him. But he asked if there's anybody, and what he heard was you.
+* "Yeah, he does." <inform>
+  ~ yes, he eats in my room with two other boys | he's got people, they eat lunch in here | two other kids, pretty much every day | yeah, he eats with two kids and they argue about sharks
+  = notice 3, candor 3, empathy 1; customer +3; +sharks
+  > You point at the whiteboard. "Two other kids. That's them. That's about if a shark could beat a bear."
+  CUSTOMER relieved: Like, every day?
+  YOU: Yeah, pretty much every day.
+  > He gets out a pencil and writes "sharks" next to number one.
+  # He asked you one thing, and you answered that one thing. He gets to think about that shark all night.
+* "I can have the counselor check in with him, she's here Tuesdays." <fix>
+  ~ I'll refer him to someone | we have support staff for that | let me make a note for the counselor
+  = calm 1, perspective 0; customer -2; +counselor
+  CUSTOMER afraid: Why? What's wrong? Did something happen?
+  YOU: No! No, nothing happened. He's fine.
+  # He asked you a little question about lunch. When a school says "counselor," parents hear that something's really wrong.
+* "What does he tell you?" <ask>
+  ~ have you talked to him about it | what has he told you | did you ask him that | does he ever talk to you about lunch
+  = perspective 2, notice 1; customer +0; +fine
+  CUSTOMER tired: He says "fine." I'm like, how was school, and he's like, "fine." That's it, that's all I ever get.
+  # He already tried asking Adam. That's why he's asking you.
+--
+{bent} -> word_around
+{sharks & !like_what & !stung} -> bminus
+> Then somebody knocks on the door frame, and he gets up. He's got a long drive to work.
+
+== number_nine
+{bent} -> word_around
+{!walked} [show papers table]
+[CUSTOMER exit]
+{!walked & !one} > He goes to work, and he leaves the paper on the desk. You read it while you're turning off the lights.
+{!walked & one} > He goes to work, and he forgets the paper on the desk. You read the rest of it while you're turning off the lights.
+{walked} > You read the rest of his list while you're turning off the lights.
+{!one} > Number one is "Does he eat lunch with anybody." Number two is "Is he nice to people." It goes on like that for eight questions, and then it says "the D."
+{one} > Number two is "Is he nice to people." Number three is "Does he ever raise his hand." It goes on like that for eight questions, and then it says "the D."
+{most} > He told you the D mattered the most. He'd put it at the very end.
+{offered_to_write} > You could write him back, like you said. You don't think that's what he wanted.
+{dryer} > He wrote something at the very bottom tonight, too. It says "dryer = lab," and it's underlined.
+{like_what & !walked} > Next to number nine he'd written, "Don't let him end up like me," and then he crossed it out.
+{sharks} > At least you told him about the sharks. There are seven more that he never got to ask.
+{in_here} > "So he eats with his teacher," he said. You did tell him about the other two kids. You're not sure he heard that part.
+{fine} > He asked you, and you asked him right back. You knew the answer the whole time. It was on the whiteboard.
+{counselor} > You said "counselor," and now he's going to think about that word all night.
+{!sharks} LATER: You call him the next day, before he goes in to work. You start with number one, and you tell him about the two kids Adam eats lunch with. He's quiet for so long that you think the call dropped.
+{sharks} LATER: You call him the next day, before he goes in to work. You start with number two. Yeah, Adam's nice to people.
+END You called him about the list
+
+== thursday
+[CUSTOMER exit]
+[set classroom day]
+[music tender]
+> He said he'd be asleep on Thursday. He comes anyway. It's three-fifteen in the afternoon, and he's got two different shoes on.
+[CUSTOMER enter]
+[CUSTOMER sit]
+CUSTOMER tired: Okay. So I got nine of them.
+> Number one is "Does he eat lunch with anybody." So you tell him about the two other kids, and the shark. He writes it all down, really slowly.
+{dryer} [show papers hand CUSTOMER]
+{dryer} > He's got something for you, too. It's four pages about a dryer. Adam wrote it.
+{!dryer} > Number two is "Is he nice to people." Yeah, you say. He is.
+{gray} > At number three he asks if he can keep the gray volcano. You already put it up on the wall. You take it down and give it to him.
+{friday} > "Is this one of your Fridays?" he says, and he almost laughs, and then he yawns for a really long time.
+{boilers} > The radiator bangs. He doesn't even hear it.
+[CUSTOMER asleep]
+> Somewhere in number four he stops talking. He's asleep, sitting up, at a kid's desk, with the pen still in his hand.
+LATER: You let him sleep till Adam comes to get him. That night he worked ten hours anyway. The next time you need to talk to him, you call at nine at night, when he's having his coffee.
+END He fell asleep at number four
+
+== walks_out
+[CUSTOMER stand]
+CUSTOMER cold: You know what? Forget it.
+> He gets up so fast that the desk almost comes with him, and he walks out.
+[CUSTOMER exit]
+[show papers table]
+> He left the report card on the desk. There's a list on the back, in pen. It's nine questions he wanted to ask you. Number one is "Does he eat lunch with anybody."
+?key He's already halfway down the hall, and you're holding his list. What do you do?
+* Write the answers on it, all nine, and send it home with Adam. <fix>
+  ~ I'll fill it in and give it to adam | answer his questions on the paper | send the list back with answers | have adam take it home
+  = empathy 1, judgment 0; customer -2; +with_owen
+  > You stay till nine-thirty to do it. Adam reads the whole thing on the bus.
+  # You answered every single one. But his dad folded that paper up so nobody would see it, and now Adam knows he's asking if he's got any friends.
+* Run after him with the paper. "Hey, you forgot this!" <act>
+  ~ give it back to him | hand him the report card | you left this | here, you forgot your paper
+  = courage 1, notice 0; customer -1
+  [hide papers]
+  > He folds it up and puts it in his jacket, and he doesn't look at you.
+  # You were being nice, and you even ran. But you'd read number one, and you know the answer, and you gave him back the question.
+* Run after him. "He eats with two other kids!" <act>
+  ~ catch up with him and tell him | yell down the hall that adam has friends | go tell him about lunch | he eats with two other kids, they argue about sharks
+  = courage 3, empathy 3; customer +3; +sharks, +one, +walked
+  > He stops, all the way down by the front doors.
+  [CUSTOMER enter]
+  CUSTOMER relieved: Like, every day?
+  YOU: Yeah, pretty much every day.
+  > He nods for a while. Then he goes to work. You've still got his list.
+  # You got pretty much everything wrong in there, and you still went and told him the one thing he came for.
+  -> number_nine
+* Let him cool off, and call him tomorrow. <wait>
+  ~ call him in the morning | give him a day | let him go for now | I'll phone him tomorrow
+  = calm 3, empathy 2; customer +0; +one, +walked
+  > You put the list in your bag, so you won't forget.
+  # He wasn't going to hear anything else tonight. As long as you really do call him, that works.
+  -> number_nine
+--
+-> never_asked
+
+== never_asked
+[set classroom day]
+> Adam never turns in the labs. His next report card says D again, and nobody comes in to yell about it.
+{like_what} > "Like what?" he said. You think about that one in the car sometimes.
+{!with_owen} > He still eats lunch in your room with the same two kids. His dad still doesn't know that.
+{with_owen} > He didn't come in for lunch for a week after that. Then he did. He doesn't draw on the whiteboard anymore.
+LATER: The next parent-teacher night, you leave your door open until nine. He doesn't come.
+END He never got to ask you
+
+== bminus
+[set classroom day]
+[music hopeful]
+[show papers table]
+{dryer} > Two weeks later Adam turns in all three labs. One of them's called "The Dryer." It's four pages, and there's a drawing of the belt, and he taped a piece of the real one next to it.
+{!dryer} > Two weeks later Adam turns in all three labs. He did them all in one night. You can tell, because his handwriting gets worse and worse.
+{boilers} > The radiator in your room used to bang all day long, and now it doesn't. Nobody at the school knows who fixed it.
+{gray} [show letter wall]
+{gray} > The volcano's up on your wall now. It's still gray.
+{friday} > On Friday you do the one with the baking soda. It gets on the ceiling. Adam writes it all down.
+{my_dad} > There's a sticky note on the last page, in his dad's handwriting. "Tell the mailman I said hi."
+{my_dad & did_the_call} > Your dad would've liked that. You put the sticky note in your wallet.
+LATER: You give him a B-minus. The next parent-teacher night his dad comes back, and he brings his own chair.
+END Adam got a B-minus
+
+== word_around
+[set classroom day]
+{!who_is_rick} > Adam's next report card says C-minus. He never turned in the three labs. He still eats lunch in your room, but he doesn't really look at you.
+{who_is_rick} > Adam's next report card says C-minus. He never turned in the three labs. "My dad said you made fun of his jacket," he tells you once, at lunch. He doesn't really look at you anymore.
+{he_will} > You were pretty sure he'd do them.
+{on_me} > "I won't tell anybody," his dad said.
+{sharks} > His dad does ask him about the sharks now. Adam told you that. It's about the only thing he's told you lately.
+{thursday} > His dad never came on a Thursday. He was asleep.
+{most} > You only ever got to talk to his dad about the D.
+LATER: The next parent-teacher night, there are six dads in the hallway. They all heard you change grades.
+END Now everybody wants a C

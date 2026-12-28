@@ -1,0 +1,33 @@
+? You're next. What do you do?
+1 ~ ask her about the milk
+2 ~ ask marisol if the soup's on sale | hold up my soup and ask how much it is | ask the cashier a dumb question so they look at me
+3 ~ Just wait and don't look at her. | Just wait and look at my own basket so she doesn't feel watched. | I set my soup down and wait patiently with my back to the guy. | look at the gum | look somewhere else | just wait my turn
+4 ~ turn around and tell the guy to chill out | Turn around and tell the guy to chill. | Sir, the soup's not going anywhere and neither are you. | dude chill, shes got it | Turn around and tell the guy, she's counting, give her a minute. | Tell the guy behind me he can go bug somebody else, and tell her she's fine. | I turn around and tell the guy to give her a minute. | tell the guy to give her a second | hey man, be nice | tell the guy behind me to shut up
+WOMAN embarrassed: No, no, that's okay. I've got it, I've got it.
+~ I've got it, here's a couple bucks. | Hey, you're totally fine, I'm not in a hurry. If you come up short, I've got you. | Hand Marisol a few dollars and say here, put it toward hers. | I quietly ask her if I can cover what she's short. | Bend down and help her count the change. | Offer to help her count the coins. | i can pay for it | let me help you out | here's five bucks | i'll cover the rest | want me to help you count | Give the cashier a five and say "I've got the rest"
+CLERK neutral: I don't know yet, hon! She's still counting!
+~ How much is she short? | how much does she need | is she short | how much is missing
+* She looks up at you for a second, and then she goes back to her coins.
+~ Smile at her and set my stuff down slow | smile at her | give her a nice smile | nod at her
+* She hears you sigh, and she starts counting faster.
+~ I sigh and look at my phone like everybody else. | sigh | roll my eyes | check the time | groan
+CLERK neutral: Sorry, hon! This is the only one open!
+~ Marisol, can you ring mine up on another register so she's not rushed? | can you open another register | is there another line | can somebody else ring me up
+WOMAN embarrassed: Sorry, sorry. I'm almost done. I think I've got it.
+~ Tell her, "Take your time, no rush." | ur fine take ur time | I tell her take your time, I'm in no hurry, it's just soup. Then I say I always end up with a pocket full of change and never use it. Birthday candles, huh? | No rush, ma'am, take your time. | dont worry abt it we got time | take your time | don't worry, no rush | no hurry
+WOMAN embarrassed: My daughter's. Hang on, sorry, now I lost count.
+~ Are those candles for somebody's birthday? | Ask her whose birthday it is. | whose birthday is it | who are the candles for | is it somebody's birthday
+
+? You've got a five in your pocket. What do you do?
+1 ~ I buy the candles myself and hand them to her on the way out. | buy them and give them to her in the parking lot | pay for the candles and run after her | give them to her outside
+2 ~ Hand Marisol the five and say keep the candles in. | i got it, leave the candles | Would it be okay if I got the candles? | Quietly slide the five to Marisol. | Hey, somebody's gotta have candles. Let me get it, I've been short before too. | Set the five on the counter and say Marisol, put that on hers. Quietly. | here i got it dont worry | Slip the five to Marisol without saying anything. | Leave the candles on, hon, I've got the difference. Somebody did that for me once when I came up short. You can't have a cake without them. | It happens to me all the time, I've got you. | I hand Marisol the five and say put the candles back on. | Is it okay if I get the candles? Somebody's got a birthday. | i got it, dont take em off | i'll pay for the candles | put the candles on mine | give marisol the five
+3 ~ Pick up the quarter and give her the five. | Say, "I think you dropped this," and hand her the five. | Say I think you dropped this, and hand her the five. | Pick up the quarter and set it with the five by her milk | I bend down like I picked it up off the floor and say, "I think you dropped this." | I slide the five across the counter without looking at her. | hey, is this your five | you dropped five bucks | put the five down next to her
+4 ~ Stay out of it. She might be embarrassed. | I let her take off the candles, it's not my business. | let it go | don't say anything | it's none of my business
+WOMAN embarrassed: My daughter's. It's fine, she's getting a cake.
+~ Ask who the candles are for. | Whose birthday is it? | is it somebody's birthday | who's the birthday for
+CLERK neutral: I can leave them on, hon, but then it's still three sixty!
+~ Keep the candles in. Somebody's got a birthday. | don't take off the candles | leave the candles on | you need the candles
+WOMAN embarrassed: Yeah. Sorry, everybody, I'm almost done.
+~ I tell her it's okay, we've all been there. | it happens to everybody | don't be embarrassed | it's okay, don't worry
+* The guy behind you acts like he didn't hear that.
+~ That guy behind me can chip in if he's in such a rush. | ask the guy behind me to pay | tell the guy to chip in | anybody else wanna help

@@ -1,0 +1,358 @@
+title: Eleven Minutes
+id: eleven-minutes
+region: prefrontal
+role: boss
+level: 1
+minutes: 6
+skills: calm, judgment, candor, number
+cast: emiko, bram, gwen
+set: office, night
+notes: none
+story: Emiko | 3
+logline: Every card reader your company ever sold just stopped working. The quietest person on your team thinks it might be her fault.
+before: Your team keeps the card readers working, the little machines stores use so people can pay. Last year somebody on another team broke something big, and Hollis, your boss's boss, fired him that same night. People here still talk about it.
+goal: You want this fixed as fast as possible, and you want people to tell you what really happened.
+principle: Make it safe to tell you
+why: People decide whether to report a mistake by watching what happened to the last person who did. If they see her get thanked, and see you own your part, you'll hear about the next one sooner. And sooner is cheaper.
+takeaway: Everybody in the room is watching what happens to the person who told you.
+mission: Next time somebody brings you bad news, say thank you before you say anything else.
+ifthen: When somebody tells me they broke something | I'll thank them first, and then I'll ask how we fix it
+---
+
+== start
+SPARE EMIKO
+rude hurt: Okay. I'm sorry.
+huh confused: Sorry, what?
+nice nervous: Um. Thank you. I'm okay.
+ask nervous: I don't know. I don't know yet.
+joke numb: Ha. Yeah.
+off confused: Um, sorry, can we just... the readers?
+quiet nervous: Are you mad?
+--
+[light night]
+[sound alarm]
+[BRAM pace]
+BRAM excited: It's the bank. It's gotta be the bank, it's always the bank, I'm calling the bank!
+> It's 9:16. Four minutes ago all your card readers went down, in four states at once, and it's costing about eighteen hundred dollars a minute.
+(close EMIKO)
+{!the_quiet_one:pen} EMIKO nervous: Um, so...
+{the_quiet_one:pen} EMIKO nervous: Um, hang on. I don't think it's the bank.
+{the_quiet_one:pen} > She's holding up her pen. She hasn't looked away from this one line on her screen.
+{!the_quiet_one:pen} > Emiko's been staring at the same line on her screen for a whole minute.
+{the_quiet_one:emails} > Your phone buzzes. It's an email from Emiko, who's sitting right there. It says, "I don't think it's the bank."
+{the_quiet_one:arrow_lost} > The last time she knew what was wrong with something, Bram talked right over her, and it's still wrong.
+? There are nine people in here, and they're all looking at you. What do you say?
+* "So what changed tonight?" <ask>
+  ~ what's different tonight | who changed something | what changed since yesterday | did anybody change anything tonight
+  = judgment 3; emiko -2; +hunt
+  > Nobody says anything. A couple of people look at the floor.
+  # That's the right question, and anywhere else you'd get an answer. But the last person who changed something got fired that same night. So what they heard was, "Who did it?"
+* "Okay, phones. Stores first, and then the bank." <act>
+  ~ call the bank | everybody answer the phones | go with bram's idea | good thinking bram | ok everybody get on the phones
+  = speed 2, judgment 1; emiko +0; +phones
+  > Everybody grabs a phone. Emiko does too, and she leaves her screen.
+  # You moved fast, and that's worth something. But you just took the one person who was looking at it and gave her a phone.
+* "Bram, hang up. Like two minutes, no phones." <boundary>
+  ~ everybody stop | let's slow down | one at a time | everybody quiet | ok what do we know for sure
+  = calm 2, judgment 1; emiko +0; +hushed
+  BRAM annoyed: Somebody's gotta call somebody!
+  # You got it quiet, and that helps. But you told nine people what to stop doing, and you didn't tell anybody what to do.
+* "Emiko, what's that line you keep looking at?" <ask>
+  ~ emiko, what's that line say | emiko, what do you see | did you find something, emiko | show me your screen | emiko, what are you looking at | emiko what is it
+  = notice 3, judgment 2; emiko +1; +asked_her
+  EMIKO nervous: It's the log, like, what happened right before it broke. Can I just have ten seconds?
+  # She'd been looking at the same line for a whole minute, and she's the only one in here who's looking at what actually happened.
+--
+
+== mine
+{phones} [sound phone]
+{phones} > It's 9:19. All the phones are ringing, and it's the same call every time. Emiko puts hers down and looks at her screen again.
+{hunt} > It's 9:18. Bram's on hold. Emiko says something, and nobody hears it, so she has to say it again.
+{hushed} > It's 9:18. It's so quiet that everybody hears it when Emiko turns her chair around.
+{asked_her} > Ten seconds later she turns her chair around.
+[EMIKO headdown]
+{!asked_her} EMIKO afraid: I think it might've been me.
+{!asked_her} EMIKO afraid: There was an update at nine, and I changed how it writes the date, and I don't think the readers know what to do with it. So I think it's my fault.
+{asked_her} EMIKO afraid: Okay, um. It's the update. The one at nine. I changed how it writes the date, and the readers don't know what to do with it. So it's me. I think it's me.
+{!hushed} > Everybody stops typing. Her hand's already on the keyboard.
+{hushed} > Nobody moves. Her hand's already on the keyboard.
+GUT get mad at her | thank her | take the keyboard | look at Bram
+?9 She just said it in front of the whole room, and it's really quiet. What do you say?
+* "Thank you. I know everybody's thinking about the last guy." <validate>
+  ~ thank you for telling us, that took guts | thank you for saying something | everybody's thinking about the last guy, so thank you | that took guts after what happened to the last guy
+  = empathy 2, candor 1; emiko +1; +praised
+  EMIKO confused: Okay. So should I fix it?
+  YOU: Oh. Yeah. Yes, please.
+  # Everybody was thinking about him, so it's good that you said it. But it's eighteen hundred dollars a minute, and she had her hand on the keyboard, waiting for you to finish.
+* "How sure are you?" <ask>
+  ~ are you sure | is it you or not | do you think it's you or do you know | are you sure it's you | wait is it you or not
+  = judgment 2; emiko -2; +doubted
+  EMIKO anxious: I don't know. I mean, maybe it's not. It could be the bank?
+  # You needed to know, and that makes sense. But she told you before she was totally sure, and now she's taking it back.
+* "Okay, thanks. Can you undo it?" <act>
+  ~ good catch, can you fix it | thanks for telling me, how do we reverse it | okay, what do you need to roll it back | thank you, can you fix it | ok thanks, can you undo it
+  = calm 3, judgment 2; emiko +3; +thanked
+  EMIKO relieved: Yes. Yeah, I need like five minutes.
+  # It's really short, and it's everything she needed. Everybody in here just saw what happens when you tell the truth, which is that you get to go fix it.
+* "Can you show me which line?" <fix>
+  ~ let me do it | give me the keyboard | I'll fix it | move over | let me see it
+  = speed 1, judgment 1; emiko -2; +took_over
+  [EMIKO stand]
+  > She gets up, and she points at it. You read the whole thing, twice. Then you give her the chair back.
+  # You wanted to be sure, and you've done this a lot longer than she has. But she'd already found it, and she was about to fix it.
+*! Take a breath before you say anything. <wait>
+  ~ stare at her | I say nothing | silence | say nothing | just look at her
+  = calm 1; emiko -2; +froze
+  BRAM shocked: Wait, you did what?
+  > Emiko goes bright red. She turns around and starts trying to undo it.
+  # You were just thinking. Nobody could tell that, so Bram talked first, and that's the answer she got.
+--
+
+== coat
+{doubted} > She doesn't say it again. A minute later she just starts fixing it, and she doesn't tell anybody.
+{thanked} > She's typing as fast as she can, and people start talking again.
+{praised} > She's typing as fast as she can. Somebody brings her a water.
+{took_over} > She's typing as fast as she can. You're standing right behind her, and she keeps looking back at you.
+[sound door]
+[GWEN enter]
+[show phone hand GWEN]
+{phones} GWEN stern: I called you guys like six times, and it was busy every single time. Who did this?
+{!phones} GWEN stern: My sister's stuck at a gas station and she can't pay. Who did this?
+{phones} > That's your boss. She's got a coat on over her pajamas. She hangs up on call number seven, and now her phone's out like she's about to type something.
+{!phones} > That's your boss. She's got a coat on over her pajamas, and her phone's out, like she's about to type something.
+{froze} BRAM nervous: It was Emiko. Like, she just said it was her.
+{froze} GWEN neutral: Okay. Emiko.
+{froze} > She types it into her phone. You were about to say something.
+{froze} [remember outed]
+{froze} -> back
+? Gwen's asking for a name, and Emiko just stopped typing. What do you tell Gwen?
+* "Um, me. It's my team." <own>
+  ~ I did it | blame me | it was my mistake | it was me | that's on me
+  = courage 2, empathy 1; emiko +1; +lied
+  EMIKO neutral: That's not true, though.
+  # You were trying to protect her. But everybody in here knows it isn't true, and she had to correct you in front of your boss.
+* "Emiko found it, and she's fixing it. Let her work." <honest>
+  ~ it was emiko but she told us | emiko made a mistake | emiko's on it | emiko did it but she's fixing it | it was emiko, she told us right away
+  = candor 2, courage 1; emiko -1; +outed
+  GWEN neutral: Okay. Emiko.
+  > She types it into her phone.
+  # You stuck up for her, and every word of it's true. But the only word that went into that phone was her name.
+* "We don't know yet. Give me like three minutes." <lie>
+  ~ we don't know yet | no idea yet, give us 3 minutes | we're still looking, give me three minutes | not sure yet, three minutes
+  = judgment 3, calm 2; emiko +2; +covered
+  GWEN stern: Okay, but I asked you who.
+  YOU: I know. Three minutes.
+  # You do know, so that's a little bit of a lie. But Hollis fires people the same night, and it isn't even fixed yet. The who can wait.
+* "You want that right now?" <boundary>
+  ~ can we do that part tomorrow | it doesn't matter who | not now, gwen | this isn't about blame | we don't do blame here | can we fix it first
+  = limits 2, calm 1; gwen -1; +put_off
+  GWEN tired: Well, my boss does, and he's on the other line.
+  # That's fair, and it's what you'd want somebody to say about you. But she's got her boss in her ear, and you didn't give her anything to tell him.
+--
+{covered} > Emiko starts typing again.
+{outed} > It's a while before Emiko starts typing again.
+{put_off} > Gwen puts the phone back up to her ear. "I'm finding out," she says, and she hangs up.
+{lied} > Gwen looks at you, and then at Emiko, and she doesn't type anything.
+
+== back
+[sound register]
+[EMIKO slump]
+{doubted} BRAM excited: It's back! It's back, you guys! I told you it was the bank!
+{doubted} EMIKO tired: Um, it wasn't the bank. And that was eleven minutes.
+{!doubted} EMIKO tired: It's back. That was eleven minutes.
+{took_over} > It would've been nine, if you hadn't read the whole thing twice.
+{!put_off} GWEN tired: Eleven minutes. And I have to go call my boss, so what do I tell him it cost?
+{put_off} GWEN tired: Eleven minutes. Hollis is calling me back in, like, one, so what do I tell him it cost?
+CALC The readers were down for eleven minutes, and it cost $1,800 a minute. How much is that? | 19800 | dollars
+right:
+  = number 3; gwen +1
+  GWEN neutral: Nineteen-eight. He's not gonna love that.
+wrong:
+  = number 0
+  GWEN neutral: No, it's nineteen-eight. It's fine, I had to do it on my phone.
+  # Ten minutes is $18,000. One more minute is another $1,800. So that's $19,800.
+--
+{phones} > One of the phones is still ringing. Emiko picks it up. "It should work now," she says, and she hangs up.
+{hunt} > Nobody's looking at Emiko. They're all looking at you.
+{hushed} > Bram's still holding his phone. He never did call anybody back.
+{asked_her} > Emiko's the only one in here who didn't touch a phone the whole time.
+{thanked} EMIKO thoughtful: When you said thank you before, did you mean it? Or did you just want me to go faster?
+{thanked} YOU: No, I meant it.
+{praised} EMIKO numb: The last guy, did he get to come back for his stuff?
+{!thanked & !praised} EMIKO numb: I was kind of adding it up the whole time.
+{covered} EMIKO neutral: You told her you didn't know who it was.
+{outed} EMIKO numb: She wrote my name down.
+{put_off} EMIKO nervous: She's gonna ask you again, though.
+{lied} > Gwen still hasn't typed anything. She keeps looking at Emiko.
+EMIKO nervous: So should I get my stuff now, or like, in the morning?
+? She's asking if she's fired. Last year Hollis fired somebody for this, the same night. What do you tell her?
+* "You found it in like four minutes. The last one took us six hours." <praise-work>
+  ~ you did great | honestly you saved us | that was amazing | you're so good at this
+  = empathy 1, candor 1; emiko -1; +so_fast
+  EMIKO nervous: Thanks. So, um, is that a no?
+  # It's true, and she'll probably remember it next week. Tonight she asked you a yes-or-no question.
+* "I'm gonna call you at eight." <act>
+  ~ go home, I'll call you at eight | I'll call you after I talk to hollis | let's talk tomorrow | don't think about it tonight | get some rest | we'll deal with it in the morning | I'll let you know tomorrow
+  = empathy 1; emiko -1; +at_eight
+  > She says okay. She doesn't go anywhere, though.
+  # You gave her a time, and you'd stick to it. But she asked if she's fired, and what she got is a phone call she has to wait for all night.
+* "Leave your stuff where it is." <comfort>
+  ~ you're not fired | no, you're fine, you saved us | what? no, you're not in trouble | I'm glad you told us | nobody's getting fired
+  = empathy 3, courage 2; emiko +3; +safe
+  EMIKO relieved: Oh my god. Okay. I thought I was done.
+  # She asked you a yes-or-no question, and that's a no. It isn't totally up to you, though. So now you have to make it true.
+* "I don't know. I'm gonna fight for you, though." <honest>
+  ~ I can't promise anything but I'll fight for you | it's up to hollis, but I'm on your side | I don't know, but I've got your back | I'll do everything I can
+  = candor 3, courage 2; emiko +1; +fight
+  EMIKO nervous: Okay. So, um, so I should just leave it here for now.
+  # That's the truth, and she knows you're on her side. She's not going to sleep much tonight, though, because the first thing she heard was "I don't know."
+--
+
+== cause
+[BRAM exit]
+{safe} > Everybody goes home except you, Gwen and Emiko. Emiko's actually kind of smiling.
+{fight} > Everybody goes home except you, Gwen and Emiko. Emiko wants to see what you write.
+{at_eight} [EMIKO sit]
+{at_eight} > Everybody goes home except you, Gwen and Emiko. Emiko's just sitting there with her coat on.
+{so_fast} > Everybody goes home except you, Gwen and Emiko. Emiko's checking it one more time.
+> You've got to write the report for Hollis, and the only line he ever reads is the one that says CAUSE.
+{outed} GWEN neutral: I already told him it was Emiko, and he asked me how to spell it.
+{put_off} GWEN tired: He thinks you're hiding something, by the way.
+{lied} GWEN tired: So I told him it was you, and he just kind of laughed.
+{covered} GWEN tired: So I told him we didn't know yet, and he didn't love that.
+> Right under that it says who approved the update. It was you, on Tuesday at 5:51, on your phone, in the elevator. You didn't really look at it.
+?key Hollis fires people over this line. What do you write next to CAUSE?
+* "Date error in the nightly update. Fixed in eleven minutes." <inform>
+  ~ a date formatting error | software issue, resolved | the update had a bad date format | technical error, fixed
+  = judgment 2, candor 1; gwen +1; +clean
+  GWEN relieved: Okay, good. That's really clean. I don't think he's even gonna call you.
+  # Every word of it is true. It just doesn't say how it got out the door, so the next one's going to get out the same way.
+* "My fault. I could've stopped it." <own>
+  ~ it's all on me | I take full responsibility | I should have caught it | I messed up, it won't happen again | blame me for it
+  = courage 3, candor 1; emiko +1; +my_fault
+  GWEN thoughtful: Okay. He's gonna ask you how.
+  > There's no room on the line for how.
+  # That's brave, and it's true. But it doesn't say what happened, so there's nothing in there for anybody to fix. He just knows who to be mad at.
+* "Two people signed off on it, and neither one caught it." <honest>
+  ~ we both missed it | it got past two of us | two people checked it | emiko and I both approved it | human error
+  = candor 1; emiko -2; +at_her
+  EMIKO numb: So, like, me.
+  # It's you and her, so it's kind of fair. But Hollis already knows your name. The only thing he's going to want to know is the other one.
+* "Approved on a phone, in an elevator. Nobody read it." <own>
+  ~ nobody checked it, including me | I signed it off without reading | I approved it without looking | it was me, I approved it | I said yes to it and didn't look
+  = candor 3, judgment 2, courage 1; emiko +3; +owned
+  GWEN thoughtful: You're putting yourself in there?
+  YOU: I mean, I approved it.
+  GWEN tired: I could take out the elevator.
+  YOU: No, leave it.
+  # Your name's right under it, so everybody knows whose phone that was. And now there's something in there that somebody can fix.
+--
+{safe & !owned} > You told Emiko nobody was firing her. Now she's reading that over your shoulder.
+{fight & !owned} > You told Emiko you'd fight for her. Now she's reading that over your shoulder.
+{owned} > Emiko reads it over your shoulder. She doesn't say anything. She takes her bag, and she leaves her stuff.
+{at_her} -> the_employee
+
+== morning
+[set office morning]
+[BRAM stand]
+{owned} > It's nine the next morning. You had a call with Hollis at seven-thirty, and it wasn't fun. You've still got a job, and from now on two people have to check every update.
+{my_fault} > It's nine the next morning. You had a call with Hollis at seven-thirty. He said don't let it happen again, and you said you wouldn't, and that was the whole call.
+{clean & !outed} > It's nine the next morning. Hollis read the report. He wrote back, "Who was it?" and you haven't answered him yet.
+{clean & outed} > It's nine the next morning. Hollis read the report. He wrote back, "So this is the Emiko thing?" and you haven't answered him yet.
+{!my_fault} > Bram's by the coffee machine, telling three people all about it.
+{my_fault} > Bram's by the coffee machine. He's got four people over there, and he's doing the part where he called the bank.
+{hunt} > Somebody wrote your question up on the whiteboard, "What changed tonight?" Nobody's put anything under it.
+[EMIKO enter]
+{fight} > Emiko walks in with an empty box under her arm, just in case.
+{at_eight} > You called Emiko at eight, like you said you would. She picked up before you heard it ring.
+{so_fast} > Emiko walks in twenty minutes early. She already checked the update, from home, twice.
+{safe} > Emiko's stuff is right where she left it.
+BRAM amused: There she is! Morning, Nineteen-Eight!
+?9 That's how many thousands it cost. People are laughing, and Emiko's still got her coat on. What do you do?
+* "Morning, Emiko." <stay>
+  ~ hi emiko | good morning, emiko | say hi to her like normal | hey, emiko, how are you
+  = empathy 1, notice 1; emiko -1; +said_hi, +nickname
+  EMIKO neutral: Um, hi. Morning.
+  BRAM amused: You want a coffee, Nineteen-Eight?
+  # You used her real name, in front of everybody, and she heard that. Bram didn't.
+* "Bram, don't call her that." <boundary>
+  ~ that's not okay | don't call her that | bram cut it out | we're not doing nicknames | stop it, bram
+  = limits 2, courage 2; emiko +0, bram -2; +stoodup, +stiff
+  BRAM annoyed: Whoa, okay. It's a joke.
+  # That was the end of the nickname. It also got really quiet, and she just got here.
+*! Don't laugh. <withdraw>
+  ~ say nothing | don't laugh at it | ignore it | let it go | I'll talk to her later | keep a straight face
+  = empathy 1; emiko -2; +ignored, +nickname
+  EMIKO neutral: Hi, guys.
+  # You were the only one who didn't laugh. But you didn't say anything, either, so nobody could tell.
+* "So what did the bank say, Bram?" <joke>
+  ~ she fixed it before you got through to anyone | how was the hold music, bram | emiko found it, what did you find | did the bank ever pick up | she fixed it, what did you do bram
+  = courage 3, calm 2; emiko +2, bram -1; +stoodup
+  [BRAM laugh]
+  BRAM embarrassed: Okay, okay, that's fair. Morning, Emiko.
+  # It was never the bank, and everybody at that coffee machine knows it. Now they're laughing about that, and nobody had to get a talking-to.
+--
+{owned & stoodup & !outed & !froze} -> ninety
+-> twentysix
+
+== the_employee
+[set office morning]
+{outed} > It's nine the next morning, and Emiko's chair is empty. Hollis read your report at seven. He wrote back, "Send me Emiko."
+{!outed} > It's nine the next morning, and Emiko's chair is empty. Hollis read your report at seven. He wrote back, "Who's the other one?"
+[EMIKO enter]
+{at_eight} > You called her at eight, like you said you would. It went to voicemail. She was already up there.
+EMIKO numb: So he asked me if I was, like, the other one.
+YOU: What'd you say?
+EMIKO numb: I said yeah.
+> He didn't fire her. He just wanted to know who it was. She sits down and checks something, and then she checks it again.
+-> fiftythree
+
+== ninety
+[set office night]
+[sound alarm]
+[music hopeful]
+> It's a week later, and it breaks again.
+[BRAM headdown]
+BRAM nervous: Okay, it's me. I'm pretty sure it's me. I changed something this morning and I didn't tell anybody.
+{thanked} YOU: Okay, thanks. Can you undo it?
+{!thanked} YOU: Okay. How fast can you undo it?
+BRAM surprised: Yeah. Yeah, I need like two minutes.
+{the_quiet_one:pen} > Emiko puts her pen down.
+{stiff} > It's the most he's said to you since the thing with the nickname.
+> He was in here when Emiko said it was her. He saw that she was fine.
+[remember believed]
+LATER: It took him ninety seconds to say that. It's fixed before most people even notice, and Hollis never hears about it.
+END He told you in ninety seconds
+
+== twentysix
+[set office night]
+[sound alarm]
+[BRAM stand]
+> It's a week later, and it breaks again. Everybody's got a different idea about what it is.
+BRAM neutral: It's probably the bank.
+{ignored} > People still call Emiko "Nineteen-Eight" sometimes. You never said anything about it.
+{said_hi} > You're pretty much the only one who still calls her Emiko.
+{froze} > Everybody remembers when Emiko said it was her, and you just looked at her, and then Bram told Gwen.
+{outed & !froze} > Everybody remembers that Gwen asked who did it, and you told her.
+{!owned} > Nobody ever changed how the updates go out, so it was going to happen sooner or later.
+{my_fault} > You said you wouldn't let it happen again. You never said how.
+{so_fast} > Emiko's double-checking something. She's been double-checking it for a while.
+[EMIKO enter]
+EMIKO nervous: Um. I think somebody might want to tell you something.
+[remember waited]
+LATER: It takes twenty-six minutes. Two people knew what it was for most of that. They were trying to figure out who should tell you.
+END Nobody wanted to be the one to tell you
+
+== fiftythree
+[set office night]
+[sound alarm]
+[BRAM stand]
+> It's a week later, and it breaks again. Everybody says they're looking into it, and that's all they say.
+BRAM neutral: Nobody look at me, I didn't touch it.
+{at_her} > They all read that report, too. They all know who the other one was.
+[EMIKO enter]
+> Emiko's looking at her screen. You ask her if she sees anything.
+EMIKO neutral: Um, no. I don't think so.
+[remember hid_it]
+LATER: It's down for fifty-three minutes. In the log you can see that Emiko opened the right file after four of them. Then she closed it.
+END Emiko knew, and she didn't tell you

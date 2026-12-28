@@ -1,0 +1,322 @@
+title: The Notification
+id: the-notification
+region: cingulate
+role: partner
+level: 2
+minutes: 6
+skills: candor, courage, calm, empathy
+cast: remy
+set: livingroom, night
+notes: Jealousy, and a closeness that somebody didn't mention.
+logline: Remy's upstairs in the shower, and {his} phone just lit up right in front of you. You read it.
+before: Remy is your partner. {He} teaches seventh grade. You two have been together a long time, and {he} never gave you a reason not to trust {him}. But {he}'s quiet lately, and when you ask how work's going, you get about one word.
+goal: You want to find out what's going on, without wrecking a good thing to do it.
+principle: Say what you saw, then ask a real question
+why: We're pretty bad at guessing what other people are thinking. In 25 experiments, trying to imagine it didn't make people any more accurate. In the last one, some of them got to ask, and that did (Eyal, 2018). If you accuse somebody, all they can really do is say no. If you ask, they might tell you something you didn't even know to ask about.
+takeaway: All you actually had was one text with a heart on it. You made up the rest.
+mission: Catch one story you've made up about somebody today. Then figure out how much of it you actually know.
+ifthen: When I've already decided what something means | I will say what I saw, and then ask about it
+---
+
+== start
+[REMY unseen]
+REMY happy: Can you find us something to watch? I'll be down in like five minutes!
+[show phone table]
+[sound buzz]
+> It's a text from somebody called K. It says, "still laughing about the eggs," and then there's a red heart.
+> At dinner you asked {him} how school was. {He} said, "Fine."
+?12 {His} phone's on the coffee table, and the water just turned off. What do you do?
+* Yell up the stairs. "Somebody named K's texting you!" <inform>
+  ~ hey, your phone! | tell {him} {he} got a text | you got a text from k
+  = candor 3, courage 2; +called
+  REMY nervous: Oh! Just leave it, I'll get it!
+  # You didn't hide that you saw it, and that's good. But you're having this talk through a bathroom door, and {he}'s got five minutes to come up with something.
+* Pick it up. You know {his} passcode. <act>
+  ~ unlock the phone | read the messages | scroll up and see | open it and read all of them
+  = courage 1; +snooped
+  > There are a lot of texts. You get as far as one that says, "Tuesdays are the best part of my week," and then you hear {him} on the stairs. You put it back.
+  # A lot of people have done this, or gotten really close to it. Now you know something else, and you're going to have to explain how you know it.
+* Put it face down and look for something to watch. <withdraw>
+  ~ turn it over | leave it alone till {he} comes down | don't read any more of it | find a movie and wait for {him}
+  = calm 3, candor 2, empathy 2; remy +1; +flipped
+  > It buzzes again. Now you can't see what it says.
+  # {He} asked you to find a movie, and {he}'ll be down in a minute. You can ask {him} about it then, and see {his} face when you do.
+* Text Dev: "who do we know that starts with K" <invite>
+  ~ ask a friend about it | tell dev | message someone for advice | text my best friend
+  = calm 1, candor 1; +dev
+  > Dev's your oldest friend. He writes back, "kevin? karen? WHY"
+  # Now two of you are guessing, and neither of you knows anything. And Dev's not going to let it go.
+*! Just sit there looking at it. <wait>
+  ~ do nothing | i leave it there | don't touch it | i stare at it
+  = calm 3, candor 1; +stared
+  > The screen goes dark. You keep looking at it anyway.
+  # You didn't do anything, and that's harder than it sounds. It's going to be a long couple of minutes, though.
+--
+
+== movie
+{stared} > By the time {he} comes down, you've made up a whole person in your head. K is thirty, and funny, and really good-looking.
+{flipped} > By the time {he} comes down, you've scrolled past every movie there is. You couldn't name one of them.
+{dev} > Dev writes, "karate instructor???" You don't answer him.
+{called} > You leave it. It buzzes one more time before {he} gets down there.
+[REMY enter]
+{called} REMY nervous: So what'd it say? The text?
+{!called} REMY happy: Okay, so what are we watching?
+SPARE REMY
+rude hurt: Wow. Okay. What did I do?
+huh confused: What?
+nice warm: Aw. Thanks. You're being kind of weird, though.
+ask nervous: I don't know. Can I sit down first?
+joke nervous: Ha. Okay.
+off confused: What are you talking about?
+quiet nervous: What? You're just looking at me.
+--
+?type {He}'s drying {his} hair, and that phone's still sitting there. What do you say?
+* "So who's K?" <ask>
+  ~ who is k | who's been texting you | anyone interesting text you | so who's this k person
+  = candor 1, courage 3; remy +1
+  REMY nervous: Oh. Did you read my phone?
+  YOU: It lit up right in front of me.
+  # It's a fair question. It just skipped the part where you read it, so {he} had to ask you about that first.
+* "I read one of your texts. I'm sorry." <apologize>
+  ~ i looked at your phone, sorry | i'm sorry, i read something on your phone | i shouldn't have read it | sorry, i saw your phone
+  = candor 3, courage 2; remy +1; +owned_look
+  REMY nervous: Which one?
+  YOU: The one with the heart. From K.
+  # You owned up to reading it. But you left out what's bothering you, so for a second there {he} was trying to remember what else is in that phone.
+* "K sent you a heart. I saw it." <own>
+  ~ i read a text on your phone, and it had a heart on it | your phone lit up and i read it | i saw a text, i'm sorry | somebody called k texted you a heart | i looked at your phone and there was a heart
+  = candor 3, courage 3, calm 1; remy +3; +owned_look
+  > {He} stops drying {his} hair.
+  REMY embarrassed: Oh. Okay.
+  # You told {him} you looked before you asked {him} anything. That makes it a lot easier for {him} to be honest back.
+* "Something about eggs." <deflect>
+  ~ it said something about eggs | no idea, eggs i think | how do you feel about eggs | something with eggs in it
+  = calm 2, candor 1; remy +0
+  REMY confused: Eggs? Oh. Did you read my phone?
+  YOU: It lit up right in front of me.
+  # You told {him} the eggs part and left out the heart. {He}'s going to find out that you saw that, too.
+* "How was your day, really?" <interrogate>
+  ~ so how was school | what was the best part of your day | is there something you want to tell me | is there something i should know | anything happen today
+  = courage 1, calm 1; remy -3; +fishing
+  REMY nervous: Um. Is this about the dentist bill?
+  YOU: What? No. Who's K?
+  # It sounds like a nice question. But you were checking if {he}'d say it, and {he} could tell, so {he} started going through everything {he} might be in trouble for.
+--
+== dentist
+{fishing} > {He} takes a second to figure out what you're mad about.
+{owned_look} [REMY sit]
+{owned_look} > {He} sits down on the other end of the couch.
+REMY nervous: That's just Kit, from school, the art teacher. We did this egg drop thing off the roof today and it was really funny, and it's just a heart, everybody sends hearts. I send your mom hearts.
+{snooped} > You saw the thing about Tuesdays. {He} doesn't know you went in {his} phone.
+? That came out really fast, and {he} never mentioned any of it at dinner. What do you say?
+* "Okay. Sorry. I'm being weird." <appease>
+  ~ never mind, i'm being silly | forget i asked | i'm sure it's nothing | sorry, i'm being ridiculous
+  = calm 2; remy +0; +sorry_weird
+  REMY relieved: No, no, you're fine.
+  # You said sorry so it would be over. {He} let you. But it isn't over, and you both know that.
+* "I've been sitting here, and in my head you two already have a dog." <disclose>
+  ~ i made up a whole story | in my head you already left me | i've been sitting here freaking out | my brain went crazy down here
+  = candor 3, courage 2, calm 2; remy +3; +dog
+  [REMY laugh]
+  REMY amused: Wait, we got a dog?
+  > Then {he} stops laughing.
+  # You told {him} it was something you made up, so {he} didn't have to defend {himself}. {He} laughed, and then {he} got that you were really worried.
+* "I asked you how school was, and you said 'fine.'" <honest>
+  ~ you didn't say anything about eggs | why didn't you tell me about the egg thing | you told me nothing happened | you said it was fine
+  = candor 3, courage 3, empathy 2; remy +2; +said_fine
+  > {He} starts to say something, and then {he} doesn't.
+  REMY guilty: Yeah. I did say that.
+  # You didn't even bring up the heart. {He} had a really funny day and didn't tell you about it. That's the part that hurts, and you said it.
+* "Okay. Can I see it, then?" <confront>
+  ~ show me the messages | let me see it then | if it's nothing, can i look at your phone | let me see your phone
+  = candor 2, courage 1; remy -3; +searched
+  > {He} holds it out to you, and {he} looks right at you the whole time.
+  REMY hurt: Here. Go ahead, look at whatever you want.
+  {snooped} > You already know what's in there. You give it back.
+  {!snooped} > It's mostly dumb stuff about school. Then there's one {he} sent to Kit last week. It says, "Tuesdays are the best part of my week."
+  {!snooped} REMY embarrassed: That's lunch duty. Me and Kit have lunch duty on Tuesdays, and we just sit there and talk.
+  # Now you know about tonight. But then there's tomorrow, and you'd have to ask all over again.
+{snooped} * "Okay, I have to tell you something. I kinda went in your phone." <own>
+  ~ i opened your phone and read your texts | i didn't just see the one text | i looked through your phone, i'm sorry | i read the one about tuesdays
+  = candor 3, courage 3, calm 3; remy -2; +told_snoop
+  YOU: I saw the one about Tuesdays.
+  REMY hurt: Oh. Um. Yeah, that was me. I wrote that.
+  REMY embarrassed: That's lunch duty. Me and Kit have lunch duty on Tuesdays, and we just sit there and talk.
+  # You could've gotten away with it. It cost you something to say it, and {he}'s hurt. But now nobody's going to find it out later.
+--
+
+== but
+{sorry_weird} > You go to put something on, and {he} stops you.
+{dog} REMY thoughtful: What kind of dog, though?
+{said_fine} > {He} turns {his} phone over, and then {he} turns it back.
+{searched} > {He} puts the phone on the table, really carefully.
+{told_snoop} > {He} doesn't look at you for a while.
+REMY anxious: Okay, nothing happened. I just wanna say that first, like, nothing happened.
+{hotel_bar:kept_quiet} > You never told {him} about Quinn. You think about that for a second.
+REMY ashamed: But like, we talk a lot. And I noticed I wasn't telling you about it.
+GUT ask more | tell {him} to stop | say it's fine | get up and leave
+?key "I noticed I wasn't telling you about it," {he} says. What do you say?
+* "Do you want to sleep with Kit?" <confront>
+  ~ are you attracted to kit | is this an affair | are you cheating on me
+  = courage 3, candor 2; remy +1; +asked_sex
+  REMY shocked: What? No! God, no.
+  REMY thoughtful: No. I just, like... Kit asks me stuff. Like I'll tell a story, and Kit's like, wait, then what happened?
+  # That's a scary thing to ask, and you just asked it. You got an answer, too. But it was a yes-or-no question, so that's all you got.
+* "Then stop talking to Kit for a while." <boundary>
+  ~ i want you to cut kit off | delete the number | this has to end | no more texting kit
+  = courage 1, candor 1; remy -3; +stop_kit
+  REMY annoyed: How? We work together, we literally share a supply closet.
+  # You might need a rule here, and you're allowed to have one. But {he} was in the middle of telling you something, and now {he}'s defending the supply closet.
+* "Why not?" <ask>
+  ~ why didn't you tell me | so why wouldn't you tell me | what stopped you | why keep it from me
+  = courage 3, empathy 2, candor 2; remy +1; +told_job
+  REMY ashamed: I don't know. I guess I knew what it'd sound like.
+  > You wait for the rest of it. {He} picks a piece of lint off the couch.
+  REMY guilty: Okay, um. I told Kit I might not go back next year. Like, to teaching.
+  # "Why" can sound like {he}'s in trouble, so first {he} explained {himself}. But you waited, and then {he} told you the real thing. And it wasn't about Kit.
+* "I'm glad you've got somebody at work." <appease>
+  ~ it's nice you have someone to talk to | that's okay, you can have friends | no, that's great | everybody needs a work friend
+  = empathy 1; remy -1; +glad
+  REMY guilty: You don't have to do that.
+  # You wanted to be cool about it. {He} could see your face, though, and {he} was trying to tell you something that isn't cool.
+* "About what?" <ask>
+  ~ so what do you guys talk about | what do you tell kit | like what | what kind of stuff | what does kit know that i don't
+  = courage 3, empathy 3, calm 2; remy +2; +told_job
+  REMY annoyed: I don't know. Stuff. School stuff.
+  > You wait. {He} looks at the phone, and then at the floor.
+  REMY guilty: Okay, um. I told Kit I might not go back next year. Like, to teaching.
+  # It's two words. But you weren't asking {him} to prove anything, so {he} could tell you the real thing. And it wasn't about Kit.
+--
+{told_job} -> fall
+{asked_sex} > It's quiet. {He} opens {his} mouth like {he}'s going to say something else, and then {he} doesn't.
+{glad} > {He} pulls a blanket over {his} feet. "School's just been a lot," {he} says, and then {he} doesn't say anything else.
+{stop_kit} > {He} types something to Kit. You don't ask what it says. {He} doesn't tell you.
+-> ask
+
+== fall
+> You two have a mortgage. And you're finding this out because of a text.
+{dont_fix_it:asked_quit} REMY guilty: I mean, I kinda told you already, in the fall, when I was on the rug. And you asked me if I meant it, and I was like, no.
+REMY guilty: I was gonna tell you, I swear. I just wanted to say it to somebody else first, like to practice.
+?type {He} might quit {his} job, and {he} told Kit before {he} told you. What do you say?
+* "We'll be fine. We'll figure out the money." <comfort>
+  ~ we'll make it work | whatever you wanna do, i'm in | it's gonna be okay | we'll manage, don't worry
+  = empathy 3, calm 1; remy +2; +be_fine
+  REMY relieved: Really? You're not mad?
+  > You say no. You do the mortgage in your head the whole time {he}'s talking.
+  # That's what {he} needed to hear tonight. You don't actually know if it's true, though, and at some point you'll have to say that part, too.
+* "The mortgage is nineteen hundred a month." <dismiss>
+  ~ you can't quit | what about the mortgage | that's crazy, we need your salary | are you serious, we have bills
+  = candor 1; remy -3; +cant
+  REMY cold: See? That's why I didn't tell you. That's exactly why.
+  # The number's right. But you just showed {him} why it was easier to tell Kit.
+* "Who else knows?" <interrogate>
+  ~ who else did you tell | does everybody know but me | am i the last one to know | did you tell your principal
+  = courage 1, calm 2; remy -1; +who_else
+  REMY hurt: Nobody. Just Kit. And you.
+  # You wanted to know how far down the list you are. You're second. You still don't know one thing about the job.
+* "But you told somebody else first." <honest>
+  ~ i should have been the one you told | that hurts more than the heart | why didn't you come to me | you told kit before me
+  = candor 3, courage 3; remy +1; +first
+  REMY ashamed: I know. It's just, Kit doesn't care if I have a job, and you kinda have to.
+  # You said the thing that hurts and then you stopped talking. And {he} gave you a real answer.
+* "What'd Kit say?" <ask>
+  ~ what did kit say when you told them | how did kit react | so what does kit think | and what'd kit tell you
+  = empathy 3, courage 2, calm 2; remy +3; +asked_kit
+  REMY surprised: Kit just goes, okay, so what would you do instead? And I didn't even know. Like, nobody ever asked me that before.
+  # It sounds like a jealous question, and it wasn't one. Now you know what {he} gets from Kit, and it's something you could ask, too.
+--
+
+== ask
+{asked_kit} YOU: So what would you do?
+{asked_kit} REMY amused: I don't know! That's what I'm saying!
+{first} > You both just sit there with that for a while.
+{who_else} > You count it up anyway. Kit's known for a while. You've known for about a minute.
+{be_fine} > Now {he}'s talking really fast, about all the stuff {he} could do instead.
+{cant} > Remy goes to get a glass of water. {He} takes a long time to come back.
+{dev} > Your phone buzzes on the couch, and you both look at it. It's Dev. It says, "SO WHO'S K???"
+{dev} REMY embarrassed: You told Dev?
+{snooped & !told_snoop} > {He} picks up {his} phone. It's still open to the middle of {his} texts with Kit, right where you left it.
+{snooped & !told_snoop} REMY hurt: Did you go in my phone?
+{snooped & !told_snoop} YOU: Yeah.
+{snooped & !told_snoop} REMY hurt: You could've just told me that you looked.
+? It's almost eleven, and you both have work tomorrow. What do you want from {him} tonight?
+* "Let's watch one episode and go to bed." <withdraw>
+  ~ can we just forget about it | it's late, leave it | i don't want to talk about it anymore | let's watch something | let's just drop it
+  = calm 2; remy +0; +dropped
+  > You put something on. Neither of you is really watching it.
+  # It's been a long night, so that's fair. But nothing got decided, and tomorrow {he}'s back at work with Kit.
+* "So what happened with the eggs?" <invite>
+  ~ tell me about the eggs, like the whole thing | what happened at the egg drop | i want the whole story | make me laugh about the eggs | so what happened with the eggs
+  = courage 2, empathy 3, calm 3; remy +2; +eggs
+  > {He} looks at you to see if you're serious.
+  # That's the story you should've gotten at dinner, and you asked for it. You still don't know everything. You just got a little closer to being the one {he} tells.
+* "Can you guys stop with the hearts? I don't like it." <boundary>
+  ~ i'd like the hearts to stop | that's too much for me | i'm not okay with the hearts | no more hearts please
+  = candor 3, courage 3, calm 1; remy +1; +no_hearts
+  REMY thoughtful: Yeah. Okay. I'll tell Kit.
+  {remy>=3} REMY playful: Can I still send them to your mom?
+  # It's one small thing, and you just asked for it. {He} can do that by tomorrow, and you'll know if it happened.
+* "Let me read your texts at night. Like, till June." <interrogate>
+  ~ i want your passwords | show me everything from now on | i need to check your phone | give me your passcode
+  = candor 1; remy -3; +check
+  REMY cold: Every night? What am I, fifteen?
+  # You want to feel sure, and that makes sense. But you could check it every single night and still not feel sure.
+--
+{check} -> code
+{!told_job} -> from_kit
+{cant} -> tomorrow
+{dropped} -> tomorrow
+{no_hearts} -> minutes
+{remy>=9} -> roof
+-> tomorrow
+
+== roof
+[music hopeful]
+[REMY sit]
+REMY amused: So this kid Ian lets go before anybody says go. And it's not over the tarp, it's over the parking lot.
+REMY amused: And it lands right on the assistant principal's car! And the egg's totally fine! Like, it didn't even crack!
+{dog} REMY playful: Wait, so what'd we name the dog? Me and Kit.
+{dog} YOU: Kevin.
+YOU: So since when? With the job?
+REMY tired: Since like, January. I was putting the chairs up after class one day, and I was like, I don't wanna come back here tomorrow. And it just never really went away.
+{!be_fine} > You really want to bring up the mortgage, and you don't. That's for Saturday.
+{be_fine} > You said you'd be fine. You're still doing the mortgage in your head when {he} falls asleep.
+LATER: There was nothing going on with Kit. Most days you believe that. On the other days you just ask, and {he} tells you, and it takes about a minute.
+END {He} told you the whole story
+
+== minutes
+> {He} leaves {his} phone on the coffee table, face up. You're both trying really hard not to look at it.
+{owned_look & !snooped} REMY tired: Thanks for just telling me you read it. Like, you could've been weird about it.
+{told_snoop} REMY tired: Thanks for just telling me you read it. Like, you could've been weird about it.
+> On Tuesday night {he} shows you a text from Kit, and you didn't even ask. It says, "ok! no worries." There's no heart.
+LATER: {He} tells you more stuff now. It's a little awkward, like {he}'s trying not to leave anything out. {He} hasn't decided about school. When {he} does, you're going to be the first to know, and {he} says that out loud.
+END You'll be the first to know
+
+== tomorrow
+{dropped} > At eleven you turn it off. Neither of you could say what you watched.
+{eggs} REMY tired: Maybe tomorrow, okay? I'm just really tired.
+{told_snoop} REMY hurt: And I'm still kinda stuck on you going in my phone.
+{cant} REMY tired: And you don't have to worry about the mortgage, okay? I'm not gonna do anything, so just forget I said it.
+[REMY exit]
+> {He} goes up first. You sit there with the TV off.
+LATER: You do hear about the eggs, on Saturday, in the car. It's the short version. You ask {him} one more thing about it, and then one more, and it gets a little longer.
+END You got the short version
+
+== from_kit
+{eggs & stop_kit} REMY cold: It's a Kit story. You don't wanna hear a Kit story.
+{eggs & !stop_kit & remy>=2} [REMY sit]
+{eggs & !stop_kit & remy>=2} REMY amused: So this kid Ian lets go before anybody says go. And it's not over the tarp, it's over the parking lot.
+{eggs & !stop_kit & remy>=2} REMY amused: And it lands right on the assistant principal's car! And the egg's totally fine! Like, it didn't even crack!
+{eggs & !stop_kit & remy>=2} > You laugh so hard you wake up your daughter. It's a really good night. {He} doesn't ever say what {he} was going to say before.
+{eggs & !stop_kit & remy<2} REMY tired: Maybe tomorrow, okay? I'm just really tired.
+{no_hearts} > {He} texts Kit right there on the couch. You feel better. {He} doesn't look like {he} does.
+{dropped} > At eleven you both go to bed. Nobody says anything else about it.
+LATER: On Friday you pick {him} up at school, and Kit comes running over and hugs you. "Please talk {him} out of leaving," Kit says. You say, "I'll try." You have no idea what that means.
+END You found out from Kit
+
+== code
+> You go up to bed at different times. {His} phone's on {his} side, face down.
+{told_job} > {He} doesn't bring up the job again, and you don't either.
+{!told_job} > You lie there trying to figure out what else {he} was going to say.
+LATER: By Monday {he} has a new passcode. You know because you tried the old one.
+END {He} changed {his} passcode

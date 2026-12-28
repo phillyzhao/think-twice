@@ -1,0 +1,302 @@
+title: The Elevator Is Out
+id: elevator-out
+region: tpj
+role: citizen
+level: 2
+minutes: 6
+skills: limits, candor, calm, perspective
+cast: man(Trevor: suit), woman(Receptionist: blond), customer(Meredith: gray suit)
+playing: woman(Ines: wheelchair)
+set: hallway, day
+prop: outoforder
+notes: A wheelchair user is talked over and moved without being asked.
+logline: In this one you're Ines. You've got a job interview on the third floor, you use a wheelchair, and the elevator's broken.
+before: You're Ines. You use a wheelchair, and you plan the routes for four hundred delivery trucks a day. This morning you've got an interview for a much bigger job, one you've wanted for two years. On Tuesday you called the building to make sure the elevator was working, and they told you it was.
+goal: You want to get to your interview and have them look at how good you are at this job.
+principle: Ask first, then help
+why: Most of what goes wrong here comes from people trying to be nice. In 25 experiments, trying to imagine somebody's view didn't help. In the last one, some people got to ask, and that did (Eyal, 2018). There's no score here. None of these choices broke the elevator, and none of them could've fixed that morning.
+takeaway: The building was the problem. Everybody kept acting like it was the wheelchair.
+mission: Find the way into a building you use every week that doesn't have any stairs. Time how long it takes.
+ifthen: When I want to help a stranger | I'll ask first, wait for the answer, and only do that
+---
+
+== start
+(wide)
+SPARE MAN
+rude embarrassed: Whoa. Okay. Sorry.
+huh confused: Sorry, what?
+nice warm: Oh. Thanks. You too.
+ask confused: I don't know. I don't work here.
+joke nervous: Ha. Wait, are you joking?
+off confused: I'm, uh, I'm not sure what you mean.
+quiet nervous: Are you, um. Do you need anything?
+--
+WOMAN nervous: Oh no, is she with you? Can she do the stairs at all?
+MAN confused: With me? No, I'm here for an interview.
+> That's the receptionist. You're sitting right there in your wheelchair, and she's asking a total stranger about you.
+[show elevator back]
+> It's 9:38, on Friday the 13th, of course. You've got to be on the third floor at ten, and there's a sign on the elevator. "Out of order! Sorry for any inconvenience!" Somebody wrote "March 4" at the bottom.
+GUT laugh | leave | say something | look for another way
+? She's asking a stranger about you, and you're right there. What do you do?
+* "Sure, I can do stairs. Going down. One time." <joke>
+  ~ sure, I love stairs | only on the way down | I make a joke about it | yeah I can do them once
+  = calm 3, courage 2; man +1; +joked
+  > The guy laughs, and then he looks worried that he laughed.
+  # You made it less awkward for everybody, and you're the one who had to do that. It's not even 9:40.
+* "I called on Tuesday, and you guys told me the elevator was working." <confront>
+  ~ I checked ahead of time | I was told it was working | you said it was fine | I literally called about this
+  = candor 2, limits 2; +said_called
+  WOMAN anxious: I really thought it was! It kind of comes and goes.
+  # You called ahead, like you always do, and they told you the wrong thing. Somebody should've called you back.
+* Don't say anything. Wait until she looks at you. <wait>
+  ~ I say nothing | I just look at her | I let the silence do it | wait for her to talk to me
+  = limits 3, calm 2; +waited
+  > It takes about ten seconds. The guy in the suit gets really interested in a plant.
+  WOMAN nervous: Hi! I'm so sorry, can I help you with something?
+  # Ten seconds is a long time to sit there. Some mornings it's still easier than having to say it.
+* "Hi, hello, I'm right here. I'm your ten o'clock." <honest>
+  ~ you can talk to me | hello, I'm Ines | ask me, not him | I'm the ten o'clock interview
+  = candor 3, limits 2; +introduced
+  WOMAN embarrassed: Yes, of course, sorry! I didn't know if you, um...
+  > She doesn't finish that.
+  # You had to introduce yourself to somebody who was already talking about you. You do this about twice a week, and you're always nice about it.
+--
+{joked} > She writes your name down. She's still kind of looking at him.
+{said_called} > She checks her notebook. It says right there, "Tues, lady called re: elevator, told her yes."
+{waited} > You tell her your name, and that you've got a ten o'clock.
+{introduced} > She writes your name down, and she talks a little louder now.
+[show tools left]
+> Somebody's on a ladder in the men's room, changing a light. A guy goes by with a cart full of sandwiches, and he goes out through the other door.
+LOOK 2 You've got to be on the third floor at ten. What down here tells you how you're getting up there?
+* That sign's been up since March 4. ! @elevator
+  = notice 3; +dated
+  # That's nine days. So it was already broken on Tuesday, when they told you it was working. Nobody's going to fix it by ten.
+* There's an open toolbox on the floor. @tools
+  # It looks like somebody's fixing the elevator. That's for the light in the men's room.
+* Those sandwiches are on a cart. ! @said
+  = notice 3; +cart
+  # Nobody carries a cart up the stairs. There's got to be another elevator.
+* The receptionist looks really sorry about this. @face
+  # She is sorry. That doesn't get you up there, though.
+* The guy in the suit has an interview, too. @said
+  # He does, and he can take the stairs. That doesn't help you.
+--
+
+== offers
+[WOMAN phone]
+> The receptionist calls the people upstairs who are supposed to interview you. She whispers for a while and nods a lot.
+[WOMAN stand]
+WOMAN hopeful: Okay, so they can come down and do it right here by the mints, or we could find you another day?
+> She's pointing at a little table by the front door. It's got two chairs and a bowl of mints.
+? Everybody else gets a room upstairs. She's offering you the lobby, or some other day. What do you say?
+* "Yeah, okay, down here's fine." <comply>
+  ~ okay, here is fine | that works | whatever is easiest | sure, let's do it down here
+  = calm 3, focus 3; +lobby
+  WOMAN relieved: Thank you! You're so easy, I really appreciate it.
+  # You get your interview, and you get it today. Everybody else gets a quiet room with a door, and somebody up there should've thought of that.
+* "Another day when, though? Is somebody actually coming to fix it?" <interrogate>
+  ~ when will it be repaired | what's the plan for fixing it | how long will that take | which day
+  = reasoning 3, limits 2; +asked_when
+  WOMAN anxious: I think they're waiting on a part? There's the freight elevator, I guess, but that's out by the dumpsters.
+  # She doesn't know when it'll be fixed, and "another day" could've been a month from now. You had to ask before anybody brought up the other elevator.
+{cart} * "How does the food get up there?" <ask>
+  ~ is there a freight elevator | how do the sandwiches get upstairs | there must be another elevator | how'd that cart get up there
+  = reasoning 3, judgment 3; +food
+  WOMAN confused: The sandwiches? They go up in the freight... oh. Oh!
+  # You've never seen a building that couldn't get lunch upstairs. You just solved their problem for them, and you don't even work here yet.
+* "I'd really like to just go upstairs, same as everybody else." <boundary>
+  ~ no, I want the same interview as everyone | I'm not doing it in the lobby | find me a way up | is there another way up there
+  = limits 3, courage 2; +same_as
+  WOMAN nervous: Right, yeah, of course, let me think. I guess you could take the freight elevator?
+  # Everybody else got that today without asking. You shouldn't have to say it out loud, and you did.
+--
+{asked_when} > The freight elevator works fine. It's worked this whole time. She just didn't think you'd want to go past the dumpsters.
+{food} > The freight elevator works fine. It's gone up three times this morning, for eggs, for coffee and for sandwiches.
+{same_as} > The freight elevator's the big one out back that they use for deliveries. It works fine, and nobody told you about it until now.
+{lobby} > She's already moving the bowl of mints out of the way for you.
+
+== handles
+[MAN closer]
+MAN warm: Hey, don't even worry about it, I got you.
+{lobby} > Your chair starts rolling toward the table with the mints, and you're not the one moving it.
+{!lobby} > Your chair starts rolling toward the back door, and you're not the one moving it.
+?9 It's the guy in the suit. He's pushing your wheelchair, and he didn't ask you. What do you do?
+* "Whoa, stop. Please don't push my chair." <boundary>
+  ~ let go | don't push me | please don't touch my chair | I didn't ask you to do that | hands off please
+  = limits 3, candor 2; +stopped
+  [MAN back]
+  MAN embarrassed: I'm so sorry. My mom has one and I always push her, so I just... sorry.
+  # He moved you without asking, and you told him to stop. You didn't owe him a "please," and he got one anyway.
+* Grab the brakes. <act>
+  ~ I lock the wheels | I grab the wheels and stop | I stop the chair | put the brakes on
+  = limits 3, courage 2; man -1; +braked
+  [sound slam]
+  > He walks right into the back of your chair.
+  MAN pained: Ow! Is it stuck or something?
+  YOU: Nope.
+  # You stopped it, and you didn't have to explain anything. If his shins hurt, that's because he was pushing somebody who didn't ask him to.
+* Let him. You've got an interview to think about. <comply>
+  ~ I let him push me | it's easier | I don't say anything, I save my energy | whatever, fine
+  = calm 2, focus 3; man +1; +pushed
+  > He talks the whole way. "Little bump here!" You go over your numbers in your head.
+  # You've only got so much patience in a day, and you saved it for the interview. That's your call to make. He has no idea you made one.
+* "Careful, that thing's really expensive. You break it, you buy it." <joke>
+  ~ watch out, it's expensive | that thing costs more than your car | you break it, you buy it | careful, it bites
+  = calm 2, limits 2; man +1; +kidded
+  > He lets go right away and puts both hands up.
+  MAN confused: Wait, seriously?
+  # He's not touching your chair anymore, and nobody had to feel bad. You came up with that on the spot, because you've had to do it before.
+*! Freeze. You're too surprised to say anything. <wait>
+  ~ I don't know what to say | I say nothing | I'm too surprised | I freeze
+  = calm 3, limits 2; +froze
+  > You're all the way across the lobby before you finally say, "Stop." He lets go right away.
+  # Somebody you don't know just moved your body, and you froze. That's what most people would do. This happens to you about once a month, and you don't get used to it.
+--
+
+== gus
+[WOMAN exit]
+{lobby} > So now you're waiting by the mints. They said they'd be down in five minutes, and that was ten minutes ago.
+{!lobby} > You need a key for the freight elevator, though. A guy named Manny has the key, and Manny is at breakfast. So now you're waiting by the back door.
+{stopped} > The guy in the suit's waiting, too. His name's Trevor. He's standing pretty far away from your chair now.
+{braked} > The guy in the suit's waiting, too. His name's Trevor. He keeps rubbing his shin.
+{pushed} > The guy in the suit's waiting, too. His name's Trevor. He left you facing the wall, so you had to turn yourself around.
+{kidded} > The guy in the suit's waiting, too. His name's Trevor. He's got his hands in his pockets, and he's really keeping them there.
+{froze} > The guy in the suit's waiting, too. His name's Trevor. You can still feel where his hands were on the back of your chair.
+MAN warm: Can I just say something? I was so nervous about today, and then I see you out here just doing it, and it really puts things in perspective.
+? He's tearing up a little, and all you've done is show up and wait. What do you say?
+* "Wow, you're so inspiring too. Did you tie that tie all by yourself?" <joke>
+  ~ wow, did you get dressed all by yourself | you're so brave for wearing that suit | I say the same thing back to him
+  = courage 3, candor 2; +tied_tie
+  > He looks down at his tie. Then his whole face goes red.
+  MAN embarrassed: I'm doing it right now, aren't I? I'm doing the thing people do.
+  > Yeah. The thing where they act like it's amazing that you left the house.
+  # You said it right back to him, and he figured it out on his own. You've probably been waiting years to use that one.
+* "Aw, thanks." <appease>
+  ~ thank you | that's kind of you | I smile and nod | thanks trevor
+  = calm 3, focus 3; man +1; +let_him
+  MAN warm: No, seriously, thank you.
+  # It's quick, and then it's over, and you've got an interview in six minutes. You don't have to teach him anything today.
+* "I'm not really doing anything, Trevor. I'm just waiting. So are you." <honest>
+  ~ I'm just here for an interview | I'm only waiting, same as you | there's nothing to see here | doing what? I'm waiting
+  = candor 3, limits 2; man +1; +just_waiting
+  > He thinks about that for a second.
+  MAN amused: Huh. I guess I am, yeah.
+  # You told him what's actually going on, which is that two people are waiting around. He took it pretty well, too.
+* "Wait, what did you think I'd be doing?" <ask>
+  ~ what do you mean, doing it | doing what | where did you think I'd be | why, what'd you expect
+  = perspective 3, candor 2; man +2; +at_home
+  MAN thoughtful: I don't know, I guess I kind of pictured you, like... at home?
+  > He hears how that sounds.
+  # You asked one question, and he heard himself answer it. That was really nice of you, and it's not your job.
+--
+{tied_tie} > He doesn't say anything else. He keeps touching the tie.
+{let_him} > He wipes his eyes, and he tells you about his mom for a while. You keep one eye on the clock.
+{just_waiting} > So you both wait. He tells you he's bad at it. He is.
+{at_home} > He's quiet for a while. Then he goes, "I don't know why I said that."
+
+== meredith
+{!lobby} [set meeting day]
+{!lobby} > It's 10:09. Manny finally came back with the key, and you rode up to the third floor with the lunch cart. You smell like onions.
+{food} > Manny had already heard about you. "You're the one who asked about the sandwiches," he said.
+{lobby} [MAN exit]
+{lobby} > It's 10:09, and they finally came down. You're doing your interview at the little table, right by the front door. Every time somebody walks in, your papers blow around.
+[CUSTOMER enter]
+SPARE CUSTOMER
+rude surprised: Oh. Well. Okay.
+huh confused: I'm sorry?
+nice warm: Oh, that's so nice of you.
+ask neutral: That's a good question. Let me find out.
+joke amused: Ha! Okay.
+off confused: Sorry, how do you mean?
+quiet nervous: So. Um. Shall we start?
+--
+(close CUSTOMER)
+> This is Meredith. She runs operations, so she'd be your boss. There are two other people with her, and one of them's in charge of the building. She shakes your hand, and then she kind of pats it.
+CUSTOMER warm: I hope it wasn't too much trouble getting here today!
+?key It was a lot of trouble. The three of them are smiling at you. What do you say?
+* "Oh, no, not at all!" <lie>
+  ~ it was fine | no problem, thank you | oh, don't worry about it | nope, all good
+  = calm 3, focus 2; +smooth
+  CUSTOMER relieved: Great, that's good to hear.
+  > And that's the last time anybody brings up the elevator.
+  # It got you to the real interview faster, and that's what you came for. The elevator's still broken, and fixing it isn't your job.
+* "It was, actually. I called on Tuesday and you guys told me it was working. Somebody should've called me back." <honest>
+  ~ yes, it was a lot of trouble | I was told it was running | you should have let me know | honestly yeah, it was a mess
+  = candor 3, limits 3; +frank
+  {dated} YOU: The sign's been up for nine days.
+  > Meredith looks at the guy who's in charge of the building. He looks at his folder.
+  CUSTOMER embarrassed: You're right, we should've called you.
+  # It's all true, and now you have to do a whole interview right after saying it. Any one of those three could've brought it up first, so you didn't have to.
+* "Kind of, yeah. We're starting late because of it. Can I show you how I'd fix that?" <fix>
+  ~ let me tell you how I would fix it | it took half an hour, and here's what I'd do | it's a logistics problem, actually | can I show you a better way
+  = courage 3, reasoning 3; +routed
+  CUSTOMER surprised: Yes, absolutely, please.
+  > You draw it on the back of your resume. Who should've called you, and how you'd get an elevator part here in two days. Meredith keeps the page.
+  # You took the worst half hour of your day and used it to show them how good you are. It's also free work, and Trevor won't have to do any.
+* "Honestly, I'd rather just talk about the trucks, if that's okay." <deflect>
+  ~ let's talk about the job | can we get to the work | I'm here about the job, not the elevator
+  = focus 3, limits 3; +trucks
+  CUSTOMER neutral: Of course, whatever works for you.
+  > So you talk about trucks. You're really good at trucks. After ten minutes they're all writing things down.
+  # You came here to talk about trucks, and you don't want to spend your interview on their elevator. That's your call.
+--
+{routed} -> dayton
+{frank} -> dayton
+{lobby} -> trevor
+{trucks} -> not_yet
+-> one_floor
+
+== dayton
+[set office day]
+[music hopeful]
+[sound phone]
+> It's Wednesday, and you're back at your desk at your old job. Meredith calls, and she offers you the new one.
+{routed} > She says everybody tells her they're good at fixing problems, and you fixed one right in front of her.
+{frank} > She says you were the only person who told them the truth that day. She says the guy who's in charge of the building is still pretty embarrassed, and she says it like that's something you should know.
+{frank & said_called} > "We found the note, too," she says. "Tuesday, lady called, told her yes." She sounds kind of sick about it.
+> You ask about the elevator. She says it's still broken, they're waiting on a part. So you ask her for the part number.
+{lobby} > The receptionist reads it to you over the phone. You can hear her eating one of those mints.
+{tied_tie} > They hired Trevor, too, for something smaller. "He told us about the tie," Meredith says.
+{at_home} > They hired Trevor, too, for something smaller. "He wants you to know he's an idiot," Meredith says.
+{let_him} > They hired Trevor, too, for something smaller. "He says you're an inspiration," Meredith says. You put your head down on your desk.
+{just_waiting} > They hired Trevor, too, for something smaller. "He says to tell you he's still waiting," Meredith says.
+{routed} LATER: The part was sitting in a warehouse in Dayton the whole time. It takes you four minutes to find it, and you put it on one of your trucks. Nobody pays you for that. On your first day, you take the elevator up.
+{frank} LATER: The part was sitting in a warehouse in Dayton the whole time. It takes you four minutes to find it, and you put it on one of your trucks. On your first day, you take the elevator up. The guy who's in charge of the building holds every door for you, and he never really looks at you.
+END You found the part yourself
+
+== not_yet
+[set office day]
+[sound phone]
+> It's Wednesday, and you're back at your desk at your old job. Meredith calls, and she offers you the new one. She wants to talk about the trucks some more.
+> You ask her if the elevator's working. She has to go ask somebody. You can hear her put her hand over the phone.
+> It's not. They're waiting on a part.
+YOU: Okay. Then I'll start the day it works.
+> She laughs, and then she figures out that you mean it.
+{food} > "You could ride up with the sandwiches," she says. She's kidding. You let that one sit there.
+{at_home} > They hired Trevor, too, for something smaller. He wants to know if it's weird that he uses the stairs. She's asking for him.
+LATER: It takes them eleven days. All that time you're still at your old desk, and you don't know if they'll just call somebody else. Then she calls. "It's running," she says. "I rode it myself, like, six times."
+END You started when the elevator did
+
+== trevor
+[set porch evening]
+> They give the job to Trevor. He got forty minutes upstairs in a quiet room, and you got twenty by the front door with people walking past you. The email says you were "so impressive," and it says it twice.
+[sound phone]
+[MAN call]
+MAN nervous: Hi, it's Trevor, with the tie? I got your number from the front desk, and I'm just now realizing I probably should've asked you first.
+> He says he told Meredith it wasn't fair, and that you should've gotten the same interview he did. She said they'd already decided.
+{smooth} MAN nervous: And you told them it was no trouble, and I'm like, it was so much trouble!
+{trucks} > "They're still talking about your truck thing, though," he says. "They're using it."
+{at_home} > He says he's been thinking about that "at home" thing. He says he's really sorry. You tell him to quit thinking about it, he's got trucks to route.
+{tied_tie} > He says he thinks about you every time he ties it.
+LATER: Two weeks later the elevator breaks again, and Trevor calls to ask you what he should do about it. You tell him to make them give him a date, and he emails the building every single morning until they do.
+END Trevor got the job
+
+== one_floor
+[set hallway day]
+> Meredith calls you on Wednesday and offers you the job. You go back on Friday to take a look around before you say yes.
+> The elevator's still broken. It's the same sign. Nobody upstairs has thought about it since you left.
+WOMAN happy: Oh my gosh, you're back! I'll go find Manny!
+{let_him} > Trevor sees you from the stairs, and he puts his hand on his heart.
+{froze} > Somebody walks up behind you, and you've got your hand on the brake before you even turn around.
+LATER: You take a different job. It pays a little less, but the whole place is on one floor, and nobody there has ever tried to push your chair.
+END You took a different job

@@ -1,0 +1,357 @@
+title: Her Other Mother
+id: her-other-mother
+region: hippocampus
+role: parent
+level: 1
+minutes: 6
+skills: candor, courage, empathy, notice
+cast: dot
+set: kidroom, night
+notes: An adopted child asks about her birth mother.
+whatif: In this one, you adopted Dot.
+logline: Right before you turn the light off, your seven-year-old wants to know why her other mom didn't want her.
+before: Dot was two days old when you brought her home, and she's always known she's adopted. Her birth mother was nineteen. You've got one picture of that girl, in a shoebox in your closet, and Dot has no idea it's there.
+goal: You want her to know it wasn't her fault, and you want her to feel like she can always ask you about it.
+strict: You lean strict, so you might want to say it's bedtime and that's that. But she waited till the light was almost off because it's scary to ask. Give her ten more minutes tonight.
+easy: You lean easygoing, so you'll want to give her the sweetest version there is. If it's sweet and it doesn't make sense, she'll worry about it. Tell her one true thing first, and then be as sweet as you want.
+away: You lean hands-off, so "when you're older" is going to sound really good. She's asking you now, though. You don't have to tell her everything. One thing is enough for tonight.
+steady: You usually tell her the truth, so you'll probably want to get this one exactly right. You don't have to. Say one true thing, and if you get sad, it's okay to tell her that too.
+principle: Tell her one true thing
+why: Adopted kids usually know there's more to the story, and they make up the parts nobody tells them. A small true answer that leaves room for the next question tends to work. "She loved you so much she gave you away" can teach a kid that when somebody loves you a lot, that's when they leave.
+takeaway: She didn't need the whole story tonight. She needed to know she's allowed to ask.
+mission: Is there something in your family that nobody talks about? Say one true sentence about it to somebody who should know.
+ifthen: When a kid asks me where she came from | I'll tell her one true thing, and tell her she can always ask me more
+---
+
+== start
+[DOT lie]
+DOT proud: Look what I can do. No, look at my tongue. Can you do this?
+SPARE DOT
+rude hurt: You're not supposed to say that. That's a mean one.
+huh confused: What? That's not even a word.
+nice happy: I know. You say that every single night.
+ask confused: I don't know. I'm only seven.
+joke annoyed: I'm being serious!
+off confused: That's not what we were talking about.
+quiet nervous: Hello? Did you fall asleep?
+--
+(wide)
+> She can roll up the sides of her tongue. You try it, and you can't.
+DOT neutral: Ms. Okafor says you get it from your mom or your dad. It's called traits. We have to do it for homework.
+DOT neutral: So that means my other mom can do it too, right?
+> She means Jolene, the woman who had her. You've never said a word about her.
+{style_strict} > Bedtime's at 8:30 in your house, and there's no talking after that. She knows, and she's asking you anyway.
+{style_easy} > When this comes up, you always tell her the happy part, about the day you brought her home. You kind of skip everything before that.
+{style_away} > She asked you about her once, when she was five. You said, "Ask me later."
+{style_steady} > You've always told her she can ask you anything. You just didn't think it'd be this, and you didn't think it'd be tonight.
+(close DOT)
+{style_away} DOT neutral: You said ask you later. So it's later.
+{style_steady} DOT neutral: You said I can ask you anything, right?
+DOT sad: Why didn't she want me?
+> She's not crying. She's asking it like it's the next question on the worksheet.
+?type She means her birth mom, and she's looking right at you. What do you tell her?
+* "She loved you so much. She held you for two whole days before she let you go." <comfort>
+  ~ she did want you, she loved you so much | she wanted you to have a better life | she did it because she loved you | it was the most loving thing she could do | she wanted the best for you | she loved you so much she let you go
+  = empathy 1; dot +0; +somuch, ^easy
+  > She doesn't say anything for a while.
+  DOT nervous: How much do you love me?
+  YOU: So much.
+  [DOT hugself]
+  DOT afraid: But like, not too much, right?
+  > You tell her nobody's giving her away. She nods, but she's still thinking about it.
+  # It's the nicest way to say it, and a lot of people do. But she's seven. What she got out of it is that when somebody loves you so much, they give you away.
+* "Did somebody say that to you?" <ask>
+  ~ what makes you say that | why do you think that | who said that | who told you that
+  = notice 2, candor 1; dot +0; +who_said
+  DOT neutral: Nobody. I just figured it out. Cause if she wanted me, then I'd be at her house.
+  # You were ready to be mad at somebody. But nobody said it to her. She came up with that by herself.
+* "She was nineteen. She couldn't take care of a baby." <honest>
+  ~ she was nineteen and she couldn't take care of any baby | she wasn't able to look after a baby then | she was very young and couldn't do it | it wasn't you, she couldn't raise any child | she was really young, she couldn't take care of a baby | she wasn't ready to be anybody's mom
+  = candor 3, empathy 2, courage 1; dot +2; +told, ^steady
+  DOT thoughtful: Even if it was like, a really good baby?
+  YOU: Even if it was the best baby in the world.
+  # It's true, and it's small enough for her to get. Now it's about what a nineteen-year-old could do, and not about something wrong with Dot.
+* "We picked you. We drove nine hours in the snow to come get you." <deflect>
+  ~ but we wanted you, we picked you out of everybody
+  ~ we chose you | you're ours, we picked you | we wanted you more than anything | you were chosen | well, we wanted you
+  = empathy 2; dot +0; +picked, ^easy
+  DOT curious: Like out of a bunch of babies? How many were there?
+  > You tell her there was just the one. She looks kind of disappointed.
+  # You wanted her to feel wanted, and she is. But she asked about her other mom, and you told her about you.
+--
+
+== crying
+[DOT sit]
+{told} > She thinks about the best baby in the world for a second.
+{picked} DOT annoyed: But I was asking about HER.
+{who_said} > She says it like it's math. She's not even upset about it.
+DOT nervous: Did I cry too much? Cause Nora's baby brother cries like all night, and her mom said she's gonna send him back.
+> Nora's her best friend, and Nora's mom was kidding. Dot doesn't know that.
+? "Did I cry too much?" Dot says. What do you tell her?
+* "You cried one time, and it was because I sneezed." <joke>
+  ~ no baby, you were perfect | you were such a good baby
+  ~ you were a wonderful baby | you never cried | everyone loved you | you were a perfect baby
+  = calm 2; dot +0; +perfect, ^easy
+  DOT confused: Then why didn't she keep me?
+  {!told} > You don't really have an answer for that one.
+  {told} > You tell her again. She was nineteen, and she couldn't take care of a baby. Dot nods, but she's still thinking about it.
+  # It's cute, and she almost laughed. But if she hardly ever cried, now it makes even less sense.
+* "You were two days old. You mostly slept." <inform>
+  ~ you were only two days old | you were brand new | you hadn't done anything yet, you were asleep | you were two days old, all you did was sleep
+  = candor 3, empathy 2, calm 1; dot +2; +two_days, ^steady
+  DOT relieved: Two days? That's not even a week! I couldn't even do anything yet.
+  # That's just a fact, and she can figure out the rest by herself. She was two days old. She didn't do anything wrong.
+* "What do you think you did?" <ask>
+  ~ what did you think happened | tell me what you're imagining | is that what you've been thinking | what do you mean, what did you do | why, what do you think you did
+  = notice 3, empathy 2; dot +1; +asked_did, ^steady
+  DOT sad: I don't know. Like something bad? But I was a baby, so I can't remember what it was.
+  > So you tell her. She was two days old, and she was asleep.
+  # She's been thinking she did something so bad that her mom left. You asked, so now you know that, and you could tell her it isn't true.
+* "No. Hey. Don't ever think that, okay?" <comfort>
+  ~ no, stop, of course not | never say that | that's a terrible thing to think | don't say that, dot
+  = empathy 2; dot -1; +dont_think, ^strict
+  [DOT turnaway]
+  DOT sad: But I already thought it.
+  > It's quiet for a minute. Then she rolls back over.
+  # You just want her to stop hurting. But she can't un-think it. Next time she might not tell you.
+--
+
+== shoebox
+{two_days} > She holds up two fingers and looks at them.
+{asked_did} > She holds up two fingers and looks at them.
+{perfect} > She picks at the edge of her blanket.
+{dont_think} > You tell her she was two days old, and she mostly slept. She doesn't say if that helps.
+{style_strict} DOT nervous: Can I ask one more thing? I know it's bedtime.
+{style_easy} DOT thoughtful: You only ever tell me the part where I came home.
+DOT curious: Do you know what she looks like?
+{!perfect} > You do. You've got one picture of her, in a shoebox on the top shelf of your closet. You were going to show it to Dot when she was ten.
+{perfect} > You do. There's one picture. It's in a shoebox in your closet, and you were going to wait till Dot was ten.
+GUT go get it | say no | say later | turn off the light
+?key "Do you know what she looks like?" Dot says. You've never told her about the picture. What do you do?
+* "I do. Brown hair, freckles, and a really loud laugh." <inform>
+  ~ I do, you want me to tell you about her | she had brown hair and freckles | yes, what do you want to know | I can tell you about her | she looks a lot like you
+  = candor 2, empathy 2; dot +1; +half
+  DOT excited: Is she tall? Does she have a dog?
+  > You tell her what you know. You don't say anything about the picture.
+  # It's all true, and she loved it. You just left out the part where you could show her.
+* "What do you think she looks like?" <ask>
+  ~ what do you imagine | how do you picture her | what do you think | you tell me
+  = notice 2, empathy 1; dot +0; +half
+  DOT confused: I don't know. That's why I'm asking you.
+  > So you tell her. Brown hair, freckles, a really loud laugh. You don't say anything about the picture.
+  # Some nights that's a great question. But she asked you something you know the answer to, and you handed it back to her.
+* "When you're bigger, I'm gonna tell you everything. I promise." <withdraw>
+  ~ we'll talk about all that when you're bigger | I'll tell you when you're older | not tonight | you're too young for that | we'll talk about it when you're ten | another time | maybe when you're bigger
+  = candor 1, limits 1; dot -1; +bigger, ^away
+  [DOT armscrossed]
+  DOT suspicious: So you do know. How much bigger? Like when I'm eight?
+  > You say okay, eight. She makes you pinky swear.
+  # You mean it. But now she knows there's something, and whatever she makes up till then is probably going to be worse than a photo.
+* "I do. Hold on, I'll be right back." <act>
+  ~ go get the shoebox | I've got a picture of her | I show her the photo | I bring her the box | there's a photo, would you like to see it | I have a photo, do you want to see it now or in the morning | I get the picture
+  = candor 3, courage 3, empathy 2; dot +3; +photo, ^steady
+  > You've been nervous about that box for seven years. It takes you about ten seconds to go get it.
+  DOT nervous: What's that? Is that mine?
+  > It's a picture of her, you say. Dot can see it now, or she can see it in the morning.
+  DOT thoughtful: Um, in the morning. No, now. Wait, is it scary?
+  YOU: No. It's not scary.
+  # It sounded like you were getting out of it, and you were back in ten seconds. And she got to say when. It's her mom, so that's fair.
+* "No, honey, I don't. I never met her." <lie>
+  ~ I don't have any pictures | nobody knows | I never met her | no, I don't know | no, sorry
+  = calm 1; dot -1; +lied
+  DOT sad: Oh. Okay.
+  > The shoebox is right down the hall.
+  # You were trying to keep it simple, and it's late. But she's going to find that photo someday, and then you'll have to explain the photo and you'll have to explain this.
+--
+{!photo} -> birthday
+
+== socks
+[music tender]
+[show photo hand DOT]
+> It's just one photo. There's a girl in a hospital bed, squinting, with a tiny baby on her shoulder. The baby has a hat on. The baby's Dot.
+[DOT point]
+DOT surprised: She has yellow socks! I have yellow socks!
+> You've looked at this picture a hundred times, and you never noticed the socks.
+DOT thoughtful: And those are my ears. See how they stick out like that? Mine do that.
+? Dot found her own ears on somebody else, and she's right, they're the same. What do you say?
+* "Huh. I thought you had my ears." <disclose>
+  ~ I think you look more like us | you have my smile | everyone says you look like me | you're all us, really | you look like me though | those look like my ears
+  = candor 1; dot -2; +mine
+  [DOT flinch]
+  DOT nervous: Um. Yeah. I guess.
+  > She's looking at your face to see if that was the right answer.
+  # You weren't trying to take it away from her. But she found something that was hers, and now she's worried about your feelings.
+* "What else do you see?" <ask>
+  ~ what else do you see | tell me what you notice | look closely | what do you think of her | anything else
+  = notice 3, empathy 2; dot +2; +looked, ^steady
+  DOT thoughtful: She's not looking at the camera. She's looking at me.
+  # You never knew how to tell her that part. You didn't have to. It's right there in the picture.
+* "Her name's Jolene." <inform>
+  ~ she's called jolene | I can tell you her name | do you want to know her name | that's jolene
+  = candor 3, courage 3, empathy 1; dot +3; +jolene
+  DOT curious: Jolene? There's nobody in my class named Jolene.
+  > You've never said that name out loud in this house before.
+  # Now she's a real person with a name, and Dot gets to say it.
+* "Yeah, they are. Those are your ears." <validate>
+  ~ yes, those are your ears | you're right | exactly the same ears | oh wow, they totally are
+  = candor 2, empathy 3; dot +2; +ears, ^steady
+  DOT happy: I knew it!
+  > She grabs one of her ears and holds on to it.
+  # Nobody in your house looks like her. Now she knows who does.
+--
+{jolene} > She says it a couple more times. Jolene. Jolene. She's trying it out.
+{looked} > She holds the picture up really close to her face.
+{ears} > She wants to know if ears are a trait. You say yeah, ears are a trait.
+{mine} [show photo bed]
+{mine} > She puts the picture down on the blanket, face down.
+-> face
+
+== birthday
+{half} DOT curious: Does she know when my birthday is?
+{bigger} DOT nervous: Can I just ask one more, though? Does she know when my birthday is?
+{lied} DOT thoughtful: Does she know when my birthday is?
+? "Does she know when my birthday is?" Dot says. What do you tell her?
+* "I bet she eats a piece of cake that day." <comfort>
+  ~ I bet she thinks about you every year
+  ~ I'm sure she does | of course she does | I bet she never forgets it | she thinks about you all the time
+  = empathy 3; dot +0; +guess, ^easy
+  DOT curious: How do you know?
+  > You don't, really.
+  # It's a sweet thing to say, and it might even be true. She wanted something you know, though, and she noticed it was a guess.
+* "Well, yeah. She was there." <joke>
+  ~ she was there for it | she was at your birthday | she was the first one there | yep, she was in the room
+  = empathy 2, calm 2, candor 2; dot +2; +was_there, ^steady
+  [DOT laugh]
+  DOT amused: Oh yeah! She was like, the main person there!
+  # It's the truth, and it's kind of funny. Of all the things you could tell her, that's one she can keep.
+* "One more, and then it's bedtime. Yes, she knows." <boundary>
+  ~ yes, now go to sleep | she does, it's late | that's the last one, dot | yes, but it's bedtime
+  = limits 2, candor 2; dot +0; +last_one, ^strict
+  DOT annoyed: But that WAS the one more.
+  # You answered her, and you kept bedtime. That's fine. She's going to think of the next one in about ten seconds, though.
+* "It took you fourteen hours to get here. Trust me, she knows." <joke>
+  ~ you took a really long time to come out | she was in the hospital for fourteen hours | she'd never forget that, it took all day
+  = candor 2, calm 1; dot +0; +hours
+  DOT nervous: Did it hurt her?
+  > You tell her a little. She thinks about that for a really long time.
+  # Grown-ups love that story. But she's been looking for something she did wrong all night, and you just gave her fourteen hours of it.
+* "I don't know. I hope so." <honest>
+  ~ I don't know, baby, probably
+  ~ I don't know | maybe | I'm not sure | probably, I guess
+  = candor 1; dot -1; +dunno, ^away
+  DOT sad: She probably forgot.
+  # You were being straight with her, and usually that's the way to go. But you do know this one. She was there.
+--
+{guess} > Dot lies back down and looks at the ceiling.
+{was_there} > She lies back down. She's still smiling about it.
+{last_one} > She lies back down, really slowly, so it takes longer.
+{dunno} > She turns over and faces the wall for a minute.
+{hours} > She lies back down and counts to fourteen on her fingers. She has to use some of them twice.
+
+== face
+[light night]
+{!photo} > You turn off her light, and you sit there on the edge of her bed for a minute.
+{photo} > You turn off her light, but you don't get up yet. You're kind of about to cry. You've been scared of that picture for seven years, and all she saw was socks and ears.
+{bigger} > You're kind of about to cry. You've been scared of this talk ever since you brought her home.
+{lied} > You just lied to her about the picture, and you feel awful.
+{half} > You keep thinking about the shoebox. You had about five chances to say it.
+{photo} > Dot's wide awake. She's got like a hundred more questions. You can tell.
+{bigger} > Dot's not even trying to go to sleep. She's got more questions. You can tell.
+{lied} > Dot's eyes are still open. She's got more questions. You can tell.
+{half} > And Dot's not done. She's got more questions. You can tell.
+(close DOT)
+DOT nervous: Are you making a sad face?
+?type "Are you making a sad face?" Dot says. You are. You thought it was too dark for her to see. What do you say?
+* "A little. It goes away." <comfort>
+  ~ that's for me to worry about, not you | don't worry about me, that's my job | no, I'm fine, go to sleep | this is about you not me | I'm not sad | don't worry about me | I'm just tired | no, I'm good, sweetie
+  = candor 2, calm 2; dot -2; +stop
+  DOT nervous: We can stop if you want.
+  > You kiss her goodnight and tell her you're fine. She doesn't ask you anything else.
+  # That's true, and it's a good thing for a kid to hear. But there was only one thing she could do to make it go away faster, and it was to stop asking.
+* "Kind of. It's hard for me when you ask about her." <honest>
+  ~ it hurts a little when you talk about her | it hurts my feelings | aren't we enough for you | I'm your real parent | that kinda hurts, dot | yeah, this is hard for me
+  = candor 2, courage 1; dot -3; +stop
+  [DOT turnaway]
+  DOT ashamed: Sorry. I won't ask anymore.
+  # That's honest, and a friend would've been glad you told them. She's seven, though. She heard that asking makes you sad, so she's going to stop asking.
+* "Kind of. What else you got?" <invite>
+  ~ kind of, ask me another one | kind of, you can still ask me stuff | yes, and it's okay | I'm a little sad, keep going | I am, and I still want you to ask | a little, but it's okay | yeah a little bit, it's okay
+  = candor 3, courage 2, empathy 2; dot +3; +can_ask, ^steady
+  [DOT closer]
+  DOT thoughtful: Even if it makes you sad?
+  YOU: Yeah. Even if it makes me sad.
+  # She was trying to find out about her mom and make sure you were okay, both at the same time. You told her she only has to do the first one.
+* "I was thinking about the day we adopted you. You threw up on the judge." <joke>
+  ~ I was thinking about when we went to court | I'm remembering when you came home | do you want to hear about the day we got you | I'm thinking about you as a baby | I was thinking about the day we got you
+  = empathy 2, calm 2, courage 1; dot +2; +judge, ^easy
+  [DOT laugh]
+  DOT amused: I threw up on a JUDGE? Like on his clothes?
+  # She's been on the sad part all night. You told her a funny part, and you were there for that one.
+--
+{stop} -> lid
+{somuch} -> amount
+{photo} -> tree
+{bigger} -> eight
+{half} -> breakfast
+-> lid
+
+== tree
+[set classroom day]
+[show papers hand DOT]
+[music hopeful]
+{!mine} > On Thursday she takes her family tree to school. She taped an extra box on the side for her other mom, and drew her with a rolled-up tongue and giant yellow socks.
+{mine} > On Thursday she takes her family tree to school. She taped an extra box on the side for her other mom. She gave everybody in the whole family the same ears, just in case.
+{jolene} > Under it she wrote JOLEEN. You don't fix it.
+{judge} > There's a judge on it, too. He's green.
+[DOT hips]
+DOT proud: Ms. Okafor said mine was the best one, cause I did the most traits.
+LATER: Dot loves octopuses. That night she wants to know if her other mom likes them, too. You tell her you don't know, but you two could write to her and ask. So you do.
+END She put her other mom on the family tree
+
+== amount
+[DOT lie]
+> After that she asks you the same thing every night, right after you turn the light off.
+DOT nervous: How much do you love me?
+> If you say "so much," she gets worried. That's how much you said her other mom loved her, and her other mom gave her away.
+DOT thoughtful: But is it the kind where you give me away, or is it the kind where I stay here?
+YOU: The kind where you stay here.
+{!bigger & !lied} LATER: That's the one that works. She makes you say it every night for about two weeks, and then one night she forgets to ask.
+{lied} LATER: That's the one that works. She makes you say it every night for about two weeks, and then one night she forgets to ask. The picture's still in your closet, and she still thinks you don't have one.
+{bigger} LATER: That's the one that works. She makes you say it every night for about two weeks. And on the morning she turns eight, you get the shoebox out, like you pinky swore.
+END The kind where you stay here
+
+== breakfast
+[set kitchen morning]
+[DOT sit]
+[show plate table]
+> In the morning she eats half a waffle, and then she puts her fork down.
+DOT suspicious: How do you know she has freckles?
+{can_ask} DOT neutral: You said I can still ask you stuff.
+[show photo hand DOT]
+> So you go get the shoebox. She looks at the picture for a really long time, and the waffle gets cold.
+DOT thoughtful: You could've just said you had a picture.
+YOU: Yeah. I could've.
+END She figured it out by breakfast
+
+== eight
+[set bedroom morning]
+[music hopeful]
+> It's five months later, and it's 6:10 in the morning on her birthday. She's standing right next to your bed.
+[DOT stand]
+DOT excited: Okay, I'm eight now. You pinky swore.
+{was_there} DOT happy: And she was there, so she knows I'm eight too.
+[show photo hand DOT]
+LATER: So you go get the shoebox. She looks at the picture for a really long time. She wants to know why you didn't just show her when she was seven, and you don't have a very good answer.
+END She waited till she was eight
+
+== lid
+[set bedroom day]
+{photo} > After that she gets the shoebox down by herself sometimes. She doesn't say anything about it, but you can see somebody moved it.
+{bigger} > Her eighth birthday comes and goes. She doesn't bring it up, and you don't either.
+{!photo} > When she's twelve she finds the shoebox while she's looking for wrapping paper. She puts it back right where it was.
+YOU: What were you doing in my closet?
+[DOT shrug]
+DOT neutral: Nothing. I was just looking for tape.
+{lied} LATER: Now she knows you had a picture of her this whole time. She doesn't bring it up, and you don't either. You could go first.
+{!lied} LATER: She doesn't ask you about her other mom again for a long time. She thinks it makes you sad. You could bring it up first.
+END She stopped asking you about it

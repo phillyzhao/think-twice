@@ -1,0 +1,352 @@
+title: Weekend Four
+id: weekend-four
+region: broca
+role: colleague
+level: 2
+minutes: 5
+skills: limits, candor, judgment, calm
+cast: gwen
+set: office, evening
+notes: none
+logline: It's Friday, you're almost out the door, and your boss just walked up with one more little thing.
+before: You like Gwen. Three weekends ago there was a real emergency, so you came in. Then you came in the next weekend, and the one after that. You haven't had a day off in twenty-six days, and your couch is right where you left it.
+goal: You want this weekend off, and you don't want to blow up at your boss to get it.
+principle: Say no, and say when
+why: Every reason you give is something your boss can try to work around. A short no, plus when you can do it, is easier on both of you. It also matters who gets it instead. If your no just lands on the person who can't say no, somebody still lost their weekend.
+takeaway: You don't need a reason to want your weekend.
+mission: Say no to one small thing this week and don't explain why. Then say when you could do it.
+ifthen: When someone asks me to work the weekend | I'll say I can't, tell them when I can, and stop there
+---
+
+== start
+SPARE GWEN
+rude hurt: Wow. Okay. It's been a long week for me, too.
+huh confused: Sorry, what?
+nice tired: Thank you. You're the only person who's said that today.
+ask tired: I don't know. I don't know why they do anything.
+joke amused: Ha. Okay. I'm too tired to tell if that's a joke.
+off confused: Hang on, what are we talking about?
+quiet nervous: So is that a yes, or...?
+--
+GWEN hopeful: Oh, good, you're still here! I need a hand with something real quick, it's just a little thing.
+> It's 5:40, and you've got one arm in your coat. The little thing is a folder, and it's so full it won't close. This would be your fourth Saturday in a row.
+? Gwen's holding the folder out to you. What do you say?
+* "Is it for Monday? I've got Monday morning." <invite>
+  ~ I could do it on monday | sure, what is it | can I start it monday | let me see it, I've got time monday
+  = limits 1, judgment 1, candor 1; gwen +1; +open
+  GWEN relieved: Oh, thank god. So it's like sixty pages, but it's mostly tables.
+  # You were trying to say Monday. What she heard is that you're doing it, and you still don't know what it is.
+* "I'm so sorry, my cousin's getting married on Saturday." <lie>
+  ~ I've got a wedding | I'm going out of town | I have a family thing | I think I'm getting sick
+  = limits 1, candor 0; gwen +0; +cousin
+  GWEN warm: Oh, fun! Which cousin?
+  YOU: Um... Todd.
+  # You wanted a reason she couldn't argue with. There's no wedding and there's no Todd, so now you have to remember both of them.
+* "That's the little thing?" <joke>
+  ~ that's little? | wow, that's a small folder | what's in there, a phone book | how is that a little thing
+  = candor 2, calm 2; gwen +0; +little
+  GWEN nervous: I swear it's not that much.
+  > It's a lot. You both look at it.
+  # You didn't say yes, and you didn't say no. But she knows you saw how thick it is.
+* "I'm so sorry, I can't this weekend." <refuse>
+  ~ no, sorry, not this weekend | I'm not available | I can't do it, gwen | nope can't
+  = limits 3, candor 2, calm 1; gwen +0; +said_no
+  > She's waiting for you to say why. You don't say why.
+  GWEN surprised: Oh. Okay.
+  # That's it, that's the whole thing. It feels rude because you're used to giving a reason. She'll live.
+--
+
+== what_have_you_got
+(close GWEN)
+{open} > She puts the folder down on your desk, like that's settled.
+{!open} > She doesn't put the folder down.
+GWEN tired: It's just, you're the only one who knows how the Harlow report works. If I do it I'm gonna mess it up, and it's like six hours, maybe seven.
+{ask_for_the_money:plan} GWEN hopeful: And Hollis is gonna see who did it. You know, for July. I'm just saying.
+{ask_for_the_money:took} GWEN tired: And I did get you that raise. I'm not saying that's why I'm asking. I'm just saying.
+{little} > Harlow's your biggest customer. So no, it's not a little thing. It's your whole Saturday, and you both know it.
+{!little} > Harlow's your biggest customer. So this isn't a little thing. It's your whole Saturday.
+{cousin} -> hotel
+GWEN hopeful: What are you doing this weekend, anyway? Anything fun?
+?type All you've got planned is your couch and a book. What do you tell her?
+* "Nothing. I'm literally doing nothing, and I'm so excited about it." <honest>
+  ~ I'm doing absolutely nothing | no plans and I'm keeping it that way | I just wanna sit on my couch | I need to rest
+  = limits 2, candor 3; gwen +1; +nothing
+  GWEN tired: That sounds so nice. I can't remember the last time I did nothing.
+  # You told her the truth. Most people feel like they're not allowed to say that one. She'd kind of like to go sit there with you.
+* "I gotta clean the gutters, and I told my mom I'd come over, and my car's making this noise." <defend>
+  ~ I've got so much to do | I have errands and family stuff | I'm really busy, there's laundry and | I have a million things
+  = limits 1, candor 1; gwen +0; +reasons
+  GWEN thoughtful: Could you do the gutters on Sunday, maybe?
+  # All of that's true. But you gave her a list, and now she's trying to help you fit her thing in around it.
+* "Does anybody even need it by Monday?" <ask>
+  ~ what happens if it doesn't get done this weekend | is it really urgent | can it wait until monday | who actually needs this | when is it due
+  = judgment 3, candor 2, limits 1; gwen +1; +asked
+  > She has to think about it.
+  GWEN thoughtful: Hollis told them they'd have it Monday at nine. I don't know why nine, I think he just said nine.
+  # You asked about the work, and it turns out somebody just picked a time.
+* "Do you know how many days I've been here in a row?" <boundary>
+  ~ I haven't had a day off in almost a month | I've worked three weekends already | I need a day off | this would be four in a row
+  = limits 2, candor 2; gwen +0; +counted
+  YOU: Twenty-six.
+  GWEN guilty: Wait, twenty-six? Oh my god, is it really?
+  > She counts on her fingers. She was here for all of those, too.
+  # You gave her the real number, and she felt it. It doesn't get the report done, though, and she's more tired than you are.
+--
+-> box
+
+== hotel
+GWEN hopeful: Is there any way you could do it at the hotel? Like if they have wifi?
+?type There's no hotel, and there's no wedding, and there's no Todd. What do you tell her?
+* "I'm not going anywhere. I'm gonna sit on my couch." <honest>
+  ~ I made that up, sorry | there's no wedding | I'm just really tired, so I lied | I don't have a cousin todd
+  = limits 2, candor 3; gwen -1; +nothing, -cousin
+  GWEN confused: Wait, what about the wedding?
+  YOU: There's no wedding. I'm sorry, I panicked.
+  GWEN tired: That sounds so nice. I can't remember the last time I did nothing.
+  # That was embarrassing for about four seconds, and now you don't have to remember anything. She's also never going to believe you about a wedding again.
+* "There's no wifi, it's in, like, a barn. And I'm doing a reading, so." <lie>
+  ~ there's no wifi and I'm doing a reading | I have to give a reading | I'm doing a reading at the wedding | sorry, no wifi, and I've got a reading to do
+  = limits 1, candor 0; gwen +0; +barn
+  GWEN warm: Aw, what are you reading?
+  YOU: Um... a poem.
+  # It's working. But now there's a barn and a poem, and every time she asks you something, it gets bigger.
+* "It's a wedding, Gwen. I'm not bringing my laptop to a wedding." <refuse>
+  ~ I'm not working at a wedding | are you serious, it's a wedding | no, gwen | that's not happening
+  = limits 2, calm 1, candor 0; gwen -1
+  GWEN embarrassed: No, yeah, you're right. Sorry. I don't know why I asked that.
+  # She backed right off, so it kind of worked. But now she's saying sorry to you about a wedding you made up.
+* "When's it due?" <ask>
+  ~ is it really urgent | can it wait until monday | who actually needs this | what happens if it doesn't get done this weekend
+  = judgment 3, candor 2, calm 1; gwen +1; +asked
+  > She has to think about it.
+  GWEN thoughtful: Hollis told them they'd have it Monday at nine. I don't know why nine, I think he just said nine.
+  # You got her talking about the work, and not about the wedding. There's still a wedding, though, and you're going to have to live with that.
+--
+
+== box
+[GWEN sit]
+{nothing} > She sits down on a box of paper, and she doesn't get back up. She's been here since seven this morning.
+{counted} > She sits down on a box of paper. She's still counting. She's been here since seven this morning.
+{reasons} > She sits down on a box of paper. She's still trying to fit it in around your gutters. She's been here since seven this morning.
+{!nothing & !counted & !reasons} > She sits down on a box of paper. She's been here since seven this morning.
+GWEN tired: I already told Hollis yes. He called me when I was in the car, and I just said yes, I didn't even think about it.
+{asked} > Hollis is her boss.
+{!asked} > Hollis is her boss. He told Harlow they'd have it Monday at nine.
+> You're not great at telling him no, either. You called him once to get out of a meeting, and you ended up running it.
+> Then she looks across the office. There's one other person still here.
+GWEN thoughtful: Oh. Yeah, maybe I'll ask Emiko.
+> Emiko's 25, and she started eight months ago. She's putting her scarf on. You've never heard her say no to anybody.
+GUT let her ask | do it yourself | go show Emiko | say Monday
+?key Gwen's getting up to go give the folder to Emiko. What do you say?
+* "Can you tell her it's six hours, and she can say no?" <confront>
+  ~ be honest with her about how long it is | let her know she doesn't have to | ask her, but tell her it's okay to say no | give her a real choice
+  = candor 2, judgment 1; gwen +0; +emiko
+  > Gwen goes over there and tells her all of it, six hours, she can say no. "Sure," Emiko says, before Gwen's even done.
+  # That was the fair way to ask somebody. But you've never heard Emiko say no to anybody, and she wasn't going to start with your boss.
+* "I'll come in tomorrow till noon. Not Emiko." <comply>
+  ~ fine, I'll do it | no, leave her alone, I'll do a few hours | okay, okay, just the morning | don't give it to emiko, I'll do it
+  = limits 0, candor 1; gwen +2; +came_in
+  {cousin} GWEN confused: Wait, what about the wedding?
+  {cousin} YOU: It's, um, it's not till four.
+  GWEN relieved: Are you sure? It's only the morning, I promise.
+  # You were sticking up for Emiko, and that's a good reason. It's also how you got the last three.
+* "What if it's Monday at noon?" <inform>
+  ~ I'll do it monday morning | can it be noon instead of nine | I can start early monday if you move the deadline | they'll have it by lunch on monday
+  = limits 2, judgment 3; gwen -1
+  GWEN annoyed: I can't, I already told him nine.
+  # It's still a no. It's just a no that somebody can do something with. She's not there yet.
+* "I'll show her tomorrow. Then there's two of us." <invite>
+  ~ let me teach her | I can train emiko on it | we'll do it together | I'll sit with her tomorrow and show her how it works
+  = judgment 1, candor 1; gwen +2; +came_in, +taught
+  {cousin} GWEN confused: Wait, what about the wedding?
+  {cousin} YOU: It's, um, it's not till four.
+  GWEN happy: Really? Oh my god, that'd be amazing.
+  YOU: Just the morning, though.
+  # That's a smart thing to do on a Tuesday. On a Saturday it's just two people who don't get to go home.
+--
+{came_in} -> saturday
+{emiko} -> sunday
+
+== nine
+[GWEN stand]
+> She's still looking at Emiko.
+? She says it can't be noon, because she already told Hollis nine. What do you say?
+* "You gotta say no to him. Just one time." <lecture>
+  ~ this is really hollis's fault | you should push back on him | you have to learn to say no | stand up to him
+  = candor 2, limits 0; gwen -1; +emiko
+  GWEN tired: Yeah, I know. It's not that easy, though.
+  > She picks the folder up and goes over to Emiko's desk.
+  # You're right, and she knows it. But it's almost six on a Friday, and she can't do anything with that right now.
+* "I'll call him. Give me two minutes." <act>
+  ~ let me talk to hollis | I'll ask him for you | want me to call hollis | I'll handle it
+  = candor 2, calm 1, judgment 0; gwen +1; +came_in, +called_him
+  > Hollis picks up on the second ring. "I love it," he says. "You're a lifesaver. So, Monday at nine?" You say yes. You really don't know how that happened.
+  # You were trying to do the hard part for her, and that was nice of you. But you've called Hollis to get out of something before, and it went just like this.
+* "You should just ask him. He might say yes." <fix>
+  ~ so ask him if noon's okay | just ask hollis | send him a text and see | ask him, the worst he can say is no | you could just ask
+  = judgment 3, candor 2, limits 1; gwen +1
+  GWEN confused: Just... ask him?
+  > She honestly hadn't thought of that.
+  # You didn't tell her how to run her life. You gave her one thing to go say.
+* "Then I guess it's gonna be late. I'm sorry, Gwen, I can't." <refuse>
+  ~ it's gonna have to be late | noon is what I've got | I'm still saying no | I can't do nine
+  = limits 3, candor 1; gwen -1; +stuck_to_it
+  > She looks at you for a while. Neither of you says anything. Then she writes "noon??" on the front of the folder.
+  # That was really uncomfortable, and you didn't fill it up with reasons. She figured out the rest by herself.
+--
+{came_in} -> saturday
+{emiko} -> sunday
+> You go home.
+
+== sunday
+[set livingroom day]
+[music none]
+{emiko} > It's Sunday, three o'clock. You're on the couch with your book, but you keep thinking about Emiko.
+{!emiko} > It's Sunday, three o'clock. You haven't done anything since Friday, and it's great.
+[sound buzz]
+[GWEN texts]
+{cousin} > It's a text from Gwen. "Sorry to bug you at the wedding!! Where do we keep the Harlow tables?"
+{!cousin & emiko} > It's a text from Gwen. "Quick q!! Where do we keep the Harlow tables? Emiko can't find them"
+{!cousin & !emiko} > It's a text from Gwen. "Quick q!! Where do we keep the Harlow tables? I just wanna look at them before tomorrow"
+? It's your day off, and it'd take you like a minute to answer. What do you do?
+* "Harlow folder, under T. Need anything else?" <invite>
+  ~ tell her, and ask if she needs anything else | call her | reply and offer to help | tell her I can hop on for a bit
+  = limits 0, judgment 0, calm 1; gwen +1; +hopped_on
+  > She does. The next time you look up it's 6:20, and you're still on your laptop.
+  {cousin} > She asks how you're doing all this from a wedding. You tell her it's a really long reception.
+  # Answering her took a minute. It was "need anything else?" that took the whole afternoon.
+* "Harlow folder, under T. See you Monday!" <comply>
+  ~ it's in the shared folder, talk monday | under T in the harlow folder | short answer, then put the phone away
+  = limits 2, candor 2, judgment 2; gwen +1
+  > She sends you a thumbs-up, and that's it. You go back to your book.
+  # You gave in a little, and it cost you eleven seconds. "See you Monday" did the rest.
+* "Can it wait till tomorrow? I'm off today." <boundary>
+  ~ not today, gwen | I'm off today, can we do this tomorrow | ask me on monday | I'll look tomorrow
+  = limits 2, candor 2; gwen +0; +flipped
+  > "Of course!! Sorry!!" Ten minutes later it buzzes again. "Found them!!" And then, "Sorry, ignore that!!"
+  # That's a good, clear answer, and most of the time it's the right one. But this was one line, and it turned into ten minutes and three more texts.
+* Flip your phone over and leave it. <wait>
+  ~ ignore it | I'll answer on monday | leave it | don't look at it
+  = limits 3, calm 1; gwen +0; +flipped
+  > Ten minutes later it buzzes again. "Found them!!"
+  # It bugged you the whole ten minutes. But people figure out a lot of this stuff if you let them.
+* "Gwen, it's Sunday. Can you please stop texting me?" <confront>
+  ~ stop texting me on a sunday | this is my day off | please respect my weekend | it's the weekend
+  = limits 2, calm 0, candor 1; gwen -2; +told_off
+  > She's typing for a really long time. Then it says, "Of course. Sorry. Sorry!!"
+  # It's your day off, so fair enough. But all she asked was where a file is, and now she feels terrible.
+--
+[GWEN exit]
+{emiko} -> scarf
+{cousin} -> todd
+{hopped_on} -> couch
+-> monday
+
+== saturday
+[set office day]
+[music none]
+{taught} > So now there are two of you in the office on a Saturday. Emiko gets how it works in about an hour. After that there's just a lot of it, and at noon you're both only halfway done.
+{!taught} > So here you are on a Saturday, at the office, doing tables. It's noon now, and you're only halfway done.
+{called_him} > You told Gwen you'd give it the morning. You keep thinking about how nice Hollis was on the phone.
+[sound buzz]
+[GWEN texts]
+> It's a text from Gwen. "How's it going?? Are you almost done?"
+? You came in for the morning, and the morning's over. What do you do?
+* "It's noon, so I'm gonna go. I got to page thirty." <boundary>
+  ~ I said just the morning | I'm heading out | that's it for today | the rest can wait till monday
+  = limits 3, candor 1; gwen +0; +left_at_noon
+  > She's typing for a while. Then it says, "ok no that's fair. Thank you!!"
+  # You said the morning, and you meant the morning. But she told you on Friday what happens if she does the rest of it.
+* "Give me till one. I'm so close." <comply>
+  ~ just finish it | stay and finish | might as well get it done now | one more hour
+  = limits 0, judgment 1; gwen +1
+  > You finish it at ten past four. You forgot to eat lunch.
+  # It's easier to just finish it. That's probably what you told yourself the last three weekends, too.
+* "Can you come in? I'll show you how it works." <ask>
+  ~ come help me with it | I need you to come in, too | if you come we can finish by two | come do the other half
+  = candor 2, judgment 3, limits 1; gwen +0; +she_came
+  {!taught} > She's there in twenty minutes, in sweatpants, with donuts. You show her how it works. You're both out of there by two.
+  {taught} > She's there in twenty minutes, in sweatpants, with donuts. You and Emiko show her how it works. You're all out of there by two.
+  # That took some nerve, asking your boss to give up her Saturday. But she said it herself: you're the only one who knows how it works. Now you're not.
+* "I said the morning. This is four weekends in a row." <confront>
+  ~ this is so unfair | you keep doing this | this is the fourth weekend in a row | I'm really mad right now
+  = limits 1, candor 2; gwen -2
+  > She calls you right away and says sorry like eight times. Then you finish it anyway. It's ten past four.
+  # You've got every right to be mad, and you told her. And then you stayed.
+--
+[GWEN exit]
+{taught} -> scarf
+{left_at_noon} -> half_back
+{she_came} -> half_back
+{cousin} > If there was a wedding, you'd be missing it right now.
+-> weekend_person
+
+== monday
+[set office morning]
+[music hopeful]
+> It's 7:58 on Monday morning. Gwen's standing at your desk with two coffees.
+{told_off} > One of them's for you. She says it's for yesterday.
+{stuck_to_it} GWEN amused: I was so mad at you on Friday, like, for a whole hour.
+GWEN amused: So I asked him if noon was okay, and you know what he said? He said, "Fine."
+GWEN confused: That's it, that's all he said! And I've been killing myself over this stuff for like a month.
+{said_no & !reasons} GWEN amused: I did your thing, too, where you say you can't and then you stop talking.
+{open} GWEN amused: You did say yes at first, you know. I thought I had you.
+{little} GWEN amused: And okay, fine, it wasn't a little thing.
+{counted} GWEN tired: Also, it was twenty-seven. I went back and counted.
+{flipped} GWEN embarrassed: And sorry about the text. They were under T the whole time.
+{asked} GWEN thoughtful: I asked him why nine, and there was no reason, he just picked it.
+{reasons} GWEN warm: Did you ever get to the gutters?
+{nothing} GWEN warm: How was doing nothing?
+> You do the whole report that morning. It takes you three and a half hours. On a Saturday it always took you seven.
+LATER: On Thursday Hollis takes somebody out to dinner with the people from Harlow. It's Bram. "He's always around," Hollis says. You'd still pick the couch.
+END You got your weekend back
+
+== half_back
+[set office morning]
+[music none]
+{left_at_noon} > It's Monday morning. Gwen did the other half herself last night, and she looks like it. She messed up most of it, just like she said she would, so you do it over.
+{she_came} > It's Monday morning, and the report's on Hollis's desk. There's a donut on yours.
+{cousin & left_at_noon} GWEN confused: I thought you had a wedding.
+{cousin & left_at_noon} > You tell her it got moved. She says that's so sad for Todd.
+{cousin & she_came} > She doesn't ask about the wedding. You can tell she figured it out.
+{!cousin & left_at_noon} GWEN tired: I mean, you did say just the morning. So, okay.
+{!cousin & she_came} GWEN tired: I had no idea it was that bad. Like, why didn't you tell me it was that bad?
+LATER: The next Friday she comes by at 5:40 again. She looks at your coat, and she looks at the folder. "Never mind," she says.
+END You got your Sunday back
+
+== todd
+[set office morning]
+> It's Monday morning, a little before eight.
+GWEN happy: Hey, how was the wedding?
+{!barn} > You tell her it was great. You say it rained a little, but they had a tent. You say your aunt danced all night.
+{barn} > You tell her it was great. You say the barn was so pretty, and everybody cried when you read the poem.
+GWEN warm: Aw, that sounds fun.
+{hopped_on} > The report's on her desk. You did most of it yesterday, during the wedding.
+{!hopped_on} > Then she hands you the folder. She asked Hollis, and noon was fine.
+LATER: The next week she asks you how Todd's doing. You tell her they're having a baby. You keep a note in your phone now so you don't forget what you told her.
+END Now you have a cousin named Todd
+
+== scarf
+[set office morning]
+> It's nine o'clock on Monday. The report's on Gwen's desk, and it's perfect.
+{!taught} > Emiko's at her desk in the same sweater she had on Friday. She looks wiped out.
+{hopped_on} > You helped for three hours on Sunday. Emiko did everything else.
+{!taught} GWEN thoughtful: She was so nice about it. I asked her, and she just goes, "Sure."
+{!taught} > That's what you said, too, the first time.
+{taught & left_at_noon} > You left at noon on Saturday. Emiko didn't know she could.
+{taught & she_came} > You were all out of there by two on Saturday. Emiko thanked you for teaching her.
+{taught & !left_at_noon & !she_came} > You two finished it at ten past four on Saturday. Emiko thanked you for teaching her.
+{taught} GWEN relieved: So now I don't have to keep asking you! I feel so much better about it.
+{cousin} > Then Emiko asks you how your cousin's wedding was. She says it sounded really fun.
+LATER: Emiko does the next weekend, and the one after that. Then she asks you, really politely, how you got out of it.
+END Now it's Emiko's weekend
+
+== couch
+[set office morning]
+> It's Monday morning. The report's already done, because you did most of it yesterday from your couch.
+GWEN happy: Oh my god, you're the best. I barely even had to ask.
+> She's right. You got out of it on Friday, and then you worked on Sunday anyway.
+
+== weekend_person
+LATER: The next time somebody from Harlow's in the building, Gwen introduces you. "This is my weekend person," she says. She means it as a compliment.
+END You're the weekend person now

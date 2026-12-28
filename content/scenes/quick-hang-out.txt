@@ -1,0 +1,105 @@
+title: We Should Hang Out Sometime
+id: quick-hang-out
+region: faces
+role: friend
+level: 2
+minutes: 2
+quick: yes
+skills: notice, candor, limits
+cast: man(Neil: glasses brown)
+set: train, evening
+notes: none
+logline: A guy you used to work with says you two should hang out sometime. Then he gets out his calendar.
+before: You and Neil sat across from each other for two years. He's a nice guy, and he can talk about gutters for an hour. That was four years ago, and your evenings are pretty full now.
+goal: You want to get off this train without promising something you won't do.
+principle: Give him a day, or give him a no
+why: "Sometime" is polite, and most people hear it that way. You can tell when somebody doesn't, because they ask when. A real day is nice, and a real no is okay, too. It's the maybe that people wait around for.
+takeaway: Neil can do something with a yes or a no. He can't do anything with "sometime."
+mission: Think of somebody you keep saying "we should hang out" to. Send them a day, or stop saying it.
+ifthen: When I'm about to say "we should hang out sometime" | I'll pick a day or I won't say it
+---
+
+== start
+SPARE MAN
+rude hurt: Oh. Okay, wow.
+huh confused: Sorry, it's really loud in here.
+nice happy: Aw, thanks! You, too!
+ask thoughtful: You know what, I have no idea.
+joke amused: Ha! You're still so funny.
+off confused: Oh, um, okay!
+quiet nervous: So, anyway. Yeah.
+--
+MAN excited: Oh my god, hey, it's Neil, from the old office!
+> You're on your way to meet a friend for dinner, and the next stop's yours. It's Monday, and you've got something every night this week but Friday.
+MAN happy: We should totally hang out sometime, like, for real!
+? You've got about a minute. What do you say to Neil?
+* "I'd like that. How've you been?" <ask>
+  ~ how are you | what's new | yeah, totally, we should | what are you up to these days
+  = notice 2, candor 1, limits 0; man +1
+  MAN warm: Good, good, I mean, I got divorced, but good.
+  # That was warm, and you found out something real. But you also told him you'd like to, and he's going to take you up on it.
+* "People always say that, and nobody does it." <honest>
+  ~ everybody says that | yeah, but nobody ever means it | we both know we won't | I always say that and I never do it
+  = notice 1, candor 3, limits 1; man +1
+  MAN amused: I know, right? I can never tell if people mean it!
+  # It was a little blunt, and he wasn't mad at all. Now you know this isn't small talk to him.
+* "I'm pretty slammed till June, but after that, sure." <deflect>
+  ~ things are crazy right now | maybe after the holidays | when things calm down | I've got a lot going on
+  = notice 0, candor 1, limits 1; man +0
+  MAN thoughtful: Oh, totally, same, it's been crazy.
+  # That was supposed to be a nice way to say no. He didn't hear a no.
+* "Yeah. Text me." <lie>
+  ~ hit me up | for sure, text me sometime | you've got my number | shoot me a text
+  = notice 0, candor 0, limits 0; man -1; +march
+  MAN neutral: I did, back in March. It's cool, though.
+  # You forgot all about that text. He didn't.
+--
+[MAN text]
+[show phone hand MAN]
+> He gets his phone out and opens his calendar. There's nothing on it. He keeps scrolling, and there's still nothing on it.
+{march} MAN nervous: But for real this time, I'm free Thursday, or Friday, or whenever.
+{!march} MAN hopeful: I'm free Thursday, or Friday, or, like, whenever.
+?key The train's slowing down for your stop. What do you tell him?
+* "Thursday at seven. Tacos." <invite>
+  ~ let's do thursday | thursday works | okay, thursday at seven | tacos on thursday?
+  = notice 1, candor 1, limits 0; man +2; +thursday
+  MAN excited: Thursday at seven, I'm writing it down!
+  # You gave him a real day, and that's nice. It's the wrong one, though. You've got something on Thursday.
+* "I'm not gonna do it, Neil. It's good to see you, though." <refuse>
+  ~ I don't think I can, sorry | honestly, I'm not looking to hang out | no, but I'm glad I saw you | I can't, I've got too much going on
+  = notice 1, candor 3, limits 3; man -1; +no
+  MAN surprised: Oh, huh, okay. Nobody ever just says it like that.
+  # That was hard to say, and it's true. He's not going to be checking his phone all week.
+* "I'll text you Sunday." <lie>
+  ~ let me look at my week, I'll text you | I'll get back to you | let me check my calendar | I'll let you know
+  = notice 1, candor 0, limits 0; man +1
+  MAN happy: That's great, I'll keep my phone on!
+  # That got you off the train. And he's really going to keep his phone on.
+* "Friday at seven. Tacos." <invite>
+  ~ let's do friday | friday works | okay, friday at seven | tacos on friday?
+  = notice 3, candor 3, limits 2; man +3; +date
+  MAN excited: Friday at seven, I'm writing it down!
+  # It's one evening, and it's the one you've really got. You have to actually go, though.
+--
+{date & march} -> still
+{date} -> friday
+{no} -> said
+
+== wait
+{thursday} > The doors close behind you. Then you remember what's on Thursday. Through the window you can see him typing it in.
+{!thursday} > The doors close behind you. Through the window you can see him looking at his phone, and he's smiling.
+END He thinks that was a yes
+
+== friday
+> The doors open. You can see his calendar from here. It says TACOS, all in capitals, and it's the only thing on there.
+END Friday at seven
+
+== still
+MAN suspicious: Okay, but you're actually gonna come, though, right?
+> You say yes, and the doors close. He's still looking at you through the window.
+END He's not so sure you'll come
+
+== said
+[hide phone]
+> The doors open. He waves at you through the window, and he puts his phone away.
+END You told him no

@@ -1,0 +1,317 @@
+title: The Scale
+id: the-scale
+region: precuneus
+role: parent
+level: 1
+minutes: 6
+skills: notice, empathy, candor, repair
+cast: cal
+set: bedroom, evening
+notes: A teenage boy who has stopped eating lunch, and how a family talks about bodies. No numbers, weights or methods.
+help: ed, 988
+whatif: In this one, Cal's been skipping lunch, and nobody's noticed.
+logline: You just found the bathroom scale under your 15-year-old's bed. And the school says he hasn't been buying lunch.
+before: Cal is your son. He's 15, and he runs cross-country. Lately he's been quiet, and he wears the same big hoodie every day, even when it's hot out. This week the school emailed you that he hasn't bought lunch since the first week of school. You figured it was a mistake.
+goal: You want to find out if he's okay, and you want to get him some help if he isn't.
+caution: Punishing a kid over food, making deals about it, or guarding his plate on your own usually makes something like this worse. He'll mostly get better at hiding it. What helps is staying calm, eating with him, and getting him to a doctor, who can tell you what to do about meals. You can still go the strict way in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you might want to make a rule, like finishing his plate. With something like this, making up food rules on your own usually backfires. Sit down with him first, and ask his doctor about the food part.
+easy: You lean easygoing, so you'll probably want to tell him he looks great and promise to keep it quiet. He needs you to do one thing he won't like, and that's calling his doctor.
+away: You lean hands-off, so it'd be easy to believe him when he says it's fine. It might not be. Stay in the room a little longer than you normally would.
+steady: You'll probably stay calm, and that helps him a lot. Listen to the words he uses about food, too, and think about where he got them.
+principle: Watch how you talk about your own body
+why: Boys have trouble with food too, and people miss it because nobody thinks to ask. Kids learn how to talk about a body from the people they eat with. And comments about looks, even nice ones, keep it about looks. If you're ever worried about a real kid, call their doctor. You don't have to be sure.
+takeaway: He didn't need a talk about food. He needed you to sit down, eat with him, and call his doctor.
+mission: For one whole day, don't say anything about anybody's body. That includes yours.
+ifthen: When I'm about to say something mean about my own body | I will think about who's listening
+---
+
+== start
+SPARE CAL
+rude hurt: Okay. Wow.
+huh confused: What?
+nice embarrassed: I'm fine. You don't have to do that.
+ask tired: I don't know. It's not that deep.
+joke hurt: That's not funny.
+off confused: What does that have to do with anything?
+quiet anxious: Can you stop looking at me like that?
+--
+(wide)
+[CAL stand]
+[show mess floor]
+[show laptop table]
+[show bareplace wall]
+CAL suspicious: Um, why are you in my room?
+> It's like ninety degrees up here. You just wanted the good scissors, and then your foot hit the scale. It's supposed to be next to the tub.
+{far_cal} CAL cold: You never come in here.
+{style_strict} > In your house, everybody finishes what's on their plate. Lately he keeps asking if he can eat in his room.
+{style_easy} > A couple of times lately he's said he wasn't hungry for dinner, and you said okay, no problem.
+{style_away} > You've been getting home late, so you don't really know what he's been eating.
+{style_steady} > You eat dinner together most nights. You'd noticed he wasn't eating much, and you were waiting for him to say something.
+? He just asked why you're in his room, and he saw you find it. What do you do?
+* Push it back under the bed. <withdraw>
+  ~ pretend I didn't see | I don't mention it | change the subject | put it back and get up
+  = empathy 1, notice 1; cal +0; +hid_it, ^away
+  > He watches you do it. Neither of you says anything about it.
+  # You didn't want to embarrass him. But now you're both pretending it isn't there, and he's better at that than you are.
+* "What's this doing under here?" <interrogate>
+  ~ is this yours? what's it doing under here? | why is the scale in here | what's this doing under your bed | what are you doing with this | explain this
+  = candor 2; cal -1; +whyscale, ^strict
+  CAL neutral: I don't know. It's for a school thing.
+  # It's a fair question. But when you ask a teenager something like that, you usually get whatever answer makes you stop asking.
+* "I was looking for the good scissors." <honest>
+  ~ I'm not snooping, I need the scissors | I was just looking for the scissors | do you have the scissors | have you seen the scissors
+  = empathy 2, notice 2, candor 2; cal +2; +scissors, ^easy
+  CAL confused: They're in the bathroom.
+  YOU: Oh. Okay. Well, that makes sense.
+  # He asked you why you were in there, so you told him. It sounds like you're ducking it. But the scale's still right there on the floor, and you're not mad, and you're not leaving.
+* "Are you okay?" <ask>
+  ~ is everything okay | talk to me | I'm always here for you | what's going on with you | is something wrong | you can tell me anything
+  = empathy 2; cal +0; +anything, ^easy
+  CAL cold: Yeah. I'm fine.
+  # You meant it, and he knows you did. But that's a lot to answer with the scale right there between you. So he said what everybody says.
+* Sit down next to it, and wait for him to say something. <wait>
+  ~ I sit down | I sit on the floor | hey, sit with me a minute | don't say anything
+  = empathy 2, notice 1; cal +0; +sat, ^steady
+  > You sit. He looks at the scale, and then he looks at you, and then he looks at the scale.
+  CAL anxious: Can you stop looking at me like that?
+  # You wanted to give him room. But he'd asked you a question, and you just sat down and looked at him. That's scary when you've got something under your bed.
+--
+{hid_it} > You sit down on the edge of his bed, right on top of it.
+{whyscale} > You wait, in case there's more. There isn't.
+{anything} > He looks at the bed, and then he looks at you.
+{sat} > You look at his desk for a while.
+{scissors} > You don't get up. You're sitting on his laundry, and the scale's right next to you.
+
+== good
+[CAL shrug]
+YOU: So the school emailed me. They said you haven't been buying lunch.
+CAL neutral: Cause it's at eleven-forty. Nobody's hungry at eleven-forty, that's basically breakfast.
+{style_away} CAL neutral: I kinda figured you wouldn't notice.
+CAL neutral: And I was really bad this weekend, so I'm just being good. It's fine.
+> He means he had pizza on Saturday. He kind of laughs when he says it, and he looks at the door.
+> You look at the wall by his bed. The picture from the lake always hung right there, all of you on the dock.
+LOOK 3 He says it's fine. What tells you it isn't?
+* He was "bad," so now he's "being good." ! @said
+  = notice 3
+  # You say that pretty much every Sunday. You say it to be funny, and everybody laughs, and he's sitting right there.
+* He had pizza on Saturday. @said
+  # So did the whole team. One pizza doesn't tell you anything.
+* He's got his hoodie on, and it's hot in here. ! @clothes
+  = notice 2
+  # He's been in it every day for weeks. That's a lot of work, being that hot on purpose.
+* There are clothes and papers all over the floor. @mess
+  # It's looked like that since he was eleven. It doesn't mean anything.
+* The picture from the lake isn't up anymore. ! @bareplace
+  = notice 3
+  # It's from August. He took it down because he didn't want to look at it.
+* He looks at the door when he says it. @said
+  # He wants you to leave his room. So does every other fifteen-year-old.
+--
+?type He's been skipping lunch for weeks, and he calls it "being good." You say that about yourself every Sunday. What do you say?
+* "You're not fat, bud." <minimize>
+  ~ you're so skinny, though | you're skinny | you don't need to diet | you've got nothing to worry about | there's nothing of you | but you're not fat
+  = candor 1; cal -2; +graded, +skinny, ^easy
+  CAL hurt: Okay, so what if I was?
+  # You were trying to make him feel better. But what he heard is that it'd be bad if he was, and that you checked.
+* "You got that from me, didn't you?" <own>
+  ~ I say that | that's what I say about myself | you learned that from me | that "I was bad" thing, that's me
+  = candor 3, notice 3; cal +2; +fromme, ^steady
+  > He looks right at you for the first time since he walked in.
+  CAL neutral: I mean, yeah. You say it like every Sunday.
+  # You figured out where he got it. He's known the whole time.
+* "So where do you go? Like, at lunch?" <ask>
+  ~ what happens at lunch | where do you go | tell me about lunch | what's the cafeteria like | what's lunch like
+  = empathy 3, notice 3, candor 1; cal +3; +library, ^steady
+  > He looks at the door. Then he sits down.
+  [CAL sit]
+  CAL embarrassed: I just go to the library. I always get the same book, so the librarian thinks I'm like, super into the Ottoman Empire.
+  CAL tired: It's just so loud in the cafeteria, and there's nowhere to sit, and everybody can see you eating. I don't know. It's dumb.
+  # You asked about lunch, and you didn't ask about his body. That's something he can actually answer.
+* "You've got practice every day, bud. A body needs lunch." <inform>
+  ~ I'm worried, you need to eat something | you have to eat | food is fuel | skipping meals is bad for you | you need protein | you're growing | you've got practice every day
+  = candor 2; cal -2; +fuel, ^strict
+  CAL annoyed: I know what food is.
+  # You're worried, and you're right. But he knows all that. He probably thinks about food more than anybody in this house, and that's part of the problem.
+--
+
+== lake
+[music tender]
+(close CAL)
+{skinny} > He doesn't say anything for a long time. You don't leave. Then he gets the picture from the lake out of his drawer.
+{fromme} > He gets the picture from the lake out of his drawer and holds on to it.
+{library} > He's quiet for a while. Then he gets the picture from the lake out of his drawer.
+{fuel} > He looks at the ceiling. You don't leave. After a while he gets the picture from the lake out of his drawer.
+[show photo hand CAL]
+{hid_it} CAL embarrassed: You can stop pretending. I know you saw the scale.
+CAL neutral: It's not even a big thing. It was just that picture from the lake, and then I kept thinking about it.
+CAL neutral: You like, zoomed in on yourself, and you made this noise, and you were like, oh my god, delete that. So then I zoomed in on me.
+? He's talking about something you did in August, and he says he kept thinking about it. What do you say?
+* "This is my fault." <apologize>
+  ~ I did this to you, I'm so sorry | this is all because of me | I feel awful | I'll never forgive myself | I've ruined you
+  = repair 1, candor 1; cal -1; +flooded, ^easy
+  > You say it, and then you're crying.
+  CAL anxious: No, it's not, don't... {Parent}, it's fine. I'm fine. Please don't cry.
+  # Some of it's true, and you meant it. But now he's the one taking care of you.
+* "Yeah, I did do that, and I'm gonna stop doing that." <own>
+  ~ I'm gonna stop doing that | that noise was about me and it was wrong | I'm going to stop talking like that | I shouldn't have done that
+  = repair 3, candor 3; cal +2; +quit, ^steady
+  CAL thoughtful: It was kind of a bad noise.
+  YOU: What'd it sound like?
+  [CAL laugh]
+  CAL amused: Like, ugh. Like you stepped in something.
+  # You said you did it, and that you're going to stop. That's really good, and you should. But he said he "kept thinking about it," and you two ended up talking about the noise.
+* "Everybody does that with pictures." <defend>
+  ~ it's just a thing people say | I didn't mean anything by it | it was a joke | everyone hates pictures of themselves | I was just kidding
+  = candor 1; cal -2; +everybody, ^away
+  CAL cold: Okay.
+  # Everybody does do that. That's how he learned to look at a picture of himself and just see what's wrong with it.
+* "I hate every picture of me, too. I always have." <disclose>
+  ~ I feel the same way about myself | I've never liked how I look | it runs in the family | I know exactly how you feel
+  = candor 3; cal -1; +me_too
+  CAL sad: Yeah. I know. You say it every time.
+  # You told him something true, so he wouldn't be the only one. But he already knew it. That's the noise he's been hearing his whole life.
+* "What's it been like since then?" <ask>
+  ~ how have you been feeling since then | what's that been like for you | do you think about it a lot | is it like that all the time | thinking about it how
+  = empathy 3, notice 3, candor 1; cal +3; +asked, ^steady
+  CAL ashamed: I don't know. It's just, once you notice something, that's all you can see. Now I can't even look at that picture.
+  YOU: I'm sorry about the noise.
+  CAL neutral: It's okay.
+  # He said he kept thinking about it, so that's what you asked about. He's probably never told anybody that. The sorry could wait one minute, and it was better there.
+--
+
+== thing
+{flooded} > You get it together. It takes you a minute, and he waits.
+{quit} > It gets quiet again, but it's an okay kind of quiet.
+{everybody} [hide photo]
+{everybody} > He puts the picture back in the drawer, face down.
+{asked} > He's holding the picture by the edges.
+{me_too} > You both look at the picture. Neither of you says who you're looking at.
+CAL anxious: Are you gonna make this like, a whole thing? Can we just not tell anybody?
+{style_strict} CAL anxious: Like with a bunch of rules?
+{style_easy & !flooded} CAL anxious: And don't cry or anything.
+{style_steady & !flooded} CAL nervous: You're doing your like, calm voice, so I know you're freaking out.
+GUT promise | call the doctor | hug him | "yes"
+?key He's asking you not to tell anybody. What do you say?
+* "What would make lunch easier?" <ask>
+  ~ how can we make lunch easier | is there somewhere else you could eat | what would help | what do you need
+  = empathy 3, notice 2; cal +2; +chess, ^steady
+  CAL thoughtful: I mean, Mr. Park lets the chess kids eat in his room.
+  YOU: Do you play chess?
+  CAL amused: No, but I could be really bad at chess.
+  # He came up with that himself, so he might actually do it. But he asked you something, and you didn't answer it. He still needs a doctor, and now you'll have to bring it up again.
+* "Okay. Two weeks, and you eat lunch." <comply>
+  ~ okay, just us, but you have to eat lunch | I won't tell anyone | promise me you'll eat | we don't have to do anything about it | it stays in this room | just between us
+  = empathy 1; cal +1; +promised, ^easy
+  CAL relieved: Yeah. Okay. I promise.
+  # It sounds like a fair deal, and he meant that promise. But he hasn't bought lunch since the first week of school. He can't just decide to be okay, and this kind of thing gets worse when nobody else knows about it.
+* "I can't keep this one, bud. I'm calling your doctor." <boundary>
+  ~ I can't keep this one to myself | no, I can't promise that | I'm calling your doctor in the morning | we're going to see the doctor | I'm making an appointment and I'll be there | no, we have to tell your doctor | I can't keep this one a secret
+  = candor 3, empathy 3, repair 2; cal +0; +doctor, ^steady
+  CAL furious: I knew it! I knew I shouldn't have said anything!
+  YOU: I know. First thing in the morning.
+  CAL annoyed: I'm gonna hate it so much.
+  # Most of the time you can let him have his secrets. Not this one. Doctors see this in boys a lot more than people think, and it's much easier to help early.
+* "You've got a checkup in January. We'll bring it up then." <deflect>
+  ~ let's ask at your next checkup | we'll see how it goes | the doctor can look at it when you go in | let's wait and see | it can wait till january
+  = candor 1, empathy 1; cal +0; +january, ^away
+  CAL relieved: Okay. Yeah.
+  # You're going to tell his doctor, and that's right. But January's a long way off, and he hasn't bought lunch since the first week of school. This kind of thing gets worse while you wait.
+* "Okay. We'll eat every meal together for a while." <escalate>
+  ~ I'm gonna sit with you at every meal | I'm going to watch you eat | you're not leaving the table until you finish | I want to see your plate | I'm checking on you from now on
+  = candor 1, empathy 1; cal -3; +watched, ^strict
+  CAL furious: So you're just gonna stare at me while I eat? That's literally the worst thing you could do!
+  # You're scared, and you want to be next to him. A doctor might even tell you to do that. But on your own, it's just you watching his plate, and he's already good at hiding it.
+--
+
+== kitchen
+[set kitchen night]
+[CAL sit]
+[show plate table]
+{watched} > It takes him half an hour to come downstairs, and he doesn't look at you. You make two grilled cheese sandwiches and cut them in triangles.
+{doctor} > He comes down after a while. He's still mad. You make two grilled cheese sandwiches and cut them in triangles, and you don't talk about the doctor.
+{promised} > It's past seven, and nobody's made dinner. You make two grilled cheese sandwiches and cut them in triangles, the way he liked it when he was six.
+{january} > It's past seven, and nobody's made dinner. You make two grilled cheese sandwiches and cut them in triangles, the way he liked it when he was six.
+{chess} > It's past seven, and nobody's made dinner. You make two grilled cheese sandwiches and cut them in triangles, the way he liked it when he was six.
+? He takes one little bite. Then he looks at your plate. What do you do?
+* Cut yours in half. "I had a huge lunch." <deflect>
+  ~ I shouldn't, but okay | I'm trying to be good | I'll have a salad | I'm not that hungry | I'm just gonna have half
+  = candor 1; cal -2; +half
+  {quit} CAL neutral: You said you were gonna stop doing that.
+  > He cuts his in half, too, and pushes half away.
+  # You didn't even think about it. You've been saying stuff like that for years, and he hears it every time.
+* Eat your whole sandwich, crusts and all. <act>
+  ~ I just eat my sandwich | I eat the crusts too | I finish mine and talk about something else | eat with him and don't say anything
+  = notice 3, repair 3, empathy 1; cal +3; +whole, ^steady
+  > He looks at your plate for a while. Then he eats most of his.
+  # He was waiting to see if you'd eat. That did more than anything you could've said.
+* "That's good, bud. Good job." <praise-person>
+  ~ it's good to see you eat | good job eating | I'm so proud of you | see, that wasn't so hard | tell him you're proud of him
+  = empathy 1; cal -1; +goodjob, ^easy
+  CAL embarrassed: Oh my god, please don't say good job.
+  > He puts the sandwich down.
+  # You're happy, and he can tell. But he just wants it to be a regular sandwich.
+* Take yours to the living room, so he can eat in peace. <withdraw>
+  ~ leave him alone with it | give him some space | go in the other room | don't watch him eat | let him eat by himself
+  = empathy 2; cal -1; +left_him, ^away
+  [CAL exit]
+  > When you come back, he's gone up to his room. There's one bite out of his sandwich.
+  # Nobody likes being watched while they eat, so that makes sense. But he was looking at your plate. He wanted to see what you'd do with yours.
+* Ask him what he's reading. <deflect>
+  ~ tell me about the ottomans | tell me something from school | talk about something that isn't food | what's going on with your friends
+  = notice 2, empathy 2, candor 1; cal +2; ^steady
+  {library} CAL amused: I actually read the Ottoman book. They had this guy whose whole job was wrapping the Sultan's turbans.
+  {!library} CAL amused: There's this book about the Ottoman Empire. They had a guy whose whole job was wrapping the Sultan's turbans.
+  > He tells you all about the turban guy. He eats a little while he talks. He keeps checking your plate, though. You haven't touched it.
+  # You gave him something else to think about, and it helped. But he looked at your plate, and you forgot to eat.
+--
+{promised} -> coats
+{january} -> coats
+{watched} -> coats
+{chess} -> waiting
+{skinny} -> waiting
+{me_too} -> waiting
+{flooded} -> waiting
+{everybody} -> waiting
+{half} -> waiting
+{goodjob} -> waiting
+{left_him} -> waiting
+
+== trunk
+[music hopeful]
+{whole} CAL neutral: You ate the crusts. You never eat the crusts.
+> He goes back upstairs. Around nine he comes down again, and he's carrying the scale.
+CAL embarrassed: Can you just put this somewhere?
+> You put it in the trunk of the car, under some old paint cans.
+CAL neutral: I'm still mad about the doctor.
+YOU: I know.
+{asked} CAL neutral: I'm gonna keep that picture from the lake, though, cause it's a really good one of Dot.
+> Dot's his little sister. She's got her eyes closed in it.
+LATER: The doctor says she sees a lot of boys with this, and it's good that he came in early. It takes most of a year, and some months are worse than others. The next time you're all at the lake, somebody takes a picture. Everybody's squinting, and nobody zooms in.
+END Nobody zooms in
+
+== waiting
+[set car evening]
+{doctor} > It's Thursday, and you're driving him home from the doctor's office. He hated it, just like he said he would.
+{chess} > You lie awake worrying about him until Wednesday, and then you call his doctor. Now it's Thursday, and you're driving him home from there. He hated it.
+{chess} CAL annoyed: You didn't say anything about a doctor, I thought the chess thing was the thing.
+{chess} > He ate lunch in Mr. Park's room twice this week. He says he lost every single game.
+{quit & !half} > You told him you'd stop talking about yourself like that, and you've kept your word all week.
+{quit & half} > You told him you'd stop talking about yourself like that. It's harder than you thought, but you're trying.
+{graded} CAL neutral: She didn't say anything about how I look. It was kinda nice.
+{flooded} CAL neutral: You don't have to keep looking at me like that. I'm fine.
+{library} CAL tired: I still have that library book. It's so overdue.
+LATER: You're almost home when he tells you there were three other boys in the waiting room. You don't make a big deal out of it. "I have to go back next Thursday," he says. You say okay, you'll drive.
+END There were three other boys there
+
+== coats
+[set hallway evening]
+{watched} > You check his plate at every meal. He eats what's on it, and he doesn't really talk to you anymore.
+{promised} > You ask him if he's eating lunch. He says yeah.
+{january} > You ask him if he's eating lunch. He says yeah. It's still a long time till January.
+> The scale isn't under his bed. You looked. A couple of weeks after that you find it in the closet, behind the winter coats.
+[CAL enter]
+{promised} CAL neutral: I'm eating, okay? I said I would. You can stop asking.
+{!promised} CAL neutral: I'm fine, okay? Like, you can stop asking me.
+{half} > You've both been leaving half your food on your plates, and nobody ever says anything about it.
+LATER: The school nurse calls you at work. He got dizzy in class, and he told her he hadn't eaten all day. She's really nice about it. You grab your keys and go get him. It's later than you'd like, but it's not too late. You take him to his doctor that same afternoon.
+END You get another chance

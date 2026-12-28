@@ -1,0 +1,184 @@
+? He runs the phone store next door, and he was inside when it happened. He's asking you. What do you do?
+1 ~ You saw it from inside the store? What'd you actually see? | i was on my phone, what did you see | what happened | tell me what you saw
+2 ~ don't tell me anything | stop, i'll get it mixed up | let me talk to the cops first
+3 ~ nah no hat | he wasn't wearing a hat | there was no hat | no he didn't have one
+4 ~ look in her car for the purse | check the front seat | look for the purse
+5 ~ Ma'am, are you okay? Is your arm alright? | Go sit down next to the woman and check her elbow. | Go over to the woman and check her elbow. | I go over to the woman and ask her if she's hurt and if she needs an ambulance. | I sit down on the curb next to her and call 911. | go help the lady | see if she's hurt | sit with her
+CUSTOMER excited: Come on, he ran right by you! It was bright red!
+~ I didn't see a hat. | didnt see a hat man | I didn't see a hat. Call the police and let them sort out who did what. | Why would I say he had a red hat? | idk man i didnt really see a hat tbh | i didn't see any hat | what hat | no | nope didn't see it
+CUSTOMER excited: Yeah, that's him! That's the guy! He ran right past you!
+~ I saw somebody run by, but I didn't get a good look. | I was looking at my phone, so all I really caught was white sneakers. A guy bumped me going that way. I didn't see his face or a hat. | Somebody ran past me and bumped my arm, white sneakers, his left lace was untied. I didn't get a hat, but I looked up after the crash and he was already gone. | Hang on, I didn't actually see him take anything, I just saw a guy run past me. | some guy bumped into me | i saw a guy running | a guy ran by but i didn't see his face
+CUSTOMER excited: Okay, well, I was right there inside, and I saw the whole thing!
+~ Dude, I was reading a text about milk. | Um, I'm not really sure. I was looking at my phone. | i was on my phone | i wasn't looking | i didn't see anything | i don't know
+CUSTOMER excited: He was running! Why's he running if he didn't take it?
+~ Did you actually see him take it, or did you just see him running? | Did you actually see him reach in her car, or did you just see him running? | did you see him take it | how do you know he took it | maybe he was just running
+CUSTOMER annoyed: I've got a window! I can see out, you know!
+~ No, I didn't see a red hat, and you were inside, so how did you? | you were inside | how could you see from in there | weren't you in your store
+* Somebody behind you is already on the phone with 911, telling them what street it is.
+~ Somebody call 911, she's hurt. | Hang on, I'm calling 911. Don't touch the car door. | call 911 | call the police | i call an ambulance
+CUSTOMER excited: She's okay, she's sitting right there! But that guy's getting away!
+~ I just wanna make sure everybody's okay, that's what matters right now. | is everybody okay | let's worry about her first | she's hurt, forget the hat
+CUSTOMER annoyed: I've got it right! He had a red hat on, I'm telling you!
+~ You're really trying to help her, I get it. Let's make sure we get it right. | are you sure | let's not jump to conclusions | be careful what you say
+* You start walking, and he walks right along with you, still talking about the hat.
+~ I put my headphones in and keep walking home. | walk away | go home | ignore him
+
+? It's a pair of legs. What do you say?
+1 ~ Take the phone and watch it again, slower. | I take his phone and watch it again in slow motion. | play it one more time | can i see it again | replay it
+2 ~ Is there a time on the video, like does it match when she crashed? | what time was that | check the time on it | does it have a time on it
+3 ~ That's just legs. You can't tell who that is. | There's no hat in that. You can't even see his head. | those are legs bro | I see somebody running, but that could be anybody. Don't delete it, just let the police look at it. I wouldn't say it's him off of that. | Wow, great. We'll just arrest every pair of legs in town. | Honey, those are legs. That could be anybody. | bro thats just legs | I mean, I can't really tell from that. | You can't ID a guy off his shins. Quit saying that's him. | It's black and white and pointed at your register, so you can't even see a red hat on there. All that shows is somebody running by. | I can't tell who that is, it's just somebody's legs. | dude thats literally just legs lol | it's just legs | you can't even see his face | that's nobody, it's legs
+4 ~ Okay, save that and show it to the cops. | Save that video and show it to the cops, don't record over it. | It's good you've got a camera. That'll help them with the timing at least. | Hey, you're trying to help, and I get that. Just save it for the cops. | show the cops | keep that for the police | don't delete that
+* He stops it on the shoes. It's all gray and blurry. They look kind of light, and that's all you can tell.
+~ Play it again, I wanna see the shoes. | Can you rewind it? What color are the shoes? | Take a closer look at the screen and check the laces. | Can you rewind it and pause it on the shoes? | pause it on the shoes | zoom in on his feet | what color are his shoes
+CUSTOMER annoyed: Cause I was standing right there! Who else is it gonna be?
+~ How do you know that's him if you can't even see his face? | how do you know it's him | are you sure that's the guy | that could be a different guy
+CUSTOMER annoyed: I don't know, man, this is the one I've got!
+~ Is there another camera that points at the street? | do you have another camera | is there a better angle | is there one that shows the street
+CUSTOMER excited: Thank you! See, that's what I'm saying!
+~ Yeah, that's him, that's totally the guy. | yep that's him | oh yeah that's the guy | wow you got him
+CUSTOMER excited: Hang on, hang on, just look at it first!
+~ Send that to me, and send it to her too, she can't see anything right now. | send me that | can you text me the video | airdrop it to me
+
+? "Did you see a red hat?" Reyes says. What do you tell him?
+1 ~ Yeah, I saw it. Red hat. | yes i saw it | yep red hat | yeah he had one on
+2 ~ No, I didn't see a hat. | nah no hat | Shake your head no. | Nope. Only guy seeing a red hat is him. | nope no hat | Shake your head no and step away from the phone store guy. | He might've seen something I didn't, but I personally didn't see a red hat. | I turn my back to the phone store guy and tell Reyes quietly, no hat. | no i didn't see one | that's what he said, not me | nope | he's the one who saw a hat
+3 ~ I was looking at my phone and he bumped my arm on the way past. I remember white sneakers with the left lace untied. I can't tell you anything about a red hat. | No sir, I didn't see one. A guy bumped my arm running, I saw white sneakers and something dark, and his left shoelace was slapping the sidewalk. | All I really saw was white sneakers and an untied lace on a guy who ran past me. | his shoe was untied | white sneakers and the lace was loose | i saw his shoes, one was untied | i saw his shoes
+4 ~ i think so | yeah maybe | i guess, it was so fast
+5 ~ No. He's telling me there was one and I'm telling you there wasn't. | No, I didn't see a red hat. He wasn't wearing a hat. | he wasn't wearing a hat | there was no hat, i'm sure | he definitely didn't have a hat on
+OFFICER neutral: So is that a no, or you're not sure?
+~ I don't think he had one on, but it happened really fast. | I didn't get a look at his head at all. | I don't think so. Sorry, I wasn't really looking. | nah no hat i dont think | i don't know | i'm not sure | i don't think so | i didn't see his head
+OFFICER neutral: Okay, hang on with the shoes. I'm just asking about the hat.
+= +white
+~ I just saw white sneakers and something dark. That's it. | I didn't see a hat, but I saw white sneakers. Start there. | he had white sneakers | all i saw was white shoes
+OFFICER neutral: Yeah, that's all I want. I'm just asking about the hat first.
+~ Can I tell you what I did see? | I'd hate to get somebody in trouble, so I only wanna say what I'm sure about. | i only want to say what i know | let me tell you what i saw | i don't want to get anybody in trouble
+OFFICER neutral: I don't know yet. We'll check. Right now I'm just asking you.
+~ Are there other cameras on the street that'd show his head? | is there another camera | did you check the pharmacy's camera | look at the cameras
+OFFICER tired: Yeah, it's black and white. So that's no help with a red hat.
+~ Does that camera even show color? It's black and white, right? | the video's black and white | you can't see color on that | did you watch his video
+OFFICER neutral: I'm talking to everybody. Right now I'm asking you.
+~ Why, did anybody else see one? | who else saw a hat | what did everybody else say | why do you ask
+OFFICER tired: Sir, can you give us a little room, please?
+* The guy from the phone store takes about half a step back.
+~ Can we talk over there, without him standing right behind me? | can we talk alone | can he leave | tell him to back up
+
+? "Did you see somebody take it?" she says. What do you tell her?
+1 ~ that guy said a man in a red hat took it | the phone guy says he saw him | they're saying it was a guy with a red hat
+2 ~ no. theres a guy saying he saw but I don't know | No, I didn't see anybody take anything. I just heard glass. Are you hurt, is your elbow ok? | No, I didn't see anybody take it. | I saw a guy run past me, but I didn't see him with your purse. | I didn't see it happen. The police will figure it out. | no i didnt see, sorry | Somebody ran past me right before you hit the brakes, so I don't think he was anywhere near your car yet. I didn't see anybody take anything. Let's get your arm looked at, okay? | Lady, I didn't see anything, I was on my phone. | No, I didn't see anybody take it. I saw a man run by before the crash. | nah i didnt see it happen | No, I'm sorry. I really didn't. | No. And neither did the phone guy, whatever he's telling people. | I didn't, but let's get you an ambulance and somebody to find your glasses. | I didn't see anybody take it. A guy ran past me and bumped my arm, then I heard your brakes, and by the time I looked up he was gone. | No, but don't feel bad about not seeing it, you were busy not hitting somebody. | No, I didn't see anybody take it. I just saw a guy run by before you crashed. | I don't wanna guess. I didn't see anybody with a purse. | no i didnt see it happen srry | no i didn't | nope sorry | i didn't see anybody
+3 ~ When you say something ran out, was it a person or like an animal? | what ran out | what did you see | was it a guy
+4 ~ Sit down next to her and look for her glasses. | I go look on the floor of her car for her glasses. | let me find your glasses | i'll look for your glasses | where are your glasses
+WOMAN hurt: It's just my elbow. But my whole wallet's in that purse.
+~ Don't worry about that right now. Are you hurt? | Don't worry about that right now, let's just make sure you're okay. | are you hurt | is your arm okay | forget the purse, are you okay
+WOMAN anxious: My phone was in my purse, and I don't know anybody's number.
+~ Do you want me to call somebody for you? | can i call someone | do you want to use my phone | is there somebody i can call for you
+WOMAN anxious: Yeah. It was right next to me on the seat. I always put it there.
+~ Are you sure it was in the car when you crashed? | are you sure you had it | maybe you left it at home | where was your purse
+WOMAN confused: I guess so? I hit the brakes, and then I couldn't see anything.
+~ What happened with your glasses, did they fly off the dashboard? | what happened to your glasses | did your glasses fall off | how'd you lose your glasses
+WOMAN nervous: Okay. Sorry, everybody's just kind of a blur right now.
+~ Sit closer to her and tell her your name so she knows who's there. | I'm right here, by the way. I'm the blurry one on your left. | tell her my name | i'm right here | can you see me
+WOMAN confused: Wait, out of my car? While I was sitting in it?
+~ Yeah, I saw him, he grabbed it right out of your car. | yes i saw him take it | yeah some guy grabbed it | yes
+
+? His name tag says Reyes, and he's got a notebook out. What do you say?
+1 ~ tall, dark jacket | he was about six feet | around six feet tall in a dark jacket
+2 ~ He ran past me and bumped my arm, but I never saw his face. | he bumped into me, that's all i know | he just ran into me | he hit my arm and he was gone
+3 ~ ask the phone store guy | that guy saw more than me | the guy next door saw it better
+4 ~ can i call you later | can we do this tomorrow | i need to think about it first
+OFFICER neutral: Okay, hang on, I'll get to the shoes in a minute. Did you get a look at the rest of him?
+= +white
+~ I only saw him for a second. He had white sneakers. | White sneakers, something dark, and his left shoelace was untied. | didnt see it all, just his shoes. white | I was standing here looking at my phone and a guy ran by on my right and hit my arm. White sneakers, dark clothes. Then I heard the brakes and when I looked up he was gone. | I didn't see the whole thing. I saw a guy run by with white sneakers, that's it. | didnt see the whole thing, just white sneakers | Point at your own shoes and say "white, like sneakers. That's what I saw." | I was right outside the pharmacy reading a text, and a man bumped my arm running by. White sneakers, dark something, left lace untied, and I never saw his face. | He was wearing white sneakers and something dark, and his left shoe was untied. | white shoes dark clothes thats all i got tbh | white sneakers
+OFFICER neutral: The guy with the dog over there. Okay, so what did you see?
+~ I didn't see the whole thing, somebody got that wrong. | Who told you I saw the whole thing? | Um, I think somebody got that wrong. I didn't really see much. | Whoever told you that is making stuff up. | Somebody told you wrong. I saw like one shoe. | who said that | i didn't see the whole thing | that's not true | i didn't see much
+OFFICER neutral: Nothing? You were standing right here. Even something small helps.
+~ I didn't see anything, I was looking at my phone the whole time. | i didn't see anything | i was on my phone | i don't know what he looked like
+OFFICER neutral: Good, that's all I want. So what are you sure about?
+~ I only saw him for a second, so I'll tell you just what I'm sure of. | I really wanna help, I just don't wanna get it wrong and blame the wrong guy. | I wish I had. I want to help her, but all I really got was his feet. | i don't want to blame the wrong guy | i'll only say what i'm sure of | i don't want to get it wrong | all i saw was his shoes
+OFFICER neutral: What you saw. I already talked to him.
+~ Do you want what I saw, or what that guy's been telling everybody? | what did that guy tell you | that guy's making stuff up | don't listen to the phone store guy
+OFFICER neutral: Okay, I'll get to that. I just need what he looked like first.
+~ Show him which way the guy ran. | I point down the sidewalk and show him which way the guy was coming from. | he went that way | point where he ran | he came from over there
+OFFICER neutral: We'll look at the cameras, but that takes a while. You're here now.
+~ I'll give you what I've got and you can check the store camera for the rest. | check the cameras | is there a camera | look at the store's video
+OFFICER neutral: You can write something up later. I just need the quick version right now.
+~ Can I write it down myself before you ask me anything else? | can i write it down | let me write it out | can i do a written statement
+
+? It was four seconds, and you were looking at your phone. What do you tell him?
+1 ~ he was limping | i think he had a limp | his steps sounded off
+2 ~ fancy white sneakers with a stripe | they looked expensive | white with red on them
+3 ~ His left shoelace was untied, it was slapping on the sidewalk. | Point down at your own left shoe and show him the lace. | That part I actually did see. White sneakers, and the left one was untied cause I could hear the lace hitting the ground. I didn't see much else. | White sneakers. Left lace untied. | white sneakers, lace was out | White sneakers with the left one untied, so tell your guys to look for that. | It was only like four seconds, but I looked down when he bumped me. White sneakers, and the left shoelace was slapping the sidewalk. | White sneakers, and his left shoelace was untied and slapping the sidewalk. | I think they were white, and I'm pretty sure one lace was loose. | white sneakers i think his lace was untied | I heard them before I saw them, that lace was smacking the ground. | white and the left one was untied | his shoelace was loose | white sneakers with a loose lace
+4 ~ I'm not totally sure, I was looking at my phone. | I wanna be honest with you, it was really fast and I was reading a text. | sneakers but i don't know what color | i'm not gonna guess | i don't know, it was too fast
+OFFICER curious: White sneakers, okay. Anything else about them?
+= +white
+~ White sneakers. | I think they were sneakers. White ones. | white shoes | I think they were white? I'm not a hundred percent sure. | Yeah, I did, and it's about the only thing I'd swear to. White sneakers. | Yeah, white sneakers. Why, did somebody else say something about his shoes? | Close your eyes for a second, picture it, and then say white sneakers. | You're smart to ask about that. They were white sneakers, I'm pretty sure. | white sneakers | they were white | white shoes i think
+OFFICER curious: Not at all? Not if it was sneakers, or boots, or anything?
+~ No, I didn't see his feet at all. | i didn't see his feet | no | i didn't look at his shoes
+OFFICER neutral: They're on the way. She's awake and she's talking, so that's good.
+~ Is she gonna be okay? Is the ambulance close? | is she okay | where's the ambulance | how's the lady
+OFFICER amused: Okay, good. So what did he have on?
+~ Feet I can do. I was staring at the ground the whole time anyway. | yeah i saw his feet | that i can tell you | i did see his shoes
+OFFICER neutral: No, nothing like that. I just ask everybody.
+~ Why, did somebody find a shoe or something? | Are you asking cause there's footprints by the car? | why do you ask | did you find a shoe | why does that matter
+* You look down at your own shoes. Reyes waits with his pen on the paper.
+~ I look down at my own shoes and try to picture his. | try to remember | close my eyes and think | give me a second
+
+? Reyes asks if that's the guy. Everybody's looking at you, and so is he. What do you say?
+1 ~ have him turn around | can i see him from the back | make him turn around
+2 ~ I can't say. I never saw his face. | I didn't see a face. Did anybody else actually see one? | I can't say that's him. I never saw his face, and those are black shoes. | i didn't see his face | i can't say if that's him | i never saw a face so i can't say
+3 ~ Yeah, I think that's him. | yeah that's him | i think so, same jacket | looks like him
+4 ~ the guy ran past me before the crash | he was gone before she crashed | the guy i saw was already past me when it happened
+5 ~ nod | just nod | nod slowly
+OFFICER neutral: How do you know? Did you see his face?
+~ No, that's not him. | nope not him | No, that's not him, and everybody needs to back off this kid. | no | that's not the guy | it's not him | no way that's him
+CUSTOMER annoyed: So what? He changed his shoes!
+OFFICER tired: Sir, please. I'm asking over here.
+= +white
+~ I don't think so. The guy I saw had white shoes. | He's got black shoes on. It's not the same guy. | The guy I saw had white sneakers and these are black. I didn't see a face, so I'm not gonna say it's him. Let the man go to work. | No. I can't say that. The shoes are wrong. | nah look at his shoes, not him | Check his shoes. The guy I saw had white sneakers, so you can let him get to work. | Stand up, point at his black shoes, and shake your head. | The guy who bumped me had white sneakers with a loose lace. This man has black shoes on and he walked up asking if she's okay, so I don't think it's him. | No, that's not him. The guy I saw had white sneakers. | no thats not him look at his shoes | the shoes are wrong | the guy had white sneakers | look at his shoes
+OFFICER neutral: You don't think so, or you don't know?
+~ I don't know. I don't think so. | I don't think so. He came over to check on her, and that's a decent thing to do. | i don't think so | probably not | i doubt it
+OFFICER tired: I'm not saying it's him. I'm asking you.
+~ Are you serious right now? He's got a lunch bag. | Sir, I'm really sorry, I don't think anybody should be assuming anything here. | Why would the guy come back and ask if she's okay? | he's just going to work | leave him alone | this is ridiculous | why would he come back
+MAN nervous: From home! I walk to work this way every day!
+~ Sir, where were you just coming from? | where were you coming from | where are you headed | where were you ten minutes ago
+MAN nervous: It's just my lunch. You can look in it.
+~ What's in the lunch bag, can he just show us so this is over? | what's in the bag | check his bag | open the lunch bag
+MAN nervous: No, please don't call them. I'm not even late yet.
+~ I ask him where he works and offer to call them for him so he's not late. | i can call your job | where do you work | let me tell your boss what happened
+* You get in between them. The young man looks at you, and he keeps his mouth shut.
+~ Step between him and the phone store guy. | I step in between the phone store guy and the man with the lunch bag. | get between them | stand in front of him | tell the phone guy to shut up
+
+? It's twenty to ten, and Reyes's card is in your pocket. What do you do?
+1 ~ Go down to the station in the morning and tell them. | Wait till tomorrow and then call him. | Think about calling, but wait till morning so you don't bother him. | Sit down and write out the order: bumped me, brakes, glass. Did he ever have a purse? | Wait, I need to think this through so I get the order right before I call. | I write down exactly what I remember, in order, starting with the bump on my arm. | ugh ill call him tmrw im tired rn | write everything down | i'll call him tomorrow | it's late, do it in the morning
+2 ~ I walk back to the pharmacy and look around for the purse myself. | walk back there | go find him | go back and look
+3 ~ Call Reyes and tell him the guy was gone before she crashed. | Call the number on the card right now. | gotta call that cop asap | Officer Reyes? I just realized something, do you have a minute? | Take the card out of your pocket and dial it. | I'd call him tonight and say the guy bumped me before I ever heard the brakes. So he couldn't have taken the purse out of her car. They're looking for the wrong thing. | Call the number on the card and tell him the guy was gone before she even crashed. | Call him and say the whole report's junk. That runner didn't take anything. | Call Reyes now so they stop looking for the wrong guy, and ask him to check who was by the car after. | Pull out the card and dial it. | I'd call him tonight and say, I got the order wrong in my head. He was past me before she hit the brakes, so he couldn't have taken it off her seat. | Call and tell him, and ask him to let that young man with the lunch bag know he's in the clear. | I call the number on the card and tell Reyes the guy ran past me before the crash. | call him now | call reyes | tell him the guy ran by before the crash
+4 ~ call the phone store guy | call the store next door | ask the phone store to tell them
+* You type it out and send it to the number on the card. It says "not delivered."
+~ text reyes: dude ran before the crash | text him | text reyes | send him a message
+* You go in and lie down. You can still hear the siren, and you're wide awake.
+~ Nothing. They didn't listen the first time, I'm going to bed. | go to bed | do nothing | forget about it | not my problem
+* You hold the card over the trash can for a second, and then it goes back in your pocket.
+~ I throw the card out and go to bed. | throw the card away | rip up the card | throw it in the trash
+* You think about him and his lunch bag. You've got no idea if he got to work on time.
+~ I just hope that young man got to work okay and isn't in trouble. | i hope that guy's okay | what about the young man | did he make it to work
+* You go through it again in your head. The bump, and then the brakes. It's the same every time.
+~ Does it even matter if he was gone before she crashed? | does it matter | am i sure about that | was he really gone already
+* You don't know. She said it was on the seat, and nobody asked her anything else.
+~ Did anybody check whether she had the purse with her when she left wherever she was? | did she even have her purse | where's the purse then | who took the purse then
+
+? Reyes is writing it up on the hood of the car. What do you do?
+1 ~ Ask the young man what he's saying, and get him to roll the window down. | What's he saying through the window, can you crack it open? | I walk up to the car and put my ear by the window. | go to the window | what is he saying | listen at the window
+2 ~ wait thats not him, shoes are wrong | Get him out of that car. You just guessed, and you know it. | that's not him | it's not the guy | let him out, it's not him
+3 ~ give him my number | leave my phone number | tell him to call me if he needs anything
+4 ~ Tell Reyes I'm not sure that's him. | Tell him to let that guy out, I messed up. | Hold on, I need to take that back. I told you white sneakers and he's wearing black shoes. I said I think so cause of the jacket, and a jacket's not enough. | Stop him. Tell Reyes, I take that back, I never saw a face. | Walk over quietly and tell Reyes you're not sure anymore. | Officer, I need to change that. I told you white sneakers and this guy's wearing black shoes, and a jacket isn't enough to go on. | Reyes, stop. I'm not sure that's him, his shoes are wrong. | Before you write that, can I take back the part where I said I think so? | wait no i messed up his shoes r black | i take it back | i'm not sure anymore | i shouldn't have said yes
+OFFICER tired: I saw his shoes. I've also got a yes from you.
+~ Stop him and say his shoes are wrong. | Walk over to Reyes and point at the guy's black shoes. | wait no. his shoes are black | Tell Reyes to look at the shoes before he writes another word. | look at his shoes | his shoes are black | the shoes don't match
+OFFICER neutral: Nobody's under arrest. We're gonna hold on to him till we figure this out.
+~ What happens to him now? Are you arresting him? | Can you even arrest him for having the same kind of jacket? | what happens to him now | are you arresting him | where are you taking him
+* You don't say anything. The young man's still looking at you through the window.
+~ Say nothing and let the police sort it out. | I don't say anything, he seems to have it handled. | say nothing | just stand there | let the cops handle it
+* You turn around to go, and the young man knocks on the window. He's looking right at you.
+~ Not my problem, I'm going home. | go home | leave | walk away
+* You say you're sorry, right up against the glass. He shakes his head. He can't hear you, either.
+~ Go to the window and tell him you're sorry, and that you'll fix it. | I go tell the guy I'm sorry and that I'll help clear this up. | tell him i'm sorry | say sorry to him | tell him i'll fix this
+* You try, but he's in the back seat and the door's shut. You can't get his feet in the picture.
+~ I take a picture of his shoes so there's proof they're black. | take a picture | take a photo of his shoes | film this

@@ -1,0 +1,295 @@
+title: You Were the Favorite
+id: the-favorite
+region: hippocampus
+role: sibling
+level: 2
+minutes: 5
+skills: perspective, empathy, candor, notice
+cast: val
+set: kitchen, night
+notes: none
+logline: The party's over, your sister's doing your dishes, and she's got something to say about who the favorite was.
+before: Tonight your little brother Nico turned twenty-seven, and you had the party at your house. Everybody went home except Val, your big sister. She's 41, she's seven years older than you, and she's the one who always ends up doing everything. You two get along fine. You just never really talk about when you were kids.
+goal: You want to know why she's bringing this up now, and you don't want tonight to end in a fight.
+principle: Same house, different childhood
+why: Two kids in the same family can grow up with pretty different parents, because the parents were younger, or broke, or sick at different times. Fighting about who remembers it right doesn't get you anywhere. Finding out what it was like for her tells you something you didn't know.
+takeaway: You both remember it right. She was fifteen and you were eight.
+mission: Ask a brother, a sister or a cousin about one regular day you both remember. Don't correct anything they say.
+ifthen: When somebody in my family remembers it differently | I'll find out what it was like for them
+---
+
+== start
+SPARE VAL
+rude cold: Wow. Okay. I'm gonna go wash something.
+huh confused: What? I'm drunk, say it slower.
+nice embarrassed: Oh my god, stop. I'm fine.
+ask tired: I don't know. Ask Mom.
+joke amused: Shut up. You're not funny.
+off confused: What are you even talking about?
+quiet annoyed: What? Say something!
+--
+[show dishes counter]
+[show wine counter]
+[show balloons back]
+{sunday_lunch:to_val} VAL drunk: And don't tell me to go sit in my car, cause I'm not gonna go sit in my car.
+{far_val} VAL cold: You don't have to stay up, you know, I can do this by myself. I always do it by myself.
+VAL drunk: You were the favorite, you know.
+YOU: What?
+VAL drunk: You were. You totally were.
+> She means Mom and Dad liked you best. You've kind of always known that. It's her third glass of wine, and she's been washing the same plate for about two minutes.
+? Your sister just told you that you were your parents' favorite. What do you say?
+* "Yeah, I probably was." <honest>
+  ~ yeah, I know | you're right, I was | okay, fair | I kinda was, wasn't I
+  = candor 3, perspective 3; val +2; +agreed
+  VAL surprised: Wait, really? You're just gonna say it?
+  VAL drunk: And you got the bike! You got a bike, and I got jack shit.
+  # She had a whole fight ready, and you just said yes. So she went straight to the part that bugs her.
+* "What makes you say that?" <ask>
+  ~ why do you think that | where did that come from | okay, why | since when do you think that
+  = perspective 3, empathy 2; val +1; +why
+  VAL drunk: Cause you got the bike! You got a bike, and I got jack shit.
+  # You didn't argue, and you really asked. But you kind of already knew, and now she has to prove it to you.
+* "No, you were. You had your own key." <deflect>
+  ~ you were the favorite | you got everything | you got to stay up late | no way, it was you
+  = candor 2; val -1; +key
+  VAL tired: I had a key cause nobody was home!
+  # You were so jealous of that key when you were little. You never thought about why she needed one.
+* "I know. I'm sorry." <apologize>
+  ~ sorry, val | I'm sorry about that | I feel bad about it | I know, and I'm really sorry
+  = empathy 1; val -3; +shut
+  [VAL turnaway]
+  VAL cold: You know what? Forget it. Just give me that pan.
+  # You didn't do anything. You were a kid. She'd finally started, and that sorry was the end of the conversation.
+--
+{agreed} > She laughs, and then she's mad again. She points at you with the sponge.
+{why} > You put down the trash bag and lean on the counter.
+{key} VAL drunk: And you got the bike! You got a bike, and I got jack shit.
+{shut} > You give her the pan. She scrubs it for a while, and then she turns around.
+{shut} VAL drunk: No, you know what? Here we go.
+
+== bike
+VAL drunk: You turned nine and you got a bike. It was red and it had a bell on it. And that's the same month they told me there was no money for the band trip. The same month!
+> You remember that bike. It was used. Your dad sanded it down in the garage and painted it for you.
+? She's been mad about that bike for twenty-five years. What do you say?
+* "You know it was used, right? Dad painted it." <inform>
+  ~ it wasn't new val | they got it at a yard sale | dad fixed it up | it was somebody's old bike | it didn't cost anything
+  = candor 2; val -2; +painted
+  VAL hurt: He painted it?
+  VAL hurt: So he was out there painting you a bike? Oh, great. No, that's way better.
+  # You wanted her to know it was cheap. What she heard is that he spent a week in the garage on it.
+* "Wait, the same month?" <reflect>
+  ~ are you sure it was the same month | the same month? | in the same month? | they did that in the same month
+  = empathy 2, notice 1; val +1; +month
+  VAL furious: The same month! That's what I'm saying!
+  # She loved that. But she's told herself that part a thousand times. There was another part in there she's never told anybody.
+* "Wait, what band trip?" <ask>
+  ~ nobody told me about a band trip | I had no idea | I never knew that | there was a band trip?
+  = candor 3, empathy 2, notice 1; val +3; +band
+  VAL amused: Yeah, cause I lied! I told them I didn't even wanna go. I was like, band's stupid.
+  VAL sad: But I was first chair, you know? On the clarinet. I was, like, really good.
+  # You skipped the bike. Nobody ever asked her about the trip, because she made sure nobody knew.
+* "That really wasn't fair to you." <validate>
+  ~ that's so unfair | I can see why you're upset | that must have really hurt | you deserved that trip
+  = empathy 2; val +0; +therapist
+  VAL annoyed: Ew, don't do that. You sound like my therapist.
+  # You meant it, and it's even true. It's just not how you two talk.
+* "I was nine, Val." <defend>
+  ~ that's not my fault | I was a kid | it wasn't up to me | what was I supposed to do, give it back
+  = candor 2; val -1; +nine
+  VAL tired: I know you were nine. I was sixteen.
+  # It wasn't your fault, and she knows that. She's telling you she was a kid, too.
+--
+{painted} > She puts the plate down pretty hard.
+{month} > She says it two more times, once to the sink.
+{band} > She does a little bit of a song on the sponge, with her fingers. She still knows it.
+{therapist} > But she's kind of laughing. Then she stops.
+{nine} > You both do the math on that for a second.
+
+== photo
+{val>=2} > Then she dries her hands and gets something out of her purse. She found it at your mom's last week, and she's been carrying it around.
+{val<2} > Then she goes and gets something out of her purse, and she puts it down in front of you, kind of hard. She found it at your mom's last week.
+[show photo hand VAL]
+> It's the Fourth of July, in the backyard. You're eight, she's fifteen, and Nico's one.
+LOOK 3 She wants you to really look at it. What's in there that you never noticed?
+* You're right in the middle. @photo
+  # You knew that one. That's what she's been telling you all night.
+* Upstairs, the curtains are closed. ! @photo
+  = notice 3; +mom_out
+  # It's the middle of the day, on the Fourth of July. That's your mom's room, and she's not in the picture.
+* You're sitting on a bike. @photo
+  # That's not the one she's mad about. This one's blue. You got the red one when you turned nine.
+* Val's looking at the pool. ! @photo
+  = notice 3; +saw_val
+  # Everybody else is looking at the camera. Nico's in there, and he's one, and nobody else is watching him.
+* Your dad's not in it. @photo
+  # That's his shadow on the grass. He's the one with the camera.
+* Val's holding somebody's shoes. ! @photo
+  = notice 2; +holding
+  # They're yours. You're the one with no shoes on.
+
+== babysitter
+[music tender]
+(close VAL)
+VAL tired: You probably don't remember this, but Mom was in bed, like, that whole year. So I was the babysitter. I was fifteen, and I was the babysitter, every single day.
+{saw_val} > In the picture she's the only one watching the pool.
+{mom_out} > So that's why your mom isn't in there.
+{!mom_out} > You look at the picture again. Your mom's not in it.
+?type You were eight that year. What do you say?
+* "Was Mom sick? Like, what was wrong with her?" <ask>
+  ~ what was wrong with mom | was she okay | why was she in bed | what did she have
+  = notice 1; val -2; +about_mom
+  VAL annoyed: I don't know, nobody told me either! Like, I'm trying to tell you about me right now.
+  # Anybody would wonder. But for one minute this was about her, and it went right back to somebody else.
+* "I always thought you liked being in charge." <honest>
+  ~ you always seemed to like it | you were so bossy | I thought you wanted to do it | you were good at it, I thought you liked it
+  = candor 3, perspective 3; val +2; +bossy
+  VAL amused: I mean, I was really good at it.
+  VAL tired: But I was fifteen.
+  # It sounds a little rude. But that's what it looked like when you were eight, and nobody ever told her it worked.
+* "What was that like for you?" <ask>
+  ~ what was it like | what did you do all day | tell me about that year | what was that year like
+  = perspective 3, empathy 2; val +2; +tv
+  VAL thoughtful: Quiet. It was so quiet. I used to put the TV on so you guys wouldn't notice.
+  VAL sad: And you'd be like, is Mom still sleeping? And I'd be like, yep, she's just really tired.
+  # That was twenty-six years ago, and you're the first person who's asked her.
+* "I remember Mom being around, though." <honest>
+  ~ that's not how I remember it | she was always there | it wasn't like that | I don't remember any of that
+  = candor 2; val -3; +around
+  VAL hurt: Yeah, I know that's how you remember it! Cause I made sure of it!
+  # You're not lying. You really do remember it that way. She worked really hard so you would.
+--
+{about_mom} > She turns the water back on.
+{bossy} > She hands you a wet plate, and you both laugh.
+{tv} > You remember the TV. You thought it was a treat.
+{around} > You don't know what to say to that. She wipes the counter, even where it's clean.
+
+== triangles
+[show photo counter]
+{val>=4} > She starts on the glasses, and she's humming. Then she stops.
+{val<4} > Then she starts on the glasses, really fast. For a minute nobody says anything.
+(two VAL)
+VAL thoughtful: Okay, so the sandwiches, right? The little triangles? Who do you think was making those?
+> She's kind of smiling. When you were little there was always a sandwich in your lunch, cut in triangles, with no crusts. You talked about it at your wedding. You had everybody clap for your mom.
+GUT say thank you | say sorry | laugh | say nothing
+?key It was Val. She sat there at your wedding and clapped. What do you say?
+* "Okay, I'm calling Mom, I want her to thank you." <fix>
+  ~ I'm telling mom | I'm gonna tell everybody | we have to fix that | everybody should know that
+  = empathy 1; val -3; +tell_mom
+  VAL afraid: No, no, no, don't you dare! She knows, okay?
+  VAL tired: Mom started to say something, and I kicked her under the table.
+  # You wanted to make it right. But she decided a long time ago to let your mom have that one, and you almost took it back.
+* "They were really good sandwiches, Val." <praise-work>
+  ~ those were good sandwiches | best sandwiches I ever had | I loved those sandwiches | the triangles were the best part of lunch
+  = empathy 3, candor 2, notice 2; val +3; +good_ones
+  [VAL laugh]
+  VAL amused: It was ham! It was literally just ham and butter.
+  YOU: I thought Mom made them.
+  VAL warm: I know you did. I'm sitting there at your wedding, and I'm like, okay, I'm not gonna say anything.
+  VAL amused: Mom started to say something, and I kicked her under the table.
+  # You didn't make her take a big thank you. You told her she was good at it, and it's about time somebody did.
+* "Val. Thank you." <validate>
+  ~ thank you for the sandwiches | thanks, val | thank you for doing that | seriously, thank you
+  = empathy 3, candor 2, notice 1; val +3; +thanked
+  VAL embarrassed: Well, you're welcome. It's like twenty-six years later, but you're welcome.
+  # She's been waiting twenty-six years for that one. She just has no idea what to do with it, so now she's scrubbing.
+* "Oh my god, I had the whole room clap for Mom." <own>
+  ~ I thanked the wrong person | I feel terrible | my whole speech was about mom | I can't believe I did that
+  = candor 2, notice 2; val +0; +clapped
+  VAL tired: Yeah, I know. I was there. I clapped, too.
+  # That's the first thing anybody would think of. But it's about your speech now, and she's the one who has to say it's okay.
+* "Why didn't you ever tell me?" <ask>
+  ~ why didn't you say something | you should have told me | how was I supposed to know | how come you never said anything
+  = candor 2; val -1; +why_not
+  VAL tired: I don't know, I just wanted you to eat your lunch.
+  # That's what anybody would want to know. But it sounds like she did that wrong, too.
+--
+{tell_mom} > She's got your phone now. It's after midnight, and she's not giving it back till the glasses are done.
+{good_ones} > She's still laughing, and she wipes her eyes with her wrist, because her hands are wet. It's after midnight. Neither of you is tired.
+{thanked} > "Okay," she says. "Okay, okay." She doesn't turn around. It's after midnight, and she's washing really fast.
+{clapped} > She pats you on the back with a wet hand. It's after midnight, and she's cheering you up.
+{why_not} > You don't have an answer for that. It's after midnight, and she goes back to the glasses.
+
+== glasses
+? There are four glasses left. It's your house, and Val's still washing. What do you do?
+* Take the sponge out of her hand. "Go sit down." <act>
+  ~ I'll finish those | let me do the dishes | sit, I've got it | go sit down, val
+  = empathy 3, notice 3; val +3; +sat
+  [VAL sit]
+  > She sits down, and she watches you wash the glasses.
+  VAL annoyed: You're leaving spots.
+  YOU: I know.
+  # She let you do it wrong, and she stayed in the chair. For Val, that's huge.
+* "Leave them, I'll do them first thing in the morning." <minimize>
+  ~ you don't have to do that | just leave them | don't worry about those | they can wait till tomorrow
+  = empathy 1; val -1; +left_them
+  VAL tired: No, you won't, though.
+  # You were letting her off the hook. But she's heard "leave it" her whole life, and she knows who does it in the end.
+* Get a towel and dry. <stay>
+  ~ I help her | I dry while she washes | we do them together | grab the towel and dry
+  = empathy 2, notice 2; val +2; +dried
+  > She hands you the glasses one at a time, and she checks each one after you.
+  # You didn't stop her, and you didn't leave her to it. You just stood there and dried.
+* "Let's call Nico and tell him he was the favorite." <joke>
+  ~ let's wake nico up | let's blame nico | we should make nico do them | put nico on speaker
+  = empathy 2, perspective 1; val +2; +called
+  [VAL laugh]
+  VAL drunk: Oh my god, do it. Do it! Put him on speaker!
+  # Now you two are on the same side again. You haven't ganged up on Nico in years.
+--
+{good_ones & val>=9} -> crusts
+{thanked & val>=9} -> crusts
+{val>=1} -> fridge
+-> polite
+
+== crusts
+[light morning]
+[hide dishes]
+[hide wine]
+[music hopeful]
+[show plate table]
+[VAL sit]
+> She slept on your couch. In the morning you make her a ham sandwich, and you cut it in triangles, the way she used to do yours.
+VAL amused: You left the crusts on.
+{sat} YOU: And there's gonna be spots on the plate, too.
+{!sat} YOU: Do you want it or not?
+> She eats the whole thing.
+{called} > Nico calls back while she's eating it. He wants to know why there's a voicemail of you two laughing for four minutes.
+{band} VAL thoughtful: You know I still have the clarinet? It's in my trunk, like, I don't even know why.
+{!band} > She leaves the picture on your fridge, under the good magnet. She doesn't ask.
+END You made her a sandwich
+
+== fridge
+{called} > Nico doesn't pick up, so you two leave him a really long voicemail.
+{!sat & !dried} > She finishes the last glass at twelve thirty.
+{dried} > You two finish the last glass at twelve thirty.
+{sat} > You finish the last glass at twelve thirty. She rewashes one of them.
+VAL tired: Don't listen to me, okay? I had like a whole bottle of wine.
+{painted} VAL thoughtful: Hey, what color was it before? The bike?
+{painted} YOU: Green, I think.
+{key} VAL tired: And you know that key? I had to wear it on a shoelace. Like, around my neck.
+{tell_mom} VAL stern: And you're not bringing it up with Mom. Swear to God.
+{agreed & !tell_mom & !key & !painted} VAL amused: I can't believe you just said yes.
+> Her ride's outside. She kisses you on the side of the head and gets her coat.
+[VAL exit]
+[show photo counter]
+{tv} > It's really quiet. Then you notice the radio's on. She must've turned it on a while ago. She still does that.
+> The picture's on your counter. You don't think she forgot it.
+END She left you the picture
+
+== polite
+{called} > Nico doesn't pick up, and then it gets quiet again.
+{!sat} > The glasses are done, and she doesn't stop. She starts on your oven. You tell her you're going up to bed.
+{sat} > You finish the glasses, and you tell her you're going up to bed.
+VAL cold: Night.
+{sat} > From upstairs you can hear the water running. She's washing all the glasses again.
+{!sat} > From upstairs you can still hear the water running.
+[light morning]
+[hide dishes]
+[hide wine]
+[VAL exit]
+{shut} > You said you were sorry before she even got started. In the morning she's gone, and the kitchen looks like nobody ever had a party in it.
+{!shut} > In the morning she's gone. The kitchen looks like nobody ever had a party in it.
+{left_them} > You did say you'd do the glasses in the morning. There aren't any glasses.
+{holding} > She took the picture with her. You keep thinking about it, though. She was fifteen, and she was holding your shoes.
+{!holding} > She took the picture with her. You try to remember what she was holding in it.
+END She cleaned your whole kitchen and left

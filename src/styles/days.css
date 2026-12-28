@@ -1,0 +1,643 @@
+/* ---------- today ---------- */
+.tdy .items small {
+  line-height: 1.3;
+}
+/* The list fades out at the bottom, so it shows when there's more below. The empty space under the last row is what fades when there isn't. */
+.tdy .items {
+  padding-bottom: 14px;
+  margin-bottom: 3px;
+  mask-image: linear-gradient(#000 calc(100% - 15px), transparent);
+}
+.tdy .items li > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+.tch {
+  display: flex;
+  flex: none;
+  gap: 14px;
+  align-self: center;
+  font-size: 15px;
+}
+.tch .link {
+  color: var(--dim);
+  padding: 5px 0;
+}
+.tch .link:hover {
+  color: var(--ink);
+}
+.ed .items small {
+  display: none;
+}
+.ed .items li {
+  align-items: center;
+}
+.ed .items .ck {
+  margin-top: 0;
+}
+.ten {
+  align-self: flex-start;
+  margin-bottom: 14px;
+}
+.todayfoot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.tnote {
+  margin: 0 0 13px !important;
+  color: var(--ink);
+}
+.tstill {
+  margin: 16px 0 0;
+  line-height: 1.5;
+}
+.call .col {
+  margin-top: 18px;
+}
+
+/* ---------- what do you want to work on? ---------- */
+.stepbody > .lead {
+  margin-top: 0;
+}
+.aims {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-top: 22px;
+}
+.aim {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 600 17px/1.25 var(--u);
+  padding: 14px 15px;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px var(--line2);
+  transition:
+    background 0.12s,
+    box-shadow 0.12s;
+}
+.aim:hover {
+  background: var(--hover);
+}
+.aim i {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px var(--line2);
+}
+.aim[aria-pressed='true'] {
+  background: rgba(255, 224, 138, 0.1);
+  box-shadow: inset 0 0 0 2px var(--you);
+}
+.aim[aria-pressed='true'] i {
+  box-shadow: none;
+  background: var(--you)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 5' fill='none' stroke='%2305090d' stroke-width='2.4'/%3E%3C/svg%3E");
+}
+.stepbody > .aims + .set {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.rrow input[type='time'] {
+  width: auto;
+  font: 600 17px/1 var(--m);
+  color: var(--ink);
+  color-scheme: dark;
+  background: var(--panel2);
+  border: 0;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px var(--line2);
+  padding: 9px 11px;
+}
+.nope {
+  color: var(--mid) !important;
+  margin-top: 6px;
+}
+
+/* ---------- one moment again ---------- */
+.mtwo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 24px 0 20px;
+}
+.mtwo > div {
+  padding: 16px 19px 18px;
+  background: var(--panel2);
+  border-radius: 5px;
+}
+.mtwo > div:only-child {
+  grid-column: 1 / -1;
+}
+.mtwo small {
+  display: block;
+  font-size: 15px;
+  color: var(--dim);
+  margin-bottom: 6px;
+}
+.mtwo p {
+  font-size: 18.5px;
+  line-height: 1.42;
+}
+.mtwo .now {
+  box-shadow: inset 3px 0 0 var(--you);
+}
+.mres > p + p {
+  margin-top: 12px;
+}
+
+/* ---------- wrapping up, and real life ---------- */
+.sheet.notes .wq1 h2 {
+  font: 600 22px/1.35 var(--u);
+  letter-spacing: 0;
+  margin-top: 26px;
+}
+.dim1 {
+  color: var(--dim);
+  margin: -4px 0 14px;
+}
+.lrow p {
+  line-height: 1.45;
+}
+.lrow .ways {
+  margin-top: 10px;
+}
+.realq {
+  font-weight: 600;
+  margin: 20px 0 10px;
+}
+.rform textarea {
+  font-size: 17px;
+}
+.rform .runs {
+  margin-top: 14px;
+}
+.rdone {
+  font-weight: 600;
+  color: var(--you);
+}
+.rbig {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+.rbig b {
+  font: 880 58px/0.9 var(--d);
+  font-stretch: 128%;
+  letter-spacing: -0.045em;
+  color: var(--you);
+}
+.rbig span {
+  font-size: 18px;
+}
+.rlife .plot {
+  max-width: 640px;
+  margin-top: 6px;
+}
+.rlife .plot g {
+  outline: none;
+}
+.rlife .plot g:hover circle:last-child,
+.rlife .plot g:focus-visible circle:last-child {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+}
+.rmore {
+  margin-top: 12px;
+}
+.rmore summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--dim);
+  width: max-content;
+}
+.rmore summary:hover {
+  color: var(--ink);
+}
+
+/* ---------- the week ---------- */
+.wreal {
+  margin-top: 24px;
+  padding: 22px 26px 24px;
+  background: var(--panel2);
+  border-radius: 6px;
+}
+.wreal h2 {
+  margin-top: 0 !important;
+}
+.wreal .rform + .rlife {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line2);
+}
+.wdots {
+  display: flex;
+  gap: 9px;
+}
+.wdots i {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  font-style: normal;
+}
+.wdots i::before {
+  content: '';
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px var(--line2);
+}
+.wdots .on::before {
+  background: var(--ac);
+  box-shadow: 0 0 12px -2px var(--ac);
+}
+.wdots .td:not(.on)::before {
+  box-shadow: inset 0 0 0 2px var(--ac);
+}
+.wdots span {
+  font: 500 13px/1 var(--m);
+  color: var(--faint);
+}
+.wkp .wdots {
+  margin-top: 20px;
+}
+.wkp > .drops {
+  margin-top: 56px;
+}
+.wline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px 26px;
+  margin-top: 26px;
+}
+.wline p {
+  margin-top: 0;
+  line-height: 17px;
+}
+.wnote {
+  margin-top: 24px;
+  padding: 15px 19px;
+  border-left: 3px solid var(--ac);
+  background: linear-gradient(90deg, rgba(159, 226, 255, 0.07), transparent);
+  font-size: 18px;
+  line-height: 1.45;
+}
+.wnext {
+  margin-top: 24px;
+}
+.wall {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  align-items: baseline;
+}
+.wall > :last-child {
+  flex: none;
+  font: 600 15.5px/1.3 var(--m);
+  color: var(--dim);
+}
+.wall .link {
+  font-family: var(--u);
+  margin-left: 14px;
+  color: var(--ink);
+}
+.mine1 {
+  font: 500 17.5px/1.45 var(--m);
+  color: var(--you);
+}
+
+/* ---------- ninety days ---------- */
+.yplan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  padding: 17px 22px 18px;
+  background: var(--panel2);
+  border-radius: 6px;
+}
+.yplan .small {
+  margin-top: 3px;
+}
+.yplan .btn {
+  flex: none;
+}
+.wks2 {
+  margin-top: 12px;
+}
+.wks2 .dtop {
+  display: none;
+}
+.wkx > summary .dt0 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  align-items: baseline;
+}
+.wn {
+  font: 500 15px/1.4 var(--m);
+  color: var(--dim);
+  min-width: 5.2em;
+}
+.here .wn {
+  color: var(--ac);
+}
+.wkd {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 7px;
+}
+.wkd li {
+  background: var(--panel2);
+  border-radius: 5px;
+  padding: 10px 11px 12px;
+  min-height: 104px;
+  font-size: 14.5px;
+  line-height: 1.32;
+}
+.wkd .dark {
+  background: none;
+  box-shadow: inset 0 0 0 1px var(--line);
+  color: var(--dim);
+}
+.wkd .now {
+  box-shadow: inset 0 0 0 2px var(--ac);
+}
+.wkd .now .dn0 {
+  color: var(--ac);
+}
+.wkd .dn {
+  background: #0f1a22;
+}
+
+/* ---------- journal ---------- */
+.jnew {
+  margin-top: 24px;
+}
+.jnew textarea,
+.jn textarea {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.jbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+.jbar select {
+  font: 500 16px/1.2 var(--u);
+  color: var(--ink);
+  background: var(--panel2);
+  border: 0;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px var(--line2);
+  padding: 11px 13px;
+  min-width: 0;
+  max-width: 60%;
+  color-scheme: dark;
+}
+.jtop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 40px;
+  scroll-margin-top: 90px;
+}
+.jtop h2 {
+  margin: 0 !important;
+  flex: none;
+}
+.jtop input {
+  max-width: 340px;
+}
+.jline {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 18px;
+  margin: 12px 0 2px;
+  min-height: 26px;
+}
+.jline .link {
+  font-size: 15.5px;
+  color: var(--dim);
+  margin-left: 10px;
+}
+.jline .link:hover {
+  color: var(--ink);
+}
+.jnew + .drops {
+  margin-top: 46px;
+}
+.jundo .link {
+  margin-left: 8px;
+}
+.jundo {
+  margin: 10px 0;
+  padding: 12px 16px;
+  background: var(--panel2);
+  border-radius: 5px;
+}
+.jmonth {
+  font: 750 19px/1.2 var(--d);
+  font-stretch: 118%;
+  padding: 26px 0 6px !important;
+  border: 0 !important;
+}
+.jn {
+  padding: 14px 0 16px !important;
+}
+.jhead {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: baseline;
+}
+.jdo {
+  display: flex;
+  gap: 16px;
+  font-size: 15px;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+.jn:hover .jdo,
+.jn:focus-within .jdo {
+  opacity: 1;
+}
+.jdo .link {
+  color: var(--dim);
+}
+.jdo .link:hover {
+  color: var(--ink);
+}
+.jn > p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  max-width: 72ch;
+}
+.jabout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 8px;
+}
+.jtag {
+  font-size: 15px;
+  color: var(--dim);
+  text-decoration: underline;
+  text-decoration-color: var(--line2);
+  text-underline-offset: 4px;
+}
+.jtag:hover {
+  color: var(--ac);
+}
+.jedit {
+  margin-top: 10px;
+  gap: 18px;
+}
+.jlist > .btn {
+  margin-top: 20px;
+}
+.jfoot {
+  margin-top: 26px;
+}
+@media (hover: none) {
+  .jdo {
+    opacity: 1;
+  }
+}
+
+/* ---------- on paper ---------- */
+.paper {
+  display: none;
+}
+@media print {
+  html:has(.printing) {
+    background: #fff;
+  }
+  .printing {
+    overflow: visible;
+    background: #fff;
+    color: #000;
+  }
+  .printing > :not(.paper) {
+    display: none !important;
+  }
+  .printing .paper {
+    display: block;
+    font:
+      12pt/1.5 Georgia,
+      serif;
+    padding: 0;
+  }
+  .paper h1 {
+    font:
+      700 22pt/1.2 Georgia,
+      serif;
+    margin-bottom: 18pt;
+    letter-spacing: 0;
+  }
+  .paper section {
+    break-inside: avoid;
+    margin-bottom: 16pt;
+  }
+  .paper h2 {
+    font:
+      700 12pt/1.3 Georgia,
+      serif;
+    letter-spacing: 0;
+  }
+  .paper p {
+    white-space: pre-wrap;
+  }
+  .paper .pabout,
+  .paper .pq {
+    color: #444;
+    font-style: italic;
+  }
+}
+html:has(.printing) {
+  height: auto;
+  overflow: visible;
+}
+
+/* Small windows, or big text in a normal one (win-* comes from shell.ts) */
+.win-narrow .aims {
+  grid-template-columns: 1fr 1fr;
+}
+.win-narrow .wkd {
+  grid-template-columns: repeat(4, 1fr);
+}
+.win-tiny :is(.mtwo, .aims, .wkd) {
+  grid-template-columns: 1fr;
+}
+.win-tiny :is(.jtop, .jline, .yplan) {
+  flex-direction: column;
+  align-items: stretch;
+}
+.win-tiny .jtop input {
+  max-width: none;
+}
+.win-short .aim {
+  padding: 10px 13px;
+}
+.win-short .stepbody .lead {
+  font-size: 18px;
+}
+.win-short .aims {
+  margin-top: 14px;
+  gap: 7px;
+}
+@media (max-width: 1000px) {
+  .aims {
+    grid-template-columns: 1fr 1fr;
+  }
+  .wkd {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .mtwo,
+  .aims,
+  .wkd {
+    grid-template-columns: 1fr;
+  }
+  .jtop,
+  .jline,
+  .yplan {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .jtop input {
+    max-width: none;
+  }
+}
+@media (min-height: 841px) {
+  .tdy .items li {
+    padding: 8px 0;
+  }
+}
+@media (max-height: 720px) {
+  .tdy .theme {
+    font-size: 15.5px;
+  }
+  .tstill {
+    margin-top: 10px;
+  }
+  .call .col {
+    margin-top: 12px;
+    gap: 8px;
+  }
+}

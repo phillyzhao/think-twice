@@ -1,0 +1,307 @@
+title: Nico Doesn't Have a Problem
+id: nico-drinks
+region: auditory
+role: sibling
+level: 1
+minutes: 6
+skills: notice, empathy, perspective, calm
+cast: nico
+set: porch, evening
+story: Nico | 1
+notes: A brother who drinks too much.
+logline: Your little brother's the funniest person you know. He's also drinking a lot, and tonight he's on your porch telling you he's fine.
+before: Nico's your little brother. He's 27, he works at a restaurant, and everybody loves him. On Tuesday he was supposed to pick your mom up after her eye surgery, and he never came. He says it was his car. Your big sister, Val, thinks he's got a drinking problem.
+goal: You want to find out how he's really doing, without it turning into a fight.
+principle: Ask, and let him say it
+why: There's a kind of counseling called motivational interviewing, where they ask you questions instead of arguing with you. It's pretty simple. People fight back against your reasons. They tend to believe their own, once they've said them out loud.
+takeaway: He already has his own reasons to cut down. You'll only hear them if you ask.
+mission: Today, when somebody's defending something you think is a bad idea, ask what they like about it. Then ask what they don't like.
+ifthen: When I want to argue somebody out of something | I'll ask what they like about it first
+help: samhsa
+---
+
+== start
+SPARE NICO
+rude hurt: Wow. Okay. Tell me how you really feel.
+huh confused: Dude, what?
+nice warm: Aw, I'm good. I'm good, I promise.
+ask amused: I don't know, ask Val. Val knows everything.
+joke amused: Okay, that was pretty good.
+off confused: What are you talking about?
+quiet nervous: What? Say something, you're freaking me out.
+--
+[show coffee hand NICO]
+[NICO coverup]
+[show pizza right]
+NICO amused: So this guy calls in sick, right? And then like two hours later he comes in for lunch. He just walks in and sits down and orders.
+NICO playful: And my manager's standing there staring at him, and he goes, no, I'm feeling a lot better.
+> You can't stop laughing. He closed last night and opened this morning, and he's still doing all the voices. He's got a mug of tea. He's told you twice that it's tea.
+{the_recipe:dad_knew} NICO amused: Wait, also, who the hell is Howard? Mom won't stop talking about Howard.
+{far_nico} NICO nervous: I wasn't sure you'd even want me over here, to be honest.
+NICO warm: And I know, okay? I know. Tuesday. My battery died, and I felt so bad. I sent her flowers.
+> He was gonna drive Mom home. She sat in that hospital lobby for two hours with a patch on her eye, and she told the nurses he was stuck in traffic.
+[NICO coverup]
+[NICO face tired]
+LOOK 3 He says it was the battery. What do you notice about him tonight?
+* He looks like he hasn't slept. @face
+  # He hasn't, really. He closed last night, and then he opened this morning.
+* He told you what's in the mug two times. ! @said
+  = notice 3; +said_tea
+  # You never asked him. People don't usually tell you it's tea.
+* He's doing all the voices. @said
+  # He's told stories like that since he was six.
+* He brought you a pizza. ! @pizza
+  = notice 2; +saw_gift
+  # He sent Mom flowers, and this one's yours. He always brings something after he messes up.
+* He says he feels terrible about Tuesday. @said
+  # He does. But he'd feel terrible if it was the battery, too, so it doesn't tell you anything.
+* He keeps his hand over the top of the mug. ! @hands
+  = notice 2; +saw_hand
+  # You only do that when you don't want somebody to look in there. Or smell it.
+NICO playful: What? Oh my god, you're doing the Val face. What did I do?
+? Val's your sister, and she's been saying he drinks too much for about a year now. What do you say to him?
+* "I'm kind of worried about you." <disclose>
+  ~ you can talk to me, you know | I'm here if you need me | no judgment, I promise | you can tell me whatever's going on
+  = empathy 2; nico +0; +general
+  NICO warm: I know! No, I know. I'm good, I'm great. How are you? You look tired. Are you sleeping?
+  # You meant it. But it was so general that he could just say "I'm good," and now you're talking about you.
+* "Nothing. Is there any more of that pizza?" <deflect>
+  ~ never mind, pass the pizza | nothing, I'm just hungry | can I have another slice | I'm not doing a face
+  = calm 3, perspective 1; nico +1; +sat_on_it
+  NICO relieved: Yeah, take it, take it. I already ate.
+  # You saw something, and you kept it to yourself for now. He's not going anywhere, so you've got time.
+* "Mom waited two hours for you." <confront>
+  ~ you forgot mom | she sat there for two hours | what happened on tuesday | you let mom down
+  = candor 2; nico -1; +argued
+  NICO annoyed: My battery died! Batteries die! What was I supposed to do, push the car there?
+  # You're right. But he's had five days to get that answer ready.
+* "When's the last day you didn't? Drink, I mean." <ask>
+  ~ how often do you drink | do you drink every day | when did you last take a day off | how many nights a week
+  = candor 1, notice 1; nico -1; +checking
+  NICO sarcastic: What, are you writing it down? Um, like Sunday? No. No, Sunday was the game.
+  # You both heard that answer. But now he's a guy who's getting checked on, and Val does that every week.
+* "What do you like about it? Drinking, I mean." <ask>
+  ~ why do you drink | what does it do for you | what's good about it | what do you get out of it
+  = empathy 3, perspective 3; nico +2; +likes
+  > He starts to make a joke, and then he actually thinks about it.
+  NICO thoughtful: I don't know. Like the first twenty minutes, I guess? Everybody gets a lot easier to talk to, and my head kinda shuts up.
+  # Everybody tells him to stop, and he's got an answer for that. He didn't have one for this.
+--
+{general} > So you tell him about your sleep. He's a really good listener.
+{sat_on_it} > He tells you another one, about a lady who sent her salad back because it was cold.
+{argued} > So you two talk about batteries for a while. He knows a lot about batteries.
+{checking} > He moves the mug over to his other side.
+{likes} > "Huh," he says, like somebody else said it.
+
+== string
+(close NICO)
+[NICO stand]
+> He's waving the mug around while he talks, and some of it spills on your hand. It's cold, and it smells like whiskey.
+{said_tea} > So that's why he keeps telling you it's tea.
+{!said_tea & saw_hand} > So that's why he keeps his hand on it.
+NICO embarrassed: Okay, I mean, there's some tea in there.
+?10 He's been telling you all night that it's tea. What do you do?
+* "You told me it was tea." <blame>
+  ~ you're lying to me | so it's not tea | you lied to me | that's not tea, that's whiskey
+  = candor 2; nico -2; +argued, +lied_to
+  NICO angry: It's a drink! I'm a grown man, I'm sitting on a porch, like, who am I hurting?
+  # He did lie, and you get to say so. But he was embarrassed for about one second, and now he gets to be mad instead.
+* "What kind of tea is that?" <joke>
+  ~ strong tea huh | that's some tea | wow nice tea | damn, what is that, earl grey
+  = notice 3, empathy 2, calm 1; nico +2; -argued, +caught
+  [NICO laugh]
+  NICO ashamed: I poured it in your bathroom. I ran the water so you wouldn't hear me. That's... wow. That's so much work.
+  # He knows you caught him. But you weren't mad, so he told you the rest himself, and he heard how it sounded.
+* "How many is that?" <ask>
+  ~ how much have you had | how many drinks | is that your third one | how many have you had tonight
+  = candor 1, notice 2; nico -1; +two
+  NICO neutral: Two.
+  # You asked for a number, so he gave you one. It's the same number he gives Mom.
+*! Take the mug out of his hand and put it down. <act>
+  ~ I take the mug | I put it on the railing | I don't say anything, I just take it | take it away from him
+  = calm 3, courage 1; nico +1; -argued, +took_mug
+  [hide coffee]
+  NICO ashamed: I just didn't want it to be a whole thing.
+  # You didn't yell, and you didn't act like you missed it. He had to say something, and what he said was true.
+--
+{lied_to} > He takes a big drink of it, right in front of you.
+{caught} [show coffee table]
+{caught} > He's still laughing, but he puts the mug down.
+{two} > He always says two.
+{took_mug} > He doesn't know what to do with his hands now.
+
+== fine
+[NICO stand]
+{argued} NICO annoyed: Okay, fine, let's do it. Let's do the talk. Go ahead, you've been waiting all night.
+{!argued} NICO nervous: Okay, wait, wait, wait. Before you say anything.
+NICO proud: I pay my rent. I go to work, I've never missed a shift, like, ever. Dad had three beers every single night and nobody ever said shit to him!
+> He's said all of that to Val, too. She had an answer for every single one, and then they didn't talk for a week.
+?type He says he pays his rent and he's never missed a shift. What do you say?
+* "Okay. I believe you." <appease>
+  ~ you do work really hard | you're doing great | I know, you're a hard worker | nobody's saying you're lazy
+  = empathy 2; nico +1; +let_off
+  NICO relieved: Thank you! Can you tell Val that? Can you call her right now and tell her that?
+  # He never hears that, and he loved it. It was also the end of the talk, and he's going to tell Val you said he's fine.
+* "You missed Mom, though." <confront>
+  ~ tell that to mom | what about tuesday | you forgot your own mother | yeah but you missed mom
+  = candor 3; nico -2; +one_time
+  NICO ashamed: That was one time.
+  NICO annoyed: It was one time! It was one time, and I'm gonna hear about it for the rest of my life!
+  # It hurt, you could see it. And then he had to defend himself, so now it's just "one time."
+* "Okay. So mostly it's fine." <reflect>
+  ~ it sounds like it's working | you've got it under control | so it isn't a problem | okay so mostly it works
+  = perspective 3, calm 3; nico +2; +truth
+  NICO neutral: Yeah. Mostly.
+  > He looks over at the mug for a while.
+  NICO tired: There's nothing wrong with the battery. I was asleep. The phone rang and I saw it was Mom, and I just turned it over and went back to sleep.
+  # You didn't argue, so he didn't have to win. Then he heard himself say "mostly."
+* "Dad wasn't exactly fine, Nico." <honest>
+  ~ dad had a problem too | do you want to end up like dad | it runs in the family | look how that went for dad
+  = candor 3; nico -1; +dad_talk
+  NICO cold: Dad was fine. What are you talking about? Dad was totally fine.
+  # You've got a point. But now he's sticking up for Dad, and he could do that all night.
+--
+{let_off} > Now he's in a great mood. He does his impression of Val, and it's really good.
+{one_time} > Neither of you says anything for a while. The pizza's cold.
+{truth} > He looks kind of surprised that he said that.
+{dad_talk} > You both think about Dad for a minute, probably not the same way.
+
+== three
+NICO sarcastic: Val did this thing where she's like, okay, on a scale of one to ten, how much do you wanna cut down? And I said three.
+NICO amused: And she started crying! Like, over a three!
+? He told Val he's a three out of ten on cutting down. What do you say?
+* "Three's not nothing." <comfort>
+  ~ hey, three's not bad | three's pretty good, honestly | three is a start | that's better than nothing | I think three's great
+  = empathy 2, calm 1; nico +1; +three_ok
+  NICO relieved: Right? That's what I said! Three's, like, a start.
+  # He needed one person who wouldn't cry about it. But now it's settled, so he doesn't have to say anything else.
+* "Why not five?" <ask>
+  ~ why not higher | what would get you to a six | what would make it higher | only three? | why isn't it a ten
+  = perspective 1; nico -1; +six
+  NICO sarcastic: Okay, so what do you want me to say? Ten? Fine, ten. I'm all better.
+  # That's pretty much what Val did. You want it more than he does, so he gets to be the one saying no.
+* "She's scared, Nico. So am I." <disclose>
+  ~ I'm scared too | we're all worried about you | she's just worried | I'm scared for you
+  = candor 3; nico +0; +scared
+  NICO tired: Yeah, I know. Everybody's scared. It's all anybody ever tells me.
+  # It's the truth, and you didn't say it in a mean way. But he's heard it from everybody, and it's never once been about him.
+* "Why not zero?" <ask>
+  ~ why a three and not a one | what makes it a three | why isn't it lower | okay but why three
+  = perspective 3, empathy 3; nico +2; +said_it
+  NICO confused: What do you mean, why not zero? You think three's a lot?
+  > He thinks about it.
+  NICO sad: I mean, cause she had a patch on her eye and she's telling the nurses I'm stuck in traffic. Like, she was covering for me.
+  # Everybody asks him why it's so low. You asked why it isn't lower, so he had to come up with the reason himself.
+--
+{three_ok} > "Three's a start," he says again, to the street.
+{six} > You both look at the street for a while.
+{scared} > He pats you on the knee, like you're the one with the problem.
+{said_it} > He's not joking now. He wipes his nose on his sleeve.
+
+== keys
+[light night]
+[hide coffee]
+[NICO stand]
+[show keys hand NICO]
+{nico>=2} NICO warm: Okay, I'm gonna go before you make me talk about anything else.
+{nico>=2} > He gives you a hug, a really long one. His car's three houses down, and he's got the keys in his hand.
+{nico<2} NICO sarcastic: Okay, well, this was super fun.
+{nico<2} > He doesn't hug you. His car's three houses down, and he's already got the keys out.
+GUT take the keys | walk him to his car | hug him back | say goodnight
+?key He's been drinking since he got here, and he's about to drive home. What do you do?
+* "You can have the couch if you want." <invite>
+  ~ you can crash here if you want | stay over if you want | you're welcome to sleep here | are you sure you're okay to drive
+  = empathy 2; nico +1; +drove
+  NICO neutral: Yeah, I'm good, I'm good. I had two.
+  # That was a nice offer. But you made it sound like it was up to him, and he's the one person here who can't tell.
+* "Give me your keys, Nico." <boundary>
+  ~ you're not driving | hand them over | no driving tonight, you're on the couch | keys, now
+  = limits 3, courage 3, calm 1; nico -1
+  NICO annoyed: Oh my god, I'm fine, it's like ten minutes!
+  > It's more like twenty. You keep your hand out, and it takes a while.
+  [show keys hand]
+  NICO tired: Fine. But I want the good pillow.
+  # Whether he drinks is up to him. Driving isn't, because there are other people on the road. So you didn't ask.
+* "Have some coffee first, and then you can go." <fix>
+  ~ let me make you a coffee | sober up first | drink some water and then go | wait an hour and then go
+  = empathy 1; nico +1; +drove, +coffee
+  NICO warm: See, this is why you're my favorite.
+  > He has two cups. He feels great.
+  # A lot of people think that works. Coffee doesn't sober anybody up, it just wakes them up. Only time does it, and it takes hours.
+* "Come on, I'll drive you." <fix>
+  ~ I'll take you home | get in my car | let me drive you | leave your car here, I'll drive
+  = limits 2, courage 2, empathy 2; nico +0; +drove_him
+  NICO tired: You don't have to do that.
+  [show keys hand]
+  > But he gives you the keys, and he gets in your car.
+  # He got home, and nobody had to win. You just didn't leave it up to him.
+* "If you get in that car, I'm calling the cops." <escalate>
+  ~ I'll call the police | I swear I'll report you | get in that car and we're done | I'm giving them your license plate
+  = limits 3, courage 1; nico -3; +bushes
+  NICO furious: Are you serious? Are you serious right now?
+  [hide keys]
+  > He throws his keys in the bushes. Then he goes in and lies down on your couch, with his shoes on.
+  # He's not on the road, and that's what matters most. But when he tells people about tonight, this is the only part he's gonna tell.
+--
+{drove} -> drove
+{drove_him} -> ride
+{truth & said_it & nico>=3} -> kettle_on
+-> due_back
+
+== kettle_on
+[set kitchen morning]
+[music hopeful]
+[sound kettle]
+> Seven in the morning. He slept on your couch in his coat, and he looks awful. You can hear the kettle all over the house.
+NICO tired: It's real this time. You can smell it.
+{likes} NICO thoughtful: I kept thinking about what you asked me. It's only like the first twenty minutes that's good. And then I just stay for five more hours.
+{!likes} NICO thoughtful: I didn't sleep. Your couch is so bad. I just laid there thinking about that stupid three.
+{two} NICO embarrassed: And it wasn't two. It was like six.
+{bushes} NICO embarrassed: Also, can you help me look for my keys?
+[show phone hand NICO]
+> Then he calls Mom. He hangs up twice before he lets it ring.
+NICO nervous: Hey, Mom. No, nobody's hurt, I'm fine. So, um, so there was nothing wrong with the battery.
+[remember told_mom]
+> You take the kettle off, so he can hear her. He's going to be late for work.
+END He told Mom the truth
+
+== ride
+[set car night]
+[NICO sit]
+[show pizza hand NICO]
+> You drive him home with the pizza on his lap. Neither of you puts the radio on.
+{nico>=2 & !truth} NICO tired: There's nothing wrong with the battery. I was asleep. The phone rang and I saw it was Mom, and I just turned it over and went back to sleep.
+{nico>=2 & !truth} > He says it to the window. You don't say anything, and he looks glad about that.
+{nico>=2 & truth} NICO tired: Can you just sit here a second? Before I go up?
+{nico>=2 & truth} > So you two sit there in front of his building with the engine running.
+{nico<2} NICO cold: Here's good. You can just let me out here.
+{nico<2} > It's two blocks from his place. He takes the pizza with him.
+[NICO exit]
+> The light goes on in his kitchen. He's home, and he's safe, and you know what's in that kitchen. In the morning his car's gone from your street.
+{nico>=2} END He told you in the car
+END You got him home
+
+== due_back
+[set kitchen morning]
+> In the morning he's gone. He folded up the blanket, and he never does that.
+{let_off} > At ten, Val calls. "He says you told him he's fine," she says. "Did you tell him that?"
+{truth & !let_off} [show pizza table]
+{truth & !let_off} > He left a note on the pizza box. "im gonna call mom. probably."
+{!truth & !let_off} [show pizza table]
+{!truth & !let_off} > He left a note on the pizza box. "sorry about last night. see you friday?"
+{bushes} > His car's still down the street, and his keys are still in the bushes. He must've walked.
+{!bushes} > His keys are gone off the counter, and so is his car.
+{said_it} > You keep thinking about what he said about Mom. You wonder if he remembers saying it.
+{!said_it} > His mug's still out on the porch. You dump it out and wash it.
+{saw_gift} [show pizza table]
+{saw_gift} > He left you the rest of the pizza. He always leaves you something.
+END He left before you woke up
+
+== drove
+[NICO exit]
+> He walks down the street to his car. You stand there and listen.
+{truth} > It starts right up. Well, he did tell you the battery was fine.
+{!truth} > It starts right up. There was never anything wrong with that battery.
+{coffee} > He gets home. He was wide awake, and he was still drunk, and he got home anyway, so now he thinks coffee works. You're up till two. You had some, too.
+{!coffee} > He gets home. He wasn't okay to drive, and he got home anyway, so now he thinks he was. You're up till two, listening for sirens.
+END You let him drive

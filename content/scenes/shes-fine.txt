@@ -1,0 +1,280 @@
+title: "I'm Fine"
+id: shes-fine
+region: faces
+role: friend
+level: 1
+minutes: 5
+skills: notice, empathy, calm, candor
+cast: thandi
+set: cafe, day
+notes: A friend who's sad about something at work.
+story: Thandi | 1
+logline: Your friend Thandi says she's fine. You don't believe her.
+before: Thandi's one of your best friends. She's a public defender, so if you get arrested and can't pay for a lawyer, you get her. She was in court all week on a big case, and she hasn't said anything about how it went.
+goal: You want to find out what's wrong without making her feel cornered.
+principle: Say one thing you noticed
+why: If you tell somebody "you're upset," they can just say "no, I'm not." If you tell them something you actually saw, like "you're on your third coffee," there's nothing to argue with. Then quit asking, and keep them company.
+takeaway: You told her what you saw, and you let her tell you what was going on.
+mission: Tell somebody one small thing you noticed about them today. Don't tell them what you think it means.
+ifthen: When a friend says "I'm fine" and they're not | I'll say one thing I noticed, and then I'll stick around
+---
+
+== start
+SPARE THANDI
+rude annoyed: Okay, wow. What was that for?
+huh confused: Wait, what?
+nice tired: I know. Thank you.
+ask neutral: I don't know. Ask me something else.
+joke amused: Oh my god. Stop.
+off confused: What are you even talking about?
+quiet neutral: You okay? You got really quiet.
+--
+[THANDI sit]
+[show plate table]
+[show phone table]
+[show coat right]
+[show bag right]
+[show shoes floor]
+THANDI neutral: I'm good, I'm fine. How was your week?
+> That's Thandi. You two get breakfast here every Saturday, and she's always late. Today she got here first.
+{far_thandi} > It got kind of weird the last time you saw her. She hasn't brought it up.
+> So you tell her about your parking ticket. It's a long story, and she lets you tell the whole thing.
+[THANDI face tired]
+LOOK 3 She keeps nodding. What's different about her today?
+* She looks really tired. @face
+  # She was in court all week. She looks like that every Saturday.
+* She let you finish the parking ticket story. ! @said
+  = notice 3
+  # She argues for a living. Normally she'd cut you off ten seconds in and tell you what you did wrong.
+* She didn't hang up her coat. @coat
+  # It looks like she's about to leave. But there's nowhere to hang one up in here, and yours is on your chair, too.
+* There's a pair of sneakers on the floor by her stuff. ! @shoes
+  = notice 3
+  # They're men's, they're brand new, and they're huge. She hasn't said anything about them.
+* She brought her work bag to breakfast. @bag
+  # She's a lawyer. That bag goes everywhere with her.
+* She hasn't touched her eggs. ! @plate
+  = notice 2
+  # She gets the eggs every week. Usually she's done with hers by now, and she's working on yours.
+--
+> The waiter comes by and asks how the eggs are. "They're great," she says. She hasn't had any. Then she moves her bag over, so you can't see the sneakers.
+[hide shoes]
+? "I'm good, I'm fine," she said, and now it's quiet. What do you say?
+* "How'd your big case end up going?" <ask>
+  ~ how was court | did you win | how did the trial go | how's work | is it the case
+  = notice 2, candor 1; thandi +0; +case
+  THANDI tired: It's over, so, you know. Can we not do work? It's Saturday.
+  # You remembered, and you guessed right. But she's been talking about that case all week, and now she's told you she doesn't want to.
+* "You haven't touched your eggs." <reflect>
+  ~ you're not eating | aren't you hungry | your eggs are getting cold | you didn't eat anything | what's wrong with your eggs
+  = notice 2, candor 2, empathy 1; thandi +0; +eggs
+  THANDI annoyed: I'm getting to it. Are you watching me eat?
+  # That's something you actually saw, and that's a good way to start. But the waiter just asked her about the eggs, too, so now there's two of you watching her plate.
+* "You just let me talk for like ten minutes." <reflect>
+  ~ you let me talk forever | you didn't interrupt me once | you're being really quiet | that was the most boring story and you let me tell it | you didn't even make fun of me
+  = notice 3, candor 2, empathy 2; thandi +2; +ticket
+  > She actually laughs a little.
+  THANDI tired: I know, and it was so boring. I was just sitting there like, I don't even have the energy to tell you to stop.
+  # You didn't ask her anything, and you didn't tell her how she feels. You said something you both know is true, so she couldn't just say "I'm fine" again.
+* "Whose sneakers are those?" <ask>
+  ~ what's with the sneakers | are those for me | who are the shoes for | why do you have men's sneakers | what's in the bag
+  = notice 2; thandi -1; +whose
+  THANDI cold: What sneakers?
+  # You saw the right thing. But she'd just moved her bag so you wouldn't see it, and you asked her about it anyway.
+--
+{case} > She folds her napkin in half, and then she folds it again.
+{whose} [THANDI text]
+{whose} > She picks up her phone and reads something on it for a while.
+{eggs} > She eats one bite, and she looks right at you the whole time.
+{ticket} > Then she stops laughing, and she looks out the window for a minute.
+{case} THANDI neutral: Eat your food. It's getting cold.
+{case} > Hers is already cold.
+{!case} THANDI neutral: It was just a long week. It's fine, it's whatever. Eat your food.
+? "And don't do the worried face," she says. "Just be normal." What do you do?
+* "We can just sit here." <stay>
+  ~ we don't have to talk | I'm here if you wanna talk | no pressure | I've got all day | you can tell me whenever
+  = empathy 2, calm 2, candor 1; thandi +0; +sit
+  THANDI sarcastic: We are sitting here.
+  # You meant it, and she knows that. But you said it in the voice that goes with the worried face.
+* "Are you gonna eat those potatoes?" <stay>
+  ~ I just eat | ok but I'm stealing your potatoes | I steal one of her potatoes | I eat my breakfast and don't push it | fine, I'm eating yours too
+  = empathy 3, calm 3, notice 1; thandi +3; +potatoes
+  > She looks at the potatoes. Then she pushes her whole plate over to you.
+  THANDI tired: Go for it. They're cold, though.
+  # She asked you for normal, and this is normal. You take her potatoes every Saturday. And you didn't go anywhere.
+* Squeeze her hand. Don't say anything. <comfort>
+  ~ I hold her hand | I put my hand on hers | I squeeze her hand | I pat her hand
+  = empathy 2, calm 1; thandi -2; +hand, +shut
+  THANDI annoyed: Oh my god. That's the face, but with your hand.
+  # It's a nice thing to do, and some other day she'd probably like it. Today she asked you for normal.
+* "You could've canceled. I wouldn't have been mad." <comfort>
+  ~ we could've done this next week | you didn't have to come | do you wanna go home | you should take a day off
+  = empathy 2, candor 1; thandi -2; +cancel, +shut
+  THANDI hurt: I didn't wanna cancel. I wanted to come here.
+  # You were trying to make it easier for her. But breakfast with you is the normal part, and it sounded like she could've skipped it.
+--
+{potatoes} > So you both eat cold potatoes. There's a baby at the next table, and you kind of just watch the baby.
+{sit} > So you sit there. There's a baby at the next table, and after a while you're both watching the baby.
+{hand} > You take your hand back, and you eat your toast. It's quiet for a long time.
+{cancel} > You tell her you're glad she came. She nods, and she looks at her phone again.
+
+== sneakers
+(close THANDI)
+[music tender]
+{shut} [sound buzz]
+{shut} [show phone hand THANDI]
+{shut} > Her phone buzzes. She looks at it for a long time before she says anything.
+{shut} THANDI numb: That's my client's mom. She wants to know when I'm bringing his sneakers back.
+{shut} [show phone table]
+{case & !shut} THANDI tired: Okay. I know I said no work.
+{!shut} THANDI numb: So his mom brought his sneakers.
+{!shut} YOU: Whose mom?
+{!shut} THANDI numb: My client's. She brought them to court cause she wanted him to have something nice to wear home, and then he didn't go home. He got six years.
+{shut} THANDI numb: She brought them to court so he'd have something nice to wear home, and then he didn't go home. He got six years.
+[show shoes floor]
+> She moves her bag out of the way. So that's whose sneakers those are.
+{whose} THANDI tired: I don't know why I said that. Obviously you can see them.
+THANDI numb: He's nineteen. And his mom goes, can you hold these for a minute? And I was like, yeah, sure. And I still have them.
+? "I can't say his name in here," she says. "I'm gonna start crying." What do you say?
+* "Six years? What did he do?" <ask>
+  ~ six years for what | what'd he do | was he guilty | what happened in the trial | what was the charge
+  = candor 1; thandi -2; +crime
+  THANDI tired: I really don't wanna do the whole case right now. I've been doing the case for like a year.
+  # Anybody would wonder. But she was telling you about this kid and his mom, and you asked about the crime.
+* "That's not on you." <comfort>
+  ~ it's not your fault | you did your best | you can't save everybody | I'm sure you did everything you could | don't blame yourself
+  = empathy 2; thandi -1; +fault
+  THANDI cold: You weren't there, though. I should've asked for a break and I didn't, and I keep thinking about it.
+  # You're probably right. But you weren't there, and now she's explaining to you why it was her fault.
+* "Oh, his poor mom." <validate>
+  ~ that's so sad | oh god, his mom | that poor woman | that's awful | his mom must be a mess
+  = empathy 2, notice 2, calm 1; thandi +1; +mom
+  THANDI sad: I know. She took two buses to get there. Like, every single day.
+  # That's who she keeps thinking about, and you got there right away. Now she's thinking about the buses, too, though.
+* "What's his name?" <ask>
+  ~ whats his name | tell me about him | who is he | what's he like | what's the kid's name
+  = empathy 2, notice 1; thandi -1; +asked_name
+  > She shakes her head. Then she puts her napkin over her eyes. The waiter was on his way over with the coffee, and now he's not.
+  # That's a really good question. It's just not one for in here, and she told you that a second ago.
+* "Where does his mom live?" <ask>
+  ~ are you gonna bring them back | where do they live | do you have her address | how far away is she | so what are you gonna do with them
+  = notice 3, calm 2, empathy 2; thandi +3; +where
+  > She was looking at the ceiling so she wouldn't cry. She stops doing that.
+  # It sounds like a weird thing to ask. But it's about the one part she can still do something about, and she can talk about it without crying in here.
+--
+{crime} [hide shoes]
+{crime} > She puts the sneakers in her bag and zips it up.
+{fault} [hide shoes]
+{fault} > She pushes the sneakers under the table with her foot, where she can't see them.
+{mom} > She moves the sneakers over, so nobody steps on them.
+{asked_name} > It takes a while. When she's done, there's mascara on the napkin.
+THANDI tired: So now I have to bring them back to her. She's all the way out in Fairfield. I was gonna go yesterday, and then I was gonna go this morning, and I got in the car and I just came here.
+> So that's why she got here before you.
+GUT go with her | let her rest | do it for her | stay out of it
+?key "I told her I'd bring them back myself," she says. Fairfield's an hour away. What do you say?
+* "Eat something first. We've got all day." <comfort>
+  ~ it can wait | don't go today, you're exhausted | give it a few days | wait till you feel better | nobody's rushing you
+  = empathy 2, calm 1; thandi -1; +later, +ate
+  > She eats two bites of toast. Then she says there's probably traffic by now, so she'll go tomorrow.
+  # You were taking care of her, and she really should eat. But she put it off yesterday, and she put it off this morning, and you gave her one more thing to do first.
+* "Do you want me to come with you?" <ask>
+  ~ want me to come with you | should I come | do you want company | I can come if you want
+  = empathy 3, candor 1; thandi +0; +later
+  THANDI neutral: No, it's fine. I'll go tomorrow. I'll just go tomorrow.
+  # It was really nice of you to ask. But she's been telling everybody she's fine all morning, so that's what you got, too.
+* "You wanna go by yourself?" <ask>
+  ~ would you rather go alone | do you need to do this alone | is this a by yourself thing | you wanna do this on your own
+  = empathy 3, calm 2, candor 1; thandi +2; +drive, +no_talking
+  THANDI thoughtful: No, come. But can we just not talk in the car?
+  # You didn't offer her anything, so there was nothing to say "no, it's fine" to. She had to think about it, and you got a little lucky.
+* "I'll take them out there." <fix>
+  ~ I'll bring them to her | let me do it for you | can't somebody else do it | give them to me, go home
+  = empathy 2, courage 1; thandi -1; +handed
+  THANDI stern: No. She gave them to me.
+  # That's really nice of you, and it'd save her two hours. But she told his mom she'd do it herself, and that's the part she's been stuck on.
+* "I'll drive." <act>
+  ~ I'm coming with you | let's go right now | get your coat, I'm driving | I'll take you | we can go together
+  = empathy 3, calm 2, courage 2; thandi +3; +drive
+  THANDI suspicious: You're gonna wanna come in and say something to her.
+  YOU: No, I'll stay in the car.
+  THANDI relieved: Okay. Let's go, before I change my mind.
+  # She got in her car to go there, and she drove to you. She wasn't going to ask. You didn't make her ask.
+--
+{handed} -> alone
+{later} -> still
+
+== road
+[set car day]
+[music none]
+[THANDI sit]
+[show shoes hand THANDI]
+{no_talking} > It's an hour, and she said no talking, so nobody talks. She's holding the sneakers in her lap.
+{!no_talking} > It's an hour. She turns the radio on, and then she turns it off again. She's holding the sneakers in her lap.
+{where} > You ask her what street it is. She doesn't even have to look it up.
+[car park]
+> Now you're parked across the street from his mom's house, and Thandi's not getting out.
+HOLD 9 She hasn't moved in a while. Can you wait, and not say anything?
+held:
+  = calm 3, empathy 2; thandi +2; +corey
+  > A guy comes out and gets his mail. You both watch him do it.
+  THANDI sad: Corey. He's so sweet. Like every single morning he'd ask me if I ate breakfast. He's on trial, and he's worried about me eating breakfast.
+  THANDI nervous: Okay. Okay, I'm going.
+  # She couldn't say his name in the restaurant. Out here nobody was asking her anything, so she could.
+left:
+  = calm 1, empathy 1; thandi -1
+  > You tell her it's going to be okay. She holds up one finger, and you stop talking.
+  THANDI nervous: Okay. Okay, I'm going.
+  # You wanted to help. It got quiet for a long time, and that's hard to sit through. She went anyway.
+--
+[THANDI exit]
+[hide shoes]
+> You stay in the car. His mom opens the door and takes the sneakers, and then she hugs Thandi for a really long time.
+{thandi>=9} -> foil
+-> fine
+
+== foil
+[THANDI enter]
+[show dish hand THANDI]
+[music tender]
+> She gets back in, and she's got a plate with foil on it.
+THANDI crying: She gave me food. I went over there to say I'm sorry, and she gave me like a whole plate of food.
+{corey} THANDI crying: And she goes, Corey says you never eat.
+{crime} THANDI tired: He was driving, by the way. You asked me what he did. He drove his cousin somewhere, and that's it.
+{potatoes} > You ask if you can have some. She says you already ate her potatoes. Then she gives you half.
+{!potatoes} > You ask her if she wants to go home. She's already got the foil off.
+> By the time you're back on the highway, there's nothing left on the plate.
+END You drove her out there
+
+== fine
+[THANDI enter]
+> She gets back in and puts her seat belt on.
+THANDI neutral: Okay. You can go.
+> You ask her how it went. "Fine," she says.
+{crime} THANDI tired: He was driving, by the way. You asked me what he did. He drove his cousin somewhere, and that's it.
+{hand} > You almost grab her hand again. Then you just drive.
+> She doesn't say anything else until you pull up to her car.
+THANDI tired: Thanks for driving.
+END You got her there
+
+== alone
+[THANDI stand]
+THANDI neutral: You know what, I'm just gonna go do it.
+{thandi>=3} THANDI warm: No, sit. Finish your food. I'll call you.
+> She pays for your breakfast. She never does that.
+[THANDI exit]
+[hide shoes]
+[hide bag]
+[hide coat]
+[hide phone]
+> You can see her through the window. She sits in her car for a long time before she pulls out.
+LATER: You text her at four and ask how it went. "fine," she writes back.
+END She went by herself
+
+== still
+THANDI neutral: Anyway. How's your mom doing?
+> She really does want to know. But she's done talking about it, and you can tell.
+{potatoes} > You split the rest of the potatoes.
+{ate} > She finishes her toast, at least.
+{cancel} THANDI tired: And I'm not canceling on you next week, so don't even say it.
+LATER: Next Saturday she's late again and she's making fun of you, so you figure she's doing better. Then you see her bag. She still has the sneakers.
+END She still has the sneakers

@@ -1,0 +1,334 @@
+title: Oscar Needs Four Thousand
+id: the-loan
+region: orbital
+role: friend
+level: 1
+minutes: 5
+skills: limits, candor, empathy, notice
+cast: oscar
+set: restaurant, night
+story: Oscar | 3
+notes: none
+logline: Your friend Oscar keeps bringing you food and won't sit down. He needs to ask you for money, and he already owes you six hundred dollars.
+before: Oscar's one of your best friends. He owns a small restaurant, he's divorced, and he's always short on money. In April you lent him six hundred dollars. It's October now, he hasn't paid you back, and neither of you ever talks about it. In August he had new shoes on, and you noticed, and you felt bad for noticing.
+goal: You want to help him if you can, and you don't want money to wreck the friendship.
+principle: Give it or say no
+why: If you lend a friend money and nobody says when it's due, it just sits there and neither of you can bring it up. If you could lose the money and be okay, you can call it a gift. If you couldn't, write it down or say no.
+takeaway: Six hundred dollars didn't make it weird. Not talking about it did.
+mission: Is there an old debt between you and somebody you like? Bring it up today, and say the actual number.
+ifthen: When a friend asks me for money | I will figure out how much I could lose and be okay, and offer that or say no
+---
+
+== start
+SPARE OSCAR
+rude hurt: Hey. I'm making you dinner here.
+huh confused: What? You want more bread?
+nice warm: Ah, stop. Eat.
+ask nervous: I don't know. I don't know, I'm just tired.
+joke amused: Ha! Okay. That's good.
+off confused: What does that have to do with anything?
+quiet nervous: What? Is it the fish? Is the fish bad?
+--
+[OSCAR stand]
+[show dish table]
+(wide)
+OSCAR warm: Eat, eat. If you don't eat it, I'm just gonna have to throw it out.
+{you_know_no_one:ate_hers} OSCAR playful: It's better than a sandwich, right?
+> It's eleven on a Saturday night, and his place just closed. First he brought you bread, then soup, and now there's a fish you didn't order.
+> He's wiping a clean table. Twice now he's said, "So, listen," and then he went to get more bread.
+? He asked you to come tonight, and he won't say why. What do you do?
+* "How's business?" <deflect>
+  ~ how's the restaurant doing | are you busy these days | this fish is amazing | business good?
+  = empathy 1, candor 1; oscar +0; +busy
+  OSCAR proud: Oh, yeah, it's really busy. Saturdays are crazy, I gotta turn people away.
+  > It's Saturday. You've been here for two hours, and there were maybe five people.
+  # You asked a polite question, so he gave you a polite answer. Now he's gotta take that back before he can ask you for anything.
+* "Oscar, sit down. How much do you need?" <ask>
+  ~ what do you need | how much do you need | just ask me | how much is it
+  = notice 2, candor 2, empathy 1; oscar +2; +how_much
+  > He stops wiping the table.
+  OSCAR embarrassed: I was gonna wait till dessert. I had this whole thing I was gonna say.
+  # He's been working up to it all night, and you got him out of the speech. "How much do you need" does sound a lot like yes, though.
+* "If this is about the six hundred, forget it." <comfort>
+  ~ don't worry about the money | forget the six hundred | you don't have to pay me back yet | no rush on the loan
+  = empathy 2; oscar -1; +brought
+  OSCAR ashamed: I know, but I do worry about it. I think about it all the time.
+  # You were trying to be nice. But did you mean he never has to pay it back, or just not yet? He doesn't know, and now it'd be weird to ask.
+* Get a rag and wipe the tables with him. <act>
+  ~ help him clean up | get up and help | I start stacking chairs | I clean with him
+  = empathy 2, notice 1; oscar +0; +wiped
+  OSCAR hurt: Hey. I'm making you dinner here.
+  # You wanted to make it easier. But he asked you here so he could feed you first, and now you're both wiping clean tables.
+* Eat your fish and wait for him to say it. <wait>
+  ~ say nothing and eat | I wait | I keep eating | let him talk
+  = notice 2, calm 3, empathy 1; oscar +1; +waited
+  > He brings you dessert. Then he brings you another spoon.
+  OSCAR nervous: So, um, do you know how much a refrigerator costs? Like a really big one?
+  # He'd already started to say it twice. You didn't rush him, so the third time he got there by himself.
+--
+
+== walkin
+{busy} > He wipes the same table one more time. Then he pulls out a chair.
+{wiped} > He takes the rag out of your hand. Then he pulls out a chair.
+{brought} > He pulls out a chair. He's not looking at you.
+{how_much} > He pulls out a chair and sits down. He's been on his feet since noon.
+{waited} > He pulls out a chair and finally sits down. He's been on his feet since noon.
+[OSCAR sit]
+[show envelope hand OSCAR]
+[show phone near OSCAR]
+> He puts his phone down on the table. He's holding an envelope with cash in it. It's payday for Leo, the kid who washes the dishes.
+(close OSCAR)
+{busy} OSCAR embarrassed: Okay, it's not that busy.
+OSCAR embarrassed: It's the walk-in, you know, the big fridge in the back. It died on Wednesday, and this guy came to look at it, and he's like, yeah, no, it's done.
+> So all his food's in the fridge at the bakery next door, and the guy over there wants to go home. Oscar looks over at the front door. He looks at his wrist, and then he picks up his phone to see what time it is.
+OSCAR nervous: It's four thousand, and I'd have it back to you by Christmas, I swear. With the, um, you know. With the other thing.
+> He says that part to the envelope. The other thing is the six hundred dollars he's owed you since April.
+{between_them:leaked} OSCAR nervous: And you can't tell Bettina, okay? Cause you're not, like, great at that.
+{between_them:fibbed} OSCAR nervous: And don't go "nothing, really." If it's no, just say it's no.
+{between_them:straight} OSCAR nervous: You're always straight with me. So just tell me.
+[OSCAR lookdown]
+LOOK 2 He says it's just the fridge. What tells you it's worse than that?
+* He's holding an envelope with cash in it. @envelope
+  # That's Leo's pay. He does that every Saturday, if it's been a good week or a bad one.
+* He had to look at his phone to see what time it is. ! @phone
+  = notice 3; +watch
+  # He looked at his wrist first. His dad's watch goes there, and he never takes it off. He probably sold it, and he's not telling you.
+* He can't look at you when he says "the other thing." @face
+  # He's embarrassed. He owes you six hundred dollars, and you both knew that already.
+* The table he was wiping was already clean. ! @said
+  = notice 3
+  # It's Saturday night, and nobody sat there.
+* He keeps looking over at the front door. @body
+  # The guy from the bakery wants to go home. That's all that is.
+* He brought you way too much food. @dish
+  # His fridge is dead. If you don't eat it, he's gotta throw it out.
+[hide envelope]
+[OSCAR sit]
+GUT yes | no | ask why | keep eating
+?key You've got four thousand dollars put away for a new car, and your old one's making a weird noise. What do you tell him?
+* "Okay. Four thousand. Pay me back when you can." <comply>
+  ~ sure, I'll lend it to you | yes of course | no problem, take your time | I got you
+  = empathy 2; oscar +2; +fog, +lent
+  [OSCAR hug]
+  OSCAR relieved: By Christmas. I swear to god, I swear on my mother, by Christmas.
+  > His mother's at home, asleep. He swears on her all the time.
+  # That's what a good friend says. But "when you can" isn't a date. By March you'll be looking at his shoes again.
+* "No. I'll give you a thousand, and you're not paying it back." <boundary>
+  ~ I can't do four but here's one as a gift | I'll give you some of it, not a loan | take a thousand, no paying back
+  = limits 3, candor 3, empathy 2; oscar +1; +gift
+  {how_much} OSCAR hurt: You asked me how much I needed!
+  OSCAR hurt: No, no, no, I'm not gonna just take your money. I meant like a loan.
+  > You tell him it's a thousand or nothing. He folds his napkin over and over till it's really small.
+  OSCAR ashamed: And you're still gonna come on Sundays, right?
+  YOU: Yeah, of course I'm coming on Sundays.
+  # You picked an amount you'd be okay without, and you told him exactly what it was. And then he asked what he was really worried about.
+* "Okay. Fifty bucks a month, and we both sign it." <act>
+  ~ let's make a payment plan | put it on paper | yes, but let's agree how you pay it back | fifty a month, in writing
+  = limits 3, candor 2, empathy 2; oscar +1; +lent, +paper
+  OSCAR annoyed: What, like a contract? With me?
+  YOU: Yeah. And the six hundred goes on there too.
+  OSCAR shocked: Wait, with the four thousand, too? That's gonna take me like eight years!
+  YOU: So it takes eight years, that's fine.
+  > He writes it on the back of a menu. You both sign it, and he tapes it up by the register.
+  # It felt kinda cold for about a minute. But now he knows how much it is and when it's over. And you're not getting a car this year.
+* "I can't, Oscar. I'm sorry." <refuse>
+  ~ I can't lend you that | no, not this time | I don't have it to lend | I have to say no
+  = limits 3, candor 2; oscar -1; +refused
+  {how_much} OSCAR hurt: Then why'd you ask me how much?
+  OSCAR embarrassed: No, no, don't be sorry. Listen, it's fine, I just thought I'd ask.
+  > He gets up and starts wiping a table that has a chair on it.
+  # He's embarrassed, and he will be for a few days. But he knows the answer, and he can go figure something else out.
+* "What happened to the six hundred?" <interrogate>
+  ~ you still owe me six hundred | what did you do with the last loan | you haven't paid back the first one
+  = candor 2; oscar -2; +audit
+  OSCAR ashamed: It went to the gas bill, and then the tablecloths. I've got all the receipts, do you want me to go get the receipts?
+  > He's already getting up to go find them. You tell him no, you don't need the receipts. He sits back down, and he won't look at you.
+  # You're allowed to ask. But it sounded like you think he wasted it, and he's been feeding you for two hours.
+--
+{paper} -> form
+
+== other
+{fog} > He writes "IOU" on one of the order pads. So now he owes you forty-six hundred dollars. He says by Christmas, but he said that in April, too.
+{gift} > He writes "thank you" on one of the order pads. Then he doesn't know what to do with it, so he puts it in his pocket.
+{refused} OSCAR neutral: I mean, it's good you just said it. My brother won't even pick up the phone anymore.
+{audit} OSCAR cold: You know what, forget it, forget I even said anything. Have some bread.
+? There's still the six hundred from April, and it's been weird between you two ever since. What do you do about it?
+* "The six hundred's a gift now. We're done with it." <honest>
+  ~ you don't owe me the six hundred anymore | call it a gift | I'm canceling the first loan, it's done
+  = candor 2, limits 1, empathy 3; oscar +3; +said, +forgave
+  > He goes in the kitchen for a while. When he comes back, you can tell he's been crying.
+  # When you say "don't worry about it," he still kind of owes you. Now he doesn't, and you both know it.
+* Leave it alone. He's had enough for one night. <withdraw>
+  ~ don't bring it up | say nothing about it | let it go for now
+  = empathy 2; oscar +0; +left_it
+  > He starts to say something, too. Then he asks if you want coffee.
+  # You're being nice. But you've both been nice about it since April, and it's still weird.
+* "Let's write it down. Fifty bucks a month." <act>
+  ~ let's make a payment plan | put it on paper | let's agree how you pay it back | fifty a month
+  = candor 2, limits 3, empathy 1; oscar +2; +said, +menu, -fog
+  {!lent} OSCAR relieved: Fifty, yeah, okay. I can do fifty.
+  {lent} OSCAR shocked: Wait, with the four thousand, too? That's gonna take me like eight years!
+  {lent} YOU: So it takes eight years, that's fine.
+  > He writes it on the back of a menu. You both sign it, and he tapes it up by the register.
+  # It sounds kinda cold. But he looks relieved. Now he knows how much it is and when it's over.
+* "I told Remy about the six hundred, and we kinda had a fight about it." <disclose>
+  ~ remy knows about the money | I had to tell remy | remy was mad about it | remy and I argued about the six hundred
+  = candor 2, empathy 1; oscar -2; +remy_knows
+  > "Remy knows?" he says. He picks up your plate, and you weren't done.
+  # It's true, and it's been bugging you. But it's been weird between you and him, and you told him about you and Remy. Now there's one more person he can't look at.
+* "I got mad about your shoes in August." <disclose>
+  ~ I've been weird about the money | I noticed when you bought things | I saw your new shoes and I was annoyed | I've been keeping track and I don't like it
+  = candor 3, empathy 2, notice 2; oscar +2; +said, +shoes
+  OSCAR shocked: I knew it! I saw you looking at them, and I felt so bad, I took them back the next day!
+  # You've both been feeling bad about the same pair of shoes since August. Either one of you could've said something.
+--
+
+== form
+[OSCAR sit]
+{shoes} > You're both laughing about the shoes now. Then he rubs his eyes.
+{forgave} > He blows his nose in a napkin and sits back down.
+{menu & !lent} > He keeps looking at the menu by the register. It's twelve months, and then it's over.
+{menu & lent} > He keeps looking at the menu by the register. He's trying to figure out how to do it in less than eight years.
+{left_it} > He brings two coffees. Neither of you says anything about April.
+{remy_knows} > He asks if Remy's mad at him. You say no. A minute later he asks you again.
+{paper} > He keeps looking at the menu by the register. He's trying to figure out how to do it in less than eight years.
+{fog} > He's already trying to figure out how he's gonna pay you back.
+{gift} > He's got your thousand, but he still needs three more for the fridge.
+{!lent & !gift} > He still needs four thousand dollars for the fridge.
+OSCAR tired: There's this loan you can get at the bank, for small businesses, and I've had the form since like May. But they want two years of the books, and I don't know how to do that, cause Bettina always did it.
+{did_between_them} OSCAR sad: And now she's got the job, so she's done. It's just me.
+? He pulls the form out from under the register. It's got soup on it. What do you say?
+* "Call Bettina. She did it for eleven years." <fix>
+  ~ ask bettina for help | she has the books | call your ex-wife
+  = candor 2; oscar -1; +ex
+  OSCAR stern: No, no way. I'd rather sell the stove.
+  # She knows how, and she'd probably do it. But then he has to call his ex-wife and ask her for a favor.
+* "Give it to me. I'll have it done by tomorrow." <fix>
+  ~ let me do it | I'll take care of the form | give me the receipts, I'll do it | I can do that for you
+  = empathy 2, notice 1; oscar +2; +solo
+  OSCAR relieved: You'd do that? Hold on, hold on, let me get you the shoebox.
+  # You'd do pretty much anything for him. But you don't know what half of those receipts are, and he does.
+* "I'm off Monday." <act>
+  ~ I'll help you fill it out | let's do the form together | I'll come over monday and we'll do it
+  = empathy 3, notice 2, limits 1; oscar +3; +monday
+  OSCAR embarrassed: Okay, but I'm just telling you right now, it's all in a shoebox. Like, everything's in there.
+  YOU: That's fine, bring the shoebox.
+  # You don't know how to do it either, and he knew what you meant anyway. He's had that form since May because it's just him, and now it's not.
+* "I'll drive you to the bank on Monday." <act>
+  ~ I'll take you to the bank | let's go to the bank | you'll definitely get it | don't worry, the bank will say yes
+  = empathy 1; oscar +0; +sweet
+  OSCAR warm: You're sweet. You want some more bread?
+  # That's nice of you, but he can get to the bank. He can't do the books. And when Oscar offers you bread, he's done talking about it.
+--
+
+== bill
+[OSCAR stand]
+[show coat hand OSCAR]
+{monday} > He writes MONDAY on his hand, right next to the burn.
+{ex} > He puts the form back under the register.
+{solo} > He hands you a shoebox, and it's really heavy. A receipt falls out. All it says is "fish, 40."
+{sweet} > He puts the form back, and he brings the bread. You're so full.
+> Then he brings you your coat. He doesn't bring you a check.
+YOU: So what do I owe you?
+{!audit} OSCAR warm: What? Nothing, that was just leftovers.
+{audit} OSCAR sarcastic: Nothing, that was just leftovers. Why, you want a receipt?
+? The board behind him says that fish is twenty-nine dollars. What do you do?
+* Hide a hundred dollars under your plate when he's not looking. <lie>
+  ~ leave money secretly | hide some cash under the plate | leave a huge tip and don't say anything
+  = empathy 2; oscar +0; +hid
+  > He'll find it when he cleans up.
+  # That's generous. But he won't know if it's a tip, or a loan, or you feeling sorry for him. That's how the six hundred got weird, too.
+* "It says twenty-nine, so I'm paying twenty-nine, or I'm not coming next Sunday." <boundary>
+  ~ I'm paying for dinner | let me pay | you're charging me for the fish
+  = candor 2, limits 2, empathy 1; oscar +1; +paid
+  OSCAR amused: Okay, okay, fine. And what about the soup?
+  YOU: The soup was a little salty.
+  OSCAR shocked: What? No, it was not! That soup was not salty!
+  # You paid him for his food, like anybody would. For a minute he didn't owe you anything.
+* "Thank you. That was seriously the best thing I've eaten all year." <comply>
+  ~ thank you for dinner | I'll take it, thanks | that's so nice, thank you
+  = empathy 3, notice 2, candor 2; oscar +2; +let_him
+  OSCAR proud: It's the lemon! Everybody's scared to put enough lemon on it.
+  # He's been asking for stuff all night, and he hated it. You let him give you something.
+* "Charge me for it, Oscar. You need the money." <honest>
+  ~ this is your problem | you have to charge people | stop giving away meals
+  = candor 2; oscar -2; +scolded
+  OSCAR cold: Okay, well, get home safe.
+  # He does need it. But he had to say so out loud tonight, and it took him two hours. He was trying to do one nice thing for you, and you brought it up again.
+--
+[OSCAR exit]
+{hid} > The next day he texts you a picture of the hundred dollars. It just says, "what's this?" You write back, "a tip," and he doesn't answer.
+{fog} -> fish
+{lent} -> monthly
+{scolded} -> thursday
+{monday & said} -> photo
+{gift} -> loud
+-> thursday
+
+== photo
+[set livingroom evening]
+[music hopeful]
+[sound buzz]
+> Two weeks later Oscar sends you a picture of his new fridge. He put a big red bow on it. A minute later he calls you.
+[OSCAR call]
+OSCAR proud: So the bank said yes! It took them like nine days, but they said yes!
+[OSCAR exit]
+{gift} > He drew an arrow to one of the doors. He says that's your thousand dollars.
+{watch} > You can see his wrist in the picture. He got his dad's watch back.
+{paid} > On Sunday he brings you a check. It says $29, and he looks really happy about it.
+{let_him} > On Sunday there's so much lemon on the fish that you can't really taste the fish.
+{gift} LATER: Now he tells his customers about the thousand dollars, and about the six hundred, too. He tells everybody. He says you're the best friend he's got.
+{!gift} LATER: Now he tells his customers about the shoebox. He tells everybody. He says it took you two four hours, and you're the best friend he's got.
+END Oscar got his new fridge
+
+== monthly
+[set livingroom evening]
+[music hopeful]
+[sound buzz]
+> A week later Oscar sends you a picture of his new fridge. He put a big red bow on it. A minute later he calls you.
+[OSCAR call]
+OSCAR proud: Look how big it is! And I already got your fifty, I'm gonna give it to you on Sunday!
+[OSCAR exit]
+{monday} > You did the form with him on Monday, too. If the bank says yes, he wants to pay you off early. You'll see.
+{solo} > You sat up with that shoebox for three nights, too. The bank says half of it's missing.
+> On Friday your car dies. That was the money for the new one, so on Sunday you take the bus over there.
+LATER: He puts an envelope down next to your plate. There's fifty dollars in it, and on the front it says "1 of 92." Then he goes to get you more bread.
+END He's paying you back
+
+== loud
+[set restaurant evening]
+[sound door]
+[OSCAR stand]
+> It's two weeks later, and you can hear it from the door. He used your thousand to buy an old used fridge. It works, but it's really loud.
+{monday} > You did the form with him on Monday, too. The bank hasn't called yet.
+{solo} > You sat up with that shoebox for three nights, too. The bank says half of it's missing.
+> He hands you a container of soup before you even sit down.
+OSCAR neutral: It was extra, I made too much.
+{said} LATER: It wasn't extra. He named the fridge after you. When it gets really loud, he hits it and yells your name.
+{!said} LATER: It wasn't extra. You still haven't talked about the six hundred, and you're both kind of glad it's so loud in there.
+END You can hear the fridge from the street
+
+== thursday
+> He's really polite to you for a few days, and you don't like it.
+{gift} > He used your thousand to buy an old used fridge. It works, but it's really loud.
+{!gift} > He still doesn't have a fridge. Every morning he carries all the food over from the bakery.
+{monday} > You did do the form with him on Monday. You were both really polite about it. The bank hasn't called yet.
+{solo} > You sat up with that shoebox for three nights. The bank says half of it's missing.
+{!audit} [OSCAR enter]
+{!audit} > On Thursday you stop by, and he hands you a container of soup.
+{!audit} OSCAR neutral: It was extra, I made too much.
+{audit} > On Thursday you stop by, and he doesn't come out of the kitchen. Leo, the kid who washes the dishes, brings you a container of soup. "Oscar says it's extra," he says.
+{said & !audit} LATER: It wasn't extra. You're almost at your car when he sticks his head out the door. "Sunday!" he yells. "You're coming Sunday, right?"
+{said & audit} LATER: It wasn't extra. You're almost at your car when Leo runs out after you. "He wants to know if you're coming on Sunday," he says.
+{!said} LATER: It wasn't extra. You eat it at home, and you wonder if that's supposed to count toward the six hundred.
+END He gave you soup
+
+== fish
+> He gets the new fridge that week, and he's so happy about it.
+> The week after that your car dies, and that was the money for the new one. You don't tell him, because you don't want it to sound like you're asking for it back.
+{monday} > You did the form with him, and the bank said yes. He used that money for the gas bill, because you told him to pay you back whenever.
+{solo} > You sat up with his shoebox for three nights, too. The bank says half of it's missing.
+{said} > At least you talked about the first six hundred. Nobody's talked about the four thousand.
+> On Sunday he takes you in the back to see the fridge again. He doesn't say anything about the money, and you don't either.
+LATER: You order just the soup, so he won't feel like he has to give you the fish. He brings you the fish. The Sunday after that, you tell him you've got a thing.
+END You told him you've got a thing

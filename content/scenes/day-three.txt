@@ -1,0 +1,444 @@
+title: Day Three
+id: day-three
+region: striatum
+role: sibling
+level: 1
+minutes: 6
+skills: calm, candor, courage, focus
+cast: val, man(Teo: old cap)
+playing: nico
+set: porch, morning
+story: Nico | 4
+notes: Early sobriety and craving, seen from the inside.
+logline: You're Nico. You haven't had a drink in three days, you're staying with your big sister, and all your friends are going to the lake at noon.
+before: You're Nico. You're 27, you're the funny one in your family, and you drink too much. This spring you made it to seventy-one days, and then you didn't. You got out of the clinic yesterday. Your sister Val loves you, and she will not stop checking on you.
+goal: You want to get to the end of today without having a drink.
+principle: Wait it out, and tell somebody
+why: A craving feels like it's gonna keep getting worse until you give in. Most of them build up, hit the worst part and fade in about half an hour, whether you do anything about it or not. Waiting is something you can get better at.
+takeaway: It goes away by itself. You don't have to drink to make it go away.
+mission: Next time you want something you've decided not to have, write down what time it is. Check the clock again in twenty minutes.
+ifthen: When I really want it | I'll look at the time, tell one person, and stay where I am for twenty minutes
+help: samhsa
+---
+
+== start
+SPARE VAL
+rude hurt: Okay. You're mad. They said you might get mad.
+huh confused: What? Are you okay? Do you need to sit down?
+nice warm: Oh my god, come here. I'm so proud of you.
+ask nervous: I don't know. I can look it up. Do you want me to look it up?
+joke relieved: Okay, good, you're making jokes. That's a good sign.
+off confused: Is that a craving thing? Is this a craving?
+quiet nervous: You okay? You're really quiet.
+--
+VAL warm: Okay, so there's seltzer in the fridge. I got like six kinds, I didn't know what you like.
+VAL proud: I'm just so proud of you. You know that, right? I'm so proud of you.
+> It's eight thirty in the morning, and that's the fifth time she's said that. She hid the mouthwash. There's a chart in the kitchen where you get a gold star for every day you don't drink.
+? You're on her porch, and she's looking at you like you might break. What do you say?
+* "Thanks, Val." Smile at her. <appease>
+  ~ thank you | I know, thanks | I'm proud of me too | you're the best
+  = calm 2; val +1; +smile
+  VAL relieved: See? I knew you could do it! I told Mom, I told everybody.
+  # You made her feel better. You had to fake it, though, and it's not even nine o'clock.
+* "It's like three days, Val, ask me again on day thirty." <minimize>
+  ~ it's nothing | it's only three days | don't make a big deal of it | anyone can do three days
+  = candor 1; val -2; +nothing
+  VAL hurt: Don't do that. Don't act like it's nothing.
+  # You didn't want her making a fuss. But three days is really hard, and you just told both of you it doesn't count yet.
+* "Can you please stop saying that?" <boundary>
+  ~ stop telling me you're proud | don't say that | that doesn't help | please stop saying that
+  = candor 3; val -1; +told_stop
+  VAL hurt: Saying what? That I'm proud of you? I can't say I'm proud of you?
+  # You're allowed to say that. But it's the only thing she's got, so now she doesn't know how to talk to you.
+* "What happens if I don't get my star?" <joke>
+  ~ do I still get a star | what do I win | is there a prize for the chart | what if I mess up, no star
+  = calm 1; val -1; +star
+  VAL afraid: Why? Why would you not get your star?
+  # You were kidding. But she's looking at you like you might break, so she didn't hear a joke.
+* "Can you ask me about your gutters or something?" <deflect>
+  ~ can we talk about something else | can we talk about something normal | ask me something boring | let's talk about anything else | talk to me about the house
+  = candor 2, courage 2, calm 2; val +2; +gutters
+  VAL confused: Wait, my gutters? Okay, um, how are my gutters?
+  YOU: They're disgusting, Val. There's a tree growing out of one.
+  # You didn't tell her what's wrong with "proud of you." You gave her something else to say.
+--
+{smile} > Your face already hurts.
+{nothing} > She gets up and fixes the doormat. It was fine.
+{told_stop} > She opens her mouth, and then she shuts it again. It's killing her.
+{star} > She goes inside for a second. You can hear her hiding the mouthwash somewhere else.
+{gutters} > She goes and looks. "Oh my god," she says. "It has leaves."
+> You did the first part at a clinic, with doctors, because if you've been drinking a lot, just stopping can be dangerous. They checked you yesterday, and they said that part's over for you. Now you just really want a drink.
+{nico_2am:bed} > It's the place Nell found you, the lady on the helpline. You've still got the number in your pocket.
+{nico_2am:hospital} > The first night was in the emergency room. You don't remember most of it. You remember somebody yelling your name.
+{nico_2am:slipped_out} > It took you eight days to walk in there. You washed a lasagna pan first.
+{nico_2am:walked_off} > You read one text about a hundred times while you were in there. "you can sleep here any time."
+
+== dooley
+[show phone right]
+[sound buzz]
+> Your phone buzzes on the railing. It's Dooley, from the restaurant where you used to work. He's a good guy. When you had the flu, he drove over with soup. But you guys have pretty much never hung out sober. It says, "lake at noon. mostly just swimming. come on man we miss you"
+? It's not going to be mostly just swimming. What do you do?
+* Turn your phone off and put it in your pocket. <refuse>
+  ~ turn it off | power it down | put it away | ignore him
+  = calm 2, courage 1; +sat_on
+  [hide phone]
+  > Okay. It's off. You still know it's in there.
+  # That works for now. But it takes about five seconds to turn it back on, and you know that, too.
+* Text back, "cant, gotta help my sister w the house". <lie>
+  ~ make up an excuse | tell him I'm busy | say I'm helping val | text him I can't, chores
+  = calm 3, focus 2, courage 1; +excuse
+  [show phone hand]
+  > He writes back, "lol ok grandpa. come after"
+  # You don't owe him the whole story on day three. It got you out of the next hour, and it didn't cost you anything.
+* Give your phone to Val, so you can't keep looking at it. <invite>
+  ~ give it to my sister | ask Val to keep it | take this away from me | have val hold on to it
+  = courage 3, candor 2; val +2; +val_phone
+  [show phone hand VAL]
+  VAL nervous: Wait, what do you want me to do with it?
+  YOU: I don't know. Put it wherever you put the mouthwash.
+  # You knew you'd end up answering him, so you got rid of the phone. And Val's been dying for something to do.
+* Text back, "cant, i think im getting sick". <lie>
+  ~ say I'm sick | tell him I've got a cold | not feeling good, sorry | I think it's the flu
+  = calm 1; +sick
+  [show phone hand]
+  > He writes back right away. "oh no. u want soup"
+  # It's a normal excuse. But this is the guy who drives over with soup, so now he's got a reason to come by.
+--
+{sick} [hide phone]
+{sat_on} -> teo
+{sick} -> teo
+
+== val_wave
+[remember val_wave]
+{excuse} VAL confused: Wait, what are we doing to the house?
+{excuse} > She's reading it over your shoulder. You tell her it's nothing, it's just something to say. They're all going to be in the water by noon. And then it hits you. Your mouth's watering, your hands are sweating, and you can't think about anything else.
+{val_phone} > She gets as far as the door with your phone, and then it hits you. Your mouth's watering, your hands are sweating, and you can't think about anything else.
+VAL afraid: What? What is it? Is it one of those? Oh my god. Okay. Okay, hang on.
+[hide phone]
+[show book hand VAL]
+> She runs inside and comes back with the kitchen timer and the booklet they gave you at the clinic. She already highlighted it.
+VAL nervous: Okay, it says it gets worse first, and then it goes away by itself. It says like twenty minutes.
+> She sets the timer, and she keeps reading to you. She's reading really fast.
+[music tense]
+[sound heartbeat]
+HOLD 12 You want to get up and go find a drink. Can you stay on this step until it goes away? | You stayed on the step. | You got up. | Get up
+held:
+  = calm 3, focus 3, courage 2; val +2; +rode
+  > It gets worse, and it keeps getting worse, and then it stops getting worse. After a while you notice Val's reading you the part about healthy snacks.
+  VAL relieved: That was sixteen minutes! Is that it? Is it gone?
+  # You sat there, and it went away, and you didn't have a drink. It looked like nothing, and it was really hard.
+left:
+  = calm 1, focus 1, courage 2; val +1
+  > You've got your jacket on and you're halfway down the driveway before you even notice you got up. Val's right behind you, in her socks.
+  VAL pleading: Nico! You already did nine minutes! It says you're past the worst part!
+  > So you come back and sit down, and she sits down next to you. By the time the timer goes off, it's pretty much gone.
+  # You got up, but you came back, and that's hard. She was really scared, and she still read you the right part.
+--
+[music none]
+VAL afraid: Is it gonna be like that every day?
+? "Is it gonna be like that every day?" she says. What do you tell her?
+* "No, that was a weird one. I'm good now." <lie>
+  ~ no, it's fine | that was the last one | don't worry about it | i'm okay now | it gets better from here
+  = calm 1; val +1; +weird_one
+  VAL relieved: Okay. Good. That's all I needed to hear.
+  # She was scared, and you wanted her to stop being scared. But you're probably gonna have another one today, and now she thinks you won't.
+* "I'm just so proud of you, Val. You know that, right?" <joke>
+  ~ i'm so proud of you | good job, val | you did great, i'm so proud of you | you get a gold star
+  = calm 3, candor 1, courage 1; val +3; +did_val
+  [VAL laugh]
+  VAL embarrassed: Oh my god. Is that what I sound like?
+  # You made fun of her a little, and you kind of meant it, too. She was scared the whole time, and she stayed. She could use somebody telling her that.
+* "You don't have to sit out here with me." <dismiss>
+  ~ go inside, i'm fine | you've got stuff to do | you don't have to watch me | i can do it by myself
+  = candor 1; val -1; +go_in
+  VAL hurt: Where else am I gonna be?
+  # You didn't want to be one more thing she has to take care of. But she just did that whole thing with you, and you told her she didn't need to be there.
+* "I don't know. Today it is." <honest>
+  ~ probably, for a while | today, yeah | i think so | i have no idea | maybe
+  = candor 3, courage 1; val +2; +today_it_is
+  VAL thoughtful: Okay. So I'll just leave the timer out, then.
+  # You didn't promise her anything, and you didn't scare her, either. Now there's a timer on the porch, and she knows what it's for.
+--
+{weird_one} > She folds up the booklet and puts it in her back pocket. She's humming.
+{did_val} > She hits you on the arm with the booklet.
+{go_in} > She stays for five more minutes, to make a point.
+{today_it_is} > She puts the timer down on the step, right where you can both see it.
+[hide book]
+
+== teo
+[sound brakes]
+[MAN enter]
+SPARE MAN
+rude calm: Yep. I said that to a guy once, too.
+huh neutral: Say that again? This ear's no good.
+nice warm: You're all right, kid.
+ask thoughtful: Beats me. I just do the twenty minutes.
+joke amused: That's good. I'm stealing that.
+off neutral: Okay. And how's the craving?
+quiet calm: That's fine. We can just sit.
+--
+> A truck pulls up, and an old guy in a baseball cap gets out. That's Teo. You met him last night at a meeting for people who are quitting drinking, and he drove you home. He quit almost twenty years ago.
+MAN neutral: Well, I told you nine o'clock, and it's nine o'clock.
+{!gutters & !val_wave} > He said he'd come clean out your sister's gutters. You thought he was just being nice. Val goes in to make him some coffee.
+{!gutters & val_wave} > He said he'd come clean out your sister's gutters. You thought he was just being nice. Val's never been so happy to see anybody. She goes in to make him some coffee.
+{gutters} > There's a ladder on the truck. He said he'd come clean out your sister's gutters, and you forgot all about it.
+{gutters} VAL annoyed: What is going on with my gutters today?
+{gutters} > She goes in to make him some coffee.
+{excuse} > So the thing about the house isn't even a lie anymore.
+{val_phone} [show phone hand VAL]
+{val_phone} > Your phone goes in there with her.
+[VAL exit]
+[MAN sit]
+{val_wave} > He sits down next to you on the steps, and he looks at your shirt. You sweated right through it.
+{sat_on} > He sits down next to you on the steps. You've got your hand on the phone in your pocket, and then it hits you. Your mouth's watering, your hands are sweating, and you can't think about anything else.
+{sick} > He sits down next to you on the steps. You're telling him about Dooley and the soup, and right in the middle of it, it hits you. Your mouth's watering, your hands are sweating, and you can't think about anything else.
+(close MAN)
+{val_wave} MAN neutral: So you just had one, huh.
+{!val_wave} MAN neutral: You got one right now? A craving?
+?type He's just sitting there, looking at the street. What do you say to him?
+* "I can't do this every day for the rest of my life." <honest>
+  ~ I can't do this forever | how do people do this | it's too much | I don't know how anybody does this
+  = candor 3, courage 1; man +2; +forever
+  MAN shocked: Whoa, whoa, whoa. Who said the rest of your life? It's nine o'clock in the morning, man.
+  # You were trying to do every single day from now until you're eighty. He's only asking about this morning.
+* "No, I'm good. I didn't really sleep, that's all." <lie>
+  ~ I'm fine | all good | I'm okay, I'm only tired | don't worry about me | no, nothing
+  = calm 1; man +0; +lied
+  MAN neutral: Okay.
+  # He's said that to a lot of people too, so he knows what it means. He's not mad about it. He's just not leaving.
+* "Yeah. It's like, just one. Just have one." <disclose>
+  ~ I want a drink so bad | it's telling me one won't hurt | I really want one right now | yeah, and it's bad
+  = candor 3, courage 3; man +3; +just_one
+  [MAN laugh]
+  MAN amused: Yeah, sure, just one. Mine used to tell me I earned it. I'd take out the trash, and it's like, hey, you earned one.
+  # You said it out loud to somebody who gets it. "Just one" doesn't sound as smart once you've heard yourself say it.
+* "How do I make it stop?" <ask>
+  ~ what do I do | does it ever go away | how did you stop it | make it stop
+  = candor 2, courage 1, focus 2; man +2; +asked_how
+  MAN thoughtful: Well, you don't. It just goes away. It's about twenty minutes. And I been timing mine since two thousand seven, and I never had one go past thirty.
+  # You wanted him to tell you how to turn it off, and nobody can. But now you know how long it lasts.
+--
+
+== wave
+{forever} > "Morning," you say. "Okay." You can maybe do a morning.
+{just_one & val_wave} > You're both laughing. Val looks out the window to see what's so funny.
+{lied & val_wave} > He doesn't get up. He's got a truck full of tools, and he sits there with you for half an hour.
+{asked_how & val_wave} > That's what the booklet said, too. It sounds better when he says it.
+{val_wave} -> noon
+{just_one} > You're both laughing. It doesn't make it go away.
+{!lied & !asked_how} YOU: How do I make it stop?
+{!lied & !asked_how} MAN thoughtful: Well, you don't. It just goes away. It's about twenty minutes. And I been timing mine since two thousand seven, and I never had one go past thirty.
+{lied} > He doesn't get up. Your knee's bouncing, and he looks at it.
+{lied} MAN neutral: If you do get one, it goes away by itself. It takes about twenty minutes. You just gotta sit there.
+[show phone hand MAN]
+> He sets a timer on his phone for twenty minutes, and he puts it down on the step between you.
+[show phone floor]
+MAN calm: Now, it's gonna get worse first, okay? And that's normal. You're not doing anything wrong.
+[music tense]
+[sound heartbeat]
+HOLD 12 You want to get up and go find a drink. Can you stay on this step until it goes away? | You stayed on the step. | You got up. | Get up
+held:
+  = calm 3, focus 3, courage 2; man +2; +rode
+  > It gets worse, and it keeps getting worse, and then it stops getting worse. After a while you notice Teo's eating an egg sandwich.
+  MAN neutral: So that was about sixteen minutes, and that was a pretty bad one, too.
+  # You sat there, and it went away, and you didn't have a drink. It looked like nothing, and it was really hard.
+left:
+  = calm 1, focus 1, courage 2; man +1
+  > You've got your jacket on and you're halfway down the driveway before you even notice you got up. Nobody comes after you.
+  MAN neutral: Hey, that's nine minutes already, you're past the worst part.
+  > So you come back and sit down. He gives you half of his egg sandwich, and by the time you finish it, the craving's pretty much gone.
+  # You got up, but you came back, and that's hard. He didn't chase you. He's done the exact same thing.
+--
+[music none]
+[hide phone]
+
+== binder
+[VAL enter]
+[show book hand VAL]
+SPARE VAL
+rude hurt: Okay. You're mad. They said you might get mad.
+huh confused: What? Are you okay? Do you need to sit down?
+nice warm: Oh my god, come here. I'm so proud of you.
+ask nervous: I don't know. I can look it up. Do you want me to look it up?
+joke relieved: Okay, good, you're making jokes. That's a good sign.
+off confused: Is that a craving thing? Is this a craving?
+quiet nervous: You okay? You're really quiet.
+--
+{told_stop} > Val comes out with the coffee and a big binder. She can't say she's proud of you, so she made a binder.
+{!told_stop} > Val comes out with the coffee and a big binder. She's been up since four in the morning working on it.
+VAL hopeful: So I made a plan. There's a yoga thing on Tuesdays, and there's this guy in Dayton, and he's got like a ninety-four percent success rate...
+YOU: Val. It's day three. I feel like shit.
+VAL pleading: I know what day it is! I'm just saying, you have to really want it this time, Nico. Like, you have to actually want it.
+{lied} > Teo looks at you, like, go ahead, tell her you're good.
+{!lied} > Teo gets really interested in his sandwich.
+? She's holding the binder with both hands. What do you say to her?
+* "I wanted it last time, too." <honest>
+  ~ I wanted it every time | wanting it isn't the problem | that's not how it works, Val | I did want to quit
+  = candor 3, courage 2, focus 1; val +1; +told_val
+  > She closes the binder.
+  VAL confused: Okay, so then what is the problem?
+  YOU: I get these cravings, and I can't even think. I had one right before you came out here. It took twenty minutes to go away.
+  # She thought you didn't want it enough. You told her what it's actually like, and you didn't promise her anything.
+* "I do, I made it seventy-one days last time, you'll see." <appease>
+  ~ you're right | I'll try harder | I promise this time is different | okay, I'll look at the binder
+  = calm 1; val +1; +promised
+  VAL relieved: Okay. Good. That's all I needed to hear.
+  # Now you can't let her down, on top of everything else. And if it gets bad later, she's the last person you'll want to tell.
+* "Come sit down for a minute." <invite>
+  ~ sit with us | put the binder down | take a break, Val | come here
+  = calm 3, candor 1, courage 1; val +3; +val_sat
+  VAL nervous: I can't, I've got towels in the dryer.
+  > She sits down anyway. She doesn't know what to do with her hands. You don't either.
+  # She's been running around trying to fix this for days. You didn't need the binder, and you didn't have to say so.
+* "Have you ever wanted something that was bad for you? Like, once?" <confront>
+  ~ you don't get it | easy for you to say | you've never had a problem in your life | when did you ever want anything bad
+  = candor 2, courage 1; val +0; +montana
+  [VAL armscrossed]
+  VAL cold: Are you kidding me? I wanna get in my car and drive to Montana and not tell anybody. Like every single day! You think I don't want stuff?
+  # You kind of said it to hurt her. Then she told you something she's never told anybody.
+--
+{told_val} > She writes "20 min" on the front of the binder, and she underlines it.
+{promised} > She goes back in, and you can hear her calling Mom.
+{val_sat} > The dryer buzzes. Nobody gets up.
+{montana} > Nobody says anything. Teo puts his sandwich down.
+
+== noon
+[light day]
+[hide book]
+[MAN reach]
+{!val_sat & !val_wave} [VAL exit]
+{val_wave} > It's 11:52. Teo's up on the ladder doing the gutters. Val's in the kitchen, making sandwiches for about nine people.
+{val_sat} > It's 11:52. Teo's up on the ladder doing the gutters, and Val's holding the ladder. She hasn't gone back for the towels.
+{!val_sat & !val_wave} > It's 11:52. Teo's up on the ladder doing the gutters, and he's mad at a wasp. Val's inside.
+{!val_wave} > Teo can stay till dinner. After that it's you and Val all night.
+{val_wave} > Teo can stay till dinner. After that it's you and Val and that booklet, all night.
+{sick} [sound horn]
+{sick} > There's a horn out front. It's Dooley, with three people in the back and a cooler. He brought you soup.
+{excuse} [show phone right]
+{excuse} > Your phone buzzes. "u done w the house yet"
+{val_phone} > You can hear your phone buzzing in the laundry room, against the dryer.
+{sat_on} > Your phone's still off. You've checked your pocket about ten times.
+{rode} > And then it's back. You know it's twenty minutes. You still can't think about anything else.
+{!rode} > And then it's back, and this time you notice it before you're halfway down the driveway.
+GUT tell Teo | tell Val | go to the lake | hide
+?key It's back, and the lake's fifteen minutes away. What do you do?
+* Go to the lake for an hour, and tell the guys you're not drinking. <honest>
+  ~ I'll just stop by | go to the lake | I can handle it | just to say hello
+  = courage 1; val -1; +lake
+  {sick} > "You don't look sick," Dooley says. There's room in the back. You yell to Val that you're going out for gum. She comes to the door, and she keeps looking at you.
+  {!sick} > You tell Val you're going out for gum. She says okay, and she keeps looking at you.
+  # You're gonna tell them the truth, and that takes guts. But you've pretty much never been sober with those guys, and day three's way too soon to find out if you can.
+* Go find Val. "Don't freak out, okay? I want a drink." <disclose>
+  ~ tell val | tell my sister | val, it's happening again | val, I need you to sit with me
+  = candor 3, courage 3, calm 2; val +3; +told_sister
+  {!val_sat} [VAL enter]
+  {!promised & !val_wave} VAL afraid: Okay. Okay, what do I do, do I call somebody?
+  {promised} VAL hurt: But you just told me, like, two hours ago you said I'd see.
+  {!val_wave} YOU: Can you set a timer for twenty minutes?
+  {weird_one} > "You said that was a weird one," she says.
+  {val_wave} VAL nervous: Okay. Okay, I've got the timer. Sit down, sit down.
+  # She was the hardest one to tell, because she's the one you're scared of letting down. She's also the one who's going to be in the house tonight.
+* "Teo. I'm having another one." <disclose>
+  ~ here it comes | it's back | I've got another one | can you set the timer
+  = candor 3, courage 2, calm 1; man +2; +told_teo
+  MAN neutral: Okay. What time is it?
+  YOU: It's, um, eleven fifty-two.
+  # You told somebody right when it started. This morning he had to ask you.
+* Go stand in the shower until it's over. <withdraw>
+  ~ go inside | take a cold shower | hide in the bathroom | go lie down
+  = calm 2, focus 1; +shower
+  > You stay in there until the hot water runs out. When you come out, it's 12:20, and the craving's gone.
+  # It worked, and it doesn't matter how it looks. But nobody knows, and it's a lot easier when somebody knows.
+* Tell Dooley. "I'm not drinking. Not today. You wanna go fishing tomorrow?" <honest>
+  ~ tell dooley the truth | I'm sober man | tell him I can't come and why | text him that I quit
+  = candor 3, courage 3; +told_dooley
+  {sick} > You say it through the car window. Nobody in the back says anything. "For real?" Dooley says. "Okay. Tomorrow. Proud of you, man." He gives you the soup.
+  {val_phone} > You go get your phone out of the laundry room.
+  {sat_on} > You turn your phone back on.
+  {!sick} > You text it to him. He's typing. He stops. He's typing again. "for real? ok. tomorrow. proud of you man"
+  # You told one person from before, and he'll tell the rest of them, so you don't have to. Some of them won't text you back. That's good to know, too.
+--
+{lake} -> lake
+{sick & shower} > Dooley's gone, too. There's soup on the porch.
+{sick & !shower & !told_dooley} > The horn goes one more time, and then they drive off. There's soup on the porch.
+{shower} -> sticker
+{told_sister & !val_wave} > She sets the one on the oven. Then she sits down on the floor with you, and she doesn't say she's proud of you. It takes everything she's got.
+{told_sister & val_wave} > She sits down on the kitchen floor with you, and she puts the timer where you can both see it. She doesn't read you anything this time.
+{told_sister & !val_wave & !promised & val>=3} -> two_am
+{told_sister & val_wave & !weird_one & val>=7} -> two_am
+{told_teo} > He comes down the ladder and sets the timer, and you two sit there until it goes away.
+{told_dooley} > That's six "proud of you"s today. You don't mind that one. And by the time you're done, the craving's almost gone.
+
+== gutters_done
+[light golden]
+[music hopeful]
+[MAN stand]
+[VAL enter]
+> It's almost dinnertime. Val's gutters are clean, and you still haven't had a drink.
+{montana} MAN curious: So, uh, the Montana thing. What time does that usually hit you?
+{montana} VAL embarrassed: Oh my god. I don't know, like four? When I'm making dinner and everybody's yelling.
+{told_val} VAL curious: So how long was the last one?
+{told_val} YOU: Eighteen minutes.
+{told_val} > She writes it down in the binder.
+{told_teo & !told_val} > The one at noon took eighteen minutes. Teo made you write it down on the bag from his sandwich.
+{val_sat} > The dryer's been done for hours. Val's still out here, sitting on the steps.
+{promised & told_sister} > Val hasn't said much since noon. She keeps looking at the binder like it's the binder's fault.
+{promised & !told_sister} > Val keeps smiling at you. You still haven't told her how bad it gets.
+{weird_one & !told_sister} > Val keeps telling you how good you look. She thinks this morning was the last one.
+{weird_one & told_sister} > Val got the booklet back out. She's reading the part about how long it takes.
+{did_val} > Val's only told you she's proud of you one time since this morning, and that was her doing you doing her.
+{go_in} > Val hasn't gone inside in about two hours. She says she likes it out here.
+{today_it_is} > The timer's still out on the step. Teo asked if he could borrow it for his eggs.
+{told_dooley} > Dooley sends you a picture of a fish. There isn't a beer in it anywhere.
+{sick & !told_dooley} > You and Val and Teo had the soup for lunch. It was really good soup.
+{star} > Your star's already on the chart. Val put it up at lunch, just in case.
+{rode} MAN neutral: So tomorrow we'll do the back of the house. The back's a lot worse.
+{!rode & val_wave} MAN neutral: So tomorrow we'll do the back of the house. The back's a lot worse.
+{!rode & !val_wave} MAN neutral: So tomorrow we'll do the back of the house. And leave your jacket inside, okay?
+> Before you go to bed you text your family the number, like you used to. It says "3."
+{nico_2am:bed} > One person writes back right away. It's a picture of a car wash.
+{nico_2am:hospital} > One person writes back right away. "start with the car wash," it says.
+{nico_2am:slipped_out} > One person writes back right away. "3!!! saving you lasagna"
+{nico_2am:walked_off} > One person writes back right away. "you can still sleep here any time," it says.
+END You got through day three
+
+== two_am
+[set kitchen night]
+[music tender]
+[show papers wall]
+> It's two in the morning, and you've got another one. You're standing in Val's kitchen in the dark, looking at that chart. There are three gold stars on it.
+[VAL enter]
+VAL nervous: Is this one of those things? Do you want me to time it for you?
+YOU: Yeah. Would you?
+[show bottles counter]
+> She sets the oven timer, and she gets out all six kinds of seltzer and lines them up, so you have something to do.
+{montana} VAL tired: So you get yours at two, and I get mine at like four, when I'm making dinner and everybody's yelling.
+VAL tired: I'm not gonna say it.
+YOU: You can say it.
+VAL proud: I'm just so proud of you. You know that, right? I'm so proud of you.
+> The timer goes off at two twenty-one. You'd already stopped watching it.
+END Val set the timer
+
+== sticker
+[set kitchen night]
+[show papers wall]
+> It's nighttime. This morning you didn't think you'd make it to nighttime. Nobody knows you had another craving. You just said you were taking a shower.
+[VAL stand]
+VAL tired: So, same thing tomorrow?
+{smile} > You've been telling her you're good all day. Your face is tired from smiling at her.
+{!smile} > You say yeah, same thing tomorrow.
+[VAL exit]
+> At two in the morning you get another one, and you stand in her kitchen by yourself. She put a gold star on the chart when she thought you were asleep. You look at that star until it goes away.
+END You got a gold star
+
+== lake
+[set field day]
+> Everybody yells when they see you, and it's really nice. You tell them you're not drinking, and nobody makes a big thing out of it. You've got your seltzer.
+{sick} > Dooley makes you take the soup.
+{promised} > This morning you told Val, "You'll see."
+{excuse} > "How's the house, grandpa?" somebody says, and you laugh so hard.
+{val_phone} > Val calls your phone, and then she hears it ringing in her laundry room.
+[show beer hand]
+> Then Dooley hands you his beer, just to hold it for a second while he ties his shoe.
+LATER: You drink it. You don't really stop until Tuesday night, when Val drives you back to the clinic. Wednesday's day one. That weekend, at nine in the morning, Teo's truck pulls up. He doesn't say anything about the lake. He says the back gutters still need doing.
+END You started over on Wednesday

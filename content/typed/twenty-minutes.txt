@@ -1,0 +1,161 @@
+? {He} took $540 out of the emergency fund, and you had to find out from the app. What do you say?
+1 ~ That was really nice of you, and I'm kinda mad. It's my money too. | I get why you did it, those kids should get to go. But we had a deal, and finding out from the app feels really bad. | That was a kind thing and a wrong way to do it. We said we'd ask. | I'm not mad about the kids, Rem. I'm mad that our car just died, I opened this thing, and there's three hundred bucks in it, and you didn't say a word. | I'm glad those kids get to go. I just need to be in on it. | I'm glad you helped those kids, but you should've asked me first. | That was really nice of you, I just wish we'd talked about it. | that's really sweet, but you should've asked | i love that you did that, but i'm mad | it's nice, but it's our money
+2 ~ i would've said yes | i'd have said yes if you asked | you know i would've said yes
+3 ~ You remember I wouldn't give you ten bucks for a raffle? | is this cause i said no to the raffle | is this about the ten bucks | you thought i'd say no, like in may
+4 ~ Oh, that's totally fine, don't even worry about it. | it's okay | it's for the kids, it's fine | no worries | i'm not mad
+REMY embarrassed: Cause I knew what you were gonna say.
+~ Why didn't you just tell me? | Why didn't you ask me first? | why didn't you ask | why didn't you tell me | why wouldn't you just ask me
+REMY embarrassed: I know. I was gonna tell you, and then I just kept not doing it.
+~ You said you'd ask me first. | dude u didnt even ask | Oh. Okay. I wish you'd told me. | You couldn't give me ten bucks of slack? You broke the deal. | we had a deal | you promised you'd ask | you didn't even ask me | i wish you told me
+REMY anxious: I know, but I didn't know the car was gonna die!
+~ We can't afford that right now. The car just died. | wtf remy thats our car money | that was for the car | we need that money | we can't afford that | how are we gonna fix the car now
+REMY nervous: It's a hundred and eighty each. That's with the bus and the food and everything.
+~ bro what. 540?? | five hundred and forty dollars?? | why's it so much | how much was it
+REMY nervous: I was gonna do some tutoring. Like, a lot of tutoring.
+~ How were you gonna put it back? | How are we putting it back? The car won't wait. | how were you gonna pay it back | when were you gonna put it back | with what money
+REMY annoyed: No! They couldn't pay for it, that's the whole reason I did it!
+~ Can we get the kids' parents to pay us back? | get the money back | ask the parents to pay | tell the parents they owe us
+* {He} looks at you, and {he} looks at the phone.
+REMY nervous: You're mad. You're so mad.
+~ Set the phone down and take a deep breath. | (Turn the phone around and show her the number.) | I put the phone down and rub my face. | show her the number | put the phone down | just look at him | sigh
+REMY nervous: Okay. Yeah, no, take a minute.
+~ Give me a minute. I don't wanna say something I don't mean. | i need a second | hold on, let me think | give me a minute
+
+? {He}'s yelling, you're yelling, and you're about to say it. What do you do?
+1 ~ (Say it.) You know who you sound like? Your mom. | I say it, the thing about her mom. | you sound like your mom | you're just like your mother | say the thing about her mom
+2 ~ Stop. I need ten minutes and I'm coming back. | i need a break | Can we pause this before one of us says something bad? | I'm about to say something I can't take back, so I'm gonna go cool off. Ten minutes. I'm not leaving. | (Stop, breathe, and say I need ten minutes, I'll be back.) | I bite my tongue, because that thing about her mom can't be taken back. I say I'm too hot right now, I'm going to the kitchen for ten minutes, and I mean ten. | I stop and say I'm getting really heated, and I need ten minutes. | i need ten minutes | i gotta cool off for a minute | let's pause this
+3 ~ let's both calm down | take a breath | okay, breathe
+4 ~ Time out. Let's both sit and finish this at nine-forty. | let's stop and start again at nine-forty | i'll be back at 9:40 | twenty minutes, then we talk
+5 ~ Shut up and don't say it. | Sit down on the floor. | (Shut my mouth and sit down on the floor.) | (Put my watch on the table and stop talking.) | I shut my mouth and take a breath before anything else comes out. | I sit down on the floor. | say nothing | bite my tongue | shut up and look at the table | sit down and be quiet
+REMY angry: Where are you going? We're not done!
+~ Walk out of the room. | dont say it. walk | walk out | leave the room | go outside | get up and go
+REMY angry: You stop! You're the one with the headphones!
+~ Okay, we're both yelling. Let's stop. | ok stop. we're both being dumb rn | stop | okay stop, this is dumb | can we just stop | enough
+REMY angry: I don't know! You tell me!
+~ Why are we this mad over this? | What are we even yelling about anymore? | why are we fighting | what is this even about | why are you so mad
+REMY angry: Then stop yelling at me!
+~ I tell her I love her and I don't wanna fight like this. | i love you | i don't wanna fight | i hate fighting with you
+REMY angry: I know I'm not! That's what I've been saying!
+~ (Lower my voice.) You're not selfish for helping those kids. | you're not selfish | you did a good thing | i know you were trying to help
+REMY angry: Are you seriously looking at your watch right now?
+~ Tell my watch to mind its business. | Is my watch seriously saying I'm working out? | I show her my watch. | look at my watch | my watch thinks i'm working out | show him my watch | laugh at my watch
+
+? "Are you coming back?" {he} says. What do you tell {him}?
+1 ~ I can't talk to you when you're like this. | when you stop yelling | when you calm down | not till you can talk normally
+2 ~ Point at the clock and tell her what time. | I'll be back at nine-forty, and we'll look at the car money together. | i'll be back at nine-forty | 9:40, i promise | yes, at nine-forty
+3 ~ i don't wanna say something worse | i'm gonna make it worse if i stay | i already said too much
+4 ~ Yes. Ten minutes. I promise. | ya brb | I'm coming back. Give me ten minutes to cool off. | yeah brb 10 min | (Hold up ten fingers and step out.) | Yes, I'm coming back. Give me ten minutes. | I hold up ten fingers and walk out. | ya 10 min. promise | yeah, ten minutes | be right back | yes, give me ten | i'll be back in a few
+REMY hurt: Okay, but when?
+~ I'm coming back, I just need to cool down. | I'm not leaving for the night, I swear. My watch thinks I'm at the gym, and if I stay in here I'm gonna say something dumb. Set a timer. | Yes. I love you, I just need to calm down. | I'm not leaving you, I just need to cool off so I don't hurt you. | yes, just gotta cool off | i'm coming back | i'm not leaving you | yes, i promise
+REMY suspicious: Is that for real, or is that like last time?
+~ Give me twenty minutes, okay? | I'm not leaving you. I just can't talk without yelling right now, so I'll be back at nine-thirty. | I'm coming back, but I don't know how long, maybe twenty minutes. | twenty minutes | half an hour | i'll be back by nine-thirty | maybe twenty minutes
+REMY hurt: So what am I supposed to do, just sit here?
+~ I don't know. | I don't know. I just need a minute. | i don't know | not sure | maybe | i don't know yet
+REMY hurt: I don't know! I just wanna know if I should wait up.
+~ Do you want me to come back tonight? | Do you want me to? | do you want me to come back | should i come back | do you even want me here
+REMY hurt: I did last time.
+~ Are you gonna wait up for me? | are you gonna wait for me | you don't have to wait up | don't wait up
+REMY hurt: So we're just not gonna finish this?
+~ No, I'm done for tonight. | no | i'm done for tonight | i'm going to bed | let's do this tomorrow
+REMY hurt: You know what I mean.
+~ I live here, Remy. | i live here | where else would i go | it's my house too
+
+? Your heart rate's 114, and it goes up every time you think about any of it. There's a pile of your daughter Dot's rain boots on the floor. What do you do?
+1 ~ write an apology | make a list of what i did wrong | plan what i'm gonna say
+2 ~ Look up what I could get for the headphones. | (Look up what you could get for the headphones.) | How much could I get for the headphones? | sell the headphones | see what the headphones are worth | figure out how to pay for the car
+3 ~ sit on the stairs | close my eyes | sit down and try to relax
+4 ~ Line up Dot's rain boots by the door. | (Line up Dot's boots in pairs, really quietly.) | I line up Dot's boots and think about why Remy did it. | clean up the boots | put the boots in pairs | tidy up out here | pick up the boots
+5 ~ Call my friend Dev. | (Call my friend Dev and tell him what happened.) | ugh gonna text dev rn | call dev | text dev about it | call somebody and vent
+* You get two slow breaths in. Then you hear {him} walking around in there, and your heart takes right off again.
+~ Sit down on the floor and breathe slow. | I'd sit on the floor and count breaths till my heart calms down. Thinking about the money just winds me up. | (Sit on the floor and breathe slow till my heart drops.) | I sit down by the rain boots and pick up the little yellow one. I count my breaths and try not to replay what she said about the headphones. | I sit on the floor and do some slow breathing till my heart calms down. | breathe slow | take deep breaths | count to ten | count my breaths
+* You open the front door, and it's pouring. You close it again.
+~ Go outside and walk around the block. | walk it off | (Put on my shoes and walk around the block.) | I go outside and walk around the block. | go for a walk | go outside | take a walk around the block | get some air
+* You type it and delete it, and then you send it. You hear {his} phone buzz in there. {He} doesn't write back.
+~ Text her, "I still love you, I just need a minute." | I text her that I need more time so she's not just waiting. | text him | text her i'm sorry | text her that i need more time
+* The first thing that comes up is an ad for a car.
+~ (scroll phone on the floor) | look at my phone | scroll for a while | watch something on my phone
+* It's really cold, and now your shirt's wet. Your watch still says 114.
+~ (Splash cold water on my face.) | wash my face | run my hands under cold water | cold water on my wrists
+* You think about those three kids. Then you think about the $312, and your watch buzzes again.
+~ (Think about why she'd pay for those kids.) | think about why she did it | try to see his side | think about the kids
+* You get your hand on the doorknob. Then your watch buzzes, and you let go of it.
+~ I go right back in while I've still got stuff to say. | go back in | go finish the fight | go back in there and tell her
+
+? {He}'s on the other side of that door, and it's been quiet in there for a while. What do you do?
+1 ~ wait a little longer | give him more time | stay out here till ten
+2 ~ Make her some tea first. | (Make her some tea first.) | I make us both some tea and bring it in. | make tea | bring her some tea | make him something to drink
+3 ~ Go back in and sit next to her. | Go in and say sorry I'm late. | go back in | Put the headphones on the table where she can see them. | I'd go in and tell her I'm not mad anymore, just wiped. We can figure out the money tomorrow. | (Knock and go back in. I'm late, so say so.) | (Walk in.) We still need to talk about that money. | (Go in and sit next to her on the couch.) | I open the door and say sorry I'm late, I said ten and it's been twenty-one. I'm not mad anymore, I'm just wiped. Can we sit? | (Go in and tell her it was good of her to help those kids.) | I open the door, sit down next to her, and say sorry I took so long. | hey sorry im late.. u ok | go in | open the door and go in | go sit with him | go in and say i'm sorry i took so long
+4 ~ i need ten more minutes | tell him ten more minutes | yell that i'll be in at 9:50
+5 ~ I go to bed without saying anything. | go to bed | just go to sleep | talk about it tomorrow
+* "I'm still here," {he} says. That's all {he} says.
+~ Knock and ask if she's still up. | Ask her through the door, "Are you still up?" | (knock) hey u still up | (Open the door a crack and ask if she's okay.) | I knock softly and ask if she's ready to talk. | Are you still up? | are you still up | knock on the door | are you okay | can we talk | you still there
+* You hear {his} phone buzz in there. It takes a while, and then {he} writes back, "ok."
+~ (Text her that I'm still out here and coming in.) | I text her that I'm calm now and ask if she is. | text him | text her that i'm coming in | text her can i come in
+* It's still on. You can hear {him} put a cup down.
+~ Is the light still on under the door? | is the light on | listen at the door | can i hear anything | look under the door
+
+? {He}'s on the other side of that door, and it's been quiet in there for a while. What do you do?
+1 ~ Go back in and apologize for the mom thing. | go say sorry | I'd go in even though my heart's going, and say the thing about her mom was crappy. The money can wait till we're both calm. | (Knock.) I'm coming back. I should've said when. | (open door) im coming back. sorry | (Go in and say I'll sell the headphones for the car.) | I go in and tell her I'm sorry for what I said about her mom. That's not who she is. | go in | go back in and say sorry | open the door | go in and sit down
+2 ~ (Go to bed. I can't do this tonight.) | I go straight to bed and leave it for tomorrow. | go to bed | i'm done, i'm going to sleep | leave it for tomorrow
+3 ~ (Make her some tea and set it by her.) | make him tea | bring her some tea | make us both tea
+4 ~ I open the door just enough and say I'm still kinda worked up, but I didn't leave. Give me till ten and I'll come sit with you. | I tell her through the door I'm still pretty wound up and need till ten. | ten more minutes | i'm not ready yet, give me till ten | tell him i need a little longer
+* {His} phone buzzes in there. {He} writes back, "ok. when?"
+~ Text her, "I'm not ready yet, but I will be." | text him i need more time | text her i'm not ready | text him that i'm coming soon
+* You stay there a little longer. Your heart's still going, and now it's 9:39.
+~ Give it a little longer. | Stay on the floor and do more breathing. | (Wait by the door a little longer till I'm sure.) | (Slide down and sit against the wall.) | wait | sit out here some more | keep breathing | lean on the wall
+* "Okay," {he} says through the door. {He} doesn't sound like it's okay.
+~ Knock and tell her I shouldn't have said that. | I knock and tell her I love her even when we're mad. | say sorry through the door | tell her i love her | i'm sorry i said that
+* "You live here," {he} says through the door.
+~ Ask through the door, "Can I come in?" | I knock once and wait. | rem can i come in | can i come in | knock | knock and wait | is it okay if i come in
+* It takes {him} a second. "I'm just sitting here," {he} says through the door.
+~ (Ask through the door what she's thinking.) | Are you okay in there? | Are you crying? | are you okay | are you crying | what are you doing in there | what are you thinking about
+* It goes to voicemail.
+~ I call Dev and ask him what to do. | call dev | ask somebody what to do | call a friend
+
+? You said {he}'s just like {his} mom. What do you say now?
+1 ~ Well, you were acting just like her. | it's kind of true | well, you do sound like her | i've thought that before
+2 ~ I'm sorry. That was a really mean thing to say. | sry that was mean | im sorry i said the mom thing | im sry i said that. it was low | i'm sorry about the mom thing | i love your mom, i'm sorry | that was a shitty thing to say, sorry
+3 ~ you paid for three kids and never told anybody | nobody knows you paid for them | you weren't trying to look good, you didn't tell anyone
+4 ~ You're not your mom. I said it to hurt you. | I was mad about the money and I hit below the belt. | That was a low blow, and I'm sorry. You're not her. | I said it to hurt you. You did sound like her, but I shouldn't have. | I wasn't in bed, I was out there trying to get my heart to slow down. What I said about your mom was the meanest thing I had, and I knew it when I said it. | I was wrong to say that. You're not your mom, and I knew it'd hurt. | i said it to hurt you | i wanted to hurt you | i knew it would hurt | that was a low blow
+5 ~ I didn't mean it. I'm really sorry. | I'm really sorry, I didn't mean any of it. | i didn't mean it | i was just mad | i was stressed and i took it out on you
+REMY hurt: Then why'd you say it?
+~ I don't think you're her. You helped three kids, and I turned it into something ugly because I was mad. I'm sorry. | You made me tea even after that. You're nothing like what I said. | you're nothing like her | you're not like your mom | i don't really think that | it's not true
+REMY hurt: What do you think? It was really mean.
+~ Are you still upset about what I said? | What did that do to you, when I said it? | are you still mad | did that hurt | are you upset | how bad was it
+* You pick up the tea. It's got the right amount of sugar in it. {He}'s looking at the table.
+~ Sit down and pick up the tea. | (Put the phone face down and pick up the tea.) | I turn my phone over and sit down with the tea. | I drink the whole cup even though it's cold. | drink the tea | sit down and have some tea | put my phone away | take a sip
+REMY hurt: I didn't know that. I was just sitting here.
+~ I didn't go to bed, I was just cooling off. Sorry I'm late. | sorry i'm late | i didn't go to bed | i was trying to calm down | sorry it took so long
+REMY tired: I was making one anyway.
+~ Thanks for the tea. Is it poisoned? | Did you really make me tea? | you made me tea | thanks for the tea | is that for me
+REMY hurt: What'd you tell him?
+~ Sit with me. I'll tell Dev I'm fine and put the phone away. | I wasn't talking to Dev about you to make you look bad. I didn't know how to fix it. | it's just dev | dev was just checking on me | i told dev about the fight
+REMY annoyed: Can we not talk about my mom right now?
+~ What did your mom used to do that made that so bad? | what's so bad about your mom | what did your mom do | how's your mom
+
+? You still have to talk about the money, and nobody's yelling now. What do you say?
+1 ~ Can you tell me about the three kids? | tell me about the kids | who are the kids | did the kids have fun
+2 ~ sorry i yelled, but you should've asked | i'm sorry, but you still should've told me | sorry, but that was wrong
+3 ~ I'm not mad you helped them. But the car's nineteen hundred and we've got about three hundred, so let's sit down and figure it out, both of us. | Thank you. Now let's look at the car and the money together. | my bad too. so... the car | What are we gonna do about the car? | ok so we're short like 1500 for the car lol | what about the car | let's figure out the car | how do we pay for the car
+4 ~ i'm scared about money | seeing that number scared me | i just got really scared
+5 ~ Just ask me next time, please. | We've got enough tea for the whole museum sleepover. I'm sorry too, and I'm not mad you helped them, but next time I need you to ask me first. | You were right to help those kids, and I still need you to ask me next time. | next time ask me first | please ask me before you spend that much | you have to check with me first
+REMY tired: Yeah. I just don't know how, though. That's like months.
+~ Can we figure out how to get the money back together? | You've got a really good heart. Let's figure out how to fill that back up. | I'm sorry too. Can we figure out the five hundred and forty dollars together? | We're a team, and we'll figure it out like we always do. | how do we put it back | we'll figure it out together | let's fill it back up | we're a team
+REMY embarrassed: Yeah. I almost did, like three times.
+~ It was a good thing to do. I just wanted to be asked. | It was mean. And I'm still upset you didn't ask. | i just wanted you to ask me | i wish you'd asked | i'm still kinda mad you didn't ask
+REMY tired: Like, both of us? Or just me?
+~ its ok. lets just ask first from now on | let's ask each other first | we should both ask from now on | let's make a rule
+REMY tired: I think we were both pretty loud.
+~ I'm sorry too. I shouldn't have yelled. | i'm sorry i yelled | i'm sorry too | sorry for yelling
+REMY tired: If we don't do it now, we're never gonna do it.
+~ I'm sorry too. We don't have to do it tonight. | I don't wanna talk about money at all tonight. | can we do this tomorrow | i don't wanna talk about it tonight | let's just go to bed
+REMY embarrassed: I asked already. They said maybe next year.
+~ Can the school pay any of it back? | can the school pay you back | ask the school | would the museum give it back
+REMY tired: You love those headphones.
+~ Slide the headphones across and say I'll sell them. | I can get ninety for the headphones. Can you pick up anything extra? | i'll sell the headphones | i'll take the headphones back | i shouldn't have bought the headphones
+* You write it all down on a napkin. You both look at it for a while.
+~ (Get a pen and write 312, 90 and 1900 on a napkin.) | get a pen and paper | write down the numbers | let's make a budget
+* {He} takes the cup and holds on to it with both hands.
+~ I sit down and push one of the teas toward her. | give him his tea | hand her a cup | push the tea over to him
+REMY tired: I think we've got enough tea.
+~ Anybody want some more tea? | I say we open a tea shop. | want more tea | we have so much tea | i'll make some more tea

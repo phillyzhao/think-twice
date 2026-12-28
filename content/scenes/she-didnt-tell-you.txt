@@ -1,0 +1,373 @@
+title: She Didn't Tell You
+id: she-didnt-tell-you
+region: amygdala
+role: parent
+level: 1
+minutes: 6
+skills: notice, calm, repair, limits
+cast: dot, nurse(Ms. Varela: dark bun)
+set: waitingroom, day
+notes: A kid who's scared of getting in trouble.
+story: Dot and school | 2
+logline: Your daughter begged somebody at school not to call you. They called you anyway.
+before: Dot's your daughter, and she's seven. She has a spelling test every Friday, and in your house anything under eight out of ten means no tablet all weekend. This morning her school called you at work.
+goal: You want to find out what's going on with her, and you want her to come to you next time.
+caution: Punishing kids for bad grades usually isn't the best way to go. It can get you better numbers for a while. It also teaches them to hide the bad ones. What works better is making it safe to show you, and then practicing the hard part together. You can still stick with the punishment in here. It's up to you.
+strict: You lean strict, so your kid watches your face for trouble. Before you say anything about the grade, let her know she's not in trouble for telling you.
+easy: You lean easygoing, so you might tell her spelling doesn't matter. She knows it does. Help her with it instead.
+away: You lean hands-off, so you might want to get her back to class and get back to work. This one's worth the ten minutes.
+steady: You'd probably ask her what happened. Good. Just watch your face while you do it.
+principle: Make it safe to show you
+why: In one study, three- and four-year-olds at a school that hit kids lied a lot more after they broke a rule than at a school that used time-outs, 94 percent against 56, and they were better at it (Talwar and Lee, 2011). Losing a weekend is nowhere near that. But if a bad grade always costs her something, hiding it starts to look smart.
+takeaway: She'll show you the bad ones if showing you doesn't make it worse.
+mission: Ask a kid to show you something they messed up on. Say thanks first, and don't fix anything for a minute.
+ifthen: When my kid shows me something bad | I'll say "thanks for showing me" before I say anything else
+---
+
+== start
+SPARE DOT
+rude hurt: That's not nice.
+huh confused: What?
+nice nervous: Okay. Thanks.
+ask nervous: I don't know.
+joke annoyed: I'm not kidding!
+off confused: What are you talking about?
+quiet nervous: Um, hello? You're not saying anything.
+--
+(wide)
+NURSE warm: Hi, thanks for coming. So she's okay, she doesn't have a fever or anything. But this is the fourth Friday in a row that her stomach hurts.
+> Ms. Varela is the nurse. Dot's lying down in the next room, with the door open.
+NURSE nervous: And I asked her if I should call you, and she got really upset. She was like, please, please don't tell {Parent}.
+{homework_war:punish} NURSE confused: And then she said something about chickens, and a tablet? I didn't really follow that part.
+{style_strict} > You check her spelling tests every Friday night, and you've taken the tablet three times since school started. Last Friday she told you there wasn't a test.
+{style_easy} > Under eight on a spelling test means no tablet. You came up with that in September, and you've done it once. She cried for two days.
+{style_away} > You made a rule about her spelling tests, and then you got busy and stopped checking. You figured no news was good news.
+{style_steady} > You've got a rule about her spelling tests, and you tried to make it a fair one. Everybody knew about it, and you never yelled.
+? Your kid begged the nurse not to call you. What do you say?
+* "Is somebody picking on her?" <ask>
+  ~ did she say why | is she getting bullied | why doesn't she want me to know | did she tell you what's wrong
+  = notice 2, calm 2; +asked, ^steady
+  NURSE neutral: No, no. Nobody's picking on her.
+  NURSE warm: She said you'd be mad. And I said, no, honey, they'll just be worried. And she goes, it's the same face.
+  # You asked, and that's good. You figured it was some other kid. It's you she's worried about.
+* "Fridays are spelling. If she gets a seven, I take her tablet." <disclose>
+  ~ she has a spelling test on fridays | she loses her tablet if she does bad | it's probably the spelling test | I take her tablet when she gets a bad grade
+  = notice 3, repair 2, calm 1; +told, ^steady
+  NURSE stern: Every Friday? Huh. Okay. Well, that would do it.
+  # She knew about the Fridays, and you knew about the tablet. It doesn't make you look great, and you told her anyway. Now you both know what's going on.
+* "That's on me. She didn't eat breakfast." <own>
+  ~ she skipped breakfast | she's probably hungry | I forgot to give her breakfast | it's because she didn't eat
+  = calm 1, notice 1; +waffle, ^easy
+  NURSE neutral: Okay. But it's every Friday, though.
+  # You didn't make excuses, and that's nice. But it's been four Fridays in a row. Something's going on with Fridays, and it isn't breakfast.
+* "She does that when she didn't study. I'll talk to her." <dismiss>
+  ~ she's just trying to get out of the test | she does this every week | she didn't study | she's faking it
+  = notice 2; +studied, ^strict
+  NURSE stern: Maybe. But she holds her stomach when she thinks nobody's looking.
+  # It probably is about the test, so you're half right. But kids who are faking it do it when somebody's looking.
+* "Can she lie down in here till lunch? I've got a meeting." <withdraw>
+  ~ I really have to get back to work | is she okay to stay here | can you just give her some crackers | I can't keep leaving work
+  = calm 1; +meeting, ^away
+  NURSE stern: She can. But she's gonna be right back in here next Friday.
+  # You're allowed to have a job. But somebody at school just told you your kid's scared of you finding out, and you looked at the clock.
+--
+{!asked} NURSE nervous: Can I just tell you one thing? I told her you'd be worried, not mad. And she goes, it's the same face.
+{told} NURSE warm: So maybe don't start with the test, when you go in there.
+
+== car
+[set car day]
+[car park]
+[DOT sit]
+[show openbag hand DOT]
+{!meeting} > You sign her out and get her in the car. She's got purple marker all over her fingers, and she's holding her backpack on her lap with both arms.
+{meeting} > You get back at 12:40, and you sign her out. She's got purple marker all over her fingers, and she's holding her backpack on her lap with both arms.
+{asked} DOT neutral: Nobody's picking on me. I heard you guys.
+{told} DOT nervous: You told her about my tablet. I heard you.
+{studied} DOT sad: I heard you guys. I did study! I studied like a hundred times.
+{waffle} DOT confused: I DID eat breakfast. I had a waffle.
+{meeting} DOT sad: You took a really long time.
+> She looks at your face. Then she looks at it again, like she's not sure.
+DOT nervous: Are you mad?
+? "Are you mad?" she says, and she's waiting. What do you say?
+* "I'm just worried about you, honey." <honest>
+  ~ I'm not mad, I'm worried | this one's worried, I know it looks the same | this is my worried face | it's just my worried face | I was scared something was wrong
+  = calm 3, repair 2, notice 1; dot +2; +named, ^steady
+  DOT suspicious: It looks like the other one.
+  YOU: Yeah. I heard that.
+  # She told the nurse she can't tell the two apart. So you just told her which one it is.
+* "No, baby. This is my driving face." <joke>
+  ~ this is just how my face looks | I'm not mad at you at all | no, of course not | you're not in trouble | I could never be mad at you
+  = calm 2, repair 1, empathy 1; dot +1
+  DOT suspicious: But your face looks mad.
+  # That's cute, and it's true, you're not mad. But she told the nurse it's the same face, and you still didn't tell her which one this is.
+* "What would I be mad about?" <ask>
+  ~ why would I be mad | should I be mad | did something happen | is there something I should know
+  = notice 1, calm 1; dot -1; +shut
+  DOT nervous: Nothing.
+  # You were giving her a chance to tell you. But when you're seven and you're hiding something, that sounds like a trick question.
+* "Not if you tell me what's going on." <boundary>
+  ~ that depends | not if you're honest with me | I won't be mad if you tell me the truth
+  = limits 1; dot -2; +shut, ^strict
+  DOT afraid: Nothing's going on!
+  # It sounds fair. But what she heard is that you might be mad, and it depends on what she says next.
+* "Nope. You wanna go get ice cream?" <deflect>
+  ~ let's get a treat | not at all, let's go do something fun | who wants ice cream | nope, let's get donuts
+  = calm 2; dot +1; +shut, ^easy
+  {!meeting} DOT confused: It's like ten in the morning.
+  {meeting} DOT confused: But my tummy hurts.
+  # She's happy you're not mad. But she knows you know something, and now you're both pretending you don't.
+--
+{named} > She looks at your face for a really long time.
+{!named & !shut} > She turns and looks out the window.
+[show envelope bed]
+LOOK 2 She won't let go of that backpack. What are the clues?
+* There's purple marker all over her fingers. ! @hands
+  = notice 3
+  # She was signing something this morning. You're about to see what.
+* There's an envelope on the seat that says IMPORTANT. @envelope
+  # That's picture day. It's been back there since September.
+* Her backpack won't zip all the way. ! @openbag
+  = notice 3; +saw_paper
+  # There's a piece of paper sticking out, folded up really small. Nobody folds up a paper like that unless they don't want anybody to see it.
+* She hasn't put her seat belt on. @body
+  # You're still parked. You haven't put yours on, either.
+* She keeps checking your face. @face
+  # She does that when she can't tell if you're mad. That's about your face, not her backpack.
+--
+{shut} -> zipped
+
+== test
+{saw_paper} > She sees you looking at the paper. She pulls it out, and she gives it to you.
+{!saw_paper} > Then you see a piece of paper sticking out of the backpack, and she sees you looking at it. She pulls it out, and she gives it to you.
+[show papers hand DOT]
+> It's last week's spelling test. She got a six, and in your house anything under eight means no tablet all weekend.
+> Her teacher, Ms. Okafor, wants it back today with a parent's signature. At the bottom it says "{Parent}," in purple marker. You've never seen it before.
+(close DOT)
+DOT afraid: I was gonna tell you.
+{homework_war:smart} DOT sad: You said I was so smart.
+{homework_war:you_did_it} DOT nervous: And you did my math that time. So I did your name.
+? She got a six, she hid it, and she signed your name on it. What do you say?
+* "That's a pretty good signature." <joke>
+  ~ nice signature | you even did my handwriting | wow, that looks just like mine | this is a really good fake
+  = calm 3, repair 2, notice 1; dot +2; +laughed
+  DOT suspicious: Is that a mad thing or a funny thing?
+  YOU: Funny. Mostly.
+  DOT nervous: I practiced it on the back.
+  > You turn it over. It says "{Parent}" eleven times.
+  # She was waiting for you to get mad, and you didn't. Now she's telling you stuff. You can still say something about the signing.
+* "Were you scared?" <ask>
+  ~ were you scared to show me | were you afraid I'd be mad | what did you think would happen | were you worried about the tablet | is that why your stomach hurts
+  = notice 3, calm 2; dot +2; +voice, ^steady
+  DOT sad: Yeah. Cause then I don't get my tablet. And you do the voice.
+  YOU: What voice?
+  DOT stern: Dot. We talked about this.
+  > That's a really good impression of you.
+  # You asked about the scared part before the lying part. So she told you all of it, and you found out you have a voice.
+* "I don't care about the six, honey." <minimize>
+  ~ a six is fine, who cares about spelling | six is a great score | it's just a spelling test | that's better than I did
+  = calm 2; dot +0; +shrug, ^easy
+  DOT confused: You do. You care about it so much.
+  # You were trying to take the pressure off. But a six costs her the whole weekend, and that's your rule, so she knows it isn't true.
+* "That's two weekends, then. One for the six, and one for this." <escalate>
+  ~ you're losing the tablet for two weeks | you lied to me | you're in big trouble | you don't sign my name, ever
+  = limits 1; dot -3; +punished, ^strict
+  [DOT cry]
+  DOT crying: See? I knew it! I knew you'd do that!
+  # Signing your name is a big deal, and you do have to talk about it. But she was scared this would happen if you found out, and you just showed her she was right.
+* "We'll talk about it later, when your stomach feels better." <deflect>
+  ~ we'll talk about this later | not now | let's just get you home | I'll deal with it tonight | we'll see
+  = calm 2; dot -1; +later, ^away
+  DOT nervous: Later like when?
+  # You meant it nicely, and you could use a minute to think. But her stomach hurts because of this, and now she has to wait for it.
+--
+{laughed} DOT hopeful: I can do Ms. Okafor's, too.
+{laughed} YOU: Don't.
+{voice} > Then she does it again. It's even better the second time.
+
+-> rule
+
+== zipped
+{saw_paper} > She sees you looking at the paper. She pushes it back down, and she zips the whole thing shut.
+{!saw_paper} > Then you see a piece of paper sticking out of the backpack, and she sees you looking at it. She pushes it back down, and she zips the whole thing shut.
+[hide openbag]
+[show backpack hand DOT]
+[set livingroom day]
+[DOT sit]
+[show backpack hand DOT]
+[sound buzz]
+> You're home now, and there's an email from her teacher, Ms. Okafor. "Hope Dot feels better! Can you sign last week's spelling test? I need it back today."
+? Nobody told you about a test, and Dot's on the couch with both arms around her backpack. What do you say?
+* "Is there something in there you wanna show me?" <ask>
+  ~ is there anything you want to tell me | do you have something for me | what's in the backpack | anything in there I should see
+  = calm 2, notice 1; dot -1; +sneaky, ^easy
+  DOT afraid: No. It's just my lunch.
+  # You were giving her a chance to tell you herself. But you already knew, and she could tell something was up, so it sounded like a trick.
+* "Ms. Okafor says there's a test I need to sign." <inform>
+  ~ your teacher wrote me about a test | I heard there's a test from last week | there's a test I'm supposed to sign | ms. okafor needs your spelling test back
+  = calm 3, repair 2, notice 1; dot +2; +plain, ^steady
+  DOT nervous: You don't have to. I already did it.
+  # You said what you knew, and there wasn't any trick in it. So she told you the part you didn't know.
+* "So how'd you do on spelling last week?" <lie>
+  ~ how was the spelling test | did you get your test back | how's spelling going | you never told me about last week's test
+  = notice 1, calm 1; dot -2; +sneaky
+  DOT nervous: Good. I got a nine.
+  # You knew there was something, and you asked like you didn't. So she made something up, and now neither of you is telling the truth.
+* Wait till she's in the bathroom, and look in the backpack. <act>
+  ~ I look in her backpack | go through her stuff | I just take the backpack and open it | check it when she's not looking
+  = notice 1; dot -3; +snooped, ^strict
+  DOT angry: That's MINE! You can't just go in there!
+  # You got your answer, and it was fast. But she was scared you'd find it, and you went and found it when she wasn't there.
+--
+{!snooped} [show papers hand DOT]
+{plain} > She unzips the backpack, and she gives it to you.
+{sneaky} > Ten minutes later it's lying on the arm of the couch, folded up really small. She's looking the other way.
+> It's last week's test, and she got a six. In your house anything under eight means no tablet all weekend. At the bottom, where you're supposed to sign, it says "{Parent}," in purple marker.
+{homework_war:smart} DOT sad: You said I was so smart.
+{homework_war:you_did_it} DOT nervous: And you did my math that time. So I did your name.
+
+== rule
+{!shut} [set kitchen day]
+{!shut} [DOT sit]
+{!shut} [show backpack hand DOT]
+{!shut} > You're home now. She's sitting at the kitchen table, and she still hasn't let go of the backpack.
+{later} > You said "later." She's been waiting for it since you got in the car.
+{shrug} > You told her you don't care about the six. She didn't believe you.
+{punished} DOT sad: So it's two weekends?
+{!punished & !shut} DOT nervous: So is it still the rule? Like if I get a bad one?
+{shut} DOT nervous: So is that no tablet?
+{homework_war:punish} DOT sad: Cause I couldn't do the chickens, and you took my tablet for a whole week.
+{style_strict & !homework_war:punish} DOT sad: Cause I already lost my tablet three times.
+{style_easy & !homework_war:punish} DOT hopeful: Cause last time you took my tablet you said you felt bad.
+{style_away} DOT nervous: Are you gonna start checking my tests again?
+{style_steady} DOT sad: I know it's fair, I just can't do the hard ones.
+GUT keep the rule | drop the rule | ask her | think about it
+?key Under eight means no tablet. That's been the rule since September. What do you tell her?
+* "That rule's done. I still wanna see them, though." <own>
+  ~ you won't get in trouble if you show me | I wanna see them, even the bad ones | no more taking the tablet for grades | I want to see the bad ones | that was a bad rule, we're changing it
+  = limits 3, repair 3; dot +3; +newrule, ^steady
+  DOT suspicious: What if it's like a zero?
+  YOU: Especially if it's a zero.
+  {punished} YOU: And forget about the two weekends. I was mad, and that wasn't fair.
+  # You still want to see her grades. You just made it so she doesn't have to be brave to show you.
+* "What do you think the rule should be?" <ask>
+  ~ you tell me | what do you think we should do | what would be fair | what would help you
+  = limits 2, repair 2, notice 1; dot +2; +newrule, +hers, ^steady
+  DOT thoughtful: Um, I show you it, and you don't do the face.
+  YOU: Okay. I'm gonna try really hard.
+  {punished} DOT nervous: And is it still two weekends?
+  {punished} YOU: No. I was mad, and that wasn't fair.
+  # She had an answer ready. Nobody ever asked her before.
+* "It's still eight. But we'll practice together, every Thursday." <boundary>
+  ~ yes, it's still the rule | the rule's the rule, but I'll help you study | eight out of ten, same as always
+  = limits 2; dot -2; +kept, ^strict
+  DOT cold: Okay.
+  # Practicing together is a really nice idea. But that rule is why her stomach hurts on Fridays, and you both know that now.
+* "You only lose it if you hide one from me." <boundary>
+  ~ just don't hide them | no tablet if you lie about it | it's the hiding I'm mad about, not the grade | you get in trouble for hiding it
+  = limits 2, calm 1; dot -1; +hiders, ^strict
+  DOT nervous: But I already hid this one.
+  YOU: This one doesn't count.
+  > She looks at the backpack, and she doesn't say anything.
+  # It sounds fair, and it's better than the old one. But now she's scared about something else. Did you see her look at the backpack?
+* "They're your grades. You don't have to show me." <withdraw>
+  ~ you don't have to show me anymore | I'm not gonna check them anymore | that's between you and your teacher | it's up to you now | I don't need to see them
+  = calm 1, repair 1; dot +1; +noshow, ^away
+  DOT surprised: So I don't have to study?
+  {punished} DOT nervous: And is it still two weekends?
+  {punished} > You tell her to forget about the two weekends.
+  # She's not scared anymore, so that part's better. But she still can't spell "because," and now nobody's going to know.
+--
+{newrule} > She reaches into her backpack, and she gives you the purple marker. You didn't even ask for it.
+{newrule} > Then she gets out next week's list.
+{newrule} DOT thoughtful: Um, maybe we could do it in the car? Like you say it, and I spell it. And I don't get in trouble for the ones I don't know.
+{newrule} YOU: Deal.
+{newrule} -> four
+{kept} -> ten
+-> couch
+
+== four
+[set kitchen day]
+> It's the next Friday. You did the words in the car every single day.
+[DOT enter]
+[show papers hand DOT]
+DOT nervous: Okay. So it's a four.
+DOT nervous: I'm showing you it.
+? You practiced all week, and she got a four. She's holding it out to you. What do you say?
+* "That's going on the fridge." <act>
+  ~ go put it on the fridge | let's put it on the fridge | hang it up | put it up where I can see it
+  = repair 3, calm 3; dot +3; +fridge, ^steady
+  DOT suspicious: But it's a BAD one.
+  {!hers} YOU: I know. I said I wanna see them.
+  {hers} YOU: I know. That was the deal, right? You show me.
+  [hide papers]
+  [show papers wall]
+  > She puts it right in the middle, with the big magnet.
+  # She showed you a bad one, and you hung it up where everybody can see it. Now she knows you meant it.
+* "Which one tricked you?" <ask>
+  ~ okay, which one tricked you the most | which ones did you miss | what was the hardest one | thanks for showing me, let me see | let's look at it
+  = notice 3, repair 2; dot +2; ^steady
+  DOT annoyed: "Because." It has like all the vowels in it.
+  # She showed you a bad one, and all you did was get curious. She'll bring you the next one too.
+* "Show me the ones you got right." <praise-work>
+  ~ let's look at what you got right | you got four right | look at these four | four is still something
+  = notice 2, calm 1; dot +0
+  DOT confused: There's four. That's what a four is.
+  # Lots of teachers would tell you to do that. But the hard part was showing you the ones she missed, and you skipped right over them.
+* "You'll get it next Friday, bug." <comfort>
+  ~ that's okay, you'll get it next time | don't worry about it | it's just one test | you'll do better next week | it's okay, sweetie
+  = calm 2; dot +0; ^easy
+  DOT nervous: What if I don't, though?
+  # You meant it nicely. But now she's thinking about next Friday again.
+* "But you knew all of these in the car." <blame>
+  ~ what happened, we practiced these | a four? but we practiced | you knew these yesterday
+  = notice 1; dot -2; +letdown, ^strict
+  DOT sad: I know.
+  > She folds it up again.
+  # You weren't mad, you were surprised. But she did exactly what you asked her to, and that's the first thing she got for it.
+--
+{letdown} -> good_ones
+{punished} -> good_ones
+{snooped} -> good_ones
+[music hopeful]
+{voice} DOT playful: And you didn't even do the voice.
+{hers} DOT playful: You did like half of the face.
+{fridge} LATER: The Friday after that, her stomach doesn't hurt. She gets an eight, and she puts that one up too, right under the four.
+{!fridge} LATER: The Friday after that, her stomach doesn't hurt. She gets another four, and she tapes it to the fridge herself, so you'll see it.
+END She shows you the bad ones
+
+== good_ones
+[set kitchen evening]
+> Two Fridays later she comes running in, and she's waving a piece of paper.
+[DOT enter]
+[show papers hand DOT]
+DOT excited: I got a nine!
+{letdown} > It's great. It's also the first one you've seen since you told her she knew them all in the car.
+{punished & !letdown} > It's great. You took back the two weekends, but that was the first thing you said, and she still checks your face.
+{snooped & !letdown} > It's great. She keeps her backpack under her bed now, though.
+YOU: What about last week's?
+DOT neutral: Um, we didn't have one.
+LATER: They did have one. Ms. Okafor emails you a picture of it on Monday. Dot got a five, and it's signed "{Parent}," in green marker.
+END She shows you the good ones
+
+== ten
+[set kitchen evening]
+> It's the next Friday. She didn't go to the nurse this time. She comes in and puts a paper on the table in front of you.
+[DOT stand]
+[show papers table]
+DOT neutral: I got a ten.
+{!punished} > Ten out of ten. No stomachache, no tears, and she gets her tablet. The rule's working.
+{punished} > Ten out of ten. No stomachache and no tears, and after this weekend she gets her tablet back. The rule's working.
+LATER: On Monday Ms. Okafor calls. Dot copied the whole thing off the girl next to her. When you ask her why, she says, "Cause you said it's still eight."
+END She got a ten
+
+== couch
+[set livingroom day]
+{noshow} > It's Sunday, a week later. Nobody said anything about spelling on Friday. You're looking for the remote under the couch, and you find the test. She got a three.
+{hiders} > It's Sunday. You're looking for the remote under the couch, and you find three spelling tests. They're all from September.
+[DOT stand]
+{noshow} DOT neutral: You said we're not doing that anymore.
+{hiders} DOT afraid: You said I lose it if I hide one. And I already hid those ones. So I couldn't tell you.
+{noshow} > She's not scared of you, and that's good. But she still can't spell, and she still didn't tell you.
+{hiders} LATER: You tell her those three don't count, either. That night you go to do the laundry, and there's one behind the washing machine.
+{noshow} LATER: On Monday, on the way to school, you ask her if she wants to practice a couple of words. "No thank you," she says. She's really nice about it.
+END Under the couch

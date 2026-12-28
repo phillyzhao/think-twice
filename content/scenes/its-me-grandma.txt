@@ -1,0 +1,277 @@
+title: It's Me, Grandma
+id: its-me-grandma
+region: parietal
+role: child
+level: 2
+minutes: 6
+skills: notice, calm, number, judgment
+cast: mom, teen(Cal?: he), cal
+set: kitchen, day
+notes: A phone scam that copies somebody's voice.
+logline: Your mom's on the phone with somebody who sounds exactly like your son. He needs $4,800, and she won't hang up.
+before: Your mom's 68, and not much gets past her. She did the books at a lumberyard for thirty years. You took the afternoon off, and you stopped by to drop off her pills. Your real son is 15, and right now he's in chemistry.
+goal: You want her to stop giving him money, and you don't want her to feel stupid.
+principle: Ask something only he'd know
+why: These calls work because they're scary, they're fast, and there's a secret in them. A few seconds of somebody talking online can be enough to copy a voice now. So don't argue about the voice. Ask something that was never online, or hang up and call the number you've always had.
+takeaway: She wasn't being stupid. She thought he was in trouble, and she picked up.
+mission: Pick a family word tonight, something dumb that nobody ever posted. Then tell it to whoever in your family always picks up the phone.
+ifthen: When somebody I love calls and needs money right now | I'll hang up and call them back myself
+---
+
+== start
+[MOM sit]
+[show phone table]
+[show envelope table]
+[TEEN speaker]
+TEEN crying: Grandma? Grandma, please don't hang up.
+MOM afraid: No, no, I'm not hanging up, honey, I'm right here. I just saw you on Sunday! You had two plates of pot roast!
+> It's on speaker. That's Cal, your son. It's his voice, anyway.
+MOM nervous: There was an accident, and they took his phone, and he's at the police station, and he's so upset he's calling me Grandma. He said you'd be mad.
+SPARE MOM
+rude hurt: Don't you talk to me like that.
+huh confused: What? What are you saying?
+nice nervous: Oh, I'm fine. Don't worry about me.
+ask anxious: Well, I don't know, honey. I don't know.
+joke annoyed: That's not funny.
+off confused: What's that got to do with anything?
+quiet nervous: Well? Say something.
+--
+> There's a whole envelope of gift cards on the table. She's scratching the back off one with a dime, and she keeps looking up to see how mad you are.
+? It's 2:20. Your son's at school, and they lock up everybody's phones there till 2:50. What do you do?
+* Sit down next to her. "Mom, that's not Cal." <honest>
+  ~ that's a scam, mom | it's not him, hang up | somebody's lying to you | hang up the phone right now
+  = candor 3, courage 1; mom -2; +called_it
+  MOM cold: Well, he said you'd say that.
+  {i_hate_you:took} MOM cold: And you took his phone that time, so of course he called me.
+  # You're right, and you said it nicely. But he got there first, and he told her how you'd be. So it just made him look honest.
+* Text Cal. "Call me right now. It's your grandmother." <act>
+  ~ I text my son | text cal to call me | message cal | call cal's phone
+  = calm 2, judgment 2, notice 1; +texted
+  > It says "delivered." He won't see it till they get their phones back.
+  MOM anxious: Who are you texting? Cause he said don't tell anybody!
+  # That's exactly how you check. It just can't help you for another half hour.
+* "Okay. How much does he need?" <ask>
+  ~ what happened, mom | okay, tell me what's going on | what did he say he needs | sit with her
+  = calm 3, judgment 2, notice 2; mom +2; +joined
+  > You pull out the chair next to her.
+  MOM relieved: Well, it's forty-eight hundred dollars, for the lawyer, and they only take the cards, I already asked.
+  # She was waiting for you to be mad, and you weren't. He's had her all to himself for an hour, and now there's two of you.
+* "Cal? It's me, are you hurt?" <ask>
+  ~ hey cal, what happened | cal, it's me | is that you, cal | talk to him yourself
+  = candor 1, notice 1; mom -1
+  > It gets really quiet on the other end.
+  MOM ashamed: No, I didn't tell them, honey, they just walked in!
+  # Anybody would've asked that. But now he knows you're there, and she's the one who got in trouble for it.
+--
+{!joined} > "It's forty-eight hundred dollars," she tells you. "It's for the lawyer, and they only take the cards."
+{joined} > She holds the next one out so you can see it, too, and she reads it to him. It takes about fifteen seconds.
+{called_it} > She turns her chair so you can't see, and she reads him the next one. It takes about fifteen seconds.
+{!joined & !called_it} > She reads him the next one. It takes her about fifteen seconds.
+CALC That's five cards now. There are twelve, and they're $400 each. How much hasn't he gotten yet? | 2800 | dollars
+right:
+  = number 3; mom +1
+  > Twenty-eight hundred. You write it on the envelope, really big, and turn it around. She looks at it for a while, and then she puts the dime down.
+wrong:
+  = number 0
+  > You write a number on the envelope and turn it around. She crosses it out and writes $2,800.
+  MOM stern: You know I did the books for thirty years, right?
+  > And she reads him number six.
+  # Twelve minus five is seven cards. Seven times 400 is $2,800.
+--
+
+== who
+TEEN nervous: Grandma, who else is there? Is that Dot, cause you said you wouldn't tell anybody.
+{called_it} > "That's just the TV, honey," she tells him. So now she's covering for you.
+? She's got her hand over the phone now, and she's looking at you. What do you do?
+* "Can I talk to him for a second, I'm not gonna yell." <ask>
+  ~ let me talk to him | give me a second with him | I'm not mad, I just want to talk to him | just let me say hi
+  = calm 2, candor 2; mom +0
+  MOM suspicious: You're gonna yell at him. You are.
+  [show phone hand MOM]
+  > She holds the phone out, but she doesn't let go of it.
+  # That's fair, and it kind of worked. She's still scared of what you'll do to him, though.
+* "Okay, tell him I'll pay it. I just gotta talk to him first." <lie>
+  ~ tell him I'm gonna pay the rest | I'll cover it, give me the phone | say I'm helping | let me handle the money, just give me the phone
+  = calm 3, judgment 3, notice 1; mom +2; +lied
+  MOM relieved: You will? Oh, thank God. Okay, here, here.
+  > She slides the phone across the table to you.
+  # It's not true. But he told her you'd be mad, and she believed it. Now you're not, and you've got the phone.
+* Reach for the phone. "Mom, let's hang up and call him back." <act>
+  ~ hang up, we'll call his number | give me the phone, I'll call him myself | let's call his real phone | grab the phone and hang up
+  = judgment 3, courage 1, calm 1; mom -1; +grabbed
+  MOM angry: But they took his phone, so this is the only call he gets!
+  [show phone hand MOM]
+  > You've got one end of it, and she's got the other.
+  # That's what everybody says to do, and they're right. But he already told her they took his phone. So to her, if you hang up, he's all by himself.
+* Write "THAT'S NOT CAL" on the envelope and hold it up for her. <inform>
+  ~ write her a note | hold up a sign so he can't hear | write it down for her | write scam on the envelope
+  = notice 2, calm 2; mom -1
+  MOM stern: I think I know my own grandson's voice.
+  > She takes her hand off the phone to say it, so now he can hear that somebody's there.
+  # He can't hear a note, so that was smart. But she can hear him, and it's Cal's voice. A piece of paper can't beat that.
+--
+
+== voice
+[show phone table]
+{lied} TEEN crying: {Parent}? Oh my god, thank you. Please don't be mad at me. Please, just let her finish.
+{!lied} TEEN crying: {Parent}? Please don't be mad at me. Please, please, just let her finish.
+> That's your kid's voice, and he's talking to you.
+GUT hang up | believe him | yell at him | ask him something
+?key He's crying, and your mom's watching your face. What do you say to him?
+* "Okay, so what'd you eat here on Sunday?" <ask>
+  ~ what'd we have for dinner on sunday | tell me what grandma made you | what did you do here last weekend | when were you here last
+  = calm 2; mom -1; +knew
+  TEEN crying: Um, pot roast? I had, like, two plates! Why are you asking me that?
+  MOM angry: See? How would anybody else know that?
+  # You were on to something. But she already told him about the pot roast, right when you walked in.
+* "Okay, so what's your sister's name?" <ask>
+  ~ who's your sister | do you have a sister | tell me your sister's name | what's the name of your little sister
+  = calm 2, judgment 1; mom -1; +knew
+  TEEN crying: Okay, it's Dot, why are you being like this?
+  MOM angry: Stop it, you're scaring him!
+  # You were on to something. But he said her name himself, about a minute ago. She's in half the pictures you ever posted.
+* "Okay, so what do you call your grandma?" <ask>
+  ~ what do you call her | what's your name for her | you never call her grandma | what do you always call her
+  = notice 3, calm 3, judgment 2; mom +3; +linda
+  TEEN confused: What? Like, Grandma. I call her Grandma.
+  > Your mom gets really still.
+  MOM cold: No, he calls me Linda.
+  # She told you herself. "He's so upset he's calling me Grandma." You heard it, and you let her be the one to catch him.
+* "Where are you? I'm coming to get you." <act>
+  ~ which police station | I'm on my way | tell me where you are | I'll drive over there right now
+  = calm 3, courage 2; mom +1; +coming
+  TEEN afraid: No! No, you can't come! Just let her finish the numbers!
+  MOM confused: Well, why can't we come?
+  # He really didn't like that, and she heard it. That's the first thing all day that bothered her.
+* Hang up on him. <withdraw>
+  ~ end the call | press the red button | I hang up | cut him off
+  = courage 3, judgment 2; mom -3; +hung_up
+  MOM shocked: What did you do? You just hung up on Cal!
+  # He can't get any more money for a minute. But what she saw is you hanging up on her grandson while he was crying.
+--
+{linda} -> linda
+
+== reading
+{knew} > She pulls the phone back and picks up the next card.
+{coming} TEEN angry: Grandma. Just read me the card.
+{coming} > She's never heard him talk like that. She picks up the next one anyway.
+{hung_up} [sound phone]
+{hung_up} > It rings again, and she gets to it first. "I'm here, honey," she says. "I'm here."
+? She's reading again, fifteen seconds a card. What do you do?
+* Call Cal's school, and put it on speaker so she can hear it too. <act>
+  ~ call the school office | ask the school if he's there | have the school check on him | phone the front desk at school
+  = judgment 2, calm 2; mom +2; +school
+  > "Press two for attendance." By the time a lady picks up, your mom's read him three more. "He's in chemistry," the lady says. "Do you want me to go get him?"
+  MOM shocked: He's in chemistry?
+  # She didn't have to believe you. She just had to believe the lady at the school. It cost her twelve hundred dollars while the phone rang.
+* Take the rest of the cards and put them in your coat. <act>
+  ~ take the envelope | grab the cards | hide the cards | I put the cards in my pocket
+  = courage 3, judgment 3; mom -3; +coat
+  [hide envelope]
+  MOM furious: Those are mine! They're gonna put him in jail, and you're just gonna stand there?
+  # She's never been this mad at you, and she still thinks it's him. But he's not getting another dollar.
+* Hold her hand. Don't say anything. <stay>
+  ~ I take her hand | just sit there with her | put my arm around her | stay quiet and hold on to her
+  = calm 2; mom +1; +all
+  > She squeezes it really hard. She keeps reading with the other one.
+  # She needed somebody next to her, and you were. But that was a minute, and it's four cards a minute.
+* "Mom, just ask him if he can wait like five minutes." <ask>
+  ~ tell him to hold on | slow down for a second | let's take five minutes and think | ask him if he can wait
+  = calm 2, judgment 1; mom +0; +all
+  TEEN crying: I don't have five minutes! They're making me get off the phone!
+  # Slowing down is exactly right with these calls. But you made him the one who gets to say if there's time.
+--
+{all} -> twelve
+{coat} -> two_fifty
+[TEEN exit]
+> She puts the phone down on the table, and he's still talking. You hang it up for her.
+-> after
+
+== linda
+[TEEN exit]
+> She leans over the table and hangs up on him. She does it herself.
+MOM numb: He's called me Linda since he was four, cause he heard your father say it.
+
+== after
+MOM ashamed: And I read him all those numbers. Just please don't tell your father.
+> She's pushing the used cards around on the table. On the back, in tiny letters, there's a phone number, and it says to call right away.
+?type She won't look at you. What do you say?
+* "It was his voice, Mom. I almost believed it." <comfort>
+  ~ anybody would've believed that | it sounded exactly like him | you're not stupid | it wasn't your fault
+  = calm 2, notice 2, candor 1; mom +2
+  > She nods for a while. She's wiping the table with her hand, and there's nothing on it.
+  # She needed to hear that, and it's true. But it says "right away" on those cards, and he's spending them right now.
+* "Okay, I won't tell Dad." <comply>
+  ~ dad doesn't have to know | okay, I won't say anything | your secret's safe | it's just between us
+  = calm 2; mom +1; +secret
+  MOM relieved: Thank you, honey. Okay.
+  # That's kind. It's also what the guy on the phone wanted. He told her not to tell anybody, either.
+* "Let me see one of the cards." <fix>
+  ~ we have to call the card company | give me the cards, I'm calling the number | let's call them right now | we can still stop the cards
+  = judgment 3, calm 3, notice 1; mom +1; +receipt
+  MOM annoyed: Well, what do you want that for?
+  YOU: There's a number on the back. Sometimes they can freeze it.
+  [show receipt table]
+  > She's got the receipts, too, from three stores, with a paper clip.
+  # It didn't sound very nice. But it gave her something to do, and every minute counts with those cards.
+* "What time did he call, cause I'm calling the police." <act>
+  ~ let's report it | we have to call the police | I'll call the cops | let's file a report
+  = judgment 2, calm 2; mom -1; +police
+  MOM ashamed: Oh, no. Honey, no. They're going to think I'm...
+  > It takes twenty minutes to get somebody. He's really nice, and he says to call the card company first.
+  # You should report it, and now you did. But the money was still on those cards twenty minutes ago.
+--
+
+== two_fifty
+{coat} [TEEN exit]
+{coat} > She doesn't have anything left to read him, so he hangs up. She won't talk to you for twenty-five minutes.
+{texted} > At 2:51 your phone buzzes. It's the real one. He finally got your text. You put him on speaker.
+{!texted} > At 2:51 you call Cal, the real one, and you put him on speaker.
+[CAL call]
+CAL confused: Hey, what's going on? I just got my phone back.
+YOU: Can you say hi to your grandmother?
+CAL confused: Um, okay? Hey, Linda.
+{coat} > She sits down. She looks at your coat, and then she looks at the phone.
+MOM crying: Oh, honey. Did you eat?
+CAL confused: Did I eat? Like, today? Yeah. I had a bagel.
+{linda & receipt & grabbed} -> mad
+{linda & receipt} -> best
+{school & receipt} -> school
+-> gone
+
+== best
+> You're on hold with the card company on her phone. It beeps. That's him, trying again. She lets it beep.
+LATER: They get back three of the cards. On Sunday she tells everybody at dinner, and she does all the voices. She does the part where she hangs up on him twice.
+END She hung up on him herself
+
+== mad
+> You're on hold with the card company, and she's in the living room with the door shut.
+LATER: They get back three of the cards. On Sunday she tells everybody how she caught him. Then she tells them you tried to take her phone away.
+END She caught him, and she's still mad at you
+
+== school
+> You're on hold with the card company on her phone. It beeps. That's him, trying again. She turns it over so she can't see it.
+LATER: They get back two of the cards. She changes her number. For a while, when Cal calls, she makes him say "Linda" first.
+END She believed the school
+
+== gone
+{police} > The police give her a case number. She puts it on the fridge.
+{secret} > You don't tell your dad. He finds the receipts on Friday.
+{coat} [show envelope hand MOM]
+{coat} > You give her back the envelope. She counts what's left, twice.
+{coat} MOM ashamed: I would've read him all of them, you know.
+LATER: By the time anybody calls the card company, the ones she read him are empty. She still picks up when Cal calls. She just doesn't say anything till he says "Linda."
+END The first ones were already empty
+
+== twelve
+> She reads him all of them. She's always been fast with numbers.
+TEEN happy: Thank you, Grandma. I love you.
+[TEEN exit]
+> Then it's quiet. At 2:51 your phone rings, and you put it on speaker.
+[CAL call]
+{texted} CAL confused: Hey, what's going on? I just got my phone back.
+{!texted} CAL neutral: Hey, can somebody pick me up? Practice got canceled.
+> "Cal?" your mom says.
+CAL surprised: Oh, hey, Linda. What are you guys doing?
+LATER: It was $4,800. She calls the police herself, and she's got every receipt.
+END She read him all twelve

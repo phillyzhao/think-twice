@@ -1,0 +1,333 @@
+title: The Number 14 Bus
+id: the-fourteen
+region: motor
+role: citizen
+level: 1
+minutes: 6
+skills: courage, calm, perspective, judgment
+cast: woman(Amina: she hijab), man(A man standing too close: he coat)
+set: bus, evening, rain
+notes: Anti-Muslim harassment on a bus. No slurs are used, and nobody is hurt.
+logline: Somebody on your bus is getting yelled at for wearing a hijab. There are forty people on board, and nobody's saying anything.
+before: You work downtown on Tuesdays, and you take the 14 home. You're tired, and it's pouring out. You've been riding it for two years, and you've never talked to anybody on it.
+goal: You want her to get home okay, and you don't want to make it worse.
+principle: Go sit with her
+why: Somebody usually does step in. On street cameras in three countries, it was nine fights out of ten (Philpot, 2020). It can be you, and it can be small. Bystander trainers teach five things you can do: distract, delegate, document, delay and direct. Distract just means you talk to her about something else. It sounds like nothing, and anybody can do it.
+takeaway: You don't have to win a fight with him. You just have to sit down next to her.
+mission: Figure out now what you'd say to a stranger on a bus who needed company. Make it boring. "Does this bus go downtown?" is fine.
+ifthen: When somebody near me is getting harassed | I'll sit down next to them and talk about something else
+---
+
+== start
+SPARE WOMAN
+rude hurt: Okay. You too, huh.
+huh confused: Sorry, what?
+nice tired: Thank you. I'm okay.
+ask nervous: I don't know. I just wanna get home.
+joke annoyed: I'm not really in the mood.
+off confused: Um. Okay.
+quiet nervous: Are you okay?
+--
+[WOMAN sit]
+[show fishtank hand WOMAN]
+[show crowd back]
+[show umbrella floor]
+(wide)
+MAN angry: You hear me? I said go home! Go back to your own country if you don't like it here!
+WOMAN tired: I'm from Toledo.
+MAN angry: You know what I mean! You know what I mean! Go back where you came from!
+WOMAN nervous: Please, I'm just trying to get home.
+> She's got a wet umbrella between her feet and a little fish tank on her lap, with one goldfish in it. He's standing right over her. Everybody else is staring at a phone.
+GUT yell at him | look at your phone | go to her | film it
+?12 The seat next to her is empty, and he's not stopping. What do you do?
+* Stand up, and get in between them. <confront>
+  ~ hey, leave her alone | I stand in front of her | back off, man | I tell him to stop | what's wrong with you
+  = courage 3, calm 1; woman -1, man -2; +loud, +late
+  MAN furious: And who are you? Who the hell are you?
+  > You tell him to back up, and it comes out pretty loud. Now he's yelling at you, right over her head.
+  # That took guts. But he got on this bus looking for a fight, and now he's got one. She still has to sit there.
+* Go up front and tell the driver. <inform>
+  ~ I tell the bus driver | driver, someone is being harassed back there | I get help from the driver | go get the driver
+  = judgment 3, courage 2, calm 1; woman +1; +driver
+  > The driver looks in the mirror and gets on the speaker. "Sir, you're standing over that lady. I can see you. Back up, please." He backs up about two feet.
+  # The driver can stop the bus, and you can't, so that was smart. She just doesn't know it was you, and there's still nobody sitting with her.
+* Take the seat next to her. <stay>
+  ~ I sit beside her and start talking | hi, mind if I sit here | is that a goldfish | is this seat taken | go sit next to her
+  = courage 3, calm 3, perspective 3; woman +3; +sat
+  YOU: Hi. Is that a goldfish?
+  > She looks at you, and then at him, and then back at you. Then she gets what you're doing.
+  WOMAN warm: Um, yeah. Yeah, it is.
+  # You didn't say a word to him. She's got somebody with her now, and he's yelling at two people who aren't listening.
+* Get his face on video. <inform>
+  ~ I film it | I take a video as evidence | I start recording | I hold my phone up so there's proof
+  = judgment 2, courage 1; woman -1, man -1; +filmed, +late
+  [show phone hand]
+  WOMAN nervous: Please don't put me on the internet. Please don't.
+  # A video can really help, once somebody's sitting with her. Nobody is yet. And she's in it, too, so ask her before you do anything with it.
+*! Wait for the next stop. He might get off. <wait>
+  ~ I look down | I pretend I don't hear it | I don't do anything | I freeze | wait and see if it stops
+  = courage 0, calm 1; woman -2; +late, +waited_it
+  [show phone hand]
+  > He doesn't get off. You've read the same sentence on your phone four times now.
+  # You're waiting for it to stop by itself. So is everybody else on this bus.
+--
+{sat} -> seat
+
+== again
+{loud} WOMAN tired: Can you both please stop yelling?
+{filmed} [hide phone]
+{filmed} > So you put your phone down. Now you're just standing there.
+{waited_it} [hide phone]
+{waited_it} > She looked right at you a second ago. Then she looked back at the fish.
+{driver} > It works for about a minute. Then he steps right back up to her and starts again, but quieter, so the driver can't hear.
+{!driver} > He bends down and says something to her, really quietly, and he points at her scarf. Her hands are shaking, and the water in the fish tank is shaking too.
+? He's still standing over her, and that seat's still empty. What do you do now?
+* "There's forty of us, and one of him." Say it to the whole bus. <confront>
+  ~ is anybody gonna do something | somebody do something | are you all just going to watch | shame on you all
+  = courage 2, judgment 1; woman -1
+  > Everybody looks down.
+  # You were trying to get them all on your side. But when you say it to forty people, every one of them thinks you mean somebody else.
+{!driver} * Go tell the driver. Then come back and sit down next to her. <inform>
+  ~ I tell the bus driver and then I sit with her | I get the driver to stop the bus | driver, someone is being harassed back there | I get help from the driver
+  = courage 3, judgment 3, perspective 2; woman +3; +driver, +sat
+  > The driver looks in the mirror and gets on the speaker. "Sir, you're standing over that lady. I can see you. Back up, please." He backs up a little, and you sit down.
+  # That was smart. The driver can stop the bus, and you can't. And then you didn't leave her sitting there by herself.
+* Catch her eye, and mouth, "Are you okay?" <ask>
+  ~ I look at her | I try to get her attention | I nod at her | I give her a look
+  = perspective 2, courage 1; woman +0
+  > She sees you. Then she looks back down at the fish.
+  # She knows you're there now, and that's something. But she can't tell you anything with him standing over her, and you're still over here.
+* Go sit in it. <stay>
+  ~ I go and sit next to her now | I sit down and talk to her | hi, do you mind if I sit here | hi, sorry, is that a goldfish
+  = courage 3, calm 3, perspective 2; woman +3; +sat
+  YOU: Hi, sorry. Is that a goldfish?
+  > She moves her umbrella so you can sit.
+  WOMAN relieved: Hi. Yeah, it is.
+  # You were a minute late, and it still helped. Nobody else on this bus got up at all.
+* Move closer, so you can grab him if he touches her. <wait>
+  ~ I watch and wait | I'll step in if he touches her | I stay ready | I stay where I am and keep an eye on it
+  = courage 1, judgment 1; woman -1
+  > You find a spot where you can see better. She can't see you from there.
+  # You're waiting to see if it gets bad enough. For her it's been bad enough this whole time.
+--
+{sat} -> seat
+-> bell
+
+== seat
+[music tense]
+(two WOMAN)
+{late} > She doesn't say anything else for a while. She keeps both arms around the fish tank.
+MAN suspicious: What, you know her? You know this lady?
+?9 He's leaning over both of you now. What do you say?
+* Act like he's not there. Ask her, "So what do goldfish even eat?" <deflect>
+  ~ I ignore him and keep talking to her | so what does he eat | I act like he isn't there | does the fish have a name
+  = calm 3, courage 2, perspective 2; woman +3; +flakes
+  WOMAN amused: Um, flakes? They gave me like a little thing of flakes.
+  > You both look at the fish.
+  # He asked you something, and you just didn't answer. It's hard to keep yelling at two people who are talking about fish food.
+* "Sir, I'm not talking to you." <boundary>
+  ~ this is harassment | you're being racist | you can't talk to people like that | what you're doing is illegal
+  = candor 2, courage 2; man -2, woman +0; +told_him
+  MAN sarcastic: Oh, so now I can't even talk? That's discrimination now?
+  # You were calm, and you were polite about it. But he was running out of things to say, and you gave him something new to yell about.
+* "Yeah, she's my friend. We've got a birthday party, and we're super late." <lie>
+  ~ yeah, she's my friend | we're together | of course I know her | she's with me
+  = calm 3, courage 2, perspective 3; woman +3; +friend
+  WOMAN annoyed: Yeah, and whose fault is that?
+  # You made it up, and she picked it up right away. He came over here to yell at one person by herself. Now there's two of you, and you've got a party to go to.
+* "She's from Toledo." <confront>
+  ~ no, do you know her | what is your problem | mind your own business | why, do you
+  = courage 2, candor 1; man -2, woman -1; +told_him
+  MAN furious: You wanna get smart with me? You think you're funny?
+  # You were listening to her, and it was a good line. But now he's got somebody to fight with, and she's sitting between the two of you.
+*! Don't say anything. Stay in the seat. <stay>
+  ~ I just sit there | I say nothing but I don't move | I freeze but I stay
+  = calm 2, courage 2; woman +1
+  > You look at the fish. She looks at the fish.
+  # You couldn't think of one thing to say, and you still didn't get up. She noticed that.
+--
+{told_him} > A couple of people put their headphones in.
+{friend} > "A party," he says. "Right." But he takes a step back.
+{flakes} > He says it again, louder, like maybe you didn't hear him.
+HOLD 9 He keeps going, right over your heads. Can you just look at the fish with her, and not look up? | You kept looking at the fish. | You told him to knock it off. | Tell him to knock it off
+held:
+  = calm 3, focus 3; woman +2
+  > He says a few more things, and nobody answers him. He looks around the bus to see if anybody's on his side. Nobody looks back.
+  # He wanted somebody to look at him, and you didn't. That's hard to do when a guy's yelling right over your head.
+left:
+  = calm 1; man -1
+  > You look up and tell him to knock it off, and he starts all over again. It goes on for another couple of minutes.
+  # It's really hard not to answer somebody who's yelling at you. It's also what he wants.
+--
+MAN tired: My brother went over there and he never came back. He never came back.
+> He means the war. His brother was a soldier.
+WOMAN tired: I'm really sorry about your brother. But I'm from Ohio.
+
+== stops
+[sound bell]
+> Somebody rings the bell, and she jumps. He looks at the door, and then he looks at her.
+MAN suspicious: So where do you live, then? This your stop?
+?key He's got his hand on the pole right next to her head. What do you do?
+* "Which stop's yours? I'll get off with you." <invite>
+  ~ where are you getting off | I'll walk you home | is yours coming up | do you live near here
+  = empathy 3, courage 1; woman -2; +told_stop
+  WOMAN nervous: I'm... I'm not sure yet.
+  > He's listening. She looks at him, and then she looks at you like, please stop.
+  # You'd really get off with her, and that's a kind thing to offer. But he asked where she lives, and then you asked her again, right in front of him.
+* "Come sit up front with me. It's warmer." <invite>
+  ~ let's go sit by the driver | let's move up front | come on, there's seats up there | do you wanna move
+  = judgment 3, calm 3, courage 2; woman +4; +front
+  WOMAN relieved: Yeah. Okay. Can you hold the fish?
+  > You both sit down right behind the driver. He'd have to come and yell at three people now, and one of them's got the radio.
+  # You didn't answer him, and she didn't have to either. Now she can ride past her stop, or get off when he's not looking, and there's a driver two feet away.
+* "Let's get off here. There's another one in ten minutes." <fix>
+  ~ let's leave | we should get off the bus | let's get away from him | come with me
+  = courage 2, judgment 1; woman -1; +off
+  WOMAN annoyed: Why am I the one who has to get off? It's pouring out there.
+  # Sometimes getting off is the safer thing. But she didn't do anything wrong, and he could just get off behind you.
+* "You, with the headphones. Can you go get the driver?" <inform>
+  ~ I ask one specific passenger for help | hey you, go get the driver | sir, can you tell the driver please | point at somebody
+  = courage 3, judgment 3, calm 1; woman +3; +picked
+  > He gets up right away. He looks kind of relieved that somebody asked him.
+  # You picked one person and gave him one thing to do, and you didn't have to leave her. If you'd said it to the whole bus, nobody would've moved.
+--
+{picked} > The bus pulls over. "Sir, this is where you get off," the driver says. He yells at the driver, and then he yells at the door after it closes.
+{front} > He stands there by himself for a couple of blocks. Then he gets off at Clement Street, and he yells something at the bus when it pulls away.
+{told_stop} -> past
+{off} -> past
+-> kevin
+
+== past
+{off} > So you both stay on. Two stops later the bus slows down, and you see her look out the window at a street sign. That was it. She doesn't get up.
+{told_stop} > Two stops later the bus slows down, and you see her look out the window at a street sign. That was it. She doesn't get up.
+> He finally gets off at the last stop before the bridge. She waits till she can't see him anymore. She's eleven blocks from home now, and it's still pouring.
+[MAN exit]
+(close WOMAN)
+WOMAN tired: It's okay. I can walk.
+? She's putting her coat around the fish tank. What do you say?
+* "I'll come with you." <stay>
+  ~ let me walk with you | I'll walk you home | can I walk with you | you shouldn't walk by yourself | we don't have to talk
+  = empathy 3, courage 2; woman +3; +walked
+  YOU: We don't have to talk.
+  WOMAN thoughtful: Okay. Yeah. As long as you don't mind the rain.
+  # He's gone now, so it's okay to ask. And you told her she doesn't have to be nice to you the whole way.
+{told_stop} * "I shouldn't have asked you that in front of him." <apologize>
+  ~ I'm so sorry, I made it worse | that was my fault | I didn't think | sorry about before
+  = candor 2, empathy 1; woman +1
+  WOMAN tired: It's fine. You were trying to help.
+  # It was good to say. But now she's making you feel better, and she's still got eleven blocks to go.
+{off} * "I should've asked you what you wanted to do." <apologize>
+  ~ I'm so sorry, that was a dumb idea | that was my fault | I didn't think | sorry about before
+  = candor 2, empathy 1; woman +1
+  WOMAN tired: It's fine. You were trying to help.
+  # It was good to say. But now she's making you feel better, and she's still got eleven blocks to go.
+* "Let me get you a cab. It's like fifteen bucks." <fix>
+  ~ do you want me to call you a cab | let me get you a ride | I'll get you a car | here's money for a taxi | let me call you an uber
+  = empathy 2, judgment 2; woman +2; +cab
+  WOMAN embarrassed: No, no, that's... okay. Yeah. Thank you.
+  # She didn't want to take it, and you could tell. She took it anyway, because she's cold and she's got a fish.
+--
+-> early
+
+== kevin
+[music tender]
+[MAN exit]
+(close WOMAN)
+> She lets out a big breath. Then she looks in at the fish, to make sure he's okay.
+?type He's gone, and you've got about a minute before her stop. What do you say to her?
+* "He's one guy. There's forty people on here." <comfort>
+  ~ not everybody's like that | most people aren't like him | please don't think we're all like that | that's not who we are here
+  = empathy 1, perspective 0; woman -3
+  WOMAN tired: Yeah, no. I know.
+  # You wanted her to know it's only him. But she watched forty people look at their phones, and she can count.
+* "My legs are shaking." <disclose>
+  ~ that was so scary | my heart is pounding | I can't believe that just happened | oh my god, I'm literally shaking
+  = candor 3, empathy 1; woman +1; +shaking
+  WOMAN amused: Yeah, me too. Are you okay?
+  # It's true, and she laughed a little. She's also the one he was yelling at, and now she's asking how you are.
+* "If you wanna report it, I'll be a witness. Here's my number." <invite>
+  ~ do you want to report it, I can be a witness | I can write it down for you | are you okay, do you want my number
+  = perspective 3, judgment 2; woman +2; +number
+  WOMAN thoughtful: Not tonight. But can you text me what he said? My sister's gonna wanna report it.
+  # You told her what you can do, and you let her decide. She might want it on Thursday, or she might never want it.
+{filmed} * "I got some of it on video. Do you want it, or do you want me to delete it?" <ask>
+  ~ I filmed him, do you want the video | I can send you the video or delete it | what do you want me to do with the video
+  = perspective 3, judgment 3; woman +3; +number
+  > "Can you send it to my sister?" she says. "She's gonna wanna report it." You send it, and then you delete it off your phone.
+  # She asked you not to put her on the internet, and you remembered. It's a video of her, so she gets to pick what happens to it.
+* "So who's he for?" <deflect>
+  ~ who's the fish for | is the fish a present | whose fish is it | tell me about the fish
+  = empathy 3, notice 2, calm 2; woman +3; +nephew
+  WOMAN amused: It's for my nephew. He's turning five tomorrow and he really wanted a dog.
+  # Before that guy started in on her, she was just bringing home a birthday present. You let her get back to that.
+--
+{woman>=11 & !late} -> small_dog
+{woman>=4} -> seat_next
+-> early
+
+== bell
+[sound bell]
+> She pushes the button and gets up without looking at anybody. She puts her coat around the fish tank. You're pretty sure this isn't even her stop.
+[WOMAN exit]
+[hide umbrella]
+?key She's getting off in the rain just to get away from him, and the doors are about to close. What do you do?
+* Hold out your umbrella to her. <fix>
+  ~ I give her my umbrella | here, take this | I hand her my jacket | take my umbrella
+  = empathy 2, perspective 1, courage 1; woman +0; +umbrella
+  [show umbrella hand]
+  > She holds up her own. Then the doors close.
+  # You were quick, and you meant it. But she had one between her feet the whole time. What she doesn't have out there is anybody with her.
+* Stay on, and make sure he stays on, too. <stay>
+  ~ I keep an eye on him, so he can't follow her | it's over now | I go back to my phone | make sure he stays on the bus
+  = judgment 2, courage 1; woman -1; +watched
+  > He doesn't get off. He sits down in her seat and closes his eyes, like nothing happened.
+  # It was a good thing to think of. But she doesn't know you were looking out for her. She's out there in the rain by herself.
+* "She's gone. You happy now?" <confront>
+  ~ I yell at him | you should be ashamed of yourself | you're a disgrace | what's wrong with you
+  = courage 2, calm 0; man -2, woman -1
+  {!loud} MAN sarcastic: Oh, now you've got something to say?
+  {loud} > Now he's yelling at you again. Everybody else goes back to their phones.
+  # He had it coming. But she's the one who needed somebody, and she's not here anymore.
+* Get off, too. <invite>
+  ~ I get off with her | can I wait with you | are you okay? I can stay until the next bus | I go after her
+  = courage 3, empathy 3, perspective 2; woman +3; +waited
+  [set street evening rain]
+  WOMAN suspicious: Weren't you on that bus?
+  YOU: Yeah. I should've come and sat with you. I'm sorry.
+  WOMAN tired: It's fine. You can wait with me if you want.
+  # You were late. But you came, and nobody else on that bus did.
+--
+{waited} -> seat_next
+-> early
+
+== small_dog
+[music hopeful]
+{!nephew} > She tells you the fish is for her nephew. He's turning five tomorrow, and he really wanted a dog.
+[show fishtank hand]
+> Then it's her stop. She lets you carry the fish to the door.
+[WOMAN wave]
+WOMAN warm: Thank you so much for sitting down with me.
+{number} LATER: You text her sister everything he said, word for word. It takes you an hour to write it down. The next week Amina's on the 14, and she tells you about the party. Her nephew wanted a dog, so he named the fish Dog.
+{!number} LATER: You see her on the 14 the next week, and she tells you about the party. Her nephew stared at the fish for a really long time. He wanted a dog, so he named it Dog.
+END He named the fish Dog
+
+== seat_next
+{waited} > It takes twenty minutes for the next one to come. You don't talk that much. She holds her umbrella over the both of you.
+{!waited & shaking} > It's her stop. "How are your legs?" she says. You say they're better. "Mine too," she says, and she gets off.
+{!waited & !shaking} > It's her stop. She nods at you when she gets off, and that's it.
+{!waited} [WOMAN exit]
+LATER: She's back on the 14 the next day, because that's her bus. A week later you get on and it's packed, and she moves her bag so you can sit.
+END She moved her bag for you
+
+== early
+{!sat} > It's still raining. You can see her through the window, standing at the bus stop, holding the fish tank inside her coat.
+{umbrella} > You're still holding your umbrella out. You put it back in your bag.
+{umbrella} [hide umbrella]
+{watched} > You ride six stops past your own, till he gets off. Then you get off too, and you walk home in the rain.
+{walked} > It takes half an hour. She stops one house early and says, "Okay, I'm good from here." You both know that's not her house.
+{cab} > You wait with her till it comes. She gives the driver a street, and it isn't hers. You can tell.
+{sat & !walked & !cab} > She says good night and gets off, really fast. She looks like she just wants this day to be over.
+{sat} [WOMAN exit]
+{!sat} LATER: "What a jerk," somebody says after he gets off. A bunch of people nod, and you do too. You don't see her on the 14 anymore. She takes the 22 now, and it takes her twenty minutes longer.
+{sat} LATER: You don't see her on the 14 after that. She takes the 22 now. It takes her twenty minutes longer, but nobody on that one knows where she gets off.
+END She takes a different bus now

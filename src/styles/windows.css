@@ -1,0 +1,191 @@
+/* ---------- windows of every size ----------
+   Every rule about small windows is in here. fitWindow() in ui/shell.ts puts these names on <html>, by how much room there is in the game's own text size,
+   so a small window and huge text are the same thing:
+     win-snug    under 1320 wide
+     win-mid     under 1180          win-low     under 840 high
+     win-narrow  under 900           win-short   under 720
+     win-tiny    under 640           win-flat    under 545
+     win-tall    higher than wide
+   This file comes last, after drills.css and tests.css. Drills take care of themselves, except for their top row on a phone. */
+
+/* ----- messages: in a smaller window they take the place of the name for a moment ----- */
+.win-mid .toasts { padding-left: calc(14px * var(--z, 1)); padding-right: calc(556px * var(--z, 1)); justify-content: flex-start; }
+.win-narrow .toasts { padding-right: calc(462px * var(--z, 1)); top: calc(5px * var(--z, 1)); }
+.win-tiny .toasts { padding-right: calc(104px * var(--z, 1)); }
+.win-mid .toasting .mark { opacity: 0; }
+.win-mid .toast { padding: 7px 14px; font-size: 14.5px; gap: 10px; }
+.win-mid .toast span, .win-mid .toast .link { font-size: 14px; }
+/* A new badge: only its name, so it stays inside the menu row. */
+.win-mid .toast.pinned { padding-block: 4px; }
+.win-mid .toast.pinned .pin { width: 34px !important; height: 34px !important; }
+.win-mid .toast.pinned span { display: none; }
+
+/* ----- the brain page: three columns for as long as there's room ----- */
+.win-mid .legendlist { left: 16px; }
+.win-mid .legendlist button { width: 170px; padding-right: 6px; font-size: 15px; }
+.win-mid .side { right: 20px; width: 324px; }
+.win-mid .inregion .side { width: 440px; }
+.win-mid .nav { padding-inline: 22px; }
+.win-narrow .nav { padding: 10px 14px; }
+.win-narrow .links button { padding: 11px 9px; font-size: 15px; }
+.win-narrow .links button.gear { width: 36px; }
+.win-narrow .mark { font-size: 16px; gap: 9px; }
+.win-narrow .mark svg { width: 32px; }
+.win-narrow .legendlist { left: 8px; margin-top: 12px; }
+.win-narrow .legendlist button { width: 132px; font-size: 14.5px; gap: 8px; padding-block: 3px; }
+.win-narrow .legendlist small { display: none; }
+.win-narrow .side { right: 12px; top: 62px; bottom: 12px; width: 296px; max-height: calc(100% - 74px); }
+.win-narrow .inregion .side { width: min(400px, calc(100 * var(--vw) - 24px)); }
+.win-narrow .inregion .legendlist { display: none; }
+.win-narrow .foot { bottom: 14px; gap: 8px; font-size: 14px; }
+.win-narrow .foot .quiet { font-size: 14.5px; padding: 11px 10px; }
+.win-narrow .asklife { top: 62px; font-size: 14.5px; padding: 10px 12px 11px; gap: 9px; }
+.win-narrow .asklife kbd { display: none; }
+.win-short .legendlist button { padding-block: 2.5px; }
+.win-flat .legendlist button { padding-block: 1px; line-height: 1.15; }
+
+/* Today: everything in it scrolls before anything gets cut off, and the button stays. */
+.call { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line2) transparent; }
+.win-low .call { padding-block: 20px 16px; }
+.win-low .dayno { font-size: 50px !important; }
+.win-low .items li { padding: 7px 0; }
+.win-low .items { margin-bottom: 12px; }
+.win-short .call { padding: 16px 20px 14px; }
+.win-short .dayno { font-size: 38px !important; }
+.win-short .days { margin: 10px 0 9px; }
+.win-short .items li { padding: 5px 0; }
+.win-short .items small { display: none; }
+.win-short .items b { font-size: 15.5px; }
+.win-short .theme { font-size: 15.5px; }
+.win-flat .items { min-height: 74px; }
+.win-flat .area { padding: 20px 22px; }
+.win-narrow .area { padding: 22px 22px 20px; }
+.win-narrow .area h2.an { font-size: 34px; padding-right: 34px; }
+
+/* A very small window: no list next to the brain. "All areas" opens it. */
+.win-tiny .links { display: none; }
+.win-tiny .allmenu { display: block; }
+.win-tiny .allmenu .moremenu:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; width: min(380px, calc(100 * var(--vw) - 28px)); max-height: calc(100 * var(--vh) - 76px); overflow-y: auto; }
+.win-tiny .legendlist { display: none; }
+.win-tiny .hub.listing .legendlist { display: grid; grid-template-columns: 1fr 1fr; left: 12px; right: 12px; top: 58px; bottom: auto; transform: none; margin: 0; padding: 10px; background: #0b1118; border-radius: 6px; box-shadow: 0 0 0 1px var(--line2); z-index: 4; }
+.win-tiny .hub.listing .legendlist button { width: 100%; padding-block: 7px; }
+.win-tiny .allareas { display: block; }
+.win-tiny .split { display: none; }
+.win-tiny .inregion .side { left: 12px; right: 12px; width: auto; }
+.win-tiny .inregion .foot, .win-tiny .inregion .asklife, .win-tiny .inregion .pins { display: none; }
+/* A phone: the brain on top, today under it. */
+.win-tiny.win-tall .side { left: 12px; right: 12px; top: auto; bottom: 12px; width: auto; height: 50%; align-items: stretch; }
+.win-tiny.win-tall .inregion .side { top: 62px; height: auto; max-height: none; }
+.win-tiny.win-tall .foot { bottom: calc(50% + 24px); }
+.win-tiny.win-tall .bzoom { display: none; }
+
+/* ----- first screens ----- */
+.win-narrow .fsub { max-width: 40ch; }
+.win-short .frow .btn.big { padding: 16px 30px 17px; font-size: 19px; }
+.win-short .stepsheet > header { padding: 18px 28px 0; }
+.win-short .stepsheet > header .eyebrow { margin-bottom: 4px; }
+.win-short .stepbody { padding: 12px 28px 14px; }
+.win-short .stepgo { padding: 11px 28px 13px; }
+.win-short .setline { padding: 4px 0; }
+.win-short .chip { padding: 7px 11px; font-size: 14.5px; }
+.win-short .setline > span { padding-top: 6px; }
+.win-short .setline input[type=text] { padding: 7px 11px; }
+.win-short .sws button { width: 28px; height: 28px; }
+.win-short .mir img { width: 128px; height: 128px; }
+.win-short .looks { grid-template-columns: 128px 1fr; gap: 24px; }
+.win-short .setline { grid-template-columns: 92px 1fr; gap: 10px; }
+.win-short .looks .setline { grid-template-columns: 58px 1fr; }
+.win-short .bigopt { padding: 13px 18px; margin-top: 8px; }
+.win-short .bigopt b { font-size: 19px; margin-bottom: 2px; }
+.win-short .themrow img { width: 60px; height: 60px; }
+.win-tiny .frow { flex-direction: column; align-items: stretch; gap: 14px; }
+.win-tiny .frow > .ways { flex-wrap: wrap; }
+.win-tiny .frow .btn { flex: 1 1 auto; white-space: normal; }
+.win-tiny.win-tall .looks { grid-template-columns: 1fr; }
+.win-tiny.win-tall .mir { position: static; }
+.win-tiny.win-tall .setline { grid-template-columns: 1fr; gap: 4px; }
+.win-flat .front { background: linear-gradient(90deg, rgba(7, 11, 16, .86) 45%, rgba(7, 11, 16, .3)); }
+.win-flat .front h1 { font-size: clamp(34px, calc(15 * var(--vh)), 80px); }
+
+/* ----- before a simulation ----- */
+.win-narrow .binfo { width: 56%; padding: 58px 18px 0 30px; }
+.win-short .binfo { padding-top: 60px; }
+.win-short .bbar { margin-bottom: 8px; }
+.win-short .log { font-size: 18px; margin-top: 12px; }
+.win-short .faces { margin-top: 12px; }
+.win-short .faces img { width: 46px; height: 46px; }
+.win-short .faces li { width: 76px; }
+.win-short .btn.big { font-size: 18px; padding: 14px 28px 15px; }
+.win-short .bgo { padding: 12px 0 16px; }
+.win-short .binfo h1 { font-size: clamp(28px, calc(3.6 * var(--vw)), 44px); }
+.win-tiny .binfo { width: 100%; padding: 58px 18px 0; background: rgba(7, 11, 16, .93); }
+.win-tiny.win-tall .binfo { top: 32%; padding-top: 14px; background: linear-gradient(transparent, rgba(7, 11, 16, .94) 9%); }
+
+/* ----- inside a simulation ----- */
+.win-snug .scenename { display: none; }
+.win-mid .scenebar .cam input { width: 74px; }
+.win-mid .sync canvas { width: 110px; }
+.win-narrow .scenebar { left: 12px; right: 12px; top: 10px; gap: 8px; }
+.win-narrow .scenebar .quiet { padding: 11px 10px; font-size: 14.5px; }
+.win-narrow .scenebar .cam input { display: none; }
+.win-narrow .sync canvas { width: 70px; }
+.win-narrow .sync { padding: 6px 9px; gap: 8px; font-size: 14px; }
+.win-narrow .low { padding: 0 14px 14px; gap: 10px; }
+.win-tiny .sync, .win-tiny .scenebar .vo { display: none; }
+.win-tiny .scenebar { grid-template-columns: auto auto 1fr; }
+.win-tiny .own.num { flex-wrap: wrap; width: 100%; }
+.win-tiny .own.num input { flex: 1; width: auto; }
+.win-tiny .own.num .say { flex: 1 0 100%; padding: 13px; text-align: center; }
+.win-tiny.win-tall .scenebar .cam { display: none; }
+/* No room for the last thing somebody said and the question. The question says what's going on, and R has the rest. */
+:is(.win-flat, .win-tiny) .low:has(.choice, .gut) .cap { display: none; }
+/* How the last answer went would land on a long question. W still says why. */
+:is(.win-flat, .win-tiny) .deciding .nudge { display: none; }
+.win-tiny .cues, .win-tiny .eyes { grid-template-columns: 1fr; }
+.win-short .cue { min-height: 46px; padding: 9px 14px; font-size: 16.5px; line-height: 1.3; }
+.win-short .eye { min-height: 44px; padding: 9px 13px; font-size: 15.5px; }
+.win-short .ask { font-size: 20px; }
+.win-short .choice { gap: 8px; }
+.win-short .own input { padding: 12px 14px; }
+.win-flat .cue { min-height: 38px; padding: 6px 12px; font-size: 15.5px; }
+.win-flat .ask { font-size: 18px; }
+.win-flat .holdring { width: 108px; height: 108px; }
+/* The question never leaves the window. If there's really no room, the answers scroll. */
+.low { max-height: 100%; }
+.pan { min-height: 0; }
+.choice > * { flex: none; }
+.choice { max-height: calc(100 * var(--vh) - 88px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line2) transparent; }
+
+/* ----- a drill in a phone-sized window: the name and the way out first, the lights and the level under them ----- */
+.win-tiny .dhead { flex-wrap: wrap; gap: 8px 14px; }
+.win-tiny .dhead > div:first-child { flex: 1 1 55%; min-width: 0; height: auto; }
+.win-tiny .dhead > div:first-child b { white-space: normal; }
+.win-tiny .dhead > div:first-child span { display: none; }
+.win-tiny .dhead > .quiet { order: 1; }
+.win-tiny .dhead > .track { order: 2; margin-right: auto; }
+.win-tiny .dhead > .gauge { order: 3; }
+
+/* ----- pages ----- */
+.win-narrow .doc { padding: calc(66px * var(--z, 1)) 12px 40px; }
+.win-narrow .sheet.wide, .win-narrow .report, .win-narrow .dres { padding: 30px 26px 34px; }
+.win-tiny .sheet.wide, .win-tiny .report, .win-tiny .dres { padding: 24px 18px 28px; }
+.win-narrow :is(.jgrid, .panel.two, .tcards, .pcols) { grid-template-columns: 1fr; }
+.win-narrow .pgrid { grid-template-columns: 1fr 1fr; }
+.win-narrow .panel { padding: 18px 18px 20px; }
+.win-narrow .rh { flex-direction: column; gap: 18px; }
+.win-narrow .score { text-align: left; }
+.win-narrow .set { flex-direction: column; align-items: flex-start; gap: 10px; }
+.win-narrow .seg { flex-wrap: wrap; }
+.win-narrow .comp .grid { grid-template-columns: repeat(3, 1fr); }
+.win-narrow .wk ol { grid-template-columns: repeat(4, 1fr); }
+.win-tiny .wk ol { grid-template-columns: repeat(2, 1fr); }
+.win-tiny .comp .grid { grid-template-columns: repeat(2, 1fr); }
+.win-tiny .dh { display: none; }
+.win-tiny .topics { columns: 1; }
+.win-tiny .statrow { gap: 14px 28px; }
+.win-tiny .keys dl > div { grid-template-columns: 1fr; gap: 3px; }
+.win-tiny .savewarn { flex-direction: column; align-items: stretch; width: calc(94 * var(--vw)); }
+.win-narrow .card { padding: 26px 26px 24px; }
+.win-flat .card { padding: 20px 22px 18px; }
+.win-flat .card h2 { font-size: 24px; }
+.win-flat .modal { padding: 8px; }

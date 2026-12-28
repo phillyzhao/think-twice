@@ -1,0 +1,343 @@
+title: The Same Story
+id: mirelas-story
+region: auditory
+role: citizen
+level: 1
+minutes: 5
+skills: notice, empathy, memory, calm
+cast: mirela
+set: porch, dusk
+notes: none
+logline: Your neighbor Mirela tells you the same story every time you see her. Tonight it ends differently.
+before: Mirela lives next door to you and your daughter, Dot. She's 78, she lives by herself, and her son's far away. She's always bringing you cake. She moved here from Romania a long time ago, and there's one story from back then that she really likes to tell.
+goal: You want to get inside and put your groceries away without hurting her feelings.
+principle: Listen for the part that changed
+why: When somebody tells you a story again and one part is different, that part is often about something going on right now. The way to find out is to ask about it. In one set of studies, people who asked more follow-up questions were liked more by the stranger they were talking to (Huang, 2017).
+takeaway: She told you the same story, but she changed the end. The end was about her.
+mission: Let somebody tell you a story you've already heard. Ask about one part you've never asked about.
+ifthen: When somebody starts a story I already know | I'll listen for what's different this time
+---
+
+== start
+SPARE MIRELA
+rude cold: Okay. Then good night.
+huh confused: What? I don't hear so good.
+nice warm: You're a good neighbor. Eat something.
+ask thoughtful: I don't know. Who knows?
+joke amused: Ha. Very funny.
+off confused: What is this now?
+quiet neutral: You're tired. I can see it.
+--
+(wide)
+[MIRELA sit]
+[show foil hand MIRELA]
+[show bag floor]
+MIRELA warm: Ah, good, you're home. You ate?
+{the_cartwheel:tried} MIRELA amused: I saw you in the yard, with the feet in the air. You should not do this.
+> Mirela's sitting out on her porch again, with one cup and a plate with foil on it, like always. Her light was already on when you left for work. You've got two bags of groceries, and one of them's dripping.
+MIRELA warm: I told you already about the bakery? In Romania, when I was small?
+> She told you on Friday, and then again on Saturday. She knocks, the baker comes to the door, and he gives her the end of the bread.
+MIRELA warm: So I'm nine years old, and every morning my mother, she sends me for the bread, five o'clock, it's still dark. And I go to Mr. Popa.
+? Last time this took fifteen minutes, and your ice cream's melting. What do you do?
+* Put the bags down and sit. <stay>
+  ~ I sit down next to her on the step | I put my things down | I stop and listen | okay tell me
+  = empathy 3, calm 2; mirela +2; +peas
+  MIRELA happy: Good, good, sit, it's a short story.
+  MIRELA playful: No, it's not so short.
+  # You didn't say "I've only got a minute." You just put the bags down, and she could tell you were staying.
+* Stand there and listen. <wait>
+  ~ I listen but I don't sit down | I let her tell it | stay standing | hold the bags and listen
+  = empathy 1, calm 2; mirela +0; +standing
+  > She talks a little faster than she usually does. She keeps looking at the bag that's dripping.
+  # You stayed, and that's nice. But you never put the bags down, so she figured you were about to leave.
+* "Is this the one where he gives you the end of the bread?" <ask>
+  ~ oh, the baker | the one with the light on in the back | I remember that one, go on | is this the bakery one
+  = memory 3, empathy 1; mirela +1; +knew
+  MIRELA happy: Yes! You remember! There's always a light, because he's making the bread.
+  # She knows you've heard it, and she also knows you were listening. So she doesn't have to be embarrassed about telling it again.
+* "Can I put this in your freezer for a minute?" <deflect>
+  ~ let me just put this stuff in the freezer | one second, I have to put this away | hold that thought | I gotta get this in the freezer | sorry, I'll be back in a minute
+  = calm 2, empathy 2; mirela +0; +cut_off, +freezer
+  MIRELA nervous: No, no, not in there. Go, put it in yours, it's okay.
+  > It takes you ten minutes. When you come back out, she's still sitting there.
+  # It's a good idea, and you even came back. But she said that really fast, and she didn't say why.
+* "I think you told me this one. It's a good one, though." <dismiss>
+  ~ I've heard this one | you already told me | yes, on saturday | I know how it ends
+  = memory 1; mirela -2; +cut_off
+  MIRELA embarrassed: Ah, yes. Sorry, sorry. I say everything two times now, I'm old.
+  # You weren't mean about it. But she came out here to talk to somebody, and now she feels bad for talking.
+--
+{cut_off & !freezer} > She starts again anyway, kind of to herself. So you stop and listen.
+{freezer} > She goes right on with it, like you never left.
+{knew} > She's so happy about that. She moves over to make room for you.
+{peas} > She waits until you're really sitting.
+{standing} > You put the bags down after a while. They're heavy.
+{!cut_off} MIRELA thoughtful: So there's snow, and the shop is closed, so I go around to the back, where is the light. And I knock. And I knock and I knock.
+{!cut_off} MIRELA neutral: And nobody comes.
+{cut_off} MIRELA neutral: So I'm there in the back, and I knock and I knock. Nobody comes.
+{!cut_off} > She fixes the foil on the plate in her lap.
+{!cut_off} MIRELA neutral: So, that's it, that's the story.
+{cut_off} MIRELA neutral: It's not a long story.
+LOOK 2 You've heard this twice already. What's different tonight?
+* She left out the part with the bread. ! @said
+  = memory 3, notice 2
+  # That's the whole point of it. He opens the door, and he gives her warm bread. Tonight nobody came.
+* She asked if she'd already told you this one. @said
+  # She always asks. She knows she told you. Her memory's better than yours.
+* Her porch light's on. ! @light
+  = notice 2, memory 1; +light
+  # It's getting dark, so you'd never think about it. But it was on at eight this morning, too, and it never is.
+* She's got a plate with foil on it in her lap. @foil
+  # She always does. It's walnut cake, and it's for you.
+* There's only one cup on her little table. @room
+  # She lives by herself. There's always only one.
+--
+? She says that's the whole story. She's still sitting there. What do you say?
+* "How long did you wait out there?" <ask>
+  ~ how long were you out there | how long did it take | were you out there all night | for how long
+  = empathy 3, notice 3; mirela +3; +how_long
+  > She thinks about it for a long time.
+  MIRELA sad: Four hours.
+  YOU: Wait, four hours? In the snow?
+  MIRELA neutral: No, no, no, in the hall. In my house.
+  > There's no hall in the story. She's always outside, in the snow.
+  # You asked about the part that was different. And now she's not talking about the bakery anymore.
+* "Wait, on Saturday he came to the door and gave you bread." <reflect>
+  ~ wait, I thought he came to the door | that's not how it went last time | what about the bread | but on saturday he opened it | didn't he give you bread
+  = memory 3, notice 2; mirela +2
+  MIRELA thoughtful: Yes, that's the other days, most days he comes. But this is the day he doesn't come.
+  # You caught it, and you didn't make her feel dumb about it. She kind of wanted somebody to ask about that day.
+* "It's getting cold. You want me to walk you in?" <fix>
+  ~ let me help you inside | you should go in, it's cold | come on, I'll walk you to your door | aren't you freezing
+  = empathy 2, notice 1; mirela +0; +dark
+  MIRELA nervous: No, no. No. I sit here.
+  > She said that really fast.
+  # That was kind, and it's cold out. But she doesn't want to go in her own house. That's a little weird, right?
+* "Maybe he was on vacation." <joke>
+  ~ he probably overslept | maybe he slept in | I'm sure he was fine | maybe it was his day off
+  = calm 1, empathy 1; mirela -1; +shut_out, +careful, +dark
+  MIRELA amused: Yes, maybe he's at the beach. In Romania, in nineteen fifty-seven.
+  # You were trying to make it less sad. She was nice about it, but there was more, and now she's not going to tell you.
+* "Mirela, do you know what day it is?" <interrogate>
+  ~ what day is it today | do you know what today is | do you know where you are | who's the president
+  = notice 1; mirela -3; +quizzed, +shut_out, +careful, +dark
+  MIRELA cold: It's Thursday. You don't know what day it is?
+  # She keeps repeating herself, so you got worried about her memory. Sometimes that's right. But she could tell you were testing her.
+--
+{!dark} -> floor
+
+== ringing
+[music tender]
+[sound phone]
+> A phone starts ringing, inside her house. She doesn't get up.
+MIRELA nervous: It's Radu. My son, he calls on Thursday. I call him later.
+> It stops, and then it starts again. You look in through her front door. You can't see a thing in there.
+MIRELA neutral: It's dark in there. The light is broken in the hall.
+? The phone's still ringing, and she's still holding on to that railing. What do you do?
+* "Don't you wanna talk to him?" <ask>
+  ~ why don't you pick up | he's gonna worry about you | what if it's important | you should get that
+  = empathy 1, notice 2; mirela +0
+  MIRELA thoughtful: If I talk to him, he hears it in my voice.
+  # You asked why, and she sort of told you. Something happened, and she doesn't want him to hear it.
+* "You fell in there. When?" <ask>
+  ~ did you fall | when did you fall | what happened in there | did something happen in the hall
+  = calm 3, notice 3; mirela +3; +when
+  MIRELA embarrassed: On Sunday. Because the light is broken in the hall, it's one little bulb. It's so stupid.
+  # She won't go in, and she won't let go of that railing. You put it together, and you didn't make a big deal out of it. So she told you.
+* "I'll get it. He's gonna worry." Go in and answer it. <act>
+  ~ I go get the phone | I'll pick up for you | let me answer it | I run in and grab the phone
+  = empathy 1, notice 1; mirela -3; +radu, +careful
+  > You're halfway down the hall when you kick something. It's a slipper, one slipper, in the middle of the floor.
+  MIRELA afraid: No. No, please, not Radu. He will sell my house. Please.
+  # He probably was worried, and you were being nice. But now she's really scared, and it's not the dark she's scared of.
+* "You got a new bulb? I'll put it in." <fix>
+  ~ I can fix the light | where do you keep the bulbs | let me change that for you | it's just a bulb, I'll do it
+  = empathy 3, judgment 2, notice 1; mirela +3; +bulb
+  > She takes one out of her coat pocket. She's been carrying it around.
+  MIRELA embarrassed: On Sunday I try to do it. With the little stool.
+  # She needed one thing, and she couldn't ask for it. Now you know she already tried it by herself.
+* Let it ring. Don't say anything. <wait>
+  ~ I just sit there | I wait till it stops | I leave it alone | I don't ask
+  = calm 2, empathy 1; mirela +0; +let_ring
+  > It stops. She lets go of the railing so she can fix the foil, and her sleeve goes up. There's a big bruise, all the way from her wrist to her elbow.
+  # You didn't push her, and that was nice of you. She wasn't going to tell you, though. Her arm did.
+--
+{!let_ring & !radu} > The phone finally stops.
+-> frog
+
+== floor
+(close MIRELA)
+[music tender]
+{how_long} MIRELA neutral: He was on the floor, Mr. Popa, the whole time. I'm knocking, and he's right there on the floor.
+{!how_long} MIRELA neutral: You know, he was on the floor, Mr. Popa. He fell. I'm knocking, and he's right there on the floor.
+MIRELA neutral: He told my mother after, he fell in the night and he can't get up, and he hears me knocking. He hears me the whole time.
+MIRELA thoughtful: Usually I don't tell people this part.
+> She reaches over to fix the foil again, and her sleeve goes up.
+> There's a big bruise from her wrist to her elbow. It's a few days old, and it's turning yellow.
+{peas} > Your groceries fall over behind you. You both just leave them there.
+YOU: Are we still talking about Mr. Popa?
+? She sees you looking at the bruise, and she pulls her sleeve back down. What do you say?
+* "When did you fall?" <ask>
+  ~ when did it happen | when was that | was it sunday | which day was it
+  = calm 3, notice 3; mirela +3; +when
+  MIRELA embarrassed: On Sunday. Because the light is broken in the hall, it's one little bulb. It's so stupid.
+  # You didn't ask her if she fell. You asked her when, and you didn't freak out. So she told you.
+* "Does it hurt?" <ask>
+  ~ are you okay | that looks bad, does it hurt | is it sore | are you in pain
+  = empathy 2, calm 1; mirela +1
+  MIRELA neutral: No, no, no. It's nothing. It's an old one.
+  # That's what anybody would ask. It also gave her an easy way out, and she took it.
+* "I'll drive you to the doctor. We can go right now." <fix>
+  ~ that needs a doctor | you should get that looked at | let's go to urgent care | I'll take you to the doctor | you need an x-ray
+  = empathy 2, calm 1; mirela -1
+  MIRELA annoyed: For this? No. Sit, sit.
+  # It's a good offer, and somebody should look at it. But it's already turning yellow, so it's been a few days, and you still don't know how she got it. She said no before you got to that.
+* "Does your son know?" <interrogate>
+  ~ does radu know | does your son know about that | I should call your son | have you told your family | I'm calling radu
+  = notice 1; mirela -3; +radu, +careful
+  > Her son's name is Radu. He lives in Phoenix.
+  MIRELA afraid: No. No, please, not Radu. He will sell my house. Please.
+  # Now you know what she's really scared of. And she's sorry you know anything.
+* "Why didn't you call me?" <blame>
+  ~ oh my god, mirela | you fell? why didn't you tell me | you should have called someone | what were you thinking | you could've died in there
+  = empathy 2; mirela -2; +yelled, +careful
+  > It comes out a lot louder than you meant it to.
+  MIRELA cold: You see, you see? This is why I don't say anything.
+  # You got scared, and it came out like you were mad at her. She knew somebody was going to do that. That's why she didn't tell you.
+--
+
+== frog
+[light night]
+[MIRELA sit]
+{radu & !dark} YOU: Okay. Okay, I'm not gonna call him.
+{radu & dark} YOU: Okay. Okay, I won't pick it up.
+{radu & dark} > You stand there till it stops ringing, and then you go back out to her.
+{yelled} YOU: Sorry. I'm not mad at you. I just got scared.
+{when & !dark} > Then she tells you the rest.
+{!when & !dark} > Then she tells you the rest. On Sunday she tripped in her hall, because the light bulb's out in there.
+{how_long} > So that's the four hours. She was lying on the floor in her own hall, and she couldn't get up.
+{!how_long & !dark} > She was lying on the floor in her own hall for four hours, and she couldn't get up.
+{dark & !when & !bulb} > It takes her a minute. Then she tells you. On Sunday she tripped in there, in the dark.
+{dark & bulb} > The stool tipped over, and she came down with it. The bulb didn't even break.
+{dark & !let_ring} > She pulls up her sleeve to show you. There's a big bruise, all the way from her wrist to her elbow.
+{dark & !careful} MIRELA neutral: Four hours I'm there on the floor. I'm yelling, and nobody comes.
+{dark & !careful} > That's how she told it tonight. She knocks and she knocks, and nobody comes.
+{dark & careful} > "How long were you down there?" you say. "Four hours," she says. She says it to the railing, not to you.
+{!careful} MIRELA neutral: On Sunday I heard you come home. I'm there on the floor, and I hear the car and the bags and your little one, and she's singing something about a frog.
+{careful} MIRELA neutral: I heard you come home, you know. On Sunday. I heard the little one, she was singing.
+{!dark} > She means Dot, your daughter. So it's just like the baker. She could hear you, and you had no idea she was in there.
+{dark} > She means Dot, your daughter. You were right next door, putting your groceries away, and you had no idea.
+{!careful} MIRELA warm: No, no, I don't say it so you feel bad, it was nice. I had something to listen to.
+{careful} > She looks at you to see what you're going to do about it.
+{!dark} > The bulb's still out. That's why she's been sitting out here every night until you get home. And her door was locked the whole time on Sunday, so nobody could've gotten in anyway.
+{dark} > So she sits out here every night until you get home, and then she goes in, really fast. And her door was locked on Sunday, so nobody could've gotten in anyway.
+{freezer} > And that's why you couldn't use her freezer.
+{light} > Her porch light's on, too. It's been on since this morning.
+{!light & !dark} > Her porch light's on, too. It's been on all day.
+{!light & dark} > At least her porch light works. She leaves it on all day now.
+GUT say sorry | make a plan | call her son | change the bulb
+?key She was on the floor for four hours on Sunday, and you were right next door. What do you say?
+* "Turn your porch light off when you get up. If it's on at nine, I'm coming over." <act>
+  ~ turn it off every morning so I know | I'll look at your light every day | give me a sign each morning | turn your light off in the morning so I know you're okay
+  = empathy 2, notice 3, calm 2; mirela +2; +nine
+  {!careful} MIRELA suspicious: And if I just forget it?
+  {!careful} YOU: Then I'm coming over and you have to make me coffee.
+  {careful} MIRELA neutral: Okay, okay. Off by nine. This I can do.
+  # Now that light means something, and she doesn't have to call you. Her door's still locked, though. If it's on at ten after nine, you're going to be standing outside.
+* "Let's trade keys. You take one of mine, and I'll take one of yours." <invite>
+  ~ let's swap keys | I should have a key to your place, and you to mine | here, take our spare | can I have a key
+  = empathy 3, notice 3, calm 2; mirela +2; +two_keys
+  {!careful} MIRELA suspicious: Why do I need yours?
+  {!careful} YOU: Because I lock myself out like once a month.
+  {!careful} MIRELA amused: Yes, this is true. I see you, climbing in the window.
+  {careful} MIRELA neutral: I will look for it. Take the cake. And I want the plate back.
+  {careful} > You can tell she's not going to look for it. The way tonight went, she's not ready to give you a key.
+  # Her door was locked, and that was half the problem. If you only asked for hers, she'd feel like you were babysitting her. Trading makes it fair.
+* "I'll knock on your door every morning at eight." <comfort>
+  ~ I'm gonna check on you every single day | I'll come by every day, I promise | I'm never letting that happen again | I'll be over here every morning | you're not alone, I'll check on you
+  = empathy 2, calm 1; mirela -1; +promise
+  MIRELA suspicious: Every day? What am I, a baby?
+  # You really mean it tonight. But it's a big promise, and she didn't ask for it, and by next week you'll have a thing.
+* "I'll get you one of those buttons you wear around your neck." <fix>
+  ~ get a medical alert button | let's get you one of those necklaces | you should wear an alarm | get a watch that calls 911 if you fall
+  = notice 1, calm 1; mirela -1; +button
+  MIRELA stern: This is for old people.
+  # It's a good idea, and those things really do work. But somebody has to wear it, and she's 78, and you just heard what she thinks of it.
+* "I think we have to tell your son." <honest>
+  ~ he'd want to know | we have to tell radu | it isn't safe for you here | maybe it's time to move | you shouldn't be living alone
+  = notice 1; mirela -3; +tell
+  {!radu & !dark} > Her son's name is Radu. He lives in Phoenix, and he wants her to sell the house.
+  {!radu & dark} > Radu lives in Phoenix, and he wants her to sell the house.
+  MIRELA cold: Okay. Good night. Take the cake, and I want the plate back.
+  # He probably would want to know. But she's the one who fell, and it's hers to tell. Now she's not going to tell you the next time.
+--
+{nine & !careful} -> off_by_nine
+{nine} -> timer
+{two_keys & !careful} -> bread
+{bulb & !tell} -> new_bulb
+-> plate
+
+== off_by_nine
+[music hopeful]
+> You change the bulb in her hall before you go home. She holds the ladder and tells you you're doing it wrong.
+[MIRELA exit]
+[light morning]
+> It's 8:52 the next morning. You're at the window brushing your teeth, and you're watching her porch light.
+> At 8:57 it goes off. Then it goes on, and off, and on, and off.
+> She's messing with you.
+> That afternoon she lets you drive her to the doctor, so somebody can look at the arm. She brings him cake.
+LATER: One morning it's still on at 9:05, so you go over there in your socks. She was making bread and she forgot. You have coffee, and she tells you about the bakery again. This time he comes to the door.
+END Her light's off by nine
+
+== bread
+[music hopeful]
+[hide foil]
+[show keys hand MIRELA]
+> You change the bulb in her hall before you go home. She holds the ladder and tells you you're doing it wrong.
+> The key she gives you has a little paper tag on it. She wrote BREAD on it, so you'll know it's hers.
+> She puts yours in the drawer with her passport.
+> The next day she lets you drive her to the doctor, so somebody can look at the arm. She brings him cake.
+LATER: You only have to use hers once, when she's on the phone and doesn't hear you knock. She uses yours all the time. You come home and there's soup on the stove, and she's moved all your pots.
+END You've got each other's keys
+
+== timer
+> You change the bulb in her hall before you go home. She says thank you, and she says she's very tired.
+[MIRELA exit]
+[light morning]
+> The next morning her porch light goes off at seven o'clock, exactly. It goes off at seven o'clock exactly every single day. After a while you stop looking.
+> One night the power goes out for an hour. After that her light goes off at eight o'clock, exactly.
+[MIRELA enter]
+> So you go over there. It's on a timer, the kind for Christmas lights.
+MIRELA stern: You said off by nine. It's off by nine.
+{radu} > She figured if it was late one time, you'd call Radu.
+{yelled & !radu} > She figured if it was late one time, you'd be mad at her.
+{shut_out & !radu & !yelled} > She figured it was one more test, so she passed it.
+LATER: She fell again, too. You only find out because Dot asks her what happened to her chin.
+END Her light's on a timer
+
+== new_bulb
+[set hallway night]
+[MIRELA stand]
+> You put the new bulb in. It takes you two minutes. The whole hall lights up, and there's one slipper in the middle of the floor. She picks it up, and she looks at the bulb for a while.
+MIRELA warm: You're a good neighbor. Eat something.
+[MIRELA exit]
+[sound keys]
+> She locks the door behind you. You can hear it, all three locks.
+{button} > The button comes on Tuesday. She puts it in the drawer with the other bulbs.
+{promise} LATER: You go over on Friday, and you go over on Saturday. On Sunday you've got a thing. Three weeks later the bulb in her kitchen goes out. You see her through the window, up on that little stool, by herself.
+{!promise} LATER: Three weeks later the bulb in her kitchen goes out. She doesn't tell you. You see her through the window, up on that little stool, by herself, with one arm way over her head.
+END You fixed one light
+
+== plate
+{promise} > She hands you the plate anyway. It's cake.
+{button} > She hands you the plate anyway. It's cake.
+[show foil hand]
+[MIRELA exit]
+{!dark} > You eat the cake standing up in your kitchen. It's really good. Her porch light's on at ten, and at midnight, and when you get up for water at three. You've got no way to know if she's okay over there.
+{dark} > She goes in with one hand on the wall. You stand there till you hear a door close, way in the back. Then you go home, and you eat the cake standing up in your kitchen.
+{promise} LATER: You go over on Friday, and you go over on Saturday. On Sunday you've got a thing. By the next Thursday she's back out on the porch, and nobody comes to the door again.
+{tell} LATER: On Saturday you bring the plate back. She says thank you, and she takes it, and she closes the door. The bulb in her hall is still out. She doesn't tell you about the bakery.
+{button} LATER: On Saturday you bring the plate back, and you bring her the button. A week later it's still in the box, on top of her fridge. The bulb in her hall is still out.
+{quizzed & !promise & !tell & !button} LATER: On Saturday you bring the plate back. "It's Saturday," she says, when she opens the door. The bulb in her hall is still out. She starts telling you about the bakery, and nobody comes to the door again.
+{!quizzed & !promise & !tell & !button} LATER: On Saturday you bring the plate back. She turns it over to see if you washed it. The bulb in her hall is still out. She starts telling you about the bakery, and nobody comes to the door again.
+END Her hall light's still out

@@ -1,0 +1,124 @@
+? Your partner's typing and hasn't looked up. What do you say?
+1 ~ Is the lasagna pan still from Tuesday? | is that the same pan | still didn't do the pan, huh | that pan's been there since tuesday
+2 ~ I know you're busy, but I had a really bad day and I need to tell you about it. A kid got hurt in my science club and I've been sitting in the car forever. Can you close that and look at me for a minute? | Stop typing. A kid got hurt at school today. | hey this kid burned his hand today | This kid burned his hand today, in my club, and I've been sitting in the car for twenty-five minutes trying to figure out how to say it. He's gonna be okay. I just need you to look at me. | Can you look up for a second? A kid got hurt in science club today. | hey babe can u look up for a sec. kid got hurt today, its kinda a big deal | a kid got burned today | one of my kids got hurt
+3 ~ Hey, can you look up? I need to tell you something | Okay, I'll wait, but I need to talk to you | Can you save that and come talk to me? | babe i need u to look up rn pls | It's okay, finish up. | Can you close that? I need you right now. | I'll wait, but give me five minutes of no laptop after. | Looks like you've had a long one too. When you're done, can we talk? | I know you're busy, but I need you to hear me. It's kind of a big day for me. | Hi, sorry, I'm home. Can we talk after you finish? | can we talk when you're done | i need to talk to you | finish that and then close it
+4 ~ how was your day | how'd it go today | hey babe, good day?
+AVATAR neutral: Just an email. I gotta get this out, like, now.
+~ Are you working on something important right now? | What are you working on? | What are you working on? Is it important or can it wait? | what are you doing | what are you working on | is that important | who are you writing to
+* You reach for the laptop.
+AVATAR surprised: Whoa, whoa, hang on! I didn't save it.
+~ Close the laptop and walk over to them | close the laptop | i shut the laptop | i close it for them | i take the laptop away
+* You put your bag down and go stand by the table. Your partner holds up one finger and keeps typing.
+~ i put my bag down and walk over to the table | i walk over there | put my stuff down | i stand there and wait | i sit down at the table
+AVATAR neutral: Uh-oh. What happened? Hang on, I'm almost done.
+~ Something happened today at school, I need you to stop typing | Hey, I need to talk to you right now. Something happened at school today. | something bad happened at school | something happened today | i need to tell you about today
+
+? Your partner's still typing, and you're standing next to the pan. What do you say?
+1 ~ Pick up the lasagna pan and start washing it yourself | I'm going to wash the pan myself and you can keep typing. I've got it. | i'll do it | i just start washing it
+2 ~ you never do them | why do i always do the dishes | you said that yesterday
+3 ~ reach over and shut the laptop | Okay, I get it. But I'm not going to wait for you to finish, I need you to look at me. | Can you please put it down? I need your attention for two minutes. | i take the phone out of their hand and close the laptop | ok u gotta stop typing rn. i need u to look at me pls | stop typing | look at me | close that for a second
+4 ~ Babe, I had a really bad day, can you wash it now? | I know you're slammed. I just had a really bad day and I need you. | I'm sorry I'm upset about the pan, I'm just really wiped out. Can you help me? | i had a horrible day | today was really bad | i'm so tired, it was awful
+AVATAR neutral: Yeah, I know, I'm getting to it. I just gotta send this.
+~ Yeah, the pan's been there since Tuesday, can you do it now? | I need you to do the pan now, it's been there for days | Can we deal with the pan right now? Please | ugh the pan been there since tues lol | Yeah, sure, we'll do the pan in like a month. Sounds great. | I'm sick of that pan. It's been there since Tuesday. | can you do the pan | wash the pan please | the pan's still here | are you gonna do that pan
+AVATAR neutral: Mm-hm. One sec, I'm almost done, and then I wanna hear it.
+~ I know you're working, but I had a hard day at school and I'd like you to stop for a second. One kid got hurt and I kind of freaked out. I'm not trying to start a fight about the pan. | Forget the pan. I had a kid get hurt today. | this kid burned his hand | Sorry, I'm not really mad about the pan. A kid in my club burned his hand today, he's twelve, and I keep seeing it. Can you stop for a second? | Are you seriously still typing right now? A kid got hurt today. | a kid got hurt today | something happened at school | i need to tell you about a kid
+AVATAR neutral: Like five minutes. Ten, tops.
+~ How long is right after this gonna be? | Never mind, finish what you're doing. | how much longer | when are you gonna be done | how long is that gonna take | forget it, keep typing | never mind, finish what you're doing
+AVATAR neutral: It's just work stuff. Don't mix them up, okay?
+~ Why are the slides all over the table? Are you okay? | Is that the slides you've been doing all month? | what's all this on the table | what are these slides | can you move your papers
+AVATAR neutral: That sounds so good. Let me just finish this.
+~ Leave the pan, order takeout, and come sit with me. | let's order food | come sit with me | leave it, let's go sit down | let's get takeout
+AVATAR neutral: It's for work. I'm literally on the last line.
+~ Why can't you stop for a second? What's so urgent? | what's so important | what are you even doing | why can't that wait
+
+? The laptop's closed, and your partner's looking right at you. What do you say?
+1 ~ I had kind of a weird day... | it was fine | nothing, just tired | long day, you?
+2 ~ it's just the pan | can you do the pan | i'm sick of that pan
+3 ~ A kid in my science club burned his hand today | Desmond got hurt at school, and I had to hold his hand under water | ok so a kid got burned at school today | So a kid in my science club, Desmond, reached for a pencil and burned his hand on the lab equipment. He's going to be okay, but I had to hold it under cold water for twenty minutes and I haven't been able to shake it. I just needed to tell someone, and I didn't want to yell about the dishes. | A kid got burned today. He'll be okay, but I'm shaken. | this kid burned his hand today | This kid burned his hand today, Desmond, he's twelve. He was just reaching for his pencil. I've got like forty on my desk and I could've just handed him one. | A kid got hurt in science club today. He's okay, but he burned his hand. | So Desmond burned his hand today. I held it under water for twenty minutes. | Do you remember the kid who's always in my club? He got hurt today. | i tell her about desmond and i sit down at the table | desmond got burned today. hes ok but i was so scared. i had 2 hold it under water 4 like 20 min | a kid got burned in science club | a kid in my club got hurt | desmond burned his hand
+4 ~ i was sitting in the car | i've been in the driveway for like half an hour | i couldn't make myself come in
+5 ~ Something bad happened today, I'm kind of shaken up | Can I tell you about my day? It was really rough | I had a horrible day and I need you to just listen. | I want to tell you about today, but I'm still shaky, so bear with me. | Something happened at school, and I need you to just listen for a minute. | it's hard to talk about | i don't know how to start | hang on, i need a second
+AVATAR confused: What happened? When?
+~ Can you believe what happened? I can't stop thinking about it | you're not gonna believe this | guess what happened | did you hear what happened
+AVATAR nervous: Yeah, of course. What is it?
+~ Sit down and hold your partner's hand while you talk | Can we sit on the couch and can you hold onto me while I tell you? | can we sit down | hold my hand | i take their hand | can you hug me first
+AVATAR confused: Why's your sleeve all wet?
+~ sit down and hold up my wet sleeve | i show them my sleeve | look at my sleeve | i hold up my arm
+AVATAR nervous: I mean, yeah, sometimes. Why?
+~ Did you ever feel like something was your fault even if it wasn't? | do you ever feel guilty | have you ever messed up really bad | what if something was my fault
+AVATAR nervous: Okay. You're kinda scaring me.
+~ Thanks for closing it. I know you're busy, this is just a big one. | this is a big one | it's kind of serious | thanks for closing that | please don't freak out
+AVATAR confused: Penguins? Okay. Wait, why?
+~ I'm going to tell you everything I know about penguins, since that's all I could think about. | do you know anything about penguins | so, penguins | let me tell you about penguins
+
+? Your partner's dripping, and your hands are still up. What do you do?
+1 ~ it was just so loud | the noise scared me | i'm fine, it was loud
+2 ~ I'm really sorry I yelled and knocked it out of your hand. I'm not okay right now, the kid at school burned his hand and I'm still shaking. Can you give me a second and let me put my hands down? | Get a towel, hand it to them, and tell them about Desmond. | I'm so sorry, you reached past me and I just went off. A kid did that today, reached right past me, and he got burned. I can't stop seeing it. | i hold out my wet sleeve | my sleeve's wet from this kid's hand | a kid burned his hand today, feel my sleeve
+3 ~ lower my hands and get a towel | Are you okay? I didn't mean to get your good shirt. | I'm really sorry, I just freaked out. Can I help you clean that up? | Is the shirt okay, do you want to change? Can it come out? | omg im so sorry, i panicked. lemme help u w the shirt | get a towel | sorry about your shirt | let me help you dry off
+4 ~ there's cheese on you | i start laughing | you have lasagna in your hair
+5 ~ Why did you reach past me like that? Did you even see me standing there? | why'd you reach past me | you can't just grab stuff in front of me | what were you doing
+AVATAR nervous: It's okay. You just really scared me.
+~ Whoa, sorry, I didn't mean to yell. Let's just talk | Okay, I'm sorry, I just needed you to not touch it | omg sorry babe i didnt mean to freak out | sorry sorry. it wasnt u | I'm sorry... I didn't mean to. | Oh my god, I'm so sorry. I don't know what happened, I just panicked. | I'm sorry, babe, I didn't mean to scare you. Let's just clean up. | i step back and put my hands down and say sorry | i'm sorry i yelled | i didn't mean to do that | sorry, i panicked | it wasn't you
+AVATAR nervous: Okay. Okay, I'm just gonna stand here.
+~ Hey, I'm sorry, I'm not okay right now. Step away from the sink | Put them down. Say, sorry, I'm not okay. | That was a really bad reaction, and I'm sorry. I'm not okay right now. | i'm not okay | give me some space | back up a second | i need a minute
+AVATAR shocked: I'm not touching it! It's on the floor.
+~ Please don't touch it, I'll do it, I'm really sorry | don't touch it | leave it | i'll do it, don't touch it
+* You put your hands down. They're still shaking a little.
+~ Back off and put your hands down slowly | put my hands down | i take a breath | i step back
+AVATAR nervous: Okay. So what is it?
+~ I'm not mad about the pan. Something happened. | it's not about the pan | something happened | i'm not mad at you
+AVATAR confused: I don't know. I was just getting the pan.
+~ Why did I just do that? | Why did you go for the pan? Is something wrong? | what did i just do | i don't know why i did that | what's wrong with me | why were you getting the pan
+
+? Your partner's standing right in front of you, soaking wet, and still doesn't know about Desmond. What do you say?
+1 ~ Yeah, nothing happened, I just wanted to yell about the pan, why does it matter? | i was just mad about the dishes | it was the pan, i'm sorry | sorry, i got mad about the pan
+2 ~ Yeah. Desmond, in science club, he reached past me and burned his hand. He's gonna be fine, everybody keeps saying that, but I sat in the driveway for twenty-five minutes. | a kid burned his hand, he's okay though | this kid got burned but he's fine | there was an accident, everybody's fine
+3 ~ can i have a hug | just hold me | come here for a second
+4 ~ i told him don't touch it | he reached right over it | i yelled don't touch it at this kid
+AVATAR shocked: Oh my god. What happened?
+~ Yeah, something happened. A kid got hurt at school | Yeah, there was an accident in my science club today | Yes, it was a kid, Desmond. He burned his hand | yeah something happened at school today | Yeah, something did happen. A kid in my science club burned his hand today, and I've been holding it together all day. I haven't told you because I didn't know how to start, and I got really scared when I saw the pan. | Yeah. A student burned his hand, and I'm still shook up. | yeah. kid burned his hand | Yeah. A kid got hurt in science club, and I've been stuck on it all day. | Yes, something happened today. I've been shaking since school. | i sit down on the kitchen floor and tell them about desmond | yea something happend, a kid at sci club got hurt. im ok i think. cant stop shaking | yeah, a kid got hurt | something happened at school | yes, it was really bad | yeah, something happened
+AVATAR nervous: That's okay. You can tell me now.
+~ I'm sorry, I didn't tell you when I got home | Kind of... I didn't wanna bother you. | i didn't want to bother you | i should have told you | i didn't know how to tell you
+AVATAR confused: Nobody called me. You just knocked a pan out of my hand.
+~ How did you know? Did somebody call you? | How could you tell? | Why, do you know something happened? Did somebody call you? | how did you know | who told you | did somebody call you | is it that obvious
+AVATAR nervous: I'm fine, I'm just wet. What's going on?
+~ Wipe the cheese off your neck and grab a towel | Get out of that wet shirt, then sit with me and I'll tell you. | go change your shirt | let me dry you off | you're soaked | are you okay
+AVATAR guilty: I know. I know I didn't.
+~ Yes, and you didn't even look up when I came in. | you didn't even look up | you didn't ask | you were typing the whole time
+AVATAR nervous: Okay, yeah. We can sit. What is it?
+~ sit down on the kitchen floor and pat the spot next to me | It was a bad day, and I want to tell you about it now, not in front of the pan. | I'm kind of messed up right now. Can we sit down together for a minute? | can we sit down | sit with me | i sit down on the floor | let's go in the other room
+AVATAR nervous: Yeah, I noticed. You're shaking.
+~ Thanks for asking. You noticed, and that helps. | thanks for asking | thank you for noticing | i'm glad you asked
+
+? "He's okay, though. So it's okay, right?" your partner says. What do you say?
+1 ~ He's okay, but it's not really okay. I'm still shaken up | No, it's not okay. I had to hold a kid's hand for twenty minutes | It's not about him being okay. It's about me freaking out | I know he's okay, but I still can't stop thinking about it | hes ok but it still sucks babe | He's okay now, but I was scared when it happened, and I'm still not over it. I had to hold his hand under the faucet for twenty minutes and he kept asking me questions. I want to tell you about it, I just need you to hear me. | He's okay. I'm not, yet. | yea hes ok. im not tho | I know you're trying to make me feel better. I just need to be upset a little while. | He's okay now, but I was the one holding his hand. It doesn't feel okay. | Not really, I'm not okay. I had to hold his hand under the water for twenty minutes. | I know he's fine. But I'm still shaking, and I need you to understand it's not over for me. | Yeah, I guess. I'm just really tired, and it scared me. | not rly. i had 2 hold his hand under the water. i cant stop thinking abt it | he is, but i'm not | it doesn't feel okay | not really, i'm still shaking
+2 ~ please stop saying he's okay | everybody keeps saying that | don't say he's fine
+3 ~ No, it's not okay. It happened while I was in charge. | Is it though? What if I could've stopped it? | He's gonna be fine, yeah. But I've got forty pencils on my desk, and all I had to do was hand him one. I keep playing it over and over. | i should've just handed him a pencil | i could have stopped it | i was supposed to be watching him
+4 ~ his mom gave me a hug | his mom was really nice about it | his mom hugged me and i felt awful
+5 ~ I guess... yeah. | yeah, he's okay | yep | i guess so
+AVATAR nervous: I don't know, babe. What did his mom say?
+~ Did his parents come get him? Did they call you? | Do they know if his hand will scar? | did his parents pick him up | is he gonna have a scar | is he home now
+AVATAR sad: Babe, it's soaked. You should change.
+~ Hold up your sleeve so they can feel how wet it is | feel my sleeve | i hold up my sleeve | look how wet this is
+* You lean on them. Their shirt's cold, and they put a hand on your back.
+~ Can you just hold me for a minute? That'd help. | shake my head and lean into them | can you hold me | i lean on them | i need a hug | hold on to me
+AVATAR sad: No! A kid got hurt. I'd be freaking out, too.
+~ Do you think I'm overreacting? Be honest. | am i overreacting | am i being dramatic | is it dumb that i'm upset
+AVATAR nervous: Okay. Sorry. What'd I say?
+~ i say no its not ok, and i take my hand back | no, it's not okay | i pull away | i step back
+
+? You forgot the biggest day of your partner's year. What do you say?
+1 ~ you could've said something | why didn't you remind me | you didn't tell me it was today
+2 ~ Babe, I'm so sorry, I forgot your big day | Wait, today was the presentation? I totally forgot | I'm sorry, I should have remembered your big day | omg babe wait today was ur presentation?? im sorry | I'm so sorry... I forgot. | I totally forgot your big day. That's on me. | Oh my god, the presentation. Your big day was today, and I totally forgot. | Wait, the presentation was today? I'm so sorry, I should have remembered. | i hug them and say i forgot. i'm sorry | oh no, it was today, i'm so sorry | i totally forgot your big day | i can't believe i forgot
+3 ~ Oh no, the presentation! I forgot, how did it go? | How did the presentation go? Did they like it? | Oh my god, I'm so sorry. I completely forgot it was your big presentation today, and you're still wearing the shirt you wore for it. I was so caught up in my kid at school that I didn't even ask about yours. Can you tell me how it went? | Oh, no. Your presentation was today. How'd it go? | omg ur presentation. how was it | Let's order your favorite and you tell me all of it. | That's the good shirt. It was today, and I came in griping about a pan and then soaked you. I'm really sorry, tell me how it went, start at the beginning. | You were still gonna ask about my day first. Now it's your turn. | omg ur presentation. i totally forgot. how'd it go tho, were u gud | how did it go | tell me about the presentation | your turn, tell me everything
+4 ~ I'm really sorry. I got swallowed up by Desmond all day and didn't even think about your thing. | i forgot, i had a crazy day | i had so much going on | sorry, my head was somewhere else
+* You hug them. The shirt's still dripping.
+AVATAR confused: Okay. What's this for?
+~ Walk over and hug them in the wet shirt | hug them, wet shirt and all | hug them | i give them a hug | i put my arms around them
+AVATAR surprised: What, the presentation? Yeah. At three.
+~ Wait, what happened? Did you give it? | did you do it | was that today | did it happen | what time was it
+AVATAR tired: It's the thing I've been talking about for weeks.
+~ What was the presentation about, the new contract or something else? | what was it about | what presentation | remind me what it was
+AVATAR amused: You don't even know how it went.
+~ Good luck was today, huh? I'm proud of you, and I'm sorry I didn't say it. | i'm proud of you | i bet you killed it | congratulations | i'm sure you did great
+AVATAR amused: You don't want every slide, trust me.
+~ I'll take you out to dinner on Friday and you can tell me every slide. | i'll take you out to dinner | let me make it up to you | let's go celebrate | show me the slides

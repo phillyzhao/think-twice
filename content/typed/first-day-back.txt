@@ -1,0 +1,89 @@
+? He knows somebody's standing here. What do you do?
+1 ~ harlow's asking about you | harlow wants you back | the harlow people keep calling for you
+2 ~ i was there, at the funeral | i went to elias's funeral | i was in the back row
+3 ~ I'm so sorry about Elias. | Hi, Luis. I'm so sorry about Elias. I'm glad to see you. | hey man. really sorry | It's good to see you, Luis. I'm really sorry about Elias. | i'm sorry about elias | i'm so sorry luis | sorry about your boy
+4 ~ just stand next to him and pour my coffee without saying anything | Stand next to him and put my hand on his shoulder. | I stand next to him and put my hand on his shoulder. | go stand by him | get a coffee and stay | walk in and stand next to him
+5 ~ leave | go away quietly | i'll give you some privacy
+LUIS neutral: Yeah. You, too. I'm just getting my coffee.
+~ It's good to see you, Luis. | hey man. good to see u | Hey. I don't have anything smart to say. I've been thinking about you a lot, and I'm glad to see you. | hey.. no rush. glad ur here | good to see you | hey luis | i'm glad you're here | welcome back
+LUIS neutral: That's okay. Nobody does.
+~ I don't really know what to say, but I'm here. | I don't know what to say, Luis, and I'm not gonna pretend I do. | i don't know what to say | i have no idea what to say to you | i don't have the right words
+LUIS neutral: Thanks. No, I'm good. Really.
+~ I don't need coffee. I just didn't want to walk past you without saying anything. | I'm here if you need anything at all. | i'm here if you need anything | let me know if i can help | i just wanted to say hi
+LUIS neutral: No, I'm good. It's still full.
+~ Can I refill that for you, or are you all set? | You go sit. I'll bring you a fresh cup and take your calls this morning. | want more coffee | can i get you anything | let me get you a fresh cup
+LUIS numb: I don't know. Either one. It's your break room, too.
+~ Do you want some company, or would you rather be left alone? | do you want company | should i go or stay | do you wanna be alone
+LUIS neutral: No, go ahead. I'm just standing here.
+~ Just give him a little nod and wait my turn. | Take as long as you want. Nobody needs that machine. | take your time | i can wait | nod at him | no rush, i'll wait
+LUIS neutral: I'm okay. I got here. That's about it.
+~ How are you doing today, just today? | How are you doing today? | how are you | how are you doing | how's it going | you okay
+LUIS warm: He'd say anything to anybody. He told me my car smelled like soup.
+~ I can wait, I'm not really here for coffee. I met Elias that one time when you brought him in, and he told me my desk was boring. I think about that. | i met elias once | i remember when elias came in | elias was so funny
+LUIS neutral: I'm not really hungry. Thanks, though.
+~ Skip the donuts, they're stale already. | Hey man, happy Monday, did you get a donut? | want a donut | did you get a donut | don't eat the donuts
+LUIS neutral: No, leave it. It's Bram's birthday. It's fine.
+~ Do you want me to move that birthday stuff somewhere else? | should i move the card | sorry about the birthday stuff | want me to take the donuts away
+* You put your hand in your pocket. He's still got his back to you, and you can't make yourself take them out.
+~ I hold out the googly eyes and ask if he wants them. | give him the googly eyes | show him the eyes | take the eyes out of my pocket
+
+? "Do I just take it back?" he says. What do you tell him?
+1 ~ I bet the library would let you keep it. | u dont have to take it back | It's a library, they can live without it. | Keep it. Pay for it. Nobody's gonna come after you. | I don't think there's a rule. You could keep it and pay the library for it. | you can keep it
+2 ~ let me renew it | we can renew it online | i can get you more time on it
+3 ~ What was the book about? | What's the book? | what's the book | what's it called | what kind of book
+4 ~ I can take it back for you, if you want. | i can take it back for u | You don't have to decide today. I can take it back for you if you want. | i'll take it back for you | give it to me, i'll return it | want me to return it
+LUIS nervous: What would you even tell them, though?
+~ I don't think there's a right way to do it. I could call the library and explain, so you don't have to say it out loud. Or you hang on to it as long as you want. | I bet if you call the library and tell them, they'll let you keep it as long as you want. Or I can call, so you don't have to say it out loud to anybody. | I pull out my phone to call the library for him. | i can call the library | want me to call them | just explain it to the library
+LUIS numb: I don't know. I don't think I can go in there yet.
+~ Want me to drive you over there Thursday? | I say we could go together after work and I'll do the talking. | we can go together | i'll go with you | i can drive you there
+LUIS sad: No. I don't know. But then it's just gonna be late.
+~ Do you want to take it back? | do you want to | what do you want to do | do you wanna keep it
+* You don't say anything. He nods a little, like he's still thinking about it.
+~ put my hand on his shoulder | Stay quiet and lean on the counter next to him. | hand on his shoulder | just stay quiet | hug him
+LUIS warm: There's one page that folds out. He ripped it a little.
+~ Did he have a favorite part in it? | what was his favorite part | what did he like about it | did he have a favorite page
+LUIS numb: Yeah. I tried to look it up. There's nothing about that anywhere.
+~ I don't know. I'm sorry. | i don't know | i have no idea | i'm sorry, i don't know what to tell you
+LUIS pained: Yeah. I know. I just can't make myself do it.
+~ Yeah, just return it, it's one less thing. | yeah just return it | take it back, get it over with | you should probably return it
+LUIS tired: Yeah. It's just, it's sitting there on the counter, and I walk by it like ten times a day.
+~ You don't have to do anything with it yet. | You don't have to decide today. It can be late. | There's no right way to do it. Whatever you pick is okay. | There's no wrong way to do this, whatever feels right to you. | idk man. u dont have to | you don't have to decide now | whatever feels right | there's no rush
+
+? You're going to be in that meeting, too. What do you say to him?
+1 ~ you'll be fine | you've got this
+2 ~ let's reschedule | we can do harlow next week | i'll push harlow to monday
+3 ~ Sit by me, and if you need to get out, just go. | I'll do all the talking. | ill cover u dont worry | Sit by the door. If you need to get up, get up, and I'll cover. | Let me run the Harlow part. You just sit there, or don't come at all. | Sit by the door, and if you need to leave, just go. I'll pick up wherever you were. | i'll run it, you just sit there | leave if you need to, i'll cover | i'll talk so you don't have to
+4 ~ should i say something to them first | do you want me to tell people how to act | i can talk to them before you come in
+LUIS tired: I think I should go. If I don't go to this one, I'm not gonna go to the next one.
+~ You don't have to go. I can cover it for you. | Maybe you could just skip it? | You don't have to go to that meeting, I can cover it. | You should come, it'll be good to get back to normal. | you don't have to go | just skip it | you can sit this one out | it'll be good for you
+LUIS nervous: What if I have to do that, like, five minutes in?
+~ You can be in there and not say a word. If you tap the table, I'll say we need a break, and nobody has to know why. | If it gets to be too much, tap your pen twice and I'll call a break. And after work, if you don't wanna go straight home, we can get something to eat. | i got u. tap the table if u wanna bail | I offer to fake a phone call so we can both walk out. | just give me a sign | tap the table and i'll get you out | i'll say we need a break
+LUIS tired: Okay. Thanks. I just don't know if I can sit there for an hour.
+~ ill sit next to u | I'll be right there with you the whole time. | i'll sit with you | i'll be next to you | i'll be there the whole time
+LUIS nervous: Yeah. But they're all gonna be looking at me.
+~ Trust me, nobody's paying attention in a Harlow meeting anyway. | Eight people is a lot. You shouldn't have to prove anything today. | I'm really glad you're here. Nobody expects you to talk. | nobody expects anything from you | eight people is a lot | you don't have to talk
+* You go down the hall and put your stuff on two chairs by the door. When you get back, he's still looking at the clock.
+~ pull out the chair by the door for him | Grab two chairs at the end and put my laptop by his. | I grab two chairs and save him the one next to me by the door. | save him a seat | get him a chair by the door | save two chairs
+LUIS tired: Yeah. Maybe. I haven't really thought about lunch.
+~ We could have lunch after, so you've got something after it. | wanna get lunch after | let's eat together after | we can go somewhere after work
+LUIS numb: I don't know. I don't wanna be in there, and I don't wanna be out here, either.
+~ Do you want to be in the meeting or not? | do you want to go | do you wanna be there | what do you wanna do
+LUIS pained: I don't know. It's like, I walk in, and everybody just stops talking.
+~ What's the worst part, the people or them asking? | What would make it easier for you? | what's the hardest part | what would help | what are you worried about
+LUIS neutral: The Harlow guys, and Gwen. I think Bram.
+~ Who else is gonna be in there? | who's coming | who's in the meeting | is gwen gonna be there
+
+? It was you, and they're in your pocket. What do you say?
+1 ~ Um, I'm not sure. Maybe the cleaners? | No idea, probably the cleaning people. | maybe the cleaners | no idea | i don't know who did that
+2 ~ they're in my desk | i have them at my desk, i'll get them | i know where they are, i'll bring them
+3 ~ there's some on the fire extinguisher | he put more, come see | there's still some on the other stuff
+4 ~ It was me. I didn't want you to have to see them. | I've got them right here. | I'm sorry, I should've asked you first. | I did. Do you want them back? | that was me, sorry | take the eyes out of my pocket and hand them to him | I took them off Friday because I thought they'd be hard for you to walk in on. I didn't throw them away. They're yours. | Probably the cleaners. No, okay, it was me. | I did. I didn't want them catching you off guard. I've got them right here. | that was me. sorry | Me. I took them, and I probably should've asked you first. | I've got them. Want me to stick them back on? | Take the two eyes out of my pocket and hold them out to him. | It was me, on Friday. I didn't know if seeing them would be awful for you, so I put them in my pocket and I haven't taken them out since. | I saved them. I figured they're his, so they're yours. | I did. I didn't want you to have to see them. | It was me, and I'm sorry if that was the wrong thing. I saved them. | I take them out of my pocket and put them in his hand. | me. sry i shouldve asked u | it was me | i took them off | give him the eyes | i have them, i'm sorry
+5 ~ i'll buy more | we could get some new ones | i'll replace them
+LUIS sad: I mean, yeah. He's the one who put them there.
+~ Did you want them left on there? | Do you want them back, or do you want them on there? | Do you want them back? | do you want them back | did you like them there | do you want them back on
+LUIS hurt: Okay. But they could've asked me.
+~ I think somebody was just trying to look out for you. | maybe they were trying to help | somebody probably meant well | i'm sure they were being nice
+LUIS sad: I don't know. He put them on everything. I haven't looked.
+~ Are there more of them around the office? | are there more somewhere | did he put them anywhere else | are any still left
+* You've got your hand in your pocket. He's looking right at you, and you stop.
+~ I stick them right back on the machine without saying anything. | put them back on | stick them on the machine | put them back without saying anything

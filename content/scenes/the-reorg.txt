@@ -1,0 +1,468 @@
+title: The Reorg
+id: the-reorg
+region: prefrontal
+role: boss
+level: 3
+minutes: 6
+skills: candor, courage, judgment
+cast: gwen, luis, emiko
+set: bossoffice, day
+notes: Someone is going to lose their job, and you help decide who.
+whatif: In this one, your company's running out of money.
+story: The layoffs | 2
+logline: Somebody on your team is losing their job on Friday, and your boss wants you to pick. It's Luis or Emiko, and Luis is your friend.
+before: You run a small team, and every team has to cut one person. They're calling it a reorg. Luis works for you, and he's one of your best friends. You have lunch together pretty much every day, and you know his wife, Ana, and their three kids. Emiko works for you, too. She's really good, and that's about all you know about her.
+goal: You want to be fair to both of them, and you want to be able to look them in the eye after.
+principle: Decide what the job needs first
+why: If you pick the person first, you'll come up with the reasons after, and they'll sound really good. Say who you're close to, write down what the job needs, and then look at the names. It won't make the last conversation easier, but at least you'll be able to have it.
+takeaway: You could've picked either one. You just can't act like you didn't pick.
+mission: Think of one thing you have to decide this week where you like somebody involved. Tell one person that before you decide.
+ifthen: When somebody asks if I had a part in it | I'll say yes first, and explain second
+---
+
+== start
+[GWEN sit]
+[show papers table]
+GWEN tired: I'm gonna be straight with you. Your team's losing somebody on Friday, and it's either Luis or Emiko, and I need you to tell me which one.
+{gwens_door:said_night} GWEN tired: And don't tell anybody they're fine. I did that to Tunde.
+{gwens_door:nine} GWEN tired: Last time I wrote a page about every single one of them, and they took two off. So this time I'm asking before there's a list.
+{gwens_door:favor} GWEN tired: Last time I got one guy off the list, and they just put somebody else on it. So I don't do that anymore.
+GWEN neutral: I don't really know them. I mean, I know what they make, but you actually know them.
+> Luis has been here for six years. You've got his ladder in your garage. Emiko's been here for one.
+? She's got her pen out. What do you say to Gwen?
+* "Luis has three kids, Gwen." <defend>
+  ~ he has a family to feed | think about his children | he can't lose this job | luis needs it more | luis has kids
+  = empathy 2; gwen -1; +kids
+  GWEN tired: I know. I know how many kids everybody has, and I really wish I didn't.
+  # It's true, and it matters. But now she can tell you're on his side, and you haven't told her why.
+* "You should know that Luis is a friend of mine." <disclose>
+  ~ I'm close to luis | I can't be neutral about luis | I have a conflict here | luis and I are friends | heads up, luis is a friend of mine
+  = candor 3, judgment 2; gwen +2; +disclosed
+  GWEN thoughtful: How good a friend?
+  YOU: I mean, I've got his ladder in my garage.
+  GWEN amused: Got it. So a pretty good friend.
+  # She didn't ask. Now when you say something about Luis, she knows where it's coming from.
+* "What if you took it out of my bonus?" <act>
+  ~ use my bonus | take it from my bonus | take my bonus instead | can you cut my bonus
+  = courage 3; gwen +0; +fought
+  GWEN thoughtful: I tried travel on Monday, and then on Tuesday I tried my own bonus. They took both of those, and they still want a person.
+  # Somebody should always ask that before a person loses their job. It didn't work, and you'll be glad you asked.
+* "What does that person have to do, starting in January?" <ask>
+  ~ what does the job need | what are we basing this on | what will they be doing | what's the job going to be | what do we need them for
+  = judgment 3, candor 1; gwen +1; +asked_job
+  GWEN neutral: Harlow, and the new invoice system. All of it. By themselves.
+  # You asked about the job before you said a name. That's going to help in about ten minutes.
+--
+{!disclosed} GWEN neutral: And you and Luis are friends, right? You're going to his kid's party on Saturday, it's on your calendar.
+{!asked_job} GWEN neutral: So in January it's one person, and they've got Harlow, and they've got the new invoice system, and there's no backup.
+GWEN neutral: And I called Harlow, and they're like, either one's fine.
+LOOK 2 She puts both of their files in front of you. Harlow's fine with either one, so it's about the new system. What in there tells you who can run it?
+* Luis has run Harlow by himself for six years. @papers
+  # That's your biggest customer, so it sounds like a big deal. But Gwen just called them, and they're fine with either one.
+* Emiko built half of the new invoice system. ! @papers
+  = judgment 2, notice 1
+  # Every order goes through it, starting in January.
+* Emiko's never had a customer of her own. @papers
+  # Luis hadn't either, six years ago. And Harlow says they're fine with her.
+* Luis asked for a second filing cabinet. ! @papers
+  = judgment 2, notice 1
+  # He still does all of his orders on paper. There won't be any paper in January, so he'd have to learn the whole system from somebody.
+* Emiko's emergency contact is a nursing home. @papers
+  = +nursing
+  # You've worked with her for a year, and you didn't know that. It hasn't got anything to do with the job, though.
+* Luis was late on four orders this year. @papers
+  # It looks bad. Three of those were Harlow changing things at the last minute.
+--
+
+== name
+GWEN neutral: So who is it?
+? Each of them can only do half of that job. Which one stays?
+* "I'm too close to one of them. You pick." <withdraw>
+  ~ you pick | it's your call | I can't say it | whatever you think is best | I'm not picking | I can't do it, you pick
+  = candor 1, judgment 1; gwen -2; +ducked
+  GWEN tired: Then it's Luis. And when he asks me what you said, what do I tell him?
+  # It sounds like the fair thing. But she told you she doesn't really know them, so she went by what they make, and Luis is going to ask you.
+* "Luis. He's had Harlow for six years." <defend>
+  ~ keep luis | let emiko go | I'll train luis | luis stays, I'll train him | luis stays | luis, because of harlow
+  = judgment 1, courage 2; gwen +0; +kept
+  YOU: And I'll teach him the new system. Nights, weekends, whatever.
+  {disclosed} GWEN neutral: Well, you did tell me you guys were friends.
+  {!disclosed} GWEN suspicious: You came up with that really fast.
+  # It's a real reason. But Harlow said they'd work with either one, and you know the names of all three of his kids.
+* "Emiko. She built the new system." <act>
+  ~ keep emiko | it's luis who goes | emiko is better at the job | luis has to go | let luis go | emiko stays
+  = judgment 3, courage 3; gwen +2; +picked
+  > She writes it down. It takes her about two seconds.
+  # Harlow will work with either one. The system won't, so that's a reason you can say out loud. You're going to have to say it to him.
+* "Flip a coin. I'm serious, they're both good." <deflect>
+  ~ just flip a coin | it could be either one | I don't care, they're both great | draw straws
+  = candor 1; gwen -1; +coin
+  GWEN cold: I'm not telling somebody they lost a coin toss. Then it's Luis.
+  # You meant it as a compliment. But somebody's going to ask why it was them, and you just made sure there isn't a reason.
+--
+GWEN neutral: So HR can do it Friday at four. There's this guy, Stuart, he does a lot of these.
+GWEN tired: He sends out the calendar invites tomorrow at ten. So if you wanna say something first, you've got till ten.
+{gwens_door:lead} GWEN tired: Tunde got that job across town, by the way. So it's not always, like, the end of the world.
+[GWEN exit]
+{kept} -> her
+
+== him
+[set bossoffice morning]
+[music tender]
+[LUIS enter]
+LUIS happy: Hey, you're coming Saturday, right? Can you bring my ladder? Because now she wants a piñata, and I gotta get it up in the tree.
+SPARE LUIS
+rude hurt: Whoa. Okay.
+huh confused: What?
+nice neutral: Okay. Thanks.
+ask confused: I don't know. I really don't know.
+joke neutral: Ha. Okay.
+off confused: Wait, what are you talking about?
+quiet nervous: Say something. You're freaking me out.
+--
+> He means his daughter's birthday. It's Thursday, nine a.m., and he doesn't know yet. He's standing in your door, and there are four people at their desks right behind him.
+? Stuart's invite goes out at ten. What do you say to Luis?
+* "Yeah. I'll bring the ladder." <comply>
+  ~ of course, I'll bring it | yep, see you saturday | sure thing | no problem | wouldn't miss it
+  = calm 1; luis +0; +preston
+  > He gives you a thumbs-up and goes back to his desk.
+  [LUIS exit]
+  > At 10:02 you hear his phone buzz.
+  # He was in such a good mood, and somebody at HR does this for a living. Now it's going to be a calendar invite.
+* "Tacos at noon, you and me. I gotta tell you something." <invite>
+  ~ let's talk at lunch | can we go somewhere later | I'll tell you over lunch | let's get out of here at noon | come to lunch with me, I need to tell you something
+  = empathy 2; luis +0; +invited
+  LUIS amused: We always get lunch. Why are you being weird?
+  > He gives you a thumbs-up and goes back to his desk.
+  [LUIS exit]
+  > At 10:02 you hear his phone buzz.
+  # You wanted to do it over tacos, like you do everything else. But the invite was going out at ten, and noon comes after ten.
+* "They're cutting your job, Luis. Tomorrow's your last day." <inform>
+  ~ you're losing your job, and tomorrow's your last day | I have bad news, it's your job | you're getting laid off, I'm so sorry | they're letting you go | it's you, luis
+  = candor 3, courage 1; luis -1; +heard
+  > He's still smiling a little. Behind him everybody stops typing.
+  LUIS confused: Wait, what? Like, tomorrow?
+  YOU: Yeah. Tomorrow.
+  # You didn't make him guess, and that's good. But the door was open, so four other people found out at the same time he did.
+* "Come in and shut the door." <boundary>
+  ~ can you shut the door, it's not good news | I have bad news | sit down, it's bad | come in and close the door, we need to talk | it's not good | I've got something bad to tell you
+  = candor 3, courage 1, judgment 2; luis +1; +straight
+  > He shuts it.
+  LUIS nervous: Wait, hold on. Are you firing me?
+  YOU: They're cutting your job. Tomorrow's your last day.
+  # He had about two seconds to get ready, and nobody was watching his face. Then you said it, and you didn't make it any longer than it had to be.
+--
+{preston} -> invite
+{invited} -> invite
+[LUIS sit]
+{heard} > You get up and shut the door. It's a little late for that.
+> You go over the paperwork with him. His insurance runs out at the end of next month.
+-> asked
+
+== invite
+[LUIS enter]
+[show phone hand LUIS]
+> He's back in your doorway two minutes later, with his phone in his hand.
+LUIS confused: Who's Stuart? Why do I have a thing with Stuart called "transition"?
+> So then you have to tell him. They're cutting his job, and tomorrow's his last day.
+{preston} LUIS hurt: I was just in here. I asked you about a ladder.
+
+== asked
+(close LUIS)
+LUIS hurt: Did they ask you? Like, when they were picking somebody, did they ask you?
+GUT say yes | say no | blame Gwen | say you tried
+?key "Did they ask you?" he says. They did. What do you tell him?
+{fought} * "I told them to take my bonus instead." <comfort>
+  ~ I offered them my bonus | I told them to cut my bonus | I said take my bonus | I tried to give up my bonus
+  = empathy 2; luis +0; +tried
+  LUIS sad: Your bonus? Oh, man. Don't tell Ana that, she's gonna cry.
+  # That's true, and it was a good thing to do. He asked if they asked you, though, and you told him something else.
+{!fought} * "I tried everything I could think of." <comfort>
+  ~ I tried to find another way | I fought for you | I did all I could | I tried everything I could | I really tried to stop it | I did everything I could to save your job
+  = empathy 2; luis +0; +tried
+  {kids} YOU: I told Gwen about your kids.
+  {kids} LUIS embarrassed: You told her about my kids?
+  {!fought & !kids} LUIS suspicious: Like what? What'd you try?
+  {!fought & !kids} > You don't have an answer.
+  # You wanted him to know you're on his side. He asked if they asked you, though, and he noticed that you didn't say.
+* "It was Gwen's call. She had it all on paper." <blame>
+  ~ it came from above | it wasn't up to me | gwen decided | I had no say | it was all gwen | no, it was gwen | gwen made the decision | it wasn't my decision | I didn't decide, gwen did | it was all gwen, I swear
+  = judgment 1, calm 1; luis +1; +blamed
+  LUIS angry: Gwen? Are you serious? She asks me about my kids, like, every single week!
+  # He believes you, and that's the problem. By Monday everybody's going to be mad at Gwen.
+* "Yeah. They did." <honest>
+  ~ yes, they asked me | yes, and I said emiko should stay | they asked me and I recommended it | it was partly me | they asked and I didn't pick you | yes | I'm sorry, yes | yeah, me | they asked me
+  = candor 3, courage 3; luis -1; +truth
+  LUIS cold: So what'd you say?
+  {picked} > You tell him. You said Emiko, because of the new system. You said it pretty fast.
+  {ducked} > You tell him you couldn't do it. You said she should pick. He just looks at you.
+  {coin} > You tell him you said to flip a coin. He just looks at you.
+  {fought} > You tell him you tried to get them to take your bonus first.
+  {disclosed} LUIS tired: Does she even know we're friends?
+  {disclosed} YOU: Yeah. That's the first thing I told her.
+  LUIS numb: I guess I'd rather know. I would've been up all night going, like, who was it?
+  # That might've cost you a friend. He would've been wondering about it for months, though, and he'd have been wondering about you.
+* "Do you really wanna know?" <ask>
+  ~ are you sure you want to know | does it matter | I can't really talk about that | that's confidential | I'm sorry, I can't get into that
+  = perspective 1, calm 1; luis -2; +wanna_know
+  LUIS cold: Okay. So, yes.
+  > He nods for a while.
+  # You were giving him a way out. But he'd just asked you, and nobody says that if the answer's no.
+* "They did, and I told Gwen no." <lie>
+  ~ yes, and I said no | they asked and I refused | they did but I stood up for you | I told them not to pick you | I said absolutely not | yes but I said no | yeah, and I told her no | they did but I refused | they did and I told them absolutely not
+  = calm 1; luis +2; +blamed, +said_no
+  LUIS sad: You did? Oh, man. Thank you.
+  > He gives you a hug. It's a long one.
+  # You didn't tell Gwen no. She knows that, and she's got it on a piece of paper with the date.
+--
+{blamed} LUIS warm: Hey. It's not your fault, okay? Don't feel bad.
+{truth & !preston & !invited} > He folds the paperwork in half, and then he folds it again.
+{truth & preston} > He looks at his phone again. "Transition," he says.
+{truth & invited} > He looks at his phone again. "Transition," he says.
+{!blamed & !truth} > He waits for you to say something else. You don't.
+> He goes to leave, and then he stops at the door.
+LUIS numb: I still need the ladder on Saturday. Sorry, I don't know why I'm talking about the ladder.
+
+== saturday
+[set porch day]
+> It's Saturday, 11:20. The party's at noon, and you're on your porch with his ladder. You've typed four texts to him and deleted all of them.
+? He invited you before any of this happened. What do you do?
+* Text him. "do you want me there today or should I just drop the ladder off" <ask>
+  ~ ask if he still wants me there | should I still come | it's up to you if I come | text him and ask if I should come | just ask him
+  = perspective 2, courage 2; luis +1; +texted
+  > It takes him twenty minutes to write back.
+  {truth & !preston & !invited} > "you can come. can you bring ice"
+  {truth & preston} > "just the ladder. thanks for asking tho"
+  {truth & invited} > "just the ladder. thanks for asking tho"
+  {!truth} > "just the ladder is fine"
+  # You made it easy for him to say no. You also gave him one more thing to decide, forty minutes before his kid's party.
+* Drop it on his lawn and leave before anybody sees you. <withdraw>
+  ~ drop it off quietly | leave the ladder and go | drop it and drive away | leave it on the lawn | just drop it off and go
+  = perspective 1, courage 1; luis -1; +dropped
+  > His daughter sees you from the window. She waves, so you wave back.
+  # You didn't want to make it weird. Now there's a ladder on his lawn, and it's a little weird.
+* Bring it over and set it up. He said he needs the ladder. <fix>
+  ~ go to the party with the ladder | just go | bring the ladder | go over there and help him | I said I'd be there
+  = courage 3, perspective 2; luis +2; +went
+  > Ana opens the door. She looks at you, and then she looks at the ladder. "It's in the back," she says.
+  # He told you what he needed. You didn't make him text you about it.
+* Stay home, and let him have today with his family. <wait>
+  ~ don't go | give him space | I'll return it another time | stay home | he doesn't want to see me
+  = perspective 1; luis -2; +stayed_home
+  > At 12:40 somebody posts a picture from the party. They couldn't reach the branch, so the piñata's hanging about two feet off the ground.
+  # You might be right about that. But he asked you for one thing, and it's still on your porch.
+--
+[remember luis_out]
+{blamed} -> cooler
+{truth & picked & !preston & !invited & went} -> ladder
+{truth & picked & !preston & !invited & texted} -> ladder
+-> weshould
+
+== ladder
+[set backyard day]
+[show balloons back]
+[music hopeful]
+[LUIS enter]
+> Luis takes the ladder from you. He doesn't say anything. He sets it up under the tree and starts climbing.
+LUIS neutral: Can you hold the bottom?
+> You hold the bottom.
+{texted} > The two bags of ice are melting in the grass.
+{straight} LUIS neutral: Hey, thanks for just, like, saying it. On Thursday.
+{heard} LUIS neutral: Everybody already knew, though, like, by the time I got back to my desk.
+[remember told_luis]
+END He let you hold the ladder
+
+== cooler
+[set office day]
+[GWEN stand]
+[show letter hand GWEN]
+{!said_no} > By Monday he's told everybody it was all Gwen. She got a card from Ana, and it isn't nice. She puts it on your desk.
+{said_no} > By Monday he's told everybody how you stood up to Gwen. She got a card from Ana, and it isn't nice. She puts it on your desk.
+GWEN neutral: I think this one's yours.
+LATER: Somebody from work tells him they asked you first. He's had your cooler since last summer. He mails it back, and there's no note.
+END He found out they asked you
+
+== weshould
+[set office morning]
+> On Monday there's already somebody else in his parking spot.
+{truth & preston} > You told him the truth in the end. But he asked you about a ladder, and you said sure, and then he found out from his phone.
+{truth & invited & picked} > You told him the truth, once he asked. He still tells people about the calendar invite, though. "Transition," he says, and everybody laughs, and he doesn't.
+{truth & ducked} > You told him the truth. He keeps telling people you couldn't pick, and he laughs when he says it.
+{truth & coin} > You told him the truth. He keeps telling people about the coin, and he laughs when he says it.
+{truth & picked & !preston & !invited & dropped} > You told him the truth, and he said he'd rather know. Then you left a ladder on his lawn and drove away.
+{truth & picked & !preston & !invited & stayed_home} > You told him the truth, and he said he'd rather know. Then he needed a ladder, and you stayed home.
+{tried & fought} > You told him about your bonus, and that was true. He still asked you if they asked you, and you still didn't say.
+{tried & !fought} > You told him you tried everything. He asked Gwen what you tried, and she had to think about it.
+{wanna_know} > He asked you straight out if they asked you, and you never said yes and you never said no. He tells people that part, too.
+{heard & picked} > Four people heard you tell him with the door open. That's the part he can't get over.
+LATER: You run into him at a gas station. You both go, "We should hang out," and you both know you're not going to.
+END You don't really talk anymore
+
+== her
+[set bossoffice morning]
+[music tender]
+[EMIKO enter]
+[show papers hand EMIKO]
+EMIKO nervous: Um, hi. I finished the guide for the invoice system? It's thirty-one pages. It might be too long.
+SPARE EMIKO
+rude hurt: Oh. Okay. Sorry.
+huh confused: Um, sorry?
+nice nervous: Oh. Um, thank you.
+ask nervous: I'm not sure. I can find out, though.
+joke confused: Oh. Ha. Um.
+off confused: Sorry, I don't think I understand.
+quiet nervous: Um. Did I do something?
+--
+> It's Thursday, nine a.m., and she doesn't know yet.
+? It's nine, and Stuart's invite goes out at ten. What do you say to Emiko?
+* "I'll read all thirty-one pages tonight." <praise-work>
+  ~ thanks, I'll read it tonight | I can't wait to read it | I'll look at it tonight | I'll read the whole thing tonight | I'm gonna read every page
+  = empathy 1; emiko +1; +preston
+  EMIKO happy: Oh. Really? I can add pictures.
+  > She goes back to her desk to add pictures.
+  [EMIKO exit]
+  > At 10:02 you hear her computer go ding.
+  # You meant it, and she was so happy. But the invite was going out at ten, and you were talking about tonight.
+* "Tomorrow's your last day, Emiko." <inform>
+  ~ you're losing your job, and tomorrow's your last day | I have bad news, it's your job | you're getting laid off, I'm so sorry | they're letting you go | they're cutting your job
+  = candor 3, courage 3; emiko +1
+  YOU: I'm so sorry.
+  EMIKO numb: Um, okay. What time tomorrow?
+  # It took you five seconds. She went straight to what she needs to know, so you told her that, too.
+* "Come in and shut the door. It's not good news." <boundary>
+  ~ can you sit down for a second, it's not good news | I have bad news | shut the door, it's bad | we need to talk, it's not good | I've got something hard to tell you
+  = candor 2, courage 2; emiko +0
+  EMIKO afraid: Oh no. Is it the guide?
+  > You tell her it's not the guide. They're cutting her job, and tomorrow's her last day.
+  # You gave her a second to get ready. She used it to worry about page numbers.
+* "Did HR call you yet? I wanted you to hear it from me." <ask>
+  ~ did anybody talk to you about friday yet | have you heard anything about friday | did HR talk to you | has anyone told you what's happening | did you hear what's going on
+  = empathy 2, calm 1; emiko -1
+  EMIKO nervous: Um. Am I being fired?
+  > She's the one who had to say it. They're cutting her job, and tomorrow's her last day.
+  # You did want to be the one to tell her, and that's good. But you said "it," and then she's the one who had to figure out what "it" was.
+--
+{!preston} -> who
+
+== ding
+[EMIKO enter]
+[show laptop hand EMIKO]
+> She's back a minute later with her laptop.
+EMIKO nervous: Um, sorry. I got an invite that says "transition"? Is that for the invoice system?
+> So then you have to tell her. They're cutting her job, and tomorrow's her last day.
+EMIKO numb: Oh. Okay. I thought it was a meeting about the guide.
+
+== who
+(close EMIKO)
+EMIKO neutral: Can I ask who decided?
+?key "Can I ask who decided?" she says. It was you. What do you tell her?
+* "It wasn't anything you did." <comfort>
+  ~ you didn't do anything wrong | this isn't about your work | you did everything right | don't blame yourself | you did nothing wrong | please don't think it was your work
+  = empathy 2; emiko +0; +soft
+  EMIKO neutral: Okay. Thank you. Um, you didn't say who.
+  > You tell her you can't really get into that. She nods.
+  # That's kind, and she needed to hear it. She also asked you a question with a one-word answer.
+* "Me and Gwen. It was really close." <minimize>
+  ~ we both did | it was a group decision | it was so close | gwen and I decided together | it could've gone either way | gwen and me | it was a really hard decision between you and luis | it was between you and luis and it was very close
+  = candor 1, empathy 1; emiko +0; +close_call
+  EMIKO neutral: Okay. Um, how close?
+  > You say really close. She waits for a number. There isn't one.
+  # It sounds honest, and it's softer. Gwen wrote down what you said, though. It wasn't together, and it took you about two seconds.
+* "I did, and I think I got it wrong." <own>
+  ~ I did and I regret it | it was me, and I made a mistake | I picked wrong | I should have picked you | me, and I'm not sure it was right
+  = candor 2, courage 1; emiko -1; +wrong
+  EMIKO hopeful: Oh. Um, can you change it, then?
+  > You can't. Gwen sent it in yesterday.
+  # That's as honest as it gets, and it's for you. She can't do anything with it except wonder.
+* "I did. I picked Luis." <honest>
+  ~ it was me | I decided | that was me, I'm sorry | me. I chose luis | I'm the one who picked | I made the decision | I chose luis over you | it was my decision
+  = candor 3, courage 3; emiko -1; +truth
+  EMIKO hurt: Oh. Is that because you're friends?
+  {disclosed} YOU: Maybe. Part of it. I told Gwen that before I picked.
+  {!disclosed} YOU: Maybe. Part of it. Yeah.
+  EMIKO neutral: Okay. I kind of thought so.
+  # That was awful, and she'd already figured it out. You're the only one here who told her she was right.
+* "Finance did. It was a numbers thing." <blame>
+  ~ it was a budget thing | it was a numbers thing | it was about money | it came down to the budget | they went by the numbers
+  = calm 1; emiko -1; +blamed
+  EMIKO confused: Oh. Um, which numbers?
+  > You don't have any numbers.
+  # You said it so she wouldn't take it personally. She's the most exact person you know, so of course she asked.
+--
+[EMIKO exit]
+
+== him_after
+{!preston} [show papers table]
+{!preston} > Her guide's still on your desk, all thirty-one pages.
+> About a minute later, Luis sticks his head in.
+[LUIS enter]
+LUIS relieved: I heard it's not me. Oh my god. I haven't slept all week.
+LUIS nervous: But why her, though? She's better than me at like half of this stuff. Did they say why?
+? Emiko just left. What do you tell Luis?
+* "Budget. They had to cut somebody." <lie>
+  ~ it was just numbers | cost cutting | it came down to money | just budget stuff | it was about money
+  = empathy 1; luis +1; +budget
+  LUIS relieved: Yeah, no, totally. Budget.
+  # He won't ask again. He walks past her desk every day, though.
+* "Because you're my friend." <honest>
+  ~ because we're friends | because of me | I picked you because I like you | cause you're my friend | it was because of me
+  = candor 3; luis -1; +told_friend
+  LUIS ashamed: I didn't ask you to do that.
+  # It's true, and all he can do with it is feel bad. The person who needed to hear it is out by the elevator.
+* "You gotta learn the new system, like, fast. I told Gwen you would." <deflect>
+  ~ make it worth it | you owe me one | now you have to deliver | you better learn the new system | don't thank me, just learn it fast
+  = limits 2, candor 2; luis +0; +learn
+  LUIS nervous: No, yeah, Monday. A hundred percent, I'll start Monday.
+  # That's what this costs, and you told him so. He knows there's more to it. He didn't ask.
+* "Do you have her number?" <ask>
+  ~ I need to call her | I should call emiko | I owe her a call | that was me, I need to call her | what's her number
+  = repair 3, candor 2; luis +1; +called
+  LUIS surprised: Wait, you don't have her number?
+  # He asked you why, and you didn't answer him. You're calling the person who should hear it first.
+  > It takes him a second. Then he writes it down for you, and he doesn't look at you while he does it.
+--
+[remember emiko_out]
+{truth & !preston} -> one_thing
+{wrong & called & !preston} -> one_thing
+-> never
+
+== one_thing
+[set kitchen night]
+{called} [sound calling]
+{!called} [sound phone]
+[EMIKO call]
+{called} > You call her that night. She picks up on the first ring.
+{!called} > Your phone rings that night, and it's a number you don't know. It's Emiko.
+{wrong} > First she asks you if anything changed. Nothing did.
+EMIKO neutral: Um, could you put in the reference that I built it? The invoice system? Because it says "helped."
+> She means the letter HR emailed her this afternoon. You tell her you'll fix it.
+{budget} > Luis texts you while she's still on the phone. "so what kind of budget thing"
+{learn} > Luis texts you while she's still on the phone. He wants to know where he can find her guide.
+{told_friend} > Luis texts you while she's still on the phone. "does she know its cause of me." She does.
+EMIKO neutral: Okay. Um, could you do it tonight? I have an interview at ten.
+{nursing} > You ask her about the nursing home. It's her grandma. She's been paying for it since she was twenty-two.
+{!nursing} > You can hear somebody in the background, asking her what day it is. "It's Thursday, Grandma," she says.
+[remember told_emiko]
+END She asked you for one thing
+
+== never
+[set office night]
+[show papers table]
+> You teach Luis the new system on nights and weekends. You both have to use Emiko's guide.
+{preston} > She did add the pictures.
+[LUIS sit]
+LUIS thoughtful: This is really good. Like, she's really good.
+{budget} > About once a week he asks you what kind of budget thing it was.
+{learn} > He started on Monday, like he said he would. He doesn't joke around as much.
+{told_friend} > He eats lunch at his desk now. He says it's so he can study.
+{called & preston} > You did get her number. You called that night, and it went to voicemail.
+{called & !truth & !wrong & !close_call & !preston} > You did get her number. You called her that night, and you still didn't say it was you.
+{called & close_call & !preston} > You did get her number. You called her that night, and you still said "me and Gwen."
+{truth} > You told her it was you, at least. She said thank you, and she never wrote you back.
+{blamed} > She sent HR one more question. She'd still like to know which numbers.
+{soft} > She never did find out who decided.
+{wrong} > She sent HR one more question. If somebody thinks they got it wrong, who does she talk to about that?
+{close_call} > She sent HR one more question. She'd still like to know how close.
+{nursing} > You keep thinking about the nursing home in her file. You never asked her about it.
+{!nursing} LATER: HR sends you the form she filled out on her last day. At the bottom she wrote that she's been paying for her grandma's nursing home. You never knew that.
+END You never asked Emiko

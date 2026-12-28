@@ -1,0 +1,13 @@
+/* ---------- inside a simulation: the newer parts ---------- */
+.nudge{position:absolute;left:50%;top:66px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:9px 15px;background:rgba(7,11,16,.78);border-radius:4px;animation:in .3s both;transition:opacity .4s;z-index:3;font:600 15px/1 var(--u);color:var(--dim)}
+.nudge .sl{margin:0;font-size:15px}.nudge:hover{background:var(--hover);color:var(--ink)}.nudge.out{opacity:0}.nudge>span:last-child{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line2)}
+.nudge.hi .sl,.why2.hi{color:var(--ok)}.nudge.mid .sl,.why2.mid{color:var(--mid)}.nudge.lo .sl,.why2.lo{color:var(--no)}
+.again{display:inline-grid;place-items:center;width:30px;height:30px;margin:-9px -34px -9px 4px;vertical-align:middle;color:var(--dim);border-radius:4px;opacity:.75}.again svg{width:17px;height:17px}.again:hover{color:var(--ink);opacity:1;background:rgba(27,40,52,.8)}
+.skipb{display:grid;place-items:center;height:40px;padding:0 12px}.skipb svg{width:18px;height:18px}.deciding .skipb{opacity:.3;pointer-events:none}
+.ways.mid{justify-content:center}.pan:focus{outline:none}
+.pmenu{margin-top:18px}.pmenu .set{padding:10px 0}.pmenu .seg button{padding:8px 11px;font-size:14.5px}.pmenu .dtop{display:none}.card>.link{margin-top:16px}
+.whatif{padding:12px 15px;background:var(--panel2);border-radius:5px;box-shadow:inset 3px 0 0 var(--ac)}
+.moment{flex:none;width:250px;aspect-ratio:16/10;object-fit:cover;border-radius:6px;box-shadow:0 0 0 1px var(--line2)}.shot{width:210px;aspect-ratio:16/9;object-fit:cover;border-radius:5px;float:right;margin:2px 0 12px 20px}
+@media(max-width:900px){.moment{width:100%}.shot{float:none;margin:0 0 12px}}
+
+.oops{position:relative;z-index:3;margin-bottom:-4px;padding:9px 15px;border-radius:4px;background:rgba(7,11,16,.78);color:var(--dim);font:600 15px/1 var(--u);animation:in .3s both;transition:opacity .4s}.oops:hover,.oops:focus-visible{color:var(--ink);background:var(--hover)}.oops.out{opacity:0}

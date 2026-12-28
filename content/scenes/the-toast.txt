@@ -1,0 +1,354 @@
+title: The Toast
+id: the-toast
+region: broca
+role: friend
+level: 1
+minutes: 5
+skills: language, judgment, empathy, focus
+cast: oscar, woman(Bettina), dev, teacher(Pilar: she dress long black tan)
+set: restaurant, evening
+story: Oscar | 5
+notes: none
+logline: You're giving the toast at Oscar's engagement party in two minutes. You can't read your notes, and his ex-wife is at table three.
+before: Oscar's one of your best friends. When you had nowhere to live, he let you sleep on his couch for a month. He was married to Bettina for nine years, and it ended badly. In six weeks he's getting married again, and tonight's the big party. It's at his own restaurant.
+goal: You want to say something good about Oscar and Pilar, and you don't want to embarrass anybody.
+principle: Tell one story that really happened
+why: People can't picture "generous" or "meant for each other." They can picture a broken fridge. Pick one small true story about the two of them, tell it the way it happened, and sit down while people still want more.
+takeaway: Nobody remembers "she's so smart and so honest." They remember the story about the fridge.
+mission: Tell somebody one specific thing you saw them do this year. Keep it under a minute.
+ifthen: When I have to say something nice in front of people | I will tell one thing that really happened and skip the big words
+---
+
+== start
+SPARE DEV
+rude afraid: Dude. His MOM'S here.
+huh confused: What? Nobody can hear you.
+nice warm: You got this. Seriously, you got this.
+ask nervous: I don't know! Just keep going!
+joke amused: Okay, that's good. Do more of that.
+off confused: Dude, what are you talking about?
+quiet nervous: Dude. Say something.
+--
+[OSCAR stand]
+[DEV stand]
+[WOMAN sit]
+[TEACHER sit]
+[show crowd back]
+[show photo wall]
+(two DEV)
+DEV nervous: Dude, you're on in like two minutes. Where's your card?
+> It was a whole speech. Then somebody put a wet glass on it, and the only word left is "journey."
+(wide)
+OSCAR anxious: Did somebody take the lamb out? Cause it has to rest, so somebody needs to go take it out.
+{did_give_me_the_keys & !give_me_the_keys:you_drove} OSCAR nervous: And don't tell the bowling alley one, okay? My mother's here.
+{give_me_the_keys:you_drove} OSCAR nervous: And don't do the mailbox one, okay? Like, for both of us.
+> He's marrying Pilar. She's the health inspector for this part of town, and that's how they met. That's his ex-wife over there, Bettina, all by herself.
+LOOK 2 You don't remember any of it, so you need a story. There's a wall of pictures by the register. Which ones are about Oscar and Pilar? | Those two
+* Oscar dancing with somebody in a white dress. @photo
+  # That's his wedding, and that's Bettina. The other one hasn't happened yet.
+* The front door, with a CLOSED sign on it. ! @photo
+  = notice 3; +thumb
+  # Pilar shut him down for two days, over a little fridge that was too warm. She took that one. It's got her thumb in it.
+* Oscar and a lady in an apron, laughing. @photo
+  # That's his mom. She's right over there.
+* An 84, in a really nice frame. ! @photo
+  = notice 3; +eightyfour
+  # That's his health inspection, from the day they met. Nobody frames an 84 unless they like the person who gave it to them.
+* A turkey, lying in somebody's yard. @photo
+  # That's from the Thanksgiving when Bettina threw it out the front door. People ask for that one every year. But she's at table three, and she can hear you.
+* Oscar crying at your birthday. @photo
+  # He did, and it's a great picture. That was before he met her.
+
+== open
+[WOMAN stand]
+[WOMAN closer]
+WOMAN neutral: Keep it short, okay? If he has to sit there too long, he's just gonna go check on the food.
+{between_them:leaked} WOMAN neutral: And like, if anybody asks, I didn't say anything to you, okay? I know how you are.
+{you_know_no_one:ate_hers} WOMAN warm: You're gonna be fine. You went first at my party, remember?
+[OSCAR sit]
+[WOMAN sit]
+[sound clink]
+?type Forty people are looking at you. What's the first thing you say?
+* "Well, Oscar. Here we go again." <joke>
+  ~ second time's the charm | let's hope this one lasts | practice makes perfect
+  = language 2; woman -2, oscar -1; +again, +he_left
+  [sound laugh]
+  > It gets a big laugh. Bettina kind of smiles.
+  # It's an easy laugh. But the joke is that his first marriage didn't work, and she's sitting right there.
+* "Oscar let me sleep on his couch for a month." <disclose>
+  ~ hi, I'm oscar's friend | let me introduce myself | let me tell you how I know oscar | when I had nowhere to go he took me in
+  = language 1, focus 1, empathy 2; oscar +1; +intro, +he_left
+  > So you tell them that you've known Oscar for fifteen years, and about the couch, and what it did to your back. It takes a whole minute.
+  # It's true, and it's a really nice story. But it's about you. Pilar's sitting right there, and she's not in it.
+* "Pilar shut this place down on a Tuesday." <honest>
+  ~ start with the day they met | pilar came to inspect his kitchen | the first time they met she shut him down | so the day they met
+  = language 3, judgment 2, focus 2; oscar +2; +hook
+  > People put their forks down.
+  OSCAR amused: You guys, it was only like two days!
+  # You went right into the story. Now everybody wants to know what happened.
+* "I wrote a speech, and somebody put a beer on it." <disclose>
+  ~ I had a speech and it's ruined | I can't read my card | I lost my notes | sorry, my card got wet
+  = language 2, focus 1, empathy 2; oscar +1; +card
+  > You hold up the card, and people laugh. "What's it say?" somebody yells. You tell them it says "journey."
+  # It's true, and now they're on your side. They're also all waiting to see what you've got instead.
+--
+{he_left} -> lamb_first
+
+== fridge
+{hook} > So you tell them about that Tuesday.
+{card} > You put the card down on the table. Then you just tell them about the day Oscar and Pilar met.
+> She came in here with a clipboard. He'd already made her lunch, and she told him she wasn't allowed to eat it. Then she checked the little fridge behind the bar, and it was six degrees too warm.
+? You've got them. Nobody's even eating. What do you say next?
+* "She was really honest with him. She gave him an 84." <praise-person>
+  ~ and I knew she was the one for him | she's so honest | they're perfect for each other | she was exactly what he needed
+  = language 1, empathy 1; oscar +1; +gushed
+  > Everybody nods. Somebody checks their phone.
+  # It's nice, and it's true. But you were right in the middle of a good story, and you skipped to the end. They were waiting to hear what she said to him.
+* "She goes, 'When did you last fix this?' And he goes, 'Are you hungry?'" <inform>
+  ~ tell them exactly what she said | say what they said to each other | she asked when he last fixed it and he asked if she was hungry | just quote them
+  = language 3, focus 2, empathy 1; oscar +2; +funny
+  [sound laugh]
+  > Everybody cracks up. Pilar's got her hands over her face.
+  [TEACHER coverface]
+  OSCAR amused: It was only six degrees, though! Six!
+  # You just told them what they said. You didn't have to make it funny, because it already was.
+* "And he calls me that night, and he's like, who does this lady think she is?" <disclose>
+  ~ he was so mad | he called me and yelled about her | he complained about her all night | he hated her at first
+  = language 2, focus 2, judgment 1; oscar +0; +was_mad
+  > Pilar turns around and looks at him.
+  OSCAR embarrassed: I wasn't mad! I was a LITTLE mad.
+  # That really happened, and people loved it. He's gonna hear about it in the car, though.
+* "It's kinda like the time me and Oscar and Dev went to Reno." <deflect>
+  ~ tell the reno story | that's like the time we | speaking of that, let me tell you about reno
+  = language 1; dev +2; +reno, +long
+  DEV excited: Yes! Oh my god, tell Reno!
+  > The Reno story takes three minutes. Pilar isn't in it.
+  # Dev loves it. But it's Pilar's party too, and she just had to sit through a story she's not even in.
+--
+(close WOMAN)
+{gushed} > Somebody goes "aww." Then people start looking around the room, and they all end up looking at table three.
+{funny} > It takes them a second to stop laughing. Then somebody looks over at table three, and then everybody does. Like, the whole room.
+{was_mad} > "And now you're MARRYING her!" somebody yells at him. Then everybody remembers who he was married to before that, and the whole room turns around and looks at table three.
+{reno} > Then you remember that Oscar was still married to Bettina when you guys went to Reno. So does everybody else. The whole room turns around and looks at table three.
+> Bettina picks up her fork and looks at it.
+-> three
+
+== lamb_first
+{intro} > You can hear somebody's kid asking if it's over.
+{again} > Then it gets really quiet again.
+[sound bell]
+> A timer goes off in the kitchen. Oscar tries to sit there. He lasts about four seconds.
+[OSCAR stand]
+OSCAR anxious: Sorry! Sorry, keep going, I can hear you, it's just the lamb!
+[OSCAR exit]
+? You're giving a toast about a guy who just ran into the kitchen. Forty people are looking at you. What do you do?
+* "Pilar, is he always like this?" <ask>
+  ~ ask pilar about it | is this what it's like at home | pilar, does he do this at home | pilar, you sure about this
+  = language 2, judgment 1; +asked_pilar
+  > "Yes," Pilar says, really fast. It gets a big laugh.
+  # You got Pilar into it, and that's nice, because it's her party too. You still don't have Oscar, though.
+* Wait for him to come back. <wait>
+  ~ stop till he's back | take a sip and wait | hold on till oscar gets back | don't say anything till he comes out
+  = calm 1; +stalled, +long
+  > It takes him three minutes. You drink all of your wine. Dev gives you a thumbs-up.
+  # It seems polite. But he said keep going, and now forty people have been looking at you for three minutes, and nothing happened.
+* Keep going, but really loud. <act>
+  ~ talk louder so he can hear it | yell the story at the kitchen | tell it to the kitchen door | I just talk really loud
+  = language 3, focus 3; oscar +2; +loud
+  > "So the HEALTH INSPECTOR walks in," you yell, "and the fridge is SIX DEGREES too warm!"
+  [OSCAR unseen]
+  OSCAR amused: It was only six degrees, though! Six!
+  > That came from behind the door. The whole place cracks up.
+  # He said he could hear you, so you checked. Now he's in the toast, and he's not even in the room.
+* "Oscar, get back out here. It's your party." <confront>
+  ~ oscar, come on | oscar, sit down | get out here, oscar | somebody go get him
+  = language 1, focus 1; oscar -1; +yelled
+  > "TWO MINUTES!" he yells. His mother puts her hand over her eyes.
+  # He can't help it, and everybody in there knows it. Now you're yelling at a door, and the toast is about the lamb.
+--
+{asked_pilar} > Pilar turns her chair around so she can watch the kitchen door.
+{yelled} > It's more like three.
+[OSCAR enter]
+{!loud} > He comes back out with a towel on his shoulder. So you tell them about the day he met Pilar: the clipboard, the lunch she wasn't allowed to eat, and the little fridge that was six degrees too warm.
+{loud} > He comes back out with a towel on his shoulder, and you tell them the rest of it: the clipboard, the lunch she wasn't allowed to eat, and how he complained about her for two days.
+> "He ran out on the toast at his LAST wedding, too!" somebody yells. Then the whole room turns around and looks at table three.
+[OSCAR sit]
+
+== three
+(close WOMAN)
+GUT keep going | thank her | make a joke | panic
+?key12 Everybody's staring at Oscar's ex-wife, and you're the one up there talking. What do you do?
+* "Bettina, you told him first, didn't you?" <ask>
+  ~ thank you so much for coming | let's hear it for bettina | bettina, you wanna say something | give bettina some credit
+  = empathy 1; woman -3; +asked_her
+  > She's got a mouth full of bread. Forty people sit there and wait for her to finish it.
+  # You were trying to be nice, and it's even true. But she was trying to eat dinner without anybody looking at her, and you said her name into a room full of people.
+* Look at Oscar and Pilar, and keep going. <deflect>
+  ~ ignore it and continue | keep my eyes on the couple | carry on with the story | look at the bride
+  = judgment 3, empathy 2, focus 2; woman +2; +looked_away
+  > People see you looking at Oscar and Pilar, so they turn back around.
+  # Everybody looks where you look. She got to go back to her dinner, and she knows you did that.
+* "Everybody told him to fix that fridge." <joke>
+  ~ plenty of us tried to tell him | she wasn't the first to tell him | we all told him for years | everybody who loves him told him to fix it
+  = language 3, empathy 3, judgment 2; woman +3, oscar +1; +nine
+  WOMAN amused: Thank you! I told him that for nine years!
+  [sound laugh]
+  > It's the biggest laugh of the whole night, and it's hers.
+  # You didn't say her name or make her stand up. But she got to be in on the joke, and she took it.
+* "And yes, we hid the turkey." <joke>
+  ~ careful, she's got a fork | watch out for table three | someone's not laughing | no throwing stuff tonight, bettina
+  = language 1; woman -4, oscar -2; +turkey
+  > Half the room laughs. The people who were at that Thanksgiving don't.
+  # It's kinda funny. But she came here by herself, and she was probably scared all day that somebody would bring that up.
+*! Look down at your card. <withdraw>
+  ~ lose my place | freeze | say nothing | um
+  = calm 1; woman +0; +froze
+  > The card still just says "journey." Nobody says anything for about five seconds.
+  # You froze, and it felt a lot longer than it was. Look at Oscar and Pilar and keep going.
+--
+{asked_her} -> stands
+{turkey} -> stands
+
+== close
+(wide)
+{long} > You've been talking for five minutes. The lamb's getting cold, and Oscar keeps looking at the kitchen.
+{!long & nine & !he_left} > You've been up here for a minute and forty seconds, and it's going really well. You kinda don't want to stop.
+{!long & nine & he_left} > It took you a while, but now it's going really well. You kinda don't want to stop.
+{!long & looked_away & !he_left} > You've been up here for a minute and forty seconds. Oscar's holding Pilar's hand, and he hasn't looked at the kitchen once.
+{!long & looked_away & he_left} > Oscar's holding Pilar's hand. He's still got the towel on his shoulder, but he's staying in his chair.
+
+{!long & froze} > You've been up here for a few minutes, and it feels like an hour.
+{!long & !he_left} DEV excited: Do Reno! Come on, you gotta do Reno!
+{!long & he_left} > Dev's yelling something about Reno.
+? You need to finish this and sit down. How do you end it?
+* "Okay, one more. It's ninety seconds." <comply>
+  ~ one more story | just one more thing | oh, and another time | fine, one more
+  = language 1; dev +1; +long
+  > It's not ninety seconds.
+  # You could've been done! Bettina told you to keep it short, and now everybody's thinking about dinner.
+* "Pilar, you fixed him. Cheers." <praise-person>
+  ~ she made him a better man | that's what marriage is | the moral of the story | thank you for fixing him, pilar
+  = language 1, empathy 1; oscar +0, woman -2; +fixed_him
+  > "Somebody had to," says somebody's uncle. Bettina drinks the rest of her wine.
+  # It's short, and it sounds nice. But he's not a fridge. And there's a person at table three who tried that for nine years.
+* Raise your glass. "Oscar and Pilar." Sit down. <act>
+  ~ cheers | to the happy couple | to oscar and pilar | just toast and sit
+  = language 1, judgment 3, focus 2; oscar +2; +short
+  {!long} > You sit down before Dev can yell "Reno" again.
+  {long} > Everybody drinks, and you sit down.
+  # You said their names and you sat down. Nobody ever gets mad about that.
+* "He fixed it that night. To Pilar and Oscar." <inform>
+  ~ he's listened to her ever since, cheers | he fixed the fridge the same day, to pilar and oscar | finish the story and raise the glass
+  = language 3, judgment 2, empathy 3; oscar +3; +fixed
+  [OSCAR cry]
+  OSCAR crying: It was only six degrees.
+  # You ended with something he really did. Everybody can tell how he feels about her, and you didn't have to say it.
+--
+{woman<=-3} -> paid
+{long} -> lamb
+{fixed & !froze} -> framed
+{short & nine} -> framed
+-> nice
+
+== stands
+[WOMAN stand]
+{asked_her} WOMAN cold: Yeah, I told him for nine years, and then she walked in here with a clipboard. So, good for her.
+{turkey} WOMAN cold: You know why I threw that turkey? Cause it was Thanksgiving, and he was here all day, cooking for other people.
+> She's standing up at table three, and she's holding up her glass. Nobody else is holding up theirs.
+? Forty people just heard that, and now they're all looking at you again. What do you do?
+* "Okay, everybody, let's hear it for Oscar and Pilar." <deflect>
+  ~ anyway, to oscar and pilar | let's get back to the happy couple | cheers, everybody | to the happy couple
+  = focus 2, judgment 2; oscar +1, woman -2; +moved_on
+  > Everybody drinks really fast. Bettina's still standing there.
+  # You kept it moving, and most of the time that's right. But she wasn't trying to hide anymore. She was standing up, and everybody drank to somebody else.
+* "I'm so sorry, Bettina." <apologize>
+  ~ sorry, that was my fault | I shouldn't have said that | I'm sorry I brought it up | bettina, I'm sorry
+  = empathy 2; woman -1; +said_sorry
+  > "It's fine," she says. Now she has to say that in front of everybody, too.
+  # You meant it, and she's owed one. But forty people are listening, so it's one more thing about her. Go find her later.
+* Start clapping. <act>
+  ~ clap for her | give her a round of applause | get everybody to clap | clap really loud
+  = courage 1; woman -1; +clapped
+  [sound applause]
+  > So everybody claps. She looks at all those people clapping at her, and she puts her glass down.
+  # You wanted to help her out. But now it sounds like she did a show, and she didn't come here to do a show.
+* "To Bettina." And hold up your glass. <act>
+  ~ raise my glass to bettina | let's drink to bettina | cheers to bettina | everybody, to bettina
+  = empathy 3, courage 3, language 1; woman +3; +to_bettina
+  > Nobody moves. It's so quiet. Then Pilar gets up, and she holds up her glass, too.
+  [TEACHER stand]
+  # You can't take it back, so you got on her side. It's a weird thing to do at this party. She's the only person in there who came by herself.
+--
+{to_bettina} -> pilar
+-> paid
+
+== pilar
+[music hopeful]
+[remember pilar_stood]
+> So the whole place drinks to Oscar's ex-wife, at his engagement party.
+WOMAN amused: Okay, this is so weird. Thank you. This is really weird.
+> Pilar goes over and sits down at table three. She takes the bread with her.
+LATER: At midnight the two of them are still sitting there, and Oscar has to sweep around them. That's when somebody figures out that nobody ever drank to Oscar and Pilar.
+END Pilar stood up first
+
+== framed
+[music hopeful]
+[TEACHER stand]
+{card} > Later on there's dancing. Pilar comes over and asks to see that card, and she laughs so hard she has to hold on to a chair.
+{!card} > Later on there's dancing. Dev told Pilar what happened to your speech, so she comes over and asks to see the card. She laughs so hard she has to hold on to a chair.
+{thumb} > The picture of the CLOSED sign is going around the tables. "That's my thumb," she keeps saying.
+{nine} [remember bettina_laughed]
+{nine} WOMAN amused: I told him to fix that thing for nine years, and she tells him one time and he does it.
+{!nine & !he_left} WOMAN neutral: That was really short, so, you know. Thank you.
+{!nine & he_left} WOMAN neutral: I mean, I said keep it short. But no, it was good.
+{loud} > People keep yelling "SIX DEGREES!" at Oscar on their way to the bar.
+{again} WOMAN sarcastic: "Here we go again," huh? That's cute.
+{was_mad} OSCAR annoyed: You had to tell them I was mad?
+{card} OSCAR curious: So what'd it say, though? Before the beer?
+{card} YOU: I really don't remember.
+{the_loan:monday} OSCAR warm: If you didn't do that form with me, there's no party. You know that, right?
+{eightyfour} LATER: Pilar puts your card up by the register, next to the 84. All it says is "journey," and people ask about it all the time.
+{!eightyfour} LATER: Pilar puts your card up by the register. All it says is "journey," and people ask about it all the time.
+END They put your card up on the wall
+
+== lamb
+[remember cold_lamb]
+> People clap. They're really hungry.
+[OSCAR stand]
+OSCAR anxious: Okay, go, go, go, get it out there, it's getting cold!
+{reno} DEV proud: See? I told you they'd love Reno.
+{stalled} > You kind of lost them in those three minutes.
+> Bettina looks over at you from table three. She did tell you to keep it short.
+LATER: Everybody says it was a nice speech. Nobody remembers what was in it. They remember that the lamb was cold.
+END The lamb got cold
+
+== paid
+[remember bettina_left]
+[WOMAN exit]
+{said_sorry} > You look for her after, so you can say it again without the forty people.
+{moved_on} > You did get to say "Oscar and Pilar." That's about all anybody heard.
+{clapped} > People are still telling you how nice it was that everybody clapped.
+> When they cut the cake, Bettina's chair is empty.
+{asked_her} > She left a few minutes after you asked her that in front of everybody.
+{turkey} > She left a few minutes after the turkey joke.
+{fixed_him & !asked_her & !turkey} > She left right after you said that Pilar fixed him.
+> Dev was outside, and he saw her go. He says she stood on the sidewalk for a while and looked up at the sign. It still says BETTINA'S.
+OSCAR sad: Did she say anything to you? Cause she didn't even say goodbye to me.
+LATER: She left cash under her plate to pay for her dinner, plus a tip. It was a party. Nobody pays for dinner at a party.
+END Bettina left early
+
+== nice
+> People tell you it was nice. One of Oscar's aunts tells you twice.
+{fixed_him} > Bettina finds you over by the cake. "So he was broken," she says. You tell her that's not what you meant. "I know what you meant," she says.
+{nine} [remember bettina_laughed]
+{nine} WOMAN amused: I told him to fix that thing for nine years, and she tells him one time and he does it.
+{!nine & !he_left & !froze} WOMAN neutral: That was really short, so, you know. Thank you.
+{he_left & !loud} > "I told you he'd go check on the food," Bettina says.
+{loud} > People keep yelling "SIX DEGREES!" at Oscar on their way to the bar.
+{again} WOMAN sarcastic: "Here we go again," huh? That's cute.
+{gushed} OSCAR warm: You said she's honest, though. And she is! She's so honest, it's terrible.
+{froze} DEV warm: You know you stood there for like five seconds? It was fine. It was like a normal amount of time.
+{!froze} DEV sad: I'm just saying, you should've done Reno.
+{!loud} LATER: By the time they cut the cake, nobody can remember what you said, and you can't either. But everybody was glad you got up there.
+{loud} LATER: By the time they cut the cake, "six degrees" is the only part anybody remembers, and that goes for you, too. But everybody was glad you got up there.
+END Everybody said it was nice

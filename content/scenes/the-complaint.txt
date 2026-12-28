@@ -1,0 +1,359 @@
+title: The Complaint
+id: the-complaint
+region: auditory
+role: colleague
+level: 1
+minutes: 5
+skills: calm, empathy, notice, judgment
+cast: customer(Ms. Varley: glasses coat)
+set: store, day
+notes: none
+logline: A woman's blender blew up and got beet soup all over her mom's eightieth birthday. She just put it on your counter, and she's furious.
+before: You work at the customer service desk in a big department store. When nobody else can fix something, they send the person to you. Last week your manager told you to stop making exceptions to the rules.
+goal: You want her to stop yelling, and you want her to walk out feeling like somebody actually helped her.
+whatif: In this one, you work at the customer service desk in a big store.
+principle: Listen first, then fix it yourself
+why: When somebody's yelling at you, a lot of the time they're checking if anybody's listening. If the first half a minute is about what happened to them, the refund part goes faster. And if you can fix it, fix it. Don't send them to one more person.
+takeaway: She came in about a blender. Nobody had asked her about the party.
+mission: Next time somebody complains to you, about anything, ask one question about what happened before you try to fix it.
+ifthen: When somebody's been sent from desk to desk | I'll be the last one they have to talk to
+---
+
+== start
+(wide)
+SPARE CUSTOMER
+rude furious: Excuse me? What did you just say to me?
+huh angry: What? I can't hear you.
+nice tired: Okay. Thank you. I'm just really tired.
+ask annoyed: I don't know! I'm not the one who works here!
+joke cold: I'm not really in the mood.
+off confused: What does that have to do with my blender?
+quiet angry: Hello? Are you going to say anything?
+--
+[sound bell]
+[show bag counter]
+[show spill counter]
+CUSTOMER furious: Are you the one I talk to? Because I've been to three different people already, three, and nobody can help me! And the kitchen people said it was you, so is it you?
+> She just dropped a wet shopping bag on your desk. There's a blender in it. She tried to rinse it, and it's still dripping something pink. There's some on her coat, and there's still a little on her glasses.
+GUT ask for her receipt | say sorry | tell her to relax | ask what happened
+?9 "So is it you?" she's yelling, and everybody in line is watching. What do you say?
+* "Okay. What happened?" <ask>
+  ~ tell me what happened | what's going on | start from the beginning | what can I do for you
+  = calm 3, empathy 1; customer -1; +what_happened
+  CUSTOMER furious: No, is it you, though? Because I'm not telling this one more time to somebody who can't do anything!
+  > You tell her it's you. She looks at your name tag to make sure.
+  # That's a good question, and it's almost always the right one. But she'd just asked you something, and she's told this story to three people already.
+* "Yep, it's me." <invite>
+  ~ you've come to the right place | I'm the one | yes, that's me | you can stop looking, it's me
+  = calm 3, empathy 2, courage 1; customer +2; +thats_me
+  CUSTOMER angry: Okay, well, good. Finally!
+  > She was all ready for you to send her somewhere else.
+  # She asked you one thing, and you said yes. She's been going from desk to desk for an hour, and you're the first one who did.
+* "Take a second, and then tell me." <comfort>
+  ~ take a breath | slow down for me | it's okay, just breathe | one thing at a time, ma'am
+  = calm 2, empathy 1; customer -2; +told_calm
+  CUSTOMER furious: No, don't tell me to calm down! This is me calm! What's your name? No, really, what's your name?
+  > You tell her. She gets a pen out of her purse and writes it on her hand. Then she starts from the beginning.
+  # You said it nicely, too. But she asked you a question, and what she heard was "calm down." That never works on anybody.
+* "Sure, let me see your receipt." <interrogate>
+  ~ can I see your receipt | when did you buy it | what's your order number | name and zip code please | do you have your receipt
+  = calm 2, empathy 0, notice 0; customer -1; +receipt
+  CUSTOMER furious: My receipt? I have soup on my ceiling! Are you even listening to me? I have soup on my ceiling!
+  # You were being quick, and she's been waiting for an hour. But you went right to the paperwork, and you don't even know what happened yet.
+*! "Oh my god, I'm sorry." <apologize>
+  ~ I'm really sorry about this | oh no that's terrible | I apologize for the inconvenience
+  = calm 1, empathy 1; customer -1; +sorry_early
+  CUSTOMER angry: For what? You don't even know what happened!
+  # She's right. You said sorry before you knew what it was about, so it didn't count for much.
+--
+
+== borscht
+(close CUSTOMER)
+{thats_me} > She puts her purse down. She's staying.
+{what_happened} > She takes a big breath, like she's about to say it for the fourth time, because she is.
+{receipt} [show receipt counter]
+{receipt} > She slaps a wet receipt down on the counter. It's pink. You don't pick it up.
+{told_calm} > The guy behind her takes a step back.
+{sorry_early} > You said it with both your hands up. Now you put them down.
+CUSTOMER angry: It was my mother's eightieth birthday. Her eightieth! I had twenty-two people coming. And I'm making the soup, and this thing just blew up. The lid just, it's gone, I don't even know where it went!
+CUSTOMER angry: It's on the ceiling! It's on the cat! And it's beets, so it doesn't come out! It's in my mother's hearing aid!
+> The party was yesterday. The guy in line behind her starts laughing, and he turns around so she won't see.
+?type There's beet soup in her mom's hearing aid, and you're trying really hard not to laugh. What do you say?
+* "Oh no. Is your mom okay?" <ask>
+  ~ was anyone hurt | is everybody okay | how's your mom doing | did it burn anyone
+  = empathy 3, notice 2, calm 1; customer +2; +asked_mom
+  CUSTOMER surprised: She... yeah. Yeah, no, she's fine. It wasn't hot yet.
+  CUSTOMER tired: She thought it was hilarious, actually. She was like, best birthday ever.
+  # You're the fourth person she's talked to today, and the first one who asked about her mom. That's what got her to slow down.
+* "Did you ever find the lid?" <ask>
+  ~ where did the lid go | is the lid still missing | what happened to the lid | was the lid on all the way
+  = notice 2, judgment 1; customer -1; +the_lid
+  CUSTOMER annoyed: No! I did not find the lid! Why, is that how you're gonna get out of this? Because I don't have the lid?
+  # You were listening, and she'd just said it. But she's been to three desks today, and everybody had a reason. To her, that sounded like the next one.
+* "Wait, on the cat? What did the cat do?" <joke>
+  ~ haha the cat | poor cat | sorry, the hearing aid | I can't help laughing | okay that's kind of amazing
+  = empathy 2, notice 3, courage 2; customer +2; +the_cat
+  > She just looks at you.
+  CUSTOMER annoyed: What do you mean, what did she do? She's pink! She's a pink cat!
+  > Then she puts her hand over her mouth. You can't tell if she's going to cry or laugh, and she can't either.
+  # You picked the one funny part, and you asked like you really wanted to know. That was a risk. She's been so mad all day that she hadn't noticed it's kind of a funny story.
+* "Do you want a new one, or do you want your money back?" <fix>
+  ~ I'll get you a replacement | let me refund that for you | we'll take care of this right away | I can swap it for you
+  = judgment 1, calm 2, empathy 0; customer +0; +offered
+  CUSTOMER angry: I don't want a new one! Why would I want a new one? I'm not having another one of those things in my house!
+  # That's the right question, about two minutes early. She isn't done telling you what happened.
+--
+{asked_mom} > She takes her glasses off and looks for a clean part of her coat to wipe them on. There isn't one.
+{offered} > She takes her glasses off to wipe them. She makes it worse.
+{the_cat} > She takes her glasses off and wipes her eyes with the back of her hand. Now it's on her face, too.
+{the_lid} > She turns the blender around so you can see where the lid goes. The little arrow on it is snapped right off.
+CUSTOMER tired: And I was up at five in the morning! I made the soup, and I made the cake, and I set up all the chairs, and you know what my brother did? He brought a balloon.
+CUSTOMER hurt: One balloon! And my mother sat next to him the whole time! Like, the whole time!
+
+== balloon
+? She came in about a blender, and now she's telling you about her brother. What do you say?
+* "And where was he when it blew up?" <ask>
+  ~ was he even helping | did he help you clean it up | what was he doing the whole time | did your brother do anything
+  = empathy 1, notice 2; customer +0; +fed_it
+  CUSTOMER furious: On the couch! With my mother! Eating the crackers I bought!
+  > Now she's yelling again. The whole line's leaning in.
+  # You were on her side, and she liked that. But she'd just gotten down to the sad part, and you handed her something to be mad about again.
+* "So you did all of that by yourself, for twenty-two people?" <reflect>
+  ~ you did everything | that's so much work | you were up at five | five in the morning, wow
+  = empathy 3, notice 2; customer +3; +counted
+  > For a second it looks like she's going to cry. Then she doesn't.
+  CUSTOMER tired: It was twenty-three, actually, cause he brought a date.
+  # She did a ton of work, and you noticed, and you said it. It doesn't sound like anybody said it to her yesterday.
+* "I bet your mom knows who did all the work, though." <comfort>
+  ~ I'm sure your mom had a great day | I'm sure she appreciated it | it's the thought that counts | at least you were all together
+  = empathy 1, calm 1; customer -2; +she_knows
+  CUSTOMER hurt: You know what she said to me when everybody left? She goes, wasn't that nice of your brother to come?
+  # You'd want that to be true. She was there, though, and you weren't.
+* "What kind of balloon?" <ask>
+  ~ what was on the balloon | was it at least a nice balloon | what did the balloon look like
+  = notice 3, empathy 3; customer +3; +eight
+  CUSTOMER annoyed: It was one of those big shiny number ones, you know? It was like, an eight.
+  > You wait for her to say what the other number was.
+  CUSTOMER annoyed: No, that's it, that's the whole thing! She's eighty and he brought her an eight!
+  [CUSTOMER laugh]
+  # She'd said "one balloon" twice. You asked about the thing that was bugging her the most, and she's been dying to tell somebody since yesterday.
+--
+
+== day_forty
+{counted} > She puts both hands on the counter for a second. Then she looks at the bag. Okay. The blender.
+{eight} > You both look at the bag for a second. Okay. The blender.
+{fed_it} > It takes her a minute to come back down. Then she pushes the bag closer to you. Okay. The blender.
+{she_knows} > She doesn't say anything for a while. Then you both look at the bag. Okay. The blender.
+{!receipt} [show receipt counter]
+{!receipt} > She finds the receipt in her coat pocket. It's pink, too.
+{receipt} > You pick up the pink receipt.
+> She bought it forty-one days ago. You can only return things for thirty days, and there's a sign that says so, right behind your head. She's reading it.
+> Your manager's at lunch. Last week he told you no more exceptions. That was after you took back a tent from a guy who'd been camping in it all summer.
+?key She's eleven days too late to return it, and the thing blew up on her. What do you tell her?
+* "I'm gonna send this to the company, and they're gonna pay you." <fix>
+  ~ I'll file a claim for you | the manufacturer has to pay for this | I'll get the company to refund you | let me go after the people who make it
+  = judgment 1, courage 1, empathy 1; customer -1; +sent_off
+  CUSTOMER tired: So when's that, like in a month?
+  > You write down her number. It's the fourth time today she's told somebody her number.
+  # You'd really do it, and they really should pay. But she's been told all day that it's somebody else's job, and now it's somebody else's job, plus shipping.
+* "Forget the sign. I'm just gonna do it." <act>
+  ~ full refund, I don't care about the date | I'm refunding it, somebody needs to look at that thing | I don't care how many days it's been | that's not a normal return, here's your money
+  = judgment 3, empathy 2, courage 2; customer +3; +kept
+  CUSTOMER suspicious: Wait, you can do that? The sign says thirty days.
+  YOU: The sign's for people who changed their mind. I'm keeping this thing, too. I'm gonna send it to the people who make it.
+  CUSTOMER surprised: Oh. Really? Okay.
+  # Your manager's going to ask you about it, and you've got a good answer. She didn't have to go talk to one more person.
+* "Let me get my manager. I want him to see this thing." <deflect>
+  ~ let me see if my manager will approve it | I just need a signature | I'll get somebody who can say yes | give me five minutes to ask
+  = judgment 1, empathy 1; customer -2; +waited
+  CUSTOMER tired: Everyone's at lunch! I've been here for an hour and everyone's been at lunch!
+  > So she waits at the end of your counter while you help the people behind her. Half an hour later he comes back, and he signs the form without even reading it.
+  # You were on her side, and you wanted to do it right. But you knew where he was, and you were already sure. She waited half an hour for somebody who didn't even look at it.
+* "I can do store credit right now, no form, no manager." <invite>
+  ~ I'll put it on a gift card | how about store credit | I can give you a credit for the full amount | that's the fastest thing I can do
+  = judgment 2, calm 2; customer -1; +credit
+  CUSTOMER tired: So I have to come back here.
+  > She takes it, though. She folds it in half, and she doesn't look at how much it's for.
+  # It was quick, and you could do it without asking anybody. But she's been to four desks today, and you just gave her a reason to come to a fifth.
+* "It's thirty days, and you're at forty-one. There's nothing I can do." <honest>
+  ~ it's past the return window | my hands are tied | that's the policy, I'm afraid | I can't, it's only thirty days
+  = candor 1, judgment 0; customer -3; +by_the_book
+  {offered} CUSTOMER angry: You said you could put the money back on my card! You literally just said that!
+  {!offered} CUSTOMER numb: Right. No, yeah, of course there isn't.
+  {!offered} > She says it really quietly. It was easier when she was yelling.
+  # You told her the truth about the rule. But that rule's for people who changed their mind about a toaster, and you both know this isn't that.
+--
+{by_the_book} -> bag
+{customer<=-3} -> about_you
+-> door
+
+== bag
+[show bag hand CUSTOMER]
+> She waits a second to see if you're going to say anything else. Then she picks the bag up, and it drips on her shoes.
+? She's about to walk out with a broken blender and no money. What do you do?
+* "Wait, let me carry that out for you, it's dripping." <act>
+  ~ let me help you with the bag | I'll get the door for you | I'll walk you to your car | here, let me take that
+  = empathy 2; customer -1; +carried_it
+  [hide bag]
+  > She lets you. You put it in her trunk, next to a big shiny balloon.
+  # You wanted to do something, and that was something. She drove away with a broken blender, and it's really well packed.
+* "Wait. Come back here a second." <own>
+  ~ hold on, that's not right | you know what, forget the rule | I changed my mind, I'll refund it | wait, let me fix this
+  = judgment 3, repair 3, courage 2; customer +4; +changed
+  [show bag counter]
+  YOU: I'm giving you your money.
+  CUSTOMER suspicious: You just said you couldn't.
+  YOU: I know. But it blew up. That's not a normal return.
+  {customer<=-3} CUSTOMER cold: Yeah. That's what I've been trying to tell you.
+  {customer>=-2} CUSTOMER relieved: No! It's not! Thank you!
+  # You gave her the easy answer first, and it bugged you, and you fixed it while she was still standing there. That counts.
+* "Wait, give me your number. I'll see what I can do tomorrow." <invite>
+  ~ I'll call you | let me work on it and call you | write down your phone number | I'll ask about it and get back to you
+  = judgment 1, empathy 1; customer -1; +took_number
+  CUSTOMER tired: The kitchen lady said that, too.
+  > She doesn't give you her number.
+  # You weren't just saying it. But you could've done it right then, and she's heard that one today.
+* "I'm sorry. I hope your mom had a good birthday." <withdraw>
+  ~ say have a nice day | let her leave | tell her sorry again | I'm really sorry about all this
+  = judgment 0, empathy 1; customer -2
+  CUSTOMER cold: It's on the ceiling.
+  # You felt bad, so you were nice. It still feels bad, and that's probably because you know it's not fair.
+--
+{changed} -> door
+-> forty_one
+
+== door
+[music tender]
+{kept} [hide bag]
+{kept} > You put the blender under your counter. There's a pink ring where it was.
+{sent_off} [hide bag]
+{sent_off} > You put the blender in a box for the company, and you write her name on it.
+{credit} > She tries to put the store credit in her purse, and her hands are still pink, so now that's pink, too.
+{waited} > So that's done. She's been here an hour and a half.
+{changed} > The money goes back on her card. You both watch the little machine do it.
+CUSTOMER embarrassed: Look, I'm sorry. I just came in here wanting to yell at someone, and you were like, standing there.
+{told_calm} CUSTOMER embarrassed: And I know you told me to calm down. I know. I just really hate it when people say that.
+{!told_calm & asked_mom} CUSTOMER warm: And you asked about my mom. Nobody else even asked about my mom.
+? She's got her keys out, and she just kind of said sorry. What do you say?
+* "I think you're mad at your brother." <lecture>
+  ~ you should talk to your brother | tell him that, not me | you need to talk to your family | have you tried telling them that
+  = candor 1, notice 1; customer -1; +talk_to_him
+  CUSTOMER neutral: Yeah. Maybe.
+  # You're probably right. But she's been thinking about that conversation since yesterday, and now she's got to think about it in the car, too.
+* "Wait, didn't you say you made a cake? How was it?" <ask>
+  ~ tell me about the cake | did the cake survive | did you guys at least get to eat the cake | what kind of cake was it
+  = notice 3, empathy 2; customer +2; +cake
+  CUSTOMER surprised: Oh, honey, it's got like seven layers, it takes me two days to make that thing.
+  > Then she stops.
+  CUSTOMER surprised: Oh my god. It was in the other room, and we never even... it's still in the box!
+  # She only said it once, when she was yelling, and you remembered. Everybody forgot about the cake, even her.
+* "I mean, you were really good at it." <joke>
+  ~ ten out of ten | I get yelled at all day, that was a good one | nice yelling though | best one this week
+  = calm 2, empathy 3, courage 1; customer +3; +good_at_it
+  [CUSTOMER laugh]
+  CUSTOMER amused: Oh my god, I practiced in the car.
+  # She was starting to feel bad about it, and you let her off the hook. Now she gets to leave laughing.
+* "It happens. Have a good rest of your day." <minimize>
+  ~ no problem at all | it's fine, happens all the time | have a great day | thank you for shopping with us
+  = calm 2, empathy 1; customer -1; +have_a_good_day
+  CUSTOMER neutral: Okay. You too.
+  # That's a nice thing to say, and it's what you say to everybody. She had something else to say, though, and that kind of closed it.
+--
+{kept & cake & !the_lid} -> seven_layers
+{kept & good_at_it & !the_lid & !she_knows} -> seven_layers
+-> four_stars
+
+== about_you
+> You're all done, but she's not leaving.
+CUSTOMER cold: Okay, so who do I talk to if I want to complain about somebody?
+YOU: About who?
+CUSTOMER cold: About you.
+? She's got her answer about the blender, and she's still standing there with a pen. What do you say?
+* "Yeah, that's fair. I should've given you the money right away." <own>
+  ~ I should have said yes right away | I'm sorry about the refund | I should've fixed it faster | that's on me, I made you wait
+  = repair 2, calm 1; customer +0; +wrong_sorry
+  CUSTOMER cold: It's not about the money.
+  > She waits. You don't know what it's about, and she can tell.
+  # You owned something, and you didn't argue. It just wasn't the thing. She'd been telling you about a party the whole time.
+* "Yeah, that's fair. I wasn't really listening to you." <own>
+  ~ you're right, I was rude | I'm sorry, I handled that badly | that's fair, I should've listened to you | I messed that up
+  = repair 3, calm 2, courage 1; customer +4; +owned
+  CUSTOMER surprised: Oh. Okay. I wasn't expecting that.
+  > She thinks about it for a second, and then she says never mind.
+  # You didn't explain, and you didn't argue. She told you about the worst party of her life, and you'd been thinking about a receipt.
+* "Okay. Here's the form." <comply>
+  ~ here you go | you can fill this out | okay, that's your right | the number's on the receipt
+  = calm 2, repair 0; customer +0
+  [show papers counter]
+  > She fills it out right there at your counter. She uses both sides.
+  # You stayed polite, and that's something. But she just told you she's upset with you, and you didn't ask her why.
+* "What did I do?" <ask>
+  ~ can I ask what I did | what's wrong, I thought we fixed it | tell me what I did wrong | did I do something
+  = calm 1, candor 1, repair 0; customer -2
+  {told_calm} CUSTOMER furious: You told me to calm down!
+  {!told_calm} CUSTOMER furious: You didn't listen to one single thing I said!
+  # It's a fair question, and maybe you really don't know. But now she's got to explain it, and explaining things to people is all she's done today.
+--
+{owned} -> four_stars
+-> both_sides
+
+== seven_layers
+[CUSTOMER exit]
+[music hopeful]
+[show envelope counter]
+> A week later there's an envelope for you at the desk. It says, "To the person I yelled at."
+[show photo counter]
+{cake} > There's a picture in it. It's her and her mom in the kitchen, and they're finally eating the cake. The cat's on the table, and there's a big pink stain on the ceiling.
+{!cake} > There's a picture in it. It's an old lady in a kitchen, holding a pink cat, and there's a big stain on the ceiling. On the back it says, "She won't let me paint over it."
+{eight} > The balloon's in the picture, too. It's still just an eight.
+{counted} > On the back it says, "23 people. I counted again."
+{asked_mom} > There's a note, too. "She wants the soup again next year," it says. "I told her we'll see."
+{the_cat} > There's a note, too. "The cat's name is Pickles," it says. "She's still pink. She's fine."
+LATER: Your manager asks why you took back a blender after forty-one days, so you show it to him. He looks at what's left of it for a while. "Don't make it a habit," he says. You keep the picture under the counter.
+END She sent you a picture
+
+== four_stars
+[CUSTOMER exit]
+> You can see the parking lot from your desk. She gets in her car, and she sits there for a while before she drives away.
+{owned & told_calm} > She never filled out a complaint. Your name's still on her hand, though.
+{owned & !told_calm} > She never filled out a complaint.
+{waited & !cake} > She got her money back. It took her an hour and a half, and a signature from a guy who never even looked up.
+{sent_off} > You did send the blender to the company. They wrote back that it's being looked into.
+{credit & !cake} > The store credit's on the seat next to her. You don't think she's going to use it.
+{the_cat} > She calls somebody before she leaves. You can kind of read her lips. "Pink," she's saying. "Pink!"
+{have_a_good_day} > You told her to have a good rest of her day. She's still got soup on her ceiling.
+{talk_to_him} > She picks up her phone, and she looks at it, and she puts it down again.
+{good_at_it} > She waves at you on her way out of the parking lot.
+{kept} > On Monday your manager asks you why you took back a blender after forty-one days. You show it to him, and he says, "Okay, yeah."
+{cake} LATER: The next week she's back, for a kettle this time. "We ate the cake, by the way," she says. "It was still good."
+{!cake} LATER: About a week later you're in the shower, and you think, wait, she said she made a cake, too. Did anybody ever eat the cake?
+END It got taken care of, mostly
+
+== both_sides
+[CUSTOMER exit]
+[music none]
+> On Tuesday your manager reads her complaint to you, out loud. It's two pages long.
+{told_calm} > The first line is, "I was told to calm down."
+{the_lid} > "They asked me where the lid was," it says. "If I knew where the lid was I would not be there."
+{fed_it} > "They asked me about my brother in front of everyone," it says.
+{wrong_sorry} > "They said sorry for the wrong thing," it says. You read that line twice.
+{sent_off} > "They said a company would pay me," it says. "What company?"
+{waited} > There's a whole paragraph about your manager being at lunch. He reads that part really fast.
+{credit} > "They gave me a coupon," it says. "I do not want to come back to this store."
+> He says she got what she came for, so what happened? You don't really know what to tell him.
+LATER: You have to watch a training video about listening to customers. It's forty minutes long. The whole time you're thinking, it was her mom's birthday, and I could've just listened to her.
+END She filed a complaint about you
+
+== forty_one
+[music none]
+{!carried_it} [show bag counter]
+{!carried_it} > She gets almost all the way to the door, and then she comes back and puts the bag on your counter again. She says it's not her blender anymore.
+[CUSTOMER exit]
+{carried_it} > When you come back in, there's a pink trail all the way from your counter to the door.
+{thats_me} > When she got here, she thought she'd finally found the right person.
+{counted} > She cooked for twenty-three people, and then it all ended up on the ceiling, and you told her there was nothing you could do.
+{the_cat} > You keep thinking about the cat.
+{took_number} > You did ask about it the next day. You didn't have her number.
+> You wipe down the counter. The pink doesn't really come out.
+LATER: She posts a picture of the ceiling online, and a lot of people share it. The store sends her a card with a coupon in it. The coupon's good for thirty days.
+END You said no because of eleven days

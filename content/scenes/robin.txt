@@ -1,0 +1,358 @@
+title: Robin
+id: robin
+region: tpj
+role: citizen
+level: 1
+minutes: 5
+skills: repair, perspective, notice, calm
+cast: teen(Robin: short hoodie), cal, man(Robin's dad: coat)
+set: livingroom, evening
+notes: none
+logline: Your son's friend Robin goes by "they." You just said "her," right in front of them.
+before: Cal's your son. He's 15, and he hasn't brought anybody new home all year. Tonight Robin's here for the first time. Robin's nonbinary, so it's "they," not "she" or "he." Cal told you twice, and he's a little nervous about how this is gonna go.
+goal: You want Robin to feel okay at your house, so Cal keeps bringing friends home.
+principle: Fix the word and keep going
+why: Everybody slips up. If you fix it fast, it takes two seconds. If you do a long apology, now they have to make you feel better, and their dinner's getting cold. And it's always up to them who else gets to know.
+takeaway: If you get somebody's word wrong, fix it and keep talking. And let them pick who hears it.
+mission: If there's a name or a pronoun you keep getting wrong, say it out loud in three normal sentences when you're by yourself. The car's good for this.
+ifthen: When I get somebody's name or pronoun wrong | I will fix the word and finish what I was saying
+---
+
+== start
+SPARE TEEN
+rude hurt: Okay. Wow. I can just go home.
+huh confused: Um, what?
+nice neutral: Oh. Thanks. I'm good, though.
+ask neutral: Um, I don't know. Cal, do you know?
+joke amused: Ha. Okay.
+off confused: Is that about the bridge?
+quiet nervous: Um. Should I like, go?
+--
+(wide)
+[CAL sit]
+[TEEN sit]
+[show plate table]
+TEEN stern: This one's bent, we can't use this one.
+CAL neutral: It has to hold ten pounds by Friday, and right now it can't even hold itself up.
+> Cal and Robin are building a bridge out of dry spaghetti, and there's glue on everything, so it's tacos on the couch. Robin goes by "they," and you've been practicing it in your head all week.
+YOU: Hey Cal, ask her if she wants hot sauce.
+> Cal stops chewing.
+(close TEEN)
+?type You just said "her." Robin's looking down at their plate. What do you do?
+* "Them. Sorry. I'm old, I'm still learning." <defend>
+  ~ this stuff is hard for people my age | I grew up with he and she | it's a lot to remember | give me time, I'm old | it's confusing for me | be patient with me
+  = repair 1, calm 1, candor 1; teen -2, cal -2; +aged
+  TEEN neutral: Sure. No, yeah, no rush.
+  CAL embarrassed: You figured out the whole parking app.
+  # You fixed it, and you were humble about it. But now it's about how hard it is for you, and Robin has to tell you there's no rush. They came over for tacos.
+* Get up and hand Robin the hot sauce. <withdraw>
+  ~ pretend it didn't happen | ignore it | say nothing | move on quickly | act normal | pass the hot sauce over
+  = calm 2, perspective 1; teen -1; +skipped
+  TEEN neutral: Thanks.
+  > Cal looks at you. He noticed.
+  # You didn't want to put Robin on the spot. But everybody heard it, and now Robin doesn't know if it was an accident or if you just don't believe in it.
+* "Them. Sorry, Robin." <own>
+  ~ sorry, them | them, sorry | oh, sorry, them | sorry robin
+  = repair 3, calm 2, perspective 2; teen +1, cal +1; +saidsorry
+  TEEN neutral: It's okay.
+  > Everybody looks at Robin, and Robin looks at their taco.
+  # That's quick, and it's kind, and Robin's glad you caught it. The only thing is, now they have to say "it's okay" with their mouth full.
+* "Them! Ask them. It's the green one." <own>
+  ~ I mean them | ask them, I mean | ask them, my mistake | they. do they want hot sauce
+  = repair 3, calm 3, perspective 2; teen +2, cal +1; +fixed
+  TEEN warm: Wait, is it the really green one?
+  > It is the really green one. Everybody goes back to eating.
+  # It came out kind of loud, and it was fine. You fixed it and moved on. Robin didn't have to forgive you or explain anything. They just got hot sauce.
+* "Them. I'm sorry, Robin. I've been practicing all week." <apologize>
+  ~ I'm so so sorry | I feel terrible | please forgive me | I'm the worst | I've been practicing, I really have
+  = repair 2, candor 1; teen -1, cal -1; +gushed
+  TEEN nervous: It's okay. No, it's fine. Really, you're fine, don't worry about it.
+  > You tell them how you've been practicing in the car. Robin's taco is falling apart in their hand.
+  # You fixed it, and it's sweet that you practiced. But it was a big sorry for a small thing, and now Robin has to make you feel better.
+--
+{aged} > Nobody says anything for a while. You can hear everybody chewing.
+{fixed} > A piece falls off the bridge all on its own, and they both yell at it.
+{saidsorry} > Cal starts chewing again.
+{gushed} > Robin tells you two more times that it's fine. Then it gets quiet.
+{skipped} > Robin eats really fast after that. It gets quiet.
+
+== talk
+> The bridge is hanging upside down between two chairs.
+CAL tired: Can we please talk about something that's not the bridge? It's been like three hours.
+? Robin's never been here before, and Cal's sick of the bridge. What do you say?
+* "My cousin's kid is nonbinary, too." <disclose>
+  ~ I know someone else who's nonbinary | my niece has a friend who is | I'm very supportive of all that
+  = candor 1; teen -1, cal -1; +cousin
+  TEEN amused: Oh. Cool. Tell them I said hi, I guess.
+  # You're trying to say you're okay with it. But it's kind of about you, and Robin hears that one a lot.
+* "Is Robin short for something?" <ask>
+  ~ is that your real name | what's robin short for | is robin a nickname | how do you get robin
+  = notice 1; teen -3, cal -2; +shortfor
+  TEEN cold: No.
+  > Cal puts his taco down.
+  # You'd ask anybody that. But for Robin it means, "what were you called before," and there's a reason they don't say that one anymore.
+* "Why's it upside down?" <ask>
+  ~ how does the bridge work | why did you build it like that | show me the bridge | what are the triangles for
+  = notice 2, perspective 2; teen +2, cal -1; +bridge
+  [TEEN point]
+  TEEN excited: Oh! Cause the glue dries way better if it's hanging! Everybody else did an arch, and they're all gonna die.
+  CAL neutral: The bridges.
+  TEEN excited: Yeah, the bridges. The bridges are gonna die.
+  > Cal puts a pillow over his face.
+  # Robin could talk about that bridge all night, and it was nice of you to ask. But Cal had just begged for anything else, and he's in this, too.
+* "I could never build something like that." <praise-person>
+  ~ you guys are so creative | that's amazing | wow, great job | you're so talented | very impressive
+  = perspective 2, notice 1; teen +0, cal +0
+  TEEN warm: Thanks.
+  CAL tired: It's mostly math.
+  # That was nice. But you could say that about anything, so there's not much for them to say back.
+* "So how'd you two meet?" <ask>
+  ~ how do you know each other | do you guys have a class together | who had the idea for this
+  = perspective 3, notice 3; teen +3, cal +1; +pencil
+  TEEN amused: He lent me a pencil in like September, and I still have it.
+  CAL surprised: You still have that?
+  # It's not about the bridge, and it's not about Robin being nonbinary, either. It's about both of them. Now Robin's telling a story, and Cal's never heard it.
+--
+
+== plates
+[set kitchen evening]
+SPARE CAL
+rude annoyed: Okay, see, that's what I'm scared of.
+huh confused: What?
+nice embarrassed: Okay. Can you just be normal, though?
+ask tired: I don't know. I'm not Robin.
+joke nervous: Please don't do that in front of them.
+off confused: What does that have to do with anything?
+quiet nervous: Hello? Are you listening?
+--
+[CAL lean]
+> A little later Cal comes into the kitchen with the plates. It's just you and him.
+{fixed} CAL neutral: The hot sauce thing was fine, by the way.
+{saidsorry} CAL neutral: The hot sauce thing was fine, by the way.
+{gushed} CAL embarrassed: You did like a whole speech.
+{skipped} CAL annoyed: You can't just act like it didn't happen. They heard you.
+{aged} CAL annoyed: You're not even that old. You only say that when you mess up.
+{shortfor} CAL embarrassed: And you can't ask people what their name's short for. Like, ever.
+{cousin} CAL tired: And please don't talk about your cousin.
+CAL nervous: Okay, so Robin's dad is coming to get them, and he says "she," cause he doesn't know yet. So just, please don't say anything. Like, don't try to help.
+{cal_tells_you:told} CAL nervous: And you told Grandma about me, so. Please.
+{cal_tells_you:kept} CAL neutral: You didn't tell Grandma about me. So like, do that again.
+? He carried the plates in just to tell you that. What do you say?
+* "Is Robin safe over there?" <ask>
+  ~ is Robin okay with him | is it bad at robin's house | does he hurt them | are they scared of him | should I be worried
+  = notice 2, perspective 1; cal -1; +safe
+  CAL annoyed: Yeah, it's not like that. He just doesn't know. Can you please not make it a thing?
+  # It's a serious question, and it's good that you'd ask it. But Cal told you what he needed, and he's got about two minutes. He still doesn't know what you're going to say at the door.
+* "So do I say 'she'?" <ask>
+  ~ what should I call them in front of him | so what should I call them | how should I handle it | what would they like me to do | so what do I say
+  = perspective 3, notice 3; cal +3, teen +1; +plan
+  CAL relieved: Just say "Robin." Don't say he or she or anything, just say Robin. He thinks it's a nickname.
+  # It sounds bad, and it's exactly the right question. You've got about two minutes till that doorbell, and you didn't know what to say. Cal did.
+* "I could talk to him. He'd want to know." <fix>
+  ~ somebody should talk to him | I could have a word with him | that's not okay | I'll say something | that's awful, someone should tell him
+  = perspective 1; cal -2; +talk_to_him
+  CAL afraid: No! Nobody should talk to him! That's literally what I'm saying!
+  # You might be right about the dad. You'd want to know, too. But you won't be in the car with him after, and Robin will.
+* "But you said it's always 'they.'" <honest>
+  ~ wait, I thought it was always they | but you told me they | so which one is it | now I'm confused
+  = candor 2, perspective 1; cal -1
+  CAL tired: It is always they. They just can't say it at home yet.
+  # It's okay to be confused. It's Robin's word, so Robin gets to pick who knows about it.
+* "Okay. I won't say a word." <comply>
+  ~ my lips are sealed | I'll just stay in here when he comes | I'll hide in the kitchen | I won't come to the door | I'll stay out of it
+  = calm 2, perspective 2; cal +0
+  CAL confused: No, that's so much weirder. You have to answer the door.
+  # That's what he asked for, and you said yes right away. But you have to open that door and say something, and neither of you knows what it is yet.
+--
+
+== door
+[set hallway evening]
+SPARE MAN
+rude surprised: Whoa. Okay. Long day?
+huh confused: Sorry, what was that?
+nice warm: Oh, thanks. That's nice of you.
+ask neutral: Good, good. Just tired. Is she coming?
+joke amused: Ha. Yeah. So, is she ready?
+off confused: Uh, okay. I'm just here to pick up my kid.
+quiet confused: Hello? Is this the right house?
+--
+[show shoes floor]
+[TEEN kneel]
+[CAL stand]
+[sound doorbell]
+[MAN enter]
+(close MAN)
+MAN warm: Hey, how's it going? Is she ready?
+> It's Robin's dad. He's still in his work clothes. Robin's in the hall behind you, looking for their other shoe, and Cal's helping. They both go really quiet.
+{plan} > Cal told you what Robin wants. No "he," no "she," no "they." Just "Robin."
+{!plan & !talk_to_him} > Cal said please don't say anything. Robin's dad doesn't know.
+{talk_to_him} > Cal's looking right at you. He's shaking his head, really small, so only you can see it.
+GUT "she" | "they" | "Robin" | smile and nod
+?key12 Robin can hear you. What do you say to Robin's dad?
+* "Hey! Yeah, she'll be right out." <comply>
+  ~ she's coming | she's just getting her shoes | yes, she's ready
+  = perspective 2, calm 3; teen +0, cal +0; +saidshe
+  TEEN neutral: Coming.
+  > Robin looks at you on their way past. They don't look mad.
+  # You told a small lie so Robin's ride home would be a normal ride home. It worked. There was one that didn't have a "she" in it, though.
+* "Hey! Come on in. You want a taco?" <invite>
+  ~ come in for a minute | are you hungry | come see the bridge | you want some dinner
+  = calm 2, perspective 1; teen -1, cal -1; +taco
+  MAN happy: Oh, man, I'd love a taco.
+  TEEN nervous: Dad, no. We gotta go. I have homework.
+  > He says "she" four more times while Robin's tying one shoe.
+  # You were being a good host. But every extra minute he's here, Robin has to stand there and hear "she" and act like it's fine.
+* "Hey! Robin, did you find your shoe?" <deflect>
+  ~ almost, robin's just looking for a shoe | Robin's coming | Robin will be right out | just a second, Robin's almost ready | I just say Robin
+  = perspective 3, calm 3, notice 2; teen +3, cal +2; +justrobin
+  MAN amused: It's always the shoes.
+  TEEN relieved: Found it!
+  # You just used their name. You didn't have to lie, and you didn't tell him anything Robin hasn't told him.
+* "Hey! They're just getting their shoes on." <honest>
+  ~ they're coming | they are almost ready | I make a point of saying they | it's they, actually
+  = candor 1; teen -4, cal -3; +outed
+  MAN confused: They?
+  > He looks past you, at Robin.
+  TEEN afraid: I'm here! I'm ready. Dad, let's go.
+  # You worked so hard on that word, and at your house it's the right one. But Robin's dad didn't know, and Robin was supposed to be the one to tell him.
+*! Just smile and hold the door open. <wait>
+  ~ say nothing | I just smile | I let Robin answer
+  = calm 2, perspective 2; teen +0; +smiled
+  MAN confused: Okay! Hi!
+  TEEN neutral: I'm here, I'm here.
+  # You didn't give anything away. Robin just had to do the talking, and they're used to that.
+--
+{outed} -> told
+
+== late
+[set livingroom night]
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice embarrassed: Okay. It's fine, you can stop.
+ask tired: I don't know. You'd have to ask Robin.
+joke neutral: Ha. Okay.
+off confused: What does that have to do with anything?
+quiet neutral: What? Why are you looking at me?
+--
+{justrobin} > Robin went home with their dad. Cal's messing with the bridge. He'd usually be in his room by now.
+{saidshe} > Robin went home with their dad. Cal's messing with the bridge, and he keeps looking over at you.
+{taco} > Robin went home with their dad. It took a while. Cal's picking up plates, and he's doing it kind of loud.
+{smiled} > Robin went home with their dad. Cal's messing with the bridge.
+CAL nervous: So, um. It's not done. We kinda need like two more days.
+? It's just the two of you now, and he just asked for two more days. What do you say to him?
+* "Robin can come over whenever. I mean it." <invite>
+  ~ they're always welcome here | tell them the door's open | they can come any time | even if you're not here
+  = perspective 2, repair 2, notice 1; cal +2, teen +1
+  [CAL headdown]
+  CAL embarrassed: Yeah, I kinda already told them that.
+  # You meant it, and he's glad. It's just kind of a big thing to say. He asked for two days, and he was hoping it'd be no big deal.
+* "Tell Robin I'm sorry about before." <apologize>
+  ~ I still feel bad about the slip | let them know I'm sorry | I want them to feel supported | tell robin I'm sorry about the hot sauce thing
+  = repair 1, candor 1; cal -2, teen -1
+  CAL annoyed: That was like two hours ago.
+  # It's nice that you care. But now Cal has to pass it on, and it's a big thing all over again. What helps Robin is you getting it right next time.
+* Sit down and hold the bridge while he glues it. <stay>
+  ~ I help with the bridge | hand him the glue | sit down and don't say anything | I hold it for him
+  = calm 3, notice 2; cal +2, teen +1; +heldit
+  CAL neutral: Okay, don't breathe on it.
+  > You don't breathe on it.
+  # You hung out with him, and it was nice. He still doesn't know if Robin can come back, though, and he's not going to ask twice.
+* "Okay. Not on the couch, though." <boundary>
+  ~ fine, but put newspaper down | sure, but no glue on the couch | okay, but at the table | yeah, okay
+  = perspective 3, notice 2, calm 2; cal +3, teen +2; +couch
+  CAL relieved: Okay. Yeah. We'll put newspaper down.
+  # It sounds grumpy, and it was a yes. He wasn't really asking about the bridge. He was asking if Robin can come back, and you said it like of course they can.
+{!safe} * "Is it bad at Robin's house?" <ask>
+  ~ is Robin okay at home | are they safe there | what's the dad like
+  = notice 3, perspective 2; cal +1
+  CAL thoughtful: It's not like bad bad. He makes them lunch and stuff, he just never asks them anything. You ask like way too much, but that's better, I guess.
+  # You asked one question, and you got a real answer. Also, that last part was a compliment.
+--
+{teen>=8} -> chewing
+{teen>=1} -> fridge
+-> library
+
+== told
+[TEEN exit]
+[MAN exit]
+> Robin's out the door in about two seconds, and their dad goes after them. You can hear him in the driveway. "What did Cal's {parent} mean, 'they'?"
+SPARE CAL
+rude furious: Are you serious right now?
+huh annoyed: What?
+nice angry: Don't say it to me, say it to Robin.
+ask angry: I don't know! I don't know what he's gonna do!
+joke furious: That's not funny. At all.
+off annoyed: What? I'm talking about Robin.
+quiet angry: Say something!
+--
+(close CAL)
+CAL angry: Why would you say that? I literally told you he doesn't know.
+? They're in the car with him now. What do you say to Cal?
+* "You're right, you told me and I did it anyway. I'm sorry." <own>
+  ~ that's on me | I messed up, I'm sorry | I shouldn't have said that | I'm so sorry, that was my fault
+  = repair 3, perspective 1, calm 1; cal +2; +owned
+  CAL sad: He's gonna ask them about it the whole way home.
+  # You can't undo it, and you didn't try to explain it. He knows you get what you did. He's just not thinking about you right now.
+* "Is Robin gonna be okay?" <ask>
+  ~ are they gonna be in trouble | is he gonna be mad at them | what's he gonna do | how bad is this
+  = perspective 3, repair 2, notice 1; cal +2; +owned
+  CAL nervous: I don't know. He's not like, mean or anything. They just didn't wanna tell him yet.
+  # You didn't say sorry first, and that's okay. You asked about Robin, and that's who he's thinking about.
+* "I'm sorry. It just came out." <defend>
+  ~ I practiced that word all week | I was trying to get it right | I thought I was helping | you're the one who told me to say they
+  = candor 1, repair 1; cal -2
+  CAL angry: Okay, but you're not the one who has to be in the car.
+  # You practiced that word all week, so it feels unfair. But he's worried about Robin, and you're talking about you.
+* "Maybe it's better this way. I mean, he seemed nice." <minimize>
+  ~ he was gonna find out sometime | maybe it's for the best | now it's out in the open | now they can talk about it
+  = calm 1; cal -3
+  CAL furious: You don't get to pick that!
+  # Maybe it'll even go okay. But it was Robin's thing to tell him, and Robin gets to pick when.
+--
+{owned} -> month
+-> library
+
+== chewing
+[set livingroom evening]
+[music hopeful]
+[TEEN jump]
+> It's Friday. They come running in with half a bridge and a bucket of rocks.
+TEEN excited: It held thirty-one pounds! Thirty-one!
+CAL proud: The next best one was like twelve, and it was an arch.
+{bridge} TEEN proud: I told you they were all gonna die!
+{pencil} TEEN amused: I gave him his pencil back. As like, a prize.
+{heldit} CAL neutral: The part you held is the part that didn't break.
+{couch} > There's glue on the couch.
+LATER: Robin stays for dinner. You say "her" one time, by accident, and you fix it, and you pass the salsa. Nobody even stops eating.
+END Nobody even stopped eating
+
+== fridge
+[set livingroom evening]
+> It's Friday. Cal comes home by himself, and you have to ask him how the bridge did.
+CAL neutral: It held like thirty-one pounds, so we won. It was fine.
+{taco} CAL neutral: Robin's dad still talks about your tacos. So.
+{shortfor} CAL neutral: Robin asked me if you were gonna ask about their name again.
+> He goes to his room.
+[CAL exit]
+LATER: Robin comes back two weeks after that. They ask if they can have some water, and then they ask which glass. They say thank you four times.
+END Robin's still being polite
+
+== month
+[set livingroom evening]
+> It's Friday. Cal comes home by himself, and you have to ask him how the bridge did.
+CAL neutral: It held like thirty-one pounds, so we won. It was fine.
+> Then you ask him about Robin. He says Robin's dad kept asking the whole way home, so Robin told him. It went okay. But Robin wasn't ready, and they had to do it anyway.
+LATER: On Monday you pick Cal up from school, and Robin's standing there with him. You wave. They wave back, really small, and they stay where they are.
+END Robin had to tell him that night
+
+== library
+[set livingroom evening]
+> It's Friday. The bridge is gone. There's still some glue stuck to the table.
+[CAL turnaway]
+CAL neutral: We're just gonna work at the library from now on. There's like, more room.
+{outed} > You ask him what happened in the car. He says Robin's dad kept asking the whole way home, so Robin had to tell him. Then he goes to his room.
+{!outed & skipped} > You ask him if Robin doesn't like it here. He goes, "They think you don't like them," and then he goes to his room.
+{!outed & !skipped} > You ask him if Robin doesn't like it here. He goes, "It's just kind of awkward," and then he goes to his room.
+LATER: On Sunday you're cleaning under the couch, and you find a piece of spaghetti. You show it to Cal. "Oh. Yeah," he says. He's already got his coat on.
+END They work at the library now

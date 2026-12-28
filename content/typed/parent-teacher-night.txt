@@ -1,0 +1,168 @@
+? He's yelling at you about Adam's D, and he finally stops to breathe. What do you say?
+1 ~ what's with the jacket | it says stan on your jacket | are you stan
+2 ~ Mr. Dunleavy, I know Adam is smart, let's talk about it | I hear you. Adam's a great kid, and I want him to pass | mr dunleavy adam is smart, i know | I know Adam's a great kid, and I'm glad you came in tonight. | he's really smart | I know, he's a great kid | I like adam a lot
+3 ~ Do you have somewhere you need to be? | are you heading to work | do you have to be somewhere | are you working tonight
+4 ~ Sir, you need to lower your voice. | please stop yelling | keep your voice down | don't yell at me
+5 ~ I can find him some points | maybe I can raise it | let me see if I can change it
+CUSTOMER furious: Don't give me the whole explanation! He's a smart kid, and you gave him a D!
+~ You're right, he is smart, but he hasn't turned in his labs | Can I explain the labs to you? It's not what you think | Mr. Dunleavy, I agree, Adam is smart, and that's why I'm frustrated. He's missed three labs and I haven't been able to reach him about it. I want to help him get the grade up, and I'd like your help to make that happen. | He is smart. The D is three missing labs. | hes smart fr. hes missing 3 labs | I'm sorry... can I show you his grades? | Let's look at what he's missing and make a plan to get them in. | pull out my gradebook and turn it toward him | Mr. Dunleavy, I agree, he's one of the smartest kids I've got, he eats lunch in my room most days. The D is because three labs never came in. If we get those, it goes way up. | Mr. Dunleavy, Adam can do better, and I want him to turn in the labs. | I hear you, and I want Adam to pass. Can we talk about the three labs? | I'm not trying to say he's not smart. I just need him to turn in the work. | i say adam's smart, and he's got three labs missing | adam is smart, i like him. he just never turnd in 3 labs. can we talk abt that | he didn't turn in his work | he's missing three labs | let me show you his grades | can I explain the grade
+CUSTOMER furious: That's what I'm asking you! You're the one who's here with him all day!
+~ What do you think is going on with Adam at school? | what do you think is going on | is something wrong with adam | how's adam doing at home
+CUSTOMER annoyed: I'm fine right here. I don't need a chair.
+~ Offer him a seat at the big desk and pull it over | Sit back down in the desk, and I'll get you a bigger chair. | want a bigger chair | come sit over here | let me get you a real chair
+CUSTOMER furious: I've been standing in that hallway since seven-thirty!
+~ Yeah, I hear you, but I've got nine parents tonight, so can we hurry up? | I have other parents waiting | can we make this quick | I don't have much time
+CUSTOMER angry: Of course I care about him! He's my kid!
+~ I can tell you care about him a lot. Thank you for coming. | you care about him a lot | thanks for coming in | he's lucky to have you
+CUSTOMER angry: He told me he got a D! That's what he told me!
+~ Did Adam tell you about the labs, or did he not say anything? | what did adam tell you | did adam say why | did he tell you about the labs
+CUSTOMER angry: Yeah, he finished it! It's a coloring page!
+~ What did he do with the volcano worksheet, did he finish it? | did he finish the volcano | what about the volcano | did he like the volcano
+
+? Your volcano worksheet's on the desk between you. What do you say?
+1 ~ The worksheet is practice for the rock unit, not the whole grade. Do you want to see the labs? | it's to learn the layers | it's for the rock unit | they have to label it
+2 ~ I have so many papers to grade | I've got 120 students | it's fast to grade
+3 ~ It was busy work for a Friday. The D isn't from that. | ngl that one was filler | Yeah, you got me on the volcano, that's not my best work. But the grade is from three lab reports, and if he does those I don't care if he ever colors anything again. | it was a friday and I was tired | yeah, that one's not my best | honestly, it was filler
+4 ~ That's a good one. Adam's got a real eye for detail, so let's use that. | look what adam wrote on it | did you see his drawing | he did a really nice job on it
+CUSTOMER annoyed: Fun? He's twelve. He's not five.
+~ It's a volcano, Mr. Dunleavy, Adam was doing a fun project | Adam's doing great in class, the worksheet is just for fun | Mr. Dunleavy, the coloring thing is a fun assignment, not a test | I'm sorry the volcano ended up here. It's a fun worksheet, and he should finish it. | it's just for fun | kids like it | it's a fun activity
+CUSTOMER annoyed: I'm getting to the D. Right now I'm asking you about the volcano.
+~ I can see why it's confusing, but Adam's grade is about the labs | Mr. Dunleavy, I understand the volcano looks silly, but it's a short activity to get kids interested in science. Adam's D is about three labs he never turned in, and I want to help him finish those so he can get the grade up. | That's not why he has a D. He didn't do three labs. | Ignore the volcano. Here are the three things he needs to turn in. | push the volcano aside and show him the labs | the grade isn't about the volcano | forget the volcano, it's the labs | that's not why he got a D
+CUSTOMER annoyed: So it doesn't even count for anything?
+~ lol its just a coloring sheet, sorry | Oh... that was just extra. | That's a coloring sheet, and I was just trying to keep him busy in class. | it's just a coloring sheet | it was extra | it keeps them busy
+CUSTOMER annoyed: I don't know! It was in his backpack. He doesn't tell me anything.
+~ Why do you think he's coloring a volcano at home? | Did he say anything to you about it? | Why does he have the volcano? Did he say it was for a grade? | what did adam say about it | why does he have it at home | did he tell you what it's for
+* You pick it up. It still says "COLOR ME!" at the top.
+CUSTOMER annoyed: So? What's it for?
+~ Pick up the volcano and fold it back up, then hand it to him | i pick up the volcano and look at it | look at the volcano | fold it up | pick up the worksheet
+CUSTOMER cold: Don't tell me to relax.
+~ It's a volcano, sir, not a crime scene, relax. | relax | calm down, it's a volcano | it's not a big deal
+CUSTOMER annoyed: Yeah. Well. I'm up now.
+~ I appreciate you losing sleep to be here. You shouldn't have to look at a volcano. | sorry you're missing sleep | you should be in bed | thanks for coming when you're so tired
+CUSTOMER confused: There's nothing on the back. It's a volcano.
+~ What's the question on the back of the volcano, is it the same as the labs? | what's on the back | did you read the questions | turn it over
+CUSTOMER annoyed: He did it at my kitchen table.
+~ lol thats a volcano worksheet. he probly colored it at lunch. i'm sry it got here | he probably did it at lunch | that wasn't homework | he wasn't supposed to take it home
+
+? He's talking about himself now. He's not yelling anymore. What do you say?
+1 ~ I'm exhausted too | I've been here all day | teachers work long days too
+2 ~ you're worried he'll end up like you | you're scared he'll work nights too | is that what you're afraid of
+3 ~ adam's gonna be fine | that's not gonna happen to adam | he'll do better than that
+4 ~ What kind of work do you do at night? | Nineteen years of nights is hard. What do you do? | What kind of work do you do? | What kind of work do you do at night? Is it the same shift every week? | what's your job | what do you do at night | where do you work
+5 ~ my dad worked nights too | my dad was a mailman | my father said the same thing to me
+CUSTOMER numb: You get used to it. You work, and then you sleep.
+~ Mr. Dunleavy, I'm sorry, I didn't know you worked nights | That sounds exhausting, nineteen years is a lot | I know it's hard to come to school when you're tired | damn nineteen years thats a long time | Mr. Dunleavy, that's a long time to work nights, and I can see how tired you are. I think Adam's been dealing with a lot too, and the labs are something we can fix together. Thank you for sharing that with me. | thats a long time man | Thank you for telling me that, Mr. Dunleavy. It sounds like a hard job. | Nineteen years of nights is a lot. I can see why you're tired. | i say that sounds tough and i nod | wow, nineteen years | that sounds really hard | you must be so tired | that's a long time
+CUSTOMER tired: I'm not talking about me. I'm talking about Adam.
+~ Thanks for telling me about yourself, it helps | Okay, so you're tired, and that's why my grading is wrong? Sure, that makes sense. | That sounds like it's been really long for you. Do you have time to talk about Adam? | thanks for telling me about yourself | what does that have to do with adam | can we talk about adam
+* He doesn't say anything for a second. He turns the report card over, and then he turns it back.
+~ Nod and lean back in your chair, let him keep talking | nod and listen | wait | let him talk
+CUSTOMER numb: I know. I'm just telling you what happens.
+~ I didn't mean anything by it... | I didn't mean it like that | I'm sorry, I didn't mean to upset you | I wasn't trying to insult you
+CUSTOMER tired: Yeah. That's what I thought, too, in seventh grade.
+~ A D in seventh grade doesn't decide his whole life. | He's got time. Three labs and it's not a D anymore. | it's only seventh grade | one D won't ruin his life | he's got plenty of time
+* You pull up one of the little chairs. He moves his knees over so you've got room.
+~ pull up a chair and sit down next to him | sit down next to him | get a chair | sit across from him
+CUSTOMER numb: No. I don't.
+~ Nineteen years, that's a long time to be tired. Sounds like you don't want that for him. I don't either, and he's got a lot more going for him than one grade. | you want something better for him | you don't want him working nights | you want more for adam
+CUSTOMER embarrassed: I don't know about that. Mostly he's at school when I'm home.
+~ It's clear you work really hard for him. He's lucky. | I'm sorry the nights are so hard. Adam is lucky to have a dad who works that hard. | thats a long time mr d. ur doin ur best for adam, i can tell. idk what else to say | you're a good dad | he's lucky to have you | you work hard for him
+CUSTOMER numb: It's always nights. They pay you a little more.
+~ Did they ever give you a break, or is it always nights? | is it always nights | can you switch to days | do you get any time off
+
+? He just asked you to make it a C. It'd take you about four seconds. What do you say?
+1 ~ labs are thirty percent of the grade | the math doesn't work | he's got three zeros
+2 ~ what did adam tell you about it | did you ask adam why | have you talked to him about the D
+3 ~ Adam has to do the labs first, then the grade changes | I'd like to help, but I can't change it without the labs | Mr. Dunleavy, I want to help Adam, but I can't change his grade without his work. If he turns in the three labs, I'll move the grade up to a C, and I can help him figure out what to do so it's not a big deal. | I can't change it. Get me the labs and it changes itself. | cant. but he can | How about till Friday to turn in the three labs? | slide the list of missing labs across the desk | It'd take me four seconds, and he'd learn he doesn't have to do the work. There's three labs he never turned in, and if I get them, he's got his C, maybe better. | No, I can't just change it. He needs to turn in the labs first. | I can't do it, but I can help him get the labs in by Friday. | i shake my head and pull out the lab sheets | he has to do the labs first | get me the three labs and it goes up | no, but adam can fix it
+4 ~ Pick up the pen and start writing a C on the report card | ok, I'll make it a C | fine, but he does the labs | I'll change it if he turns them in
+CUSTOMER pleading: It's one letter! Who's gonna know?
+~ I can't change the grade, Mr. Dunleavy, I'm sorry | mr dunleavy i cant just change it sorry | I wish I could, but... I can't. | I get wanting to fix it for him. Let's get him there the right way. | I'm sorry, Mr. Dunleavy, but the grade has to be earned. | I can't do that | sorry, no | I'm not allowed to just change it | he has to earn it
+CUSTOMER pleading: I don't care about the other kids. I'm asking about mine.
+~ No, I can't just make it a C, it wouldn't be fair | One letter, sure, and then what, I'll change it for every kid who asks? | No. That wouldn't be fair to the other kids or to Adam. | i cant just change it mr d, it has 2 be fair 2 the other kids. but i can help | it's not fair to the others | I'd have to do it for everybody | that wouldn't be fair
+CUSTOMER pleading: Nothing's going on at home! He got a D!
+~ Why do you want it changed so fast? What's going on at home? | is everything ok at home | what's the hurry | why do you need it changed
+CUSTOMER confused: Wait, what? Nobody told me about any of that.
+~ Do you know why he didn't turn them in? | What's the deadline for the labs, is there any way to make them up? | do you know why he didn't do the work | when are they due | can he still make them up
+CUSTOMER confused: Extra? Extra on top of what?
+~ I want to help, but if I change it, he won't learn anything. What if I give him an extra lab? | he could do extra credit | I can give him an extra lab | what about an extra project
+CUSTOMER pleading: Yeah, it matters! He's my kid!
+~ Why can't you just pass him? Does it matter that much to you? | why does it matter so much | is a C that important to you | why do you care about one letter
+
+? He just told you about the dryer, and he looks happy for the first time tonight. What do you say?
+1 ~ he should show the class | could he bring it in | he could do a demonstration
+2 ~ That's great, Mr. Dunleavy. Adam's clearly really good with his hands, and that kind of thinking is exactly what science class is for. If he writes down what he did with the dryer, that could count as one of his labs. | If he writes up that dryer fix, I'll count it as a lab. | That's a great story. Can he show me how he did it, on paper? | Did he write down how he took the back off? That's a lab, you know. | if he writes that up it's a lab | did he take notes | he should write that down for me
+3 ~ That's really cool, he's clearly good with his hands | He's really good with his hands. That's the kind of thing I want to see in class. | he's a hands-on kid | he's really good with his hands | he's got talented hands
+4 ~ he told me he hates science | he never told me that | in my class he acts like he's bored
+CUSTOMER proud: I know! It runs better than it did before!
+~ Wow, Adam fixed your dryer? That's amazing | He sounds really smart, Mr. Dunleavy, I can see that | omg adam fixed ur dryer?? thats awesome | That's great. That's exactly what he can do in here. | thats sick. hes smart | That's really nice. | That's awesome. Adam fixed your dryer all by himself? | Wow, Mr. Dunleavy, he's got a real mind for how things work. | ohh the belt thats cool. adam did that? hes smart for real | wow, that's amazing | that's so cool | he's really smart | he did that by himself?
+CUSTOMER proud: I don't know, he doesn't say. But he takes everything apart. He did the toaster, too.
+~ Did he tell you he wants to be an engineer? | Does he like taking things apart? | does he want to be an engineer | does he like fixing things | has he fixed anything else
+CUSTOMER proud: He just looked at it for like an hour. He wouldn't let me help.
+~ How did he know how to fix the belt? Did he watch a video? | The whole thing laid out on a towel in order? That's what a lab is. Did you watch him do it? | how did he figure it out | who taught him that | did you help him
+CUSTOMER amused: No, no, it goes under, and then around. Like this.
+~ Smile, and show him how you think the belt goes on | draw a little belt on the board and ask him to show me | i say thats so cool and i show him how the belt goes on | show me how the belt goes | is it like this | draw the belt
+CUSTOMER annoyed: I'm just telling you, he's not lazy.
+~ Cool, a dryer. Anyway, can we talk about the labs now? | So why can't he do a lab report if he can fix a dryer? | ok but what about the labs | so why didn't he do his work | can we get back to the grade
+CUSTOMER embarrassed: Me? No. I told him we'd just get a new one.
+~ Sounds like he gets that from somebody. You seem to know your way around a dryer. | he gets that from you | did you teach him that | sounds like you're handy too
+CUSTOMER amused: It was like, clunk, clunk, clunk. Every time you turned it on.
+~ What was the noise like? Did he say what was wrong with it? | what kind of noise | what did it sound like | what was wrong with it
+
+? He's got his C, and he just asked you what happens if Adam never does the labs. What do you tell him?
+1 ~ If he doesn't do the labs, it goes back to a D | It's a C for now, but if he doesn't turn them in, it'll go back to a D | The C stays only if he does the labs by Friday | if he doesnt do them its back to a d lol | If he doesn't turn in the labs by Friday, the grade goes back to a D. But I think Adam can do this if he has a plan, and I'd like him to do the dryer write-up, which counts for one. We can make a deal on the other two. | Then it's a D, obviously, you're not even paying attention, are you? | Zero's a zero. It drops back to a D. | then it goes back to a D | Honestly, if he skips them it's a D. Probably worse. | Then I'd have to change it back, and I don't wanna do that. He's in here most lunches anyway, so I'll sit him down with the first one tomorrow. | If he doesn't do the labs, it goes back to a D, Mr. Dunleavy. I'm sorry. | The C stays as long as he turns in those three labs by Friday. | Then the grade drops again. That's why I want him to do them. | if he doesnt do them it goes back to a d. but he can do them, he can do it | back to a D | he loses the C | no labs by friday, no C
+2 ~ I shouldn't have said that, it's a D | I take it back | forget the C, it's still a D
+3 ~ I don't think it'll come to that. He's a good kid and he's got you pushing him. | he'll get them done | I trust adam | I'm not worried, he'll do it
+4 ~ he keeps the C | it stays a C no matter what | then I guess it's a C
+CUSTOMER confused: Fails? How does he fail if he's got a C?
+~ Then he fails the class, Mr. Dunleavy, but he can still fix it | then he fails | he'd fail the class | he could fail
+CUSTOMER confused: I'm asking you. You're the teacher.
+~ What happens if he never turns in the labs? Will he fail? | I guess... we'll see. | I don't know | we'll see | good question
+CUSTOMER confused: I don't know. I didn't know there were any labs till a minute ago.
+~ Do you think he won't? | Why would he not do them? Did he say something to you? | why wouldn't he do them | do you think he'll do them | did he say he won't
+CUSTOMER confused: Okay, but say he doesn't do them. What does he get then?
+~ Hand him a sheet with the lab instructions and tell him to read it | I'll have him do them at lunch in my room, and it'll get done. | write Friday on a sticky note and hand it to him | I don't want to say that, but it's the truth. He needs the labs. | i show him the list of the three labs | Tell him you'll call Adam after school yourself, that's how the labs happen. | here's the list of labs | he can do them at lunch | I'll help him with them | he really needs to do them
+CUSTOMER confused: Yeah, so what if it's two? Or, like, none?
+~ What if he does two out of three, does that still count? | what if he does some of them | does two count | what if he only does one
+
+? He's putting his list away, and there are people waiting in the hallway. What do you say?
+1 ~ which question is the most important | what's the big one | if you could only ask one, which one
+2 ~ come back thursday | can we set up another time | let's meet after school one day
+3 ~ Can you tell me your questions now? I'll answer them quickly | Those nine questions aren't going anywhere. Ask them. | go ahead whats on the list | What's the first one? | It's late for them too, but you wrote nine of them. Ask me a couple right now, and I'll call you for the rest whenever you're up. | You're not bothering me. Read me the rest of the list before you go. | I'm not in a rush. Tell me what else was on the list. | ask me the first one | read me the first question | ok, start at the top
+4 ~ Mr. Dunleavy, I'd really like to read that list, if you're okay with it | Wait, can you leave the list? I'd like to answer those questions | mr dunleavy wait leave the list pls | Reach out and take the list before he puts it away | Mr. Dunleavy, please leave the list with me. I'd like to answer your questions, and if there's anything about Adam that's worrying you, I'd rather know now. I'll make it quick, and I can send you the answers by email tomorrow. | close the door and hold out my hand for the list | i say give it to me and i'll answer every question | give me the list | can I keep that | I'll write you the answers
+CUSTOMER embarrassed: No, it's dumb stuff. It's mostly not even about his grades.
+~ Let's keep going, I've got time for a few more questions | You drove here and wrote them down. They can wait out there. | You clearly put a lot of thought into this. I've got time for you. | Wait, Mr. Dunleavy, you should ask those questions. I can make time. | Please don't leave with the questions, I'd like to answer them. | Did the others have to do with Adam's grades, or something else? | mr d dont go yet. i wanna answer ur questions, ur not bothering me | I've got time | they can wait | you're not bothering me | don't go yet
+CUSTOMER embarrassed: Number two? It doesn't make any sense if you start with two.
+~ What's on the list? What was number two? | What's number two? I'll answer what I can. | what's number two | skip to the second one | what's the next question
+CUSTOMER embarrassed: I'm not really an email guy.
+~ Do you want to email them to me? | email me | can you email them to me | what's your email
+CUSTOMER embarrassed: Tomorrow? I don't know. I'm usually asleep till like four.
+~ Let's do a phone call tomorrow and go through all nine. | can I call you | let's talk on the phone | I'll call you tomorrow
+CUSTOMER embarrassed: No, no, don't send them home. They've been out there as long as me.
+~ Tell the people in the hallway to come back tomorrow, we're not done. | tell the others to come back tomorrow | I'll send everybody home | I'll tell them we're not done
+
+? "Does he eat lunch with anybody," he just read you. What do you tell him?
+1 ~ He eats in my room. You should come see the whiteboard sometime. | he eats with me | he has lunch in my classroom | he keeps me company at lunch
+2 ~ Yes, he eats lunch in my room with two other kids | Adam eats lunch in my room most days, with a couple of other kids | He does, sir, he eats in here with two other kids | Yes, he's got friends, they eat with me and argue | yea he eats in my room w 2 other kids | Point at the whiteboard and the shark, then sit down | Yes, Mr. Dunleavy. Adam eats lunch in my room most days with two other kids, and they argue about science. He's not alone, and I think he'd like it if you asked him about it at dinner. | Yes. He eats with me, and with two other kids. | yea w me and 2 other kids | Yeah, he does... he's okay. | He does, and he argues about sharks. You don't need to worry. | point at the shark on the whiteboard | He does. He eats right here most days with two other kids, and they argue about stuff like that shark. He's quiet, but he's not by himself. | He's got friends. And it's sweet that's your first question. | Yes, Adam eats lunch in my room with two other kids most days. | He does. He eats in my room with a couple of kids, and they argue about sharks. | Most days, yeah. He's in my room at lunch with two other kids, and they're pretty friendly. | He does, Mr. Dunleavy. He's got friends, and they're pretty loud about sharks. | i tell him yeah, two kids eat in my room with him | yea he eats w 2 kids in my room. they argue about sharks lol. he's good | yes, with two other kids | yeah, he's got friends | he does, every day
+3 ~ I'll have the counselor talk to him | we have a counselor for that | I can ask the counselor
+4 ~ what does adam say | did you ask adam | does he talk about lunch at home
+CUSTOMER nervous: I don't know. He's just, he's quiet. He never talks about anybody.
+~ Why do you ask? Is he eating alone at home? | Were you worried he didn't have anybody? | Why do you want to know? Is he lonely at home? | why do you ask | are you worried about him | is he lonely
+CUSTOMER nervous: I don't know any names. That's why I'm asking you.
+~ Who's he eating lunch with? Do you know the other kids' names? | do you know his friends | who are his friends | does he have friends at home
+
+? He's already halfway down the hall, and you're holding his list. What do you do?
+1 ~ give the answers to adam | write back on the list | send it home in adam's bag
+2 ~ Mr. Dunleavy, wait, you forgot your list | Hey, you forgot your list, come back | Wait! Your list is still on my desk | mr dunleavy u forgot ur list!! | grab the list and run down the hall | Mr. Dunleavy, wait! You forgot your list, come back. | Hey, your list, Mr. Dunleavy. Please come back, you can take it with you. | i run down the hall after him with the list | sir, your paper | bring him the list | wait, you left your list
+3 ~ Go after him. Tell him the answer's yes. | Call out, sir, you asked if he eats with anybody. He does. | Mr. Dunleavy, wait, you left this. He eats lunch in my room, with two other kids, every day just about. And being good with your hands isn't a bad thing. | yell that adam has friends | tell him yes, he eats with two kids | run and tell him about lunch
+4 ~ Mr. Dunleavy, do you want me to call you tomorrow? | Call him tonight from the office with the answer. | call him later | let him go and call tomorrow | give him some time
+* You run out in the hall. He looks back once, but he keeps walking.
+~ Run out into the hall and catch up to him | run after him | I'm going to run after him right now. Hang on. | go after him | chase him | follow him
+CUSTOMER cold: I gotta go to work.
+~ Mr. Dunleavy, I'll answer the rest if you come back | Mr. Dunleavy, you forgot your list, and I want to answer your questions. Can you come back for five minutes? If not, I'll email you my answers tonight, and I'd love to talk about Adam more if you want. | Stop, sir. I'll walk you out, and we'll go through the rest. | Did you want me to answer number one, or should I keep the list? | mr d ur list!! come back, i'll answer it. promise | come back, I'll answer your questions | please come back | can we finish talking
+* You look for an email in Adam's file. There's only a phone number.
+~ Email him later about it. | send him an email | email the dad | write him an email tonight
+* You think about it. He was smiling until you said the thing about his hands.
+~ What did I say that set him off? | what did I do wrong | why is he so mad | what happened
+CUSTOMER cold: Yeah. Okay.
+~ Catch up and say I didn't mean it like that, I meant he's sharp like his dad. | I didn't mean it like that | I'm sorry about what I said | say sorry
+* You look. It's all the way at the bottom, number nine.
+~ Which one is the last question, the one about the D? | read the list | read the rest of the questions | look at the last one

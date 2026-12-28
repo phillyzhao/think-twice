@@ -1,0 +1,129 @@
+? The doctor hasn't called about the biopsy yet, and {he}'s teaching you how to run the house without {him}. What do you say?
+1 ~ stop ur not going anywhere | Babe, I don't need the list. It's going to be nothing, I promise. | rem i got it, dont worry abt the boiler. it's gonna be nothing ok | you're gonna be fine | it's nothing, stop worrying | you're not going anywhere
+2 ~ i'll set up autopay | i'll just do the bills online | let me put that on automatic
+3 ~ Remy, slow down, why are you telling me all this? | Babe, what's the list for? Did the doctor call? | Okay, I'll remember, but what's going on with the list? | babe why r u writing all this down?? | Why are you writing all this down? Is it because of the biopsy? | Remy, I'm going to remember everything, but I need you to tell me what the list is for. Are you worried about the results? Please don't do this alone, I want to be there with you when the doctor calls. | why does it say if | why are you writing this | what is that list
+4 ~ which way do i turn it | wait, let me write that down | what's the clunk
+5 ~ Stop it. You're writing like you're already dead. | stop, that's so morbid
+REMY nervous: I don't know. That's why I'm writing it down.
+~ Remy, you're not going anywhere, right? | you're not going anywhere, right | you're gonna be here though, right | you're not leaving me with the boiler, right
+REMY annoyed: I know we don't know. That's why it says "If."
+~ Put the pen down, hon. We don't know anything yet. | I know you're trying to get everything done, but can we wait and see what the doctor says? | we don't know anything yet | let's wait for the doctor | let's see what they say first
+REMY neutral: In a minute. Let me finish this page first.
+~ Finish the list, then we get lunch, I made six sandwiches. | I'll learn the boiler if you want me to, but I'm not reading that without you. You want a sandwich? I made six, and I have no idea why. | Okay, I'll remember the boiler. Let's just sit here together. | eat a sandwich | let's have lunch | let's just sit here for a bit | come sit with me
+REMY annoyed: Hey. I'm not done.
+~ Take the pen and paper out of her hands | take the pen and hold her hand | i take the list out of her hand and put it on the counter | Remy, stop. I don't want to talk about the house right now. | take the pen | take the list away | put the list down | can we not do this right now | i don't wanna talk about this
+REMY nervous: Okay. Well, there's a lot of it.
+~ Two pages about the boiler? Okay, sure, nice of you to be so organized. | Okay... whatever you need. | It makes sense you wanna get this down. You always take care of us. | ok, whatever you need | ok i'm listening | you're so organized | makes sense
+REMY tired: I started it at like three in the morning.
+~ Is this what you've been thinking about all night? | did you sleep | when did you write all this | have you been up all night
+REMY nervous: Sometime between two and five. That's all she said.
+~ What's the number for the doctor, and when did you say they'd call? | when are they gonna call | did the doctor call | what time is the doctor calling
+
+? {He} just pushed the phone at you, and it's still ringing. What do you do?
+1 ~ take the call outside | go somewhere quiet and answer | i'll take it out there
+2 ~ answer the phone and hold it between us | We'll do it together, honey. Hold my hand and I'll hit answer. | let's answer it together | hold it so we can both hear | put our heads together and listen
+3 ~ Take the phone and put it on speaker | Remy, I'll get it. You don't have to answer alone. Let me take the call and put it on speaker so we can both hear. Whatever they say, we're going to do it together. | Give it here. I'll answer and put you on. | Answer it and put it on speaker between us. | Okay, okay, I've got it, give it here. I'll put it on speaker so you hear it same time as me. Hello? | Put it on speaker so we both hear it at the same time. | speaker | hit speaker | put it on speaker for both of us
+4 ~ Remy, you answer it. I'm right here with you | Why are you pushing the phone on me? Answer your own phone. | you should answer it | you get it, i'm right here | it's your call
+5 ~ don't pick up | just let it ring | let it go to voicemail
+* You take it. {He} doesn't let go of it, though. So now you're both holding it, and it's still ringing.
+~ Babe, I'll answer it. Can you tell me what the phone's for? | I'll get it, Remy, it's probably the doctor | Let me get it. You don't have to be the one who answers | babe i got it, i'll answer | i got it | Are you sure... okay. | Stop passing it around, I'll get it. | I'll get it, Remy, but you should sit down first. | Okay, I've got it, I'll answer, just breathe. | i pick up the phone and answer it | ok ill get it rem, u sit down. hello? | i'll get it | give it to me | ok i got it | pick up the phone
+REMY afraid: I don't know! You! No. I don't know!
+~ Do you want me to answer it, or do you want to? | Do you want to hear it or do you want me to? | Is it the doctor? Do you want me to pick up? | do you want me to get it | you or me | should i answer it
+REMY afraid: I don't know! I don't know that number! It could be her!
+~ I'm not answering a number I don't know. Who do you think it is? | Did the doctor's office give you that number, or is it a different one? | who is it | is that the doctor | whose number is that
+REMY afraid: But what if it's her? What if she doesn't call back?
+~ Hang up on it and call the doctor back yourself, Remy, right now. | hang up | decline it | hang up and call the doctor
+
+? "While it's ringing, I still don't know," {he} says. What do you say or do?
+1 ~ i'm scared too | me too, i'm so scared | honestly i'm terrified
+2 ~ it's usually nothing | most of these turn out fine | i looked it up, the chances are good
+3 ~ Let's eat a sandwich and go for a walk while they finish the car. | give him a sandwich | here, eat something | have a sandwich
+4 ~ we'll beat this | we're gonna fight it | whatever it is, we'll win
+* {He} leans on you. You can feel {him} breathing really fast.
+~ Okay, babe, I'll hold your hand until they call back | Hold her hand tight and sit with her in silence | Do you want me to just sit with you? | move over and hold her | i hold her hand and we both look at the phone | hold his hand | hug him | put my arm around him | just sit close
+REMY nervous: I know. Just don't go anywhere, okay?
+~ I know, but we have to face it, and I'm right here | Remy, you're not alone in this, I'm not going anywhere | I know it's awful not knowing. But whatever it is, you don't have to wait by yourself. I'm here, and I'll sit with you until we know, and then we'll figure out what comes next together. | Not knowing's the worst part. I'm right here for it. | Yeah, I get that, as long as it's ringing it could still be nothing. You can be scared. I've got sandwiches and nowhere else to be. | I know, babe. I'm right here, we're not going to rush it. | Then let it ring. I'll sit with you while it does. | Okay, I hear you. Let's just wait together and see what it says. | rem its ok. let it ring as long as u need. im here | i'm right here | i'm not going anywhere | you're not alone | i'll wait with you
+REMY ashamed: Is that weird? It's kinda better, not knowing.
+~ It's okay, Remy. We don't know yet, let's just breathe | babe its ok we dont know anything yet | yea. i get that | You're allowed to not want to know yet. That's okay. | i get that | that makes sense | we don't know anything yet | it's ok to not wanna know
+REMY tired: You don't know that.
+~ It's going to be okay, Remy. I promise you'll know soon. | it's gonna be ok | everything's gonna be fine | it'll be okay, i promise
+REMY tired: See, I don't. I could sit here till tomorrow.
+~ Not knowing is worse. I want the damn call. | i just want them to call | i'd rather know | the waiting is the worst
+REMY nervous: You know what. I don't wanna say it in here.
+~ What are you most scared they'll say? | what are you scared of | what are you thinking | what do you think she'll say
+REMY afraid: But what if she's trying to call us, right when we call her?
+~ Do you want to call the doctor back? Should we? | let's call the doctor | should we call them | want me to call the doctor
+REMY annoyed: I know what it was. I thought it was her.
+~ It's a car warranty, Remy, not a death sentence. Relax. | it was just a warranty call | relax, it wasn't the doctor | it was only a recording
+REMY amused: It was a recording. There is no guy.
+~ What's the warranty guy's name, is he still on the line? | Tell the warranty guy we're busy, he can call back next week. | screw that warranty guy | tell him we don't want a warranty | who was that guy
+
+? Hal just told you about your tires like somebody died. What do you say?
+1 ~ Thanks, Hal, we're going to get the tires done today | Just replace all four, whatever it takes. | Thanks for being honest with us, Hal. Do what you gotta do. | Hal, thanks for the heads up. Can you just do all four, please? | Okay, yes, just do all four. How much is that going to cost? | Hal, you're doing a great job, and we really appreciate you. Let's just get it done. | i say just do all 4 and i wait by the door | ok hal. just do all 4 pls. u dont gotta be so serious lol | do all four | just replace them | ok, do it
+2 ~ Dude, read the room. We're waiting on a cancer call. | Sorry, Hal, we're kind of in the middle of something. Can you just give me the total? | can you give us a minute | not a good time, hal | we're waiting on the doctor
+3 ~ Hal, it's a tire. Lighten up. | bro its a tire lmao | it's a tire dude | it's just tires | nobody died, hal
+4 ~ How bad's the tire, Hal? Give it to me straight. | is it gonna make it | did you do everything you could | how long has it got
+MAN sad: It's about one-forty a tire. I'm sorry.
+~ Okay, Hal, just tell us how much it costs | ok hal so how much is it lol | Thanks, Hal. I know you're trying to be honest, but we're in a weird spot right now. Can you just tell us what needs to get done on the tires and how much it'll cost, so we can finish up here? | how much | what's it gonna cost | how much for all four
+MAN sad: The left rear's gotta go today. The other three, I mean... I wouldn't wait too long.
+~ Hal, can you just tell us what needs to be fixed? | Hal, is it safe to drive on them right now? | Is the left rear really that bad? Can it wait a week? | Hal, you about gave us a heart attack. Is it just the left rear we need today, or can the other three hang on till spring? | Why does it sound so bad? Is it safe to drive on the other three? | is it safe to drive | can it wait | do we need all four | what do you have to fix
+MAN confused: What doctor voice?
+~ Hal, you're doing that doctor voice for tires, we get it, go on. | you sound like a doctor | why are you talking like that | why do you sound so sad
+MAN neutral: Like an hour, if I don't find anything else.
+~ How long will the left rear take, is it going to be done today? | how long will it take | when's it gonna be done | will it be ready today
+MAN sad: Yeah. I'm real sorry, folks.
+~ Tap Hal on the arm and nod to get him to finish | Oh. Okay... thank you. | ok, thank you | thanks for telling us | oh no | ok
+* {He}'s looking really hard at the floor. {His} shoulders are shaking a little.
+~ look at Remy and try not to laugh | look at remy | try not to laugh | look at him and don't laugh
+
+? {He}'s joking about Wendy. {He}'s not joking about the rest of it. What do you say?
+1 ~ Remy, you're not going to die, we're going to be fine | I won't go to Wendy. But you're not going to need anybody, Remy. | Remy, you're not going to need a backup. Let's just get the results first. | lol not wendy. ok but ur not dying rem. we r not doing that yet | you're not dying | you're gonna live forever | you'll outlive all of us
+2 ~ Why not Wendy? What happened with Wendy? | what's wrong with wendy | why not wendy | what did wendy do
+3 ~ I don't wanna talk about that... | No. I don't want anybody else, and stop planning it. | take that one off the list | i don't want to hear that | no, i'm not doing that one
+4 ~ i couldn't do it without you | i don't want anybody else, i'd be a wreck | i'd fall apart
+REMY sad: I'm kinda not joking, though. I've been thinking about it all week.
+~ Stop joking, Remy, we'll figure it out if it's bad | Don't say that, babe, we're going to get through it | babe dont say that, its not gonna be bad | Remy, don't talk like that. If it's bad, we'll find the best surgeon together, and I'll be with you for every appointment. Wendy's not going to be anywhere near this, and neither is anybody else who isn't you or me. | don't say that | don't talk like that | stop joking around | stop, we'll get through it
+REMY amused: Okay. Good. Somebody nice, though. I mean it.
+~ Okay, we'll find someone good, I promise | Take her hand and tell her Wendy's not allowed anywhere near you | Ha, okay, not Wendy. Got it. Can we eat something first? | not wendy got it. shut up tho | Okay, I'll find somebody. Nobody at the office, I promise. | ok, not wendy | got it, no wendy | fine, anybody but wendy | deal, not wendy
+REMY neutral: It's on the list. It's all on the list.
+~ What do you want me to do if it's bad? Do you want me to call your mom? | Who else do you want me to call, besides your mom? | i say i'll call your mom and not wendy | what do you want me to do if it's bad | who should i call | should i call your mom
+REMY sad: Okay. I just wanted to say it one time.
+~ I'm not agreeing to that yet. But I hear you. | Put it on the list as a maybe, and we'll talk when we know. | Wendy's out, fine. But the rest I can't promise, Rem. If it's bad we're getting milkshakes first, that was number six, and then we'll figure out the rest. | I hear you, and I'm going to take that seriously, not just the joke part. | i can't promise that | i heard you | let's talk about that later | i'll think about it
+REMY sad: I don't know. I just don't want you eating by yourself every night.
+~ Is that really what you want for me? | I know you're saying it because you don't want me to be alone. That's so you. | do you really want that | is that what you want | why would you want that | you don't want me to be alone
+* You take {his} hand. {He}'s still holding the pen.
+~ take her hand and hold it | hold his hand | take his hand | don't say anything, just hold his hand
+
+? "So it's cancer," {he} just said. The guy at the counter is still ringing somebody up. What do you say or do?
+1 ~ Small and early is good. Get that surgeon booked. I've got you. | ok. small and early. we got this | Shit. Okay. But early is really good. | at least it's small | early is good | that's good though, they caught it
+2 ~ i'll tell your mom | want me to call your mom | i'll call everybody
+3 ~ Remy, come here. We're going to do this together | Walk over and hug her, right there at the counter | Remy, I'm so sorry. Come here, let me hold you for a second. We're going to take it one step at a time, and I'm going to be with you at every appointment, starting with the surgeon on Thursday. | hold her as tight as I can | Oh my god, Remy. Come here, please. | I'm so sorry. Let's just hold on to each other for a minute. | i wrap my arms around her and hold on | hug him | hold him tight | come here
+4 ~ Okay. It's cancer, and it's small, and they caught it early. We're going to the surgeon together, and right now we're getting milkshakes like number six says. | milkshakes first | we're getting milkshakes | number six, right
+REMY numb: I know. I can't even cry. It's so weird.
+~ I'm here, Remy, I'm not going anywhere | omg babe im so sorry | I'm so sorry... | You're not doing any of this by yourself. I love you. | Okay. Okay. We're going to get through this, Remy. I'm right here. | rem im so sorry. im here. i got u. whatever u need | i'm so sorry | i'm here | i love you | oh my god
+REMY numb: She said small and early, and then she said a bunch of words. I didn't get all of them.
+~ Oh babe, I'm so sorry. What did the doctor say exactly? | Remy, I love you. Tell me what the doctor said. | How small is it? Did she say what kind it is? | what did she say exactly | how small | what kind is it | what else did the doctor say
+REMY numb: I go see the surgeon on Thursday. That's all I know.
+~ What did the doctor say about the surgery? When is it? | When's the surgeon appointment, and who's going to drive you? | when's the surgery | when do you go in | what happens on thursday
+REMY numb: She already gave me somebody. Can you just stay here a second?
+~ Okay, we'll find the best surgeon, we'll handle it | I'll write down what the surgeon needs and call to set it up today. | we'll find the best doctor | i'll call the surgeon | let's get a second opinion
+REMY numb: I don't know. I don't know what I'm supposed to do now.
+~ Okay, so now what? Are we just standing here at the counter all day? | Are you okay? What do you need right now? | are you ok | what do you need | what do we do now | what do you wanna do
+
+? "It's fine," {he} says, and {he}'s putting on {his} coat. What do you say or do?
+1 ~ Okay... if you say so. | oh good | ok great, let's go home | thank god
+2 ~ What's on Thursday? | Is the appointment for the surgeon, or the regular doctor? | what's the thursday thing | thursday? what for | who's the appointment with
+3 ~ Then let's go get the milkshakes right now, number six on the list. | number six? | do you want a milkshake | show him number six on the list
+4 ~ Remy, it's not fine, it's cancer. Don't pretend | babe dont say its fine, its not | It's not fine. What did they tell you out there? | Don't do that. Tell me the truth. | that's not fine | you're not telling me something | what did she really say
+REMY neutral: You don't have to come. It's just an appointment.
+~ Babe, I'm coming with you. Wait for me | Do you want me to come to the Thursday appointment? | Give me the appointment times and I'll take off work. | It's okay if you're not ready. I'm coming Thursday no matter what. | Remy, wait. Don't say it's fine. I'm coming with you. | Are you sure? I want to be there at the appointment, not just the drive. | It's okay to not be fine, babe. Let's do Thursday together. | i'm coming with you on thursday | i'll take thursday off | want me to come
+REMY numb: I'm not acting. I just wanna go home.
+~ Remy, you don't have to act fine for me | Remy, I know you're saying it's fine so I don't freak out, but you don't have to do that with me. Let me come with you to the Thursday appointment, and let's drive home together. You don't have to be strong all by yourself. | Rem, I watched you nodding out there. You don't have to make it sound small for me. Sit in the car with me and tell me all of it. | rem wait. ur not fine and thats ok. i'm coming w u | you don't have to pretend | you don't have to be strong for me | it's ok if you're not fine
+REMY neutral: Sure. You drive. I just wanna get out of here.
+~ Okay, let's go together, I'll drive | Grab your keys and say you're driving her | Okay, but I'm going to drive you. Wait for me. | i grab my keys and put on my coat too | i'll drive | give me the keys | get my coat too
+* {He} stops with one arm in the sleeve. {He} won't look at you.
+~ stop her and hold her coat | stop him | hold his coat | stand in front of him | take his hand
+REMY neutral: Ten-thirty, I think. It's in my phone.
+~ Which day exactly is Thursday, and what time? | what time on thursday | what time's the appointment | when exactly
+REMY numb: A bunch of stuff. I'll tell you later.
+~ wait what did they say | what did they say | what did the doctor say | tell me what she said

@@ -1,0 +1,81 @@
+? He's working on the little red flag, and he's not looking at you. What do you say?
+1 ~ I just wanted to see you. Are you okay? | Nope, I came for Mom's hair appointment. | I just wanted to see you. | No, I just felt like stopping by. | i brought you lunch | no, i just wanted to come by | i had the day off
+2 ~ Want some help with that flag? | Sit down across from him and hold the pieces while he glues. | Want a hand with that? Then we'll talk. | Sit down and hold the post steady for him | You need a hand with that flag? | I pull out a chair, sit down, and hold the post steady for him. | ya she did lol | yeah she did, need some help | yep, how's it going with that | yeah, want me to hold something
+3 ~ Yeah, Val called. We're worried about you, Dad. | She worries about you. So do I. | Yeah, Val called. But I'm here because I'm worried too. | we talked last night | we're worried about you | me and val talked about it
+4 ~ Does the neighbor know you're a mailbox repairman now? | is that supposed to be a mailbox | she said mailbox, that's firewood | wow you killed it
+DAD annoyed: What happened is I backed up, and there was a mailbox.
+~ What happened with the mailbox? | Val did call, I'm not gonna lie to you. I'm not here to yell at you. I wanna hear what happened yesterday. | What happened yesterday? | She told me about the mailbox, and I'm not here to yell. I had the day off and I brought lunch. Tell me what happened. | I'm not here to yell at you. Can you tell me what happened yesterday? | what happened | how'd that happen | tell me about yesterday | i'm not here to yell
+DAD neutral: I'm fine, I'm fine. Nobody got hurt. It's a mailbox.
+~ hey dad. u ok? | Did you hit your head or anything when you backed into it? | She called. I came anyway, Dad. How's your neck after that bump? | yeah val called. u ok? | I just want to make sure you're okay, Dad. | Did you hit your head or anything? | are you ok | are you hurt | did you hit your head | how are you doing dad
+DAD annoyed: I know I hit a mailbox! It's right here!
+~ Yep. You hit a mailbox, Dad. | you hit a mailbox | she told me what you did | she said you hit something
+
+? He's telling you what a good driver he is, and there's a mailbox on his table. What do you say?
+1 ~ you taught me to drive | you taught all of us in that truck
+2 ~ how fast were you going
+3 ~ what do you need the truck for | where do you even drive | what do you use it for
+4 ~ You've been good for a long time, I know that. But that could've been a kid instead of a mailbox. That's what scares me. | You taught me to drive, and you were good at it. But that's Mrs. Whoever's mailbox on your table, and next time it could be a kid on a bike. | You've had a great record. I'd hate to see it end with somebody hurt. | what if that was a kid | you could've hit somebody | what if it was a person next time
+DAD annoyed: Yeah, I see it. I'm fixing it, aren't I?
+~ I know you're a good driver. But you hit a mailbox yesterday. | dad... the mailbox | Pick up a piece of the mailbox and look at it. | Yeah, you're a legend. Ask the mailbox. | ok but dad. the mailbox | Fifty-six years, and you still backed into that thing. | Point at the mailbox and raise my eyebrows | Dad, I know you've been a good driver for a long time, but you hit a mailbox yesterday. | I pick up one of the mailbox pieces and hold it up without saying anything. | dad ur mailbox is in 4 pieces | you hit a mailbox | then what's that on the table | look at the mailbox | but yesterday
+DAD stern: I'm fine. I see just fine. Ask anybody.
+~ When's the last time you got your eyes checked? | Are you worried about it at all? | One ticket's good, Dad. Yesterday's still yesterday. When'd you last have your eyes checked? | Let me take you to get your eyes checked this week. | One ticket in fifty-six years is really good. Has anything felt different lately? | I just care about you and want you around for a long time. | have you had your eyes checked | how are your eyes | are you scared of driving | i worry about you
+DAD suspicious: It's a calendar. What, I can't have a calendar?
+~ What's on the calendar? | what's on the calendar | why do you keep looking at the calendar | look at the calendar | what are you looking at
+DAD neutral: I can't right now, I'm in the middle of this.
+~ Take me for a drive and show me. | show me how you drive | let's go for a drive | take me around the block
+DAD annoyed: It was in the blind spot, all right? Anybody could've hit that thing.
+~ What happened yesterday, Dad? | How'd you not see it? | how did you hit it | did you even look | what happened with the mailbox
+DAD stern: That's right. One ticket!
+~ You've always been a good driver. | You're right, you're a great driver. Forget I said anything. | you were always a great driver | you're a good driver, dad | one ticket is pretty good
+
+? He's been driving seven extra miles so he doesn't have to turn left. What do you say?
+1 ~ I get it, that left's a bad one. Is it just that one? | that's a bad corner | i hate that left too | nobody lets you in there
+2 ~ Dad, that sounds like you don't feel safe turning left anymore. | That's pretty smart, actually. It also tells me something's bugging you out there. Is it getting hard to judge how fast they're coming? | That tells me you're scared of that left. That's worth listening to. | Nine miles of right turns, you really thought that through. But if the bank left's got you spooked, what happens when somebody does that on your way around? | It sounds like you've been careful about this. What else have you been working around? | Is that left where you have trouble seeing? | so you already know | is it getting harder | you're scared of that turn, aren't you
+3 ~ only drive in the daytime | what if you only drove when it's quiet | maybe no more driving at night
+4 ~ That sounds like a smart way to do it. | That's smart. Nine miles is fine if it keeps you safe. | that's smart | good idea dad | that's a good way to do it
+DAD annoyed: I'm careful. I can make a left. I just don't like that one.
+~ If you can't make a left, you shouldn't be driving. | You're being careful, I can see that. I just worry it's not enough. | Dad, if you're scared of that left, maybe it's time to stop driving. | I'm glad you're being careful, Dad. | maybe you should stop driving | you can't drive if you can't turn left | just be careful | that's not safe
+DAD sarcastic: What, am I in a hurry? I'm retired.
+~ You're going nine miles to skip one turn? | thats a lot of rights dad | You're basically a delivery truck. | dad thats like 7 extra miles | dad thats 7 extra miles lol | nine miles? | that's so far | that's a lot of gas | that's crazy dad
+DAD stern: I don't need a ride. I know how to get there.
+~ What if I drove you on Tuesdays? | I'll drive you Tuesdays. I want to meet Lenny anyway. | What if I took you on Tuesdays? | What if Lenny picked you up and you fixed stuff for free? | i can drive you | let me take you | somebody could pick you up | i'll take you on tuesdays
+DAD neutral: I don't know, last winter? When it was icy.
+~ When did you start going the long way? | When did you start going that way? | how long have you been doing that | since when | when did that start
+* You look at it for a while. He drew in every street, and the school, and the gas station.
+~ Look at the map on the cupboard for a while. | Look at the map on the cupboard for a long time | I take the map off the cupboard and look at it with him. | look at the map | take the map down | ask to see the map
+
+? Your dad's holding out the keys to his truck. What do you do?
+1 ~ Take the keys and give him a hug. | Tell him, Let's not decide it like that. Let's get your eyes checked first. | Take them and promise him I'll drive him to Lenny's every Tuesday. | ok ill hold em for u | Take the keys, set them on the table between us and sit down with him. | I'm not here to take anything away from you. I'll hold on to these till a doctor looks at your eyes, and I'll get you to Lenny's myself. Deal? | Take them, and say thank you, Dad. | take em | Take them slowly and say I'm sorry | Take the keys and put them in my pocket | Take them and tell him we'll get his eyes and reflexes checked first | Take them, then say, "I've got 'em for now. Tuesday I'm driving you to Lenny's, and you can tell me which way to go." | I take the keys and tell him thank you, I know that was hard. | I put them in my pocket and start unpacking the lunch. | ok dad ill take em | take the keys | i'll hold on to them till you see the eye doctor | thanks dad, i'll keep them
+2 ~ would you drive dot | would you put dot in there | would you let the kids ride with you
+3 ~ take a driving test | if you pass a road test you can keep it | let somebody test you
+4 ~ Push his hand back gently. Hang on to them for now, Dad, let's eat. | Close his hand back around them and tell him let's eat first | I push his hand back and tell him to keep them for now. | put them back, let's eat | not now dad | keep them for now
+DAD annoyed: I don't know! You're the one who came over here about it.
+~ Are you sure, Dad? Do you wanna think about it? | Are you sure? What do you want me to do with them? | I ask him if he's sure, and say we'll work out how he gets to Lenny's first. | Do you want me to hold them, or do you want to hang on to them a little longer? | are you sure | is this what you want | what do you want me to do | do you want to keep them | dont grab them right away. ask him "are you sure?" and give him a hug
+* He lets you, for a second. He's still got the keys in his hand.
+~ Put my hand over his and hold on a second | I hug him and tell him I love him. | hug him | i love you dad | hold his hand
+DAD suspicious: Yeah, that's the only set. Why?
+~ Is that the only set? | do you have a spare | are there other keys | where's the other set
+
+? He's asking what he does without the truck. What do you tell him?
+1 ~ just order it online | they can deliver it | i'll order whatever you need
+2 ~ I'll drive you every Tuesday. | ill take u dad | Write TUESDAY with my name on the calendar. | You're not missing Tuesdays. I'll drive you when I can, and I bet one of those guys would swing by for you. Should we call Lenny and ask? | I'll take you Tuesdays, and Val can find somebody for the other days. | ill drive u. or uber | I'll drive you every Tuesday, ten o'clock, and set up rides for the rest. | Write "Tuesday - me" on his calendar | I'm taking you, every Tuesday, and I'm staying for the bad coffee. Somebody's gotta hear about the doorbell guy. And Dot can ride along when she's off. | I'll drive you Tuesdays. Every week, I mean it. | ill take u dad np | i'll drive you | i'll pick you up tuesday | i can take you
+3 ~ Is there somebody at Lenny's who could pick you up? | Would Lenny or one of the guys pick you up? | Does Lenny have anybody who could swing by? | can one of the guys get you | does anybody live close by | who else goes there
+4 ~ Would you take a cab, or would you hate that? | take an uber | i'll put an app on your phone | you could get a cab
+DAD tired: Yeah, but how? Everybody's got work.
+~ We'll set up rides. I can take some days and Val can take others. | We'll figure something out, I promise. | You don't go alone anymore. You ride. | You're not losing Lenny's. That's your place and you're going. | Let's figure it out together. Me, Val, maybe one of the guys from the store. | We'll make sure you still get to see your friends, I promise. | we'll figure it out | val and i can take turns | you'll still get to go | don't worry about that
+DAD contempt: I'm not taking the old people bus.
+~ There's a senior shuttle, we could look into it. | I get out my phone and look up senior rides while he watches. | there's a shuttle for seniors | what about the bus | the city has rides for seniors
+DAD annoyed: Come on, I'm serious. How am I getting there?
+~ Walk. It's only two miles if you turn left. | You don't. You can watch TV like everybody else. | Get one of those golf carts. | you could walk | get a bike | just stay home | you don't need to go
+DAD neutral: Nine, nine-thirty. Why?
+~ What time do you usually go on Tuesdays? | what time do you go | when do you need to be there | when do you usually leave
+
+? You said not on an empty stomach. Now he's eaten, and he's about to go drive. What do you do?
+1 ~ Sure, pick me up a new mailbox while you're at it. | Sure, can you pick up some milk? | Just be really careful out there, okay? | ok, be careful | get me some lightbulbs | sure, see you later
+2 ~ Say, Dad, wait, let's talk about this first. | Ask for the keys, and tell him I mean it this time. | Stand up and put out my hand for the keys. | Dad, I chickened out before, so I'm saying it now. I don't want you driving till somebody checks you out. Come on, I'll take you, and we can hang out there a while. | No. You're not driving. Hand them over. | Take the keys out of his hand | Hold on, we never talked about it, and that's my fault because the cake was good. I don't want you driving, Dad. I'll take you right now. | Dad, please don't. I'm not okay with you driving. | I stand in front of the door and hold out my hand. | wait dad no i still wanna talk abt it | don't drive dad | wait, put the keys down | i don't want you driving
+3 ~ Offer to drive him and grab my own keys. | ill drive u, get in | Give me the keys, Dad. I'll drive you over. | hop in ill drive | Can I come with you? | Grab my own keys and say I need stuff at the store too | I do need something, actually. Ride with me and keep me company. | I'll come with you, and I'll drive. We can talk on the way. | i'll drive you | let me drive, i need something too | i'll come with you
+4 ~ What happens if it's not a mailbox next time? | you hit a mailbox yesterday | you just hit something | dad, yesterday, remember?
+DAD annoyed: What is this, the DMV?
+~ Ride along with him and see how he does. | Can we get your eyes checked before you drive again? | Are you okay to take that left today? | are you ok to drive | i'll ride along and watch you | get your eyes checked first | which way are you going
+DAD neutral: Little screws. For the flag.
+~ What do you even need at the hardware store today? | what do you need | why do you have to go right now | can't it wait

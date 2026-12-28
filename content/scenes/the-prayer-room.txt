@@ -1,0 +1,349 @@
+title: Fifteen Minutes a Day
+id: the-prayer-room
+region: tpj
+role: boss
+level: 1
+minutes: 6
+skills: perspective, limits, notice, judgment
+cast: farah, bram
+set: office, day
+notes: none
+story: Farah | 1
+logline: Farah wants to use an empty room for fifteen minutes a day so she can pray. Saying yes is the easy part.
+before: You run a small team at a company that makes machines for stores, like card readers and scales. Farah's the best person on it. She's worked for you for three years, and she almost never asks you for anything.
+goal: You want her to get what she needs without it turning into a whole thing.
+principle: Keep it a yes
+why: Saying yes to something small is easy on the day somebody asks. It counts on the day somebody else wants the room. And when your boss asks if you'd mind, "just this once," it's really hard to say that you do.
+takeaway: She only asked you once. After that, holding on to the room was your job, not hers.
+mission: Think of something small you already said yes to. Check if it's still a yes.
+ifthen: When somebody wants me to take back something small that I promised | I'll be the one who says no
+---
+
+== start
+SPARE FARAH
+rude hurt: Wow. Okay.
+huh confused: Sorry, what?
+nice warm: Aw, thank you. I'm good.
+ask thoughtful: Um, I don't know, honestly.
+joke amused: Ha. Okay, but seriously, though.
+off confused: Sorry, are we still talking about the room?
+quiet confused: Um... are you okay?
+--
+(close FARAH)
+FARAH neutral: Hey, do you have a second? So I was wondering if I could use one of the small rooms around one, like every day. It's just fifteen minutes, it's to pray, and I can totally make up the time.
+> She said it really fast, like she practiced it in the car. It's almost one, and half the office is already standing around outside the kitchen.
+GUT say yes | give her the good one | ask HR first | ask her about it
+?type Farah, from your team, just asked you for a small room, fifteen minutes a day, so she can pray. What do you say?
+* "Yeah, take the nice one by the kitchen. I can move my one o'clock." <fix>
+  ~ take the good room, I'll give up my meeting | you can have the big one | use my room, I'll move | take the one with the window | I'll give you the best one we've got
+  = judgment 1; farah -2; +seen
+  FARAH nervous: Wow. Okay. Um, the one with the window?
+  > Half the office eats lunch right outside it. By Thursday four people have stopped by her desk to ask her about it.
+  # You gave her the best room you've got, and you moved your own meeting for it. But at one o'clock, everybody you work with is standing on the other side of that window.
+* "Yeah, there's this ugly little one by the stairs that nobody ever books." <comply>
+  ~ yeah, of course, use the small one | yes, take the room by the stairs | no problem, there's an empty one | yeah go for it | nobody uses the little one, take that
+  = perspective 3, judgment 2; farah +3
+  FARAH surprised: Yeah. Yeah, that'd be perfect, actually. Thank you.
+  > She had more to say. You can see her figure out that she doesn't need it.
+  # It's not much of a room. But she asked you for a small one, and nobody ever goes by there. And she didn't have to talk you into it.
+* "Yeah, and you're not making up fifteen minutes." <boundary>
+  ~ you don't have to make up the time | don't worry about the time | it's fifteen minutes, you don't owe me anything | no way, you're not making up anything
+  = perspective 2, limits 1; farah +1; +time
+  FARAH relieved: Oh. Okay, thank you. Um, so is there a room, though?
+  # She needed to hear that, and it was nice of you. But she asked you for a room, and then she had to ask you for it again.
+* "Yeah, I'm gonna get it in writing from HR today, so it's really yours." <act>
+  ~ let me check with HR first | I'll get it approved | I'm sure it's okay, let me ask | I'll make it official | probably fine, I'll ask hr
+  = judgment 1, limits 1; farah -1; +hr
+  FARAH neutral: Sure, no problem. Do you know how long that usually takes?
+  > The last thing you asked HR for took a month. It was a chair.
+  # You were looking out for her. But it was a yes for about one second, and now it's something people have to approve.
+--
+{hr} > It takes HR nine days. There's a form, and she has to write down what the room's for.
+{seen} > One of them wants to know if it's like yoga. The next Monday she asks you if there's maybe one without a window.
+{time} > You tell her she can have the little room by the stairs.
+
+== stairs
+[set hallway day]
+{hr} > Then they say it's fine, and you two finally walk over to look at the little room by the stairs.
+{seen} > So you two walk over to look at the little room by the stairs. Nobody ever books it.
+{!hr & !seen} > You two walk over to look at it.
+FARAH amused: I've been using the stairwell up on four. The vending machine guy walked in on me twice, and now he knocks first. His name's Walt, he's very sweet about it.
+> She stops there for a second, right where people usually laugh.
+? That's three years in a stairwell, and she's telling it like a funny story. What do you say?
+* "I walk by there like twice a day, and I didn't know." <own>
+  ~ oh my god, I'm sorry | I feel terrible | I had no idea | I should've noticed that | I'm ashamed of us | that's so bad, I'm sorry
+  = candor 2, repair 1; farah +0; +sorry
+  FARAH warm: No, no, it's fine! It's honestly a pretty clean stairwell.
+  # That's honest, and you do feel bad. But she left you a spot to laugh, and what she got was a boss she has to cheer up.
+* "Is it cold up there? Like, in the winter?" <ask>
+  ~ what do you do when it's cold | isn't that freezing | is there even heat in there | that must be cold
+  = empathy 1, notice 1; farah +0; +cold
+  FARAH neutral: Um, yeah. I just keep my coat on.
+  > She's not smiling anymore.
+  # You were thinking about her, and it's a kind question. But she was telling it like it's funny, and now it isn't.
+* "He knocks? On a stairwell? Okay, I love Walt." <joke>
+  ~ walt sounds like a good guy | he knocks on a stairwell? I like walt | walt's been doing my job | aw, walt | I love walt
+  = empathy 3, perspective 2; farah +2; +walt
+  [FARAH laugh]
+  FARAH amused: I know! I brought him baklava one time, and he was like, wait, what's this for?
+  # She told it like a funny story, and you let it be one. And you got the main part, which is that Walt's been nicer about this than anybody else here.
+* "Wait, did you ask for a room before this?" <ask>
+  ~ did you ask for one before | has anyone said no to you | what happened when you asked | did anybody tell you no | why didn't you say something
+  = notice 2, perspective 1; farah +0; +nap
+  FARAH neutral: Once, yeah. I asked in a team meeting if there was a room open around one, and somebody was like, what for, a nap?
+  > Everybody laughed. You were in that meeting, and you laughed, too.
+  # Now you know, and that's worth something. But she'd found a way to tell it that's funny, and you asked her for the part that isn't.
+--
+{walt} FARAH happy: I should tell him I'm moving. He's gonna be so sad.
+{nap} > She opens the door and goes in first, so you don't have to come up with anything.
+{cold} > She opens the door. It's warm in there, at least.
+{sorry} FARAH amused: And look, this one has a door.
+
+== room
+[set meeting day]
+(wide)
+[FARAH stand]
+[show boxes floor]
+[show printer right]
+[show whiteboard back]
+[show phone hand FARAH]
+[FARAH read]
+[FARAH face thoughtful]
+> Farah gets her phone out and turns around, really slowly. You lean on the printer in the corner, and it's warm.
+LOOK 3 It's a little meeting room nobody's booked in years. What's going to matter to her?
+* There are boxes on the floor. @boxes
+  # That's five minutes of work, and she's not worried about it.
+* She's turning around really slowly with her phone out. ! @hands
+  = notice 3; +compass
+  # It's a compass. She's finding out which way to face, and the table's right where she'd be.
+* There's no window in here. @room
+  # It's kind of sad, but she's been in a stairwell for three years. She doesn't need a view.
+* The printer in the corner's still warm. ! @printer
+  = notice 3; +printer
+  # So somebody still uses it. They'd walk in right in the middle of it.
+* She looks really serious all of a sudden. @face
+  # She's not disappointed. She's thinking about where to stand.
+* The whiteboard says "Sales, 1:00." ! @whiteboard
+  = notice 2; +sales
+  # That could be from three years ago, or it could be from today. Somebody has to find out, and it shouldn't be her.
+{compass} > You push the table over to the wall, so there's some floor. She looks at you for a second.
+{printer} > You unplug the printer and roll it out into the hall.
+{sales} > You go ask Luis about the whiteboard. Sales moved out of there two years ago, so you wipe it off.
+{printer} [hide printer]
+[hide phone]
+[FARAH stand]
+
+== bram
+[BRAM enter]
+{!seen} BRAM amused: So wait, Farah's getting her own room now?
+{seen} BRAM amused: Wait, I thought she had the good one. Now she's getting this one, too?
+{hr} > You tell him HR signed off on it.
+{hr} BRAM smug: Oh, okay. So we HAVE to.
+[show coat hand BRAM]
+> Bram's got the same job as you. It's ten to four on a Tuesday, and he's got his coat with him already, because he's going to the dentist. He goes to the dentist every Tuesday.
+BRAM annoyed: No offense, I'm just saying what everybody's thinking. If I wanted to go sit in a room for fifteen minutes every day, nobody's giving me a room.
+{nap} > And now you remember who made that nap joke.
+? Bram says nobody would ever give him a room. Farah's got her back to both of you, and she's folding the same box again. What do you say?
+* "It's empty at two, if you want it." <invite>
+  ~ do you want one too | you can have it at two | what would you do with it | sure, what time do you want | you want fifteen minutes?
+  = perspective 2, judgment 1; farah +0, bram +2; +sit
+  BRAM confused: I don't know, I guess I'd just... sit there? With the door shut? Actually, yeah, that sounds amazing.
+  # He was just making a point, and you took him seriously, so now he's not mad. But a minute ago that was Farah's room, and now it's got a sign-up sheet.
+* "Farah, do you mind if I tell him what it's for?" <ask>
+  ~ farah can tell you about it | I'll let farah answer that | farah, you wanna explain it | farah you take this one | farah, can I tell him
+  = perspective 1; farah -3; +explained
+  FARAH tired: It's a prayer, Bram. It takes ten minutes.
+  # You asked before you said anything about her, and a lot of the time that's right. But she had her back to both of you, and now she's the one who has to explain it to him.
+* "It's fifteen minutes, Bram. It takes you like twenty to get a coffee." <defend>
+  ~ it's only fifteen minutes | you're on your phone longer than that | come on, it's not even a lunch break | you waste more time than that before ten
+  = limits 2; farah -1, bram -1; +coffee
+  BRAM annoyed: Wow. Okay. I'm just asking.
+  > He says it loud enough that three desks look over.
+  # You stuck up for her, and you're not wrong about the coffee. But now it's an argument, and it's about her, and she's in the room for it.
+* "Okay, Bram. Say hi to the dentist for me." <joke>
+  ~ you're gonna be late for the dentist | how's the dentist | don't you leave at four every tuesday | what about your hockey | have fun at hockey
+  = limits 3, judgment 2; farah +2, bram -1; +hockey
+  BRAM embarrassed: Okay, well, that's... I didn't know you knew about that.
+  YOU: It's fine, Bram. Go to hockey.
+  # Nobody has a dentist every Tuesday, and you never said a word about it. Everybody here needs time for something, and he never had to ask for his.
+--
+{explained} BRAM curious: No, yeah, totally. So is it, like, every single day? What if you miss one?
+{explained} > It takes her ten minutes to get rid of him.
+[BRAM exit]
+{hockey} FARAH amused: Wait, it's not the dentist?
+{sit} FARAH amused: Did you just give Bram a room?
+{coffee} FARAH neutral: You didn't have to do that.
+
+== sheet
+[show phone hand]
+{!hr & !seen} > You get out your phone to book it for one o'clock, every day. There's a box for what it's for, and the whole office can see what you put.
+{seen} > You get out your phone to give back the good room and book this one. There's a box for what it's for, and the whole office can see it. On the good one you put "FARAH."
+{!hr} FARAH nervous: Um. Does it have to say who it is?
+{hr} > You get out your phone to book it, but HR already did. It says "RELIGIOUS ACCOMMODATION (FARAH)," every day at one, and the whole office can see it.
+{hr} FARAH embarrassed: Oh. Um, does it have to say who it is?
+? The calendar won't let you leave the box blank. What do you say?
+* "'Farah, one o'clock.' It's your room, so it should say so." <honest>
+  ~ I'll put farah prayer time | let's just say what it is | write prayer room | just put your name | I'll put your name on it
+  = candor 1; farah -1; +label
+  FARAH neutral: Yeah. No, that's... yeah, it's definitely clear.
+  # You wanted her to have her own room with her own name on it. But she'd just asked you if it had to say who it was.
+* "Wait, what do the other ones say?" <ask>
+  ~ let's see what other people write | same as all the others | just put booked | what do the other ones say | just say it's taken
+  = judgment 2, perspective 2; farah +1; +booked
+  > You scroll through the calendar. "Booked." "Booked." "Booked." "Marketing." "Booked."
+  FARAH warm: Can we do that one? Can mine say booked too?
+  # She gets the same word as everybody else. That's pretty much all she wants out of this.
+* "'Do not disturb.' It works for hotels." <boundary>
+  ~ I'll put private | say it's off limits | put please don't knock | reserved, keep out | say it's occupied
+  = limits 2; farah -1; +dnd
+  FARAH nervous: That sounds kind of serious, though.
+  > By five o'clock two people have asked you who can't be disturbed.
+  # You were looking out for her. But nothing makes people want to know what's in a room like a sign that says to stay out.
+* "I'll say it's for me. Nobody ever moves my stuff." <lie>
+  ~ put it under my name | I'll book it as mine | say it's my room | let me put it in my calendar | I'll put my name on it
+  = judgment 3, perspective 2; farah +2; +mine
+  FARAH relieved: Oh. Yeah, can we do that? That's way better.
+  # It's a little bit of a lie, and it's the one she needed. Nobody knows it's hers. And if somebody wants that room, they have to come to you.
+--
+
+== weeks
+[set hallway day]
+[show printer left]
+{label} > It's three weeks later, and people know her schedule now. Somebody stops her at the water cooler to ask how it went.
+{seen & !label} > It's three weeks later, and people still stop her in the hall about it. One lady asked if she could come sit in on it sometime.
+{dnd & !seen} > It's three weeks later. It still says "Do not disturb," so every couple of days somebody tries the door, to see.
+{!seen & !label & !dnd & explained} > It's three weeks later. Bram calls it "Farah's room" now. He says it pretty loud.
+{!seen & !label & !dnd & !explained} > It's three weeks later. At one the door's shut, and by 1:15 she's back at her desk. Nobody even looks at it anymore.
+{!printer} > The first week, somebody walked in on her to get their printouts. She carried the printer out to the hall by herself.
+[BRAM enter]
+{!sit} BRAM nervous: Hey. Hey, I need that little room, like right now. Harlow's downstairs, they're an hour early, there's five of them, and every other room's full.
+{sit} BRAM nervous: Hey. Hey, can Farah trade with me? Harlow's downstairs, they're an hour early, there's five of them, and every other room's full.
+> Harlow's your biggest customer. It's 12:56.
+[show shoes hand FARAH]
+[FARAH enter]
+> Farah comes around the corner with her shoes in her hand. She just washed up.
+{hockey} BRAM annoyed: You told me to go to hockey, so I went to hockey. I'm asking you for one thing.
+{sit} BRAM pleading: She can have my two o'clock! She can have it all week!
+{!hockey & !sit} BRAM pleading: It's just this once. Hollis is gonna kill me.
+{mine} BRAM pleading: And it's got your name on it, so, like, it's your call.
+?key Bram needs a room for Harlow, it's Farah's at one, and they're both standing right there. What do you do?
+* "Farah, could you do one-thirty? You'd have it till two." <ask>
+  ~ could you do it a little later | would you mind moving it | is one-thirty okay | just this once, can you wait | farah do you mind
+  = perspective 1, judgment 1; farah -2; +bumped
+  FARAH neutral: No, totally. One-thirty's fine.
+  > Harlow stays in there till three.
+  # You asked, and you asked nicely. But you're her boss, and Bram was standing there sweating. What was she going to say?
+* "No. Ask me again at quarter after." <refuse>
+  ~ no, that room's booked | it's hers at one, they can wait | they're an hour early, they can wait | find somewhere else, bram | tell them fifteen minutes
+  = limits 3, perspective 2; farah +3, bram -1
+  BRAM annoyed: Are you serious? They spend four million dollars a year here!
+  YOU: And they're an hour early. Come on, I'll get them some coffee.
+  # It wasn't very friendly, but it was short, and you didn't make her say any of it. Now you've got five people from Harlow and nowhere to put them.
+* "It's Farah's room at one, so it's kind of Farah's call." <invite>
+  ~ ask farah | that's farah's room, ask her | it's up to her | you two work it out | farah, what do you want to do
+  = perspective 1; farah -3; +on_her
+  > Bram looks at Farah. There's sweat on his forehead.
+  FARAH neutral: Oh. Um, no, yeah. You guys take it.
+  # It sounds fair, and you were trying to be respectful. But now she'd have to be the one who tells Harlow no, and she's never going to do that.
+* "Okay, take it. Farah, give me like five minutes, and I'm gonna find you something better." <fix>
+  ~ go ahead, bram, I'll find her another room | let me get you a different spot | farah, use another room today | I'll sort something out for you | you can have my desk
+  = judgment 1, perspective 1; farah -2; +bumped, +hunting
+  > There isn't anything better. Every room's full, he just told you that. When you come back, she's gone, and so are her shoes.
+  # You really were trying to take care of both of them. But Bram got a room, and Farah got five minutes of you looking for one.
+--
+{on_her} -> stairwell
+{bumped} -> once
+
+== fine
+{seen & !explained} FARAH nervous: No, it's okay, I'll just go upstairs. It's quieter up there anyway.
+{explained} FARAH tired: No, just let him have it. I don't wanna do this with Bram again.
+{!explained & !seen} FARAH nervous: No, it's okay, I can just go upstairs. It's fine. Really.
+{!explained} > The stairwell was fine, too. She said that for three years.
+? The room's hers at one, it's 12:58, and she's already turning around to go up to the stairwell. What do you say?
+* "Wait, is it fine, or is it 'fine'?" <ask>
+  ~ are you okay with that | are you sure | you don't have to do that | is it really fine | only if you're sure
+  = notice 2, candor 1; farah +0; +upstairs
+  FARAH warm: No, yeah, I'm sure. It's totally fine.
+  # You noticed, and you gave her a chance to say it. But Bram's standing right there, and "it's not fine" is a lot to ask of somebody in a hallway.
+* "Okay, so tomorrow you get it from one to two." <boundary>
+  ~ thanks, I'll make it up to you tomorrow | okay, just today | tomorrow you get the whole hour | I owe you one, I mean it | thank you so much
+  = limits 1; farah -2; +upstairs
+  FARAH warm: No worries!
+  # That's a real promise, with a time on it. But she doesn't need an hour tomorrow. She needs fifteen minutes, now.
+* "Go on in, it's almost one." <refuse>
+  ~ go, go, you're gonna be late | no, no, go | no, go | it's your room | go in there, I've got this | no way, it's yours at one | go, farah
+  = limits 3, perspective 2; farah +2; +pushed
+  {!explained} FARAH surprised: Okay. Okay, yeah. Fifteen minutes.
+  {!explained} > She goes in, and the door shuts.
+  {explained} FARAH neutral: Thank you. But it's fine. I'm gonna go say hi to Walt.
+  # She says "it's fine" before anybody even asks her, and this time you didn't take it. She still gets to decide, though.
+* "Take my coat, then." <comfort>
+  ~ here, take my jacket | at least take a coat | do you want my sweater | it's cold up there, take this
+  = empathy 1; farah -1; +upstairs, +coat
+  [hide shoes]
+  [show coat hand FARAH]
+  FARAH warm: Aw. Thank you. I'll bring it right back.
+  # You thought about the cold, and that's really kind. You also just helped her go back to the stairwell.
+--
+{seen} -> stairwell
+{pushed & !explained} -> hers
+{explained} -> stairwell
+-> once
+
+== hers
+[set breakroom day]
+[music hopeful]
+[BRAM stand]
+> So now you, Bram and five people from Harlow are standing around the vending machine. The guy who fills it up is there, and he's got it open.
+{walt} YOU: Wait, are you Walt?
+{walt} > He is. He gives everybody free chips.
+{nap} > The guy's name tag says Walt. You tell him thank you, and he goes, "For what?"
+{!walt & !nap} > His name tag says Walt. He gives everybody free chips.
+{hockey} BRAM excited: One of them plays hockey, and she's, like, a goalie!
+{sit} BRAM proud: I told them about my two o'clock. They want one, too.
+{!hockey & !sit} BRAM relieved: They like the chips. Okay. Okay.
+{hr} > One of them asks what the room's for. "There's a form," Bram says, and that's the end of that.
+[FARAH enter]
+> At 1:14 Farah walks in with her shoes on.
+FARAH happy: It's all yours!
+{hockey} FARAH amused: How was the dentist, Bram?
+{label} > On the way back to your desk you change what it says on the calendar. It just says "Booked" now.
+[remember kept_room]
+LATER: On Monday she moves it to ten after one. She doesn't ask you if that's okay. She just moves it.
+END She doesn't have to ask anymore
+
+== once
+[set office day]
+{hunting} > You never did find her a room. She went up to the stairwell and came back, and she didn't say anything about it.
+{upstairs} > She's back at her desk at 1:20. Harlow's still in the little room, and they're eating sandwiches.
+{coat} [show coat right]
+{coat} > Your coat's on the back of your chair. She folded it.
+{!hunting & !upstairs} > At one-thirty Harlow was still in there, so she went up to the stairwell.
+[BRAM enter]
+{sit} BRAM warm: Tell Farah she can have my two o'clock any time. Seriously.
+{!sit} BRAM warm: Tell Farah I said thank you! She's the best.
+> On Thursday he needs it again. It's just this once.
+[BRAM exit]
+[FARAH enter]
+FARAH neutral: Sorry, is the room free today, or...?
+{mine} > It's got your name on it, so she figures she has to check with you.
+{booked} > It just says "Booked," so nobody thinks it's really anybody's.
+[remember bumped_room]
+LATER: Most days it is. She still comes by your desk at five to one, every single day, to ask.
+END Now she has to ask every day
+
+== stairwell
+[set office day]
+{seen & label} > The next week the room's empty at one. Too many people had questions. One lady showed up with a yoga mat.
+{seen & !label} > The next week the room's empty at one. Too many people had questions. That lady showed up with a yoga mat.
+{on_her & !seen} > The next week the room's empty at one. She says it's just easier upstairs. Nobody ever needs the stairwell for Harlow.
+{pushed & !seen} > The next week the room's empty at one. You ask her about it, and she says she got used to the stairs.
+{explained & !pushed & !on_her & !seen} > The next week the room's empty at one. Bram asks her what happened to Farah's room, and he says it pretty loud.
+[BRAM enter]
+{sit} BRAM happy: Hey, since she's not using it, can I have one o'clock, too?
+{!sit} BRAM neutral: So is that room just free now, or what?
+{nap} > So that's twice now that she's asked for a room at this company.
+{hr} > The form's still taped to the door, with HR's signature on it.
+[remember lost_room]
+LATER: At one o'clock she's back up on the fourth floor. Walt still knocks.
+END She went back to the stairwell

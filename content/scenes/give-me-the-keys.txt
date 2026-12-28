@@ -1,0 +1,521 @@
+title: Give Me the Keys
+id: give-me-the-keys
+region: motor
+role: friend
+level: 2
+minutes: 5
+skills: courage, judgment, limits, calm
+cast: oscar
+set: carpark, night
+story: Oscar | 4
+notes: Drinking and driving. Nobody is hurt.
+logline: Your friend Oscar's had a lot to drink, and he wants to drive himself home. He keeps telling you it's only four minutes.
+before: Oscar's one of your closest friends. He owns a little restaurant, he got divorced a while ago, and he's been living at his mom's. Tonight you both went to a birthday party at a bowling alley. He drank a lot more than you did.
+goal: You want Oscar to get home, and you don't want him to be the one driving.
+principle: Get the keys first
+why: If you argue with him about how drunk he is, he's gonna argue back, and he's the last person who can judge that right now. Get the keys, make it easy for him to get home some other way, and let him be mad at you.
+takeaway: He was furious with you at one in the morning, and he was alive the next day.
+mission: Figure out right now how you'd get a drunk friend home. Save the number of a cab company, and decide whose couch it is.
+ifthen: When a friend who's been drinking goes for their keys | I'll get the keys first and argue about it later
+---
+
+== start
+SPARE OSCAR
+rude hurt: Whoa! That's mean. I love you, and that's mean.
+huh confused: What? What'd you say?
+nice drunk: I love you too. I love you so much.
+ask confused: I don't know. I don't know anything right now.
+joke drunk: Ha! That's good. You're funny. You're so funny.
+off confused: What? No. We're talking about my car.
+quiet suspicious: What? Why are you looking at me like that?
+--
+[show keys hand OSCAR]
+[OSCAR reach]
+OSCAR drunk: Okay, good night! I love you. I love you so much, good night!
+> That's your friend Oscar, and that's not his car.
+OSCAR drunk: Listen, listen, I'm good, I live like four minutes from here.
+{the_loan:gift} OSCAR drunk: You know you bought me a quarter of a fridge? Who does that?
+{the_loan:lent} OSCAR drunk: You know you bought me a whole fridge? Who does that?
+> He had four glasses of wine and a couple of shots. You had three beers, and you called a cab. It's ten minutes away.
+? Now he's found the right car, and he's got his key out. What do you do?
+* "Let's get a coffee. The cab's ten minutes anyway." <fix>
+  ~ have some coffee first | let's get you some water and wait a bit | sober up first | go inside and eat something
+  = calm 1, judgment 1; oscar +1; +coffee, +in_car
+  OSCAR drunk: Coffee! Yes! And then I'm good, right? And then I drive.
+  # It feels like doing something, and he liked it. But coffee doesn't make anybody less drunk. Now he's drunk, he's awake, and you kind of said he could.
+* Take the keys out of his hand and put them in your pocket. <act>
+  ~ I grab the keys | I take his keys | give me the keys | hand them over
+  = courage 3, judgment 3, limits 1; oscar -1; +pocket
+  [hide keys]
+  OSCAR confused: Hey. Hey, hey, hey. Those are my keys.
+  YOU: Yep.
+  # You got the keys first. Now you guys can argue about it as long as you want.
+* Get in the passenger seat before he can start it. <act>
+  ~ get in the car with him | sit in the car | I get in too | don't let him go alone
+  = courage 1, judgment 1; oscar +1; +in_car
+  > He gets in, too. "Great," he says. "You're coming!"
+  # You didn't want to leave him by himself. But now you're both in the car, and the guy with the keys had four glasses of wine and some shots.
+* "You had six drinks, Oscar." <confront>
+  ~ you're too drunk to drive | you can't drive like this | you've had way too much | dude you're wasted
+  = courage 2, judgment 1; oscar -1; +counted
+  OSCAR stern: No, I had four, and I ate a whole basket of bread with it!
+  # You're right, but now you're arguing about how many drinks he had. He can do that all night.
+* "Come back to my place. We'll get fries." <invite>
+  ~ sleep on my couch | let's get food first | stay at my place | there's a cab coming and I'm buying fries
+  = judgment 2, calm 3, courage 1; oscar +2; +fries
+  OSCAR suspicious: What kind of fries?
+  YOU: Whatever kind you want.
+  OSCAR thoughtful: Like the curly ones?
+  # You didn't even bring up the drinking. You just gave him something he wants more than driving home.
+--
+{pocket} -> strangers
+{in_car} -> car
+
+== menu
+{counted} > He counts on his fingers. He gets to four, and then he counts again and gets to three.
+{fries} > He really does think about the fries. Then he remembers that he was going home.
+> He stands up really straight.
+OSCAR drunk: No, watch. Watch this. I can say my whole menu backwards. Tiramisu, panna cotta, the veal, the... um. The veal. The fish.
+[OSCAR clap]
+? He forgot half of his own menu, and he's clapping for himself. The cab's still five minutes away. What do you say?
+* "They'll pull you over, and you'll lose the restaurant." <inform>
+  ~ you'll get arrested | think about the restaurant | you could lose everything | you're gonna get a DUI
+  = judgment 1, courage 1; oscar -1; +dui
+  OSCAR drunk: I'm not gonna get pulled over, cause there's nobody out here, and it's four minutes!
+  # All of that's true. But he's drunk, so he doesn't think any of it's gonna happen to him.
+* "That's about six out of ten." <joke>
+  ~ not bad | seven out of ten | almost | pretty good for a drunk guy
+  = candor 1, calm 1; oscar +1; +graded
+  OSCAR drunk: Ha! That's good. You're funny. You're so funny.
+  > Then he thinks about it. "Six is passing," he says, and he goes back to the car door.
+  # It was funny. But he thinks it's a driving test, and you gave him a grade.
+* "Wait, you forgot the risotto." <joke>
+  ~ you forgot one | what about the risotto | you missed one, try it again | do it again from the start
+  = calm 3, judgment 2, courage 1; oscar +1; +risotto
+  OSCAR stern: I didn't forget the risotto! Okay, hold on, I'm gonna start over.
+  # It's funny, and it took him three more minutes. The cab's coming. Every minute he's doing desserts, he's not driving.
+* "Oscar, you could kill somebody." <honest>
+  ~ what if you hit someone | somebody could die | this is how people get killed
+  = courage 3, judgment 1; oscar -1; +heavy
+  > He stops. A car goes by out on the road, and you both look at it.
+  OSCAR hurt: I would never hurt anybody. I've never hurt anybody in my life.
+  # That's the truth, and it's worth saying one time. You still have to get him home, though.
+* "Nice. You're still not driving." <boundary>
+  ~ great, the answer's still no | doesn't matter, you're not driving | nice try, no | nope
+  = limits 3, courage 1, calm 1; oscar +0; +nope
+  OSCAR annoyed: Then why'd you let me do the whole menu?
+  # There's no test he can pass tonight. The sooner he figures that out, the better. He's pretty annoyed, though, and you've still got five minutes to go.
+--
+
+== tug
+{risotto} > He gets all the way through the pasta. Then he remembers his keys.
+{heavy} > He's quiet for a second. Then he goes for his keys again.
+{nope} > He's done being nice about it.
+{dui} > He's not listening anymore.
+{graded} > He's still really happy about that six.
+{gave_back} > He's already got one leg in the car. This is your last chance to get them back.
+{!gave_back} > He's got the car door open now, and the keys are in his hand. This is your last chance to get them.
+HOLD 8 Can you grab on to those keys and not let go, no matter what he says?
+held:
+  = courage 3, limits 3, calm 2; oscar -1
+  > You're both holding on to the same set of keys, and nobody's letting go.
+  OSCAR angry: You're being so annoying right now!
+  YOU: Yeah, I know.
+  > Finally he lets go.
+  # You're not stronger than him. You just didn't give up before he did.
+left:
+  = courage 1, limits 0, calm 1; oscar +0
+  > He pulls them away from you and gets in his car. But he can't figure out where the key goes.
+  > You get in on the other side and take them off his lap. Then you both get back out.
+  # It took you two tries. That doesn't matter, you got the keys.
+--
+[hide keys]
+-> mad
+
+== strangers
+> He pats all of his own pockets. Then he looks at yours.
+OSCAR drunk: Excuse me! Hi! Hi! This person took my keys!
+> He's yelling at two people who just came out of the bowling alley. They stop. One of them gets her phone out, and she's looking right at you.
+? "This person took my keys!" Oscar's telling two strangers. One of them's got her phone out. What do you do?
+* "Oscar. Inside voice." <dismiss>
+  ~ keep it down | oscar, shh | stop yelling | you're being so loud
+  = calm 2; oscar +0; +shushed
+  > "I'm OUTSIDE," he says, even louder.
+  # You were embarrassed, and that's fair. He's not embarrassed at all, though, so that's not going to work on him.
+* "He had six drinks." <inform>
+  ~ he's drunk | he's my friend, he's been drinking | he can't drive right now | he had four glasses of wine and some shots
+  = courage 2, judgment 2, limits 2; oscar -1; +told_six
+  OSCAR hurt: FOUR! I had FOUR!
+  # They don't know you, so you told them the one thing they needed to know. Now there are three people who don't want him to drive.
+* Give him his keys till they're gone. <appease>
+  ~ fine, here, take them | hand them back | okay, okay, here | give them back so they'll leave
+  = calm 1; oscar +1; +gave_back
+  [show keys hand OSCAR]
+  > "See? It's fine," you tell them, and they go.
+  # It got rid of those two people. But you had the only thing that matters tonight, and now you've got to get it back.
+* "Yep. I'm stealing his car." <joke>
+  ~ you got me | I'm robbing him | yes, please call the cops | it's a really slow robbery
+  = calm 1, courage 1; oscar +1; +robber
+  > Nobody laughs. "Sir, should I call somebody?" she asks him. "Yes!" Oscar says. "Call my mother!"
+  # Oscar would've loved that one tomorrow. But they've never met you, and it's one in the morning in a parking lot.
+--
+{gave_back} -> tug
+{told_six} > "Don't you give those back to him," the lady tells you. They don't leave till they see you zip up your pocket.
+{shushed} > They get in their car. They go past you two really slowly, and she's still looking at you.
+{robber} > It takes you a while to explain it. She keeps her phone out the whole time.
+
+== mad
+[OSCAR armscrossed]
+(close OSCAR)
+YOU: You're not driving, Oscar. You're just not.
+{the_loan:lent} OSCAR angry: You'll give me four thousand dollars, and you won't give me my own KEYS?
+{the_loan:refused} OSCAR angry: You won't give me money, and now you won't give me my own KEYS?
+OSCAR angry: You know who you sound like? You sound like Bettina. You sound just like Bettina.
+> Bettina's his ex-wife.
+OSCAR cold: You're not even a good friend, you know that? Go home.
+? What do you say to that?
+* "Tomorrow you're gonna be glad I did this." <lecture>
+  ~ one day you'll be grateful | you'll see I was right | trust me, I'm right
+  = limits 1; oscar -2; +thankme
+  OSCAR stern: No, I'm not, I'm gonna be so mad at you tomorrow.
+  # He's probably right about that. Do it anyway, just don't do it for the thank-you.
+* "Okay, fine. I'm Bettina." <joke>
+  ~ sure, I'm bettina | ok hate me | be mad at me, you're still not driving | I can live with that
+  = limits 3, calm 3, courage 1; oscar +1; +im_bettina
+  OSCAR annoyed: Bettina would've let me drive.
+  # He was trying to start a fight, and you didn't show up for it. You've still got the keys.
+* "Please don't be mad at me." <appease>
+  ~ don't be mad | I'm sorry, I just worry | please understand | I hate it when you're mad at me
+  = limits 1, courage 1; oscar -1; +begged
+  OSCAR cold: Well, I am mad at you.
+  # He's allowed to be mad. You don't have to fix that tonight, because it's not gonna hurt anybody. The car could.
+{fries} * "So you don't want the curly fries?" <joke>
+  ~ no fries then? | what about the fries | I guess I'm eating those fries by myself | so no curly fries
+  = limits 3, calm 3, courage 2; oscar +2; +still_fries
+  OSCAR annoyed: I didn't say that. I didn't say anything about the fries.
+  # He's still mad, and you didn't argue with him about it. You just reminded him what you two were about to go do.
+* Don't say anything, and hold on to the keys. <wait>
+  ~ say nothing | let him yell | wait till he's done | I don't answer
+  = limits 2, calm 3, courage 1; oscar +0; +let_him_yell
+  OSCAR angry: What, you're not even gonna say anything? Say something!
+  > You don't. He kicks a tire, and it hurts his foot.
+  # It's one in the morning, and none of that was about you. He ran out of things to say, and you still had the keys.
+--
+
+-> cab
+
+== car
+{coffee} > The door's locked. They closed ten minutes ago. So he goes to wait in his car, out of the wind, and you get in on the other side.
+[set car night]
+[car park]
+[OSCAR sit]
+OSCAR proud: See? Seat belt. Would a drunk guy put on his seat belt?
+[show keys hand OSCAR]
+> It's buckled into your side. Now he's got the key in his hand, and he's feeling around for where it goes.
+? "Would a drunk guy put on his seat belt?" he says. He's still looking for where the key goes. What do you do?
+* "Get out of the car, Oscar. We're not doing this." <boundary>
+  ~ no, get out of the car | we're getting out | you're not driving this car | absolutely not, get out
+  = limits 2, courage 1; oscar -1; +horn
+  > "YOU get out," he says. You both grab for the key, and somebody's elbow hits the horn. You get it, though.
+  # You meant it, and he could tell. But it turned into a fight about who gets out. You did get the key.
+* "Here, I'll do it," and hold out your hand. <lie>
+  ~ let me do it | give it to me, I'll find it | hand it here, I can see it | let me help you with that
+  = judgment 3, calm 3, courage 1; oscar +0; +tricked
+  > He gives it to you. He just gives it to you! You put it in your pocket.
+  OSCAR confused: Wait. Wait a minute.
+  # He couldn't find where it goes, so you said you'd help. It's a trick, and it's a pretty nice one.
+* "This isn't even your car." <lie>
+  ~ I think we're in the wrong car | is this your car | oscar, this is somebody else's car | go check the plate
+  = judgment 2, calm 2; oscar +0; +wrong_car
+  > He gets out to look at the license plate, and he leaves the key on the seat. It takes him a really long time to read the plate.
+  # He tried to get into the wrong car ten minutes ago, so he believed you. You got the key. He's pretty confused now, though.
+* Put on that song he always sings. <deflect>
+  ~ put some music on | find him a song | play something on my phone | get him to sing
+  = calm 3, judgment 1; oscar +1; +singing
+  > He sings the whole thing with his eyes closed. You take the key out of his hand in the second chorus.
+  # It's sneaky, and it worked. You had to sing the first verse with him, and he's going to want another one.
+--
+[hide keys]
+{horn} > Somebody across the parking lot yells, "You guys okay?" You wave.
+{tricked} > It takes him another minute to get it. He's not even mad. He just leans his head on the window.
+{wrong_car} > Then he gets back in. "It is my car," he says. You tell him yeah, but you've got the key now.
+{singing} > The song's over. He looks at his hand, and then he looks at your pocket.
+OSCAR thoughtful: My dad drove home like this every single night. And he'd go, it's four minutes. That's what he always said.
+? "That's what he always said," Oscar says. He's looking at the steering wheel. What do you say?
+* "Well, you're not your dad." <comfort>
+  ~ you're nothing like him | don't say that | you're a good guy, oscar | you're not him
+  = empathy 2; oscar -1; +not_dad
+  > "I'm in the car, though," he says. "I'm literally in the car."
+  # You wanted to make him feel better. But he'd just figured something out, and you told him it's not true.
+* "What did your mom do?" <ask>
+  ~ what about your mom | was your mom scared | did your mom know | what'd she say to him
+  = empathy 3, judgment 2; oscar +1; +window
+  OSCAR sad: She'd just stand at the window in her robe, like every single night, till she saw the car.
+  # You asked about the person who was waiting. He lives at her house right now, and it's one in the morning.
+* "And did he always make it home?" <ask>
+  ~ did he ever get in an accident | did anything ever happen | was he okay | did he ever crash
+  = courage 2, judgment 2; oscar +0; +his_mailbox
+  OSCAR neutral: Yeah. I mean, he hit a mailbox once. Everybody thought it was so funny.
+  # It's a fair thing to ask, and he told you. It's been a funny story in that family for like thirty years.
+* "And that's why I've got your key." <lecture>
+  ~ so that's why you're not driving | exactly, that's my point | see? that's why | then you know why I'm doing this
+  = limits 2; oscar -2; +made_point
+  OSCAR cold: I was just telling you something.
+  # You're right. But he never talks about his dad, and you used it to win.
+--
+{not_dad} > He takes his seat belt off. He has to do it on your side.
+{window} > It's ten after one. She's probably at the window right now.
+{his_mailbox} > He's not laughing about it right now.
+{made_point} > He turns toward the window, and he doesn't say anything else about it.
+
+== cab
+{!in_car} [OSCAR ground]
+(wide)
+{thankme} > He sits down on the curb with his back to you.
+{im_bettina} > He sits down on the curb. He's trying really hard not to laugh.
+{begged} > He sits down on the curb, and he won't look at you.
+{still_fries} > He sits down on the curb. "Curly," he says. "Not the regular ones."
+{let_him_yell} > He sits down on the curb and holds his foot.
+[sound buzz]
+> Your phone buzzes. Your driver canceled. The next one's forty minutes away.
+{!in_car} OSCAR drunk: So YOU drive! You're fine. You had like two beers!
+{in_car} OSCAR tired: So you drive me, then. You're fine, you had like two.
+> You had three. You feel okay, though. And it really is only four minutes.
+GUT drive him | walk | wait | call somebody
+?key It's freezing, and his keys are in your pocket. What do you do?
+* "Come on. We're walking." <act>
+  ~ we'll walk it | let's just walk home | get up, on your feet | it's not that far, walk with me
+  = judgment 3, courage 2, limits 3; oscar +0; +walked
+  OSCAR annoyed: Walk? It's four MINUTES!
+  YOU: In a car.
+  > It takes him two tries to stand up.
+  # It's the slowest way home there is, and nobody who's been drinking is driving. That includes you.
+* Wait in his car for the next cab. <wait>
+  ~ wait for the other cab | sit in the car till it comes | just wait the forty minutes | stay out of the wind in his car
+  = judgment 3, calm 2, limits 3; oscar +1; +waited
+  [set car night]
+  [car park]
+  [OSCAR slump]
+  {!in_car} > He's snoring before you even get your door closed. You leave the engine off. You sit there for forty minutes with your hands up your sleeves.
+  {in_car} > He's snoring in about a minute. You leave the engine off. You sit there for forty minutes with your hands up your sleeves.
+  # It was forty really cold minutes, and nobody who'd been drinking drove. That's just as good as walking. It's good you left the engine off, too. In a lot of states, if you've been drinking, you can get a DUI just for sitting there with the car running.
+* "Get in. I'll drive." <act>
+  ~ I'll take you home | I only had three, I can drive | give me your keys, I'm driving | hop in, it's four minutes
+  = calm 1; oscar +2; +you_drove
+  OSCAR relieved: Thank you! See? You're the best person I know.
+  [set car night]
+  [car drive]
+  > You pull out of the lot really slow, with your blinker on.
+  # You had three beers. You were cold and tired, and you felt fine. So did he. He's been telling you he's fine for half an hour.
+* Call his mom. <invite>
+  ~ get his mom to come | call his mother to pick us up | I call his house | wake up his mom
+  = judgment 3, courage 2; oscar -2; +mama
+  [sound calling]
+  > She picks up on the first ring. Seven minutes later she's there, in her robe, in a really old Buick.
+  {window} > She was up. Of course she was up.
+  OSCAR afraid: Mama, no, it was four minutes, it's not even far!
+  {!in_car} [show keys hand]
+  > She holds out her hand, and you give her the keys.
+  [hide keys]
+  # He'll argue with you all night. He's not gonna argue with her. He's gonna hear about it till he's fifty, though.
+--
+{you_drove} -> mailbox
+{thankme & mama} -> sixdays
+{made_point & mama} -> sixdays
+{mama} -> pan
+{waited} -> backseat
+
+== mother
+[set street night]
+[OSCAR stand]
+{fries} > There's one place open on the way, and they've got curly fries. He eats all of them, walking down the middle of the sidewalk.
+{!in_car} OSCAR thoughtful: My dad drove home like this every single night. And he'd go, it's four minutes. That's what he always said.
+{!in_car} > He doesn't say anything else about it for six blocks. It takes you guys thirty-five minutes.
+{in_car & !made_point} > It takes you guys thirty-five minutes. He tells you his whole menu on the way, backwards. He gets about half of it.
+{made_point} > It takes you guys thirty-five minutes. He walks about ten feet ahead of you the whole way.
+> So now you're out front. It's his mom's house, and he's been living with her since the divorce.
+{window} > There's a light on, and somebody's standing at the window.
+OSCAR drunk: Okay, this is me. This is my house. So can I get my keys? Just for like, the morning?
+? His car's still back at the bowling alley. What do you do?
+* Put them in the mailbox. He can get them in the morning. <deflect>
+  ~ leave them in the mailbox | hide them outside for him | put them under the mat | leave them by the door
+  = calm 1, judgment 1; oscar +1; +handed
+  > He watches you put them in there. "Good night," he says. He's still looking at the mailbox.
+  # You didn't hand them to him, so it doesn't feel like giving in. But he saw where they are, and he's still drunk, and his car's four minutes away.
+* Give them back. He's home now. <comply>
+  ~ sure, here you go | ok goodnight | I hand them over | promise me you'll go to bed
+  = calm 1; oscar +1; +handed
+  [show keys hand OSCAR]
+  > He puts them in his pocket. Then he looks down the street, back toward the bowling alley.
+  [hide keys]
+  # He's home, and he asked nicely, and they're his keys. But he's still drunk, and his car's four minutes away.
+* "I'm gonna hold on to them. Come over tomorrow and I'll make you breakfast." <boundary>
+  ~ I'm keeping them tonight | you'll get them tomorrow | they'll be at my place | come get them in the morning
+  = judgment 2, limits 2, calm 2; oscar +1; +breakfast
+  OSCAR annoyed: You don't even have any food at your house.
+  # It's still no, but now he knows when he's getting them back. That's a lot easier to go along with.
+* "I think you left them at the bowling alley." <lie>
+  ~ I don't have them | I lost them | you must have dropped them
+  = judgment 1, limits 1; oscar +0; +lied
+  OSCAR afraid: What? No. No, no, we gotta go back.
+  > It takes you ten minutes to talk him out of it.
+  # It sounded easier than saying no again. Now he thinks he lost his keys, and he wants to go look for them.
+{window} * Ring the doorbell. His mom's up anyway. <act>
+  ~ leave them with his mom | give them to his mom | go ring the bell | hand her the keys
+  = judgment 3, courage 3, limits 1; oscar -1; +mama
+  [sound doorbell]
+  [show keys hand]
+  > She's got the door open before you let go of the bell. You hold out the keys. She looks at him, and she looks at the keys, and she puts them in her pocket.
+  [hide keys]
+  OSCAR afraid: Mama, no, it was four minutes, it's not even far!
+  # She was going to stand there till he got home, one way or another. He'll argue with you all night. He's not gonna argue with her.
+{!window} * Ring the doorbell till his mom wakes up. <act>
+  ~ leave them with his mom | give them to someone in the house | wake up his mom
+  = judgment 3, courage 3, limits 1; oscar -1; +mama
+  [sound doorbell]
+  [show keys hand]
+  > She comes to the door in her robe. You hold out the keys. She looks at him, and she looks at the keys, and she puts them in her pocket.
+  [hide keys]
+  OSCAR afraid: Mama, no, it was four minutes, it's not even far!
+  # You woke up his mom at one in the morning, and it was still the right call. He'll argue with you all night. He's not gonna argue with her.
+--
+{handed} -> seat
+{lied} -> sixdays
+{thankme} -> sixdays
+{made_point} -> sixdays
+-> pan
+
+== backseat
+[car drive]
+> The cab finally comes. You and the driver get him into the back seat, and he never really wakes up.
+{fries} > You make the driver stop for curly fries. Oscar eats all of them without opening his eyes.
+SPARE OSCAR
+rude drunk: My car. Take me to my car.
+huh drunk: My car. Take me to my car.
+nice drunk: My car. Take me to my car.
+ask drunk: My car. Take me to my car.
+joke drunk: My car. Take me to my car.
+off drunk: My car. Take me to my car.
+quiet drunk: My car. Take me to my car.
+--
+? "Where to?" the driver says. Oscar's asleep on your shoulder, and you've got his keys. What do you do?
+* Take him home, and put his keys back in his coat. <comply>
+  ~ drop him off and give him his keys back | take him home, he'll need his keys in the morning | leave the keys in his pocket | get him home and give the keys back
+  = calm 1; oscar +1; +handed
+  > You get him in the front door, and you hang his coat on the chair. It really does only take four minutes. He was right about that.
+  # You got him home, and they're his keys, so it sounds fair. But he's still drunk, and his car's four minutes away.
+* Wake him up and ask him. <ask>
+  ~ oscar, where do you wanna go | oscar, wake up | hey, where should we take you | ask oscar
+  = calm 1; oscar -1; +couch, +asked_him
+  OSCAR drunk: My car. Take me to my car.
+  # He's the last person who should be picking right now. The driver looked at you in the mirror, so you gave him your own address.
+* Take him home, and give his mom the keys. <act>
+  ~ his mom's house | he lives with his mom, give her the keys | wake up his mother | hand the keys to his mom
+  = judgment 3, courage 3; oscar -1; +mama
+  > She opens the door in her robe before you even ring the bell. She looks at him, and she looks at the keys, and she puts them in her pocket.
+  OSCAR afraid: Mama, no, it was four minutes, it's not even far!
+  # You could've just left him at the door. You gave her the keys, too, and he's not going to argue with her.
+* "My place, please." <invite>
+  ~ take us to my house | he can sleep on my couch | we're going to my house | he's staying with me
+  = judgment 3, calm 2, limits 1; oscar +1; +couch
+  > He gets your couch and your good blanket. You sleep with his keys under your pillow.
+  # He can be as mad as he wants in the morning. He'll be doing it on your couch.
+--
+{asked_him} > He tells the driver where his car is, like, the whole way to your place.
+{handed} -> seat
+{thankme} -> sixdays
+{made_point} -> sixdays
+{mama} -> pan
+
+== couch
+[set livingroom morning]
+[OSCAR sit]
+[music hopeful]
+> It's almost eleven the next morning. He's sitting on your couch with the blanket over his head.
+OSCAR ashamed: Okay, what'd I do? Just tell me. What'd I do?
+{pocket} YOU: You told two strangers I robbed you.
+{counted} YOU: You did your whole menu backwards. In the parking lot.
+{fries} YOU: You ate a whole bag of curly fries in your sleep.
+{singing} YOU: You sang. A lot.
+{in_car & !singing} YOU: You put your seat belt on in my seat.
+[show keys hand OSCAR]
+> You give him his keys. He looks at them for a while, and then he puts them down on your table.
+[show keys table]
+OSCAR embarrassed: Can you drive me? Cause I don't think I should be driving yet.
+END He asked you for a ride
+
+== pan
+[set kitchen morning]
+[OSCAR shades]
+[OSCAR enter]
+[music hopeful]
+> It's almost eleven the next morning. Oscar's at your door in sunglasses, with a carton of eggs.
+{mama} OSCAR ashamed: She yelled at me for an hour. She's seventy-one, I didn't know she could still yell like that.
+{walked} OSCAR tired: Why do my feet hurt?
+{walked} YOU: We walked.
+{begged} OSCAR stern: I'm still mad at you, just so you know.
+> He walks right past you to the stove, and he picks up your frying pan.
+OSCAR stern: This is a terrible pan. I don't know how you even cook in this.
+[show plate table]
+> He makes you an omelet, and it's really good. He doesn't bring up last night, so you don't either.
+LATER: A week later there's a new pan on your doorstep. There's no card, but you know who it's from. That's how he says thank you.
+END He made you breakfast
+
+== sixdays
+[set street day]
+{lied} > The next day you have to call him and tell him you had his keys the whole time. He hangs up on you.
+{breakfast} > You buy eggs. He doesn't come over for breakfast.
+{couch} > He's gone before you wake up. He folded the blanket.
+{thankme} > And no, he doesn't thank you.
+{made_point} > He told you about his dad, and you used it to win. He's still thinking about that.
+{mama} > His mom has his keys till Sunday. She's not talking to him either.
+{!mama} > He gets his car back on Sunday. He doesn't come get the keys from you himself. He sends his nephew.
+LATER: He doesn't talk to you for six days. That's okay. He's alive, and so is everybody else.
+END He was mad at you for six days
+
+== seat
+[set carpark morning]
+[OSCAR stand]
+> He did go back for his car that night. A guy with a leaf blower finds him at six in the morning, asleep in the driver's seat, with the keys on the floor. Oscar calls you to come get him.
+OSCAR embarrassed: I never even started it, cause I couldn't figure out where the key goes.
+LATER: He tells it like it's a funny story, and so do you. Neither of you ever says how lucky he got.
+END He got lucky
+
+== mailbox
+[set street night]
+[sound brakes]
+[OSCAR ground]
+[music dark]
+> You're three blocks from his house, and you look down at the heat for one second. Now his car's sideways in somebody's yard. He's not hurt, and neither are you. Nobody's hurt.
+OSCAR afraid: It was a mailbox. It's okay. It was just a mailbox.
+{his_mailbox} > Then he remembers who used to say that.
+> You're both sitting on the curb. He's got his hand on your back. Behind you, somebody's porch light comes on.
+? He's the drunk one, and he's taking care of you. What do you do?
+* Leave a note with your number, and get him home first. <withdraw>
+  ~ let's just go | get back in, we're almost there | we'll leave a note | we'll fix it in the morning
+  = calm 1; oscar +0; +left_scene
+  > So you put a note on what's left of the mailbox, and you get back in the car. You drive so slowly that somebody walking a dog passes you.
+  # The note was the right idea. But you've had three beers and you just hit something, and you're driving again.
+* Go knock on the door and tell them it was you. <own>
+  ~ I go tell them | knock and say it was me | go talk to the people who live there | tell them what happened
+  = courage 3, judgment 3; oscar +1; +told_them
+  > A guy in a bathrobe opens it. You tell him you were driving, and you'd been drinking. He looks at his mailbox for a long time. "Is anybody hurt?" he says.
+  # You could've said Oscar was driving. You could've said a lot of things. That took guts.
+* Call Remy. <invite>
+  ~ call my partner | ask remy to come get us | I call home | tell remy what happened
+  = courage 3, judgment 2; oscar +1; +called_remy
+  [sound calling]
+  > Remy's there in fifteen minutes with a coat on over {his} pajamas. {He} doesn't yell. {He} just holds out {his} hand for the keys.
+  # You spent the whole night being the one with the keys. It's not a great feeling, giving them to somebody else.
+* Sit there with him for a minute. <stay>
+  ~ I don't say anything | just sit there | let him keep his hand there | stay on the curb
+  = calm 2, courage 1; oscar +1; +sat_there
+  OSCAR crying: I should've just walked. Why didn't we just walk?
+  # You both needed a minute. Somebody still has to go talk to whoever turned that light on.
+--
+{left_scene} > You park in front of his mom's house, and you turn the engine off, and you can't get out of the car for a while.
+{told_them} > You give him your name and your number. He goes back in, and he comes out with two glasses of water.
+{called_remy} > A guy in a bathrobe comes out, and Remy talks to him for a while. Then {he} drives you both home. Nobody turns the radio on.
+{sat_there} > Then a guy in a bathrobe comes out. "Is anybody hurt?" he says. You tell him it was you.
+LATER: On Sunday you go back over there to look at that mailbox. It's about as tall as a little kid.
+END It was just a mailbox

@@ -1,0 +1,521 @@
+title: The Dishes
+id: the-dishes
+region: cingulate
+role: partner
+level: 2
+minutes: 5
+skills: empathy, notice, calm, repair
+cast: remy
+set: kitchen, evening
+story: Dishes | 1
+notes: none
+logline: You said you'd do the dishes, and you didn't. Now your partner's home, and {he}'s really, really mad about one pan.
+before: Remy is your partner. {He} teaches seventh-grade science, and you've got two kids, Cal and Dot. There's been a lasagna pan in the sink since Tuesday, and this morning you said you'd wash it. You also had the biggest presentation of your year today, and you can't wait to tell {him} how it went.
+goal: You want to stop fighting about a pan, and you'd really like {him} to ask how your presentation went.
+principle: Answer the part that hurts
+why: "You never" is almost never true, which makes it really easy to argue with. People say it when they've felt alone with something for a while. If you answer that part first, the facts get a lot easier to sort out.
+takeaway: When somebody's this mad about a pan, there's usually something else going on. Ask what it is.
+mission: Pick one job at home that only one person ever does. Do it today, start to finish, without being asked.
+ifthen: When I hear "you never" | I'll say what it's been like for them before I say what I did
+---
+
+== start
+[show laptop table]
+[show pan sink]
+[show plate counter]
+[sound buzz]
+> It's 7:15, and that's a text from Remy. "here. be in in a sec" You've got one more email to send.
+[sound door]
+[show openbag hand REMY]
+[REMY enter]
+[REMY wetsleeve]
+{close_remy} REMY tired: Hey, babe.
+YOU: Hey! One sec, I just gotta finish this.
+{far_remy} REMY cold: Yeah, don't get up.
+REMY sarcastic: Oh, cool. The pan's still here.
+SPARE REMY
+rude hurt: Wow. Don't talk to me like that.
+huh confused: What?
+nice tired: Yeah. Okay. Thanks.
+ask tired: I don't know. Can we just do this first?
+joke annoyed: I'm not kidding around right now.
+off confused: What does that have to do with anything?
+quiet annoyed: Are you gonna say something?
+--
+[REMY lookdown]
+[REMY face tired]
+> It's 7:40. {He}'s got {his} school bag in one hand, and that sleeve's wet.
+LOOK 2 This morning you told {him}, "Leave the pan, I'll do it." What do you notice about {him}?
+* {He} won't look at you. @face
+  # It feels like that's about you. {He}'s not really looking at anything, though.
+* One of {his} sleeves is wet. ! @clothes
+  = notice 3; +saw_sleeve
+  # It's not raining, and {he} hasn't touched the sink yet. So where's that from?
+* {His} school bag's so full that it won't close. @openbag
+  # It looks bad, but that's just papers to grade. It looks like that every night.
+* {He} hasn't put anything down yet. @hands
+  # {He} just walked in the door. Give {him} a second.
+* {He} texted you from the driveway. ! @said
+  = notice 3; +saw_car
+  # That was at 7:15, and {he} said {he}'d be in in a sec. {He} was sitting out there for twenty-five minutes.
+--
+(close REMY)
+[REMY stand]
+REMY tired: You never do the dishes. You always say you're gonna, and then I come home and they're still sitting here, so I do it.
+?type "You never do the dishes," {he} says. You did them on Sunday. What do you say?
+* "I did them Sunday. That's like once in two weeks, though." <honest>
+  ~ that's not true | I did them on sunday | never is a strong word | I do plenty around here | I made all the lunches | what do you mean never
+  = candor 2; remy -2; +scored, +fighting
+  [REMY armscrossed]
+  REMY sarcastic: So we're counting now? Fine, let's count, cause I've got a list.
+  # You were pretty much agreeing with {him}. But you brought a number, so now there's a count, and {he}'s been keeping one a lot longer than you have.
+* "You're right. I said I'd do it this morning, and I didn't. I'm sorry." <own>
+  ~ sorry, that's on me | I said I would and I didn't | my fault, I'm sorry | sorry, sorry, you're right | I forgot, I'm sorry
+  = repair 2, candor 1; remy +1; +sorry_pan
+  REMY tired: No, that's not... okay. Fine. Thanks.
+  # That's a good apology for a pan. But {he} said never and always, so {he} probably wasn't only talking about today.
+* "I mean, yeah. You've been doing like all of it." <reflect>
+  ~ you've been doing it alone | it's been falling on you | I've left you with all of it | yeah, it's been all you lately | you're sick of being the only one
+  = empathy 3, notice 1, candor 1; remy +3; +heard
+  > {He} puts the bag down on the floor.
+  [show openbag floor]
+  REMY tired: I have! I feel like I live with a really nice roommate.
+  # You skipped the "never" and answered the rest of it. The roommate thing stings a little. But now {he}'s telling you, and {he} put {his} bag down.
+* "I was literally about to. Go sit down, I'll do it right now." <act>
+  ~ I'm doing it right now | I was just gonna do it | give me two minutes | sit down, I've got it | I was getting to it
+  = repair 1, calm 1; remy -1; +about_to, +fighting
+  REMY annoyed: You were about to this morning, too.
+  # You mean it, and you'd have it done in four minutes. {He}'s been hearing that since Tuesday, though.
+--
+{scored} -> list
+{about_to} -> sponge
+
+== tablets
+{sorry_pan} > You get up to do it. But {he}'s standing right in front of the sink, and {he} doesn't move.
+> {He} opens the cabinet and pulls out the box of dishwasher tablets. There's one left.
+{heard} REMY tired: It's not even the washing, honestly. It's like, who buys the dishwasher stuff? The little tablets?
+{!heard} REMY annoyed: Like, who buys the dishwasher tablets? Do you even know?
+? {He}'s holding up the box, and you've never bought a tablet in your life. What do you say?
+* "I'll get them. Saturday. That's my thing from now on." <own>
+  ~ I'll take that over | that's my job from now on | tablets are on me | I'll buy them from now on | leave the tablets to me
+  = repair 2, candor 1; remy +0; +tablets
+  REMY suspicious: You're gonna forget.
+  YOU: Then I'll be the one doing it all by hand, so that's on me.
+  # If you really do it, it'll be worth a lot. But "I'll do it" is what you said about the pan this morning, so tonight it's just words.
+* "Text me when we're down to three, and I'll stop on the way home." <fix>
+  ~ just tell me when we're low | just tell me and I'll get them | you only have to ask | say the word and I'll do it | text me when we run out
+  = calm 1; remy -2; +just_ask
+  REMY cold: But that's the thing. Me having to tell you is the whole thing.
+  # You offered to help, and {he}'d still be the one who has to keep track. Keeping track is the part {he}'s sick of.
+* "I kinda thought we just had a bunch." <honest>
+  ~ I have no idea | I never thought about it | they just appear | I thought they were always just there | honestly I've never noticed
+  = candor 3, calm 2; remy +2; +a_bunch
+  [REMY laugh]
+  REMY amused: You thought we just had a bunch? Like they just show up? Babe.
+  # That's embarrassing, and it's true. {He}'s heard a lot of promises about this kitchen. {He} hasn't heard that one before.
+* "You do. And I've never said thank you for that. So, thank you." <validate>
+  ~ you do, and thank you | I don't thank you enough | you do so much around here | thank you for always buying them | I don't say it enough
+  = empathy 2, candor 1; remy +0; +thanked
+  REMY annoyed: I don't want a thank you. I want there to be tablets.
+  # It's nice, and {he} should probably hear it more. But if you thank somebody for a job, it kind of stays their job.
+--
+{a_bunch} > {He} hands you the box with the one tablet in it, and now it's your problem.
+{tablets} > You take a picture of the box, so you'll get the right kind. {He} watches you do it.
+{just_ask} > {He} puts the box back and shuts the cabinet really hard.
+{thanked} > {He} puts the box back, with the one tablet in it.
+
+== driveway
+REMY tired: I left my phone in the car. I'll be right back.
+[REMY exit]
+> It's been ten minutes. You still haven't told {him} about your presentation. You look out the window, and {he}'s sitting in the car with the light on. {He}'s not on {his} phone or anything. {He}'s just sitting there.
+? {He} went out to get {his} phone, and now {he}'s just sitting out there in the car. What do you do?
+* Flash the porch light at {him} a couple times. <joke>
+  ~ turn the porch light on and off | blink the lights at {him} | mess with the porch light | wave at {him} from the window | make {him} laugh
+  = calm 3, empathy 1; remy +2; +flashed
+  > Nothing happens for a second. Then {he} flashes the headlights back at you.
+  [REMY enter]
+  REMY amused: Okay, okay, I'm coming.
+  # You got {him} back inside, and {he}'s kind of smiling. You still don't know what {he} was doing out there, though.
+* Go out there and get in on the other side. <stay>
+  ~ i go sit in the car with {him} | get in the car | i get in next to {him} | go out and sit with {him} | i go out there
+  = empathy 3, calm 2; remy +2; +got_in
+  [set car night]
+  [car park]
+  > You get in, and {he} doesn't look over. The radio's off. {He}'s got both hands on the wheel, and nobody's going anywhere.
+  REMY tired: I just wanted like one minute where nobody needs anything.
+  YOU: I don't need anything.
+  > You both look at the front of your own house for a while. Then {he} says okay, and you go back in.
+  [set kitchen evening]
+  [show laptop table]
+  [show pan sink]
+  [show plate counter]
+  [REMY stand]
+  # You didn't ask {him} anything, so {he} didn't have to say {he}'s fine. That might be the best minute {he}'s had all day. You still don't know what happened to the rest of it.
+* Put some foil on {his} dinner, and let {him} sit. <wait>
+  ~ leave {him} alone | give {him} a minute | let {him} sit there | i make {him} a plate and wait | give {him} some space
+  = calm 2, empathy 2; remy +1; +let_sit
+  [hide plate]
+  [show foil counter]
+  > It's another ten minutes. Then you hear the car door.
+  [REMY enter]
+  REMY embarrassed: Sorry. I was just sitting there.
+  # {He} got to come back in when {he} was ready, and there's dinner. {He} kind of told you something, too. Nobody sits in a parked car for twenty minutes because of a pan.
+* Text {him}, "everything ok?" <ask>
+  ~ text {him} | i text and ask if {he}'s okay | send {him} a message | call {him}
+  = notice 1, empathy 1; remy +0; +texted
+  > You can see {his} phone light up in there. "yep," {he} writes. "coming"
+  [REMY enter]
+  # It's nice that you checked. But "yep" is really easy to type, and you could see {him} type it.
+* Knock on the car window. "Are you coming in?" <ask>
+  ~ go get {him} | go out and ask what {he}'s doing | knock on the window | tell {him} to come inside | what are you doing out here
+  = notice 1, candor 1; remy -1; +knocked
+  [sound knock]
+  > {He} jumps so hard that {he} hits the horn.
+  [sound horn]
+  [REMY enter]
+  REMY annoyed: Oh my god, don't DO that!
+  # You went all the way out there, and that was nice. But {he} was sitting out there in the quiet, and you banged on the window. That was a really big jump, though.
+--
+[show phone counter]
+{flashed} > {He}'s still kind of smiling when {he} puts {his} phone on the counter.
+{got_in} > {He} puts {his} phone on the counter. {He} looks a little better.
+{let_sit} > {He} puts {his} phone on the counter. {He} looks like {he}'s about to say something, and then {he} doesn't.
+{texted} > {He} puts {his} phone on the counter, upside down. {He} doesn't say what {he} was doing out there.
+{knocked} > {He} puts {his} phone on the counter, and {he} has to stand there for a second.
+> {He}'s right by the sink. You figure you'll just wash the pan, so you reach right past {him} to get it.
+-> pan
+
+== sponge
+[REMY sit]
+> {He} does sit down, though, with {his} bag on {his} lap. You turn the water on, and there's no sponge. You look under the sink. There's no sponge under there, either.
+[sound bell]
+> Then your laptop dings, right in front of {him}. It's an email from Gwen, your boss. "You crushed it today!!!"
+REMY confused: Crushed what?
+? "Crushed what?" {he} says. It was the biggest presentation of your year, and {he} forgot about it. What do you say?
+* "My presentation. That was today." <disclose>
+  ~ the presentation was today | it was my big presentation | i did the presentation today | today was the presentation | it was today, remember
+  = candor 3, calm 1; remy +1; +told_meeting
+  REMY embarrassed: Oh my god, that was today? I'm so sorry, I totally forgot. That's why you're all dressed up.
+  # You've been dying to tell {him} all day, and you said it without making {him} pay for it. {He} feels bad now, though, and {he} already looked pretty bad when {he} walked in.
+* "My presentation. It went fine, thanks for asking." <blame>
+  ~ nice of you to ask | my presentation, not that you care | thanks for remembering | the thing you forgot | my presentation, which you forgot
+  = candor 1; remy -2; +told_meeting, +snippy
+  REMY ashamed: Oh. That was... okay, great, so now I'm the jerk.
+  # {He} did forget, and you get to be hurt about it. But you used it to win, so now {he}'s sorry and mad at the same time.
+* "Well, not the pan." <joke>
+  ~ definitely not the dishes | not the pan, obviously | nothing in this kitchen | not the dishes
+  = calm 3, candor 2; remy +2; +not_pan
+  [REMY laugh]
+  REMY amused: No. No, you did not crush the pan.
+  # You made fun of yourself, and {he} laughed. That's the first time since {he} walked in. {He} still doesn't know what you crushed, though.
+* "It's nothing. How come your sleeve's all wet?" <ask>
+  ~ what happened to your sleeve | why are you wet | your sleeve's soaked | what's with your sleeve | never mind that, why's your sleeve wet
+  = notice 3, empathy 2; remy +1; +asked_sleeve
+  > {He} looks at it like {he} forgot it was wet.
+  REMY numb: Oh. That's just from the sink at school.
+  # That was your chance to talk about your day, and you asked about {hisp}. "The sink at school" doesn't really explain it. That was hours ago.
+* "It's a work thing. Do we have any more sponges?" <deflect>
+  ~ nothing, it's work | just work stuff, where are the sponges | don't worry about it, i can't find a sponge | it's nothing, where do we keep the sponges
+  = calm 1; remy -1; +work_thing
+  REMY sarcastic: On top of the fridge. Where they always are.
+  # It's the best day you've had all year, and you called it a work thing. And then you had to ask {him} where the sponges are, and that's pretty much what {he}'s mad about.
+--
+[REMY stand]
+[show openbag floor]
+{work_thing} > {He} gets up and gets one down {himself}. You've lived here for nine years, and you had no idea they were up there.
+{!work_thing} > {He} gets up and gets a sponge down from on top of the fridge. You've lived here for nine years, and you had no idea there were sponges up there.
+{not_pan} > "Okay, so go crush it," {he} says, and {he} hands it to you. So you reach right past {him} to get the pan.
+{asked_sleeve} > {He} hands it to you, and {he} pulls that sleeve down over {his} hand. You reach right past {him} to get the pan.
+{work_thing} > {He} hands it to you and doesn't say anything. So you reach right past {him} to get the pan.
+-> pan
+
+== list
+[show openbag floor]
+REMY annoyed: Monday was me. Tuesday was me. Wednesday I did it at like eleven at night.
+REMY annoyed: And it's not just the dishes! Like, what size shoe does Dot wear?
+> Dot's your daughter. She's seven. You were there for the last pair, and you're pretty sure it said twelve on the box.
+? "What size shoe does Dot wear?" {he} says. What do you say?
+* "Write all that stuff down for me, and I'll put it on the fridge." <fix>
+  ~ text me all that stuff and I'll learn it | send me a list | make me a list and I'll learn it | tell me and I'll remember
+  = calm 1; remy -2; +text_me
+  REMY cold: So now I have to make you a list.
+  # You really would put it on the fridge. But that's one more thing for {him} to do, and it's for you.
+* "I don't know. I know she hates the seam in her socks, though." <deflect>
+  ~ I know plenty about her | I know lots of other stuff | that's a trick question | I know what she likes | that's not fair
+  = candor 1, courage 1; remy -1; +socks
+  REMY annoyed: Everybody knows that.
+  # It's a good thing to know about her. But {he} asked you one thing, and you gave {him} a different one.
+* "Hang on. I'll go look in her boots." <act>
+  ~ let me go check | I'll go look | hang on, I'll check her shoes | I can go find out | one second, I'll go see
+  = candor 1, repair 1; remy -1; +boot
+  > You come back with one rain boot. It says 13. That's from last winter.
+  REMY tired: It's a one. She went up in September.
+  # You really went and looked, and that's more than most people would do. But {he} didn't ask what the boot says. {He} asked if you know.
+* "I have no idea." <honest>
+  ~ I don't know | no clue | I really don't know | you got me, I have no idea | I should know that
+  = candor 2, courage 1; remy +0; +no_idea
+  REMY tired: It's a one. She went up in September.
+  # It's pretty much what {he} figured you'd say. You did kind of have an idea, though. You were there for the last pair.
+* "Twelve? I wanna say twelve." <joke>
+  ~ twelve | is it eleven | seven? | let me guess | like a ten?
+  = calm 3, candor 2; remy +2; +twelve
+  REMY cold: Twelve was last year.
+  REMY tired: It's a one. She went up in September.
+  # You were off by a year. But you remembered the box, and you took a guess with {him} standing right there, and {he} was all set for you to argue about it.
+--
+{twelve} > You put it in your phone. "Dot shoes, one." {He} sees you do it.
+{no_idea} > You put it in your phone. {He} waits for you to finish, and {he}'s tapping on the counter.
+{boot} > {He} looks at the boot until you put it down.
+{socks} > {He} opens the cabinet, looks at the one dishwasher tablet that's left, and shuts it again.
+{text_me} > {He} opens a cabinet, and {he} shuts it again really hard. Nobody even needed anything out of it.
+
+== tap
+> And then {he} just stops. {He} turns on the cold water and holds {his} hand under it. {He}'s not washing anything.
+{saw_sleeve} > It's the same arm. The one with the wet sleeve.
+REMY tired: And I know you're busy, okay? I know you've got your big presentation coming up.
+> It's not coming up. It was today.
+? {He} forgot your presentation, and {he}'s just standing there with {his} hand under the cold water. What do you say?
+* "It was today, actually. I'll tell you about it later." <disclose>
+  ~ the presentation was today | it already happened | it was today but it's fine | it was today, I'll tell you later | actually I did it today
+  = candor 3, calm 1; remy +1; +told_meeting
+  REMY embarrassed: Oh my god, that was today? I'm so sorry, I totally forgot. That's why you're all dressed up.
+  # You told {him}, and you didn't make {him} pay for it. That's hard to do. Now {he}'s got one more thing to feel bad about today, though.
+* "It was today. It went fine. Do you not see the shirt?" <blame>
+  ~ nice of you to ask | it was today, not that you care | thanks for asking | thanks for remembering | it was today, you forgot
+  = candor 1; remy -2; +told_meeting, +snippy
+  REMY ashamed: Oh. That was... okay, great, so now I'm the jerk.
+  # {He} did forget, and you get to be hurt about it. But you used it to win, so now {he}'s sorry and mad at the same time.
+* "Don't worry about that. Did you burn yourself?" <deflect>
+  ~ what are you doing | is your hand okay | what's wrong with your hand | did you hurt your hand | why are you running the water | are you hurt
+  = notice 3, empathy 2; remy +1; +asked_hand
+  REMY numb: No. Not me.
+  > {He} turns the water off really fast.
+  # That was your chance to talk about your day, and you looked at {his} hand instead. "Not me" is kind of a weird answer, though.
+* "Yeah, it's next week. I'm not even nervous." <lie>
+  ~ I let it go | yeah, it's coming up | forget about it | it's not important | never mind that | say nothing about it
+  = calm 2; remy +0; +let_it_go
+  REMY tired: Okay. Well, good luck with it.
+  # You let {him} off the hook, and {he} doesn't know there was one. You're still hurt, though, and that kind of thing comes out on some other day.
+--
+
+== pan
+{snippy} > Nobody says anything for a while. Somebody should probably wash the pan, so you reach right past {him} to get it.
+{told_meeting & !snippy} REMY embarrassed: Okay, let me just get this stupid pan done, and then I wanna hear all of it.
+{told_meeting & !snippy} > "No, I got it," you say, and you reach right past {him} to get it.
+{asked_hand} > {He} doesn't say anything else. So you figure you'll just wash the pan, and you reach right past {him} to get it.
+{let_it_go} > So {he} still thinks it's coming up. You figure you'll just wash the pan, and you reach right past {him} to get it.
+REMY afraid: Don't touch it!
+[sound slam]
+[hide pan]
+[show spill floor]
+[REMY flinch]
+> {He} knocks it right out of your hand. Two-day-old dishwater goes all down the front of your good shirt. {He}'s up against the fridge with both hands in the air. It's a pan. It's not even hot.
+{fighting} > {He} looks at your shirt, and then at your face. {He}'s waiting for you to start yelling.
+{!fighting} > {He} looks at your shirt. Then {he} looks at your face, and waits.
+{knocked} > That's twice tonight that {he}'s jumped like that.
+?12 You're soaked. {He}'s backed up against the fridge with {his} hands up. What do you do?
+* "Hey, hey. Are you okay? You look terrified." <ask>
+  ~ are you alright | you jumped | are you okay | what's the matter | you look scared
+  = notice 3, empathy 1, calm 1; remy +1; +asked_ok
+  REMY nervous: Yeah. No, yeah, it was just loud. It was really loud.
+  # That was a big jump for one pan, and you caught it. But when somebody's embarrassed, "are you okay" mostly just gets you a yes.
+* "Remy, this is my good shirt. What was that?" <blame>
+  ~ what is wrong with you | look what you did | oh come on | seriously, my shirt | what the hell was that
+  = candor 1; remy -2; +snapped
+  REMY hurt: It slipped! It's slippery! You'd know that if you ever washed it!
+  # Anybody would snap at that. But {he} yelled like something awful was about to happen, and what {he} got back was the shirt.
+* "Well, it's not soaking anymore." <joke>
+  ~ at least it's rinsed | that's one way to do the dishes | I laugh | okay, it's clean now | well that's one way to wash it
+  = calm 3, empathy 2; remy +2; +laughed
+  [REMY laugh]
+  REMY amused: Oh my god, you've got cheese on your neck. Wait, hold on, don't move.
+  > {He} gets it off with a paper towel. {His} hands are shaking.
+  # {He} was waiting to see how mad you were, and you made {him} laugh. And now {he}'s close enough that you can see {his} hands.
+* "You can put your hands down." <comfort>
+  ~ put your hands down | it's just a pan | it's okay, nobody got hurt | relax, it's fine | calm down
+  = calm 2, empathy 1; remy +0; +hands_down
+  > {He} looks at {his} hands. {He} didn't know they were up there.
+  # You said it really nicely. But now {he} knows how that looked, and {he} puts them in {his} pockets and doesn't say anything else about it.
+*! Don't say anything. Go get a towel. <act>
+  ~ I say nothing | I freeze | clean it up | grab a towel | start wiping the floor
+  = calm 1, repair 1; remy +0; +quiet
+  REMY embarrassed: Can you say something? Please?
+  YOU: I'm okay. I'm fine, it's just water.
+  # You were just dealing with it. But {he} threw dirty water all over you, and when you go quiet, {he}'s going to think you're furious.
+--
+
+== coat
+{snapped} > {He} gets the mop and does the whole floor. {He} doesn't say one word, and neither do you.
+{laughed} > You do the floor together. {He} keeps looking at your neck and almost laughing.
+{asked_ok} > {He} mops the floor, and {he} keeps saying it was just loud.
+{hands_down} > {He} mops the floor, fast, with {his} back to you.
+{quiet} [show pan hand REMY]
+{quiet} > You mop the floor. {He} stands there and holds the pan.
+[hide spill]
+{quiet} [hide pan]
+{fighting} > "Are you guys fighting?" That's Dot, yelling from the bathtub.
+{fighting} REMY nervous: No, bug! We just dropped a pan!
+[show openbag hand REMY]
+{fighting} > Nobody dropped a pan. {He} goes and gets {his} bag.
+{!fighting} REMY tired: I should go say goodnight to Dot before she floods the bathroom.
+GUT say sorry | ask about it | let {him} go | "are we okay?"
+?key {He}'s got {his} bag, and {he}'s going up for the night. What do you say before {he} goes?
+* "Put the bag down. I'll finish in here, and there's a plate for you on the stove." <act>
+  ~ go be with Dot, I've got the kitchen | I'll finish in here | leave the kitchen to me | go sit down, I'll do it | go, I'll clean up and heat up your dinner
+  = repair 2, empathy 2; remy +2; +kitchen
+  > {He} looks down at the bag, like {he} forgot {he} was holding it.
+  REMY relieved: Oh my god. Okay. Thank you.
+  # You took something off {his} list, and {he} didn't have to ask. You still don't know what that was with the pan, though.
+* "Something happened today, right? Like, before you got home." <ask>
+  ~ did something happen at school | what happened today | is something going on | something's wrong, what is it | did you have a bad day
+  = notice 2, empathy 2, courage 1; remy +1; +asked_today
+  REMY tired: No, it's fine. Everybody's fine.
+  > You don't notice what a weird answer that is until {he}'s halfway up the stairs.
+  # You figured it out, and you asked really nicely. But when somebody's this tired, that's an easy one to say no to. It's a lot harder with "Why'd you yell that?"
+* "Are we okay? I don't wanna go to bed mad." <ask>
+  ~ are we good | are you still mad at me | is everything fine between us | are we fine | don't go to bed mad
+  = candor 1; remy -1; +are_we_ok
+  REMY tired: Yeah. We're fine.
+  # It's fair to want to know. But {he} had to say yes so you'd feel better, and that was the end of that.
+* "I've been walking past that pan since Tuesday. I'm sorry." <apologize>
+  ~ sorry about tonight | I'm sorry I didn't do it | I'll do better | sorry about the dishes | I should have washed it
+  = repair 2; remy +0; +sorry_again
+  REMY tired: It's not the... yeah. Okay. It's fine.
+  # You meant that. But {he} started to say it's not the pan, and then {he} was too tired to finish.
+* "Why'd you yell 'don't touch it,' though? It wasn't even hot." <ask>
+  ~ what was that with the pan | why did you yell like that | why'd you say don't touch it | why did you jump like that | what did you think was gonna happen
+  = notice 3, courage 2, empathy 1; remy +1; +door
+  {!snapped} REMY cold: I don't know. It was loud.
+  {!snapped} > {He} gets as far as the door, and {he} stops.
+  {!snapped} REMY tired: Can you ask me that later? Like after I eat something?
+  {snapped} REMY cold: I don't know. I already told you, it slipped.
+  # It came out kind of blunt, and {he} didn't like it. But that was the one thing tonight that wasn't about the dishes, and you asked.
+--
+{door & !snapped} -> later
+{door} -> doorway
+{kitchen & remy>=4} -> later
+{kitchen} -> doorway
+{asked_today & remy>=4} -> later
+{asked_today} -> doorway
+-> alone
+
+== later
+[REMY exit]
+[light night]
+[hide openbag]
+[hide foil]
+[show plate table]
+[REMY enter]
+[REMY sit]
+> By 8:30 Dot's asleep, and the pan's clean. It took you four minutes. Remy's at the table with the plate you left on the stove.
+{door} YOU: Okay, it's later. Why'd you yell that?
+{kitchen} > You don't ask. {He} just puts {his} fork down and starts telling you.
+{asked_today} > You don't ask again. {He} puts {his} fork down. "Okay, not everybody's fine," {he} says.
+{door & remy<0} REMY suspicious: You actually wanna know?
+{door & remy<0} YOU: I do, yeah.
+REMY numb: So this kid burned his hand today. Desmond, he's in my science club. He's twelve.
+REMY sad: I turned around for one second, and he's reaching right over the hot plate to get his pencil. And I'm yelling, don't touch it, and he already touched it.
+{asked_hand} > "Not me," {he} said, when you asked if {he} burned {himself}.
+YOU: Oh my god. Is he okay?
+REMY tired: Yeah, no, he's gonna be fine. Everybody keeps telling me he's gonna be fine.
+REMY sad: You gotta hold a burn under cold water for twenty minutes, so I'm just standing there at the sink, holding this kid's hand.
+{asked_sleeve} > So that's the sink at school.
+{saw_sleeve & !asked_sleeve} > So that's the wet sleeve.
+{!fighting} > And that's why {he} kept sitting out there in the car.
+{saw_car & fighting} > And that's why {he} sat out in the car for so long.
+REMY embarrassed: And I was gonna tell you the second I walked in. And then I saw the pan.
+? "And then I saw the pan," {he} says. What do you say?
+* "And I said, 'One sec.' I feel awful." <apologize>
+  ~ I'm so sorry | you had that day and I'm in here typing emails | I feel terrible | I should have noticed | I can't believe I was arguing about dishes | I'm the worst
+  = repair 1, empathy 1; remy -1
+  REMY tired: See, now I have to make you feel better.
+  # You mean it. But now you're the one who feels awful, and {he} has to fix that. Nobody's talking about Desmond anymore.
+* "Did his mom come get him?" <ask>
+  ~ was his mom there | what did his parents say | did his mom get there okay | was his mom mad
+  = notice 2, empathy 2; remy +1; +open
+  REMY numb: Yeah. She hugged me in the parking lot. I kinda wish she'd yelled at me.
+  # You were asking about Desmond, like everybody else has all day. You got lucky, though. That one's been sitting in there since six.
+* "Babe, you couldn't have known he was gonna do that." <comfort>
+  ~ it's not your fault | you can't watch everybody | kids do that | don't blame yourself | it was an accident
+  = empathy 2, candor 2; remy +1; +open
+  REMY sad: They always need a pencil, though. I've got like forty of them on my desk.
+  # It's true, and it's a nice thing to say. {He} doesn't believe it yet. But {he} kept talking, and that's the good part.
+* "What do you even say to a kid for that long?" <ask>
+  ~ what do you talk about for twenty minutes | what did you say to him | what'd you guys talk about | was he scared | tell me about him | what was that like
+  = empathy 3, notice 2, calm 1; remy +2; +open
+  REMY amused: Penguins. I just told him like everything I know about penguins.
+  YOU: Like what?
+  REMY crying: They give each other rocks. He really liked that one.
+  # Everybody else asked about the burn. You asked about the twenty minutes, and {he}'s been stuck in those all night.
+* "I had my phone on me. I would've come." <blame>
+  ~ why didn't you just call me | I would've walked right out of there | you should've called me | you could have told me | why didn't you say something | I would've come | you could've texted me
+  = empathy 1, candor 1; remy -1; +call_me
+  REMY hurt: I don't know. I figured you were busy.
+  # You would have, too, and {he} knows that. But it comes out like one more thing {he} did wrong today.
+--
+{open & snippy} -> went_fine
+{open} -> talk
+-> half
+
+== talk
+[music hopeful]
+[REMY hug]
+> You go around the table and hug {him}. Your shirt smells like the pan. {He} doesn't let go for a long time.
+{scored} REMY tired: You did do Sunday. I know you did.
+{told_meeting} REMY warm: Okay, so tell me about the presentation. Like from the beginning. Were they being weird?
+{!told_meeting} REMY embarrassed: Wait, that's your presentation shirt. It was today, wasn't it? And I came in here and yelled at you about a pan. Okay, tell me everything.
+YOU: Okay, so first of all, the projector wouldn't turn on.
+{scored} LATER: On Saturday you take Dot to get sneakers. She's a one and a half now. You text Remy the number.
+{about_to} LATER: On Saturday you buy sponges, and you put them under the sink. On Sunday they're back on top of the fridge.
+{tablets} LATER: On Saturday you buy the tablets without anyone saying anything. You buy way too many.
+{!fighting & !tablets} LATER: On Saturday you run out of tablets, and this time you're the one who notices.
+END You both got to talk about your day
+
+== went_fine
+[REMY hug]
+> You go around the table and hug {him}. Your shirt smells like the pan. {He} doesn't let go for a long time.
+REMY tired: So yours went fine, right? You said it went fine.
+YOU: Yeah. It went fine.
+> The projector wouldn't turn on, and you had to do the whole thing from memory, and at the end they clapped. You were dying to tell {him} about it. But you did say it went fine.
+LATER: You finally tell the projector story on Saturday, at dinner with some friends, and it gets a big laugh. Remy's sitting right there. "You told me it went fine," {he} says.
+END You said it went fine
+
+== half
+{call_me} > {He} takes {his} plate over to the sink. "It's okay," {he} says. "He's fine."
+{!call_me} > You tell {him} you're sorry. {He} says it's okay. {He} says it like three times.
+{scored} REMY tired: You did do Sunday. I know you did.
+{!scored} REMY tired: Hey, thanks for doing that.
+{!scored} > {He} means the pan.
+> And then {he} goes to bed. It's not even nine.
+{told_meeting & !snippy} > {He} never does ask how your presentation went.
+{!told_meeting} > In the morning {he} says, "Wait, your presentation. That was yesterday, wasn't it?"
+LATER: The rest of it comes out on Sunday, in the car, at a red light. {He} tells you how scared Desmond was, and that {he} talked to him about penguins the whole time. You don't even notice when the light turns green.
+END {He} told you about half of it
+
+== doorway
+[REMY exit]
+[light night]
+[hide foil]
+[show plate table]
+> You wash the pan. It takes four minutes. You heat up {his} dinner and put it on the table, and then you wait.
+> When you go up to check, {he}'s asleep on Dot's floor in {his} work clothes. {He}'s holding on to Dot's hand.
+{asked_sleeve} > You put a blanket on {him}. That sleeve still isn't dry.
+{!asked_sleeve & scored} > You put a blanket on {him}. That one sleeve's soaked all the way up to the elbow.
+{!asked_sleeve & !scored & saw_sleeve} > You put a blanket on {him}. That sleeve's still wet, and you never asked why.
+{!asked_sleeve & !scored & !saw_sleeve} > You put a blanket on {him}. One of {his} sleeves is still wet, and you don't know why.
+LATER: In the morning {he}'s looking for {his} keys. "This kid got burned in science club yesterday," {he} says. "He's fine, though." You say, "Wait, what?" But {he}'s already late.
+END {He} told you about half of it
+
+== alone
+[REMY exit]
+[light night]
+{are_we_ok} > {He} said you're fine. {He} goes up to say goodnight to Dot, and {he} doesn't come back down.
+{sorry_again} > {He} goes up to say goodnight to Dot, and {he} doesn't come back down.
+> You wash the pan by yourself. It takes four minutes.
+{!told_meeting} > {He} still doesn't know that your presentation was today.
+{asked_hand} > You keep thinking about how {he} said, "Not me."
+{!fighting} > {He} left the light on in the car. You go out there and turn it off.
+{scored} > On Saturday you each do the dishes once, and you each make sure the other one knows it.
+{about_to} > The sponge doesn't fit under the sink with all that other stuff. You put it back on top of the fridge.
+LATER: On Tuesday another parent stops you at pickup and says, "Poor Desmond! Remy must've been so upset." You have to ask who Desmond is. He's twelve, and on Thursday he burned his hand on a hot plate in the science club. Remy was yelling "don't touch it" when it happened. Then, a couple of hours later, Remy came home and you two had a fight about a pan.
+END You heard it from somebody else

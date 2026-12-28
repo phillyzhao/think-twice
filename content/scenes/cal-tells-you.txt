@@ -1,0 +1,401 @@
+title: Cal Tells You
+id: cal-tells-you
+region: tpj
+role: parent
+level: 1
+minutes: 6
+skills: empathy, perspective, calm, limits
+cast: cal, gloria
+set: car, night
+notes: A son comes out to a parent. Nobody is cruel.
+help: trevor
+story: Cal | 4
+logline: You're driving home at night with your 15-year-old son, and he just told you he likes a boy.
+before: Cal is your son. He's 15, and most days you get about four words out of him. An hour ago he told you he has a science project due tomorrow, so you've been driving him all over town looking for poster board. His grandma Gloria calls every Sunday, and she's never kept a secret in her life.
+goal: You want him to be glad he told you, and you want him to keep telling you things.
+strict: You lean strict, so your head might go straight to rules, like who's allowed over and what door stays open. You can get to that. Say something nice first.
+easy: You lean easygoing, so being happy for him is the easy part. The hard part is when he asks you to keep something quiet. Say yes, and then really do it.
+away: You lean hands-off, so you might say "okay, cool" and leave it there. He could think that means you're upset. Say one real thing about Mateo.
+steady: You'll probably say the right thing in the car. The part to watch is later, when you're so proud of him that you want to tell somebody.
+principle: It's his to tell
+why: Telling a parent is scary, even when you know they love you. Kids usually do better when the first reaction is a nice one, and when they get to pick who finds out next. If you tell even one safe person for them, they don't get to pick anymore.
+takeaway: It's good news. It's just not your news.
+mission: If somebody tells you something private this week, ask them who else knows. Then don't tell anybody else.
+ifthen: When someone tells me something about who they are | I will be glad out loud, and let them decide who else knows
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice embarrassed: Okay. You don't have to say it like that.
+ask embarrassed: I don't know. Can we not do like, an interview?
+joke annoyed: I'm being serious.
+off confused: What? That's not what I'm talking about.
+quiet nervous: Okay, say something. Please.
+--
+(wide)
+CAL neutral: So you know Mateo, right? From cross-country?
+> He turned the radio down to say it, and he never turns the radio down. And yeah, you know Mateo. He's eaten at your house a bunch of times.
+> There's poster board in the back seat. You had to try three stores.
+{style_strict} > You already gave him the talk about waiting till the last minute. It took the whole drive there.
+{style_easy} > You told him last time that you weren't doing this again. And here you are, and you got him fries, too.
+{style_away} > You've been so busy lately that you can't remember the last time it was just the two of you in the car.
+{style_steady} > You told him next time he has to tell you before dinner, and he said okay. Then you split a bag of chips.
+{cal_fifteen:newcode} > Ever since you went through his phone, he keeps it face down. You haven't said anything about it.
+{cal_fifteen:twice} > You ask him everything twice now, like he told you to. The second answer's usually a little longer.
+CAL neutral: Yeah. So, I like him.
+(close CAL)
+CAL nervous: Like, I like him, like him.
+[CAL turnaway]
+?type Your son just told you he likes a boy. What do you say?
+* "I kind of figured. You say his name like forty times a day." <reflect>
+  ~ I always knew | oh sweetie, I know | this isn't a surprise | I've known since you were like six | I've been waiting for you to say it
+  = empathy 1, perspective 1; cal -1; +knew, ^easy
+  [CAL slump]
+  CAL embarrassed: Oh. Okay, cool. So I guess everybody knew.
+  # You noticed, and you meant it in a sweet way. But he's been working up to this for weeks, and you told him it's old news.
+* "Okay, well, you've got lots of time to figure that stuff out." <minimize>
+  ~ are you sure | maybe it's a phase | you're only fifteen | you don't have to decide yet | how do you know
+  = calm 1; cal -3; +sure, ^strict
+  [CAL armscrossed]
+  CAL cold: Never mind. Forget it.
+  # You meant there's no rush. But he already figured it out, and then he told you, and what he heard was "we'll see."
+* "Mateo who did all my dishes? He's great." <praise-person>
+  ~ I like mateo | he's a good kid | aw, he's so nice | he's really polite, I like him | cool, he's welcome any time | wait, mateo mateo?
+  = empathy 3, calm 2, perspective 2; cal +3; +dishes, ^easy
+  CAL warm: He's... yeah. He saves me a seat on the bus like every time, and then he acts like he wasn't saving it.
+  # It sounds like you missed the big part. But he didn't want to talk about the big part. He's been dying to talk about Mateo.
+* "Thanks for telling me, bud." <validate>
+  ~ I'm glad you told me | thank you for telling me | I'm really happy you said that | that's great, thanks for saying it
+  = empathy 3, calm 3; cal +3; +thanked, ^steady
+  > You can see his shoulders relax.
+  [CAL nod]
+  CAL relieved: Yeah. Okay. Um, you're welcome, I guess.
+  # That's all he needed right then. Everything else you want to say can wait.
+* "I love you no matter what." <comfort>
+  ~ i love you no matter what. you know that, right? | we'll always love you | that doesn't change anything | it's totally okay | nothing changes, I love you
+  = empathy 3, calm 1; cal +1; +nomatter
+  CAL embarrassed: I mean, yeah. It's not like I robbed a bank.
+  # He's glad to hear it, and you meant every word. It's just that "no matter what" is what people say when something's wrong, and nothing's wrong.
+--
+{!sure} -> exit
+
+== radio
+> He turns the radio back up, really loud. You're not watching the signs, and you drive right past your exit. That's another fifteen minutes in the car.
+? He told you something big, and now he won't look at you. What do you do?
+* Let him have his music. He'll talk when he's ready. <withdraw>
+  ~ give him some space | don't say anything | just keep driving | leave him alone
+  = calm 2; cal -1; +shut, ^away
+  > You both listen to a commercial for mattresses.
+  # Space can be a nice thing to give somebody. But the last thing you said was "you've got lots of time," so that's what he's sitting there with.
+* Turn the radio down. "That came out wrong, bud. I'm really tired." <apologize>
+  ~ sorry, I'm really tired and that came out weird | sorry, it's been a long day | I didn't mean to sound like that | sorry, I'm wiped out | I'm just tired, I'm sorry
+  = repair 2, candor 1; cal +1; +halfsorry
+  CAL neutral: It's fine.
+  > He turns the radio back up. Not as loud, though.
+  # You said sorry, and that counts. But he doesn't think you were tired. He thinks you don't believe him, and you didn't say anything about that.
+* Turn the radio down. "Sorry. Can I take that back?" <own>
+  ~ I'm sorry I said that | wait, no, sorry, I'm glad you told me | forget I said that | I believe you | I shouldn't have said that | sorry, thank you for telling me
+  = repair 3, empathy 3, calm 1; cal +4; +sorry, ^steady
+  CAL suspicious: Okay. I am sure, though.
+  YOU: I know. I believe you.
+  CAL neutral: Okay.
+  # You didn't explain what you'd meant by it. You just took it back, so there was nothing left to argue about.
+* Turn the radio down. "So how long have you liked him?" <ask>
+  ~ when did you start liking him | what's he like | tell me about him | so tell me about mateo
+  = empathy 2, perspective 2, calm 1; cal +2; ^easy
+  CAL tired: I don't know. Since like the summer.
+  # You didn't take it back, and he noticed. But you asked like you believe him, and that's a lot better than a minute ago.
+* Turn the radio down. "I just meant people change a lot. I did." <defend>
+  ~ I just meant you're young | I'm trying to help you | don't be like that | you might feel different later | you're fifteen, that's all I meant
+  = perspective 1, candor 1; cal -2; +shut, ^strict
+  CAL cold: Okay. Can we not talk about it?
+  # You were trying to clear it up, and it's probably true about you. But now you've told him twice that you don't really believe him.
+--
+-> telling
+
+== exit
+{knew} CAL embarrassed: Wait, but how did you know, though? What did I do?
+{knew & did_cal_fifteen} CAL nervous: Was it in my phone? Did you read that?
+{knew} YOU: No! You didn't do anything. It was just a feeling.
+{knew} CAL embarrassed: Okay. That's so weird.
+{thanked} CAL neutral: So yeah, that's it. I was gonna tell you in the store, but there was this lady standing right there.
+{dishes} CAL embarrassed: Okay, don't tell him I said that about the seat.
+{nomatter} CAL neutral: I was gonna tell you in the store, but there was this lady standing right there.
+> You're not watching the signs, and you drive right past your exit. That's another fifteen minutes in the car.
+? You've got fifteen more minutes alone with him now. What do you say?
+* "Be careful who you tell. People can be jerks." <lecture>
+  ~ just be careful, okay | the world isn't always kind | watch who you tell | I'm worried about you | some people won't understand
+  = empathy 1, candor 1; cal -2; +careful, ^strict
+  CAL tired: I know they can. I literally go to school with them.
+  # You said it because you're scared for him. But he just told you something good, and now you're talking about who's going to hurt him.
+* "Um. I think I just missed our exit." <deflect>
+  ~ we're going to the airport | I may have missed our turn | that was our exit | oops I missed the exit
+  = calm 3, empathy 2, candor 2; cal +2; +airport
+  [CAL laugh]
+  CAL amused: Yeah, like two miles ago. I wasn't gonna say anything.
+  # He can tell you were a little thrown, and you didn't hide it. Now you're both laughing about it, so he knows you're okay.
+* "Does he like you back? Did he say something?" <interrogate>
+  ~ when did this start | are you two together | does he know | what do his parents think
+  = empathy 2, perspective 1; cal -1; +pickone, ^easy
+  [CAL coverface]
+  CAL embarrassed: Oh my god, I don't know! That's like, the whole problem!
+  # You're excited, and that's nice. But he just did the scariest part, and you asked him about the next scariest part.
+* "Does anybody else know?" <ask>
+  ~ have you told anyone else | who else knows | am I the first
+  = perspective 3, limits 2, empathy 1; cal +2; +dotknows, ^steady
+  CAL amused: Dot does.
+  YOU: Your sister knows?
+  CAL amused: Yeah, she was like, who are you texting? And then she was like, do you love him? And then she asked if he has a trampoline.
+  # Now you know who knows, so you won't say something to the wrong person by accident.
+--
+{careful} > He looks out the window for a couple of miles.
+{airport} > The next exit's the airport. You pretend to look for your gate.
+{pickone} > He puts his hood up and laughs into it for a while.
+{dotknows} > He does not have a trampoline. Dot was really disappointed.
+
+== telling
+{shut} > Neither of you talks for ten minutes. Then he turns the radio down.
+[CAL turnback]
+CAL nervous: You're not gonna tell people, right?
+{cal_fifteen:swore} CAL neutral: I mean, you never told anybody about Jonah. So.
+? He's asking you not to tell people about him and Mateo. What do you say?
+* "Who are you worried about?" <ask>
+  ~ who should I not say it in front of | is there anyone I should be careful around | who don't you want to know
+  = perspective 3, limits 2; cal +2; +grandma, ^steady
+  CAL thoughtful: Um, Grandma. She's gonna tell like everybody. I just wanna be the one to tell her.
+  # It's one person, and he's got a good reason. You could've guessed, but you asked.
+* "I won't bring it up, but if somebody asks me I'm not gonna lie." <honest>
+  ~ I'm not going to lie for you | I don't like keeping secrets | if they ask me I'll tell them | I can't lie to family
+  = candor 2, limits 1; cal -1; +nolie, ^strict
+  CAL nervous: Okay. But like, who's gonna ask you?
+  # You were being straight with him, and that's usually good. But now he has to think about every single person who might ask you.
+* "Nope. Up to you." <comply>
+  ~ I won't say a word | not a soul | it's up to you who knows | your news, your call | of course not | I'll act surprised
+  = limits 3, perspective 3, empathy 1; cal +3; +promised, ^easy
+  CAL relieved: Okay, good, cause when I tell Grandma you have to act like you didn't know.
+  YOU: I can totally do that.
+  CAL amused: You really can't, though.
+  # He asked you for one thing, and you gave it to him in four words. Now he's already thinking about how he's going to tell the next person.
+* "What about Grandma? She'd be so happy." <invite>
+  ~ can I just tell your grandmother | only family | I'll only tell a couple of people | can I tell grandma
+  = empathy 1; cal -2; +gloria, ^easy
+  CAL afraid: {Parent}, no. Please don't tell Grandma.
+  > You say okay, you won't. And you mean it when you say it.
+  # It's good news, so of course you want to share it. But he's the one who gets to tell people, and he hasn't picked who yet.
+--
+{gloria} > He checks twice more before you're off the highway.
+{nolie} > He's quiet for a couple of miles. You can tell he's making a list.
+
+== friday
+CAL nervous: So Mateo's supposed to come over Friday, for our history thing. Is that still... is that okay?
+?type Mateo's been over a bunch of times. What do you say about Friday?
+* "Sure, but the door stays open, same as anybody." <boundary>
+  ~ usual rules, door open | of course, but the door stays open | yes, and I'll be downstairs
+  = limits 3, calm 1, empathy 1; cal +2; +door, ^steady
+  [CAL coverface]
+  CAL embarrassed: Oh my god, {Parent}.
+  > He's smiling, though.
+  # It's the same embarrassing rule any kid would get. That's why he's smiling. It is a new rule for Mateo, though, and he noticed that, too.
+* "Let's skip this one. I need to get used to it." <deflect>
+  ~ maybe let's give everybody a little time | let's wait a bit | is that a good idea | not until we've talked about it | maybe not this friday
+  = calm 1; cal -3; +notyet, ^strict
+  [CAL turnaway]
+  CAL cold: Get used to what? He's been over here a million times.
+  # He's right. Mateo was fine last week. The only thing that's different is that Cal told you.
+* "Yeah, why wouldn't it be?" <dismiss>
+  ~ of course, nothing's different | why, what changed | yeah, obviously | sure, same as always
+  = empathy 3, perspective 3, calm 2; cal +3; +whynot, ^away
+  CAL relieved: I don't know. Just checking.
+  # It sounded like you hadn't even thought about it. That's the best answer he could've gotten.
+* "Yeah, let's make it nice, I'll do the lamb and the good plates." <fix>
+  ~ let's celebrate | let's make it special | I want to throw something for you two | let's do a big dinner
+  = empathy 2; cal -1; +plates, ^easy
+  CAL anxious: Please don't get the good plates out. He's gonna think it's Thanksgiving.
+  # You're happy for him, and that's really sweet. He just wants it to be a normal Friday.
+* "Yeah, does he eat peppers? Cause I'm doing chili." <ask>
+  ~ what does he like for dinner | is he staying to eat | I'll make chili | any allergies
+  = empathy 3, calm 2, perspective 1; cal +3; +peppers, ^steady
+  CAL confused: What? Yeah, he eats everything, you've literally seen him eat.
+  # He was asking if anything's different now. You were already thinking about dinner, so he got his answer.
+--
+
+{notyet} -> skipped
+
+== driveway
+[car park]
+[music tender]
+> You're parked in the driveway. Neither of you has gotten out yet.
+[CAL turnback]
+CAL nervous: Can you please not be weird about it? Don't buy me a book, or ask me how it's going every five minutes, or like, go talk to his mom. It's not that big a deal.
+{style_strict} CAL nervous: And don't make like a bunch of new rules about it.
+{style_easy} CAL nervous: And you don't have to like, get me a cake.
+{style_away} CAL nervous: But like, don't just forget I told you, either.
+{style_steady} CAL nervous: Just be like how you always are.
+? He's asking you not to be weird about him and Mateo. What do you say?
+* "I'll try. It's a lot to take in." <disclose>
+  ~ it's a lot, give me some time | I need to process this | give me a while to get used to it | this is hard for me | I need a minute with this
+  = candor 2; cal -2; +lot, ^away
+  CAL ashamed: Oh. Yeah. Sorry.
+  # He just said sorry for telling you who he likes. You can have feelings about it. Just talk to a friend about them, not him.
+* "Oh, I'm definitely gonna be weird about it." <joke>
+  ~ a little bit weird | probably, sorry | I'll be weird for a few days | no promises
+  = candor 2, calm 2, empathy 2; cal +2; +weird, ^easy
+  CAL nervous: For how long?
+  YOU: Like a week.
+  CAL relieved: Okay, a week's fine, I guess.
+  # If you said you'd be totally normal, he wouldn't believe you. This he believes.
+* "Who, me? I'm gonna be totally normal." <lie>
+  ~ I won't be weird | I'm never weird | of course I won't | I'll be so normal
+  = calm 2, empathy 3; cal +2; +normal
+  CAL amused: You're already doing a voice.
+  # That's a lie, and you both know it, and that's why it's funny. He's known you for fifteen years. He stopped worrying about it.
+* Reach over and squeeze his shoulder. <comfort>
+  ~ I hug him | I pat his back | I mess up his hair | come here
+  = empathy 3, calm 2; cal +2; ^steady
+  {cal>=0} > He lets you. Usually you get about one second. This is more like three.
+  {cal<0} > He lets you, but he keeps looking at the dashboard.
+  {cal>=0} CAL warm: Okay. Okay, I gotta go do my poster.
+  {cal<0} CAL neutral: Okay. Okay, I gotta go do my poster.
+  # You didn't have to say anything. He's still your kid, and you can still do that.
+--
+
+== weekend
+[set kitchen evening]
+{peppers} > It's Friday, and Mateo's here. You made chili, with peppers. He has three bowls of it, and then he gets up and starts washing the dishes.
+{whynot} > It's Friday, and Mateo's here. There are way too many shoes by the front door, and they ate all the cheese.
+{plates} > It's Friday, and Mateo's here. You used the regular plates. It wasn't easy for you.
+{door} > It's Friday, and Mateo's here. They're doing their history thing in Cal's room, and the door's open about four inches. He stuck a sneaker in it.
+{cal>=4 & !lot} [CAL enter]
+{cal>=4 & !lot} > Cal comes in to get more chips. Mateo's waiting for him in the hall, and they both know you can hear them.
+{cal>=4 & !lot} CAL amused: {Parent}'s being so normal right now. It's kinda freaking me out.
+{cal>=4 & weird} > You said you'd be weird for a week. It's been three days, and you've only asked Mateo four times if he wants more water.
+{cal>=4 & normal} > You are not being normal. You've asked Mateo four times if he wants more water.
+{lot} > Cal and Mateo are laughing about something. As soon as they see you, they stop.
+{cal<4 & !lot} > Every time you walk in, they stop talking.
+-> sunday
+
+== skipped
+[car park]
+> He doesn't say anything else the whole way home. He does the whole project on his floor by himself, and he's up till one, and he doesn't ask you for help.
+[set kitchen evening]
+> It's Friday. You said to skip this one, so he goes over to Mateo's house instead. You ask him how it was, and he says it was fine.
+
+== sunday
+[set kitchen day]
+SPARE GLORIA
+rude shocked: Excuse me? Is that how you talk to me?
+huh confused: What? You're breaking up. Say it again.
+nice warm: Oh, you're sweet. But don't change the subject.
+ask neutral: Don't ask me, honey, I'm asking you.
+joke amused: Very funny. So is that a yes?
+off confused: What's that got to do with Cal?
+quiet suspicious: Hello? You got quiet.
+--
+[sound phone]
+[GLORIA call]
+GLORIA happy: So how's my Cal? Does he have a girlfriend yet?
+> It's Sunday, so it's his grandma, Gloria. Cal's out walking around the block with his headphones on.
+GLORIA neutral: Cause my friend Marcy, her grandson just told her he's gay, and you should've seen her face. I said, Marcy, if that was my Cal, I'd throw him a party. I'm just saying.
+{nolie} > You told Cal you weren't going to lie if somebody asked you. Well, somebody's asking.
+{promised} > You told Cal it was up to him, and that you'd act surprised.
+{grandma} > She's the one person he said he wants to tell himself.
+{gloria} > You told Cal you wouldn't tell her.
+GUT tell her | change the subject | hang up | "ask him"
+?key Gloria just said she'd throw him a party, and she's waiting. What do you tell her?
+* "Tell him that sometime. What you just said." <invite>
+  ~ you should tell him that | that's so nice, tell him that | I bet he'd love to hear that | say that to cal | he should know you feel that way
+  = perspective 1, empathy 1; cal -3; +told, ^steady
+  GLORIA confused: Tell him what? About Marcy?
+  > It's quiet for about two seconds.
+  GLORIA excited: Oh. Oh! Oh, honey!
+  # It felt like a nice, careful hint. But why would he need to hear that, unless? She got there in two seconds, and he wasn't the one who told her.
+* "You'd have to talk to him about that." <boundary>
+  ~ I promised I wouldn't say | you'd have to ask him | that's his business | I can't say | I'm not supposed to talk about it
+  = candor 1, limits 1; cal -2; +told, ^strict
+  GLORIA excited: Talk about what? Is there somebody? There's somebody!
+  > She gets the rest out of you in about four questions.
+  # It sounds so respectful. But there was nothing to talk to him about until you said that, and Gloria can hear a secret from three states away.
+* "Well, there's a boy. He's really sweet." <disclose>
+  ~ he likes a boy | it's mateo from cross-country | don't tell anybody, but he's gay | he's got a crush on a boy | you can't tell him I told you
+  = empathy 1; cal -3; +told, ^easy
+  > It's out before you've thought about it.
+  GLORIA crying: Oh, I'm so happy! Oh, tell him I'm so happy! No, don't. I won't say a word.
+  # You're proud of him, and you wanted somebody to be happy with you. That makes sense. But he asked you not to, and she's already calling her sister.
+* "No girlfriend, but he's got a meet on Saturday." <deflect>
+  ~ nothing new | he's fine, just busy | not that I know of | he's doing great, he's running a lot | no girlfriend, he's got a lot of homework
+  = limits 3, perspective 3, calm 2; cal +1; +kept
+  GLORIA suspicious: Hm. A boy like that, and nobody? Well, I know a very nice girl on my street.
+  > She tells you all about the girl on her street. You say "mm-hm" a lot.
+  # You felt like you were hiding something, and you were. Every word was true, though, and she'd be wonderful about it, and it's still his to tell.
+* "Hang on, he's walking in. Ask him." <fix>
+  ~ I'll put him on | here, talk to him | ask cal yourself | he'll be back in a minute, ask him
+  = limits 2, perspective 1, calm 1; cal +0; +phone, ^away
+  [CAL enter]
+  [show phone hand CAL]
+  > You hold out the phone. Cal gives you a look. Then he talks to her about cross-country for ten minutes.
+  # You left it up to him, and that's good. He did kind of have to think fast, though.
+--
+[GLORIA exit]
+{told} -> card
+{notyet} -> dot
+{gloria} -> dot
+{lot} -> dot
+{cal<2} -> dot
+
+== party
+[music hopeful]
+{kept} [CAL enter]
+{kept} CAL nervous: Was that Grandma? You didn't say anything, right?
+{kept} YOU: Nope. She wants you to meet some girl on her street.
+{phone} [show phone hand]
+{phone} > He gives you your phone back.
+{phone} [hide phone]
+{phone} CAL relieved: Okay. Thanks for not telling her.
+YOU: Somebody's grandson came out, though. And she said if it was you, she'd throw you a party.
+[CAL headdown]
+CAL embarrassed: Wait, she said that? Like, a party party?
+{sorry} CAL embarrassed: And, um. Thanks for saying sorry, in the car.
+{halfsorry} CAL neutral: Were you really just tired? In the car?
+{halfsorry} YOU: No. I said a dumb thing.
+{halfsorry} CAL relieved: Yeah. Okay.
+{style_steady} CAL thoughtful: Okay. Don't say anything. I'm gonna think about it.
+{!style_steady} CAL thoughtful: Okay. Don't say anything. I gotta think about it.
+LATER: He calls her himself, three Sundays later, from his room. You can hear her scream through the phone and two walls. You come running and act surprised, and you're terrible at it.
+END You act surprised every time
+
+== card
+[set hallway day]
+[CAL enter]
+[show letter hand CAL]
+> A few days later there's a card from Gloria in the mail, with a rainbow on it and forty dollars inside.
+[CAL headdown]
+CAL hurt: I was gonna call her. I had a whole plan and everything.
+{gloria} CAL hurt: I literally asked you not to tell her, and you said okay.
+{promised} CAL hurt: You said it was up to me.
+{nolie} CAL cold: You said you wouldn't bring it up.
+{grandma} CAL hurt: She was like, the one person.
+LATER: After dinner he calls her, to say thank you for the forty dollars. You can hear him through his door. He's being really polite.
+END You told his grandma
+
+== dot
+{!phone} [CAL enter]
+{!phone} > Cal comes back in, and you ask him how it's going with Mateo.
+{phone} [show phone hand]
+{phone} > He gives you your phone back. You ask him how it's going with Mateo.
+{phone} [hide phone]
+{notyet} CAL cold: I thought you needed time to get used to it.
+{lot & !notyet} CAL cold: I thought you needed time to get used to it.
+{gloria & !notyet & !lot} CAL cold: Why, did Grandma ask? You didn't tell her, right?
+{!gloria & !notyet & !lot} CAL neutral: Fine. It's fine.
+{gloria & !notyet & !lot} YOU: No. I didn't.
+{gloria & !notyet & !lot} CAL suspicious: Okay.
+> That's all he says. He goes up to his room.
+[CAL exit]
+{gloria & !notyet & !lot} > You didn't tell her. But he asked you to keep it quiet, and the first thing you said was "what about Grandma." So now he checks.
+{!gloria & !notyet & !lot} > In the car he wanted to talk to you about it. Then he saw how you took it.
+{gloria & !notyet & !lot & cal>=4} [remember checks]
+{checks} LATER: The next Sunday, when Gloria calls, he comes in and gets a glass of water. He stands there and drinks it till you hang up. He tells you a little about Mateo, and you get the rest from his little sister, Dot.
+{!checks} LATER: On Tuesday his little sister, Dot, tells you that's Mateo's hoodie. "What is?" you say. "The one he's had on all week," she says.
+END You hear about it from Dot

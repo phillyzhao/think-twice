@@ -1,0 +1,456 @@
+title: Hotel Bar
+id: hotel-bar
+region: orbital
+role: partner
+level: 3
+minutes: 7
+skills: judgment, candor, limits, courage
+cast: date(Quinn: suit), remy
+set: hotelbar, night
+notes: Being tempted to cheat. Adult, nothing explicit.
+logline: You're away at a work conference, having drinks with somebody who thinks you're really funny. It's getting late.
+before: You and your partner, Remy, have been together a long time, and you've got two kids, Cal and Dot. You're good, but lately you mostly talk about the plumber and who's picking up who. This is day three of the conference. You met Quinn this morning.
+goal: You want to have a fun night for once, and still feel okay about it in the morning.
+principle: It happens in small steps
+why: Hardly anybody sits down and decides to cheat. They move one seat over, then they don't mention their partner, then they let the phone ring. Every step is small enough to explain. It helps to have a plan before you need one (Gollwitzer and Sheeran, 2006). It's a lot harder to just be strong at midnight.
+takeaway: You were lonely before Quinn ever sat down. That's the part you need to talk about at home.
+mission: Think of one thing you've been missing lately. Say it to the person who can actually do something about it.
+ifthen: When I notice I left my partner out of a story | I will put them back in, by name
+---
+
+== start
+[DATE laugh]
+[show wine counter]
+[show phone counter]
+DATE amused: Stop, stop, I can't breathe! And he said "synergy" like forty times! I want that on a mug.
+DATE warm: Oh my god, you're so funny. Are you this funny at home?
+> This is Quinn, from the Tampa office. There's an empty stool between you two. You haven't said you're married, or that you've got kids.
+SPARE DATE
+rude surprised: Whoa. Okay. That got weird.
+huh confused: What? Sorry, it's so loud in here.
+nice warm: Aw. You're really sweet, you know that?
+ask playful: I don't know. Ask me after one more drink.
+joke amused: Stop, I'm gonna choke on an olive.
+off confused: Wait, what are we talking about?
+quiet curious: You got really quiet just now.
+--
+? Quinn just asked if you're this funny at home. What do you say or do?
+* "My kids think I'm the least funny person alive." <joke>
+  ~ my kids don't laugh at anything i say | ask my kids, they'd say no | my daughter thinks i'm embarrassing | not according to my kids
+  = candor 2, limits 1, judgment 2; date +1; +kids_only
+  DATE amused: You have kids? Oh my god, how old?
+  # That's funny, and it's true, and you told {him} something about home. You just left out one person, and you noticed that you did.
+* Pick up your drink and move over to the empty stool. <act>
+  ~ I sit next to Quinn | I move closer | I go over there | I take the seat next to {him}
+  = judgment 1; date +2, remy -1; +moved, +left_out
+  > It's easier to hear from here.
+  # It is loud in here, so it makes sense. Everything you do tonight is going to make sense when you do it.
+* "Ask Remy. Remy's so sick of my jokes." <joke>
+  ~ Remy's heard all my jokes, we've been together forever | my {husband} is sick of my jokes | I'm married, Remy's my audience | Remy laughed at them once | I've got somebody at home who's heard them all
+  = candor 3, limits 2, judgment 1; date +0; +named
+  DATE warm: Oh no. Poor Remy!
+  # You said {his} name, so now Quinn knows there's somebody at home. Nothing's ruined. You can still sit here and have a good time.
+* "Ha, no. At home I clean the gutters." <joke>
+  ~ at home I mostly just clean the gutters | nobody laughs at home | home is different | I save it for conferences | not really, no
+  = candor 2; date +1; +gutters, +left_out
+  DATE amused: Oh my god, that's so sad!
+  # That was funny, and it's kind of true. But you've got somebody at home, and you went right past that.
+--
+
+== boat
+{named} > You tell Quinn how you and Remy met. That turns into another story, and that one's got a boat in it.
+{kids_only} > You talk about Cal and Dot for a while. You don't say who's home with them.
+{moved} > You're on your second drink, and your elbows keep touching.
+{gutters} > You're on your second drink. You're telling {him} some story from when you were eighteen.
+DATE curious: No, wait, go back, you built a boat?
+{named} > You did. Remy's heard it so many times that nobody at home asks anymore. You talk about it for like fifteen minutes.
+{!named} > You did. Nobody's asked you about that boat in years. You talk about it for like fifteen minutes.
+> You were in here last night, too, by yourself. You had two drinks, and you went up at nine.
+LOOK 2 It's almost ten now, and you don't want to go up. What's different from last night?
+* You're on your second drink. @wine
+  # You had two last night, too, and you went to bed.
+* Somebody asked you about the boat. ! @said
+  = notice 3
+  # "No, wait, go back." At home the next question's usually "Did you call the plumber?"
+* It's dark in here, and nobody knows you. @light
+  # It was just as dark last night.
+* You got to tell a whole story. ! @said
+  = notice 3
+  # It took you fifteen minutes, and nobody came in looking for their shoes. When's the last time that happened?
+* Nobody's needed you for anything all night. @phone
+  # That feels great. But nobody needed you last night, either.
+* You're a really long way from home. @said
+  # You were just as far away last night.
+--
+
+== ring
+[sound phone]
+> Your phone lights up on the bar. It's Remy. It's 9:58, and {he} doesn't usually call this late.
+?9 Remy's calling, and Quinn's right in the middle of a story. What do you do?
+* Turn it over. "It's just work." <lie>
+  ~ it's nothing important | nobody, just the office | it's just work stuff | it's only work
+  = judgment 1; remy -3, date +1; +lied
+  > It buzzes for a while, and then it stops.
+  # That's the first actual lie tonight. You didn't plan it. It just came out, really easily.
+* Go out to the lobby, where it's quiet, and answer it. <act>
+  ~ excuse me a second | I step outside to answer | I go somewhere quiet | I take it outside
+  = limits 2, courage 1, candor 2; remy +1; +answered
+  [REMY call]
+  REMY tired: Hey, where are you? You sound all echoey.
+  YOU: Just in the lobby.
+  REMY tired: Okay, so Dot lost her tooth! She tried so hard to stay up and tell you.
+  # You picked up, and that's good. But {he} asked where you were, and you left out the bar and you left out Quinn.
+* Pick up right there, with Quinn listening. <honest>
+  ~ I pick up at the bar | hey love, I'm with a colleague | I take the call in front of Quinn | hey, I'm at the bar with Quinn
+  = candor 3, courage 2, limits 2; remy +3; +answered, +met_quinn, +named
+  [REMY call]
+  YOU: Hey. I'm at the bar, with Quinn, from the Tampa office.
+  REMY tired: Hey, who's Quinn? Okay, never mind, so Dot lost her tooth!
+  REMY tired: She tried so hard to stay up and tell you. She was falling asleep sitting up.
+  # You said where you are and who you're with, and it was easy. If you can say it out loud to Remy, you're probably okay.
+*! Let it ring. <wait>
+  ~ I don't answer | ignore it | I'll call back later | I just let it ring
+  = calm 1; remy -3, date +1; +let_ring
+  DATE neutral: Do you need to get that?
+  YOU: No, it's fine. It'll stop.
+  # It felt like you didn't really do anything. But {he}'s at home with the phone in {his} hand, and you didn't pick up.
+--
+[REMY exit]
+{met_quinn} DATE amused: Okay, how much does the tooth fairy pay at your house?
+{answered & !met_quinn} > When you get back, Quinn's ordered you another one.
+{!answered} > Now you've got a voicemail. It's fourteen seconds long.
+
+== happy
+{answered} > It's almost midnight, and the bar's closing. Quinn turns all the way around to face you.
+{!answered} > It's almost midnight, and you haven't looked at your phone in two hours. The bar's closing. Quinn turns all the way around to face you.
+{named} DATE curious: So what's Remy like?
+{named} > You end up talking about Remy for a while, and Quinn listens to the whole thing.
+{kids_only & !named} > You showed {him} a picture of the kids. Remy's in it, kind of cut off at the edge. {He} didn't ask who that is.
+{gutters} > {He}'s asked you like three questions about your gutters. You had a lot to say about the gutters.
+{moved} > You're sitting so close now that neither of you has to talk loud.
+DATE thoughtful: Can I ask you something? Like, are you happy? You don't have to answer that.
+?type "Are you happy?" Nobody's asked you that in years. What do you tell Quinn?
+* "Honestly? I get really lonely. Like, in my own house." <disclose>
+  ~ not really | I don't know anymore | sometimes I feel invisible at home | I'm kinda lonely, honestly
+  = candor 2, courage 1; date +2, remy -1; +told_quinn
+  > Quinn doesn't say anything. {He} puts {his} hand down on the bar, really close to yours.
+  # It's true, and you've never told anybody that. Remy's the one who could do something about it, and you told Quinn.
+{!named} * "You know what? I should probably talk to Remy about that. That's my {husband}." <boundary>
+  ~ I think I should talk about that at home | that's between me and my {husband} | I'd rather not say that to you | I'm married, I should talk to Remy about it | that one's for me and Remy
+  = limits 3, judgment 2, candor 2; date -1, remy +1; +home_first
+  DATE warm: No, yeah, that's fair. That's a good answer.
+  # Now Quinn knows about Remy, and you said that one's between you and Remy. So now you've got to actually go have that talk.
+{named} * "You know what? I should probably talk to Remy about that." <boundary>
+  ~ I think I should talk about that at home | that's between us | I'd rather not say that to you | that one's for me and Remy
+  = limits 3, judgment 2, candor 2; date -1, remy +1; +home_first
+  DATE warm: No, yeah, that's fair. That's a good answer.
+  # That's between you and Remy, and you said so. Now you've got to actually go talk to Remy.
+* "I mean, I think so. I'm just really tired all the time." <minimize>
+  ~ mostly I'm just worn out | I'm happy, I'm just exhausted | I think I'm tired, not unhappy | yeah, I'm just tired
+  = candor 3, judgment 3, calm 2; date +0; +kept
+  DATE amused: Oh my god, same. I'm so tired.
+  # You could've made it sound sadder and more interesting than it is. You gave {him} the boring answer, and it didn't go anywhere.
+* "Ha. Is anybody? Are you?" <deflect>
+  ~ who is, really | what about you | define happy | are you happy?
+  = calm 1; date +2, remy -1; +asked_back
+  DATE sad: Um. Not really. Not for like a year now.
+  # You didn't want to answer, so you threw it back at {him}. Now {he}'s told you something really personal, and it's a lot harder to get up and leave.
+--
+
+== elevator
+[set hallway night]
+{kept} > You and Quinn get in the same elevator, and you're both yawning. {He} hits six. You're on four, and you're reaching for the button.
+{!kept} > You and Quinn walk to the elevators and get in the same one. {He} hits six. You're on four, and you're reaching for the button.
+{named & !home_first} > "Tell Remy hi," {he} says, looking at the numbers over the door. Neither of you really laughs.
+{moved} > You're both standing closer than you have to.
+{gutters} > {He} says {he}'s going to think of you every time it rains. Because of the gutters.
+{home_first} DATE nervous: Okay, I know what you said, about Remy.
+{told_quinn} DATE nervous: I keep thinking about what you said, about being lonely.
+{asked_back} DATE nervous: I haven't told anybody that stuff before.
+DATE nervous: So, um, my room's got a really bad view of a parking garage, if you wanna come see it.
+? {He} just asked you up to {his} room, and it's not for the parking garage. What do you say or do?
+* "I kinda want to. So I'm gonna go to bed." <honest>
+  ~ I want to, and that's why I'm going to bed | I'm tempted, good night | I would, and I'm not going to | I want to, so no
+  = candor 3, limits 2, courage 2; remy +2
+  > You press four. Quinn's face gets a little red.
+  DATE embarrassed: Okay. Yeah, no, okay. Good night.
+  # You said what was going on, right out loud, and then you left. That's a good way to do it. Just know that Quinn heard the first half, too.
+* "Okay, but like five minutes. I just wanna see how bad it is." <comply>
+  ~ sure, why not | just for a bit | okay, show me the garage | okay, five minutes
+  = courage 1; date +3, remy -3; +went_up
+  > You don't press four. The doors close, and it's a really slow elevator.
+  # You know it's not five minutes, and so does Quinn. It feels sudden, but it's just one more small step after all the other ones.
+* Press four. "Night, Quinn." <refuse>
+  ~ this is me, night quinn | I'm gonna turn in, good night | good night, see you tomorrow | I get off on my floor | ha, good night
+  = limits 3, judgment 3, courage 2; remy +2
+  DATE embarrassed: Oh. Yeah. No, yeah. Night.
+  > The doors close. You're standing in the hallway, and your heart's going like crazy.
+  # You didn't explain it, and you didn't make {him} feel dumb for asking. You just got off at your floor. You don't owe anybody a speech at midnight.
+* "I can't. I'm married. I had a really good time, though." <refuse>
+  ~ I can't | I shouldn't | I'm married | it wouldn't be right | no, I can't do that
+  = limits 2, candor 2; remy +1; +cant
+  DATE thoughtful: You can't, or you don't want to?
+  > You press four. The doors open, and you get out, and you don't answer that.
+  # You said no, and you got out, and that's what counts. But "I can't" kind of sounds like you want to, so people ask again.
+--
+{!went_up} -> room
+
+== five
+[sound elevator]
+> The elevator stops on five, and a guy in a bathrobe gets in with an ice bucket. "Evening," he says. He looks at your wedding ring, and then he looks at the floor.
+? The doors are still open, and Quinn's room is on the next floor. What do you do?
+* Get out. "Sorry. This is me." <act>
+  ~ I get off here | sorry, I've changed my mind | good night, Quinn | I get out of the elevator
+  = courage 3, limits 3, judgment 1; remy +2; +five_out
+  DATE sad: What? No, you're on four.
+  > You take the stairs down to four.
+  # It's not even your floor. It doesn't matter. You can change your mind at any point, and you just did.
+* "Oh, shoot, I left my key at the bar." Get out. <lie>
+  ~ I forgot something downstairs | I left my phone at the bar | make up a reason and get out | oh no, my key card
+  = judgment 3, limits 3, courage 2; remy +2; +five_out
+  DATE embarrassed: Oh. Yeah. Okay.
+  > {He} can see the key in your hand. You take the stairs down to four.
+  # It's a really bad lie, and all three of you know it. But nobody had to talk about it, and you're on the stairs.
+* "Oh, we just, uh, we work together." <defend>
+  ~ it's not what it looks like | we're just looking at a parking garage | we're colleagues | we're from the same company
+  = notice 1; date +0, remy -2; +stayed
+  > "None of my business," he says. The doors close.
+  # He didn't ask. If you're explaining yourself to a stranger in a bathrobe, you already know how you feel about this.
+--
+{stayed} -> six
+
+== room
+[set bedroom night]
+[show phone bed]
+[music none]
+{five_out} > You're in your own room, out of breath from the stairs. It's 12:20.
+{!five_out} > You're in your own room, by yourself. It's 12:20.
+{!answered} > You finally listen to the voicemail. It's your daughter. "My tooth came out! It came out in a carrot! Okay, call me back. It's Dot."
+{answered} > Remy sent you a picture of Dot's tooth. It's on a little plate, next to a quarter.
+{answered} > Then {he} texts you again. "you up? i can't sleep." So you call {him}.
+{!answered} > There's a text from Remy, too. "you up? i can't sleep." So you call {him}.
+SPARE REMY
+rude hurt: Wow. Okay. Hi to you too.
+huh confused: What? You're breaking up.
+nice warm: Aw. I miss you too. Go to bed.
+ask tired: I don't know. Can we talk about it when you're home?
+joke tired: Ha. I'm too tired to get that one.
+off confused: Are you drunk? What are you talking about?
+quiet nervous: Hello? Are you still there?
+--
+[sound calling]
+[REMY call]
+{answered} REMY tired: Hey, you're up late.
+{met_quinn} REMY curious: Wait, were you at the bar this whole time?
+{!answered} REMY tired: Hey. I called you before, cause Dot wanted to tell you about her tooth.
+GUT tell {him} | keep it light | say good night | hang up
+?key You got out of that elevator a few minutes ago, and now {he}'s on the phone. What do you tell {him}?
+* "I couldn't sleep either. I wanted to hear your voice." <comfort>
+  ~ I missed you | no reason | just calling to say good night | I just wanted to say hi
+  = candor 1, courage 1; remy +1
+  REMY warm: Aw. Well, I sound terrible, I've got a cold.
+  # That's sweet, and it's kind of true. But there's something you're not telling {him}, and now you'll have to keep not telling {him}.
+  -> mug
+* "I almost did something really stupid tonight." <disclose>
+  ~ I was tempted tonight | someone invited me up and I said no | I need to tell you something and I'm okay | I almost messed up tonight
+  = candor 3, courage 3, judgment 1; remy +1; +told
+  > {He} doesn't say anything. You can hear {him} sit down.
+  {met_quinn} REMY hurt: Is it Quinn? Is it that Quinn from Tampa?
+  {met_quinn} YOU: Yeah.
+  {!met_quinn} REMY hurt: Okay. With who? Who is it?
+  {!met_quinn} YOU: Quinn. From the Tampa office.
+  # You didn't have to tell {him}, and a lot of good people wouldn't. It's going to be a bad night. But {he}'s hearing it from you.
+  -> did_you
+* "So did the plumber ever come?" <deflect>
+  ~ how are things at home | everything okay there | what's new | how'd it go with the plumber
+  = calm 1; remy +0
+  REMY tired: Yeah, he came. It's a valve or something.
+  # You've been missing {him} all night, and you asked about the plumber. That's kind of how you two got here.
+  -> mug
+* "Do you remember the boat I built?" <ask>
+  ~ did I ever tell you about the boat | remember my boat | I was talking about the boat tonight | what do you remember about the boat
+  = candor 2, courage 1; remy +0; +boat_hint
+  REMY confused: The boat? Yeah. Babe, it's midnight. Why?
+  YOU: I don't know. No reason.
+  # You got really close. {He} asked you why, and there was a reason, and you said there wasn't.
+  -> mug
+* "I miss you asking me stuff." <honest>
+  ~ I wish you'd ask about me | I've been lonely, and I should tell you | I miss how we used to talk | I miss talking to you
+  = candor 3, courage 3, judgment 2; remy +3
+  REMY confused: What do you mean? I ask you stuff. I asked you about the... the...
+  > {He} can't think of anything.
+  REMY sad: Oh, wow. Okay, so what should I ask you?
+  YOU: Ask me about the boat.
+  # That's what you were missing the whole night, and you told the person who can fix it. It sounds small when you say it. It isn't.
+  -> did_something
+
+== did_something
+REMY nervous: Wait. Why are you telling me this at midnight? Did something happen?
+? "Did something happen?" {he} says. What do you tell {him}?
+* "No. I'm really tired, and I miss you." <lie>
+  ~ no, nothing happened | no, I just had a long day | I'm fine, I just miss home | nothing, I promise
+  = judgment 1, calm 2; remy +1
+  REMY warm: Okay. Well, I miss you too, so just come home.
+  {five_out} > You rode up past your own floor tonight. You look at the ceiling.
+  # {He} asked you straight out, and you said no, and {he} gets to sleep. You both do. But if this ever comes up, it won't be about Quinn. It'll be about that "no."
+  -> boat_talk
+* "Kinda. Somebody asked me up to their room." <disclose>
+  ~ I almost did something, and I didn't | yeah, somebody hit on me and I left | someone from the Tampa office asked me up | yes, and I wanna tell you about it
+  = candor 3, courage 3, judgment 1; remy +1; +told
+  REMY hurt: Oh. Okay. Who?
+  {five_out} YOU: Quinn. From the Tampa office.
+  {!five_out} YOU: Quinn. From the Tampa office. I said no.
+  # {He} asked, and you said it. That's going to cost you some sleep, and it's going to cost {him} more. But it won't come out some other way.
+  -> did_you
+* "I had three drinks, and I talked about my boat for an hour." <minimize>
+  ~ I drank too much and got sad | I got drunk and talked too much | I made kind of a fool of myself | I was talking to somebody at the bar, that's all
+  = candor 2, calm 1; remy -1; +half
+  {met_quinn} REMY suspicious: To Quinn?
+  {met_quinn} YOU: Yeah.
+  {!met_quinn} REMY suspicious: Okay. To who?
+  {!met_quinn} YOU: Somebody from the Tampa office.
+  > {He} waits. You could keep going, and you don't.
+  # Every word of that's true, and it's embarrassing, so it feels like you told {him}. You left out the elevator, and {he} can hear that you left something out.
+  -> not_buying
+* "Why would you even ask me that?" <defend>
+  ~ what's that supposed to mean | seriously? you think I'd do that | what kind of question is that | wow, okay, no
+  = courage 1; remy -3; +snapped
+  REMY hurt: Cause it's midnight, and you sound weird!
+  # You got caught off guard, so you got mad. Now {he}'s got a real reason to wonder.
+  -> not_buying
+* "Ask me on Friday." <wait>
+  ~ don't worry about it | it's not a big deal | I'll tell you when I get home | forget I said anything
+  = calm 1, judgment 1; remy -2; +snapped
+  REMY afraid: Okay, well, now I'm worried about it.
+  # You were trying not to do this at midnight. But that means yes, something happened, and now {he}'s got till Friday to think about it.
+  -> not_buying
+
+== did_you
+{!answered} REMY hurt: So when Dot was trying to call you, you were sitting there with Quinn.
+{did_the_notification} REMY hurt: You were so worried about Kit, and that was like, a heart! It was one heart!
+{five_out} YOU: I rode up past my floor. And then I got out.
+REMY hurt: Did you want to?
+? "Did you want to?" {he} says. What do you say?
+* "I got out, though. I'm in my own room." <defend>
+  ~ I didn't do anything | what matters is I said no | nothing happened, I left | I'm here, I'm by myself
+  = candor 1, judgment 1; remy -1
+  REMY hurt: That's not what I asked you.
+  # It's true, and it's a big deal that you got out. It's just not what {he} asked, and you both heard you skip it.
+* "I wanted somebody to think I'm funny." <honest>
+  ~ I wanted to feel interesting | I liked that somebody laughed at my jokes | I wanted somebody to ask me about the boat | I just wanted somebody to like me
+  = candor 3, courage 3, judgment 1; remy +2; +funny
+  REMY sad: You are funny at home. I'm just usually looking for somebody's shoe.
+  # That's the real answer, and it's embarrassing, and it's got nothing to do with Quinn. {He} can do something with that one.
+* "Yeah. For like a minute, I did." <honest>
+  ~ yes, I did want to | a little bit, yeah | I'd be lying if I said no | yeah, and it scared me
+  = candor 3, courage 3; remy +1; +said_yes
+  REMY crying: I hate that. I hate that you said that.
+  # {He} asked you a straight question, and you gave {him} a straight answer. It hurt, and {he} believes everything else you said because of it.
+* "No. I wanted to go to bed." <lie>
+  ~ no, of course not | never | I didn't want to at all | God, no
+  = calm 1; remy -3; +snapped
+  REMY cold: Then why are you calling me?
+  # You called at midnight to say you almost did something. {He} knows that's not true, and now {he}'s wondering what else isn't.
+--
+{snapped} -> not_buying
+{five_out} -> longer
+{lied} -> longer
+{let_ring} -> longer
+{remy>=4} -> week
+-> longer
+
+== boat_talk
+[music tender]
+[remember kept_quiet]
+REMY tired: So you built a boat, right? Before me. What was it called?
+> You tell {him} the whole thing. {He} asks you if it floated, and you say, "Kind of." It's one-thirty before you hang up.
+{lied} > When {he} called, you told Quinn it was just work. You don't tell {him} that part, either.
+{five_out} > You don't say anything about the guy with the ice bucket.
+LATER: At the airport on Friday {he} asks if anything fun happened. You say you made fun of a guy who said "synergy." {He} laughs, and you look out the window.
+END {He} asked you about the boat
+
+== week
+[music tender]
+> You talk until two in the morning. {He}'s mad, and then {he}'s quiet, and then {he} asks what you and Quinn even talked about.
+YOU: Nothing. My boat. I got to talk about the boat.
+{said_yes} REMY tired: I'm still mad, and I'm gonna be mad tomorrow, too. I'm just asking.
+{funny} REMY tired: Which boat?
+LATER: {He}'s mad for about a week, and {he} asks a lot of questions about Quinn. Then one night the kids are in bed, and {he} turns off the TV. "Okay, so tell me about the boat," {he} says.
+END You told {him} about Quinn
+
+== longer
+> You talk until two in the morning. {He}'s mad, and then {he}'s quiet, and then {he} says {he} has to be up at six.
+{lied} > You tell {him} you turned the phone over, too, and what you said to Quinn. "It's just work." {He} says it back to you, really slowly.
+{let_ring} > You tell {him} you let it ring. You could've left that out.
+{five_out} LATER: It takes a lot longer than a week. One night you're both doing the dishes, and out of nowhere {he} goes, "So what floor was it?" You tell {him} again. You tell {him} every time {he} asks.
+{!five_out} LATER: It takes a lot longer than a week. One night you're both doing the dishes, and out of nowhere {he} goes, "So what were you doing when Dot called?" You tell {him} again. You tell {him} every time {he} asks.
+END It took a lot longer than a week
+
+== not_buying
+> {He} says {he} should really get some sleep. You both say good night, and then neither of you hangs up for a while.
+[REMY exit]
+[remember kept_quiet]
+{told} > You told {him} most of it. The part you left out is the only part {he}'s going to think about.
+{half} > You told {him} about the boat. You didn't tell {him} about the elevator. {He}'s lying there making something up, and what {he} makes up is worse.
+{!told & !half} > You didn't tell {him} about Quinn, or the elevator. {He}'s lying there making something up, and what {he} makes up is worse.
+LATER: On Friday {he} picks you up at the airport. {He} asks how it was, and you say it was good. {He} looks at you a little longer than {he} has to.
+END {He} didn't believe you
+
+== mug
+[REMY exit]
+[remember kept_quiet]
+> You lie there in the dark, going over all the funny stuff you said tonight.
+{told_quinn} > You told Quinn you're lonely at home. You just got off the phone with Remy, and you didn't tell {him} that.
+{kept} > When Quinn asked if you're happy, you said you're just tired. That's pretty much what you told Remy, too.
+{home_first} > You told Quinn you should talk to Remy about it. You just got off the phone with Remy, and you didn't.
+{cant} > You keep hearing it. "You can't, or you don't want to?" You still don't have an answer.
+{boat_hint} > You got as far as the boat. {He} even asked you why.
+{lied} > You told Quinn it was just work. You keep thinking about that, too.
+{five_out} > You keep thinking about the guy with the ice bucket.
+LATER: You're really funny at home for about a week. Then there's a package on your desk, from Tampa. It's a mug that says "synergy" on it. You keep it at work, and you don't tell Remy where you got it.
+END You never told Remy
+
+== six
+[set bedroom night]
+[show phone bed]
+[music dark]
+> You know what happened after that.
+> It's three in the morning, and you're back in your own room. You're sitting on the edge of the bed with your shoes still on.
+{told_quinn} > You told Quinn you're lonely at home. You've never told Remy that.
+{!answered} > You finally listen to the voicemail. "My tooth came out! It came out in a carrot! Okay, call me back. It's Dot."
+{answered} > Remy sent you a picture of Dot's tooth. It's on a little plate, next to a quarter.
+> There's a text from midnight, too. "you up? i can't sleep."
+?key It's 3:04 in the morning. {He} texted you at midnight. What do you do?
+* Write back, "just saw this. went to bed early, love you" <lie>
+  ~ say I was asleep | sorry, fell asleep! | I went to bed at ten | tell {him} I just woke up
+  = calm 1; remy -3
+  > {He} sends a heart back at 6:15.
+  # It took you ten seconds, and it's nothing next to the rest of it. But now {he} doesn't know there's anything to ask you about.
+  -> went_up_end
+* Don't write back. Tell {him} to {his} face on Friday. <wait>
+  ~ I'll tell {him} when I'm home | this isn't a phone call | I wait until I see {him} | not over text, in person
+  = judgment 3, courage 3, candor 1; remy +1; +friday
+  > You don't sleep. You practice it in the shower, and it sounds bad every way you say it.
+  # There's no good way to do this one. {He} gets to be sitting down, in {his} own house, with you right there to be mad at. You just have to actually do it.
+  -> told_after
+* Call {him} right now, even if it wakes {him} up. <disclose>
+  ~ I call and tell {him} everything | wake {him} up and say it | I can't wait, I call | I dial before I can change my mind
+  = candor 3, courage 3; remy +0; +called_at_three
+  [sound calling]
+  [REMY call]
+  REMY tired: Hey. What time is it? What's wrong? Is it the kids?
+  > You tell {him}. You don't leave out the elevator.
+  # You didn't let it sit for even one night. It also means {he}'s alone in the dark with it, and {he} has to get the kids up in three hours.
+  -> told_after
+== told_after
+{called_at_three} REMY numb: Okay. I'm gonna hang up now.
+{called_at_three} [REMY exit]
+{called_at_three} LATER: {He} doesn't pick you up on Friday. Your sister does. Remy's in the kitchen when you get home, and the kids are at the neighbor's, and there are two chairs pulled out.
+{friday} LATER: {He} picks you up on Friday, with both kids in the back seat and a sign with your name on it. You wait till they're in bed. Then you tell {him}, all of it, in the car, in the driveway, with the engine off.
+END You told {him} what you did
+
+== went_up_end
+[remember kept_quiet]
+{left_out} LATER: You want to say it just happened. But you can name every single step. The first one was when Quinn asked about home and you didn't mention Remy.
+{!left_out} LATER: You want to say it just happened. You told Quinn about home, right at the start. But you can name every step after that, and most nights you lie there and do it.
+END You went up

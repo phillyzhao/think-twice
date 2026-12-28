@@ -1,0 +1,443 @@
+title: The Strike
+id: the-chores-strike
+region: prefrontal
+role: parent
+level: 1
+minutes: 6
+skills: perspective, limits, candor, calm
+cast: cal, dot
+set: kitchen, day
+notes: none
+logline: Your kids are on strike. They've got a list of demands, and nobody's done the dishes in days.
+before: Cal's your son, and he's fifteen. Dot's your daughter, and she's seven. They're supposed to do the dishes, and you've had to remind them a lot lately. You came down for coffee, and they had signs.
+goal: You want the dishes done, and you don't want to have to nag anybody about it every single night.
+caution: Taking their phones away will probably get the dishes done today, and then you'll be doing it all over again next week. Rules work a lot better when the kids helped make them and when they count for you, too. You can still go there in here. It's up to you, and you'll see what happens.
+strict: You lean strict, so you might already be thinking about their phones. Try hearing the whole list first. You can listen to all of it and still say there are going to be chores.
+easy: You lean easygoing, so "fine, whatever you want" is going to sound really good. There's one thing you can't say yes to, and that's no chores at all. Tell them that part first.
+away: You lean hands-off, so you might want to wait for this to blow over. But one of them's trying to tell you something, and they had to make a sign to do it.
+steady: You're probably going to be pretty good at this one. Just don't get so into running a fair meeting that you miss what Cal's telling you.
+principle: Let them help make the rule
+why: People will put up with a decision they don't love if somebody listened to them first. That's true at work and it's true in a kitchen. In a review of 1,435 studies, warm parents with clear rules who gave kids a say had kids with slightly fewer behavior problems (Pinquart, 2017). A say isn't a veto, and kids can handle that if you tell them up front.
+takeaway: They helped write the rule, so now they're the ones making everybody follow it.
+mission: Pick one rule you're sick of enforcing. Ask the person who keeps breaking it to write a new one with you.
+ifthen: When I'm about to yell a chore up the stairs | I'll walk up there and ask what time works for them
+---
+== start
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice embarrassed: Um, thanks?
+ask bored: I don't know. Ask Dot.
+joke amused: Okay, that was kinda funny.
+off confused: What does that have to do with anything?
+quiet neutral: So are you gonna say something, or?
+--
+[CAL shades]
+(wide)
+[show dishes counter]
+[show clipboard hand DOT]
+[sound whistle]
+DOT angry: What do we want?
+CAL bored: Um, no chores.
+DOT angry: When do we want it?
+CAL bored: Like, after lunch? I don't know.
+[sound whistle]
+> It's Saturday, and they're marching around the kitchen table. Cal's wearing sunglasses in the house. The sink behind them has been full since Thursday.
+{style_strict} > The last time they skipped the dishes, you took their screens away for the weekend. It worked for about a week.
+{style_easy} > The last time they skipped the dishes, you told them it was fine and did them yourself. The time before that, too.
+{style_away} > You saw the sink on Thursday. You figured somebody would get to it.
+{style_steady} > You had a chore chart, and it worked great for a while. Then everybody stopped looking at it, including you.
+? Your kids are on strike. They say no more chores. What do you say?
+* "Okay, hang on. Let me get my coffee." <deflect>
+  ~ let me get my coffee, and then I wanna hear this | give me a second to get some coffee | can this wait till I've had coffee | let me sit down first | hold on, coffee first
+  = calm 3, perspective 3; cal +2, dot +1; +coffee, ^steady
+  DOT stern: No! No coffee! This is a strike!
+  CAL neutral: Dot, you gotta let {Parent} have coffee. That's like a law.
+  # You didn't laugh at it, and you didn't fight it. You got your coffee, and then you sat down and listened.
+* "Okay. What do you guys want?" <ask>
+  ~ what do you want | let's hear it | okay, I'm listening | let's negotiate | ok tell me what's going on
+  = calm 2, perspective 3; cal +1, dot +2; ^steady
+  DOT proud: No, you have to say "What does the union want?" Cal said that's how you do it.
+  # They wanted you to ask them, and you did. They weren't really expecting that.
+* "Hang on, I need a picture of this." <praise-person>
+  ~ aw, you guys made signs | take a picture | awww | haha this is so cute | I'm sending this to grandma | omg you guys are adorable
+  = calm 1; cal -1, dot -2; +photo, ^easy
+  DOT furious: Stop it! This isn't a cute one, it's a real one!
+  # It is cute. But she's been working on that sign since seven in the morning, and she wants you to take it seriously.
+* "You could've done the dishes in the time it took to make those." <lecture>
+  ~ if you spent this much time on the dishes | that's a lot of work to get out of work | when I was your age | you guys know it takes ten minutes, right
+  = limits 1; cal -2, dot -1; +dollar, ^strict
+  CAL happy: Oh my god, you actually said it. Dot, you owe me a dollar.
+  # You're right about the time. But he bet her you'd say that, so now it's about you, and nobody's talking about the sink.
+* "You guys have fun with that. I'll be outside with my coffee." <withdraw>
+  ~ let me know when you're done | I'm going outside | okay, well, call me when it's over | I'm not doing this right now
+  = calm 2; cal -1, dot -1; +outside, ^away
+  > You get about four sips. Then the whistle goes off right behind the screen door.
+  [sound whistle]
+  DOT angry: You can't LEAVE! You're the one we're striking at!
+  # You weren't mean about it. But one of them wants to tell you something, and you went outside.
+--
+{coffee} [show coffee table]
+{coffee} > You sit down with your coffee. Dot gets up on a chair, so she's taller than you.
+{photo} > Cal's holding his sign in front of his face now.
+{dollar} [show money hand CAL]
+{dollar} > Dot goes and gets him a dollar. It's out of your wallet.
+{outside} [set porch day]
+{outside} > So they bring the strike outside. You're on the porch steps with your coffee, and they're standing in front of you, so you can't go anywhere.
+{outside} -> clipboard
+{photo} -> clipboard
+
+== demands
+[hide money]
+> Dot has a list of demands on a clipboard. It's your clipboard.
+[DOT hips]
+DOT proud: Okay, so number one. We get Fridays off. Number two. We get a pony, or something as good as a pony.
+CAL neutral: I made her put the "or something."
+DOT stern: Number three. No yelling chores up the stairs. And number four, Cal's not allowed to say "actually" anymore.
+CAL neutral: Okay, that one's not even for {Parent}. That's just between me and you.
+[CAL noshades]
+> He takes his sunglasses off. The whole list is in crayon, except for number three. That one's in pen.
+-> the_list
+
+== clipboard
+[DOT armscrossed]
+[show clipboard hand]
+{photo} > Dot was going to read you their demands. Now she just hands you the clipboard. It's your clipboard.
+{outside} > Dot isn't reading it to you, because you walked out on them. She puts a clipboard in your lap. It's your clipboard.
+> NUMBER ONE, WE GET FRIDAYS OFF. NUMBER TWO, WE GET A PONY OR SOMETHING AS GOOD AS A PONY. NUMBER THREE, NO YELLING CHORES UP THE STAIRS. NUMBER FOUR, CAL CAN'T SAY ACTUALLY ANYMORE.
+CAL neutral: Okay, that one's not even for {Parent}. That's just between me and you.
+[CAL noshades]
+> Cal took his sunglasses off when you got to number three. The rest of it's in crayon, and that one's in pen.
+
+== the_list
+[show clipboard hand DOT]
+? That's the whole list, and Dot's waiting. What do you say?
+* "Who wrote number three?" <ask>
+  ~ what's the deal with number three | tell me about number three | the yelling one, go on | cal, did you write three | when do I do that
+  = perspective 3, candor 1, calm 2; cal +2; +asked_three, ^steady
+  DOT neutral: Cal did. It's like his only one.
+  [CAL shrug]
+  CAL neutral: It's just, like, every time I sit down, you think of something for me to do.
+  # Out of that whole list, it was the only one that wasn't kind of a joke. And you asked about it.
+* "How big of a pony?" <joke>
+  ~ okay, so tell me about the pony | let's start with the pony | what's as good as a pony | wait, a pony?
+  = calm 3, perspective 1; dot +3, cal +0; +pony
+  DOT excited: Or something as good! Like it could be a fish!
+  > She's already got a fish. She'd be totally fine with another one.
+  # Now everybody's having fun, and that helps. But Cal took his sunglasses off for number three, and you went to number two.
+* "Wait, what's wrong with actually?" <joke>
+  ~ how come he can't say actually | what's number four about | how many times does he say it | tell me about number four
+  = calm 2, perspective 1; cal +1, dot +0; +actually
+  DOT annoyed: He says it like a MILLION times!
+  CAL amused: Actually, it's like twice.
+  [sound whistle]
+  # They're both kind of laughing now. But Cal just told you that one's not for you, so it's the only one on there you can't do anything about.
+* "Fridays off, okay. The pony's a no." <boundary>
+  ~ I can do fridays | you can have fridays | yes to one, no to two | no pony, but fridays are fine | I'll give you fridays
+  = limits 2, candor 1, calm 1; dot -1, cal +0; +fridays
+  DOT suspicious: What about three? You skipped three.
+  # That's fair, and you didn't promise anything you can't do. You just did the easy ones first, and they noticed.
+* "You know what? Fine. All of it." <appease>
+  ~ fine, you win | whatever you want | deal, just please do these dishes | alright, all of it | ok ok yes to everything
+  = calm 1; dot +2, cal -1; +caved, ^easy
+  DOT shocked: Wait, all of it? Even the pony?
+  CAL suspicious: No, that was way too easy.
+  # You just wanted it to be over. But now you've told a seven-year-old she can have a pony, and she's writing it down.
+--
+{caved} -> ladle
+{fridays} > Dot puts a check mark next to number one.
+{pony} > Dot's drawing a fish next to number two.
+
+== sitting
+(close CAL)
+{caved} [show clipboard hand DOT]
+{caved & redo} > So everybody sits back down, right there with the ladle and everything.
+{caved & first} > The kitchen's clean by nine. Everybody's tired, but Dot gets the clipboard anyway.
+{caved & told_you} > So everybody sits back down. Cal picks the chair that's farthest away from you.
+{caved & took} > The kitchen's clean in an hour, and nobody says one word to you the whole time. Then Dot gets the clipboard.
+{caved & did_it} > When you're done, Dot gets the clipboard.
+{!asked_three & cal>=0} CAL thoughtful: No, but for real, number three. Like, every time I sit down, you think of something for me to do.
+{!asked_three & cal<0} DOT stern: Cal did number three, and he's not gonna say it, so I'm saying it. Every time he sits down, you think of something for him to do.
+{!asked_three & cal<0} CAL embarrassed: Oh my god, Dot.
+CAL neutral: So I don't really sit in the living room anymore.
+{style_away} CAL neutral: I figured you didn't notice.
+> He's been in his room for months. You thought it was just because he's fifteen.
+GUT explain it | say sorry | ask him why | fix it
+?key Cal just told you why he's always in his room. What do you say?
+* "New rule. If you're on the couch, nobody can ask you for anything." <fix>
+  ~ okay, nobody's allowed to bug you on the couch | from now on if you're sitting down I leave you alone | the couch is off limits for chores | you get to sit, and I won't say anything
+  = perspective 3, limits 3, candor 2; cal +3, dot +1; +base, ^steady
+  CAL suspicious: Like, ever?
+  YOU: Ever.
+  DOT excited: Like base! The couch is base!
+  CAL amused: Okay, sure. The couch is base.
+  # He didn't need you to feel bad about it. He needed somewhere he could sit down. Now he's got one.
+* "Oh my god. I totally do that." <own>
+  ~ huh, I do do that | you're right | guilty | yeah, I do | okay, that's fair | wow, I really do
+  = candor 3, perspective 2; cal +2; +owned, ^steady
+  > They both just look at you.
+  DOT confused: Wait, so did we win?
+  # You didn't explain it, and you didn't argue. He had a whole speech ready, and he didn't need it. He still doesn't know if it's gonna stop, though.
+* "How come you never told me that?" <ask>
+  ~ why didn't you just tell me | you should've said something | how was I supposed to know | why am I just hearing this now
+  = perspective 1, calm 1; cal -2; +blamed, ^away
+  CAL annoyed: I'm telling you right now. I made a sign.
+  # You really didn't know, so it feels unfair. But he is telling you. He had to start a strike to do it.
+* "I'm drowning down here, and you're the first person I see." <disclose>
+  ~ I get overwhelmed | I'm just so tired | it isn't about you, I'm swamped | I'm drowning and I take it out on you
+  = candor 3, perspective 2; cal +2; +drowning
+  CAL thoughtful: Okay, but you could just say that. Like, "I'm drowning." I'd come down.
+  # All he ever got was somebody yelling up the stairs. He didn't know what was going on down here.
+* "If you did your chores, I wouldn't have to say anything." <defend>
+  ~ I wouldn't have to if you did them without being asked | if you'd just do your stuff | you never do them unless I say so | well, somebody has to remind you
+  = limits 1; cal -3; +hurt, ^strict
+  CAL cold: Cool. Never mind, then.
+  [CAL shades]
+  > He puts the sunglasses back on.
+  # You're not wrong. But he just told you why you never see him anymore, and you turned it back around on him.
+--
+{hurt} -> stairs
+{caved} -> clause
+
+== vote
+[CAL sit]
+[DOT sit]
+> Everybody's sitting down now. Dot's running the meeting.
+{base} > She writes COUCH IS BASE on the list. That's number five.
+{blamed} > Cal's peeling the tape off his sign.
+{style_steady} DOT thoughtful: Can we do the chart again? It had stickers.
+DOT excited: Okay! So now we have to vote. Chores or no chores?
+{!blamed} CAL playful: And there's two of us, so.
+{blamed} CAL cold: There's two of us and one of you, so.
+? "Chores or no chores?" Dot says. There's two of them and one of you. What do you say?
+* "We're not voting on that one." <refuse>
+  ~ there's gonna be chores, and you pick who does what | chores aren't up for a vote but the rest is | you can't vote them away, you can divide them up | no, but you get to pick the days | the what is mine, the how is yours
+  = limits 3, candor 2, perspective 2; cal +2, dot +1; +fair, ^steady
+  DOT angry: We HAVE to vote! It's a MEETING!
+  YOU: You can vote on the rest. Who does what, and when.
+  DOT suspicious: Like, ANY when?
+  CAL thoughtful: Dot, that's good. That's actually really good. Take that.
+  {actually} [sound whistle]
+  {actually} > Dot blows the whistle at him. He said it.
+  # You told them what they get to decide and what they don't, before they voted on it. That's why it feels fair.
+* "Okay. What would you do about that sink?" <ask>
+  ~ what would you do if you were me | say you're me, what do you do about the sink | how would you fix it | you tell me how to run this | so what should we do about it
+  = perspective 3, calm 2; cal +2, dot +1; +fair, ^steady
+  > They look at each other.
+  CAL thoughtful: I mean, one person cooks and one person cleans up. And then the other person just gets to sit there, and nobody can say anything to them.
+  # You let him figure it out, and he already had it figured out. He's been thinking about this for a while. Dot still wants to vote, though.
+* "Fair's fair. Let's vote." <comply>
+  ~ okay, let's vote on it | sure, let's vote | go ahead and vote | majority rules | ok yeah vote
+  = calm 1; dot +2, cal +0; +no_chores, ^easy
+  > It's two to one, so there's no more chores. Dot throws confetti all over the place. Nobody's going to clean it up.
+  # You let them vote on something that isn't really up to them. It's fun right now. Give it till Tuesday.
+* "Okay, but I get three votes. I pay for the house." <joke>
+  ~ my vote counts for more | I'm the parent, I get the final say | this isn't a democracy | the house votes too, and the house is me
+  = limits 1, calm 1; cal -2, dot -1; +final, ^strict
+  CAL sarcastic: Cool. So that's a no.
+  # You were kidding, kind of. But what he heard is that you already made up your mind and the meeting's pretend.
+--
+{no_chores} -> ladle
+-> clause
+
+== stairs
+[CAL exit]
+> He goes up to his room, and you hear the door close.
+[DOT sit]
+DOT sad: That was half of the union.
+> She's still got the clipboard. She looks at the spot where he was, and then she looks at you.
+? Cal's up in his room with the door closed. Dot's waiting. What do you do?
+* Go up there, and sit down on his floor. <stay>
+  ~ go up and knock on his door | go talk to him in his room | I go upstairs and sit with him | say sorry to him in person
+  = perspective 1, calm 2; cal -1; +gone, ^steady
+  > He looks up from his bed. "Oh my god," he says. "Now you're in here, too?"
+  # You went to him, and you didn't yell up the stairs, so that's something. But his room's the only place where nobody asks him for stuff. He told you that about a minute ago.
+* Text him. "You were right about number three." <own>
+  ~ I send him a text | text him that he's right | write him a message that I'm sorry | text cal
+  = candor 3, perspective 3; cal +2; +texted, ^steady
+  > He writes back "k." Ten minutes later he comes down for a glass of water, and he doesn't go back up.
+  [CAL enter]
+  [CAL noshades]
+  # You didn't yell, and you didn't follow him in there. He got to read it by himself, and he came down when he felt like it.
+* "Cal! Come on, come back down here!" <confront>
+  ~ yell for him to come back | cal, get down here | call him from the bottom of the stairs | get back down here please
+  = limits 1; cal -2; +gone, ^strict
+  [sound whistle]
+  DOT stern: That's number THREE!
+  # You want him back at the table. But that's number three, and he's the one who wrote it, in pen.
+* "Okay, Dot. It's you and me, then." <comply>
+  ~ let him go, we'll do it without him | give him some space | we'll finish it ourselves | leave him alone for now
+  = calm 2, limits 1; dot +1; +gone, ^away
+  DOT proud: Okay. Then Cal does the bathroom. Every time.
+  # You gave him some room, and he does need that. But now there's rules for him on there, and he wasn't in the room for it.
+--
+
+== clause
+{fair} > Dot's writing it all down, who does what and which day. It's taking a while. She's on the last part.
+{final} > So there's still chores, and you're thinking about the rest. Dot writes that down. She's on the last part.
+{caved & !hurt} > This time there's gonna be chores, and they're picking who does what. Dot's writing it all down. She's on the last part.
+{hurt} > You tell Dot there's still gonna be chores, and she can pick the days. She writes that down. She's on the last part.
+{caved} DOT curious: And when does the pony come?
+DOT stern: But what if somebody doesn't do theirs? Then what?
+{style_strict & !gone} CAL tired: And don't just say phones. You always say phones.
+{i_hate_you:took & !style_strict & !gone} CAL tired: And don't just say phones. You always say phones.
+{style_easy & !gone} CAL neutral: And you can't just do it for us. You always just do it for us.
+{!hurt} CAL playful: And that means you too, {Parent}.
+{texted} CAL cold: That means you too, by the way.
+? "What if somebody doesn't do theirs?" Dot says. What do you tell them?
+* "I don't know, it's your list. What do you think?" <invite>
+  ~ you're writing it, you tell me | what do you think is fair | the union can decide | what should happen | you pick the punishment
+  = perspective 3, limits 2, calm 1; dot +3, cal +1; +song, ^steady
+  DOT excited: They have to sing! At dinner! Like a whole entire song!
+  {!gone} CAL stern: And you can't stop in the middle.
+  # That's way worse than anything you would've picked. And they'll make everybody do it, because it was their idea.
+* "Then you owe somebody one of theirs. Me, too." <own>
+  ~ if I miss mine I do one of yours | I'll follow the same rules | it goes for me too | if I forget I owe you one | you skip one, you owe one
+  = limits 3, candor 2; cal +2, dot +2; +swap, ^steady
+  DOT shocked: Any one? Like even the bathroom?
+  # They figured the rules were just for them. Now they're for everybody, so it's a lot harder to call it unfair.
+* "Then they lose their phone for the weekend." <escalate>
+  ~ they lose their screens for a week | no phone | you're grounded | then there will be consequences | no tv | no phones for a week
+  = limits 2; cal -1, dot -1; +screens, ^strict
+  {!gone} CAL curious: Okay, so if you forget, you lose your phone too?
+  {!gone} > You think about your phone. Dot's already writing it down.
+  {gone} > Dot doesn't even have a phone. She writes it down anyway, and then she writes your name next to it.
+  # That's the biggest punishment you've got, and you went right to it. And if it's the rule, it counts for you, too.
+* "Let's try it for a week and see." <minimize>
+  ~ we don't need a punishment | I'm sure we'll all remember | I trust everyone | let's cross that bridge later | everybody's just gonna do their part
+  = calm 1; cal -1, dot +0; +nothing, ^easy
+  {!gone} CAL neutral: No, we're gonna forget. We literally always forget.
+  {gone} > Dot writes down WE WILL SEE. She doesn't look happy about it.
+  # You didn't want to spoil it. But if nothing happens when somebody skips, somebody's going to skip.
+--
+{texted & song} -> back_down
+{texted & swap} -> back_down
+{hurt & !texted} -> his_door
+{blamed} -> his_door
+{hurt} -> pans
+{nothing & !caved} -> ladle
+{nothing} -> pans
+{screens} -> pans
+{took} -> pans
+{fair} -> sitting_day
+{caved} -> sitting_day
+-> pans
+
+== sitting_day
+[set livingroom evening]
+[music hopeful]
+> You all sign it, and it goes up on the fridge. Dot draws a pony at the bottom, just so nobody forgets.
+{photo} > The last line says you have to delete the picture.
+{song} > On Wednesday you forget the recycling. So you have to sing "Home on the Range" at dinner, and it's got way more verses than you thought.
+{swap} > On Wednesday you forget the recycling. Dot thinks about it for an hour, and then she gives you the bathroom.
+{drowning} > On Thursday you say "I'm drowning" in a normal voice, and you hear him coming down the stairs.
+[CAL lie]
+> Thursday night, Cal's lying on the living room couch with his shoes on. You stop in the doorway.
+{base} CAL neutral: What? I'm on base.
+{!base} CAL neutral: What? It's my day to sit. It's literally on the list.
+{owned} CAL amused: You were about to say something, I saw your face! You were like, so close.
+{base} CAL amused: You were about to say something, I saw your face! You were like, so close.
+{cal>=6} > He moves his feet over so you can sit down, too.
+{caved} LATER: You did say yes to a pony, so on Saturday Dot's standing by the front door at eight, in her rain boots. You come home with a second fish. "It's just till the pony gets here," she tells it.
+{!caved} LATER: On Saturday you and Dot go get a second fish. She says that's as good as a pony. When you get back the sink's empty, and Cal's on the couch again.
+END He's back on the couch
+
+== back_down
+[set kitchen evening]
+[CAL stand]
+[DOT stand]
+> The dishes get done. Cal does his part, and then he stands around in the kitchen for a while, eating chips.
+{song} [show phone hand CAL]
+{song} > On Wednesday you forget the recycling, so you have to sing at dinner. Cal holds up his phone and films the whole thing.
+[CAL exit]
+{swap} > On Wednesday you forget the recycling. Dot thinks about it for an hour, and then she gives you the bathroom.
+> On Thursday you need somebody to take the trash out. You're about to yell up the stairs, and Dot reaches for the whistle. So you text him.
+LATER: He writes back "k," and the trash goes out. He still doesn't sit on the couch when you're in there. But that night he stands behind it for a while with a bowl of cereal, watching your show.
+END He wrote back "k"
+
+== ladle
+[set kitchen evening]
+[show dishes counter]
+{no_chores} > Nobody has to do anything anymore, so nobody does.
+{nothing} > On Sunday Cal forgets his, and nothing happens. On Monday everybody forgets.
+{caved} > They did the dishes on Saturday. After that nobody was sure who had to do what, because you said yes to everything.
+> By Tuesday there's no clean forks in the house. Dot's eating cereal with a ladle.
+[DOT sit]
+DOT thoughtful: It's actually really good. It holds so much.
+{actually} > "You said it," Cal says.
+{caved} > She's also asked you about the pony every day since Saturday.
+{photo} > You really want to take a picture of this. You don't.
+CAL tired: This is so gross. Can we just do the meeting again?
+? The kitchen's a disaster, and Cal's asking for another meeting. What do you say?
+* "Yeah. Let's do it right now." <comply>
+  ~ yes, let's have the meeting | okay, get everybody | sure, sit down | yeah, let's fix this
+  = perspective 3, calm 3; cal +2, dot +1; +redo, ^steady
+  CAL relieved: Thank you. Dot, go get the clipboard.
+  # He came to you and asked for rules. You didn't make him feel dumb about it. You just said yes.
+* "Let's get the kitchen clean first. Then we can talk." <boundary>
+  ~ clean first, then we'll have the meeting | dishes, and then the meeting | first this mess, then we'll sit down
+  = limits 3; cal -1, dot -1; +first
+  CAL annoyed: That's what the meeting's FOR.
+  # That sounds really reasonable, and you'd get your forks back. But he was finally asking for rules, and you said not yet.
+* "So no rules didn't work out, huh." <joke>
+  ~ I told you so | what did you think was gonna happen | I knew this would happen | see, this is why we have chores
+  = calm 1, limits 1; cal -2; +told_you, ^strict
+  CAL annoyed: Yeah, I know. That's why I'm asking for the meeting.
+  # You were right, and he already knows you were right. He was trying to fix it.
+* "No screens till this kitchen's clean." <escalate>
+  ~ give me your phones | clean it up or no phones | that's it, you're grounded | no tv till it's done | nobody gets a screen till it's clean
+  = limits 1; cal -3, dot -2; +took, ^strict
+  {no_chores} CAL angry: You literally let us vote on it!
+  {nothing} CAL angry: You literally said we didn't need a punishment!
+  {caved} CAL angry: You literally said yes to everything!
+  # The kitchen's going to get clean. But he came to you and asked for a meeting, and he got punished for it.
+* Roll up your sleeves and do the dishes. <appease>
+  ~ I'll just do it | don't say anything and do all the dishes yourself | wash everything myself | it's fine, I'll do them
+  = calm 2; dot +1; +did_it, ^easy
+  > It takes you two hours. Dot tells you you're doing a really good job.
+  # It's clean, and nobody had to argue about it. And now they know what happens if they wait long enough.
+--
+{caved} -> sitting
+{redo & no_chores} LATER: It takes about ten minutes. There's going to be chores, and they get to decide everything else. Then Cal washes the ladle.
+{redo & !no_chores} LATER: It takes about ten minutes. Everybody has to do their part, and this time they get to decide what happens if somebody doesn't. Then Cal washes the ladle.
+{first} LATER: The kitchen's clean by nine, and by then everybody's too tired for a meeting. You have it on Sunday. You're out of forks again by Sunday.
+{took} LATER: The kitchen's clean in an hour, and nobody says one word to you the whole time. By the next Thursday the sink's full again.
+{did_it} LATER: The next Tuesday you're out of forks again. Dot likes the ladle, so she's fine with it.
+{told_you} LATER: You have the meeting on Thursday, after you run out of bowls. It takes ten minutes. It would've taken ten minutes on Tuesday.
+END There were no clean forks
+
+== pans
+[set kitchen evening]
+{screens} > Nobody wants to lose their phone for a weekend. So everybody does exactly what's on the list, and nothing else.
+{final & !screens} > You never did get back to them about the list. So they do what you said, and nothing else.
+{texted & !screens} > Everybody's kind of polite about it. They do exactly what's on the list, and nothing else.
+{took & !screens & !texted} > Everybody remembers what you said about the screens. So they do exactly what's on the list, and nothing else.
+{caved & nothing & !took & !texted} > Somebody skips theirs on the second day, and nothing happens. So now they do about half of it.
+[show pan counter]
+> The dishes get done. Just the dishes. All the pans are still in the sink.
+[DOT hips]
+CAL neutral: Pans aren't dishes. You said dishes.
+{screens} DOT stern: And you forgot the recycling, so I need your phone.
+{photo} > Dot found the picture you took. She changed the name of it to NOT CUTE.
+{caved} > She still asks you when the pony's coming, because you said yes.
+{owned} CAL thoughtful: You did say I was right about number three, though. So that was kinda cool.
+{base} CAL thoughtful: The couch is still base, though. Right?
+{base} YOU: The couch is still base.
+LATER: A week later you find the signs behind the couch. You go upstairs and ask them if they want to try that meeting again.
+END They did the dishes and left the pans
+
+== his_door
+[set hallway evening]
+> The sink's empty every night now. Cal does his part with his headphones on, he puts away every single fork, and then he goes back up to his room.
+[DOT stand]
+{screens} DOT stern: And you forgot the recycling, so I need your phone.
+{song} > On Wednesday you forget the recycling, so you have to sing at dinner. Cal eats his in about two minutes.
+{swap} > On Wednesday you forget the recycling, and Dot gives you the bathroom. Cal says he doesn't care who does it.
+{nothing} > On Wednesday you forget the recycling. Nobody says anything about it.
+{caved} > Dot still asks you when the pony's coming, because you said yes.
+DOT neutral: He took number three off the list. It's on his door now.
+[show papers wall]
+> You go up there and look. It's in pen, and he used a lot of tape.
+{hurt} LATER: You got the dishes done, and you don't have to remind anybody. About a week later you knock on his door and tell him he was right about number three. He says, "It's fine." You can't tell if it is.
+{!hurt} LATER: You got the dishes done, and you don't have to remind anybody. He made a sign, and you asked him why he never told you. So he put the sign back up.
+END The dishes are done

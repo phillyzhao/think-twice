@@ -1,0 +1,244 @@
+title: The Joint Account
+id: the-joint-account
+region: orbital
+role: partner
+level: 3
+minutes: 6
+skills: calm, empathy, number, judgment
+cast: remy
+set: kitchen, night
+notes: Hidden debt, and being ashamed of it.
+whatif: In this one, you got laid off two years ago.
+logline: You got the waffle iron down for your daughter's birthday. There's a credit card bill in the box, and you've never seen it before.
+before: Remy is your partner. You two share one bank account, so you've always figured you knew about everything. {He} gets the mail and {he} pays the bills. A couple of years ago you got laid off, and it was a scary six months, but you've got a good job now. Tomorrow's your daughter Dot's birthday, and Remy makes waffles every year.
+goal: You want the truth about the money, all of it, and you want the two of you to still be okay after.
+principle: Make it safe to tell you the rest
+why: People hide things when they're ashamed, and a hidden debt gets bigger every month. If you yell, you'll hear about the part you already found. If you stay calm, you'll usually hear the rest, and you can't make a plan until you know the real number.
+takeaway: You can't fix the number until somebody feels okay telling you the number.
+mission: Open one bill, email or bank app you've been avoiding. Just open it. You can deal with the rest tomorrow.
+ifthen: When somebody I love hid something about money | I will slow down before I ask how much
+---
+
+== start
+[show boxes table]
+[show envelope table]
+[sound door]
+[REMY enter]
+REMY numb: Why's the waffle iron out?
+> {He} was only taking out the trash. You're holding a fat envelope that was in the box, under the iron. The top page says {he} owes $11,400. The last time you asked {him} about money, {he} said "we're good" before you finished asking.
+SPARE REMY
+rude hurt: I know. You can say it. I know.
+huh confused: What? I'm sorry, what?
+nice crying: Don't be nice to me right now.
+ask ashamed: I don't know. I don't know, I'm sorry.
+joke confused: Are you joking? I can't tell if you're joking.
+off numb: Can we just... can we do this first?
+quiet afraid: Please say something.
+--
+?type "Why's the waffle iron out?" {he} says, and {he}'s looking at the envelope. What do you say?
+* "How long has this been going on?" <ask>
+  ~ how long have you been carrying this around | when did it start | how long have you known | since when
+  = empathy 3, calm 2; remy +3; +how_long
+  [REMY sit]
+  REMY ashamed: Since, um... since the furnace.
+  YOU: The furnace? That was like two years ago.
+  REMY ashamed: I know. I know it was.
+  # {He} was waiting for you to yell about the money. You asked when, so {he} sat down and told you when.
+* "Is this all of it?" <ask>
+  ~ is there any more | is that the total | are there other cards | is that everything
+  = judgment 2, calm 1; remy +0; +asked_all
+  REMY afraid: Yeah. Yeah, that's it.
+  > {He} won't look at you when {he} says it.
+  # You do need to know that. But {he} said yeah really fast, the same as last time you asked, so don't count on that answer.
+* "Eleven thousand dollars. What did you do?" <blame>
+  ~ what have you done | how could you do this | what the fuck is this | are you out of your mind | what is this
+  = candor 1; remy -3; +wtf
+  REMY ashamed: I know. I know. I know, I'm sorry, I know.
+  # Anybody would say that. But "what did you do" sounds like {he} did something to you, so now {he}'s just going to keep saying "I know."
+* "It's for tomorrow. I was getting it down for you." <inform>
+  ~ for dot's waffles | i was getting it down for you | tomorrow's dot's birthday | i was trying to help with the waffles
+  = calm 3, empathy 3; remy +3; +for_you
+  > {He} nods. {He} keeps nodding. Then {he} pulls out a chair and sits down really hard.
+  [REMY sit]
+  REMY ashamed: Okay. So you found it.
+  # {He} asked you a really strange question, and you just answered it. It gave {him} a second, and then {he} said it {himself}.
+--
+
+== furnace
+(two REMY)
+{wtf} > It takes {him} a couple of tries to say anything else.
+{!how_long} REMY ashamed: It's from when the furnace died, so like two years ago.
+{!wtf} REMY ashamed: You'd just gotten laid off, and the guy said it was eleven hundred dollars, and I was like, okay, I'll tell you when you get a job. And then you got a job and you were so happy, and I just... I didn't.
+{wtf} REMY crying: You'd just gotten laid off. And I was gonna tell you when you got a job, and then you got a job, and I didn't, and then it was like, how do I even say it now?
+{twenty_minutes:rule} REMY ashamed: And then we made that rule, with the hundred dollars. And I was sitting there like, okay, well, now I really can't tell you.
+{twenty_minutes:asks_first} REMY ashamed: And then you said I had to ask you first. And I was like, okay, well, now I really can't tell you.
+{for_you} > You both look at the waffle iron.
+[hide boxes]
+[show papers table]
+> {He} puts the box on a chair, and {he} dumps the whole envelope out on the table. It's all in there, the furnace, Christmas, the state science fair.
+LOOK 2 It's every bill from the last two years. Which ones tell you how bad it really got?
+* A motel, $89, one night, a Friday in March. @papers
+  # That one looks terrible for about a second. That was the science fair. You packed {his} bag.
+* Groceries, fourteen times in one spring. ! @papers
+  = empathy 2, notice 2
+  # That's when you weren't working. You were telling everybody you two were doing fine, and this is how you were doing it.
+* The furnace guy, $1,140, in January. @papers
+  # That's the biggest one on there, and it's where this started. {He} just told you about that one.
+* A cash advance, $500, every couple of months. ! @papers
+  = judgment 2, number 1; +saw_advance
+  # Nobody does that for fun. People mostly do it when they need cash to pay some other bill.
+* A telescope, $340, in December. @papers
+  = +saw_scope
+  # That was Christmas. You set it up in the yard together. It's the only fun thing on here, so it's the one you want to be mad about.
+--
+
+== interest
+CALC The card charges 24% interest a year. On $11,400, how much interest is that in one month? | 228 ~3 | dollars
+right:
+  = number 3
+  > It's $228 a month, and that's only the interest.
+wrong:
+  = number 0
+  > {He} writes it on the envelope for you. $228. {He} doesn't even have to think about it.
+  # 24% a year is 2% a month, and 2% of $11,400 is $228. So if you pay $240, only twelve dollars comes off what you owe.
+--
+{!wtf & !asked_all} REMY ashamed: I pay two-forty a month, and I've never missed one, like not one time.
+{wtf} REMY afraid: I pay it, though! I pay two-forty every month. I've never missed one.
+{asked_all} REMY nervous: I'm paying it, though. Two-forty a month, and I've never missed one.
+> So that's only twelve dollars a month off what {he} owes.
+? "I've never missed one," {he} says. What do you say?
+* "I would've helped you. I was right here." <comfort>
+  ~ you should've told me, we would've figured it out | why didn't you tell me | i would have helped | you could have come to me | we could have done this together
+  = empathy 1, candor 1; remy -1; +shouldve
+  REMY tired: You were crying in the car every morning, I wasn't gonna tell you that!
+  # You would have, too. But that winter you weren't really somebody people told things to, and {he} just said so.
+* "So that's why you always get the mail." <reflect>
+  ~ you've been hiding the mail from me | that's what the mailbox was about | you always run out to the mailbox | the mail, that's why
+  = notice 3, empathy 3; remy +3; +alone
+  REMY crying: Every day. Like every single day I run out there before you get home, and I'm so tired of it.
+  # It sounds like you caught {him}. But you were the first person who noticed what {he}'s been doing every day for two years.
+* "At twelve dollars a month, that's like eighty years." <inform>
+  ~ that barely covers the interest | you've only paid off twelve dollars | you've been going nowhere | that's nothing | that's twelve dollars a month
+  = number 1; remy -2; +the_math
+  REMY crying: I know! I know it's twelve dollars, I can do the math!
+  # Your math's right. {He}'s been doing that same math every month for two years, by {himself}, at the mailbox.
+* "Wait, not one? In like two years, by yourself?" <praise-work>
+  ~ you never missed one | you did all that alone | that's a lot to do by yourself | two years, every month
+  = empathy 3, calm 2; remy +2; +never_missed
+  REMY tired: Not one.
+  > It's the first time tonight {he} hasn't looked at the floor.
+  # You said it back to {him} like it was hard, because it was. Nobody's ever told {him} that, because nobody knew.
+--
+
+== cupboard
+{alone} > {He} wipes {his} face with the back of the envelope.
+{never_missed} > Then {he} looks at the floor again.
+{shouldve} > You did cry in the car. You didn't know {he} knew that.
+{the_math} > Neither of you says anything for a while.
+> You can hear the fridge. {He} looks up at the cabinet over it, and then {he} looks back down. That's the third time.
+{saw_advance} > All those cash advances. Five hundred dollars, over and over. It had to be going somewhere.
+{asked_all} > {He} told you this was all of it. {He} couldn't look at you when {he} said it.
+GUT "promise me" | look up too | yell | say it's okay
+?key It's $11,400 so far, and {he} just looked at that cabinet again. What do you do?
+* Put the envelope down, and hug {him}. <comfort>
+  ~ I hug {him} | come here | I put my arms around {him} | it's okay, we'll get through it | we can do eleven-four
+  = empathy 2; remy +1; +almost
+  [REMY hug]
+  > {He} holds on really tight. {He} starts to say something into your shoulder, and then {he} stops.
+  # {He} really needed that. It also felt like the end of it, and it wasn't, and {he} couldn't say so with your arms around {him}.
+* "If there's another one, I'd rather know tonight." <invite>
+  ~ whatever's left, let's get it on the table | is there something in the cabinet | tell me the rest now and it's over | if there's more, just tell me
+  = candor 3, calm 2; remy +2; +real_number
+  REMY afraid: There isn't.
+  > You don't say anything. Then {he} gets a chair and takes down the fondue set. There's another envelope in the box.
+  {asked_all} REMY ashamed: Yeah, I know, I said that was all of it. I just, like, panicked.
+  REMY ashamed: It's thirty-five hundred, and that's it. I swear to God that's everything.
+  # {He} said no first. But you didn't jump on it, so {he} had time to change {his} answer.
+* "Say that's all of it, and we can go to bed." <comply>
+  ~ promise me that's everything | swear to me that's all | tell me that's it and i'll believe you | promise there's nothing else | is that everything, promise | if you're lying to me we're done
+  = calm 1; remy +0; +promised
+  REMY afraid: No. No, that's it. I swear, that's everything.
+  # You wanted one thing you could count on tonight. But you told {him} what {he} gets if {he} says there's nothing else, so there's nothing else.
+* Look up at the cabinet, too. <wait>
+  ~ i don't say anything | i look where {he}'s looking | i just wait | i look at the cabinet
+  = calm 3, judgment 2, empathy 1; remy +2; +real_number
+  {wtf} REMY afraid: What? It's the fondue set. It's just the fondue set.
+  > It takes about a minute. Then {he} gets a chair and takes down the fondue set. There's another envelope in the box.
+  REMY ashamed: It's another thirty-five hundred. Wait, how did you know?
+  YOU: You keep looking at it.
+  # You never even asked. You just kept looking at it until {he} couldn't stand it anymore.
+* Get a chair, and open the cabinet yourself. <act>
+  ~ i look in the cabinet | i open it | what's in there | i get up and check | take down the fondue set
+  = judgment 2, courage 1; remy -2; +real_number, +found_it
+  > It's the fondue set. There's another envelope in the box.
+  REMY ashamed: It's thirty-five hundred, and that's it. I swear to God that's everything.
+  # You were right, and now you've got the number. But {he} was about a minute away from getting that chair {himself}.
+--
+
+== number
+{real_number} > So it's $14,900. {He} writes it on the envelope. It's a lot, but that really is all of it.
+{!real_number} > So it's $11,400. {He} writes it on the envelope, and {he} looks at it for a long time.
+{found_it} > You put the chair back. {He} hasn't moved.
+> It's 10:40. The waffle iron's still sitting there.
+REMY afraid: Are you gonna leave?
+? "Are you gonna leave?" {he} says. What do you say?
+* "I don't know. I can't think about that right now." <honest>
+  ~ i don't know | i have no idea | ask me later | i need time | maybe
+  = candor 3; remy -1; +dont_know
+  REMY numb: Okay.
+  # That's the truth, and {he} asked for it. {He}'s going to be up all night with it, though.
+* "No. And I'll take the bills for a while, so you can sleep." <fix>
+  ~ no, but i'm taking over the money | i'm handling the finances now | no but you have to check with me first | i'll take the bills, you've done enough
+  = judgment 2; remy -1; +took_over
+  REMY ashamed: So I have to ask you for money now? Like I'm fifteen?
+  # You meant it as a present. But then it's one person doing the bills alone again, and you both just saw how that goes.
+* "You're still making the waffles tomorrow, right?" <deflect>
+  ~ you have to make the waffles | who's gonna make the waffles | you're making waffles in the morning | don't forget the waffles
+  = empathy 3, calm 3; remy +3; +still_waffles
+  [REMY cry]
+  REMY crying: Yeah. Yeah, of course I am.
+  # You didn't answer the question, and you didn't say it's okay. {He} knew what you meant, though.
+* "No. I'm so mad at you. I'm gonna be mad for a long time. But no." <honest>
+  ~ i'm furious and i'm staying | this isn't okay, and i'm still here | i'm mad but i'm not leaving | no, but i'm really mad
+  = candor 3, empathy 2; remy +2; +angry
+  REMY crying: Okay. No, that's fair. That's really fair.
+  # If you'd said it was fine, {he} wouldn't have believed you. You said both, so {he} believed the "no," too.
+--
+{!real_number} -> fondue
+{still_waffles} -> waffles
+{angry} -> waffles
+-> thirty_one
+
+== waffles
+[set kitchen morning]
+[music hopeful]
+[show papers table]
+{still_waffles} > {He} did make the waffles. Dot had four. Nobody at that table knew anything was wrong, and for one morning that was okay.
+> Now it's Sunday, and every bill from both cards is on the table, in piles. {He}'d never even opened most of the ones from the second card. They're all open now.
+REMY tired: You know what's weird? It's kinda better when they're all open.
+{alone} REMY embarrassed: And I didn't get the mail yesterday. I just left it in there. You can go get it if you want.
+{angry} YOU: I'm still mad, by the way.
+{angry} REMY amused: Yeah, I know. I can hear you breathing.
+{saw_scope} > You get to the telescope. "It was a good telescope," you say, and you put it on the pile.
+LATER: On Monday you two call a credit counselor from the car, one of the nonprofit ones. The guy thinks he can get one of the interest rates down. "So, three years," the guy says. "Maybe a little more." Remy writes it on the envelope.
+END You're paying it off together
+
+== thirty_one
+[set kitchen morning]
+[REMY sit]
+{dont_know} > {He} didn't sleep. When you come down at six, there are like forty waffles on the counter, and {he}'s still making them.
+{took_over} > There are waffles in the morning. {He} asks you if it's okay to go get more syrup.
+{took_over} REMY ashamed: It's like four dollars.
+{dont_know} REMY numb: I didn't know how many people would want.
+{dont_know} LATER: Dot eats five. When she goes up to get dressed, {he} says, "So do you know yet?" You say no. You start putting the rest of the waffles in freezer bags, and {he} holds the bags open.
+{took_over} LATER: That night you do the bills at the kitchen table. "You need any help?" {he} says from the door. You say no, you've got it. {He} stands there for a minute, and then {he} goes to bed.
+{dont_know} END You still don't know
+{took_over} END You do the bills by yourself now
+
+== fondue
+{still_waffles} > {He} makes the waffles. Dot has four. Remy keeps looking at you like there's something {he} wants to say.
+{!still_waffles} > You go to bed thinking you know the number. {He}'s lying there with {his} eyes open.
+> That Friday your sister gives you some fancy cheese, so you get the fondue set down from that cabinet over the fridge. There's an envelope in the box. It's another card, and it's another $3,500.
+{promised} LATER: {He} says {he} wanted to tell you that night. But you asked {him} to say that was all of it, and {he} did, and after that it was two things {he} had to tell you.
+{almost} LATER: {He} says {he} almost told you that night. But you were being so nice about it, and {he} didn't want you to stop.
+END There was another envelope

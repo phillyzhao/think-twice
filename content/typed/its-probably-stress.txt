@@ -1,0 +1,105 @@
+? He's looking at the screen. What do you tell him first?
+1 ~ It's a pain in my side that keeps waking me up, and it's been going on for weeks. | i can't sleep, it hurts so much | it wakes me up at night | same spot every night
+2 ~ It's not just stress. I put nine, but that's work, this is something else. | I waited seven weeks for this, so I wanna make sure we don't rush. The pain's under my ribs, it's been getting worse, and I think I've lost weight. Please don't just go off the nine. | Please don't go by the nine. I came in for pain, not stress. | So it's my side, right here, and it's been going on since before I even made the appointment, which was seven weeks ago. I'm losing sleep and my belt's on the last hole. The nine is mostly work. | my side hurts bad n its not the stress | ignore the nine | the nine's about work, not my side | this isn't a stress thing
+3 ~ Yeah, I put a nine, mostly because I've been waiting since spring to see you. | Yeah, it's probably just stress, work's been crazy. | yeah i'm super stressed | work has been insane | yep, nine
+4 ~ it hurts after i eat | it's worse after dinner | every time i eat it hurts under my ribs
+DOCTOR warm: Okay, I'm sorry, that's no fun. And when does it hurt the most?
+~ My side hurts, and it's been going on for almost two months. | It's right here, under my ribs, on the right. | side hurts, like a lot, for weeks | Point to the exact spot on my side. | My right side hurts under the ribs, and it's been getting worse for weeks. | my side hurts really bad and it wont stop | Um, it's probably nothing, but my side's been hurting. | Put my hand on the exact spot and hold it there | I pull up my shirt and point to the exact spot. | my side hurts | it's right here | it hurts really bad | it's been hurting for months | point to where it hurts
+DOCTOR neutral: Yeah, we'll get to that. I've just gotta get through this form first.
+~ Can you actually look at it before we talk about the form? | Can you press on it and see? It's right here. | Can you close the laptop for one minute and look at me? | can you look at it | can you check my side | put the laptop away | can you press on it
+DOCTOR neutral: Okay, they've got your weight in here already. Tell me about your side, though.
+~ My clothes are getting loose and I haven't been trying. | Did you see that the scale's broken? The number on there might not be right. | i've lost weight | my pants are loose | the scale's broken | that weight might be wrong
+DOCTOR thoughtful: Lots of stuff. A muscle, your stomach. Most of the time it's nothing big.
+~ What would make somebody's side hurt in one spot like this? | what do you think it is | what causes that | why would my side hurt
+DOCTOR warm: No, no, you're fine. That's what I'm here for.
+~ I know you're slammed, so I'll be quick. It's my side. | I know you're busy and I appreciate you seeing me, it's just been bugging me. | thanks for seeing me | sorry, i know you're busy | i'll be quick | hi, nice to meet you
+DOCTOR embarrassed: Yeah. I know, it's not a lot. They need the room back.
+~ Do we really only have eleven minutes? | is that all the time we have | how long do we have | that's not enough time | i waited seven weeks for this
+DOCTOR neutral: Yeah, sure. What've you got?
+~ I wrote down a few things, can I go through them real quick before we talk about stress? | i made a list | i wrote some things down | i have a few questions | can i tell you something first
+
+? "It's probably stress," he says. What do you say?
+1 ~ So what else could it be? | I get that I put a nine, but I've had stress for years and it never felt like this. It's the same spot every single time. I need you to rule some other things out. | It could be some of it, but what else would cause this? I'd like to rule those out. | What would make you think it's not stress? | what else causes that | can we rule other things out | what if it's not stress
+2 ~ I don't think it's stress. Something's wrong. | its not stress tho | I don't think it's stress. It wakes me up and it's always in the same place. | no, i don't think so | this isn't stress | i know what stress feels like
+3 ~ Can you please just examine me? | Are you gonna check my side at all? | Stand up, lift my shirt and show him where it hurts. | I've been stressed for years and it never felt like this. Examine me. | You're not even looking at me. You're looking at a computer. | I get why the nine would jump out at you. Can you still check my side? | I take his hand and put it right on the spot. | ok but u havent even checked my side | can you examine me | you never even touched my side | please look at it
+4 ~ what can i take | is there medicine for that | how do i make it stop
+DOCTOR calm: Well, you put a nine. And everything else looks pretty normal.
+~ What makes you think it's stress and not something in there? | why do you think it's stress | how do you know | are you sure | based on what
+* He scrolls up and looks at the number.
+DOCTOR calm: Hm. It says you're the same, though. Let me just finish this first.
+~ I've lost weight, she didn't actually weigh me. | I hear you, and work has been a lot. But that scale's broken, I just told her what I weighed in the spring, and I'm on the last hole of this belt. Something's changed. | Did you read the part where the scale was broken? I've been tightening my belt. | i've lost weight | the scale's broken | nobody weighed me | my belt's on the last hole
+DOCTOR warm: No, I believe you. Stress can really hurt.
+~ Okay. Maybe. But it really does hurt. | it really hurts though | but i'm in pain | i'm not making it up | it's real pain
+DOCTOR warm: It happens a lot, honestly. You'd be surprised.
+~ Yeah, you're probably right. I've just got a lot going on. | I'm sure you know best, I just want to feel like myself again. | you're probably right | ok, maybe it is | you're the doctor | i guess so
+DOCTOR thoughtful: We could do that at some point. I'd start with the simple stuff.
+~ Can we at least do some blood work or an ultrasound to rule stuff out? | can we do some tests | what about blood work | can i get an ultrasound | run some tests
+DOCTOR neutral: Today? No, everybody's booked up. We're all running behind.
+~ Can I get a second opinion from somebody today? | i want a second opinion | is there another doctor here | can somebody else look at it
+* He puts his hand on the lid so it doesn't close. "Sorry, I just need this for a sec," he says.
+~ Close the laptop lid halfway | close his laptop | shut the laptop | take the laptop away
+
+? "So let's give it three months," he says. What do you tell him?
+1 ~ i've been getting hot at night | i might've had a fever | i get the chills sometimes
+2 ~ i can't work like this | i keep missing work | i've been out sick six days
+3 ~ I've lost weight. My belt's on the last hole. | Pull my belt out to show him how loose it is. | The number I gave her is from the spring, and the scale's broken. I've been dropping weight, so by your own rule I need the scan. Can you order it? | In three months I'll be a size zero, so that'll be fun. | No. I've lost weight. Your scale's broken and nobody actually weighed me. | wait no ive def lost weight | Weigh me on a different scale right now, there's gotta be one down the hall. | Show him the last hole on my belt | Hang on, you said dropping weight. I put down my weight from the spring because the scale's broken, and I've been pulling this belt tighter and tighter. It's on the last hole and it's still loose. | Before you go, I need to tell you my weight's not right. My belt's on the last hole. | What counts as dropping weight? Because the number in there came from last spring. | i've been losing weight | look at my belt | nobody weighed me today, i lost weight | my clothes are falling off me
+4 ~ i can't lift my kid | it hurts to pick stuff up | i can't carry my daughter
+5 ~ No. It wakes me up every night at 3 and I've waited seven weeks. I'd like the scan please. | I'm not waiting three months. Order the scan. | I don't want to wait three months. I want a scan. | i want the scan | just order the scan | can you scan me anyway
+DOCTOR warm: I know it sounds like a long time. A lot of this stuff just goes away by itself.
+~ No, I don't wanna wait three months. | thats too long, no | I mean, three months is kind of a long time, isn't it? | no way, it hurt so bad when u pressed it | that's too long | i can't wait three months | no way | it hurts too much to wait
+DOCTOR neutral: Okay. Was there anything else, before I go?
+~ Okay, three months. I guess if you think it's a muscle. | Okay, three months is fine. Thanks for your time. | ok three months | fine, thanks | sounds good | thank you doctor
+DOCTOR neutral: Well, then there'd usually be something else, too. Like a fever, or you'd be losing weight.
+~ What would it be if it's not a muscle? | What would have to be going on for you to scan me today? | what else could it be | what would make you scan me | what are you looking for | how would you know if it's serious
+DOCTOR neutral: We can do blood work in three months, if it's still bugging you.
+~ Can we at least do some blood work today? | can we do blood work | can you run some tests | do some tests today
+DOCTOR thoughtful: Honestly? Yeah, I would. With what I've got in front of me.
+~ If it was you with this pain, would you wait three months? | would you wait | what if it was you | what if it was your kid
+DOCTOR warm: I get that. Is there something that's got you worried?
+~ I trust you, I'm just really worried something's going on in there. | i'm worried | i'm scared it's something bad | i'm really scared | something's wrong with me
+* He looks up at the clock, and he keeps his hand on the door. "Okay," he says. "Quick, though."
+~ I know you're running behind, but please give me two more minutes on this. | wait, don't go | one more minute | hold on | can i say one more thing
+DOCTOR surprised: Whoa, okay. I've really gotta give them the room back.
+~ I stand up and get between him and the door. | block the door | stand in front of the door | don't let him leave
+DOCTOR annoyed: I'm not saying no. I'm saying let's wait and see.
+~ Can you write in my chart that you said no to the scan? | put that in my chart | write down that you said no | i want that in writing | If you're not doing the scan can you write in my chart that I asked and you said no
+
+? It's 3:40 today or it's January. What do you say?
+1 ~ can i come later today | is there one after five | what about after the play
+2 ~ I can't, my daughter's play is at four. January it is. | I can't today, my daughter's play is at four. I'll take January. | i can't miss her play | i'll wait till january | i promised her, so january
+3 ~ How worried are you? Like, can this wait till January or not? | how bad is it | are you worried | what do you think is wrong with me
+4 ~ I'll take the three-forty. | Let me call somebody to see if they can film Dot's play, and then I'll stay. | ill do it | I promised her front row, but I also wanna be around for the next one. Book the three-forty. I'll explain it to her tonight. | Three-forty. My kid will get over it better than she'd get over losing me. | ill take 340 | I'm not waiting till January. Book it today. | Book the three-forty, and I'll have somebody film the play and save me a seat. | Thank you for catching it. I'll take today. | I'll take the three-forty. Let's do it. | today | let's do it now | i'll take today | i'll explain it to dot, book it
+DOCTOR tired: It's like half an hour, and that's if they're on time. So no, probably not by four.
+~ How long does the scan take? Could I make it by four? | How long does the scan take? If I'm out by 3:55 can I still make it? | how long does it take | can i make it by four | will i be out in time
+DOCTOR stern: It might be fine. I just don't know, and I don't like not knowing.
+~ Is January too late if it's something bad? | Um, is January really that bad? I promised my daughter. | Is it safe to wait till January, or are you worried about this? | can it wait till january | is it safe to wait | is january too late | what happens if i wait
+DOCTOR tired: No, they're packed. It's three-forty or it's January.
+~ My daughter's in a play at four, she's a raccoon, and I told her front row. But you just said you wanted a picture today. Can they squeeze me in early, like now? | ugh shes a raccoon i cant miss it. anything tmrw?? | Can Dot's play count as a reason to get squeezed in first thing tomorrow instead? | what about tomorrow | can they take me right now | is there anything else this week | any other day
+* You get your phone out and start typing. He's looking at you, and he's still got the schedule open.
+~ Call Dot's dad and ask if he can sit in the front row. | Text Dot's other grown-up to record the play and tell her I'll be late | I text my sister and ask her to film the play and save me the front row. | text remy | call my partner | ask somebody to film it | call home first
+DOCTOR warm: I know. I've got kids. I'm sorry about the timing.
+~ Sure, she'll totally understand. Raccoons are very forgiving. | I promised Dot I'd be there, but I guess she'd want me to be okay. | my daughter's gonna be so sad | i promised dot | she's a raccoon | she'll never forgive me
+DOCTOR neutral: It's right down the hall. It's not far.
+~ Where do they do the scan, is it in this building? | where is it | where do i go | is it in this building
+
+? This is the nurse who asked you what you weigh. She's got the calendar open. What do you say?
+1 ~ Can I see a different doctor? | Put me on the cancellation list and see if another doctor's got something this week. | Bri, between us, is there somebody else here who'd take a second look? | Is there anybody who can see me sooner? | is there another doctor | can somebody else see me this week | i want a different doctor
+2 ~ idk march?? im not ok, can u put me on a cancel list | put me on the waiting list | call me if there's a cancellation | can i get on a list
+3 ~ I've lost weight. Can you go tell him that before I leave? | You asked what I weigh and I told you the spring number, but I'm way under that now. He's deciding off the wrong number. Can you please let him know? | No. Put me down for a scan, and tell him my weight's wrong on that chart. | Bri, you asked me what I weigh and I told you the spring number because the scale's broken. I've lost weight since then, a lot of it, and he doesn't know that. Can you tell him before he goes into the next room? | No, March is too long. My pants don't fit and I need to get that scan. | Can you check with him first? I've been losing weight, and the number he has is from spring. | I hold my belt out so she can see how far it's moved. | my weight's wrong in there | i lost weight since spring, tell him | i gave you my old weight
+4 ~ the stress number was about work | take the nine off my form | the nine's not about my side
+NURSE embarrassed: I know. That's the first thing he's got, though.
+~ no march is way too long | march?? no lol | Is there anything sooner? Sorry. I just can't keep waiting. | that's too long | march is too far away | do you have anything sooner | i can't wait till march
+NURSE happy: Okay, great. I've got nine o'clock or eleven-fifteen.
+~ Fine, March ninth is okay. | March ninth, great, I'll pencil it in between missing work. | Sure, March ninth works, go ahead and put me down. | ok march ninth | that works | sure, book it | fine
+NURSE embarrassed: That's the only one we've got, sorry. They keep saying somebody's coming to fix it.
+~ Can you actually weigh me on a different scale? | Can you weigh me on another scale? There's gotta be one in this place. | I'm not leaving till somebody weighs me. | can you weigh me | is there another scale | i want to get weighed
+NURSE neutral: I can't order that, sorry. He'd have to do it.
+~ No. I need a scan before March. | i need a scan | can you get me a scan | i want the scan now
+NURSE nervous: He's already in with the next person. He's super behind today.
+~ Don't take the appointment. Ask her to get the doctor back. | can you get the doctor | i need to talk to him again | get him back here
+NURSE embarrassed: I'm sorry. He's really rushed today.
+~ I'm not coming back in March. He didn't listen to a word I said. | he didn't listen to me | he's a bad doctor | he thinks i'm making it up | i'm not coming back
+NURSE warm: Yeah, of course. What do you need?
+~ I know you're just doing your job, hon, but I need your help with this. | I know it's not your fault, you've been really nice. I just need some help here. | can you help me | i need your help | it's not your fault | please help me
+NURSE confused: Um, did you want a different day?
+~ Stay standing at the desk and don't take the appointment card | just stand there | don't say anything | don't take the card

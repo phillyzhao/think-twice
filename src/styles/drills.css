@@ -1,0 +1,2744 @@
+/* ---------- drills ----------
+   A drill has no card. It happens in front of your brain (src/drills/stage.ts), and this file is everything on top of that.
+   --s is one "pixel" that grows with the window and with the text size the player picked. Type uses it. Things that have to
+   fit (grids, faces, shapes) are sized by the room they're in, with cq units. Nothing here moves while somebody is reading.
+
+   Every style sheet is loaded on every page. ":where(.dpage)" keeps these rules on the drill page and doesn't make them any stronger. */
+
+.dpage {
+  --dz: 1;
+  --s: calc(var(--dz) * clamp(0.84px, min(100vw / 1360, 100vh / 800), 1.8px));
+  --glass: rgba(13, 21, 29, 0.74);
+  --edge: color-mix(in srgb, var(--rl) 30%, transparent);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
+  pointer-events: auto;
+  overflow: hidden;
+}
+.page.staged {
+  background: none;
+  animation: none;
+}
+.page.hit {
+  pointer-events: auto;
+}
+.dpage .dsheet {
+  zoom: 1;
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+  width: 100%;
+  display: flex;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+:where(.dpage) .dhost {
+  flex: 1;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+  min-width: 0;
+}
+
+/* ---------- top: what this is, how far you are, your level ---------- */
+:where(.dpage) .dhead {
+  display: flex;
+  align-items: center;
+  gap: 10px 26px;
+  padding: calc(13 * var(--s)) calc(26 * var(--s));
+  position: relative;
+  z-index: 2;
+}
+/* one line, always: when there's no room for the area's name it slips onto a second line that nobody sees */
+:where(.dpage) .dhead > div:first-child {
+  flex: 0 1 auto;
+  min-width: min-content;
+  margin-right: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  height: calc(26 * var(--s));
+  overflow: hidden;
+}
+:where(.dpage) .dhead b {
+  font: 820 calc(21 * var(--s))/calc(26 * var(--s)) var(--d);
+  font-stretch: 126%;
+  margin-right: calc(12 * var(--s));
+  white-space: nowrap;
+}
+:where(.dpage) .dhead span {
+  color: var(--dim);
+  font-size: calc(15.5 * var(--s));
+  line-height: calc(26 * var(--s));
+  white-space: nowrap;
+}
+:where(.dpage) .dhead .quiet {
+  font-size: calc(15.5 * var(--s));
+  padding: calc(11 * var(--s)) calc(14 * var(--s));
+  flex: none;
+}
+:where(.dpage) .dhead .quiet.sure {
+  background: var(--no);
+  color: #14080a;
+}
+:where(.dpage) .dhead .quiet.sure::after {
+  content: '? Press Esc again';
+}
+
+/* --tu is the room each light gets. A lot of lights in a small window get smaller, so the way out always stays on the screen. */
+:where(.dpage) .track {
+  --tu: min(calc(18 * var(--s)), 42vw / var(--n, 1));
+  display: flex;
+  align-items: center;
+  gap: calc(var(--tu) * 0.5);
+  flex: none;
+  position: relative;
+}
+:where(.dpage) .track i {
+  width: calc(var(--tu) * 0.5);
+  height: calc(var(--tu) * 0.5);
+  border-radius: 50%;
+  background: rgba(163, 203, 222, 0.22);
+  flex: none;
+}
+:where(.dpage) .track .now {
+  background: none;
+  box-shadow: 0 0 0 calc(2 * var(--s)) var(--rl);
+}
+:where(.dpage) .track .ok {
+  background: var(--rl);
+  box-shadow: 0 0 calc(11 * var(--s)) calc(1 * var(--s)) var(--rp);
+}
+:where(.dpage) .track .been {
+  background: var(--rl);
+  opacity: 0.6;
+}
+:where(.dpage) .track .part {
+  background: linear-gradient(90deg, var(--rl) 50%, transparent 50%);
+  box-shadow: inset 0 0 0 1.5px var(--rl);
+}
+:where(.dpage) .track .no {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px var(--faint);
+  position: relative;
+}
+:where(.dpage) .track .no::after {
+  content: '';
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 50%;
+  height: 1.5px;
+  margin-top: -0.75px;
+  background: var(--faint);
+  transform: rotate(-45deg);
+}
+/* below the lights, so nothing moves over when it shows up */
+:where(.dpage) .track em {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  margin-top: calc(7 * var(--s));
+  font: 600 calc(14.5 * var(--s))/1 var(--u);
+  color: var(--rl);
+  white-space: nowrap;
+}
+:where(.dpage) .track.single {
+  display: none;
+}
+:where(.dpage) .track.many {
+  --tu: min(calc(9.5 * var(--s)), 42vw / var(--n, 1));
+  gap: calc(var(--tu) * 0.42);
+}
+:where(.dpage) .track.many i {
+  width: calc(var(--tu) * 0.58);
+  height: calc(var(--tu) * 0.58);
+}
+:where(.dpage) .track.many .no::after {
+  display: none;
+}
+:where(.dpage) .track.secs {
+  --tu: min(calc(4.6 * var(--s)), 42vw / var(--n, 1));
+  gap: calc(var(--tu) * 0.44);
+}
+:where(.dpage) .track.secs i {
+  width: calc(var(--tu) * 0.56);
+  height: calc(15 * var(--s));
+  border-radius: 1px;
+  background: var(--rl);
+}
+:where(.dpage) .track.secs .out {
+  background: rgba(163, 203, 222, 0.2);
+}
+:where(.dpage) .track.secs .late {
+  background: var(--mid);
+}
+:where(.dpage) .gauge {
+  display: flex;
+  align-items: baseline;
+  gap: calc(7 * var(--s));
+  flex: none;
+  position: relative;
+  padding-bottom: calc(7 * var(--s));
+}
+:where(.dpage) .gauge span {
+  font-size: calc(14.5 * var(--s));
+}
+:where(.dpage) .gauge b {
+  font: 600 calc(19 * var(--s))/1 var(--m);
+  font-stretch: normal;
+  margin: 0;
+}
+:where(.dpage) .lt {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  gap: 2px;
+}
+:where(.dpage) .lt i {
+  flex: 1;
+  height: calc(3 * var(--s));
+  background: rgba(163, 203, 222, 0.2);
+  border-radius: 1px;
+}
+:where(.dpage) .lt .on {
+  background: var(--rl);
+}
+
+/* ---------- the question ---------- */
+:where(.dpage) .board {
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(22 * var(--s));
+  padding: calc(6 * var(--s)) calc(30 * var(--s));
+  outline: none;
+  container-type: size;
+}
+:where(.dpage) .board::before,
+:where(.dpage) .board::after {
+  content: '';
+  flex: 1 1 0;
+  min-height: 0;
+  margin-bottom: calc(-22 * var(--s));
+}
+:where(.dpage) .board::after {
+  margin: calc(-22 * var(--s)) 0 0;
+}
+:where(.dpage) .board > * {
+  flex: none;
+  max-width: 100%;
+}
+:where(.dpage) .board.tight {
+  gap: calc(13 * var(--s));
+}
+:where(.dpage) .board.tight::before {
+  margin-bottom: calc(-13 * var(--s));
+}
+:where(.dpage) .board.tight::after {
+  margin-top: calc(-13 * var(--s));
+}
+:where(.dpage) .board.scrolls {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line2) transparent;
+}
+/* there's more further down */
+:where(.dpage) .dhost.more .board {
+  -webkit-mask: linear-gradient(#000 calc(100% - 64px), transparent);
+  mask: linear-gradient(#000 calc(100% - 64px), transparent);
+}
+:where(.dpage) .dhost.more .dfoot::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  width: calc(13 * var(--s));
+  height: calc(13 * var(--s));
+  border: solid var(--rl);
+  border-width: 0 2.5px 2.5px 0;
+  transform: translate(-50%, -30%) rotate(45deg);
+}
+.staged .board :is(p, h2, .bigq, .speech) {
+  text-shadow: 0 1px calc(14 * var(--s)) rgba(4, 8, 12, 0.85);
+}
+
+/* ---------- what you hear back, and Next ---------- */
+:where(.dpage) .dfoot {
+  position: relative;
+  min-height: calc(112 * var(--s));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: calc(26 * var(--s));
+  width: min(calc(760 * var(--s)), 100% - calc(60 * var(--s)));
+  margin: 0 auto;
+  padding: calc(8 * var(--s)) 0 calc(22 * var(--s));
+}
+:where(.dpage) .dhost.full .dfoot {
+  min-height: 0;
+  padding: 0;
+}
+:where(.dpage) .dhost.full .board {
+  padding-bottom: calc(16 * var(--s));
+}
+:where(.dpage) .dmsg {
+  display: flex;
+  gap: calc(13 * var(--s));
+  align-items: flex-start;
+  font-size: calc(17.5 * var(--s));
+  line-height: 1.46;
+  text-align: left;
+  overflow-y: auto;
+  max-height: 38vh;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line2) transparent;
+}
+:where(.dpage) .dmsg:empty {
+  display: none;
+}
+:where(.dpage) .dmsg p + p {
+  margin-top: calc(7 * var(--s));
+}
+:where(.dpage) .dmsg .more {
+  color: var(--dim);
+}
+:where(.dpage) .dmsg.ok b.v {
+  color: var(--ok);
+}
+:where(.dpage) .dmsg.no b.v {
+  color: var(--no);
+}
+:where(.dpage) .dmsg.part b.v {
+  color: var(--mid);
+}
+:where(.dpage) .mk1 {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: calc(26 * var(--s));
+  height: calc(26 * var(--s));
+  border-radius: 50%;
+}
+:where(.dpage) .mk1 svg {
+  width: 62%;
+  height: 62%;
+  fill: none;
+  stroke: #05090d;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  display: block;
+}
+:where(.dpage) .mk1.ok {
+  background: var(--ok);
+}
+:where(.dpage) .mk1.no {
+  background: var(--no);
+  border-radius: calc(5 * var(--s));
+}
+:where(.dpage) .mk1.part {
+  background: var(--mid);
+}
+.dpage .btn {
+  font-size: calc(17 * var(--s));
+  padding: calc(12 * var(--s)) calc(24 * var(--s)) calc(13 * var(--s));
+}
+.dpage .nx {
+  grid-column: 2;
+  min-width: calc(104 * var(--s));
+}
+:where(.dpage) .dmsg:empty + .nx {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+
+/* ---------- answers ---------- */
+:where(.dpage) .opts {
+  display: grid;
+  gap: calc(9 * var(--s));
+  width: min(calc(760 * var(--s)), 100%);
+}
+:where(.dpage) .opts.two {
+  grid-template-columns: 1fr 1fr;
+}
+:where(.dpage) .opts.four {
+  grid-template-columns: repeat(4, 1fr);
+}
+:where(.dpage) .opts.six {
+  grid-template-columns: repeat(6, 1fr);
+}
+:where(.dpage) .opt {
+  position: relative;
+  display: flex;
+  gap: calc(14 * var(--s));
+  align-items: center;
+  padding: calc(12 * var(--s)) calc(17 * var(--s));
+  background: var(--glass);
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  font: 500 calc(18 * var(--s))/1.36 var(--u);
+  min-height: calc(56 * var(--s));
+  min-width: 0;
+}
+:where(.dpage) .opt:hover:not(:disabled) {
+  background: rgba(27, 40, 52, 0.92);
+  box-shadow: inset 0 0 0 1.5px var(--rl);
+}
+:where(.dpage) .opt:focus-visible {
+  outline: 2.5px solid var(--rl);
+  outline-offset: 3px;
+}
+:where(.dpage) .opt > b {
+  flex: none;
+  font: 500 calc(15 * var(--s))/1 var(--m);
+  color: var(--rl);
+  min-width: 1ch;
+}
+:where(.dpage) .opt .ot {
+  min-width: 0;
+}
+:where(.dpage) .opt .mk1 {
+  margin-left: auto;
+}
+:where(.dpage) .opt.right {
+  background: rgba(18, 53, 42, 0.9);
+  box-shadow: inset 0 0 0 2px var(--ok);
+}
+:where(.dpage) .opt.wrong {
+  background: rgba(58, 28, 27, 0.9);
+  box-shadow: inset 0 0 0 2px var(--no);
+}
+:where(.dpage) .opt.part {
+  background: rgba(53, 44, 20, 0.9);
+  box-shadow: inset 0 0 0 2px var(--mid);
+}
+:where(.dpage) .opt.rest {
+  opacity: 0.5;
+}
+:where(.dpage) .opt.word {
+  font: 720 calc(23 * var(--s))/1.1 var(--d);
+  font-stretch: 112%;
+}
+:where(.dpage) .board.tighter .opts:not(.six):not(.four):not(.pix) {
+  grid-template-columns: 1fr 1fr;
+}
+:where(.dpage) .board.tighter .opt {
+  padding: calc(8 * var(--s)) calc(12 * var(--s));
+  min-height: calc(44 * var(--s));
+  gap: calc(9 * var(--s));
+}
+:where(.dpage) .board.tighter .opt.rest {
+  display: none;
+}
+
+/* ---------- boxes to type in ---------- */
+:where(.dpage) .numform {
+  display: flex;
+  gap: calc(12 * var(--s));
+  align-items: center;
+  justify-content: center;
+}
+.dpage input[type='text'] {
+  width: calc(210 * var(--s));
+  padding: calc(10 * var(--s));
+  background: none;
+  border-radius: 0;
+  box-shadow: inset 0 -2px 0 var(--you);
+  color: var(--you);
+  caret-color: var(--you);
+  font: 600 calc(34 * var(--s))/1.1 var(--m);
+  text-align: center;
+}
+.dpage input[type='text']:focus {
+  box-shadow:
+    inset 0 -3px 0 var(--you),
+    0 calc(16 * var(--s)) calc(26 * var(--s)) calc(-18 * var(--s)) var(--you);
+}
+:where(.dpage) .unit1 {
+  font-size: calc(19 * var(--s));
+  color: var(--dim);
+}
+
+/* ---------- before, in between, after ---------- */
+:where(.dpage) .how {
+  max-width: calc(620 * var(--s));
+  text-align: center;
+  font-size: calc(20 * var(--s));
+  line-height: 1.5;
+}
+:where(.dpage) .how h2 {
+  margin: 0 0 calc(14 * var(--s));
+  font-size: calc(36 * var(--s));
+}
+:where(.dpage) .how p + p {
+  margin-top: calc(11 * var(--s));
+}
+:where(.dpage) .keys1 {
+  color: var(--dim);
+  font-size: calc(16 * var(--s));
+}
+:where(.dpage) .dhelp {
+  font-size: calc(16.5 * var(--s));
+  color: var(--dim);
+  text-align: center;
+}
+.dpage kbd {
+  font: 500 calc(14 * var(--s))/1 var(--m);
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  padding: calc(2 * var(--s)) calc(6 * var(--s));
+}
+:where(.dpage) .count {
+  font: 880 min(46cqh, 40cqw)/1 var(--d);
+  font-stretch: 130%;
+  color: var(--rl);
+}
+:where(.dpage) .newlv,
+:where(.dpage) .fin {
+  text-align: center;
+}
+:where(.dpage) .newlv small,
+:where(.dpage) .fin small {
+  display: block;
+  font: 600 calc(20 * var(--s))/1.2 var(--u);
+  color: var(--dim);
+}
+:where(.dpage) .newlv b {
+  display: block;
+  font: 900 min(62cqh, 44cqw)/0.95 var(--d);
+  font-stretch: 150%;
+  letter-spacing: -0.04em;
+  color: var(--rl);
+}
+:where(.dpage) .fin b {
+  display: block;
+  font: 880 min(26cqh, 104cqw / var(--n, 8), calc(170 * var(--s)))/1.05 var(--d);
+  font-stretch: 138%;
+  letter-spacing: -0.035em;
+  margin: calc(8 * var(--s)) 0 calc(12 * var(--s));
+}
+:where(.dpage) .fin span {
+  font-size: calc(20 * var(--s));
+  color: var(--rl);
+}
+:where(.dpage) .over .no,
+:where(.dpage) .over .part {
+  opacity: 0.7;
+}
+
+/* ---------- people: something somebody says, and what you do with it ---------- */
+:where(.dpage) .cardq {
+  width: min(calc(760 * var(--s)), 100%);
+}
+:where(.dpage) .ctx {
+  font: 400 calc(20 * var(--s))/1.52 var(--u);
+}
+:where(.dpage) .ctx + .ctx {
+  margin-top: calc(8 * var(--s));
+}
+:where(.dpage) .qq {
+  font: 700 calc(19 * var(--s))/1.38 var(--u);
+  margin-top: calc(15 * var(--s));
+  color: var(--rl);
+}
+:where(.dpage) .sit {
+  font: 400 calc(18.5 * var(--s))/1.5 var(--u);
+  color: #c4d3dc;
+}
+:where(.dpage) .speech {
+  font: 600 calc(33 * var(--s))/1.24 var(--u);
+  margin-top: calc(12 * var(--s));
+  text-wrap: balance;
+}
+:where(.dpage) .speech.long {
+  font-size: calc(27 * var(--s));
+}
+:where(.dpage) .tag1 {
+  display: block;
+  font: 600 calc(15.5 * var(--s))/1.2 var(--u);
+  color: var(--dim);
+  margin-bottom: calc(6 * var(--s));
+}
+:where(.dpage) .wave1 {
+  display: block;
+  width: 100%;
+  height: calc(46 * var(--s));
+  margin: calc(12 * var(--s)) 0 0;
+}
+:where(.dpage) .wave1 path {
+  fill: none;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+:where(.dpage) .draft {
+  margin-top: calc(18 * var(--s));
+  padding: calc(14 * var(--s)) calc(20 * var(--s)) calc(16 * var(--s));
+  background: rgba(38, 33, 16, 0.5);
+  border-radius: 5px;
+  box-shadow: inset 3px 0 0 var(--you);
+}
+:where(.dpage) .draft p {
+  font: 500 calc(22 * var(--s))/1.4 var(--m);
+  color: var(--you);
+}
+:where(.dpage) .draft .was {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  opacity: 0.55;
+}
+:where(.dpage) .draft .new {
+  margin-top: calc(6 * var(--s));
+}
+:where(.dpage) .hot {
+  margin-top: calc(18 * var(--s));
+  text-align: center;
+}
+:where(.dpage) .hot p {
+  font: 700 calc(37 * var(--s))/1.2 var(--u);
+  color: #ffb4a2;
+  text-shadow:
+    0 0 calc(34 * var(--s)) rgba(255, 92, 60, 0.85),
+    0 0 calc(6 * var(--s)) rgba(255, 92, 60, 0.35) !important;
+  text-wrap: balance;
+}
+:where(.dpage) .hot.cool p {
+  color: #bfe9ff;
+  text-shadow: 0 0 calc(30 * var(--s)) rgba(90, 180, 255, 0.55) !important;
+  font-size: calc(27 * var(--s));
+}
+:where(.dpage) .surface {
+  position: relative;
+  height: calc(26 * var(--s));
+  margin-top: calc(20 * var(--s));
+}
+:where(.dpage) .surface::before {
+  content: '';
+  position: absolute;
+  left: calc(-120 * var(--s));
+  right: calc(-120 * var(--s));
+  top: 50%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--rl) 22%, var(--rl) 78%, transparent);
+  box-shadow: 0 0 calc(22 * var(--s)) calc(2 * var(--s)) var(--rp);
+}
+.d-under .opts {
+  position: relative;
+}
+.d-under .opts::before {
+  content: '';
+  position: absolute;
+  inset: calc(-40 * var(--s)) calc(-120 * var(--s)) 0;
+  background: linear-gradient(color-mix(in srgb, var(--rp) 20%, transparent), transparent 88%);
+  -webkit-mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+  mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+  pointer-events: none;
+}
+:where(.dpage) .who1 {
+  font-weight: 700;
+}
+:where(.dpage) .yours {
+  margin-top: calc(14 * var(--s));
+  padding: calc(12 * var(--s)) calc(17 * var(--s));
+  background: var(--glass);
+  border-radius: 5px;
+}
+:where(.dpage) .yours p {
+  font: 500 calc(19 * var(--s))/1.4 var(--m);
+  color: var(--you);
+}
+:where(.dpage) .yours small {
+  font-size: calc(15.5 * var(--s));
+  color: var(--dim);
+}
+:where(.dpage) .yours mark {
+  background: none;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+:where(.dpage) .yours mark.good {
+  color: var(--ok);
+}
+:where(.dpage) .yours mark.bad {
+  color: var(--no);
+  text-decoration-style: wavy;
+}
+
+/* less air and less decoration when there's little room (fit() in core.ts decides that) */
+:where(.dpage) .board.tight .wave1 {
+  height: calc(28 * var(--s));
+  margin-top: calc(8 * var(--s));
+}
+:where(.dpage) .board.tight .yours {
+  margin-top: calc(9 * var(--s));
+  padding: calc(8 * var(--s)) calc(14 * var(--s));
+}
+:where(.dpage) .board.tight .qq {
+  margin-top: calc(10 * var(--s));
+}
+:where(.dpage) .board.tighter .speech {
+  font-size: calc(27 * var(--s));
+  margin-top: calc(7 * var(--s));
+}
+.d-tools .board.tight .lesson {
+  max-width: calc(940 * var(--s));
+}
+:where(.dpage) .board.tight .lesson h2 {
+  font-size: calc(34 * var(--s));
+  margin-bottom: calc(10 * var(--s));
+}
+:where(.dpage) .board.tight .lesson p {
+  line-height: 1.46;
+}
+:where(.dpage) .board.tight .lesson p + p {
+  margin-top: calc(8 * var(--s));
+}
+:where(.dpage) .board.tighter .kit1 {
+  display: none;
+}
+:where(.dpage) .board.tighter .frame1 {
+  height: 38cqh;
+}
+:where(.dpage) .board.tighter .mmlog {
+  gap: calc(3 * var(--s));
+}
+:where(.dpage) .board.tighter .mmlog li {
+  height: calc(33 * var(--s));
+}
+:where(.dpage) .board .own {
+  width: min(calc(700 * var(--s)), 100%);
+  align-items: stretch;
+}
+.dpage .own input[type='text'] {
+  width: 100%;
+  font: 500 calc(19 * var(--s))/1.2 var(--m);
+  text-align: left;
+  padding: calc(16 * var(--s)) calc(18 * var(--s));
+  background: rgba(10, 16, 23, 0.92);
+  box-shadow: none !important;
+}
+.dpage .say {
+  font-size: calc(17.5 * var(--s));
+}
+
+/* ---------- patterns ---------- */
+.dpage .svgw svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+:where(.dpage) .mxq {
+  display: grid;
+  place-items: center;
+}
+.d-matrices .board {
+  flex-direction: row;
+  justify-content: center;
+  gap: calc(78 * var(--s));
+  --h: min(84cqh, 46cqw, calc(560 * var(--s)));
+}
+.d-matrices .board::before,
+.d-matrices .board::after {
+  display: none;
+}
+:where(.dpage) .mx .svgw {
+  display: block;
+  width: var(--h);
+  height: var(--h);
+}
+:where(.dpage) .cell {
+  fill: rgba(16, 25, 34, 0.86);
+  stroke: var(--edge);
+  stroke-width: 1;
+}
+:where(.dpage) .cell.gone {
+  stroke: var(--rl);
+  stroke-dasharray: 5 5;
+  stroke-width: 1.6;
+  fill: rgba(16, 25, 34, 0.4);
+}
+:where(.dpage) .cell.found {
+  stroke: var(--ok);
+  stroke-width: 2.6;
+}
+.dpage text {
+  font-family: var(--u);
+  fill: var(--ink);
+}
+.dpage text.ask {
+  font: 800 54px/1 var(--d);
+  fill: var(--rl);
+}
+.dpage text.sign {
+  font: 700 25px/1 var(--m);
+  fill: #ffcf6b;
+}
+.dpage text.num {
+  font: 600 21px/1 var(--m);
+  fill: #ffcf6b;
+  paint-order: stroke;
+  stroke: #0d151d;
+  stroke-width: 5px;
+}
+/* the !important is only there because styles.css has an old rule for narrow windows */
+:where(.dpage) .opts.mxo {
+  grid-template-columns: repeat(2, 1fr) !important;
+  width: auto;
+  gap: calc(var(--h) * 0.032);
+  position: relative;
+}
+:where(.dpage) .opts.mxo::before {
+  content: '';
+  position: absolute;
+  left: calc(-39 * var(--s));
+  top: 0;
+  bottom: 0;
+  border-left: 2px dotted var(--edge);
+}
+:where(.dpage) .mxo .opt {
+  padding: 0;
+  min-height: 0;
+  justify-content: center;
+  width: calc(var(--h) * 0.312);
+  height: calc(var(--h) * 0.312);
+}
+:where(.dpage) .mxo .opt > b {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  font-size: calc(14 * var(--s));
+}
+:where(.dpage) .mxo .ot,
+:where(.dpage) .mxo .svgw {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+:where(.dpage) .pix .opt .mk1 {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+}
+
+/* ---------- what comes next ---------- */
+:where(.dpage) .serq {
+  width: 100%;
+  display: grid;
+  place-items: center;
+}
+:where(.dpage) .ser .svgw {
+  display: block;
+  width: min(96cqw, calc(940 * var(--s)), calc(var(--w) * 1.7 * var(--s)));
+}
+:where(.dpage) .rail {
+  stroke: var(--edge);
+  stroke-width: 2;
+}
+:where(.dpage) .stop {
+  fill: var(--rl);
+}
+:where(.dpage) .stop.last {
+  fill: var(--void);
+  stroke: var(--rl);
+  stroke-width: 3;
+}
+.dpage text.term {
+  font: 600 40px/1 var(--m);
+}
+.dpage text.term.ask {
+  font: 800 44px/1 var(--d);
+  fill: var(--rl);
+}
+.dpage text.term.found {
+  fill: var(--ok);
+}
+:where(.dpage) .jump {
+  fill: none;
+  stroke-width: 2.4;
+  stroke-dasharray: 1 6;
+  stroke-linecap: round;
+}
+.dpage text.jt {
+  font: 600 19px/1 var(--m);
+}
+:where(.dpage) .caps {
+  text-transform: uppercase;
+}
+
+/* ---------- logic ---------- */
+:where(.dpage) .rel {
+  text-align: center;
+}
+:where(.dpage) .rel p {
+  font: 600 calc(29 * var(--s))/1.5 var(--u);
+}
+:where(.dpage) .rel .relq {
+  margin-top: calc(16 * var(--s));
+  font-size: calc(33 * var(--s));
+  color: var(--rl);
+}
+:where(.dpage) .board.tight .rel p {
+  font-size: calc(24 * var(--s));
+  line-height: 1.38;
+}
+:where(.dpage) .fusel {
+  display: flex;
+  gap: calc(3 * var(--s));
+  justify-content: center;
+}
+:where(.dpage) .fusel i {
+  width: calc(4 * var(--s));
+  height: calc(11 * var(--s));
+  background: var(--rl);
+  border-radius: 1px;
+}
+:where(.dpage) .fusel .out {
+  background: rgba(163, 203, 222, 0.2);
+}
+:where(.dpage) .ordered,
+:where(.dpage) .sides {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(16 * var(--s));
+  position: relative;
+}
+:where(.dpage) .ordered b,
+:where(.dpage) .sides b {
+  display: block;
+  font: 700 calc(20 * var(--s))/1 var(--m);
+  padding: calc(8 * var(--s)) calc(11 * var(--s));
+  border-radius: 4px;
+  background: #101a23;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  position: relative;
+}
+:where(.dpage) .ordered::before {
+  content: '';
+  position: absolute;
+  left: calc(50 * var(--s));
+  right: calc(50 * var(--s));
+  top: 50%;
+  border-top: 2px dotted var(--edge);
+}
+:where(.dpage) .ordered .on,
+:where(.dpage) .sides .on {
+  box-shadow: inset 0 0 0 2px var(--you);
+  color: var(--you);
+}
+:where(.dpage) .ordered small,
+:where(.dpage) .sides small {
+  color: var(--dim);
+  font-size: calc(15 * var(--s));
+}
+:where(.dpage) .sides div {
+  display: flex;
+  gap: calc(8 * var(--s));
+  flex-wrap: wrap;
+  justify-content: center;
+  min-width: calc(90 * var(--s));
+  min-height: calc(36 * var(--s));
+}
+:where(.dpage) .logic {
+  width: min(calc(980 * var(--s)), 100%);
+  display: grid;
+  gap: calc(20 * var(--s));
+}
+:where(.dpage) .lintro {
+  font: 600 calc(22 * var(--s))/1.4 var(--u);
+  text-align: center;
+}
+:where(.dpage) .logic .qq {
+  text-align: center;
+  margin: 0;
+  font-size: calc(21 * var(--s));
+}
+:where(.dpage) .lcols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: calc(38 * var(--s));
+  align-items: center;
+}
+:where(.dpage) .clues {
+  display: grid;
+  gap: calc(9 * var(--s));
+  counter-reset: clue;
+}
+:where(.dpage) .clues li {
+  counter-increment: clue;
+  font: 500 calc(18.5 * var(--s))/1.4 var(--u);
+  padding-left: calc(30 * var(--s));
+  position: relative;
+}
+:where(.dpage) .clues li::before {
+  content: counter(clue);
+  position: absolute;
+  left: 0;
+  top: 0.18em;
+  font: 600 calc(15 * var(--s))/1.4 var(--m);
+  color: var(--rl);
+}
+:where(.dpage) .clues .off {
+  color: var(--no);
+}
+:where(.dpage) .clues .off::after {
+  content: ' \2190  this one';
+  font-weight: 700;
+}
+:where(.dpage) .lright {
+  display: grid;
+  gap: calc(22 * var(--s));
+}
+:where(.dpage) .seats,
+:where(.dpage) .names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(8 * var(--s));
+  justify-content: center;
+}
+:where(.dpage) .names {
+  min-height: calc(46 * var(--s));
+}
+:where(.dpage) .slotc {
+  flex: 1 1 0;
+  min-width: calc(70 * var(--s));
+  max-width: calc(130 * var(--s));
+  display: grid;
+  gap: calc(6 * var(--s));
+  text-align: center;
+}
+:where(.dpage) .slotc small {
+  font: 500 calc(14.5 * var(--s))/1.2 var(--u);
+  color: var(--dim);
+}
+:where(.dpage) .seat {
+  height: calc(62 * var(--s));
+  width: 100%;
+  padding: 0 4px;
+  border-radius: 5px;
+  text-align: center;
+  font: 600 calc(17 * var(--s))/1.15 var(--u);
+  background: rgba(13, 21, 29, 0.6);
+  box-shadow: inset 0 0 0 1.5px var(--edge);
+}
+:where(.dpage) .seat.full {
+  background: color-mix(in srgb, var(--rp) 24%, #0d151d);
+  box-shadow: inset 0 0 0 1.5px var(--rl);
+}
+:where(.dpage) .seat:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 2px var(--rl);
+}
+.dpage .chip {
+  font-size: calc(17 * var(--s));
+  padding: calc(11 * var(--s)) calc(16 * var(--s));
+  background: var(--glass);
+}
+.dpage .chip.on {
+  background: var(--you);
+  color: #05090d;
+}
+:where(.dpage) .leftw {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: calc(6 * var(--s)) calc(8 * var(--s));
+}
+:where(.dpage) .leftw span {
+  font: 600 calc(18 * var(--s))/1 var(--m);
+  padding: calc(7 * var(--s)) calc(11 * var(--s));
+  border-radius: 4px;
+  background: rgba(13, 21, 29, 0.8);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  text-align: center;
+}
+:where(.dpage) .leftw span:last-child {
+  color: var(--ok);
+}
+:where(.dpage) .leftw small {
+  display: block;
+  font: 400 calc(14 * var(--s))/1.3 var(--u);
+  color: var(--dim);
+  margin-bottom: 2px;
+}
+:where(.dpage) .opts.three {
+  grid-template-columns: repeat(3, 1fr);
+}
+:where(.dpage) .opts.three .opt,
+:where(.dpage) .opts.four .opt {
+  justify-content: center;
+}
+:where(.dpage) .signs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(14 * var(--s));
+}
+:where(.dpage) .sign1 {
+  flex: 1 1 calc(170 * var(--s));
+  max-width: calc(270 * var(--s));
+  padding: calc(15 * var(--s)) calc(17 * var(--s)) calc(17 * var(--s));
+  background: var(--glass);
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  text-align: center;
+}
+:where(.dpage) .sign1 b {
+  display: block;
+  font: 780 calc(30 * var(--s))/1.1 var(--d);
+  color: var(--rl);
+  margin-bottom: calc(7 * var(--s));
+}
+:where(.dpage) .talk .sign1 b {
+  font: 700 calc(17 * var(--s))/1.2 var(--u);
+}
+:where(.dpage) .sign1 p {
+  font: 500 calc(20 * var(--s))/1.35 var(--u);
+}
+:where(.dpage) .boxes .sign1 {
+  box-shadow:
+    inset 0 calc(5 * var(--s)) 0 var(--rp),
+    inset 0 0 0 1px var(--edge);
+}
+:where(.dpage) .truth {
+  border-collapse: collapse;
+  margin: 0 auto;
+  font-size: calc(17 * var(--s));
+}
+:where(.dpage) .truth th,
+:where(.dpage) .truth td {
+  padding: calc(6 * var(--s)) calc(13 * var(--s));
+  text-align: center;
+  font-weight: 600;
+}
+:where(.dpage) .truth thead th {
+  font-weight: 500;
+  color: var(--dim);
+  vertical-align: bottom;
+  font-size: calc(15.5 * var(--s));
+  max-width: calc(170 * var(--s));
+}
+:where(.dpage) .truth thead b {
+  display: block;
+  color: var(--rl);
+  font-weight: 700;
+  font-size: calc(17 * var(--s));
+}
+:where(.dpage) .truth small {
+  font-size: calc(14 * var(--s));
+}
+:where(.dpage) .truth tbody tr {
+  border-top: 1px solid var(--line);
+}
+:where(.dpage) .truth .on {
+  background: rgba(18, 53, 42, 0.85);
+  box-shadow: inset 0 0 0 2px var(--ok);
+}
+:where(.dpage) .truth .mk1 {
+  width: calc(21 * var(--s));
+  height: calc(21 * var(--s));
+}
+:where(.dpage) .truth .sum {
+  font: 600 calc(19 * var(--s))/1 var(--m);
+}
+:where(.dpage) .scales {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: calc(10 * var(--s)) calc(34 * var(--s));
+}
+:where(.dpage) .scale {
+  width: min(calc(400 * var(--s)), 44cqw);
+  display: block;
+}
+:where(.dpage) .beam {
+  fill: none;
+  stroke: var(--rl);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.dpage text.wt {
+  font: 700 16px/1 var(--m);
+  fill: #0b1118;
+}
+.dpage text.wt.lite {
+  fill: var(--ink);
+  font-size: 14px;
+}
+
+/* ---------- codebreaker ---------- */
+/* --n spots, --k colors. The list of guesses keeps its width, so nothing moves over after the first one. */
+:where(.dpage) .code {
+  --log: calc((var(--n) * 38 + 138) * var(--s));
+  display: grid;
+  grid-template-columns: var(--log) minmax(0, calc(530 * var(--s)));
+  justify-content: center;
+  gap: calc(56 * var(--s));
+  align-items: center;
+  width: 100%;
+}
+:where(.dpage) .mmlog {
+  display: grid;
+  gap: calc(6 * var(--s));
+}
+:where(.dpage) .mmlog li {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--s));
+  height: calc(42 * var(--s));
+  padding: 0 calc(12 * var(--s));
+  border-radius: 5px;
+  background: rgba(13, 21, 29, 0.55);
+}
+:where(.dpage) .mmlog .now {
+  box-shadow: inset 0 0 0 1.5px var(--rl);
+}
+:where(.dpage) .mmlog small {
+  font: 500 calc(14 * var(--s))/1 var(--m);
+  color: var(--faint);
+  width: 1ch;
+}
+:where(.dpage) .dots1 {
+  display: flex;
+  gap: calc(6 * var(--s));
+}
+:where(.dpage) .dots1 i {
+  width: calc(32 * var(--s));
+  display: grid;
+  place-items: center;
+}
+:where(.dpage) .dots1 i::before {
+  content: '';
+  width: calc(6 * var(--s));
+  height: calc(6 * var(--s));
+  border-radius: 50%;
+  background: rgba(163, 203, 222, 0.25);
+}
+:where(.dpage) .mmr {
+  display: flex;
+  gap: calc(6 * var(--s));
+  align-items: center;
+  flex: 1;
+}
+:where(.dpage) .fb {
+  margin-left: auto;
+  display: flex;
+  gap: calc(12 * var(--s));
+}
+:where(.dpage) .fb b {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--s));
+  font: 600 calc(18 * var(--s))/1 var(--m);
+}
+:where(.dpage) .fb .mk1 {
+  width: calc(20 * var(--s));
+  height: calc(20 * var(--s));
+}
+:where(.dpage) .cright {
+  container-type: inline-size;
+  display: grid;
+  gap: calc(22 * var(--s));
+  justify-items: center;
+}
+:where(.dpage) .mmrow,
+:where(.dpage) .mmpal {
+  display: flex;
+  gap: calc(11 * var(--s));
+  justify-content: center;
+}
+/* always in one row, and as big as that allows */
+:where(.dpage) .peg {
+  --p: min(calc(66 * var(--s)), calc((100cqi - (var(--n) - 1) * 11 * var(--s)) / var(--n)));
+  width: var(--p);
+  height: var(--p);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: radial-gradient(
+    circle at 34% 28%,
+    color-mix(in srgb, var(--c) 45%, #fff),
+    var(--c) 46%,
+    color-mix(in srgb, var(--c) 62%, #000)
+  );
+  box-shadow: 0 0 calc(20 * var(--s)) calc(-4 * var(--s)) var(--c);
+}
+:where(.dpage) .peg.none {
+  background: rgba(13, 21, 29, 0.7);
+  box-shadow: inset 0 0 0 2px var(--edge);
+}
+:where(.dpage) .mmpal .peg {
+  --p: min(calc(54 * var(--s)), calc((100cqi - (var(--k) - 1) * 11 * var(--s)) / var(--k)));
+}
+:where(.dpage) .mmr .peg {
+  --p: calc(32 * var(--s));
+  box-shadow: none;
+}
+:where(.dpage) .mmr .peg i {
+  font-size: calc(var(--p) * 0.46);
+}
+:where(.dpage) .peg i {
+  font: 800 calc(var(--p) * 0.4)/1 var(--u);
+  font-style: normal;
+  color: #0a1016;
+}
+:where(.dpage) button.peg:hover {
+  filter: brightness(1.14);
+}
+
+/* ---------- numbers ---------- */
+:where(.dpage) .bigq {
+  font: 800 min(24cqh, 12.5cqw, calc(150 * var(--s)))/1 var(--d);
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+:where(.dpage) .sum {
+  --f: min(25cqh, 128cqw / var(--n), calc(150 * var(--s)));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--f) * 0.2);
+}
+:where(.dpage) .sum .bigq {
+  font-size: var(--f);
+}
+:where(.dpage) .sum .eq {
+  color: var(--faint);
+}
+:where(.dpage) .sum .fixed {
+  color: var(--ok);
+}
+.dpage .sum input[type='text'] {
+  width: 3em;
+  font: 800 var(--f)/1.05 var(--d);
+  font-stretch: 118%;
+  letter-spacing: -0.035em;
+  padding: 0 0.06em;
+  text-align: left;
+}
+:where(.dpage) .sum .btn {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+:where(.dpage) .flower {
+  height: min(30cqh, calc(210 * var(--s)));
+}
+:where(.dpage) .flower .svgw {
+  display: block;
+  height: 100%;
+  aspect-ratio: 1;
+}
+:where(.dpage) .seed {
+  fill: var(--rl);
+}
+:where(.dpage) .husk {
+  fill: none;
+  stroke: var(--faint);
+  stroke-width: 1.2;
+}
+:where(.dpage) .lineq {
+  width: min(calc(1120 * var(--s)), 100%);
+  display: grid;
+  justify-items: center;
+  gap: calc(58 * var(--s));
+  padding-bottom: calc(44 * var(--s));
+}
+:where(.dpage) .lineq .bigq {
+  font-size: min(22cqh, 13cqw, calc(130 * var(--s)));
+}
+:where(.dpage) .nline {
+  position: relative;
+  width: 100%;
+  height: calc(112 * var(--s));
+  cursor: crosshair;
+  touch-action: none;
+  border-radius: 6px;
+  outline: none;
+}
+:where(.dpage) .nline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: calc(5 * var(--s));
+  margin-top: calc(-2.5 * var(--s));
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--rl) 62%, #0b1118);
+  box-shadow: 0 0 calc(24 * var(--s)) calc(-2 * var(--s)) var(--rp);
+}
+:where(.dpage) .nline:focus-visible::before {
+  background: var(--rl);
+}
+:where(.dpage) .nline b {
+  position: absolute;
+  top: 50%;
+  font: 600 calc(20 * var(--s))/1 var(--m);
+  margin-top: calc(34 * var(--s));
+}
+:where(.dpage) .nline b::before {
+  content: '';
+  position: absolute;
+  width: calc(4 * var(--s));
+  height: calc(38 * var(--s));
+  top: calc(-52 * var(--s));
+  background: var(--rl);
+  border-radius: 2px;
+}
+:where(.dpage) .nline .a,
+:where(.dpage) .nline .a::before {
+  left: 0;
+}
+:where(.dpage) .nline .b,
+:where(.dpage) .nline .b::before {
+  right: 0;
+}
+:where(.dpage) .nline i {
+  position: absolute;
+}
+:where(.dpage) .me0 {
+  width: calc(4 * var(--s));
+  top: 8%;
+  bottom: 8%;
+  margin-left: calc(-2 * var(--s));
+  border-radius: 2px;
+  background: var(--you);
+  box-shadow: 0 0 calc(20 * var(--s)) var(--you);
+  opacity: 0;
+  pointer-events: none;
+}
+:where(.dpage) .me0.on {
+  opacity: 1;
+}
+:where(.dpage) .told .fill {
+  left: 0;
+  width: var(--v);
+  top: 50%;
+  height: calc(5 * var(--s));
+  margin-top: calc(-2.5 * var(--s));
+  background: var(--ok);
+  border-radius: 3px;
+}
+:where(.dpage) .told .span {
+  left: var(--from);
+  width: var(--gap);
+  top: 14%;
+  height: calc(9 * var(--s));
+  border: solid var(--no);
+  border-width: 2px 2px 0;
+  opacity: 0.85;
+}
+:where(.dpage) .told .rt {
+  width: calc(5 * var(--s));
+  top: 0;
+  bottom: 0;
+  margin-left: calc(-2.5 * var(--s));
+  border-radius: 3px;
+  background: var(--ok);
+  box-shadow: 0 0 calc(20 * var(--s)) var(--ok);
+}
+:where(.dpage) .told .rt span {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  /* in the middle it's centered, and at the ends it stays on the line */
+  transform: translateX(calc(var(--v) * -1));
+  font: 700 calc(24 * var(--s))/1 var(--m);
+  font-style: normal;
+  color: var(--ok);
+  padding-bottom: calc(9 * var(--s));
+  white-space: nowrap;
+}
+:where(.dpage) .prob {
+  width: min(calc(820 * var(--s)), 100%);
+  display: grid;
+  justify-items: center;
+  gap: calc(20 * var(--s));
+}
+:where(.dpage) .wordq {
+  font: 500 calc(27 * var(--s))/1.46 var(--u);
+  text-align: center;
+  text-wrap: balance;
+}
+:where(.dpage) .wordq b {
+  color: var(--rl);
+  font-weight: 700;
+}
+:where(.dpage) .answer {
+  font: 800 calc(54 * var(--s))/1 var(--d);
+  font-stretch: 122%;
+  letter-spacing: -0.03em;
+  color: var(--ok);
+}
+:where(.dpage) .answer small {
+  font: 600 calc(22 * var(--s))/1 var(--u);
+  letter-spacing: 0;
+}
+:where(.dpage) .bars {
+  display: block;
+  width: min(calc(720 * var(--s)), 100%);
+}
+:where(.dpage) .bar {
+  fill: #1b2a37;
+  stroke: var(--edge);
+}
+:where(.dpage) .bar.a {
+  fill: #2f7fd0;
+}
+:where(.dpage) .bar.b {
+  fill: #e0a93a;
+}
+:where(.dpage) .bar.x {
+  fill: none;
+  stroke: var(--no);
+  stroke-dasharray: 4 4;
+  stroke-width: 1.6;
+}
+.dpage text.bt1 {
+  font: 500 16px/1 var(--u);
+  fill: var(--dim);
+}
+.dpage text.bl {
+  font: 600 15px/1 var(--m);
+}
+.dpage text.bl.b {
+  fill: #0b1118;
+}
+.dpage text.bl.x {
+  fill: var(--no);
+}
+:where(.dpage) .art1 svg {
+  display: block;
+  height: min(34cqh, calc(230 * var(--s)));
+}
+:where(.dpage) .hs {
+  stroke: #6db3ff;
+  stroke-width: 1.8;
+}
+:where(.dpage) .hp {
+  fill: var(--rl);
+}
+
+/* ---------- shapes ---------- */
+.d-turn .board,
+.d-fold .board {
+  flex-direction: row;
+  justify-content: center;
+  gap: calc(56 * var(--s));
+  --h: min(76cqh, 40cqw, calc(500 * var(--s)));
+}
+:is(.d-turn, .d-fold) .board::before,
+:is(.d-turn, .d-fold) .board::after {
+  display: none;
+}
+:where(.dpage) .solid .svgw {
+  display: block;
+  width: var(--h);
+  height: var(--h);
+}
+:where(.dpage) .opts.solids,
+:where(.dpage) .opts.sheets {
+  grid-template-columns: repeat(2, 1fr);
+  width: auto;
+}
+:where(.dpage) :is(.solids, .sheets) .opt {
+  width: calc(var(--h) * 0.49);
+  height: calc(var(--h) * 0.49);
+  padding: 0;
+  justify-content: center;
+}
+:where(.dpage) :is(.solids, .sheets) .ot,
+:where(.dpage) :is(.solids, .sheets) .svgw {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+:where(.dpage) :is(.solids, .sheets) .opt > b {
+  position: absolute;
+  left: 9px;
+  top: 9px;
+}
+:where(.dpage) .sheets .ot {
+  padding: 9%;
+}
+.foldsheet {
+  display: grid;
+  gap: calc(14 * var(--s));
+  justify-items: center;
+}
+.foldsheet > .svgw {
+  display: block;
+  width: calc(var(--h) * 0.84);
+  height: calc(var(--h) * 0.84);
+}
+:where(.dpage) .strip {
+  display: flex;
+  gap: calc(10 * var(--s));
+  height: calc(var(--h) * 0.2);
+}
+:where(.dpage) .strip .svgw {
+  height: 100%;
+  aspect-ratio: 1;
+}
+
+/* ---------- memory ---------- */
+:where(.dpage) .nbrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(34 * var(--s));
+  width: 100%;
+}
+:where(.dpage) .nbg {
+  --c: min(21cqh, 13cqw);
+  display: grid;
+  grid-template-columns: repeat(3, var(--c));
+  gap: calc(8 * var(--s));
+}
+:where(.dpage) .nbg i {
+  height: var(--c);
+  background: rgba(16, 25, 34, 0.82);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  font: 820 calc(var(--c) * 0.52)/var(--c) var(--d);
+  font-style: normal;
+  text-align: center;
+}
+:where(.dpage) .nbg .on {
+  background: var(--rl);
+  color: #05090d;
+  box-shadow: 0 0 calc(44 * var(--s)) calc(-4 * var(--s)) var(--rp);
+}
+:where(.dpage) .nb {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: calc(12 * var(--s));
+  width: min(19cqw, calc(190 * var(--s)));
+  min-height: calc(150 * var(--s));
+  font: 700 calc(19 * var(--s))/1.2 var(--u);
+  text-align: center;
+  background: var(--glass);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1.5px var(--edge);
+  padding: calc(10 * var(--s));
+}
+:where(.dpage) .nb:hover {
+  background: rgba(27, 40, 52, 0.92);
+}
+:where(.dpage) .nb kbd {
+  font-size: calc(18 * var(--s));
+}
+:where(.dpage) .nb.on {
+  background: color-mix(in srgb, var(--you) 26%, #0d151d);
+  box-shadow: inset 0 0 0 2px var(--you);
+}
+:where(.dpage) .nb.ok {
+  background: #12352a;
+  box-shadow: inset 0 0 0 2.5px var(--ok);
+}
+:where(.dpage) .nb.no,
+:where(.dpage) .nb.miss {
+  background: #3a1c1b;
+  box-shadow: inset 0 0 0 2.5px var(--no);
+}
+:where(.dpage) .nb .mk1 {
+  position: absolute;
+  right: calc(9 * var(--s));
+  top: calc(9 * var(--s));
+}
+.d-spans .board {
+  padding: 0 calc(30 * var(--s));
+}
+:where(.dpage) .skyq {
+  font: 700 calc(24 * var(--s))/1.2 var(--u);
+}
+:where(.dpage) .skyq.bwd {
+  color: var(--you);
+}
+:where(.dpage) .corsi {
+  position: relative;
+  width: min(calc(1060 * var(--s)), 100%);
+  height: min(82cqh, calc(620 * var(--s)));
+}
+:where(.dpage) .corsi.locked {
+  pointer-events: none;
+}
+:where(.dpage) .blk {
+  position: absolute;
+  width: calc(76 * var(--s));
+  height: calc(76 * var(--s));
+  margin: calc(-38 * var(--s)) 0 0 calc(-38 * var(--s));
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+:where(.dpage) .blk::before {
+  content: '';
+  position: absolute;
+  inset: 25%;
+  border-radius: 50%;
+  background: #17242f;
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--rl) 62%, transparent),
+    0 0 calc(16 * var(--s)) calc(-3 * var(--s)) var(--rp);
+}
+:where(.dpage) .blk:hover::before {
+  box-shadow:
+    inset 0 0 0 3px var(--rl),
+    0 0 calc(20 * var(--s)) 0 var(--rp);
+}
+:where(.dpage) .blk.on::before {
+  inset: 8%;
+  background: radial-gradient(circle, #fff 14%, var(--rl) 46%, var(--rp));
+  box-shadow: 0 0 calc(56 * var(--s)) calc(6 * var(--s)) var(--rp);
+}
+:where(.dpage) .blk span {
+  position: absolute;
+  top: 76%;
+  font: 600 calc(14 * var(--s))/1 var(--m);
+  color: var(--dim);
+  opacity: 0;
+}
+:where(.dpage) .named .blk span {
+  opacity: 1;
+}
+:where(.dpage) .blk.was::before {
+  inset: 14%;
+  background: #12202b;
+  box-shadow: inset 0 0 0 2.5px var(--rl);
+}
+:where(.dpage) .blk.bad::before {
+  box-shadow: inset 0 0 0 2.5px var(--no);
+}
+:where(.dpage) .blk b {
+  position: relative;
+  font: 700 calc(23 * var(--s))/1 var(--m);
+}
+:where(.dpage) .blk .mk1 {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+:where(.dpage) .path,
+:where(.dpage) .path svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+:where(.dpage) .path path {
+  fill: none;
+  stroke: var(--rl);
+  stroke-width: 2.5;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  opacity: 0.75;
+}
+
+/* the house: the question sits at the bottom, over the room */
+.page.inhouse .dpage {
+  background: linear-gradient(rgba(5, 8, 12, 0.72), transparent 13%, transparent 56%, rgba(5, 8, 12, 0.82) 84%);
+}
+.page.inhouse .dpage.dimmed {
+  background: rgba(5, 9, 13, 0.92);
+}
+.inhouse .board::before {
+  flex: 1 1 0;
+}
+.inhouse .board::after {
+  flex: 0 0 0;
+}
+.dimmed .board::after {
+  flex: 1 1 0;
+}
+.dimmed .how h2 {
+  font-size: calc(96 * var(--s));
+}
+:where(.dpage) .loc {
+  text-align: center;
+}
+:where(.dpage) .loc small {
+  display: block;
+  font: 600 calc(23 * var(--s))/1.3 var(--u);
+  color: #d5e2e9;
+  text-shadow: 0 1px 10px #000;
+}
+:where(.dpage) .loc b {
+  display: block;
+  font: 860 calc(58 * var(--s))/1.1 var(--d);
+  font-stretch: 130%;
+  letter-spacing: -0.03em;
+  text-shadow:
+    0 2px 22px #000,
+    0 0 4px rgba(0, 0, 0, 0.7);
+}
+:where(.dpage) .opts.spots {
+  width: min(calc(900 * var(--s)), 100%);
+}
+:where(.dpage) .spots .opt {
+  background: rgba(9, 14, 20, 0.88);
+}
+
+/* ---------- speed and focus ---------- */
+:where(.dpage) .ufov {
+  position: relative;
+  height: min(72cqh, 60cqw, calc(560 * var(--s)));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(16, 26, 36, 0.94) 62%, rgba(16, 26, 36, 0.55));
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+:where(.dpage) .ufov .fix {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 400 calc(44 * var(--s))/1 var(--u);
+  font-style: normal;
+}
+:where(.dpage) .flash {
+  position: absolute;
+  inset: 0;
+}
+:where(.dpage) .ufov .veh {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 19%;
+  height: 19%;
+  transform: translate(-50%, -50%);
+}
+:where(.dpage) .star,
+:where(.dpage) .dis {
+  position: absolute;
+  width: 8.5%;
+  height: 8.5%;
+  transform: translate(-50%, -50%);
+}
+:where(.dpage) .dis {
+  width: 6%;
+  height: 6%;
+}
+:where(.dpage) .star .svgw,
+:where(.dpage) .dis .svgw {
+  display: block;
+}
+:where(.dpage) .ufov.mask {
+  background: repeating-conic-gradient(#0f1720 0 25%, #6f8794 0 50%) 0 0 / 16px 16px;
+}
+:where(.dpage) .where {
+  position: absolute;
+  width: 13%;
+  height: 13%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(163, 203, 222, 0.2);
+  box-shadow: inset 0 0 0 1.5px var(--edge);
+  text-align: center;
+  font: 600 calc(19 * var(--s))/1 var(--m);
+}
+:where(.dpage) .where:hover:not(:disabled) {
+  background: rgba(163, 203, 222, 0.46);
+}
+:where(.dpage) .where.right {
+  background: none;
+  box-shadow: inset 0 0 0 3px var(--ok);
+  color: transparent;
+}
+:where(.dpage) .where.wrong {
+  background: none;
+  box-shadow: inset 0 0 0 3px var(--no);
+  color: transparent;
+}
+:where(.dpage) .where .mk1 {
+  position: absolute;
+  left: 74%;
+  top: -14%;
+}
+:where(.dpage) .symkey {
+  display: flex;
+  gap: calc(9 * var(--s));
+  justify-content: center;
+}
+:where(.dpage) .symkey span {
+  display: block;
+}
+:where(.dpage) .symkey > span {
+  text-align: center;
+  background: var(--glass);
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  padding: calc(10 * var(--s)) calc(10 * var(--s)) calc(9 * var(--s));
+}
+:where(.dpage) .symkey .svgw {
+  width: min(6.6cqw, calc(62 * var(--s)));
+  height: min(6.6cqw, calc(62 * var(--s)));
+}
+:where(.dpage) .symkey b {
+  display: block;
+  font: 700 calc(25 * var(--s))/1.1 var(--m);
+  color: var(--rl);
+  margin-top: calc(6 * var(--s));
+}
+:where(.dpage) .symq {
+  width: min(34cqh, calc(230 * var(--s)));
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: rgba(16, 25, 34, 0.86);
+  box-shadow:
+    inset 0 0 0 2px var(--rl),
+    0 0 calc(50 * var(--s)) calc(-14 * var(--s)) var(--rp);
+}
+:where(.dpage) .symq .svgw {
+  width: 74%;
+  height: 74%;
+}
+:where(.dpage) .sympad {
+  display: flex;
+  gap: calc(8 * var(--s));
+}
+:where(.dpage) .sympad button {
+  width: min(9.4cqw, calc(62 * var(--s)));
+  height: calc(54 * var(--s));
+  border-radius: 5px;
+  font: 600 calc(22 * var(--s))/1 var(--m);
+  text-align: center;
+  background: var(--glass);
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+:where(.dpage) .sympad button:hover {
+  background: rgba(27, 40, 52, 0.95);
+  box-shadow: inset 0 0 0 1.5px var(--rl);
+}
+:where(.dpage) .tally {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(5 * var(--s));
+  width: min(calc(620 * var(--s)), 100%);
+  min-height: calc(28 * var(--s));
+}
+:where(.dpage) .tally i {
+  width: calc(9 * var(--s));
+  height: calc(9 * var(--s));
+  border-radius: 50%;
+  background: var(--rl);
+}
+:where(.dpage) .tally .no {
+  background: none;
+  box-shadow: inset 0 0 0 1.5px var(--no);
+}
+:where(.dpage) .stroop {
+  font: 900 min(34cqh, 17cqw)/1 var(--d);
+  font-stretch: 130%;
+  letter-spacing: -0.03em;
+  text-shadow: none !important;
+}
+.d-ink .opts {
+  width: min(calc(860 * var(--s)), 100%);
+}
+.d-ink .opt {
+  font-size: calc(21 * var(--s));
+  min-height: calc(70 * var(--s));
+}
+:where(.dpage) .swatches {
+  display: flex;
+  justify-content: center;
+  gap: calc(26 * var(--s));
+  margin: calc(18 * var(--s)) 0;
+}
+:where(.dpage) .swatches span {
+  display: flex;
+  align-items: center;
+  gap: calc(9 * var(--s));
+  font-weight: 600;
+}
+:where(.dpage) .swatches i {
+  width: calc(26 * var(--s));
+  height: calc(26 * var(--s));
+  border-radius: 50%;
+}
+:where(.dpage) .gate {
+  --g: min(64cqh, 52cqw, calc(440 * var(--s)));
+  width: var(--g);
+  height: var(--g);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(20, 31, 42, 0.9);
+  box-shadow: inset 0 0 0 calc(10 * var(--s)) #26384a;
+  cursor: pointer;
+  outline: none;
+}
+:where(.dpage) .gate b {
+  font: 900 calc(var(--g) * 0.25)/1 var(--d);
+  font-stretch: 140%;
+  color: #06120c;
+}
+:where(.dpage) .gate.open {
+  background: #6fe3a4;
+  box-shadow: 0 0 calc(110 * var(--s)) calc(-14 * var(--s)) #6fe3a4;
+}
+:where(.dpage) .gate.red {
+  background: #d63c2f;
+  clip-path: polygon(29.3% 0, 70.7% 0, 100% 29.3%, 100% 70.7%, 70.7% 100%, 29.3% 100%, 0 70.7%, 0 29.3%);
+  border-radius: 0;
+  box-shadow: none;
+}
+:where(.dpage) .gate.red b {
+  color: #fff;
+}
+:where(.dpage) .gate.oops {
+  background: #7d2a22;
+}
+:where(.dpage) .rule1 {
+  font: 880 min(13cqh, 9cqw)/1 var(--d);
+  font-stretch: 136%;
+  letter-spacing: -0.02em;
+}
+:where(.dpage) .rule1.sh {
+  color: var(--rl);
+}
+:where(.dpage) .swq {
+  width: min(38cqh, 26cqw);
+  aspect-ratio: 1;
+}
+:where(.dpage) .swq .svgw {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- judgment ---------- */
+:where(.dpage) .wins {
+  display: flex;
+  gap: calc(18 * var(--s));
+  align-items: stretch;
+  height: min(74cqh, calc(520 * var(--s)));
+}
+:where(.dpage) .win {
+  width: min(21cqw, calc(200 * var(--s)));
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  justify-items: center;
+  gap: calc(7 * var(--s));
+  padding: calc(14 * var(--s)) calc(12 * var(--s)) calc(15 * var(--s));
+  background: var(--glass);
+  border-radius: 6px;
+  text-align: center;
+  box-shadow:
+    inset 0 0 0 1px var(--edge),
+    inset 0 calc(-6 * var(--s)) 0 var(--rp);
+}
+:where(.dpage) .win:hover:not(:disabled) {
+  background: rgba(27, 40, 52, 0.94);
+  box-shadow:
+    inset 0 0 0 1.5px var(--rl),
+    inset 0 calc(-6 * var(--s)) 0 var(--rp);
+}
+:where(.dpage) .win b {
+  font: 860 calc(52 * var(--s))/1 var(--d);
+}
+:where(.dpage) .rec {
+  font: 500 calc(16.5 * var(--s))/1.2 var(--u);
+  color: var(--dim);
+}
+:where(.dpage) .coins {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: center;
+  gap: calc(6 * var(--s));
+  overflow: hidden;
+  width: 100%;
+}
+:where(.dpage) .coins i {
+  width: calc(19 * var(--s));
+  height: calc(19 * var(--s));
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px rgba(163, 203, 222, 0.4);
+}
+:where(.dpage) .coins .on {
+  background: var(--you);
+  box-shadow: 0 0 calc(12 * var(--s)) calc(-1 * var(--s)) var(--you);
+}
+:where(.dpage) .win.pay {
+  background: rgba(74, 59, 22, 0.9);
+  box-shadow: inset 0 0 0 2.5px var(--you);
+}
+:where(.dpage) .win.dud {
+  background: rgba(12, 17, 22, 0.92);
+}
+:where(.dpage) .win.dud b {
+  color: var(--faint);
+}
+:where(.dpage) .fact {
+  text-align: center;
+}
+:where(.dpage) .state {
+  font: 600 calc(34 * var(--s))/1.32 var(--u);
+  text-wrap: balance;
+}
+:where(.dpage) .sure .opt {
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: calc(9 * var(--s));
+  padding: calc(10 * var(--s)) 4px;
+  min-height: calc(132 * var(--s));
+  text-align: center;
+}
+:where(.dpage) .sure .opt > b {
+  display: none;
+}
+:where(.dpage) .sure .ot {
+  display: grid;
+  justify-items: center;
+  gap: calc(9 * var(--s));
+}
+:where(.dpage) .lvl {
+  width: calc(26 * var(--s));
+  height: calc(var(--n) * 11 * var(--s));
+  background: linear-gradient(var(--rl), var(--rp));
+  border-radius: 3px 3px 0 0;
+}
+.d-tools .lesson {
+  max-width: calc(760 * var(--s));
+  outline: none;
+}
+:where(.dpage) .lesson h2 {
+  font-size: calc(40 * var(--s));
+  margin: 0 0 calc(16 * var(--s));
+}
+:where(.dpage) .lesson p {
+  font: 400 calc(20 * var(--s))/1.58 var(--u);
+}
+:where(.dpage) .lesson p + p {
+  margin-top: calc(11 * var(--s));
+}
+:where(.dpage) .kit1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(7 * var(--s));
+  max-width: calc(560 * var(--s));
+}
+:where(.dpage) .kit1 i {
+  width: calc(11 * var(--s));
+  height: calc(11 * var(--s));
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px var(--edge);
+}
+:where(.dpage) .kit1 .on {
+  background: var(--rl);
+}
+:where(.dpage) .kit1 .now {
+  background: var(--you);
+  box-shadow: 0 0 calc(12 * var(--s)) var(--you);
+}
+:where(.dpage) .bigger {
+  font: 600 calc(25 * var(--s))/1.42 var(--u);
+}
+:where(.dpage) .reread {
+  font-size: calc(16 * var(--s));
+  color: var(--dim);
+  padding: calc(7 * var(--s)) calc(6 * var(--s));
+}
+:where(.dpage) .board > .reread {
+  order: 9;
+}
+
+/* ---------- reading and words ---------- */
+.d-reading .board {
+  padding-top: calc(4 * var(--s));
+}
+.d-reading .board::before,
+.d-reading .board::after {
+  display: none;
+}
+:where(.dpage) .read {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: calc(44 * var(--s));
+  width: min(calc(1180 * var(--s)), 100%);
+  height: 100%;
+}
+.dpage .passage {
+  max-height: none;
+}
+:where(.dpage) .passage {
+  overflow-y: auto;
+  min-height: 0;
+  padding: calc(26 * var(--s)) calc(30 * var(--s)) calc(30 * var(--s)) calc(46 * var(--s));
+  background: rgba(12, 19, 27, 0.86);
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line2) transparent;
+  outline: none;
+}
+:where(.dpage) .passage:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--rl);
+}
+:where(.dpage) .passage h2 {
+  font-size: calc(29 * var(--s));
+  margin: 0 0 calc(14 * var(--s));
+}
+:where(.dpage) .passage p {
+  font: 400 calc(19 * var(--s))/1.62 var(--u);
+  position: relative;
+  border-radius: 4px;
+}
+:where(.dpage) .passage p + p {
+  margin-top: calc(13 * var(--s));
+}
+:where(.dpage) .pn {
+  position: absolute;
+  left: calc(-28 * var(--s));
+  top: 0.32em;
+  font: 500 calc(14 * var(--s))/1.2 var(--m);
+  color: var(--faint);
+}
+:where(.dpage) .passage .lit {
+  background: color-mix(in srgb, var(--rp) 24%, transparent);
+  box-shadow: 0 0 0 calc(8 * var(--s)) color-mix(in srgb, var(--rp) 24%, transparent);
+}
+:where(.dpage) .passage .lit .pn {
+  color: var(--rl);
+  font-weight: 700;
+}
+.rq {
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: calc(15 * var(--s));
+  min-height: 0;
+  overflow-y: auto;
+  padding: 3px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line2) transparent;
+}
+.rq > :first-child {
+  margin-top: auto;
+}
+.rq > :last-child {
+  margin-bottom: auto;
+}
+.rq .qq {
+  margin: 0;
+  font-size: calc(21 * var(--s));
+}
+.rq .qq small {
+  display: block;
+  font-weight: 500;
+  font-size: calc(15.5 * var(--s));
+  margin-bottom: 4px;
+  color: var(--dim);
+}
+.rq .opts {
+  width: 100%;
+}
+.rq .opt {
+  font-size: calc(17 * var(--s));
+  padding: calc(11 * var(--s)) calc(14 * var(--s));
+}
+.rq .dhelp {
+  text-align: left;
+  font-size: calc(19 * var(--s));
+}
+.d-reading .dfoot {
+  width: min(calc(1180 * var(--s)), 100% - calc(60 * var(--s)));
+}
+:where(.dpage) .word {
+  text-align: center;
+  max-width: calc(860 * var(--s));
+}
+:where(.dpage) .word h2 {
+  /* long words get smaller, so they always fit on one line */
+  font: 880 min(17cqh, calc(108 * var(--s)), calc(1060 * var(--s) / var(--n, 10)), calc(100cqw / var(--n, 10)))/1.05
+    var(--d);
+  font-stretch: 138%;
+  letter-spacing: -0.035em;
+  margin: calc(6 * var(--s)) 0 calc(18 * var(--s));
+}
+:where(.dpage) .word small {
+  font-size: calc(18 * var(--s));
+  color: var(--dim);
+}
+:where(.dpage) .mean {
+  font: 600 calc(27 * var(--s))/1.36 var(--u);
+}
+:where(.dpage) .mean.big {
+  font-size: calc(35 * var(--s));
+  margin: calc(9 * var(--s)) 0;
+  text-wrap: balance;
+}
+:where(.dpage) .ex {
+  font: 400 calc(21 * var(--s))/1.48 var(--u);
+  font-style: italic;
+  margin-top: calc(14 * var(--s));
+  color: #c4d3dc;
+  text-wrap: balance;
+}
+:where(.dpage) .ex.big {
+  font-size: calc(28 * var(--s));
+}
+:where(.dpage) .first {
+  font: 600 calc(34 * var(--s))/1.2 var(--m);
+  color: var(--you);
+}
+.dpage input.wordin {
+  width: calc(400 * var(--s));
+}
+:where(.dpage) .big1 {
+  font: 720 calc(23 * var(--s))/1.12 var(--d);
+  font-stretch: 112%;
+  overflow-wrap: anywhere;
+}
+:where(.dpage) .words .opt {
+  min-height: calc(66 * var(--s));
+}
+
+/* ---------- faces ---------- */
+:where(.dpage) .frame1 {
+  position: relative;
+  height: min(50cqh, calc(390 * var(--s)));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 2px var(--edge),
+    0 0 calc(70 * var(--s)) calc(-14 * var(--s)) var(--rp);
+}
+:where(.dpage) .frame1 img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+:where(.dpage) .face1 {
+  display: grid;
+  justify-items: center;
+  gap: calc(8 * var(--s));
+}
+:where(.dpage) .cap1 {
+  font: 700 calc(21 * var(--s))/1.2 var(--u);
+  color: var(--ok);
+}
+:where(.dpage) .face1.pair {
+  grid-template-columns: auto auto;
+  column-gap: calc(46 * var(--s));
+}
+:where(.dpage) .pair .frame1 {
+  height: min(44cqh, calc(330 * var(--s)), 41cqw);
+}
+:where(.dpage) .pair .other {
+  grid-column: 2;
+  grid-row: 1;
+  box-shadow: 0 0 0 2px var(--no);
+}
+:where(.dpage) .pair .two1 {
+  grid-column: 2;
+  color: var(--no);
+}
+:where(.dpage) .meet {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+}
+:where(.dpage) .meet > b {
+  font: 860 calc(52 * var(--s))/1.1 var(--d);
+  font-stretch: 132%;
+  letter-spacing: -0.03em;
+  margin-top: calc(18 * var(--s));
+}
+:where(.dpage) .meet > span {
+  font-size: calc(23 * var(--s));
+  color: #c4d3dc;
+  margin-top: calc(6 * var(--s));
+}
+:where(.dpage) .meet .qq {
+  font-size: calc(24 * var(--s));
+}
+
+/* ---------- breathing: the brain itself is the picture ---------- */
+.dpage.bare .dfoot {
+  display: none;
+}
+.dpage.bare .board {
+  text-shadow: 0 2px 16px #000;
+}
+.dpage.bare .track,
+.dpage.bare .gauge {
+  display: none;
+}
+:where(.dpage) .bhow {
+  padding: calc(20 * var(--s)) calc(30 * var(--s));
+  background: rgba(7, 11, 16, 0.7);
+  border-radius: 8px;
+}
+:where(.dpage) .lens {
+  display: flex;
+  justify-content: center;
+  gap: calc(9 * var(--s));
+  margin-top: calc(18 * var(--s));
+}
+:where(.dpage) .opts.rhythms {
+  width: min(calc(960 * var(--s)), 100%);
+}
+:where(.dpage) .rhythms .opt {
+  background: rgba(9, 14, 20, 0.86);
+  align-items: flex-start;
+  padding: calc(17 * var(--s)) calc(19 * var(--s));
+  justify-content: flex-start;
+}
+:where(.dpage) .rhythms .ot {
+  display: grid;
+  gap: calc(5 * var(--s));
+}
+:where(.dpage) .rhythms .ot b {
+  font-weight: 700;
+  font-size: calc(20 * var(--s));
+}
+:where(.dpage) .rhythms small {
+  font-size: calc(16 * var(--s));
+  color: var(--dim);
+}
+:where(.dpage) .orb {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+:where(.dpage) .orb svg {
+  width: min(92cqh, 92cqw);
+  height: min(92cqh, 92cqw);
+  overflow: visible;
+}
+:where(.dpage) .orb circle {
+  fill: rgba(163, 203, 222, 0.35);
+}
+:where(.dpage) .orb .on {
+  fill: #fff;
+}
+:where(.dpage) .blab {
+  font: 860 calc(56 * var(--s))/1.1 var(--d);
+  font-stretch: 132%;
+  letter-spacing: -0.02em;
+  min-height: 1.1em;
+  position: relative;
+}
+:where(.dpage) .bleft {
+  font: 500 calc(20 * var(--s))/1.2 var(--m);
+  color: #c4d3dc;
+  position: relative;
+}
+.bare .board::before {
+  flex: 7 1 0;
+}
+
+/* ---------- the result page ---------- */
+.dres {
+  width: min(780px, 100%);
+  padding: 46px 52px;
+}
+.statrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 44px;
+  margin: 26px 0 8px;
+}
+.statrow b {
+  display: block;
+  font: 820 34px/1.05 var(--d);
+  font-stretch: 122%;
+  letter-spacing: -0.03em;
+}
+.statrow span {
+  font-size: 15.5px;
+  color: var(--dim);
+}
+/* every question of the round (src/drills/chart.ts) */
+.round1 {
+  display: block;
+  margin: 22px 0 0;
+}
+.round1 figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+  font: 500 15.5px/1.3 var(--u);
+  font-stretch: normal;
+  color: var(--dim);
+}
+.round1 figcaption b {
+  color: var(--ink);
+  font-weight: 650;
+}
+.round1 figcaption span:nth-child(2) {
+  margin-right: auto;
+}
+.round1 figcaption svg {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: 6px;
+}
+.round1 > div > svg {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  overflow: visible;
+}
+.round1 .grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.round1 text {
+  font: 500 14px/1 var(--m);
+  fill: var(--dim);
+}
+.round1 .line {
+  fill: none;
+  stroke: var(--rl);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  opacity: 0.42;
+}
+.round1 .yes {
+  fill: var(--rl);
+}
+.round1 .ring {
+  fill: var(--panel);
+  stroke: var(--ink);
+  stroke-width: 1.7;
+}
+.round1 .half {
+  fill: var(--rl);
+}
+.round1 .cross {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.round1 .hit {
+  fill: transparent;
+}
+.round1 g:hover .yes,
+.round1 g:hover .ring {
+  stroke: var(--you);
+  stroke-width: 2.4;
+}
+.calib {
+  width: 100%;
+  margin-top: 18px;
+}
+.cbars {
+  display: flex;
+  gap: 16px;
+  height: 170px;
+  margin-top: 10px;
+  max-width: 460px;
+}
+.cbars div {
+  flex: 1;
+  position: relative;
+  padding-bottom: 22px;
+  display: flex;
+  align-items: flex-end;
+}
+.cbars .t {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 22px;
+  border-top: 2px dashed var(--dim);
+  max-height: calc(100% - 22px);
+}
+.cbars .v {
+  width: 24px;
+  margin: 0 auto;
+  background: #3987e5;
+  border-radius: 4px 4px 0 0;
+  max-height: calc(100% - 22px);
+}
+.cbars small {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+.miss li {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 16.5px;
+  line-height: 1.48;
+}
+.proof {
+  margin-top: 22px;
+  padding: 14px 17px;
+  background: var(--panel2);
+  border-radius: 5px;
+  font-size: 16px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (max-height: 660px), (max-width: 900px) {
+  :where(.dpage) .dhead {
+    padding-block: calc(8 * var(--s));
+    gap: 8px 16px;
+  }
+  :where(.dpage) .dfoot {
+    min-height: calc(82 * var(--s));
+    padding-bottom: calc(12 * var(--s));
+  }
+  :where(.dpage) .opts.two,
+  :where(.dpage) .opts.six {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  :where(.dpage) .opts.six {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  :where(.dpage) .code {
+    gap: calc(30 * var(--s));
+  }
+  :where(.dpage) .mmlog li {
+    height: calc(36 * var(--s));
+  }
+  :where(.dpage) .lcols {
+    gap: calc(24 * var(--s));
+  }
+}
+@media (max-width: 760px) and (min-height: 700px) {
+  :where(.dpage) .lcols,
+  :where(.dpage) .code {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.dpage) .mmlog {
+    width: var(--log);
+    margin: 0 auto;
+  }
+  .d-matrices .board {
+    flex-direction: column;
+    --h: min(46cqh, 90cqw);
+  }
+  :where(.dpage) .opts.mxo {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  .d-turn .board,
+  .d-fold .board {
+    flex-direction: column;
+    --h: min(42cqh, 80cqw);
+  }
+  :where(.dpage) .read {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+}
+/* as narrow as a phone: the lights get a row of their own, and Next goes below what you hear back */
+@media (max-width: 620px) {
+  :where(.dpage) .dhead {
+    flex-wrap: wrap;
+    padding-inline: calc(16 * var(--s));
+  }
+  :where(.dpage) .dhead span {
+    display: none;
+  }
+  :where(.dpage) .dhead b {
+    font-size: min(calc(21 * var(--s)), 4.7vw);
+  }
+  :where(.dpage) .gauge {
+    display: none;
+  }
+  :where(.dpage) .symkey,
+  :where(.dpage) .sympad,
+  :where(.dpage) .swatches,
+  :where(.dpage) .ordered,
+  :where(.dpage) .sides {
+    flex-wrap: wrap;
+  }
+  :where(.dpage) .loc b {
+    font-size: min(calc(58 * var(--s)), 9.4vw);
+  }
+  :where(.dpage) .truth {
+    font-size: min(calc(17 * var(--s)), 3.6vw);
+  }
+  :where(.dpage) .truth th,
+  :where(.dpage) .truth td {
+    padding: calc(5 * var(--s)) 1.4vw;
+  }
+  :where(.dpage) .truth thead th {
+    font-size: min(calc(15.5 * var(--s)), 3.2vw);
+  }
+  :where(.dpage) .face1.pair {
+    column-gap: 3vw;
+  }
+  :where(.dpage) .pair .frame1 {
+    height: min(44cqh, 39cqw);
+  }
+  :where(.dpage) .track em {
+    display: none;
+  }
+  :where(.dpage) .track {
+    --tu: min(calc(18 * var(--s)), 84vw / var(--n, 1));
+    order: 3;
+    flex: 1 0 100%;
+    justify-content: center;
+  }
+  :where(.dpage) .track.many,
+  :where(.dpage) .track.secs {
+    --tu: min(calc(9.5 * var(--s)), 84vw / var(--n, 1));
+  }
+  :where(.dpage) .board {
+    padding-inline: calc(14 * var(--s));
+  }
+  :where(.dpage) .dfoot {
+    grid-template-columns: minmax(0, 1fr);
+    gap: calc(12 * var(--s));
+    width: calc(100% - 32 * var(--s));
+  }
+  .dpage .nx {
+    grid-column: 1;
+    justify-self: center;
+  }
+  :where(.dpage) .numform {
+    flex-wrap: wrap;
+  }
+  .dpage input[type='text'],
+  .dpage input.wordin {
+    width: min(100%, calc(210 * var(--s)));
+  }
+  :where(.dpage) .opts.four,
+  :where(.dpage) .opts.six {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

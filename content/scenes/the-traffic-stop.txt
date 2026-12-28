@@ -1,0 +1,409 @@
+title: The Traffic Stop
+id: the-traffic-stop
+region: tpj
+role: citizen
+level: 3
+minutes: 6
+skills: perspective, calm, limits, candor
+cast: officer(Officer Brandt: uniform light), dev
+playing: tunde
+set: car, night
+notes: A police stop of a Black driver. Fear, no violence. There is no option that makes it not happen.
+logline: In this one you're Tunde. You're driving your friend Dev home, you get pulled over, and he doesn't get why you're being so careful.
+before: You're Tunde. You're 35, you work in sales, and you're Black. You just had dinner with your friend Dev, and you're driving him home. You've been pulled over ten times before tonight. Dev isn't Black, and you've never told him about any of those. It never came up.
+goal: You want to get Dev home, and then you want to get home too.
+principle: Some situations don't have a right answer
+why: In one study, living it in first person in a VR headset stuck with people longer than imagining it. A regular screen did less (Herrera, 2018). There's no score here, because there wasn't a right answer. Every choice protected something and cost you something. None of them is the reason you got stopped.
+takeaway: You can do every single thing right and still have to go through it.
+mission: Ask somebody whose life isn't like yours what they do automatically that you've never had to think about. Then just listen.
+ifthen: When a friend tells me what something was like for them | I'll ask one question before I explain anything
+---
+
+== start
+(wide)
+SPARE DEV
+rude hurt: Dude. What'd I do?
+huh confused: What?
+nice warm: Yeah. Yeah, no, same, man.
+ask nervous: I don't know, man. I really don't know.
+joke nervous: How are you making jokes right now?
+off confused: Wait, what are you talking about?
+quiet nervous: Tunde? You good?
+--
+DEV happy: No, but Tunde, who puts lime in a soup? Like, I'm gonna be thinking about that soup all week.
+[sound siren]
+[show policecar outside]
+> There are police lights behind you, and they're for you.
+DEV annoyed: Are you serious? That light was totally green! Like, what did you even do?
+> You didn't do anything. Your heart's already going really fast.
+[car park]
+GUT hands on the wheel | grab your papers | look at Dev | swear
+? You've pulled over, and there's a cop walking up to your window. You've got maybe twenty seconds. What do you do?
+* "Dev, don't say anything, okay? Please. Just let me talk." <boundary>
+  ~ let me do the talking | stay quiet dev | don't joke with him | dude please don't say anything
+  = candor 2, calm 1, limits 2; dev +1; +warned
+  DEV confused: Okay. Wait, why are you... okay. Okay.
+  # You only had twenty seconds, and you had to use some of them on Dev. He's not the one in trouble, and you still have to think about him too.
+* Get your registration out so it's ready. <act>
+  ~ open the glovebox | get my papers | reach for my license | grab the registration
+  = calm 2, focus 2; +reached
+  > You lean over Dev and open the glove box, and all of a sudden there's a flashlight on you.
+  OFFICER stern: Hands! Let me see your hands! Both of them!
+  > You put them on the wheel.
+  # You were just getting the paperwork ready. Dev could do that without even thinking about it, and you can't.
+* Inside light on, window down, both hands on top of the wheel. <act>
+  ~ I put my hands where he can see them | hands at ten and two | turn on the interior light | hands on the wheel
+  = calm 3, focus 2; +routine
+  DEV confused: Why are you holding the wheel like that?
+  # You've got a whole routine for this. Your dad taught it to you in a parked car when you were sixteen, and he made you do it twice.
+* Text your friend Thandi where you are. <invite>
+  ~ send my location | text my lawyer friend | let someone know | share my location with somebody
+  = limits 3, calm 2; +texted
+  [show phone front]
+  > Thandi's a lawyer. You type "got pulled over, Penn and Fifth," and you leave your phone up on the dash.
+  # Now somebody knows where you are. You shouldn't have to think about that on the way home from dinner, but you do.
+--
+
+== window
+[OFFICER enter]
+(over OFFICER)
+[music tense]
+[OFFICER lean]
+{reached} > He leans down to your window, and he keeps his light on your hands.
+{routine} > He looks at your hands first, and then he looks at your face.
+{warned} > Dev's staring straight ahead. He's got his mouth shut really tight.
+{texted} > Your phone lights up on the dash. "which corner??" It's Thandi. He reads it, and so do you.
+OFFICER neutral: Evening, sir. Is this your vehicle?
+> It's a nice car, and you're Black. You know why he's asking.
+? He asked if this is your car, and he didn't say why he stopped you. What do you say?
+* "Yes, sir. It's registered to me." <comply>
+  ~ yes sir | yes it's mine | yes it is my car | yes officer
+  = calm 3, limits 2
+  OFFICER neutral: Okay, I'm gonna need your license and registration.
+  # You've got a voice you use for this. It's a little higher than your real one, and you hate it. You use it because it helps you get home.
+* "It is, yeah. Can I ask why you pulled me over?" <ask>
+  ~ why was I pulled over | what's the reason for the stop | what did I do | can you tell me why you stopped me
+  = candor 2, limits 3; +asked_why, +tense
+  > He looks at you a little longer than he needs to.
+  OFFICER cold: We'll get to that. License and registration.
+  # You're allowed to ask that. You were also watching his face the whole time, to see what it was going to cost you.
+* "Would you ask him that if he was driving?" <confront>
+  ~ would you ask a white man that | why wouldn't it be mine | you wouldn't say that to him | why, does it not look like my car
+  = candor 2, courage 3; +pushed, +tense
+  > You nod over at Dev. Nobody says anything.
+  OFFICER cold: I'm asking you, sir.
+  > You tell him yes, it's your car. He wants your license and registration.
+  # It's a fair question. His hand also went to his belt. That's not on you, but you're the only one in this car who has to think about it.
+* "Yeah, it's mine. My license is in my jacket. I'm gonna reach in and get it, okay?" <inform>
+  ~ I'm moving slowly | I'll tell you before I move | my license is in my pocket, may I | I'm reaching for my wallet
+  = calm 2, focus 2
+  OFFICER neutral: Go ahead. Nice and slow for me.
+  # You just told a stranger what your own hands were about to do. Dev's staring at you. He's never had to do that.
+--
+
+== vouch
+{pushed} > He takes your license back to his car. A minute later there's a second police car behind the first one.
+{asked_why} > He takes your license back to his car, and he still hasn't told you why.
+{!pushed & !asked_why} > He takes your license back to his car.
+[OFFICER exit]
+{!warned} > Dev waits till he's gone, and then he leans over.
+{warned} > Dev waits till he's gone, and he still whispers.
+{warned} DEV anxious: See, I didn't say anything, I'm not saying anything.
+{!tense} DEV annoyed: This is so stupid. When he comes back I'm gonna tell him you're, like, a sales director.
+{tense} DEV annoyed: He didn't even say why! No, I'm filming this. Where's my phone?
+{tense} > He starts digging around in his jacket. You can see the cop's flashlight in the mirror.
+{!tense} ? Dev's going to tell the cop you've got a good job. What do you say?
+* "No. Do not do that." <refuse>
+  ~ please don't | no | that won't help | dude no
+  = limits 2, calm 2; dev +1; +hushed
+  DEV confused: What? I'm just trying to help.
+  YOU: I know. I know you are.
+  # He was trying to help, and you still had to stop him. And then you were nice to him about it, which is one more thing you had to do.
+* Laugh. "Sure. Tell him about the soup, too." <joke>
+  ~ yeah tell him I have a parking spot | go ahead | haha | lol sure
+  = calm 3, perspective 2; dev +1
+  [DEV laugh]
+  DEV relieved: Okay, I'm definitely telling him about the soup.
+  # You made him feel better, and you're good at that. You're the one who got pulled over, and you're still taking care of him.
+* "He doesn't care what my job is, Dev. He sees a Black guy in a nice car." <honest>
+  ~ he doesn't care about my job | that's not why he stopped me | it's because I'm black | you know why he stopped me
+  = candor 3, perspective 2; dev +2; +said_it, +hushed
+  > Dev looks in the side mirror, and then he looks down at his hands.
+  DEV ashamed: Oh.
+  # You said it one time, and that's enough. You don't owe him the longer version, tonight or any other night.
+* Don't say anything. Watch the mirror. <withdraw>
+  ~ I ignore him | I don't answer | I keep my eyes on the officer | say nothing
+  = calm 3, focus 2
+  > You can hear the officer's radio. You're counting the seconds in between.
+  # You only had so much attention, and you put it on the guy with the gun. That's not rude.
+--
+{tense} ? Dev's got one hand in his jacket, looking for his phone, so he can film it. What do you say?
+* "Dev. Take your hand out of your jacket. Slow." <refuse>
+  ~ stop moving | don't reach for anything | get your hand out of there | leave the phone alone, dev
+  = limits 2, calm 2; dev +0; +hushed, +hands_out
+  > He does it really slowly. Then he looks at his own hand for a while.
+  DEV nervous: Okay. Okay, okay.
+  # He's allowed to film, and so are you. But he was digging around in his jacket with a cop behind him, and he'd never had to think about what that looks like.
+* "Okay. Put it on the dash and don't touch it." <act>
+  ~ film it but leave it there | set it up on the dashboard | record it, hands off though | put the phone up where he can see it
+  = courage 3, focus 2; dev +1; +hushed, +filming, +on_dash
+  [show phone front]
+  > He leans it against the windshield. There's a little red light on it.
+  # Now there's going to be a video. There's also going to be a guy with a gun who knows there's a video. You had about four seconds to figure out which one you wanted.
+* "You can do that. I can't." <honest>
+  ~ it's different for you | if I did that I'd get shot | must be nice | you get to reach for things, I don't
+  = candor 3, perspective 2; dev +2; +said_it, +hushed
+  > Dev stops with his hand still in his jacket. Then he takes it out, and there's nothing in it.
+  DEV ashamed: Oh.
+  # It's six words, and that's all of it. You don't owe him the longer version, tonight or any other night.
+* Don't say anything. Watch the mirror. <withdraw>
+  ~ I ignore him | I don't answer | I keep my eyes on the officer | say nothing
+  = calm 3, focus 2; +hushed, +filming, +from_lap
+  [show phone hand DEV]
+  > He finds it, and he holds it down between his knees with the camera pointing up. Mostly it's going to be a video of your roof.
+  # You only had so much attention, and you put it on the guy with the gun. That's not rude.
+--
+
+== flashlight
+{!pushed} > It's about ten minutes. Then you see him in the mirror, walking back.
+{pushed} > It's about twenty minutes, and it didn't need to be. When he comes back, he's not calling you sir anymore.
+[show bag back]
+[OFFICER enter]
+{!hushed} DEV nervous: He's a sales director, just so you know.
+{!hushed} OFFICER to DEV cold: I'm not talking to you.
+{hushed & !filming} > Dev opens his mouth, and he looks at you, and he closes it again. The flashlight goes over the back seat, and your gym bag, and then you. It stays on you.
+{on_dash} > The flashlight goes straight to the little red light on the dash. He looks at it for a while. When he talks again he's a lot more polite, and he stands a lot further back. The light goes over your gym bag, and then it stays on you.
+{from_lap} > The flashlight goes over the back seat, and your gym bag, and Dev's knees. It stops there for a second. Then it goes to you, and it stays on you.
+{!hushed} > The flashlight stays on Dev for a second. Then it goes over the back seat, and your gym bag, and it comes back to you. It stays on you.
+HOLD 8 He's got the flashlight right on you. Can you keep both hands on the wheel and not move? | You kept your hands on the wheel. | You went to wipe your face. | Wipe your face
+held:
+  = calm 3, focus 2
+  > Your left hand wants to shake. You push it into the wheel.
+  # That was only eight seconds. This is the eleventh time you've been pulled over, so you've had a lot of practice.
+left:
+  = calm 2, focus 1
+  > You go to wipe your face. The flashlight jumps to your hand, and it stays there.
+  # Your face itched. That's all that happened.
+--
+{!on_dash} OFFICER neutral: What's in the bag back there?
+{!on_dash} YOU: That's just gym stuff.
+{!on_dash} OFFICER neutral: You mind if I take a look?
+{!on_dash} ? It's shoes and a towel, and he's asking, so you're allowed to say no. What do you say?
+* "No, that's fine, it's not even zipped." <comply>
+  ~ go ahead | sure, take a look | I don't mind | yeah it's open
+  = calm 3, focus 1; +searched
+  > He opens the back door. He takes out your shoes, and your towel, and your water bottle, and he smells the bottle. He leaves all of it on the seat.
+  # You didn't have to say yes, and he didn't mention that. It was the fastest way home, so you took it. People who know every one of their rights do that too.
+* "I'd rather you didn't, I'm just trying to get him home." <refuse>
+  ~ no, I don't want you to | I do mind, actually | I don't consent to a search | no sir, I'd rather not
+  = limits 3, courage 2; +refused
+  OFFICER cold: Okay. Then you're gonna sit tight for me.
+  [OFFICER exit]
+  > He goes back to his car. It's another twenty-five minutes, and nobody tells you what you're waiting for. He never does open the bag.
+  [OFFICER enter]
+  # You're allowed to say no to that, and you did. It also cost you twenty-five minutes, and nobody ever told you what for.
+* "What are you looking for? Maybe I can just tell you." <ask>
+  ~ what are you looking for | why do you need to see it | is there something you want to know | why my bag
+  = candor 2, limits 2, calm 1; +asked_what
+  OFFICER neutral: I'm just having a look.
+  > He leans in behind your head and shines the light on the bag for a long time. He doesn't touch it.
+  # It's a normal question, and he didn't answer it. You also never said yes, and you both noticed.
+* "I can hold it up for you. I'm gonna reach back there real slow, okay?" <inform>
+  ~ I'll show you myself | I'll open it for you, slowly | let me get it, I'm moving slow | I can show you what's in it
+  = calm 2, focus 2; +held_up
+  > So you hold up your shoes for him, and then your towel, with a light in your face. Dev looks out his window the whole time.
+  # Nobody went through your stuff. You did it for him. It's the one you could live with tonight.
+--
+{on_dash} OFFICER neutral: Is that thing on?
+{on_dash} ? He's looking at Dev's phone. The little red light's on. What do you say?
+* "Yes, sir. It's recording." <honest>
+  ~ yeah, it's on | we're filming, yes | that's right, it's on | it's been on the whole time
+  = candor 3, courage 2; +on_tape
+  OFFICER cold: That's fine. I've got one, too.
+  > He taps the thing on his chest. Then he looks at your gym bag, and he looks at the phone, and he doesn't ask about the bag.
+  # You're allowed to film, and you said so out loud. Your voice went up when you said it. You'll hear that later.
+* "It's his. I can have him turn it off." <appease>
+  ~ I'll make him stop | he'll turn it off, sir | sorry about that, dev, turn it off | we don't have to film
+  = calm 3, limits 1; +turned_off
+  OFFICER neutral: I'd appreciate that.
+  [show phone hand DEV]
+  > Dev looks at you, and he turns it off. It makes a little sound.
+  # You wanted it to be over, and that's one way to get there. Nobody gets to tell you it was the wrong one.
+* "Is that a problem?" <confront>
+  ~ we're allowed to film | does that bother you | is there a reason you're asking | why, is that not okay
+  = courage 3, limits 2; +took_longer
+  OFFICER cold: Not for me.
+  > He walks around your whole car and checks everything. Lights, tires, stickers. It's fifteen more minutes. He does it really slowly, right where the camera can see.
+  # It isn't one, and you both know that. He couldn't say so, so he took his time instead.
+* Don't answer. Let Dev do it. <wait>
+  ~ say nothing | look at dev | I stay quiet | let him explain
+  = calm 3, focus 2; dev +1; +dev_hands
+  DEV nervous: It's mine. It's me, I'm the one doing it.
+  > The flashlight goes to Dev and stays there. He puts both his hands up. Nobody asked him to.
+  # You've answered everything else tonight. For about ten seconds he found out what that light feels like.
+--
+{asked_why} OFFICER neutral: So you asked why I stopped you. We got a call about a gray sedan. I see now yours is more of a blue.
+{!asked_why} OFFICER neutral: So we got a call about a gray sedan. I see now yours is more of a blue.
+> Your car's blue. It's really obviously blue.
+OFFICER warm: All right, you're all set. You guys drive safe tonight.
+{!pushed} > He hands you your license, and you hear yourself say, "Thank you, officer."
+{pushed} > He holds your license a little too far away from the window, so you have to reach for it. You hear yourself say, "Thank you, officer."
+
+== after
+[OFFICER exit]
+[music dark]
+(close DEV)
+[hide policecar]
+[car drive]
+{!pushed} > You drive four miles an hour under the speed limit. Nobody says anything for two blocks.
+{pushed} > The second police car follows you for six blocks. You use your turn signal for everything. Then it turns off.
+{searched} > Your water bottle's rolling around on the floor in the back. You don't stop to get it.
+{refused} > It's after eleven. You left the restaurant at ten.
+{asked_what} > You never did find out what he was looking for.
+{held_up} > You've still got your gym towel in your lap.
+{turned_off} > Dev keeps looking at his phone. He doesn't say anything about it.
+{on_tape} [show phone hand DEV]
+{on_tape} > The little red light's still on. Dev reaches over and turns it off.
+{took_longer} > It's after eleven. You left the restaurant at ten.
+{dev_hands} > Dev's hands are still up. You tell him he can put them down.
+{texted} [show phone front]
+{texted} > Your phone keeps lighting up on the dash. It's Thandi. "You ok?" "You ok??" "Tunde."
+DEV relieved: Okay, well, that wasn't that bad. I mean, he was just doing his job, right?
+{said_it & !tense} > You already told him why you got stopped.
+{said_it & tense} > You already told him it's different for you.
+?key Dev just said the guy was only doing his job, and it's ten more minutes to his place. What do you say to him?
+* "Yeah. So are you gonna try and make that soup, or what?" <deflect>
+  ~ yeah | I guess | sure | mm-hm, anyway | yeah, he was fine
+  = calm 3, limits 3
+  DEV happy: Dude, I already looked up the recipe. It's like nine limes.
+  # You're worn out, and that got you a quiet ride. It also means you're the only one in this car who knows what that was, same as the other ten times.
+  -> quiet
+* "How many times have you been pulled over like that?" <ask>
+  ~ when were you last stopped | has that ever happened to you | how often do you get pulled over
+  = perspective 3, candor 3; dev +2; +counted
+  > He starts to answer, and then he actually thinks about it.
+  DEV thoughtful: I got a speeding ticket once, in like college. And I was definitely speeding.
+  # You didn't have to tell him anything. He did the counting himself, and he's going to remember what he came up with.
+* Hold out your hand. "Feel this." <disclose>
+  ~ I'm shaking | I was scared | look at my hands | feel my hand
+  = candor 3, courage 3; dev +3; +hand
+  > He takes your hand. It's freezing, and it won't stop shaking.
+  DEV shocked: Dude, you were so calm, though.
+  YOU: No, I was being careful.
+  DEV anxious: Okay. No, okay, pull over. I'm driving.
+  # You showed him the part you usually deal with by yourself. Nobody gets to ask you for that. You decided to.
+* "You really have no idea, do you?" <confront>
+  ~ you don't get it | you'll never understand | are you serious | are you kidding me
+  = candor 3, courage 2; dev -1; +mad
+  DEV hurt: Hey, I'm on your side!
+  # You're allowed to be mad at the guy who got to be fine the whole time. You didn't soften it for him, and you don't have to.
+--
+
+== teach
+{hand} [set car night]
+{hand} [DEV drive]
+{hand} > You switched seats. He's driving your car with both hands on the wheel, and he keeps looking up at the mirror.
+{counted} > You're almost at his place. He hasn't said anything for a while, and that's not like him.
+{mad} > Nobody says anything for about a mile. You turn onto his street.
+DEV ashamed: Okay, so what was I supposed to do? Like, back there?
+? He just asked you what he should've done back there. It's late, and you're really tired. What do you say?
+* "Keep your hands still, watch him, and remember what he says." <inform>
+  ~ be a witness | stay quiet and remember everything | take notes | write down what he says
+  = candor 3, perspective 2; dev +2; +told
+  {!hand} [DEV text]
+  DEV thoughtful: Okay. So his name tag said Brandt, and he said gray, and this car's blue. What time was that?
+  {!hand} > He's typing it all into his phone.
+  {hand} > He makes you type it into his phone, because he's driving.
+  # That's something he can actually do. A lot of friends want to help and don't know how, so you told him. You didn't have to.
+* "I can't do the whole explaining thing tonight." <boundary>
+  ~ not tonight | just look it up | I'm too tired to explain | I don't want to teach a class right now
+  = limits 3, candor 2; dev +1; +not_tonight
+  DEV thoughtful: Yeah. No, that's fair, I'll go look it up. I'm bringing you soup tomorrow, though.
+  # It's not your job to teach him this, and it's really not your job tonight.
+* "Nothing. You did fine. Don't worry about it." <minimize>
+  ~ don't worry about it | it's not your problem | nothing you could do | you're good
+  = calm 3, limits 1; dev +0; +did_fine
+  DEV relieved: Okay, cool, okay.
+  # You had maybe one sentence left in you, and you used it on making him feel better. You do that a lot.
+* "You could've not said he was just doing his job." <honest>
+  ~ don't defend him | you shouldn't have said that | not make excuses for him | don't tell me he was doing his job
+  = candor 3, courage 2; dev +2; +told_off
+  > He nods for a while.
+  DEV ashamed: Yeah. No, that was... yeah. I'm sorry.
+  # You told him the exact thing that bothered you, and it's something he can fix.
+--
+{hand} -> couch
+{mad} -> pot
+-> eleven
+
+== eleven
+> You pull up at his place. He gets out, and then he leans back in the window.
+DEV thoughtful: Wait, how many times has that happened to you?
+YOU: Like eleven.
+{did_suspicious_person} > That's only in a car. You're not counting the night you walked up a friend's street with a casserole dish.
+DEV thoughtful: So that's eleven, and I've got one, and I was literally speeding.
+{!hushed} DEV embarrassed: I'm sorry about the sales director thing, that was so dumb.
+{said_it & !tense} DEV embarrassed: I'm sorry about the sales director thing, that was so dumb.
+{on_dash & !turned_off} [show phone hand DEV]
+{on_dash & !turned_off} > He's got nineteen minutes of video. He holds it out to you. You're so calm in it. You watch about four seconds, and you give it back.
+{turned_off} > He's got four minutes of video. It stops right where you said you'd have him turn it off.
+{from_lap} > He's got nineteen minutes of video, and it's mostly your roof. You can hear all of it, though.
+{hands_out} [show phone hand DEV]
+{hands_out} > He's got his phone in his hand now. He looks at it, and he puts it back in his jacket, really slowly.
+{hands_out} [hide phone]
+{told} > By the time you get home he's sent you all of it. The name, the time, gray, blue. You don't know what you'd do with it, and you don't delete it.
+{not_tonight} > The next day there's soup outside your door. He made it himself, and it's really bad.
+{did_fine} DEV thoughtful: I didn't do fine, by the way, you don't have to say that.
+{told_off} > He doesn't say good night right away. He looks like he wants to say sorry again, and he doesn't make you listen to it.
+{texted} > Before you drive off, you text Thandi back. "im ok. going home." She calls you anyway.
+LATER: He's got a lot of questions after that. He asks you about it at lunch, and in the car, and one time at the movies. Some days you answer him. Some days you say, "Not today," and he goes, "Yeah. Okay."
+END Dev knows it was eleven times
+
+== couch
+[set livingroom night]
+[DEV lie]
+> He drove you all the way home. So now he's on your couch with his shoes on, because he doesn't have a car.
+{filming} > The video's still on his phone. "Do you want me to delete it?" he says. You tell him you don't know yet.
+{hands_out} [show keys table]
+{hands_out} [show phone table]
+{hands_out} > He took everything out of his jacket before he lay down. It's all on your table, in a row. Keys, phone, wallet, gum.
+DEV tired: Wake me up if you can't sleep, okay? I'm serious. Wake me up.
+{told} [show phone table]
+{told} > The note's still open on his phone. "Brandt. said gray. car is BLUE." He underlined blue.
+{not_tonight} DEV tired: I'm looking all that stuff up tomorrow, I didn't forget.
+{did_fine} DEV tired: I didn't do fine, though. But thanks.
+{told_off} > He said sorry two more times on the way here. You told him he could stop.
+{texted} > You text Thandi back. "im ok. dev's here." She calls you anyway.
+> He's asleep in about four minutes.
+LATER: You're up till three. You can hear him snoring, and it helps a little. In the morning he burns some eggs and asks how many times it's been, and you tell him.
+END Dev slept on your couch
+
+== pot
+[set porch day]
+[sound knock]
+[show dish hand DEV]
+[DEV enter]
+> You didn't really say good night. It's noon the next day, and he's at your door with a pot.
+DEV embarrassed: So I tried to make the soup. It's bad. I put in like nine limes.
+{told} DEV ashamed: I wrote it all down, too, what he said, just in case you want it.
+{not_tonight} DEV ashamed: I looked it up, like I said, I was up till like three.
+{did_fine} DEV ashamed: You said I did fine, but then I looked it up, and I really didn't.
+{told_off} DEV ashamed: I'm not gonna say anything about anybody's job, okay?
+{filming} DEV ashamed: And I still have the video. I didn't put it anywhere, I swear.
+{texted} > Thandi already called you twice this morning. She was mad enough for both of you.
+> You let him in. You don't tell him it's fine, and he doesn't ask you to.
+LATER: You're kind of short with him till about Wednesday. He keeps showing up anyway. He doesn't say he's on your side again.
+END You didn't act like it was fine
+
+== quiet
+> You pull up at his place. He gets out, and he taps on the roof twice.
+DEV warm: Text me when you get home, okay?
+> He says that to everybody. You sit there for a minute. When you get home, you text him.
+{searched} > You put your gym stuff back in the bag, one thing at a time.
+{filming} > Dev sends you the video. You don't open it, and you don't delete it.
+{hands_out} > You take your own phone out of your jacket. You notice you're doing it slowly, and you're in your own kitchen.
+{texted} > You text Thandi, too. She wants to talk about it. You tell her tomorrow.
+{did_suspicious_person} > You didn't tell him about the night with the casserole dish, either.
+> You're still awake at three. You can hear yourself saying it. "Thank you, officer."
+LATER: You don't tell anybody at work. Somebody asks how your weekend was, and you say you had some really good soup.
+END You don't tell anybody at work

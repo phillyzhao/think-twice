@@ -1,0 +1,102 @@
+title: Sarah
+id: quick-coffee-name
+region: hippocampus
+role: boss
+level: 2
+minutes: 2
+quick: yes
+skills: notice, perspective, courage
+cast: farah, hollis
+set: cafe, morning
+notes: none
+logline: The coffee place calls Farah "Sarah," and she lets them. Then somebody who matters does it.
+before: Farah works for you, and she's the best person on your team. You two got here early to go over the big meeting at ten. She's nervous about it, and she'd never say so.
+goal: You want Farah to get credit for her work, and you don't want to put her on the spot.
+principle: Say the name in the next sentence
+why: Lots of people have a name they use for coffee, because it's quick and it doesn't matter. At work it does matter, and it's hard to correct somebody way above you. Somebody else can do it in half a second, just by saying the name right.
+takeaway: She gets to pick where she's Sarah. She didn't pick this one.
+mission: Think of somebody whose name gets messed up a lot. Next time, say it right, out loud, in front of the person who doesn't.
+ifthen: When somebody gets a person's name wrong | I'll use the right one in my next sentence
+---
+
+== start
+SPARE FARAH
+rude shocked: Um, wow.
+huh confused: Sorry, what?
+nice warm: Thanks. That's nice.
+ask amused: I don't know, I haven't had any coffee yet.
+joke amused: Okay, that's pretty good.
+off confused: Okay, I need coffee before I can answer that.
+quiet confused: What?
+--
+[show coffee hand FARAH]
+FARAH neutral: Oh, that's me.
+> The guy at the counter just yelled, "Sarah!" It says SARAH on her cup, too.
+FARAH amused: It's my coffee name, it goes faster that way.
+> You've heard people get it wrong at work, too. She never says anything.
+? Farah's worked for you for three years. What do you say?
+* "Does that bother you?" <ask>
+  ~ do you mind when they do that | isn't that annoying | are you okay with that | mine always comes out wrong, too
+  = notice 1, perspective 2, courage 0; farah +0
+  FARAH amused: I mean, it's coffee.
+  # It's a nice thing to ask. But she'd just told you. It's her idea, and it's faster.
+* "How long have you been Sarah?" <ask>
+  ~ when did you start doing that | why sarah | who came up with that | farah's not even that hard, though
+  = notice 2, perspective 1, courage 0; farah +1
+  FARAH amused: Since college, I think? There was this one guy who could not spell it.
+  # That was fun, and now you know a little story about her. You still don't know if she likes it anywhere else.
+* "Do you have one for work, too?" <ask>
+  ~ do you use it at the office | what about at work | do people at work get it right | which one do you want us to use
+  = notice 3, perspective 3, courage 0; farah +2; +asked
+  FARAH neutral: No, at work I kind of want people to get it right.
+  # You asked, and now you know. She's fine with it here, and she's not fine with it there.
+* "Want me to go tell them?" <fix>
+  ~ you should make them get it right | I'll go tell them | don't let them do that | let me fix that for you
+  = notice 0, perspective 0, courage 1; farah -1; +told
+  FARAH sarcastic: At seven in the morning, with a line?
+  # You'd really do it, too. But it's her name, so she gets to decide where it's worth it. A coffee line isn't.
+--
+[HOLLIS enter]
+HOLLIS warm: Good morning! And, uh, it's Sarah, right? I love what you did with that deck.
+> That's Hollis, your boss's boss. He read it off her cup.
+{asked} > Farah looks at you.
+{!asked} > Farah looks at her cup.
+?key Nobody's said anything yet. What do you say?
+* "It's Farah, actually." <honest>
+  ~ her name's farah | it's farah, not sarah | that's not her name | you mean farah
+  = notice 2, perspective 1, courage 3; farah +1; +fixed
+  HOLLIS embarrassed: Of course it is, I knew that!
+  # It needed to get said, and you said it in three words. Now he's busy being embarrassed, though, and he's not talking about her slides anymore.
+* "She did twenty slides in two days." <praise-work>
+  ~ she worked so hard on it | she stayed late all week for that | she's the best on my team | she did the whole thing
+  = notice 0, perspective 1, courage 0; farah -1
+  HOLLIS happy: Twenty slides! Sarah's a star!
+  # That was a really nice thing to say about her work. But you said "she," so now he's sure it's Sarah.
+* Look at Farah, and wait. <wait>
+  ~ let her correct him | say nothing, it's up to her | wait for her to say it | leave it to farah
+  = notice 1, perspective 2, courage 0; farah -1
+  > She doesn't say anything. "Keep it up, Sarah!" says Hollis.
+  # It is her name, and that's a good reason. But he's way above her, and you're the only other person standing there.
+* "That's all Farah, she's amazing." <praise-person>
+  ~ yeah, farah did the whole thing | farah's the one who made it | farah wrote every slide | it's farah's deck
+  = notice 3, perspective 3, courage 2; farah +3; +fixed
+  HOLLIS surprised: Farah, right, right! Well, great job, Farah.
+  # He heard it, and he fixed it, and nobody had to stop and talk about it. And she got to hear you say it.
+--
+[HOLLIS exit]
+{fixed & told} -> that
+{fixed} -> relieved
+
+== sarah
+> At ten o'clock he stands up in front of forty people and thanks Sarah.
+END He thanked Sarah
+
+== relieved
+FARAH relieved: I never know when to say it, and then it's been, like, a year.
+> At ten o'clock he stands up in front of forty people, and he gets it right.
+END He got it right
+
+== that
+FARAH neutral: See, that one I actually care about.
+> She drinks her coffee. It still says SARAH.
+END That's the one she cares about

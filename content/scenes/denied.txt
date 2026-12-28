@@ -1,0 +1,262 @@
+title: Denied
+id: denied
+region: parietal
+role: citizen
+level: 2
+minutes: 5
+skills: calm, notice, number, reasoning
+cast: cal, clerk(Yvonne: she gray glasses)
+set: kitchen, evening
+notes: none
+logline: Your insurance won't pay for your son's broken wrist. You finally got a real person on the phone, and she's not allowed to help you.
+before: Cal broke his wrist at practice in September. The hospital sent you a bill for $2,340, and the insurance company turned it down. All the letter says is "service does not match patient information," and nobody you know can tell you what that means.
+goal: You want them to pay for it, and you never want to hear that hold music again.
+principle: Ask what they're allowed to answer
+why: The person on the phone didn't make the rules, and they usually can't tell you what to do. They can almost always tell you what's on the screen, though, if you ask for it. Some claims get turned down over something really small, like a typo. If that isn't it, most plans give you about six months to appeal.
+takeaway: She couldn't tell you what was wrong. So she asked you for the same thing twice.
+mission: The next time you're on the phone with a company, ask "What does it say on your screen?" Then get a reference number before you hang up.
+ifthen: When somebody says "I'm not able to help you with that" | I'll ask what they can tell me
+---
+
+== start
+[CAL sit]
+[show papers table]
+CAL bored: It's the same song. It's literally been the same song for like an hour.
+> That's your son. You've been waiting fifty-two minutes to ask your insurance why they won't cover his wrist. The last two times, it cut off.
+{close_cal} CAL playful: You want me to talk to them? I can do your voice.
+{far_cal} CAL cold: Can I go? You don't really need me for this.
+[CLERK call]
+CLERK neutral: Thank you for holding, this is Yvonne, on a recorded line. Can I get the patient's name and date of birth?
+> You give her Cal's. She types it, and then she stops.
+CLERK neutral: Okay. And can you give me that birthday one more time?
+> You say it again. It gets quiet.
+SPARE CLERK
+rude stern: Okay, I'm gonna ask you not to talk to me like that.
+huh confused: I'm sorry, you broke up a little there.
+nice warm: Well, thank you. I appreciate that.
+ask neutral: I'm not able to see that on my end.
+joke amused: Ha. Okay.
+off confused: I'm sorry, is that about the claim?
+quiet neutral: Hello? Are you still there?
+--
+? "And how can I help you today?" she says. You've got a real person. What do you say first?
+* "I've got the letter right here. Can you tell me what it means?" <ask>
+  ~ I'm calling about a denied claim | the letter doesn't say why | I want to know why you won't pay | can you explain this letter to me
+  = calm 2, reasoning 2; clerk +0
+  CLERK neutral: Okay, let me take a look at that for you.
+  # You said what you need, and nobody's upset. That works fine.
+* "Can I get your name first?" <ask>
+  ~ who am I speaking with | what's your name | I need your name for my notes | who is this
+  = reasoning 1, calm 2; clerk -1; +asked_name
+  CLERK tired: It's still Yvonne, hon.
+  # That's a good habit, and it helps if you have to call back. But she told you her name when she picked up, so now she thinks you weren't listening.
+* "Can I give you my number first?" <ask>
+  ~ can you call me back if this drops | if we get cut off, how do I get back to you | what if it hangs up on me again | is there an extension for you
+  = calm 2, notice 2, reasoning 2; clerk +2; +number
+  CLERK warm: I can't call out, hon. But I'll put your number in the notes here, so they'll have it.
+  # It cut off twice already, so you took care of that first. And she got to do something for you right away.
+* "I'll be honest, I'm on hour three of this and I'm kind of losing it." <disclose>
+  ~ do you know how long I've been waiting | nobody ever picks up over there | this is my third call | I'm so frustrated right now
+  = notice 1; clerk -2; +sour
+  CLERK neutral: I do apologize for the wait.
+  # It's true, and anybody would be. But she hears it about ninety times a day, and she says that same sentence every time.
+--
+{asked_name} > You write down "Yvonne." Then you tell her about the wrist, and the letter.
+{sour} > You tell her about the wrist, and the letter. She types all of it, and she doesn't say "okay" once.
+{number} CLERK warm: Okay, hon, so I do see that it was denied. And I'm not able to discuss the reason for that. I can only tell you what's on my screen.
+{!number} CLERK neutral: So I do see that it was denied. And I'm not able to discuss the reason for that. I can only tell you what's on my screen.
+? "I'm not able to discuss the reason," she says. What do you say?
+* "Okay. Who can discuss it, then?" <ask>
+  ~ let me talk to your supervisor | transfer me to somebody who can help | is there a manager | can I talk to somebody who can
+  = calm 1, reasoning 1; clerk -1
+  CLERK neutral: I can put you in line for a supervisor. Right now that's about ninety minutes.
+  CAL afraid: No. No, no, no.
+  # A lot of the time that's how you get somewhere. But she'd just told you what she can do, and you asked her for somebody else.
+* "Okay. So read it to me." <ask>
+  ~ what's on your screen | what can you tell me then | tell me exactly what you see | what does your screen say
+  = notice 3, reasoning 3; clerk +2; +boxes
+  CLERK thoughtful: So there's four boxes. Name, member number, birthday, and service. And one of them's red.
+  YOU: Which one?
+  CLERK neutral: I'm not able to say which one.
+  # She told you the one thing she can do, and you asked her to do it. Most people don't hear that part.
+* "Okay. What's the code for it?" <ask>
+  ~ give me the denial code | is there a code on the claim | what code did they use | what did they file it under
+  = reasoning 3, calm 1; clerk +0
+  CLERK tired: That'd be the reason, hon.
+  > Then she waits.
+  # That's a smart thing to ask, and some of them will tell you. But the code is the reason, and she'd just said she can't talk about the reason.
+* "Okay. Can you, like, cough if I get close?" <joke>
+  ~ blink twice if you can't talk | give me a hint | hot or cold | can you nod or something
+  = calm 3, notice 2; clerk +2; +cough
+  CLERK amused: Hon, this call is recorded.
+  [CAL laugh]
+  # You weren't mad, and you got that she isn't the one doing this to you. She's going to remember that in about four minutes.
+--
+
+== easy
+{!boxes} CAL confused: Why'd she ask for my birthday two times?
+{boxes} CAL confused: So one of them's wrong? Just tell her all of them again.
+{cough} > She's typing, and you're pretty sure she's smiling. You turn the bill over. "EASY PAY! Just 12 payments of $195!"
+{!cough & sour} > She's typing, and she isn't saying anything. You turn the bill over. "EASY PAY! Just 12 payments of $195!"
+{!cough & !sour} > She's typing. While you wait, you turn the bill over. "EASY PAY! Just 12 payments of $195!"
+{!cough} CAL neutral: That doesn't sound that bad. You could just do that, and then we could be done.
+{cough} CAL neutral: You could just do that one, and then you wouldn't have to be weird on the phone.
+CALC How much is 12 payments of $195 all together? | 2340 | dollars
+right:
+  = number 3
+  > It's $2,340. That's the whole bill. It's not a deal, it just takes a year.
+wrong:
+  = number 0; +off
+  [show phone hand CAL]
+  > You're pretty sure it's less than the bill. Cal does it on his phone and holds it up. It's $2,340. It's the same number.
+  # Twelve times 200 is 2,400. Take off 12 times 5, and that's 60. So it's $2,340, and that's the whole bill.
+--
+CLERK neutral: So is there anything else I can help you with today?
+{boxes} > Name, member number, birthday, service. One of them's red.
+{!boxes} > "Service does not match patient information." That's still all you've got.
+GUT yell | hang up | ask for the boss | ask one more thing
+?key She's about to end the call. What do you ask her?
+* "Yeah. Which wrist do you have on there?" <ask>
+  ~ what did the hospital put down for the wrist | what does it say for the service | is the service wrong | read me what the hospital sent
+  = reasoning 2, notice 1; clerk +0; +wrong_box
+  CLERK neutral: I have a closed fracture, left wrist.
+  CAL neutral: Yeah, that's right.
+  # That's a smart thing to check, and sometimes that's what it is. But she only made you say one thing twice, and it wasn't his wrist.
+* "Yeah. What birthday do you have for him?" <ask>
+  ~ is his birthday wrong | what date of birth is on the claim | can you read me the birthday you've got | why did you ask for his birthday twice
+  = notice 3, reasoning 3, calm 2; clerk +3; +birthday
+  {cough} > She coughs.
+  CLERK relieved: I have March third, nineteen eleven.
+  CAL shocked: Nineteen eleven? I'd be dead!
+  # She couldn't tell you what was wrong. So she asked you for it twice, and you noticed.
+* "Yeah. What member number do you have for him?" <ask>
+  ~ is our member number wrong | read me the member number | what's his ID number on there | can you check our policy number
+  = reasoning 2, notice 1; clerk +0; +wrong_box
+  > She reads it to you, really slowly. Cal holds up the card, and it's the same.
+  # That's a smart thing to check, and sometimes that's what it is. But she only made you say one thing twice, and it wasn't that.
+* "Yeah. What's the last day I can appeal this?" <ask>
+  ~ I want to file an appeal | how do I fight this | what's the process to appeal | can you send me the appeal form
+  = reasoning 3, calm 2; clerk +0; +appeal
+  CLERK neutral: You've got a hundred and eighty days from the letter. I can mail you the form, and then it can take up to sixty to hear back.
+  # That's your right, and a lot of the time it's a good idea. But it's slow, and she's been trying to tell you there's something faster.
+* "No, that's it. I'll do the twelve payments." <withdraw>
+  ~ forget it, I'll pay it | I'll just do the payments | I give up, I'll pay the bill | it's not worth it, I'll pay
+  = calm 1; clerk -1
+  CLERK thoughtful: Are you sure, hon?
+  # You were tired, and you wanted it to be over. That's kind of what the Easy Pay is for.
+--
+{birthday} -> wink
+{appeal} -> appeal
+{wrong_box} -> hold
+-> paid
+
+== wink
+CLERK calm: So I can't change that on my end. The hospital has to send it in again with the right one. And I didn't tell you that, cause I'm not able to advise you.
+{sour} -> bye
+CLERK neutral: Your reference number is four four seven one, K as in kite. Is there anything else?
+{number} > She puts that in the notes too, right next to your phone number.
+? She's not allowed to help you, and she just did, on a recorded line. What do you say?
+* "You just saved me two thousand dollars, Yvonne. Thank you." <honest>
+  ~ thank you, you're a lifesaver | I can't believe you found it | you really helped me, thank you | you have no idea what this means to me
+  = notice 1, calm 2; clerk +0
+  CLERK nervous: Well, I just read you what's on my screen.
+  # You meant it, and she heard it. She also had to say that for the recording.
+* "Oh. So that's why you asked me twice." <reflect>
+  ~ you were trying to tell me | you knew the whole time | I get it, you couldn't say it | why didn't you tell me
+  = notice 2; clerk -1
+  CLERK nervous: I was just verifying, hon.
+  # You got it, and she was hoping you would. But now you said it out loud, and somebody might listen to this call.
+* "Well, thanks for nothing, Yvonne." <joke>
+  ~ you were no help at all | wow, you couldn't help me one bit | thanks for not helping me | too bad you couldn't tell me anything
+  = notice 3, calm 3; clerk +3
+  CLERK amused: You have a good night, hon.
+  > You can hear that she's trying not to laugh.
+  # You said it so she'd be covered, and so she'd know. That's probably the nicest thing anybody told her all day.
+* "What's your boss's name? I wanna tell them about you." <praise-person>
+  ~ I'd like to compliment you to your manager | can I leave you a good review | who do I tell how great you were | you deserve a raise, let me tell somebody
+  = calm 1; clerk -2; +boss
+  CLERK afraid: Oh. No, no. That's really okay.
+  # That's such a nice thing to want to do. But the first thing her boss would do is listen to this call.
+--
+{boss} -> boss
+-> fixed
+
+== bye
+> She says there's nothing in here about the other two times you called.
+CLERK neutral: So is there anything else I can help you with today?
+? She says it really fast, and she's about to hang up. What do you say?
+* "No, that's it. And I'm sorry about before." <apologize>
+  ~ sorry about before | nope, I'm good, and sorry I was so cranky | sorry I got mad at you | I'm sorry, it's been a long day
+  = calm 2, notice 1; clerk +2
+  > "That's all right," she says. She sounds like she means it. "You have a good night."
+  # That was a nice thing to say, and she needed it. But she'd just told you there's no sign of your other two calls, and now there's no sign of this one.
+* "Is there, like, a number for this?" <ask>
+  ~ can I get a reference number | what's the case number | how do I prove we talked | give me something I can tell the hospital
+  = reasoning 3, notice 2; clerk +0; +asked_number
+  CLERK neutral: Your reference number is four four seven one, K as in kite. Is there anything else?
+  # She wasn't going to offer it, because of how this call started. You asked for it anyway, and everybody's going to want that number tomorrow.
+* "Can I get your last name, in case I call back?" <ask>
+  ~ what's your extension | who do I ask for next time | can I ask for you when I call | what's your full name
+  = reasoning 1, notice 1; clerk +0
+  > "We only do first names," she says. "You have a good night."
+  # You were thinking ahead, and that's smart. But there are a lot of Yvonnes over there, and you needed something they can look up.
+* "What time are you on tomorrow?" <ask>
+  ~ when do you work next | can I call back when you're there | are you there tomorrow | when's your shift
+  = calm 1, notice 1; clerk +1
+  > "I'm on at nine, but you get whoever picks up," she says. "You have a good night."
+  # You finally got somebody nice, so that makes sense. But whoever picks up won't know any of this. She just told you there's no sign you ever called.
+--
+{asked_number} -> asked
+-> nonumber
+
+== asked
+[CLERK exit]
+> You call the hospital in the morning, and you read them the number. It takes four minutes. Somebody typed a nineteen, and it should've been a twenty.
+CAL proud: So can I get, like, a senior discount?
+LATER: The new bill's $468. You pay it the same day. A week after that you get a survey. "Did Yvonne solve your problem?" You click yes. Then you think about that recorded line, and you go back and click no.
+END You asked for the number
+
+== fixed
+[CLERK exit]
+> You call the hospital in the morning. It takes four minutes. Somebody typed a nineteen, and it should've been a twenty.
+CAL proud: So can I get, like, a senior discount?
+LATER: The new bill's $468. You pay it the same day. A week after that you get a survey. "Did Yvonne solve your problem?" You click no, and you give her five stars.
+END Somebody typed the wrong year
+
+== boss
+[CLERK exit]
+> But if you ask, she has to put you through. "Hi, this is Yvonne's supervisor," a man says. "What exactly did she help you with?"
+CAL afraid: Hang up. Hang up, hang up.
+LATER: You hang up. The new bill's $468, so it worked. You call back one more time, because of a zip code, and you ask if Yvonne's there. "She's not on phones anymore," the guy says.
+END You tried to say something nice
+
+== nonumber
+[CLERK exit]
+> In the morning the hospital wants a reference number. So does everybody else. She never gave you one, and you didn't think of it till now.
+CAL bored: Oh my god. It's the same song.
+LATER: The new bill's $468. It takes you three more calls and most of your lunch breaks to get there.
+END You forgot to get the number
+
+== appeal
+[CLERK exit]
+> The form comes on Friday. It's nine pages, and they want a letter from a doctor.
+CAL confused: Page two's got my birthday wrong. It says nineteen eleven.
+> You look at it for a really long time.
+LATER: You circle it, and you mail in all nine pages. Now they've got sixty days to answer you. On Monday the hospital calls about the $2,340.
+END It was the birthday
+
+== hold
+> So it's not that. She says to have a good night, and in the morning the hospital says it's all fine on their end. So you call back.
+[CLERK exit]
+CAL numb: It's the same song.
+{number} > Forty minutes later it cuts off. This time there's a note with your name on it, so at least you don't have to start over.
+{!number} > Forty minutes later it cuts off.
+LATER: You get a supervisor on Thursday. He calls it "a data mismatch," and he tells you to appeal. When the form comes, it says Cal was born in 1911.
+END You were back on hold
+
+== paid
+[CLERK exit]
+> You fill out the Easy Pay. It takes two minutes. It's the easiest thing you've done all day.
+{off} > Cal's still holding up his phone with the number on it.
+LATER: The first $195 comes out on Friday. On Monday you take Cal in to get his wrist checked, and the lady at the desk looks at her screen, and then she looks at him. It says he was born in 1911. You've got eleven payments to go.
+END You took the twelve payments

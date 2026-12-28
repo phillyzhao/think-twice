@@ -1,0 +1,117 @@
+? He got in, and he hasn't looked at you yet. What do you say?
+1 ~ how was the chem test | got any homework | how'd you do in chem | did you turn in your project
+2 ~ i hand him a snack and start driving without saying anything | want a pretzel | i brought you food | here, eat something | there's a snack in the bag
+3 ~ Yep, let's go. Hey, bud. | k lets roll | just turn the radio on low and drive | Sure, we can go. I'm not gonna quiz you, you look wiped. Just tell me if you want heat or food. | Hi, honey. Sure, we're going. | Okay. | start the car and turn the radio on low | Yeah, let's get you home. Glad to see you. | yep, let's go | okay, buckle up | sure thing | just drive
+4 ~ Where's Wes? Is he not riding with us? | Where's Wes? | Where's Wes? Isn't he riding with us? | where's wes | is wes coming | does wes need a ride | do we need to wait for wes
+5 ~ why do you look like that | what's wrong | you look upset | something's bugging you
+CAL tired: I'm fine. It was just school.
+~ Hey. Rough day? | yo. long day? | Hey, bud. Yeah, we can go. Rough day? | k lets go. u good? | rough day | how was your day | how was school | long day
+CAL neutral: I don't care. You can pick.
+~ No homework talk today. You pick the music. | Sure thing, bud, we're going. No homework talk tonight, I'm too fried, you pick the music. | Sure. No homework talk today, you can just pick the music. | you pick the music | want some music | put something on | no homework talk today
+CAL tired: No, I'm good. I kinda just wanna go home.
+~ Are you hungry? Wanna stop somewhere? | Wanna hit the drive-thru on the way? | You wanna get fries before we go home? | wanna stop somewhere | want to get food | drive-thru | want some fries
+CAL tired: Hi. Okay. Can we go?
+~ Well hello to you too, sunshine. | Hi to you too. | I'm really glad to see you. | well hi to you too | good to see you | i missed you today | hello
+CAL annoyed: Nothing's going on. Can you just drive?
+~ Not yet. Take your hood down and tell me what's going on. | not till you talk to me | take your hood down | tell me what's going on
+CAL neutral: I just had some stuff to do.
+~ Why'd you have to stay late, anyway? | why'd you stay late | what did you stay after for | what were you doing at school so late
+
+? He's been way over by the wrestling room, and he's telling you about crackers. What do you say?
+1 ~ What were you doing over by the wrestling room? | Two? And what were you doing over by the wrestling room? | What were you doing all the way over by the wrestling room? | why were you by the wrestling room | what were you doing down there | who were you with over there | isn't that really far from the cafeteria
+2 ~ does it work on candy | does it give you two of everything | what else is in there | does it work on the drinks
+3 ~ does wes know about it | did you show wes | what does wes get | you and wes must love that
+4 ~ don't kick the machine | you're gonna get in trouble | there's cameras you know
+5 ~ Can I have one of those? | hold my hand out for a cracker | You're telling me there's a magic machine in that school and you're just now mentioning it? Hand one over, I haven't eaten since lunch. | wait for real? gimme one | Next time get me one. In fact, hand one over, I'm starving. | hold out my hand for a cracker | Okay, give me one, I haven't eaten since eleven. How'd you even figure that out, did you just walk up and kick it? | i hold out my hand for one | can i have one | give me a cracker | share with me | i'm starving, hand one over
+CAL neutral: Yeah. It doesn't work every time, though.
+~ Two? Seriously? That's a good deal. | Huh. That's lucky. | I like that you found the secret machine. | It gives you two? Okay, that's the best thing I've heard all day. | free snacks nice | two for one, nice | that's lucky | that's awesome | good find | free snacks
+CAL nervous: What? No. I don't know. Sometimes.
+~ Is that where you've been hanging out? | Is that where you've been eating lunch? | do you hang out there | do you eat lunch there | is that where you go now | are you there a lot
+CAL neutral: I just kicked it one time and it worked. You gotta get it right in the corner.
+~ Who showed you the kick trick? | no way lol how hard u gotta kick it | how'd you figure that out | who showed you that | how hard do you kick it | where do you kick it
+CAL embarrassed: It's just a vending machine.
+~ Great, now you're a vending machine criminal. | I'm glad you're telling me stuff, even little stuff. | i'm glad you told me | you little criminal | thanks for telling me | i love when you tell me stuff
+CAL neutral: Nothing. It's just like, mats.
+~ Crackers, huh? So what's down there besides a magic machine? | what else is down there | what's down there | is there anything good over there
+CAL neutral: I paid for one. The other one just came out.
+~ Did you pay for both, or is one of those a free one? | That's stealing, you know. | That's stealing, Cal. You shouldn't be kicking school property. | did you pay for it | did you pay for both | that's stealing | you stole that
+CAL amused: It's the only one. I checked.
+~ Pull up the map, we're going to need a list of every broken machine in that school. | are there more machines like that | do the other ones do it too | make a map of all of them
+
+? His best friend eats lunch with somebody else now. What do you say?
+1 ~ So where do you sit now? | who do you eat with | where do you sit now | are you eating alone | do you have somebody to sit with
+2 ~ That really sucks, bud. I'm sorry. | That'd hurt. You two have been friends forever. | It's not nothing. It sounds like you miss him. | that sucks man | Oh, honey. That hurts. I'm sorry. | damn. thats rough | I'm sorry, bud. | It makes sense it doesn't feel like whatever. He was your guy. | That sounds really lonely. I'm sorry, bud. | That would hurt anybody. It's okay if it isn't whatever. | that sucks, i'm sorry | that must hurt | aw bud | that's really hard
+3 ~ Lacrosse guys, huh? They're not even that big. Okay, two of them are. | who are those guys | who's the big one | do i know them | which ones are the lacrosse guys
+4 ~ his loss | you don't need him | forget wes | he's missing out
+5 ~ go sit with them | just go say hi to them | why don't you ask to sit there
+CAL sad: No. Like, nothing happened. He just sits there now.
+~ Did something happen between you guys? | Did something happen between you two? | So he just picked up and moved, no fight, nothing? That'd mess with anybody, you guys have been tight forever. | thats messed up tbh, he didnt even say nothing? | did you guys fight | what happened with you two | did he say why | are you guys mad at each other
+* You look around for a place to pull over.
+CAL nervous: What are you doing? Just keep going.
+~ pull over and turn to face him | pull over | stop the car | turn around and go talk to wes
+CAL embarrassed: I wasn't like, telling you. It just came up.
+~ When somebody just moves tables and doesn't say why, that's the worst, because you don't even get to argue about it. I'm really glad you told me. | i'm glad you told me | thanks for telling me | you can always tell me stuff
+CAL annoyed: He's not a jerk. He just sits over there now.
+~ Sounds like Wes is being a real jerk. | what a jerk | i never liked wes | that's so mean of him | he's a bad friend
+CAL embarrassed: No. Please don't set up like, a playdate.
+~ Want to have Jonah over this weekend? | Do you want to invite Wes over this weekend, just you two? | invite wes over | want to have somebody over | have jonah over this weekend | should we ask wes to dinner
+* You reach over and put a hand on his shoulder for a second. He lets you.
+~ reach over and squeeze his shoulder | i keep driving and give him a little bump on the shoulder | squeeze his shoulder | pat his back | put my hand on his arm
+CAL embarrassed: You're like, required to say that.
+~ You're a great kid, and the right people are gonna see that. | Well, people change friends. You'll make new ones. | you're a great kid | anybody would be lucky to have you | you'll find your people | i love you | you'll make new friends
+
+? Once you're home, he'll go straight to his room. What do you do?
+1 ~ pull over | stop by the park | stop the car and sit there | park somewhere so we can talk
+2 ~ Keep driving and take the long way. | drive around more | Keep driving. Take the long way and let him talk. | I'd say hey, I've gotta grab gas and a burger, you in? Then I'd keep it easy and ask about Jonah. | I ask if he wants to keep driving for a while, no pressure. | drive past our street | keep driving | take the long way home | say i need gas
+3 ~ go back for pizza | want a slice | let's go back to the pizza place | wanna get pizza
+4 ~ Let him go to his room, he's fifteen. That's where they live. | pull in the driveway and just sit there | turn the car off and stay in my seat | I turn into our driveway and leave the car running so we can keep talking. | I let him go to his room, he's told me enough for one day. | go home | pull in the driveway | let him go to his room | park and stay in the car
+CAL embarrassed: Okay. It's not like, a big secret or anything.
+~ Tell him I'm really glad he told me. | Tell him thanks for telling me before he gets out. | I tell him I'm really glad he told me and that I love him. | i'm glad you told me | thanks for telling me | i love you | thanks for talking to me
+CAL neutral: I don't know. I just ate all those crackers.
+~ Ask if he wants to go get pizza or burgers somewhere else. | drive to the taco place | Hey, you wanna grab a burger before we go home? | idk maybe get milkshakes so he dont run off | wanna get a burger | let's get tacos | want a milkshake | are you hungry
+CAL neutral: Jonah's just like, a guy from school. I don't know. Maybe.
+~ Ask if he wants Jonah to come over this weekend. | Who's Jonah? Is that somebody you'd want to have over? | who's jonah | want to invite jonah over | is jonah your friend | what about jonah
+CAL tired: I don't know. There's nothing else to talk about.
+~ Do you wanna talk more, or do you just wanna be done for now? | Don't disappear on me. We're talking about this. | do you want to talk about it | we're not done talking | wanna keep talking | don't just go to your room
+* You squeeze his shoulder. He lets you, for about a second.
+~ reach over and squeeze his shoulder | pat his shoulder | put my hand on his arm
+CAL tired: Can I just do my homework?
+~ When we get home I'd ask if he wants to help me make dinner. I don't want to push, but I don't want him sitting up there alone either. | Ask if he wants to help make dinner so he stays downstairs. | wanna help me make dinner | come cook with me | hang out downstairs with me | want to watch something
+CAL neutral: I don't know. Nobody bugs me down there.
+~ Ask him what's down there that he likes. | what's down there | why do you like it down there | what do you do down there
+CAL amused: You're literally driving right now.
+~ I tell him he can take the car keys hostage until we're done talking. | here, take my keys | you can hold the keys | want to drive
+
+? He's been eating lunch by himself for two weeks, and he's asking you not to do anything about it. What do you say?
+1 ~ I might have to call the school, Cal. Two weeks is a long time. | i can't promise that | i might have to call somebody | i have to do something | i'm calling the school
+2 ~ okay, for now | not yet, but maybe later | if it doesn't get better i'm calling | i'll wait a couple weeks
+3 ~ I'm not calling anybody. Not without talking to you first. | I won't call his mom. I promise. | I'm not gonna go fix it. I just want you to keep telling me stuff. | i wont chill | I'm not calling his mom. But I don't love you eating by yourself, so can we check in about it next week? You get a say in whatever we do. | I won't call anybody without talking to you first. | i wont call his mom lol | Okay. I won't if you don't want me to. | I'm not calling anybody. But I'm not pretending you're fine either. | No calls, and definitely not his mom. But two weeks is a long time to eat by yourself, so can we talk about it again this weekend? | It's your deal and you get a say. I'm just really glad you told me. | no calls i promise. u wanna do anything about it tho? | I'm not calling anyone today. If I ever think I need to, you'll hear it from me first. | i won't call anybody | i promise | okay, no calls | i won't tell his mom
+4 ~ What do you want me to do? | what do you want me to do | how can i help | what do you need | do you want help
+5 ~ i'm calling his mom | what if i just text her | i know his mom, let me talk to her | she won't know it was you
+CAL nervous: She'd tell Wes in like two seconds, and then he'd think I was crying about it.
+~ What are you scared would happen if I did? | What are you afraid would happen if I did? | Why not his mom, did something happen with her before? | what are you scared of | why not | what would happen if i called | what's wrong with his mom
+* You sit there with him, and nobody says anything. He's still waiting.
+~ turn the car off and just sit there with him | turn the car off and lean back in my seat | i turn off the car and sit there with him | say nothing | just sit with him | lean back in my seat | wait
+CAL suspicious: Okay, so delete it.
+~ Relax, I don't even have his mom's number. Okay, I do. | i have his mom's number somewhere | her number's in my phone
+CAL embarrassed: No, oh my god. I don't need like, a special lunch.
+~ How about we pack you something good and figure out who else has your lunch. | You want me to pack you a really good lunch and sit with you down there one day? | want me to pack you a lunch | i'll come eat with you | i can bring you lunch | let me make you something good
+CAL tired: I know. I just don't want you calling anybody.
+~ I just want you to be okay, that's all I care about. | i want you to be okay | i'm worried about you | i just care about you | i love you
+
+? He's bringing up an email from four years ago. What do you say?
+1 ~ He deserved that email and I'd send it again. | I did that to help you, and it worked out fine. | he deserved it | i was sticking up for you | it worked though | you were on the bench for a month
+2 ~ That was a really good email, though. | I only wrote five paragraphs. Six, tops. | omg that email lmao | You're never letting that go, are you? It was a great email, four paragraphs, but I hear you, and nothing goes out without you knowing. | that was a great email | lol that email | i worked hard on that | i was proud of that email
+3 ~ Okay, fair. I learned my lesson. | You got me, I went way overboard with your coach. This time I'm not doing anything unless you say so. Pinky swear if you want. | Fair. I did do that. This time I'm asking you first. | Yeah. I shouldn't have done that. I'm sorry. | You've got every right to bring that up. You were right. | Fair. That email was way too long, and this time I won't send one. | I learned my lesson, I promise, bud. | i shouldn't have done that | i'm sorry about the email | you're right, that was bad | i messed up with your coach
+4 ~ lmao that email was 4 yrs ago let it go | that was so long ago | you were in sixth grade
+CAL suspicious: Okay. But like, you gotta actually ask me, though.
+~ If I ever wanna say something to somebody, I'll ask you first. | New rule, if I ever want to email somebody, you read it first. | You're right not to take my word for it. If I want to do anything, I'll ask you first. | i'll ask you first | you can read it before i send it | i'll check with you | not without asking you
+CAL embarrassed: He read it out loud. To like, the whole team.
+~ Was it really that bad? | Did that email make things worse for you? You never said. | Was the email really that bad? | What did your coach even say to you after he got it? | was it that bad | what did he say about it | did it make things worse | what happened after
+* You hand him your phone.
+CAL confused: What am I supposed to do with this?
+~ hand him my phone | i hand him my phone and tell him he can hold it tonight | give him my phone | you can hold my phone | here, take my phone
+CAL amused: I would actually do that. I'd send it so fast.
+~ Pinky swear. And if I break it you get to write an email to my boss. | pinky swear | you can email my boss | if i break it you can get me back
+CAL suspicious: Okay, but that's literally what you said last time.
+~ No emails. I swear. | lol no emails promise | i won't, i swear | no emails, promise | i'm not gonna email anybody

@@ -1,0 +1,107 @@
+? You almost poured it out, and {he}'s standing right there. What do you say or do?
+1 ~ I'm sorry! I didn't know. I didn't pour it. | Oh god, I'm so sorry. Here, it's fine. | sorry sorry its fine | I'm so sorry, I didn't even look at the lid. Nothing happened to it. It's all still in there. | Okay, okay, the pickle is safe. | oh shit sorry. its still here | I didn't pour it, look, it's all still in there. I was just cleaning out the fridge and I didn't look at the lid. I'm so sorry. | Oh my god, I'm so sorry, I didn't know it was his. | sorry, it's still here | i didn't pour it | it's okay, nothing happened to it
+2 ~ I'm putting it right back in the fridge. | Put it back in the fridge without saying anything. | I'll put it back and stick a note on it so nobody touches it. | put it back in the fridge | close it and put it back | back in the fridge it goes
+3 ~ get a clean jar for it | move it to a new jar | wash the jar and save the pickle
+4 ~ Hold the jar out to her and wait till she puts the laundry down. | I screw the lid back on and hold the jar out to her. | give it to {him} | here, you take it | hand it over
+5 ~ It's one pickle, Remy, I didn't know. Don't yell. | It's one old pickle, it's probably gone bad. | it's just one pickle | it's old, it's probably bad | come on, it's a pickle
+REMY angry: It's got tape on it! It says it right on there!
+~ I wasn't thinking. I saw one pickle and figured it was trash. | shit sry i didnt see the tape | i thought it was trash | i didn't see the label | i didn't know what it was
+REMY angry: I don't want help! Not with that!
+~ I'm sorry, babe, I was just trying to help out. | i was just trying to help | i was cleaning up for you | i was just cleaning the fridge
+* You put it down, really carefully. {He}'s still holding all that laundry, and {he} doesn't take {his} eyes off the jar.
+~ screw the lid back on and set it down carefully | Set the jar down carefully and tell her I'm sorry. | I set it down really carefully and wait for her to say something. | set it down | put the jar on the counter | put it down and say sorry
+REMY angry: I want you to not pour it out!
+~ Do you want me to put it back in the fridge? | where do you want it | do you want me to put it back | what do you want me to do with it
+REMY hurt: August! That was the last time he made any!
+~ Is that the last batch he made? | When did he make these? | when's it from | did he make that | is that the last one
+REMY hurt: You didn't even look at it!
+~ Of course. That's his handwriting. I'm really glad you stopped me. | i'm glad you stopped me | that's his handwriting | oh, it's arthur's
+* You get it about halfway out of the jar. {He} makes a noise you've never heard before, and you drop it back in.
+~ I eat the pickle. | eat it | eat the pickle | take a bite of it
+
+? "I should be better at this by now," {he} says. What do you say?
+1 ~ but you were fine last week | you seemed better on sunday | you were laughing the other day
+2 ~ There's no should. It's only been five weeks. | I don't think there's a schedule for this. | There's no schedule for this. Five weeks is nothing. | theres no timer on it babe | There's no right way to do this, it's only been five weeks. | theres no timeline babe | it's only been five weeks | there's no timeline | five weeks isn't long at all
+3 ~ Well, maybe you should talk to somebody, then. | maybe you should talk to someone | there's a grief group, i'll go with you | what about a therapist
+4 ~ Wendy said what? Tell Wendy to mind her business. | Who says? Wendy? Forget Wendy. | Who told you that you should be? | who said that | wendy's an idiot | forget wendy
+REMY tired: Okay, but I've got thirty kids on Monday. I can't just be like this.
+~ You don't have to be better. He was your dad. | thats not a thing babe | You're not behind on anything. Everybody else just moved on because it wasn't their dad. You can be a mess as long as you need. | You're not behind on anything. Everybody else went back to their lives and you're still getting his mail. That'd knock anybody over. | I don't think there's a better. You just miss him, and that makes sense. | you don't have to be better | he was your dad | of course you miss him | that's not how it works
+REMY tired: You didn't get quiet. You just clean stuff.
+~ I'm sorry everybody went quiet, including me. | i'm sorry i got quiet too | i haven't been much help | i should've said something
+REMY numb: I don't know. Just, like, all the dumb stuff. The mail.
+~ What's been the hardest part? | what's the hardest part | what's the worst part | what's it like
+REMY numb: I don't know. I thought I'd be, like, normal.
+~ What did you think it'd feel like by now? | what did you think it would be like | what does better even mean | how did you think you'd feel
+* You take some of the pile. {He} lets you. None of them match.
+~ take the socks and match them with her | help with the socks | fold laundry with {him} | match some socks
+* You hug {him}. {He} lets you for a second, with a sock in {his} hand, and then {he} goes back to the pile.
+~ Take the socks out of her hands and hug her. | I take the laundry from her and hold her. | hug {him} | hold {him} | come here
+REMY sad: I know. I know.
+~ I'm sorry. | I'm here, and I love you so much. | i'm sorry | i love you | i'm here for you
+REMY tired: There's like forty of them. He got so many magazines.
+~ Give me his bills. I'll handle every one of them Monday. | I offer to take over all his bills so she never has to see them. | i'll take care of the bills | give me his mail | let me deal with his bills
+REMY tired: It's just laundry.
+~ You're doing way better than you think. You got up and did laundry. | you're doing great | you're doing better than you think | you got up today, that's something
+REMY numb: I said, "Yeah, thanks!" Like an idiot.
+~ What did you say to Wendy? | what did you say to her | what'd you tell wendy | how'd you answer her
+
+? "Everybody changes the subject on me," {he} says. What do you say?
+1 ~ wanna look at pictures of him | i have a video of him | let's get the photos out
+2 ~ does it hurt to talk about him | we don't have to talk about it | i didn't wanna upset you
+3 ~ did he leave a recipe | did he ever tell you how he made them | is the recipe written down
+4 ~ I won't change the subject. Tell me about him. | tell me about ur dad | People don't know what to do so they bail. I've been scared of saying it wrong. I want to hear about Arthur, though. | I won't. Tell me about him. | ok tell me about ur dad | I ask her to tell me the most annoying thing he ever did. | tell me about him | tell me a story about your dad | what was arthur like
+5 ~ I'm sorry. I think I've been doing that too. | People are cowards about this. I've been one too. | I think I've been doing that, honestly. I clean stuff instead of saying his name. So go ahead, what were you gonna ask your dad? | I think people get scared of saying the wrong thing. I know I do. | ik i do that too. im sorry | i've been doing it too | i was scared to bring him up | i'm sorry, i do that
+REMY tired: Yeah. I don't know. Kind of all the time.
+~ Do you want to talk about him right now? | do you want to talk about him | wanna talk about your dad | do you wanna talk
+REMY sad: Just dumb stuff. Like why the dryer makes that noise.
+~ What would you have asked him? | What would you ask him about the dryer? | What were you gonna ask him just now? | what were you gonna ask him | what do you wish you could ask him | what would you say to him
+REMY annoyed: It's so weird! It's like I said a bad word.
+~ That's awful. You should get to talk about your dad. | That must be really lonely. | That's awful, I'm so sorry people are like that. | that's awful | i'm sorry they do that | people are so weird about it | that sounds lonely
+* You sit down on the floor by the dryer. {He} looks at you, and {he} keeps holding on to the jar.
+~ stop what I'm doing and sit on the floor by the dryer with her | Sit on the floor by the dryer and pat the spot next to me. | I sit down on the floor by the dryer and wait. | sit on the floor | sit down with {him} | just wait
+REMY annoyed: See? That! Right there!
+~ So, how's school? | So how was work this week? | so how's school | how was work | what do you want for dinner | anyway
+REMY sad: Every week? What if I just cry the whole time?
+~ Let's have a thing on Sundays where we only talk about Arthur. | let's have an arthur night | let's talk about him every sunday | we should do something for him every week
+REMY annoyed: So what if I cry? I cry all the time.
+~ They're probably scared of making you cry. I don't think they mean it badly. | they don't wanna make you cry | they don't mean it badly | they just don't know what to say
+REMY tired: Anything! Like, "Oh, what was he like?" That's it.
+~ What would you want them to say? | what do you want people to say | what should they say | what would you like them to ask
+
+? There's one pickle left, and Arthur's not making any more. What do you do?
+1 ~ Do you want to eat it, or are you not ready? | Don't touch it. That one's up to you. | What do you wanna do with it? | It's your call. We could save it for a day when you really want it. | what do you want to do | it's your call | you decide what happens to it
+2 ~ it's gonna go bad | you can't keep it forever | we have to throw it out sometime
+3 ~ put it on its own shelf | clear a shelf for it | give it the best spot in the fridge
+4 ~ split it in half and give her the bigger piece | Eat half and give her the other half. | Say we should eat it, like he'd want. | split it? | get two forks and open the jar | He'd be yelling at us right now. I say we eat it, save the lid with his writing, and try to make some this August. | Arthur says eat the damn pickle. | Eat it. He'd be yelling at you right now. | Fish it out, cut it in half, and give her the first piece. | He said eat them, so I think we eat it. You get the big half, and then we hang on to the lid with his handwriting. | I think we should eat it, the way he'd want. | I cut the pickle in half and give her a piece. | split it w u? | let's eat it | split it with me | cut it in half, one for each of us
+REMY sad: What, by myself? No.
+~ Hand her the pickle. It's yours. | Get a fork and hand it to her. | you eat it | here, it's yours | give {him} a fork | slide the jar over to her. "it's yours"
+REMY sad: There isn't one. He just threw stuff in there.
+~ Ask if he left the recipe, so we can make more. | Did he ever write down the recipe? We could make some in August. | Do you know how to make them? | Did he leave the recipe anywhere? | I suggest we plant dill and try making his pickles ourselves. | is there a recipe | let's make more | can we make our own | do you know how he made them
+REMY sad: He'd be so mad at me, though.
+~ You keep it as long as you want. It's your dad's. | I put it in the back of the fridge and keep it forever. | you can keep it | save it forever | keep it as long as you want
+REMY sad: He was. He was also really annoying about pickles.
+~ He sounds like he was such a great dad. | he was a great dad | he sounds like the best | i miss him too
+
+? {He} says everybody at Oscar's is going to do the face all night. What do you say?
+1 ~ They do it because they love you. We can stay just an hour. | They just care about you, that's all. | they love you | they're just worried about you | they don't mean anything by it
+2 ~ We don't have to go. | we can skip it | Then we don't have to go. I'll call Oscar. | we can bail. idc | We don't have to go. I can tell Oscar we're not up for it. | we don't have to go | let's stay home | i'll cancel | i'll tell oscar we can't come
+3 ~ just one hour | we'll be home by eight | we'll go for a little while and leave
+4 ~ I'll stick with you, and if it gets bad, we leave. | We can have a code word. You say it, and I fake a headache and we're out the door in two minutes. | Pick a code word, and if you say it, we're out in two minutes. | Let's go for a little while, and you give me a sign when you want to leave. | ok we can bail early if u want | we can leave whenever you want | let's have a code word | just give me a look and we're gone
+5 ~ you have to get out of the house | you can't hide in here forever | it'd be good for you to go
+REMY annoyed: I didn't say I'm not going.
+~ You'll be fine, it's just dinner, we're going. | you'll be fine | we're going | it's just dinner
+REMY amused: Please do. Do Oscar first.
+~ If anybody does the face, I'll do it right back. | If anybody does the face, I'm gonna do it right back at them. | I say I'll tell everybody there's a fine for doing the face. | i'll do the face back | i'll fight anybody who does the face | i'll charge them for doing it
+* You do the face.
+REMY amused: Oh my god, no. That's so bad. Stop it.
+~ do the face at her on purpose to make her laugh | Oh, the face. I've been practicing mine all week. | Do the face at her, really badly. | I do the face back at her until she laughs. | do the face | make the face at {him} | like this
+REMY tired: Then he's just gonna do a different face.
+~ Want me to text Oscar and tell him to act normal? | i'll tell oscar to be normal | i'll text everybody not to do it | want me to talk to them
+REMY tired: I don't know. I kinda wanna see everybody. I just don't want them looking at me.
+~ Do you actually want to go? | Do you actually wanna go? | Do you want to go? | do you want to go | do you feel like going | would you rather stay home
+REMY tired: I don't even know what I want. That's the problem.
+~ Whatever you want to do is fine. | it's up to you | whatever you want | i'll do whatever you wanna do
+REMY nervous: What, just, like, in the middle of dinner?
+~ If they do the face, you tell them a dad story. Start with him yelling about the pickles, and they won't know what to do with that. | tell them about your dad | tell them the pickle story | talk about arthur
+REMY tired: Like, everybody. Dev, Thandi, all of them.
+~ Who's gonna be there? | who's coming | who's gonna be there | how many people

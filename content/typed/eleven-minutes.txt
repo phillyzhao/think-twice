@@ -1,0 +1,117 @@
+? There are nine people in here, and they're all looking at you. What do you say?
+1 ~ Ok. Nobody's in trouble. What changed in the last half hour? | Okay, what changed tonight? | what changed | Did anybody push anything out in the last hour? | Okay, nobody's in trouble, I just need to know what happened. Did anything get changed tonight? | Okay. What changed, and who's got the logs? | Okay, everybody take a breath. What changed tonight? | Let Bram call the bank, and everybody else check what we touched in the last hour. No blame, just facts. | did somebody change something | what's different from an hour ago | who was working on it tonight | did we push an update
+2 ~ start calling the stores | everybody pick up a phone
+3 ~ Bram, hang up. It's not the bank till we know it's the bank. | bram, get off the phone | nobody calls anybody yet | hold on, everybody be quiet
+4 ~ Emiko, what've you got? | pull up a chair next to Emiko and look at her screen | Emiko, what are you looking at? | pull a chair up next to Emiko | Alright, eighteen hundred a minute, so one job each. Bram, stay on with the bank, Emiko, tell me what's on that line, and nobody's in trouble for saying it. | I walk over to Emiko's desk and pull up a chair. | emiko, what do you think | let me see your screen, emiko | go over to emiko | emiko, talk to me
+BRAM excited: Everything! Every single reader! It's gotta be the bank!
+~ ok what broke | you've got this, team, just tell me what you know | ok whats going on talk to me ppl | what's going on | what happened | what's broken | somebody tell me what's happening
+EMIKO nervous: Um, 9:12. They all went down at the same time.
+~ When exactly did the first reader go down? | when did it start | how long has it been down | what time did it break
+BRAM excited: Roll back what? It's the bank!
+~ roll back anything we pushed tonight | undo the last update | roll it back
+* It gets really quiet. Emiko looks down at her keyboard.
+~ Whose fault is this? Somebody better tell me right now. | who broke it | whose fault was it | somebody better tell me who did this
+BRAM annoyed: I AM calm! It's like eighteen hundred dollars a minute!
+~ Everybody calm down, let's figure out what broke | um, can we all take a breath | We've got this, you guys, one step at a time. | everybody calm down | everybody take a breath | we've got this, guys
+BRAM excited: I'm on it! I'm already on hold!
+~ Bram, call the bank and keep them on the line | bram, call the bank | get the bank on the phone | bram, stay on with the bank | Bram call the bank. Emiko what are you looking at? Everyone else quiet
+
+? She just said it in front of the whole room, and it's really quiet. What do you say?
+1 ~ thank you for being honest
+2 ~ how sure are you it's the date? | Are you sure that's what it is? | are you a hundred percent sure | you think or you know | is it definitely the update
+3 ~ Thank you for telling me. Can you roll it back? | How fast can you undo it? | thanks can u undo it | Thank you for saying it, that probably just saved us an hour. What do you need to put it back? | Good catch. Can you roll it back? | ok cool can u undo it | what do you need to fix it, and who can help? | Thank you for saying it, that just saved us a half hour of guessing. Nobody's getting fired at this desk, so let's back it out. | Thank you for saying so. Can you undo it? | Okay. Nobody's in trouble right now. Walk me through how we roll it back. | ok ty can u roll it back | great, can you reverse it | thanks, how long to fix it | can you change it back | go ahead and fix it
+4 ~ let me take a look | show me where | scoot over, i'll do it | which line is it
+5 ~ don't say anything | just look at her | i need a second | um
+EMIKO nervous: It was month first, and I made it year first. That's all I did.
+~ What exactly did you change with the date? | What did the date look like before you changed it? | what did you change | what's wrong with the date | what was it before
+* You pull a chair over. She moves her elbow so you can see. She's looking at you, not at the screen.
+~ nod at her and pull a chair over to help | pull up a chair beside her | I pull my chair next to her and watch the screen. | sit down next to her | go stand by her | go over to her desk
+EMIKO ashamed: I thought I did. I'm sorry. I'm really sorry.
+~ You should've tested that first. | Are you serious? How did you not test that? | did you test it | why didn't you check it first | did you check it
+BRAM embarrassed: Okay, well, it could've been the bank.
+~ Well, at least it's not the bank, Bram | I tell Bram to hang up on the bank. | bram, it's not the bank | bram, get off the phone | so it's not the bank
+EMIKO nervous: Okay. Sorry. Um, so what do you want me to do?
+~ It's okay, we'll fix it | You're not in trouble, let's just get it back up | it's okay, it happens | that took guts, Emiko, I've broken worse | It's okay, we all make mistakes, don't beat yourself up. | it's okay, everybody messes up | you're not in trouble
+
+? Gwen's asking for a name, and Emiko just stopped typing. What do you tell Gwen?
+1 ~ It's on me, it's my team | It's my team, so it's on me. Give us five minutes and it'll be back up. | it was my fault | i did | put my name down | blame me, i'm in charge
+2 ~ It was Emiko. | emiko did | it was emiko, she's fixing it now | emiko caught it and she's on it
+3 ~ we're still looking into it | we're still figuring it out
+4 ~ It doesn't matter who, we're fixing it right now | Can we do this after it's back up? | not now gwen | We know what it is and it's getting undone as we speak. I'll walk you through it after, but I'm not throwing names around. | It doesn't matter who. Back off and let us work. | It was an update. We're fixing it now, and names can wait. | You want that right now? | not now gwen 5 min | does it matter right now | later, gwen | i'm not giving you a name | let us fix it first
+GWEN stern: Your team's nine people. Which one?
+~ It's our team. It's being fixed. | my team did. fixing it rn | It was an update tonight, and it's on us as a team. Five minutes and she'll be able to pay, so hold off on the typing. | we did | it was my team | it's on all of us | somebody on my team
+GWEN tired: She's fine. She's just sitting there with a full tank and a bag of chips.
+~ Which gas station, is she okay? | which gas station is she at? | I get it, that's scary for her, we're almost there | Which gas station is she at, can she use cash? | I tell her I'll send her sister twenty bucks for gas. | is your sister okay | where's your sister | tell your sister i'm sorry | does she have cash
+* Gwen stays right where she is, with her phone out.
+GWEN stern: I just need a name.
+~ walk her out into the hall and shut the door | step between Gwen and Emiko's desk | I walk Gwen out into the hall and close the door. | can we talk outside | take her out in the hall | stand in front of emiko | say nothing
+GWEN stern: Okay. That's not what I asked you, though.
+~ We're all working really hard on it, Gwen. | It was an update, it'll be back in five minutes | give me five minutes and your sister can pay | we're doing our best | everybody's working on it | we're working as fast as we can | almost done, give us a few minutes | it'll be back in five | it was a bad update, it's almost fixed
+
+? She's asking if she's fired. Last year Hollis fired somebody for this, the same night. What do you tell her?
+1 ~ Don't worry about that right now, you did great. | you did a great job tonight | you fixed it so fast | you were amazing | nobody else could've found it
+2 ~ we'll talk in the morning | go to bed, i'll call you tomorrow | i'll let you know in the morning
+3 ~ You're not fired | ur not fired | You're not fired. See you at nine. | no ur good. come in | No. If anybody goes, it's gonna be me first. | Don't pack a thing. You told us in under four minutes, and I'm gonna tell Hollis that's why it wasn't six hours. | You're not fired. I'm gonna back you up. | no dont pack anything go to sleep | no, you're not getting fired | don't pack anything | you're staying | no, i need you here tomorrow
+4 ~ I can't promise, but I'm gonna fight for you | I'm not letting you take the fall for this | You're staying, as far as I've got anything to say about it. You told the truth fast and you fixed it, and I'll tell Hollis that. | I can't promise what Hollis does, but I'll tell him you owned up and fixed it. | i can't promise, but i'll stick up for you | i'll talk to hollis for you | i'm gonna do everything i can | i don't know, but i'm on your side
+EMIKO numb: Cause that's what happened to the last guy.
+~ Why would you think you're getting your stuff? | why would you think you'd be fired? | why would you get your stuff | why would you be fired | what makes you say that | what do you mean
+EMIKO nervous: You don't think so?
+~ I don't think so, don't worry | probably not | i don't think so | i doubt it
+EMIKO numb: Okay. Yeah. That's kind of what I figured.
+~ Honestly, I don't know, you might be. | i don't know | maybe | it's not up to me | that's up to hollis
+EMIKO confused: Again? So am I fired right now?
+~ I'd hire you again tomorrow | i'd hire you all over again | i'd hire you again in a second
+EMIKO nervous: Okay. And then, like, after that?
+~ stay and help me write it up, that's your job tonight | Go home and get some sleep, I'll see you in the morning | help me write the report | stay, we've got a report to write | not yet, i still need you tonight | go home, emiko
+EMIKO nervous: Wait, so we're both fired?
+~ I say if anybody's packing tonight, we're both packing. | if you go, i go | then i'm packing too | they'd have to fire me too
+* She doesn't touch anything on her desk. She's still looking at you.
+~ pull up a chair and sit down with her | close her laptop bag and hand her coffee | I tell her to sit down and I get her some coffee. | sit down with her | get her a coffee | hug her | say nothing
+EMIKO nervous: Yeah. Yes. I really, really do.
+~ Do you wanna keep working here? | do you want to stay | do you like it here | do you still want this job
+EMIKO nervous: I don't know. It just said it was approved.
+~ Who else was supposed to check that update? | who approved it | who checked it | didn't anybody look at it
+
+? Hollis fires people over this line. What do you write next to CAUSE?
+1 ~ "update error" | date format error, fixed | bad date in the update | software error, it's fixed now | the nightly update had a bug
+2 ~ type my own name on the line | type my own name in the box | I type my name on the line and hit send before I can think. | me | it was my fault | i should've caught it | put my name down
+3 ~ Human error, we're working on it. | human error | two of us missed it | emiko and i both missed it | it got past two people
+4 ~ I approved the update without really looking | My mistake, I signed off on it | me. i approved it | I'd put that I approved an update I didn't check. It's true, and it keeps it off of Emiko. | Date format change. I approved it without review. | i approved it without looking | "I signed off on it and didn't read it. That's the cause." | "A date change went out without testing, approved by me." I'm not putting Emiko on that line when I'm the one who tapped yes in an elevator. | Change to date format, approved by me without checking it. | I write what broke, and that our process let it through, me included. | idk "bad update i approved" i guess | i approved it on my phone without reading it | i clicked approve and didn't look | i signed off and never read it | approved by me, not checked
+GWEN tired: Okay. But he's gonna go, "So who approved it?"
+~ Date format change wasn't tested before release | No test step for updates | "Untested update. Fix: two people check before it goes." | "Process let an untested change through." | we don't test our updates | the update wasn't tested | there's no process for checking updates | we need a second person to check
+GWEN tired: Who did it. That's all he ever wants to know.
+~ Gwen, what does he think I'm hiding? | what does hollis want | what does he want to know
+GWEN tired: It just had his name on it.
+~ ask Gwen what happened to the last guy's report | what did the last one say | what happened with the last guy | what did they write last year
+GWEN thoughtful: I don't know. He's gonna be mad at somebody.
+~ Gwen, what happens if I put my own name? | will he fire me | what if i put my name | what happens if i say it was me
+EMIKO nervous: Um, there's not really a test. You just click approve.
+~ Is there a test step we skipped? | is there supposed to be a test | did we skip a step | how do updates get checked
+GWEN thoughtful: You want her name on there? Are you sure?
+~ Emiko's update. | emiko | emiko did it | emiko's mistake | put emiko's name
+GWEN tired: He does read that line, you know.
+~ Gremlins | I write "eleven minutes" and see if he notices. | leave it blank | write nothing | unknown | no idea
+
+? That's how many thousands it cost. People are laughing, and Emiko's still got her coat on. What do you do?
+1 ~ Go over to Emiko and say good morning, glad you're here | walk over and say good morning, glad you're here | I smile at her and tell her I'm glad she's here. | hey emiko, good to see you | hi, emiko | smile and say good morning to her | say her real name
+2 ~ Tell Bram to knock it off | bram stop | Bram, knock it off. | bram not cool | "Call her that again and we've got a problem." | I tell Bram to knock it off. Her name's Emiko. | bram cut it out | bram, stop | not funny, bram | her name's emiko | that's enough, bram
+3 ~ pretend I didn't hear it | do nothing | don't say anything | look away | act like i didn't hear it
+4 ~ Morning, Bank Guy | Bram, you wanna tell them how long your hold was? | I start calling Bram "On Hold." | hey bram, still on hold? | how's the bank, bram | did the bank ever call you back | tell them about the bank, bram
+BRAM amused: In a sec, in a sec. I'm telling them about last night.
+~ Pull Bram aside and tell him that's not cool | I wait till she sits down, then I ask Bram quietly to drop that for good. | bram, can i talk to you | talk to bram alone | bram, come here a second
+BRAM amused: What, so you're Nineteen-Eight? That's not even funny.
+~ Hey, none of that. She found it in four minutes, and I'm the one who approved it, so if you want a nickname give it to me. | Her name's Emiko. And since we're doing numbers, I'm the one who approved it, so you can call me that if you've got to call somebody something. | call me that instead | i approved it, so it's my nickname | it was my fault, not hers
+BRAM confused: I don't know. Who approved it?
+~ ask Bram if he wants to tell them who approved it | bram, who approved it | ask bram who signed off on it | you know who approved it, bram?
+* People stop and read it. Then they go back to their coffee.
+~ call a quick meeting and put my name under the question | erase the question and write my own name under it | I get up and write "I approved it without looking" under the question on the board. | write my name on the board | write that it was me on the whiteboard
+BRAM amused: We're just getting coffee!
+~ Tell everybody to get back to work | everybody back to work | don't you all have work to do | ok, show's over
+* You laugh, too. Emiko looks at the floor.
+~ I laugh along, it's just office jokes. | laugh | laugh with them | lol | that's pretty funny
+EMIKO nervous: Um, yeah. Sure. Can I put my bag down first?
+~ Emiko, do you wanna go over what you checked this morning? | emiko, can we talk | emiko, come see me | emiko, let's look at the update
+EMIKO nervous: Oh. Um, thanks. I'm kinda cold, though.
+~ take her coat and hang it up for her | take her coat | help her with her coat
+* She looks tired. She's holding on to her bag with both hands.
+~ Did she sleep at all last night? | is she okay | look at emiko | how's emiko doing

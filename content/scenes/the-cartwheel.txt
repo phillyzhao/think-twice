@@ -1,0 +1,398 @@
+title: The Cartwheel
+id: the-cartwheel
+region: cerebellum
+role: parent
+level: 1
+minutes: 5
+skills: notice, candor, empathy, courage
+cast: dot, kid(Nora: little long black)
+set: backyard, golden
+notes: none
+logline: Your daughter's been practicing cartwheels in secret, and today you finally get to see one. All you have to do is watch.
+before: Dot's your daughter, and she's seven. For three weeks she's been going behind the shed after school, and nobody was allowed to look. It's Saturday, and she just came and got you.
+goal: You want her to know you're really watching, and you want her to keep going.
+strict: You lean strict, so you'll see what's wrong with it first. Her knees can wait. Tell her one true thing she did, and see if she asks you for the rest.
+easy: You lean easygoing, so you'll want to tell her it was amazing. She was there, so she knows if it was. One real thing you saw is worth more to her.
+away: You lean hands-off, so it's easy to say "nice, honey" and only half look. She doesn't need your whole afternoon. She needs about ten seconds of all of you.
+steady: You're good at really watching. What's hard is the moment when you mess that up, because everybody does, and she's going to ask you about it.
+principle: Say what you saw
+why: Kids whose parents praised the effort ("you kept going") more than the kid ("you're so talented") were more into hard things five years later (Gunderson, 2013). That's a link, not proof, but it's free to try. And you can only do it if you were looking.
+takeaway: If you tell her when you missed it, she'll believe you when you say you saw it.
+mission: Next time someone shows you something they made, tell them one thing you noticed before you say if it's good.
+ifthen: When somebody asks "did you see it?" and I didn't | I'll say I missed it, and I'll stick around for the next one
+---
+
+== start
+SPARE DOT
+rude hurt: That's mean. You're not supposed to say that.
+huh confused: What? That's not even a word.
+nice neutral: I know. That's not what I'm talking about, though.
+ask confused: I don't know. I'm only seven.
+joke annoyed: I'm being serious!
+off confused: That doesn't have anything to do with cartwheels.
+quiet confused: Hello? Are you even listening?
+--
+(wide)
+[DOT hips]
+DOT excited: Okay, so sit right there. No, there. And you gotta put your phone away, like away away.
+{phone_at_dinner:breadbox} DOT stern: Like in the bread box.
+{style_strict} > She used to practice out here. Then you gave her some tips.
+{style_easy} > You tell her everything she does is amazing. Lately she's been asking, "Like, really really?"
+{style_away} > You did see her behind the shed a lot. You figured it was bugs.
+{style_steady} > You've heard her falling down behind the shed all week. You didn't look.
+DOT excited: Are you watching? You have to actually watch.
+DOT stern: You're the watcher, so that's your whole entire job.
+[DOT cartwheelfail]
+> It's supposed to be a cartwheel. Both hands go down, one leg goes up, and your daughter lands on her butt in the wet grass. She looks right at you.
+(close DOT)
+DOT hopeful: Did you see it? Was that like a good one?
+{style_strict} DOT nervous: And don't say stuff about my legs yet.
+? She's sitting in the wet grass, and she's looking up at you. What do you say?
+* "Ooh, that looked like it hurt. Let me see your elbow." <comfort>
+  ~ are you hurt | did that hurt | you ok? | ouch, are you all right | that was kind of a big fall
+  = empathy 2, notice 1; dot +0; +ouch, +nora, ^easy
+  DOT annoyed: I'm fine! It's just my butt! Was it a good one, though?
+  # Anybody would check. But she wasn't asking about her elbow. She asked you something else, and she's still waiting.
+* "It was like half of a good one." <honest>
+  ~ kind of, the first half was good | about half | the hands part was good | both your hands went down, and you kept going | you put both hands down
+  = notice 3, candor 3, empathy 1; dot +2; +real, ^steady
+  DOT suspicious: Which half?
+  YOU: The first half. Both your hands went down.
+  DOT proud: I know, cause I always used to stop! Like last week I stopped every single time!
+  # She asked you a real question, so she got a real answer. She was in there, and she knows it wasn't a whole one.
+* "Yeah, both your legs went up that time." <praise-work>
+  ~ your legs went so high | great legs, way up there | your legs were so straight | wow, both legs, that was so good | you got your legs up
+  = empathy 2, notice 0, candor 0; dot +0; +onelegged, +nora, ^away
+  DOT suspicious: It was just one leg. And I fell down.
+  # It was a nice thing to say, and it wasn't true. It was her leg, so she knows how many went up.
+* "Almost, but your knees keep bending." <fix>
+  ~ keep your legs straight | your knees are bending | here's what went wrong | try straightening your legs | so close, it's your knees
+  = candor 2, notice 1, empathy 0; dot -1; +tips, +nora, ^strict
+  [DOT headdown]
+  {style_strict} DOT hurt: I said not the legs yet!
+  {!style_strict} DOT sad: Oh. Okay.
+  # You're probably right about her knees. But it was the first thing you said, so what she heard was "no, it wasn't a good one."
+* Clap for her, and laugh a little. <joke>
+  ~ haha | lol that was hilarious | I can't help it, I laugh | I clap and laugh | I laugh
+  = empathy 1, notice 0; dot -2; +laughed
+  [DOT hugself]
+  DOT hurt: Why are you laughing? I wasn't being funny.
+  # You meant it in a nice way, and it was kind of funny. But she was really asking, and you're the only one laughing.
+--
+{laughed} [DOT turnaway]
+{laughed} > She scoots around so you can't see her face.
+{tips} > She looks at her knees for a while.
+{ouch} > She waits a second. Then she gives up and starts picking the grass off her elbow.
+{onelegged} > She looks at her other leg, like maybe it went up and she missed it.
+{real} > She gets up, and she picks the grass off her elbow.
+{!nora} -> show
+
+== nora
+(two DOT)
+DOT nervous: Nora can do one with no hands.
+DOT sad: Like no hands at all, she just goes.
+> Nora's her best friend. She takes gymnastics.
+DOT embarrassed: And she goes, can you do one, and I go, yeah, and now I have to show her on Monday.
+DOT hopeful: So that's why I came and got you.
+? It's Saturday. She told her best friend she can do a cartwheel, and she can't yet. What do you say?
+* "Why don't we call her tonight and tell her you're still learning?" <fix>
+  ~ you have to tell her the truth | you shouldn't lie to your friends | tell her you can't do it yet | be honest with her | I mean, you could tell her the truth
+  = candor 2, empathy 1; dot -1; +advice, +phone, ^strict
+  DOT anxious: But I already SAID.
+  # That's honest, and you'd even help her do it. But she didn't come and get you for a phone call. She came and got you for a cartwheel.
+* "We could put you in her class, it's like every Thursday." <invite>
+  ~ do you want to take gymnastics too | we can sign you up | you could go to her class | let's get you lessons
+  = empathy 2, courage 1; dot -1; +class, +phone, ^away
+  DOT anxious: No! Then she's gonna see me fall down!
+  # That's a really generous idea. But she's been hiding behind a shed for three weeks so nobody sees her fall down, and Nora's in that class.
+* "So that's like all of today and all of tomorrow." <comply>
+  ~ we can do two days | okay, so that's two days | we've got all weekend | let's practice till you can | ok then let's do it before monday | I'll help you get one | then let's get you one by monday
+  = empathy 3, courage 2, notice 1; dot +2; +monday, +pass, ^steady
+  DOT hopeful: Like, you're gonna help me?
+  YOU: I'm the watcher, right?
+  # You could've talked about the fib. But she told you why she came and got you, and now it's two of you.
+* "I mean, she started when she was four." <minimize>
+  ~ she's had more practice | it's not a fair comparison | don't compare yourself | nora's been taking classes since she was four
+  = candor 1, empathy 0; dot -1; +behind, +pass, ^easy
+  DOT sad: So I'm like three years behind.
+  # You were trying to be nice. But she did the math, and now she's behind.
+--
+{behind} > She counts it on her fingers to make sure. It's three.
+{advice} > She pulls up a whole handful of grass.
+{class} > She looks back at the shed, like she wants to make sure it's still there.
+[DOT stand]
+DOT stern: Okay, I'm gonna go from way back there, so you have to look the whole time.
+[DOT exit]
+{advice} [show phone hand]
+{advice} > She runs all the way back to the shed. You get your phone out for one second, to look for Nora's mom's number.
+{class} [show phone hand]
+{class} > She runs all the way back to the shed. You get your phone out for one second, to see what the class costs.
+{pass} > She runs all the way back to the shed. Then your son Cal yells something out the back door, and you turn around for one second.
+-> feet
+
+== show
+[DOT stand]
+{real} DOT hopeful: Wait, can you do one?
+{laughed} [DOT turnback]
+{laughed} DOT annoyed: Okay, then YOU do one.
+> You haven't tried one since high school.
+? Now it's your turn, and she's already backing up to give you room. What do you do?
+* Kick your shoes off and try one. <act>
+  ~ okay move over | watch this | here goes nothing | I try one
+  = courage 3, empathy 3; dot +2; +tried
+  [sound slam]
+  > You make it about halfway. Now you're on your back in the flower bed.
+  [DOT laugh]
+  DOT amused: Oh my gosh! You just went like, BAM!
+  {laughed} DOT curious: Wait, is it okay that I'm laughing?
+  {laughed} YOU: Yeah. That was really funny.
+  # She fell down in front of you, and then you fell down in front of her, and you're both fine. You might feel it tomorrow.
+{!laughed} * "No, I'm good, I'm gonna stay here and watch." <refuse>
+  ~ no, not me | no way | I'm too old for that | I can't | I'm good, you go | I'm the watcher
+  = notice 3, candor 2, limits 2; dot +2; +pass, ^steady
+  DOT stern: Oh yeah. Okay, but then you gotta stay in your spot.
+  # It sounds like you're getting out of it. But she gave you one job today, and you remembered what it was.
+{laughed} * "No, I'm good, I'm gonna stay here and watch you." <refuse>
+  ~ no, not me | no way | I'm too old for that | I can't | I'm good, you go | I'm the watcher
+  = notice 1, candor 1; dot -1; +pass, +unfair, ^away
+  DOT hurt: That's not fair, cause you laughed at mine.
+  # Watching is your job, that's true. But she fell down in front of you and you laughed, so she wanted it to be even.
+* "I don't even remember how, like what do I do with my hands?" <ask>
+  ~ teach me | show me how | you're gonna have to show me | I forgot how, you be the teacher
+  = empathy 3, notice 2; dot +2; +taught, ^easy
+  DOT stern: Okay, so you put your hands down flat. No, flat flat. And you gotta look at them the whole entire time.
+  # She loves being the teacher, and she's kind of strict. Now you're both looking at your hands, though, and nobody's looking at her.
+* "Let's watch a video of one first, so I don't break my neck." <fix>
+  ~ I get my phone out | let's look it up | there's got to be a tutorial | youtube | let me google it
+  = candor 1, empathy 1; dot -2; +phone, ^away
+  [show phone hand]
+  [DOT armscrossed]
+  DOT annoyed: I already watched all the videos! And your phone's supposed to be away away.
+  # It's not a bad idea. But your phone's back out, and that was the first thing she asked you for today.
+--
+{taught} DOT calm: Okay, you keep practicing your hands, and I'm gonna go from way back there.
+{!taught & !unfair} DOT excited: Okay, my turn again, and I'm gonna go from way back there.
+{unfair} DOT stern: Okay, I'm gonna go from way back there, so you have to look the whole time.
+[DOT exit]
+{taught} > She runs all the way back to the shed. You've got both hands flat on the grass, and you're looking at them, like she told you.
+{tried} > She runs all the way back to the shed. You're still in the flower bed, trying to get the dirt out of your eyes.
+{phone} > She runs all the way back to the shed. You look down for one second, so you can put your phone away.
+{pass} > She runs all the way back to the shed. Then your son Cal yells something out the back door, and you turn around for one second.
+
+== feet
+> You hear her run. Then you hear two feet land.
+[DOT enter]
+[DOT jump]
+DOT excited: Did you see it? Did you SEE it? I landed it, like on my FEET!
+GUT say yes | say no | clap | ask for another one
+?key She landed a real one, and you didn't see it. What do you say?
+* "You landed it." <deflect>
+  ~ yeah I saw it | yes that was amazing | I saw the whole thing | omg yes | you did it
+  = candor 0, empathy 2; dot +2; +fibbed, ^easy
+  DOT excited: I know! I did it, I did it, and you SAW it!
+  # That's true, and she's so happy. She asked if you saw it, though, and now she thinks you did. She's about to ask what it looked like.
+* "I heard it, like I heard both your feet." <disclose>
+  ~ I heard you land | it sounded amazing | I heard it | that sounded like two feet
+  = candor 3, notice 3; dot +0; +told
+  DOT sad: Hearing doesn't count.
+  # That's all true, and it's a nice way to say it. But she asked if you saw it, so she had to work out the no by herself.
+* "One more, but slower, so I can see your hands." <invite>
+  ~ one more time | show me again | let me see another one | do it again
+  = candor 0, empathy 2; dot +0; +dodged, ^away
+  DOT happy: Okay!
+  [DOT cartwheelfail]
+  DOT sad: That was a bad one. The other one was way better, right?
+  # You got out of saying it. But now she wants to know which one was better, and you've only seen one of them.
+* "No, I missed it." <honest>
+  ~ no, I didn't see it | I missed it, I'm sorry | I wasn't looking | I looked away for a second | shoot, I missed it
+  = candor 3, courage 3, repair 1; dot +0; +told, ^steady
+  DOT hurt: What? No! You were supposed to WATCH!
+  # She's mad, and you knew she would be. But she asked you a real question and she got a real answer.
+--
+{!told} [hide phone]
+{!told} -> legs
+
+== mad
+{phone} DOT angry: You were on your PHONE? I said away away!
+{phone} [hide phone]
+{taught} YOU: You said to look at my hands.
+{taught} DOT angry: Not when I'm DOING it!
+{tried} YOU: I had dirt in my eyes.
+{tried} DOT angry: In BOTH of them?
+{pass} YOU: Cal was yelling something.
+{pass} DOT angry: Cal's ALWAYS yelling something!
+[DOT ground]
+[DOT turnaway]
+{monday} DOT hurt: And you said you were gonna help me!
+{style_steady & !monday} DOT hurt: And you're the one who never misses stuff!
+{laughed & !tried} DOT hurt: So you saw the bad one, and you laughed at me, and then you didn't even see the good one.
+DOT crying: That was the best one of my whole entire life, and nobody even saw it!
+> You get up. The spot where she told you to sit is empty.
+? She's sitting in the grass with her back to you. What do you do?
+* Sit down next to her and put your arm around her. <comfort>
+  ~ I hug her | come here baby | I give her a hug | aw come here
+  = empathy 3; dot +0; +hugged, ^easy
+  DOT angry: I don't want a hug! I want you to have saw it!
+  # It's a good hug. She's mad, though, and you're the one she's mad at.
+* "I mean, it was like one second, and it was the wrong one." <own>
+  ~ it was one second | I looked away for one second | I was looking almost the whole time | it's not my fault | I can't see everything
+  = candor 1, empathy 0; dot -3; +defended, ^strict
+  DOT cold: You only had to look at one thing.
+  # That's true, and it's honest. But she already knows you missed it. You're still telling her about your one second, and she's over there with the best one of her life.
+* Leave her alone, and go sit back down in your spot. <stay>
+  ~ I go back to my spot | sit down and wait | go sit back down where she put you | I just wait for her
+  = notice 3, empathy 2; dot +2; +spot, ^steady
+  > A minute goes by. She looks over at you.
+  DOT suspicious: What are you doing?
+  YOU: Watching.
+  DOT confused: But I'm not doing anything.
+  YOU: I know.
+  # You can't see the one you missed. But she told you where to sit and what your job is, so you went and did it.
+* "I believe you, though, I bet it was a good one." <validate>
+  ~ I bet it was amazing | I believe you | I know you did it | I'm sure it was a good one
+  = empathy 2, candor 1; dot +0; +believed, ^away
+  DOT angry: You don't KNOW if it was good! You didn't see it!
+  # You meant it, and it was kind. But "I bet" is what people say when they weren't there.
+--
+{defended} -> inside
+{phone} DOT sad: And you had your phone, so you're not the watcher anymore.
+{laughed & !tried & !phone} DOT sad: And if I do a bad one, you're just gonna laugh again.
+{phone} -> shed
+{laughed & !tried} -> shed
+{hugged} -> shed
+
+== spot
+[DOT stand]
+{believed} DOT stern: Okay, fine. I'm gonna do it again, and you have to look at me the whole entire time.
+{spot} DOT stern: Okay. But you can't look at anything else. Not even if there's like a bird.
+{style_away} DOT stern: And you can't leave in the middle.
+[DOT cartwheelfail]
+> She falls. She gets up, and she falls again.
+HOLD 10 She keeps going. Can you keep your eyes on her the whole time? | You didn't look away. | You looked away. | Look away
+held:
+  = notice 3, calm 2; dot +2; +saw
+  [DOT cartwheel]
+  > Eleven tries. Then it's hands, legs, over. Her eyes are shut tight the whole way, and she lands on her feet.
+  # It took eleven tries, and you saw all of them. That's what she asked you for in the first place.
+left:
+  = notice 1; dot -1
+  [DOT ground]
+  > You look back at the house for one second. When you turn around, she's sitting in the grass, looking at you.
+  DOT sad: You looked AWAY.
+  # That's a long time to look at one thing. But that was the whole deal.
+--
+{!saw} -> shed
+DOT proud: Did you see it? Okay, so what'd you see?
+{style_easy} DOT stern: Like, don't just say it was amazing.
+?type "What'd you see?" she says, and this time you were looking. What do you tell her?
+* "Your tongue was sticking out the whole time." <inform>
+  ~ you stuck your tongue out | your tongue was out | you were making a funny face | you made a face
+  = empathy 1, notice 0; dot -1; ^easy
+  DOT suspicious: No it wasn't. I keep my mouth closed, cause of bugs.
+  # She does do that a lot, so it was a pretty good guess. But it was a guess, and it's her tongue.
+* "You landed on both your feet." <praise-work>
+  ~ you landed it | you didn't fall | both your feet came down | you landed on your feet
+  = notice 2, candor 2; dot +1; ^steady
+  DOT playful: I KNOW that part. What else?
+  # That's true, and she's really proud of it. She already knew it, though. She was standing on them.
+* "Your eyes were closed the whole way over." <inform>
+  ~ you had your eyes shut | your eyes were closed | you didn't even have your eyes open | you closed your eyes
+  = notice 3, candor 2; dot +3; +eyes, ^steady
+  DOT shocked: They WERE?
+  DOT excited: So I can do it with my EYES closed? Nora can't even do it with her eyes closed!
+  {!nora} > Nora's her best friend. She takes gymnastics.
+  # There's no way she could've known that. That's why you need somebody to watch.
+* "Your legs were really straight that time." <praise-work>
+  ~ your legs were perfect | nice straight legs | your legs went straight up | your knees didn't bend at all
+  = empathy 1, notice 0; dot -1; ^strict
+  DOT suspicious: No, they were all bendy. I felt it.
+  # You were looking for the legs, so that's what you said. She was the one with the legs.
+--
+{eyes} LATER: On Monday she tells Nora she can do a cartwheel with her eyes closed. Nora says, "Nuh-uh." Dot says, "Yeah-huh. Ask my {parent}."
+{!eyes & !nora} LATER: On Monday she tells her best friend, Nora, that she landed one. Nora takes gymnastics. She says, "Nuh-uh." Dot says, "Yeah-huh. Ask my {parent}."
+{!eyes & nora} LATER: On Monday she tells Nora she landed one. Nora says, "Nuh-uh." Dot says, "Yeah-huh. Ask my {parent}."
+END You saw it
+
+== legs
+{fibbed} DOT curious: Okay, so what'd it look like? Like what'd my legs do?
+{dodged} DOT curious: What'd my legs do on the good one?
+? She's asking you what her legs did, and you didn't see them. What do you say?
+* "What did it feel like?" <ask>
+  ~ how did it feel | what do you think they did | you tell me | could you feel them
+  = empathy 2, notice 1, candor 0; dot -1; +caught, ^steady
+  DOT confused: I don't know, I was upside down! That's why YOU have to look!
+  DOT suspicious: Wait. Did you really see it?
+  > You wait too long.
+  # Most days that's a great question. But she was asking you, because she couldn't see it either.
+* "I was looking at your face, cause you were so happy." <lie>
+  ~ I was watching your face | I didn't notice your legs, you looked so happy | you had the biggest smile | I wasn't looking at your legs
+  = candor 0, empathy 1; dot -1; +caught, ^away
+  DOT confused: My face was upside down.
+  DOT suspicious: Wait. Did you really see it?
+  > You wait too long.
+  # That's really sweet, and you made it up. She was there, so she knows which way her face was.
+* "I only saw the end, like when you landed on your feet." <deflect>
+  ~ I saw the landing | I saw the last part | I only caught the end of it | I just saw your feet
+  = candor 1, empathy 1; dot -1; +caught, ^away
+  DOT confused: So you saw my feet, but you didn't see my legs?
+  > You wait too long.
+  # That sounds like you're telling her the truth, and it's still not true. You didn't see the end. You heard it.
+{!nora} * "They went straight up, like in the Olympics." <lie>
+  ~ they were perfect | so straight | they went way up | like a real gymnast's
+  = candor 0, empathy 1; dot +2; +doubled, ^easy
+  DOT excited: Like in the OLYMPICS?
+  # She's so proud right now. You made that part up, and she's going to tell everybody.
+{nora} * "They went straight up, like Nora's." <lie>
+  ~ they were perfect | so straight | they went way up | like a real gymnast's
+  = candor 0, empathy 1; dot +2; +doubled, ^easy
+  DOT excited: Like NORA'S?
+  # She's so proud right now. You made that part up, and she's going to tell everybody.
+* "I don't know, I wasn't looking." <own>
+  ~ I missed it, I'm sorry | I have to tell you something, I didn't see it | honestly I only heard it | I shouldn't have said that, I didn't see it
+  = candor 3, courage 3, repair 2; dot -1; +told, +caught, ^steady
+  {dodged} DOT hurt: But you said one MORE! That means you saw one!
+  {fibbed} DOT hurt: But you said I LANDED it!
+  {fibbed} YOU: I know. You were just so happy.
+  {fibbed} DOT hurt: I was happy cause you SAW it!
+  # It would've been easier a minute ago. But you said it before she told everybody at school.
+--
+{!doubled} -> fired
+
+== monday
+[set porch day]
+[DOT stand]
+[KID stand]
+{nora} > Monday, after school. Dot brought Nora home with her.
+{!nora} > Monday, after school. Dot brought her best friend, Nora, home with her. Nora takes gymnastics.
+DOT excited: Tell her! Tell her you saw it!
+KID suspicious: So what'd it look like?
+> They're both looking at you.
+LATER: You say it was great. Nora wants to know if her toes were pointed, so you say yeah, they were. By Friday the whole second grade knows about that cartwheel, and you're the only person who saw it.
+END You said you saw it
+
+== shed
+[DOT stand]
+DOT thoughtful: I'm gonna go practice some more, but by myself, and I'll tell you when you can look.
+[DOT exit]
+> She goes back behind the shed. You hear a thump. A minute later, another one.
+{nora} LATER: On Monday she tells Nora her leg hurts. Ten days later she comes and gets you again, and she's got a spot all picked out for you.
+{!nora} LATER: On Monday you find out why she came and got you. She told her best friend, Nora, that she can do one. Ten days later she comes and gets you again, and she's got a spot all picked out for you.
+END She'll tell you when
+
+== fired
+[DOT stand]
+DOT stern: Okay, then Cal's gonna be the watcher.
+[DOT exit]
+{pass} > She goes in the house. You can hear her telling him to put his phone away, like away away.
+{!pass} > Cal's her brother. She goes in the house, and you can hear her telling him to put his phone away, like away away.
+LATER: Cal watches eleven of them. On the last one she lands on her feet again. He tells you about it at dinner, and he says her eyes were shut the whole way over.
+END Cal's the watcher now
+
+== inside
+[DOT stand]
+[DOT turnaway]
+DOT numb: Can I just go have my iPad?
+> She's done for the day.
+{nora} LATER: On Monday she tells Nora her leg hurts. That Saturday they practice together out front, where you can't see. You only find out because of the grass stains.
+{!nora} LATER: That Saturday she practices out front with her best friend, Nora, where you can't see. You only find out because of the grass stains.
+END Nora got to see it

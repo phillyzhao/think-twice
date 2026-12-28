@@ -1,0 +1,464 @@
+title: I Hate You
+id: i-hate-you
+region: amygdala
+role: parent
+level: 2
+minutes: 6
+skills: calm, empathy, limits, repair
+cast: cal
+set: hallway, night
+notes: none
+story: Cal | 2
+logline: It's 12:20 on a school night, and your 15-year-old is still on his phone. You decide what to do about it.
+before: Cal is your son. He's 15, and he's a good kid. Phones go in the kitchen at ten, and this is the third time this week that his didn't. Today his chemistry teacher emailed you, because he fell asleep in class.
+goal: You want him to get some sleep, and you want him to still be talking to you tomorrow.
+caution: Strict rules and grounding usually aren't the best way to handle something like this. They might work for a night. But kids who mostly get punished tend to get better at hiding things. What works better is staying calm, asking what's going on, and keeping one rule that makes sense to him. You can still take the phone or ground him in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so your first move is probably to take something away. Ask him one question first. You can still say no after he answers.
+easy: You lean easygoing, so the hard part for you is meaning it. Pick one thing that's really going to happen tonight, say it once, and then do it.
+away: You lean hands-off, so the easy thing here is to walk past it. You don't have to fix anything. Just stop and ask him what's going on.
+steady: You usually ask first and still keep the rule. That's hard when you're tired, so notice which one you drop.
+principle: Ask first, then keep the rule
+why: In a review of 1,435 studies, kids with warm parents, clear rules and a say got in slightly less trouble. Harsh control went with more (Pinquart, 2017). And parents mostly know what their teenagers are up to because the kids tell them, not because they check (Stattin and Kerr, 2000).
+takeaway: He'll tell you more if telling you doesn't cost him something.
+mission: Next time you're about to take something away from a kid, ask one question first and wait for the answer.
+ifthen: When I'm about to punish somebody | I'll ask what's going on first
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay. Thanks.
+huh confused: What?
+nice embarrassed: Okay. Why are you being so nice?
+ask tired: I don't know. Can we not do this right now?
+joke annoyed: That's not funny. Like, at all.
+off confused: What does that have to do with anything?
+quiet nervous: Are you mad? I can't tell.
+--
+(wide)
+[CAL ground]
+[CAL text]
+[sound buzz]
+CAL surprised: Oh. Hey. I was just about to go to bed.
+> Your son's on the hallway floor in the dark, with his back against the wall. All week he's told you he's fine.
+{style_strict} > Last time this happened, you grounded him for two weeks. It worked for nine days.
+{style_easy} > You remind him about the rule every time. You've never actually taken the phone.
+{style_away} > To be honest, you don't know how late he usually stays up. You haven't been checking.
+{style_steady} > The two of you made that rule together in September, and it was going fine until about a week ago.
+{the_drive_home:pounced} > The last time you tried to get him to talk, you pulled the car over. He didn't say one word the rest of the way home.
+{the_drive_home:kept & !the_drive_home:pounced} > You told him you wouldn't call Wes's mom, and you didn't. He's been talking to you a little more since then.
+{the_drive_home:meddled} > Ever since you said you'd call Wes's mom, he's been really careful around you.
+{the_drive_home:nopromise} > When he told you about Wes, you couldn't promise to stay out of it. He hasn't brought it up since.
+[sound buzz]
+(close CAL)
+> It buzzes again, and he looks at it before he looks at you. His eyes are red.
+?type It's past midnight, and his phone won't stop buzzing. What do you say?
+* "Third night in a row. It's mine for two weeks." <escalate>
+  ~ you're grounded | two weeks, no phone | I'm taking it for a month | that's it, hand it over
+  = limits 1; cal -3; +took, +grounded, +hate, ^strict
+  CAL furious: Two weeks? You didn't even ask me anything!
+  CAL furious: Oh my god, I hate you!
+  # You got the phone. But he's not thinking about sleep now. He's thinking about how unfair you are, and you still don't know why he's up.
+* "Phone goes downstairs. We'll talk about it tomorrow." <boundary>
+  ~ put it in the kitchen | hand it over, we'll talk tomorrow | phone downstairs, now | give me the phone and go to bed
+  = limits 3, calm 1; cal -1; +took, +hate, ^strict
+  CAL pleading: No, wait, I can't right now. Can I just have like ten minutes?
+  YOU: No. Come on, hand it over.
+  CAL furious: You don't even know what's going on! Oh my god, I hate you!
+  # You stayed calm, and you had a plan for tomorrow. But his eyes were red, and he said "wait," and you still don't know why he's up.
+{!style_away} * "Five more minutes, and then it goes downstairs." <appease>
+  ~ can you be done in five minutes | okay but then go to sleep | fine, finish up | just a few more minutes
+  = calm 2, empathy 1; cal +1; +caved, ^easy
+  CAL relieved: Yeah, okay. Five minutes. Thanks.
+  # Nobody's yelling, and that's nice. But his eyes were red, and you still don't know why he's up.
+{style_away} * "I'm too tired to fight about it, bud. Night." <withdraw>
+  ~ whatever, it's your problem | I'm going back to bed | do what you want | you're the one who'll be tired | I'm wiped out, see you in the morning
+  = calm 2; cal -1; +left, ^away
+  CAL neutral: Okay. Night.
+  # You really are tired, and you said it nicely. But his eyes were red, and you walked right past that.
+* "You okay, bud?" <ask>
+  ~ are you okay | is everything okay | everything alright | you good | are you all right
+  = calm 2, empathy 1; cal +0; +fine, ^easy
+  CAL tired: Yeah. I'm fine.
+  > His phone buzzes again. He turns it over.
+  # You noticed, and you asked. But that's a question he can answer with one word, and it's the same word you've been getting all week.
+* "Who are you even texting right now?" <ask>
+  ~ what's going on | why are you still up | who are you talking to | who are you texting at midnight | who is it | who keeps texting you
+  = empathy 3, calm 3; cal +1; +asked, ^steady
+  CAL nervous: It's just Jonah.
+  YOU: Is he okay?
+  CAL sad: Um, not really. His parents told him they're getting a divorce. Like, tonight. His dad's packing right now.
+  # It came out kind of grumpy, and it didn't matter. You can't answer "who" with "fine." You asked before you decided anything, and he's got a real reason.
+--
+{took} -> slam
+{asked} -> jonah
+-> cereal
+
+== slam
+[show phone hand]
+[show photo floor]
+[CAL exit slam]
+> He shoves the phone at you, goes in his room and slams the door so hard that a picture falls off the wall.
+HOLD 8 You want to go in there after him. Can you give him a minute first?
+held:
+  = calm 3; cal +1
+  [hide photo]
+  > You hang the picture back up. He's crying in there, and after a while it gets quiet.
+  # He wouldn't have heard a word you said right then. You gave him a minute to calm down, and you got one too.
+left:
+  = calm 1; cal -1
+  > You knock, and he opens the door about two inches.
+  [CAL unseen]
+  CAL furious: What?
+  > You don't know what to say, so he shuts it again.
+  # He's still too mad to talk. All you got was one more fight.
+--
+[set kitchen night]
+[show phone counter]
+[sound buzz]
+> It's ten past one. You couldn't sleep, so you came down for some water. His phone's on the counter, and it keeps lighting up.
+> "you there?" "cal?" "my dad just left" "my moms crying in the garage"
+{!asked} > It's Jonah. He's been Cal's friend since second grade. So that's why Cal was up. Jonah's parents are splitting up, tonight.
+{asked} > It's Jonah. His dad's really gone now. Cal doesn't know yet, because you have his phone.
+? Jonah's still typing, and Cal's upstairs. What do you do?
+* Text Jonah back. "It's Cal's {parent}. Are you safe?" <invite>
+  ~ answer Jonah myself | text Jonah | ask Jonah if he's safe | ask him if he's okay
+  = empathy 3, calm 1; cal +0; +texted, ^steady
+  > He writes back, "im ok. is cal mad at me." Then you hear somebody on the stairs.
+  [CAL enter]
+  CAL embarrassed: Oh my god, are you texting Jonah?
+  CAL sad: He thinks I'm mad at him. I just stopped answering him, like, in the middle of it.
+  # It was a kind thing to do, and now you know he's safe. But he typed "cal?" He was waiting for Cal, not for you.
+* Scroll up, so you know how bad it is. <interrogate>
+  ~ read all his texts | look through his phone | see what else they've been saying | check his messages
+  = empathy 1; cal -3; +snooped, ^strict
+  > It goes back for weeks, and it's mostly about Jonah's parents. Then you hear somebody on the stairs.
+  [CAL enter]
+  CAL hurt: Are you reading my texts?
+  CAL angry: That's private! He didn't even want me to tell anybody.
+  # You were worried, and it was right there. But Jonah told Cal that stuff, not you. Now Cal's going to be careful about what you can see.
+* Give Cal his phone back. <comply>
+  ~ go wake Cal up | go get Cal | go knock on cal's door | show him | let him call Jonah | tell Cal that Jonah needs him
+  = empathy 3, repair 3; cal +3; +gave
+  > You knock, and you hold the phone out.
+  [CAL enter]
+  [show phone hand CAL]
+  CAL surprised: Wait, really? I can have it?
+  > He calls Jonah from the back steps. Ten minutes later he comes back in and puts the phone on the counter himself.
+  [show phone counter]
+  # It's one in the morning, and you're the one who wanted him to sleep. But he told you he couldn't stop right now, and this is why.
+* Write back that Cal's asleep, and he'll call in the morning. <inform>
+  ~ tell Jonah that Cal's asleep | say he'll call tomorrow | tell him cal's in bed | answer that he'll get back to him
+  = calm 2, empathy 1; cal -1; +texted, ^away
+  > He writes back, "ok. sorry." Then you hear somebody on the stairs.
+  [CAL enter]
+  CAL hurt: I wasn't asleep.
+  # You didn't leave Jonah hanging, and that's decent. But Cal's up there wide awake, and now Jonah thinks he's bothering people.
+* Put it on silent. Cal needs the sleep. <withdraw>
+  ~ ignore it | leave it till morning | it's not my business | turn it face down | deal with it tomorrow
+  = calm 1; cal -2; +ignored, ^away
+  > You're almost at the stairs when Cal comes down.
+  [CAL enter]
+  CAL nervous: Is that Jonah? What did he say?
+  > You turn the phone over and show him. He reads it, and he sits down.
+  # He does need the sleep. But Jonah's waiting for an answer, and you were the only one who knew that.
+--
+{gave} YOU: How's Jonah doing?
+{gave} CAL tired: His dad's staying at a hotel. He's kind of okay. He just didn't want to be by himself.
+{!gave & !asked} CAL hurt: That's why I needed the phone. I was trying to tell you.
+{!gave & asked} CAL hurt: I told you what was going on, and you took it anyway.
+-> needed
+
+== jonah
+> Jonah's been his friend since second grade. After tonight it's just him and his mom over there.
+{the_drive_home:kept} CAL nervous: And you can't tell anybody, okay? Like with the Wes thing.
+{the_drive_home:meddled} CAL nervous: And don't call his mom. You always wanna call somebody's mom.
+{style_strict} CAL nervous: Are you gonna take my phone?
+? Jonah's dad is moving out right now, and Cal has school in seven hours. What do you say about the phone?
+* "That's awful. It's still midnight, though, so I need the phone." <refuse>
+  ~ that's sad but the rule is the rule | no, hand it over | he'll be fine until morning | you still have to give me the phone
+  = limits 2, empathy 1; cal -3; +took, +hate, ^strict
+  CAL furious: I just told you his dad's leaving! Oh my god, I hate you!
+  # You kept the rule. But he trusted you with something, and five seconds later it cost him his phone. Next time he might not tell you.
+* "Tell Jonah he can come sleep here tonight, if he wants." <invite>
+  ~ he can come over | does he want to stay with us | tell him to come here | we can go pick him up
+  = empathy 3, calm 1; cal +2; +open, ^easy
+  CAL sad: He can't. He's not gonna leave his mom by herself.
+  > He goes back to typing.
+  # That's a really kind thing to offer. But it's just Jonah and his mom over there now. And you never said anything about the phone, so nobody's going to sleep.
+* "Let the grown-ups handle it, bud." <minimize>
+  ~ that's a lot for you to carry | that's not your problem | stay out of it | it's not your job to fix it | his parents will handle it | that's between Jonah and his parents | you can't fix that one
+  = limits 1, empathy 1; cal -2; +shut, ^away
+  CAL cold: Okay. Never mind. Forget I said anything.
+  # You don't want him carrying Jonah's problems around, and that makes sense. But the grown-ups are the problem tonight, and what he heard is that you don't want to know.
+* "Just call him, it's faster than typing, and then I want the phone." <fix>
+  ~ ten more minutes for Jonah, then bed | just call him, and then bring me the phone | finish up with him and bring it down | talk to him, then phone goes downstairs
+  = limits 3, empathy 2, calm 2; cal +2; +plan, ^steady
+  CAL annoyed: Nobody calls people.
+  > He looks at the phone for a second. Then he goes and sits on the stairs, and you hear him say, "Hey. It's me."
+  # You told him what to do, and tonight that was right. Ten minutes of talking helps Jonah more than two hours of typing, and it's got an end.
+* "Okay. Stay on as long as he needs." <comply>
+  ~ okay. stay on with him as long as he needs you | take all the time you need | don't worry about the time | stay up with him | okay, be there for him
+  = empathy 3, calm 1; cal +2; +open, ^easy
+  CAL relieved: Really? Okay. Thank you.
+  # It's a really kind thing to say. But he already fell asleep in class today, and he's not going to be the one who hangs up.
+--
+{took} -> slam
+{plan} -> brings
+
+== cereal
+[set kitchen night]
+[CAL sit]
+[show dish table]
+{!open} > It's ten past one. You couldn't sleep, so you came down for some water. Cal's sitting at the table in the dark, eating cereal out of the salad bowl.
+{open} [show phone table]
+{open} > It's twenty to three. You came down for some water, and Cal's still up. He's sitting at the table in the dark, eating cereal out of the salad bowl, and the phone's still buzzing.
+? He looks like he's been crying. What do you do?
+* Turn the light on. "Hey, bud. It's really late." <interrogate>
+  ~ what are you doing up | do you know what time it is | go to bed | why aren't you asleep
+  = limits 1, empathy 1; cal -1; ^strict
+  CAL annoyed: I know what time it is.
+  # You said it nicely. But you noticed the clock, and you skipped the crying.
+* Sit down across from him. "Hey. What happened?" <ask>
+  ~ ask him what's wrong | are you okay | what's going on | talk to me, what happened
+  = empathy 3, calm 2; cal +2; ^steady
+  > He pushes the cereal around for a second.
+  # You sat down first, so he knew you had time. It's a big question for one in the morning, but he got there.
+* "Is that the salad bowl?" <deflect>
+  ~ why are you eating out of the salad bowl | that's a lot of cereal | nice bowl | are we out of bowls | hungry?
+  = empathy 3, calm 3; cal +2; ^easy
+  CAL tired: All the other ones are in the dishwasher.
+  > You sit down. He pushes the cereal around for a second.
+  # You saw he'd been crying, and he knows you saw. You asked about the bowl. He could answer that, and after that he could answer the rest.
+* Get a bowl and have some too. <stay>
+  ~ I just sit with him | eat cereal with him | sit down and say nothing | get myself some cereal
+  = empathy 3, calm 2; cal +2; ^steady
+  > He slides the box over to you.
+  # You didn't make him explain. You just stayed, and that's usually when they start talking.
+* Get your water and go back up. He probably wants to be alone. <withdraw>
+  ~ pretend I didn't see | give him some space | leave him alone | go back to bed
+  = calm 1; cal -2; ^away
+  > You're almost out the door when he says something.
+  # Sometimes that's right with a teenager. But you're guessing. You didn't ask, so you don't actually know that.
+--
+{!asked} CAL sad: Jonah's parents are getting a divorce. They told him tonight, and his dad just left.
+{!asked} > Jonah's been his friend since second grade.
+{shut} CAL sad: Jonah's dad just left. So, yeah. That happened.
+{shut} CAL cold: But I know, it's none of my business.
+{left} CAL hurt: I was gonna tell you before, but you said you were too tired.
+{caved} CAL hurt: You said five minutes, and then you never came back out. I didn't know if I was supposed to wake you up.
+{fine} CAL embarrassed: I don't know why I said I was fine.
+{open} CAL tired: He keeps saying he's fine and then he keeps texting, so I can't just stop answering him.
+{open} -> rule
+
+== needed
+{style_strict & took} CAL tired: You always go straight to taking stuff.
+CAL tired: How'd you even know I was out there?
+?type He just asked how you knew he was out there. What do you say?
+* "I should've sat down out there with you, bud. I'm sorry." <own>
+  ~ I should've just asked you | I'm sorry, I should have listened | that's on me | I messed that up | you're right, I should've asked
+  = repair 3, empathy 2; cal +2; +owned, ^steady
+  CAL surprised: Oh. Okay. Thanks.
+  # You said what you did wrong, and you stopped there. He didn't expect that from you. He still doesn't know why you came out there in the first place, though.
+* "Is anybody there with him right now?" <ask>
+  ~ how's jonah doing | is he okay | is he by himself | that's so sad, how is he | does he have somebody with him
+  = empathy 3, repair 1, calm 1; cal +2
+  CAL sad: His mom's there. He just keeps saying it's fine. It's not fine.
+  # You asked about the thing he's worried about, and that's kind. He asked you something, too, and he's still wondering.
+* "We can't fix that tonight, bud." <minimize>
+  ~ let's go to bed | you still have to sleep | we'll deal with it tomorrow | there's nothing you can do tonight | you have school tomorrow
+  = calm 2; cal -1; ^away
+  CAL cold: Yeah. I know.
+  # It's true, and he knows it. But he just told you about his best friend's family, and that sounded like the end of the conversation.
+* "Your chem teacher emailed me, cause you fell asleep in class." <defend>
+  ~ your teacher wrote to me and I got worried | I was scared because you fell asleep at school | here's why I was mad, your teacher emailed | I got an email from your school today
+  = empathy 2, repair 3, calm 2; cal +3; ^steady
+  CAL embarrassed: Wait, she emailed you?
+  {took} CAL tired: Okay, cause I thought you were just being mean.
+  {!took} CAL tired: Okay, so that's why you came out there.
+  # It sounds like you're blaming him. But he asked, so you told him. He had no idea why you were on him about it, and he'd made up his own reason.
+{!asked} * "You can tell me stuff like that." <invite>
+  ~ I'm always here if you need me | you can come to me with anything | you should've told me | next time just tell me | you can always tell me, you know
+  = empathy 1; cal -2; ^easy
+  CAL annoyed: When? You didn't exactly ask.
+  # It's a warm thing to say, and you meant it. But he did try tonight, and it went badly. To him it sounds like it's his fault that you didn't know.
+{asked & took} * "I know you told me, but it was still midnight, Cal." <defend>
+  ~ rules are rules | I had to | I said ten o'clock | it doesn't matter why
+  = empathy 0, repair 0; cal -2; +clock, ^strict
+  CAL cold: Okay. Then I'll just stop telling you stuff.
+  # You're trying to be consistent. But he told you the truth and it got him nothing, so why would he do it again?
+--
+-> rule
+
+== brings
+[set kitchen night]
+[show phone counter]
+[CAL enter]
+> Twenty minutes later he comes down and puts the phone on the counter. You didn't have to go get it.
+YOU: How's Jonah doing?
+CAL tired: His dad's staying at a hotel. He's kind of okay. He just didn't want to be by himself.
+[CAL sit]
+> He gets the cereal out and sits down.
+CAL nervous: You guys aren't gonna do that, right? Like, get divorced?
+? He's looking at the cereal box, not at you. What do you say?
+* "No. And if that ever changed, we'd tell you first." <honest>
+  ~ nobody can promise that, but we're okay | you never know, but we're fine | we'd always tell you | not that I know of
+  = empathy 2, calm 2; cal -1; +maybe, ^steady
+  CAL anxious: Okay, so like, maybe.
+  YOU: No. No, we're fine.
+  # You said no, and you even promised to be honest. But his friend's dad moved out an hour ago, so all he heard was "if that ever changed."
+* "What made you think about that?" <ask>
+  ~ why do you ask | did something make you worry about that | have you been worried about us
+  = empathy 2, calm 1; cal +0; ^steady
+  CAL nervous: That's not a no, though.
+  YOU: It's a no.
+  # Usually that's a good thing to ask. But he wanted a yes or a no, and for a second he didn't get one.
+* "Eat your cereal, bud." <dismiss>
+  ~ you don't have to worry about that | don't be silly | where did that come from | that's ridiculous | don't worry about that
+  = calm 1; cal -1; +brushed, ^away
+  CAL embarrassed: Okay. It was just a question.
+  # You meant "no, of course not." You just never said the no.
+* "No, we're way too boring for that." <joke>
+  ~ no, we're good | we're not getting divorced | you're stuck with both of us | no, never
+  = empathy 3, calm 3; cal +2; +saidno, ^easy
+  CAL relieved: Okay. Good. I figured. I was just checking.
+  # He got his no, right away, and he got to stop being scared. The joke let him pretend he never was.
+--
+{saidno} > He eats two bowls, and he looks a lot better.
+{maybe} > He stops eating after that. He just looks at the phone.
+{brushed} > He eats, and he doesn't say anything for a while.
+
+== rule
+{clock} > He doesn't say anything for a while. Then he has to ask.
+{grounded} CAL nervous: So can I have it back? Just for tonight? I know you said two weeks, but in case he calls?
+{took & !grounded} CAL nervous: So can I have it back? Just for tonight, in case he calls?
+{!took} CAL nervous: Can I keep it in my room tonight? Just in case he calls?
+{style_easy & !took} CAL nervous: You let me last time.
+{style_away & !took} CAL nervous: I mean, you're not usually even up.
+{style_steady & !took} CAL nervous: I know what we said in September.
+{snooped} CAL cold: And don't read it this time.
+{texted} CAL embarrassed: And please don't text him again.
+{ignored} CAL tired: And don't put it on silent.
+GUT say yes | say no | "go to bed" | hug him
+?key It's the middle of the night, and he's asking if the phone can stay with him. What do you say?
+* "Okay. One night, on your desk." <comply>
+  ~ just tonight, but it stays on your desk | just this once | okay, but only tonight | fine, keep it tonight | you can have it tonight, on the desk | okay, but it's only for Jonah
+  = empathy 3, limits 1; cal +2; +tonight, ^easy
+  CAL relieved: Okay. Yeah. Thank you.
+  # It's kind, and you even made a rule for it. But that desk is two feet from his bed. He'll be up checking it till it's light out, and tomorrow there'll be another reason.
+* "What would you do if you were me?" <ask>
+  ~ what do you think is fair | you tell me | what should we do | what would you say | I don't know
+  = empathy 2, calm 1; cal +0; +undecided, ^away
+  CAL tired: I'd say yes.
+  # Giving him a say is a great idea at four in the afternoon. Right now he's worn out, his friend's falling apart, and he needs you to decide.
+* "I'll keep it. If he writes, I'll write him back." <fix>
+  ~ no, but I'll text him if he writes | I'll answer him for you | if he texts I'll take care of it | I can write him back | I'll tell him you're asleep
+  = limits 2, empathy 1; cal -2; +hard, +answering, ^steady
+  CAL embarrassed: Please don't. He's gonna think I told you everything.
+  # You were going to stay up for both of them, and that's really kind. But Jonah doesn't want somebody's {parent} at three in the morning. He wants Cal.
+{!grounded} * "No, but you can call him first thing, before the bus." <refuse>
+  ~ the rule stays the same | no exceptions | I know you're worried, but it's still no | no, it stays down here
+  = limits 2, empathy 1; cal -3; +hard, ^strict
+  CAL cold: Okay. Cool.
+  # It's a clear no, with something nice at the end. But he's scared about tonight, not about the bus. If Jonah calls at two, nobody's going to pick up, and he knows that.
+{grounded} * "I said two weeks, so I kinda have to stick to it." <refuse>
+  ~ yes, you're still grounded | two weeks means two weeks | I'm not changing it | a punishment is a punishment
+  = limits 1; cal -3; +hard, ^strict
+  CAL cold: Okay. Cool.
+  # You said it when you were mad, and now it's hard to take back. But he was helping his friend, and he knows you know that.
+* "No, it stays with me. I'm a light sleeper." <boundary>
+  ~ I'll keep it by my bed and wake you up | no, but I'll listen for it | give it to me, and I'll get you if it rings | I'll wake you up if he calls | it sleeps with me
+  = limits 3, empathy 3, calm 2; cal +2; +deal, ^steady
+  YOU: If he calls, I'll come get you.
+  CAL suspicious: You'd seriously wake me up, like at three in the morning?
+  YOU: Yeah.
+  CAL neutral: Okay, but he might actually call, though.
+  # The phone stays out of his room, so he can sleep. And he doesn't have to pick between sleeping and Jonah, because now that's your job.
+--
+{hard} -> hiding
+{tonight} -> again
+{undecided} -> again
+{plan} -> knock
+{!hate} -> night
+
+== sorry
+> He starts to go back up to bed, and then he just stands there for a second.
+(close CAL)
+{owned} CAL embarrassed: I'm sorry too. When I said I hate you? I don't.
+{!owned} CAL embarrassed: Hey, um. When I said I hate you? I don't.
+? He came back to say that. What do you say?
+* "Thank you for saying that. Let's not do that one again, though." <boundary>
+  ~ that's not okay | you can't talk to people like that | words hurt, you know | don't ever say that to me again
+  = repair 1, limits 1; cal -2; ^strict
+  CAL cold: I just said I was sorry.
+  # You're allowed to want that, and you were nice about it. But he came back on his own to take it back, and there was still a "though."
+* "It's okay. I know you don't." <comfort>
+  ~ I know | it's okay | I know you didn't mean it | we're good
+  = repair 3, empathy 2; cal +2; ^steady
+  CAL relieved: Okay. Night.
+  # That was hard for him to say, and you made it easy. At 15, that's a lot.
+* "Your sister wrote that on the bathtub last week." <joke>
+  ~ I've heard worse | your sister says it better | you're not even the first one this week
+  = repair 2, empathy 2, calm 2; cal +2; ^easy
+  [CAL laugh]
+  CAL amused: Yeah, in Sharpie.
+  # He was waiting to find out if you were still mad. Now he knows you're not.
+* "I mean, it kind of hurt, but I'm okay." <honest>
+  ~ that hurt my feelings, but we're okay | that one stung | it hurt, but I know you were upset
+  = repair 3, empathy 1, calm 1; cal +2
+  CAL ashamed: I know. I'm sorry.
+  > He lets you hug him for about one second.
+  # You told him the truth, and it was only one sentence. He can handle that.
+--
+
+== night
+[set hallway night]
+[sound buzz]
+> It's five past three. His phone's on your nightstand, and it's buzzing. You go knock on his door.
+[CAL enter]
+CAL tired: Is it him?
+YOU: It's him.
+[show phone hand CAL]
+{snooped} > You hand it to him face down, so he can see you didn't look.
+[CAL ground]
+{grounded} > He sits down on the floor and picks up. You don't say anything about the two weeks, and neither does he.
+{!grounded} > He sits down on the floor, right where you found him the first time, and picks up.
+LATER: He's asleep in chemistry by ten the next morning, and his teacher emails you again. This time you write back, and you tell her he was up helping a friend.
+END You went and got him
+
+== knock
+[set hallway night]
+[music hopeful]
+[sound knock]
+> A week later, it's 11:15 at night, and somebody's knocking on your bedroom door.
+[CAL enter]
+CAL nervous: Hey, sorry. It's Jonah. Can I have my phone for like ten minutes?
+YOU: Yeah. Go ahead.
+[show phone hand CAL]
+> At 11:25, he puts it back on your nightstand.
+[hide phone]
+{brushed} CAL neutral: You guys are good, though, right? You didn't really say.
+{brushed} YOU: We're good, go to bed.
+LATER: Jonah stays over that Friday, and most Fridays after that. He eats all your cereal. Cal's still tired in chemistry sometimes, but now you usually know why.
+END He came and told you
+
+== hiding
+{answering} > Jonah texts at two. You write him back, and you're really nice about it. He says "ok thanks." He doesn't text that phone again.
+{grounded} > You keep his phone, like you said you would. He doesn't argue, and he doesn't tell you anything either.
+{!grounded} > After that, his phone's on the kitchen counter every night at ten. He doesn't argue, and he doesn't tell you anything either.
+CAL neutral: Night.
+[CAL exit]
+[show phone hand]
+> Nine days later you're changing his sheets, and there's an old phone under the mattress. It's Jonah's. He's been using it the whole time.
+LATER: You find out how Jonah's doing from Jonah's mom, at the grocery store. She thanks you for how nice Cal's been. You didn't know about any of it.
+END He got better at hiding it
+
+== again
+[set hallway night]
+[CAL ground]
+[CAL text]
+> It's Tuesday, a week later. It's one in the morning, and he's sitting out in the hallway again.
+CAL tired: I know, I know. I'm going.
+{tonight} > You said one night. It's been every night since.
+{undecided} > You never did decide, so neither of you really knows if he's in trouble.
+LATER: His chemistry teacher emails you again. One night you're so tired of it that you just take the phone, and it turns into the biggest fight you've ever had.
+END He's out there again

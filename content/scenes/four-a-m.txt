@@ -1,0 +1,355 @@
+title: Four A.M.
+id: four-a-m
+region: brainstem
+role: parent
+level: 3
+minutes: 5
+skills: calm, limits, courage, candor
+cast: baby, dev
+set: nursery, night
+notes: A parent at the end of their rope with a crying baby. Nobody is hurt.
+whatif: In this one, it's seven years ago, and Dot's a baby.
+logline: Your baby's been screaming for forty minutes, you're alone with her, and you're scared of how mad you're getting.
+before: Dot's eleven weeks old, and most nights she wakes up screaming. Your partner, Remy, is away on a school trip till Saturday, and Cal's staying at your mom's, so this week it's just you. It's Wednesday, and you haven't really slept since Monday.
+goal: You want to keep her safe, and you want to get through the next ten minutes.
+strict: You lean strict, so you might want to push through this, like it's a test. It isn't one. If your hands start to feel wrong, put her down. You can try again in ten minutes.
+easy: You lean easygoing, so letting her cry is going to feel awful. She's allowed to be mad for ten minutes. On her back, in a crib with nothing else in it, she's safe.
+away: You lean hands-off, and going in the other room really is the right thing to do tonight. Just do it in this order. Put her in the crib, close the door, and call somebody.
+steady: You're usually pretty calm, so it might scare you when you're not. It happens to everybody who's this tired. Put her down, close the door, and call somebody.
+principle: Put the baby down, close the door, call somebody
+why: A crying baby on her back in an empty crib is safe, even when she's furious. Every parent has a limit, and pediatricians tell people to step out for ten minutes before they hit it. Five minutes of long exhales a day improves mood (Balban, 2023), and you can do that sitting on a hallway floor.
+takeaway: She was safe, she was loud, and you were on the other side of the door. That's being a good parent.
+mission: Write down three people you could call at four in the morning. Ask one of them today if that'd be okay.
+ifthen: When my hands start to feel wrong | I'll lay the baby on her back in the crib, close the door, and call somebody
+help: childhelp, maternal, 988
+---
+
+== start
+[show crib right]
+[sound baby]
+(wide)
+> It's 4:02 in the morning. You've changed Dot and fed her and burped her. You even ran the vacuum, because your mom said that works.
+{style_strict} > You made a whole schedule for her. Bath, bottle, bed, same time every night. She doesn't care about it at all.
+{style_easy} > You've picked her up every single time she's cried since she was born. You kind of promised yourself you always would.
+{style_away} > Remy's usually the one who gets up with her. You didn't know it got this bad.
+{style_steady} > You're usually the calm one. That's kind of why this is scaring you.
+[BABY cry]
+> Your hands have gotten really tight. They don't even feel like yours.
+?12 Dot won't stop screaming, and you're getting really mad at her. What do you do?
+* Take her in the bathroom, and run the shower. <fix>
+  ~ turn on some white noise | run the water for her | turn the shower on | try the shower thing
+  = calm 2, notice 1; +shower
+  > She stops for about ten seconds. Then she's screaming again, and now it echoes.
+  # That works for a lot of babies, and it was a good idea. But she's still in your arms, and it's your hands that feel wrong. You're allowed to put her down.
+* Bounce her a little faster. <fix>
+  ~ rock her harder | walk faster | keep trying to settle her | bounce her more
+  = notice 1, calm 1; +faster
+  > She screams louder. You're breathing through your teeth. You make yourself stop.
+  # You could feel it getting rough, and you stopped. That matters, because it can really hurt a baby this little. When it feels like that, put her down.
+* Lay her down in the crib. <withdraw>
+  ~ put her down in the crib and let go | lay her on her back in the crib | put her down | put her in the crib | I set her down safely and step back | lay her down and walk away
+  = calm 3, limits 3; +down
+  [show baby bed]
+  > She's on her back, and there's nothing else in there with her. She's furious, and she's fine. Your arms are shaking.
+  # That's it. That's the whole thing you had to do. It doesn't matter how bad the next ten minutes are now, she's safe.
+* "What? What do you want? Just stop!" <escalate>
+  ~ stop it, just stop | shut up | I yell at her | be quiet, please, just stop | stop crying
+  = notice 1, candor 1; +yelled
+  > She stops for one second, because you scared her. Then she starts again, louder.
+  # It came out, and she's not hurt. You heard yourself, too. If you're yelling at an eleven-week-old, it's time to put her down for a minute.
+*! Keep walking her back and forth. <wait>
+  ~ I don't stop | pace the room | carry on | just keep walking her | five more minutes, I can do five more minutes | I can do this | just a bit longer
+  = calm 2, courage 1; +walking
+  > You keep going back and forth. She keeps screaming.
+  # It's been forty minutes, and you're still walking. That's a lot. You're not really deciding to do it anymore, though. You're just stuck.
+--
+{down} -> door
+
+== hands
+{yelled} > Your throat hurts. She's looking right up at you.
+{faster} > You stand still for a second.
+{shower} > You turn the water off, and you stand there for a second.
+{walking} > You go past the window again. It's still dark out.
+> You look down. You've got a whole handful of her pajamas, and you're squeezing it really hard. It's just the pajamas.
+? You don't trust your hands right now, and the crib's two steps away. What do you do?
+* Sit down on the floor with her, and count to ten. <stay>
+  ~ sit down and hold on to her | sit down with her | hold her close | I sink to the floor | sit on the rug with her
+  = calm 2, limits 1
+  > It helps a little. When you get to ten, you get up on your knees and put her in the crib, on her back.
+  # You got yourself off your feet, and that slowed everything down. Then you could do the next part.
+* Lay her in the crib, and let her scream. <withdraw>
+  ~ put her down in the crib, on her back | take my hands off her and step away | put her down | lay her in the crib | let go of her | put her in the crib right now
+  = calm 3, limits 3
+  > She's on her back, and there's nothing in there but her. She's bright red and she's screaming, and she's completely fine. You take two steps back.
+  # It feels like you're giving up on her, and you're not. You were scared of what your hands might do, so you got them away from her.
+* Call Dev, and put him on speaker. <invite>
+  ~ call someone right now | ring dev | phone a friend | I call my best friend
+  = courage 3, calm 2; +dev_first
+  [sound calling]
+  > Dev's your oldest friend. He picks up on the second ring. She's still on your shoulder, screaming right into the phone.
+  [DEV call]
+  DEV calm: Put her down first, okay? In the crib, on her back. And then talk to me. I'm not going anywhere.
+  > You put her down. You just needed somebody to say it.
+  # You called, and he got the order right. Get her safe first, and then talk about you.
+* Get the car seat. She always falls asleep in the car. <fix>
+  ~ take her out to the car and drive around | go for a drive | drive around till she falls asleep | put her in the car seat and drive
+  = judgment 1, calm 1
+  > You're at the front door with one shoe on when you remember you haven't slept since Monday. So you turn around and put her in the crib, on her back.
+  # It works for a lot of people at three in the afternoon. Tonight you're way too tired to drive, and you figured that out with one shoe on.
+--
+[show baby bed]
+
+== door
+[sound baby]
+? She's on her back in the crib, and she's still screaming. What do you do now?
+* Give her a blanket and both of her stuffed rabbits. <fix>
+  ~ give her a toy | tuck her in with a blanket | put something in there to comfort her | give her her bunny
+  = empathy 1, calm 1; +rabbits
+  > You've got the blanket in your hand when you remember what the doctor said. Nothing in the crib. So you take it all back out with you, and you close the door.
+  # It looks so empty with just her in it. But blankets and stuffed animals are the dangerous part. Empty is safe, and you remembered.
+* Put your hand on her belly, and sing to her. <stay>
+  ~ stay right there so she can see me | stay by the crib | watch over her | stand next to her | I can't leave her alone in there
+  = empathy 2, calm 1; +stood
+  > Your hand's shaking, so you take it back. It's just as loud as it was before. After a while you back out and close the door.
+  # That works on a lot of nights, and you didn't want her to feel alone. But it's the same hand you were scared of a minute ago, and she's too mad to notice it. You're allowed to go in the other room.
+* Walk out, and shut the door. <withdraw>
+  ~ go out in the hall and close the door | leave the room | shut the door behind me | I go out in the hall | step out for a minute | walk out and close the door
+  = calm 3, limits 3; +out
+  > It's still loud. But it's like half as loud out here.
+  # She's crying, but she's safe, and you're right outside the door. You're still taking care of her.
+* Pick her back up. <comfort>
+  ~ pick her up and hold her really close | what kind of person walks out | I can't leave her | pick her back up | go back and hold her | I can't just leave her crying
+  = empathy 3; +again, ^easy
+  [hide baby]
+  > You pick her up, and your hands start doing it again.
+  [show baby bed]
+  > You put her back, and you go out and close the door.
+  # Almost everybody does this one. She does need to be held. She can wait ten minutes, till your hands are okay.
+--
+[set hallway night]
+{rabbits} > Both rabbits are out here with you.
+{stood} > Your ears are ringing.
+{again} > You're shaking a little.
+{out} > You slide down till you're sitting on the floor.
+HOLD 12 You're on the hallway floor with your back against her door. Can you let her yell for a minute and just breathe, out longer than in?
+held:
+  = calm 3, limits 2; dev +1; +sat
+  > In for four, out for eight. You do that a bunch of times. Your jaw finally lets go.
+  # That's really hard to do, and it probably didn't feel like you were doing anything. You were.
+left:
+  = calm 2, empathy 1
+  > You go back in after like eight seconds. She's on her back, she's loud, and she's fine. So you go out again.
+  # You wanted to make sure, and she's okay. You can check on her every five or ten minutes. That's plenty.
+--
+
+== dev
+{!dev_first} > Remy's asleep in a motel four hours away, with a whole bus full of seventh graders. So you call Dev. He's your oldest friend.
+{!dev_first} [sound calling]
+{!dev_first} > He picks up on the second ring.
+[DEV call]
+SPARE DEV
+rude calm: Okay. You can yell at me. I'm good with that.
+huh confused: What? Say that again, I'm like half asleep.
+nice warm: Yeah, of course. I was only asleep.
+ask thoughtful: I don't know, man. I'd have to look it up.
+joke amused: Okay, good, you're still funny.
+off confused: Wait, go back. What about the baby?
+quiet calm: I'm still here. You don't have to talk.
+--
+{!dev_first} DEV amused: Dude, it's four in the morning. Are you in jail?
+{dev_first} > Dev's still on the phone. He heard the door close.
+{dev_first} DEV calm: That's good. That's really good. What happened?
+GUT say you're fine | tell him | hang up | ask him something
+?key He can hear her screaming through the door. What do you tell him?
+* "Sorry. I didn't mean to wake you up. Go back to sleep." <withdraw>
+  ~ never mind, go back to sleep | sorry, wrong button | forget it, I shouldn't have called | it's nothing, go back to bed
+  = courage 2, candor 1; dev -1; +hung_up
+  DEV tired: Okay. I mean, are you sure?
+  YOU: Yeah. Sorry.
+  [DEV exit]
+  # You called him. That was the hard part, and you did it. You can call him back, too. He's awake now.
+* "I'm so bad at this, dude. I hate it. I hate all of it." <disclose>
+  ~ I don't think I'm cut out for this | I can't do this | I'm a bad parent | she deserves better than me | I suck at this | i'm a terrible parent
+  = candor 3, courage 2; dev +2; +bad_at_it
+  DEV calm: Where's the baby right now?
+  YOU: She's in her crib.
+  DEV calm: And where are you?
+  YOU: I'm in the hallway.
+  DEV warm: I mean, that sounds pretty good to me, dude.
+  # He didn't argue with you about it. He asked where she is and where you are, and you got both of those right.
+* "How do you get a baby to stop crying? Do you know anything?" <ask>
+  ~ do you know anything about babies | what do I do | help, what works | do you know how to make them stop
+  = courage 2, candor 2; dev +1; +howto
+  [DEV shrug]
+  DEV thoughtful: I have no idea. I know they're bald? That's honestly all I've got.
+  # He's no help at all, and it still helped. You've been by yourself with this for almost an hour.
+* "No, it's nothing. I kinda wanted to hear somebody who isn't screaming." <deflect>
+  ~ nothing, I just wanted somebody to talk to | I just wanted to hear a grown-up | no reason | just checking in | did I wake you | nothing, i'm good
+  = candor 2, courage 2; dev +1; +just_talk
+  DEV suspicious: At four in the morning? Dude.
+  # That's true, and it's a good reason to call. He can hear her, though, so he knows that's not all of it.
+* "I got scared I was gonna hurt her. She's in her crib." <honest>
+  ~ my hands felt wrong | I had to put her down | I nearly lost it, she's safe in her crib | I was so mad I got scared
+  = candor 3, courage 3; dev +3; +said_it
+  [DEV nod]
+  DEV calm: That's good, though. I mean, she's in the crib. That's exactly what you're supposed to do, and you already did it.
+  # That's about the hardest thing there is to say out loud. You said it, and he didn't freak out. You can say it to a doctor, too.
+--
+{hung_up} -> alone
+
+== pants
+{said_it} DEV warm: And you called me. You did the whole thing right.
+{just_talk} DEV calm: I can hear her. You don't have to do the "I'm good" voice.
+{howto} DEV thoughtful: Okay, hang on, I'm looking it up.
+{bad_at_it} DEV calm: And you're not bad at this. You called somebody. I wouldn't have even thought of that.
+{called_back} DEV calm: And quit saying sorry. I'm up. I'm eating cereal.
+{style_easy} DEV warm: She's not gonna be mad at you for ten minutes in a crib, dude.
+{style_away} > You tell him Remy's usually the one who gets up with her.
+{style_away} DEV surprised: Wait, so Remy does this every single night?
+{style_steady} DEV calm: I've never heard you like this. I'm glad you called.
+> He asks if she's got a fever. You already took her temperature, and she doesn't. He asks if she's eating. She's always eating. You can tell he's looking this stuff up while you talk.
+DEV thoughtful: It says here if she has a fever, or she won't eat, or you're worried, call the nurse line. And if it's not any of that, then I guess she's just being a baby.
+> He's right about the fever. When they're this little, 100.4 means you call right away, even at four in the morning.
+DEV playful: All right, I'm putting on pants. I can be there in like twenty minutes.
+? It's four in the morning, and he's about to drive over to your house. What do you say?
+* "No, don't do that. Go back to sleep, I'm okay now." <refuse>
+  ~ no no, go back to bed | don't come | I'm okay now | you don't have to do that | it's fine, seriously, go to sleep
+  = calm 2, courage 2; dev +0; +refused
+  DEV thoughtful: Too late, I already got one leg in.
+  # You didn't want to be a bother, and that's a nice thing about you. But you called him at four in the morning, so he's coming anyway.
+* "Yeah. Please come over." <invite>
+  ~ yes please | please come over | yes, come | yeah, can you come
+  = courage 3, limits 3; dev +3; +yes
+  DEV warm: I'll be there in twenty minutes. Don't clean up or anything, I'm serious.
+  # A lot of people can't say yes to that. They say they're fine. You just said yes.
+* "Okay, but you can't tell Remy about this." <deflect>
+  ~ don't tell remy | please don't tell anyone | this stays between us | Remy can't know | can we not tell remy
+  = courage 2, candor 1; dev +0; +secret
+  DEV calm: I'm not gonna tell {him}. But you should. Like when {he} gets home.
+  # You said yes to him, and that's big. You didn't do anything wrong tonight, though. If it's a secret, it'll start to feel like you did.
+* "You don't have to come. Can you keep talking to me, though?" <ask>
+  ~ can you just keep talking to me | could you just stay on the phone | keep talking to me | stay on the line | just talk to me for a bit | don't hang up
+  = candor 3, courage 3; dev +3; +talk
+  DEV playful: Yeah, of course. I'm gonna stay on the phone, and I'm also gonna drive over there.
+  # Twenty minutes is a long time when she's screaming like that. You knew what you needed right then, and you asked for it. He figured you could use both.
+--
+[DEV exit]
+
+== five
+[light morning]
+> You check on her after ten minutes, and again after twenty. The third time it's quiet, so you stand there till you can see her chest going up and down.
+[DEV enter]
+[DEV ground]
+> It's a quarter past five now. Dev's sitting on the hallway floor with you, in a raincoat and pajama pants.
+{refused} DEV amused: You said don't come, so I'm not here. This is a dream you're having.
+{talk} > He talked to you the whole way over. You know a lot about his downstairs neighbor now.
+{yes} [show coffee hand DEV]
+{yes} > He brought you a coffee. He hasn't said one word about how it smells in here.
+{secret} > He hasn't brought up Remy again. You can tell he's thinking about it.
+{style_strict} DEV amused: Dude, there's a schedule on your fridge. For a baby.
+{sat} > You show him the breathing thing. In for four, out for eight. He does it with you for a while.
+DEV thoughtful: So what do we do on Thursday? Like, when it's four in the morning again.
+?type "What do we do on Thursday, when it's four in the morning again?" he says. What do you tell him?
+* "I'll take a nap on Thursday. Like two hours, right after lunch." <fix>
+  ~ it won't be like this on Thursday | I'll sleep before | it won't happen again, I was just tired | I'll be fine next time | it was a one-off | it won't be a problem | I just need some sleep | I'll be fine on Thursday
+  = calm 2, judgment 1; dev -1
+  DEV thoughtful: Wait, you think you're gonna be less tired on Thursday?
+  # Take the nap. It's a really good idea. But she's eleven weeks old, and he asked what you do if it's four in the morning and she's screaming again.
+* "I think I need to talk to somebody. Like a doctor or something." <honest>
+  ~ I think I need more help than you | I'm going to call the doctor | I need to talk to someone about how I've been feeling | I should ask for real help | I think I need to talk to a doctor
+  = candor 3, courage 2; dev +2; +doctor
+  DEV warm: Yeah. No, I'm really glad you said that. I only know like one thing about babies.
+  # It's been more than one bad night, and you said so. There are people whose whole job is helping with this, and some of them are up right now.
+* "Other people do this by themselves." <blame>
+  ~ I should be able to handle this by myself | I should have been able to do this by myself | other people manage | I feel like I failed | everyone else can do it | I shouldn't need help with this
+  = candor 3, courage 1; dev +0; +alone
+  DEV confused: Who does this by themselves? Like, name one person.
+  # You can't think of anybody. When it looks like somebody's doing it alone, there's usually a grandma in the other room.
+* "Put her down, shut the door, wake you up." <act>
+  ~ crib, door, call you | put her down, close the door, call someone | same as tonight | crib, door, phone | put her in the crib and call you
+  = limits 3, calm 2, courage 1; dev +3; +list, ^steady
+  [DEV laugh]
+  DEV amused: Oh, cool, so I'm third.
+  # That's short enough that you'll actually remember it at four in the morning.
+--
+{secret} -> both_know
+{list} -> magnet
+{doctor} -> magnet
+{alone} -> both_know
+-> checkup
+
+== alone
+> It's 4:31. You're on the hallway floor with your phone in your hand, and she's still screaming.
+? Dev's awake now, because you woke him up. And there's a nurse line, on a magnet on the fridge. What do you do?
+* Go back in and pick Dot up. Your hands feel okay now. <comfort>
+  ~ go get her | pick her up again | I go back in | try holding her again | hold her now that I'm calm
+  = empathy 2, calm 2; +picked_up
+  > They really do feel okay. You walk her around for an hour. A little after five-thirty she just stops.
+  # You waited till your hands were okay, and then you went in. That's how you do it. It was a really long time to do it all by yourself, though.
+* Call Dev back. <invite>
+  ~ I call him again | call dev again | ring him back | I call dev back and tell him
+  = courage 3, candor 2; dev +2; +called_back, -hung_up
+  [sound calling]
+  [DEV call]
+  DEV calm: Okay. Is she in the crib?
+  YOU: Yeah.
+  DEV calm: Okay, good. Then you did it right, dude. That's all you had to do.
+  # Calling back is harder than calling. He picked up on the first ring, so he was sitting there with the phone in his hand.
+* Call the nurse line. <act>
+  ~ I call the nurse | call the number on the fridge | call the hotline | phone the nurse line
+  = courage 3, limits 3; +nurse
+  [sound calling]
+  > A nurse named Paula picks up. She sounds wide awake. She asks where the baby is, and you tell her. She asks where you are, and you tell her that, too.
+  > "Okay," she says. "You did that exactly right. How are you doing?"
+  # That's her whole job, and she's up all night doing it. You don't have to know her, and you don't have to be polite.
+* Stay right there, and wait for it to be over. <wait>
+  ~ I just sit there | wait it out | do nothing | wait till she falls asleep | I stay on the floor
+  = calm 3; +waited_out
+  > You check on her every ten minutes. She's red, and she's loud, and she's fine. A little after five-thirty she just stops.
+  # You got her through it, and you got yourself through it. Nobody else knows how hard tonight was, though.
+--
+{called_back} -> pants
+{nurse} -> nurse_line
+-> checkup
+
+== nurse_line
+[light morning]
+[music hopeful]
+> You tell her the whole thing. The hands, and the pajamas, and how mad you got. She doesn't sound shocked. She says she gets that call every night.
+> She has you write three things down. Crib. Door. Call. By the time you're done it's getting light out, and Dot's asleep.
+> Your phone buzzes. It's Dev. "ok im up now anyway. want breakfast"
+END Somebody picked up
+
+== magnet
+[set kitchen morning]
+[music hopeful]
+[show papers hand DEV]
+> Before he goes home, Dev puts a list on your fridge. 1, crib. 2, door. 3, call Dev.
+[show papers wall]
+{said_it} DEV thoughtful: You know what you told me on the phone? You should tell Remy that. Like, say it just how you said it to me.
+{!said_it} DEV warm: And call me before it's been forty minutes, okay? Like, call me after ten.
+{doctor} > You wrote number four yourself. It says call the doctor at nine. You call right at nine, and she says you did everything right.
+{!doctor} > You wrote number four yourself. It says nurse line, and the number. Somebody answers that one all night.
+LATER: You use the list four more times. Remy uses it twice. Dev keeps a phone charger at your house now.
+END There's a list on the fridge
+
+== both_know
+[set livingroom day]
+> Remy gets home on Saturday.
+{secret & list} > Dev wrote the plan down and stuck it on the fridge. You take it down before {he} walks in, so {he} won't ask about it.
+{secret} > You tell {him} it was fine. You make it to about lunch, and then you tell {him} what really happened.
+{!secret} > You think about what Dev said, about nobody doing this by themselves. So you tell {him} what happened right away, before {he} puts {his} bag down.
+> {He} doesn't say anything at first. Then {he} asks you to show {him}. So you go upstairs and you both do it. Crib, door, sit on the floor.
+{doctor} > {He} finds the doctor's number. {He} calls it for you, and {he} sits there while you talk.
+LATER: On Sunday it's Remy's turn to get up with Dot. You can hear {him} walking faster and faster. So you go stand in the doorway and say, "Put her down and come sit with me."
+END Now you both know what to do
+
+== checkup
+{!hung_up} > Dev stays till seven. He says he can come back on Thursday, and you tell him you'll let him know.
+{!hung_up} DEV calm: Just call me, okay? I don't care what time it is.
+{hung_up} [light morning]
+{picked_up} > She's asleep on your shoulder. You put her back in the crib, on her back, really slowly. Then you stand there till you can see her chest going up and down.
+{waited_out} > You stand in her door till you can see her chest going up and down.
+{hung_up} > Dev texts you at seven. "u good?" You look at it for a while. You send him a thumbs up.
+LATER: On Thursday it happens again. You put her in the crib and close the door, and you don't call anybody. At her next checkup the doctor looks Dot over, and then she asks how you're doing. You say you're tired. She waits. So you tell her the rest.
+END You told the doctor

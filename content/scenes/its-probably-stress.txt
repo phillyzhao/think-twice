@@ -1,0 +1,278 @@
+title: It's Probably Stress
+id: its-probably-stress
+region: brainstem
+role: self
+level: 2
+minutes: 5
+skills: candor, courage, notice, focus
+cast: doctor(Dr. Lund: he glasses coat), nurse(Bri: she scrubs bun)
+set: hospital, day
+notes: Being in pain, and a doctor who thinks it's nothing.
+logline: Your side's been hurting for four months. The doctor thinks it's stress, and he's got eleven minutes.
+before: You waited seven weeks for this appointment. On the form out front there was a question about stress, one to ten, and you circled nine, because work's been a lot. You have to be somewhere at four. Your daughter's in a play.
+goal: You want somebody to find out what's wrong with you, and not just tell you to relax.
+principle: Tell them what changed
+why: Doctors don't get much time, so the first thing that fits tends to stick. "It really hurts" doesn't change that much, because everybody says it. One plain fact that doesn't fit does. If you don't have one, "what else could it be?" is a good question too.
+takeaway: He was going by what was on his screen, and one of the numbers was wrong.
+mission: Before your next appointment, write down three things that are different since it started. Say the scariest one first.
+ifthen: When somebody tells me it's probably nothing | I'll tell them the one thing that's changed
+---
+
+== start
+[NURSE stand]
+NURSE neutral: So the scale's broken, sorry. What do you weigh, like normally?
+> You tell her what it was in the spring, and she types it in. You pull your belt in to the last hole.
+[NURSE exit]
+[sound knock]
+[show laptop hand DOCTOR]
+[DOCTOR enter]
+[DOCTOR sit]
+[show clock wall]
+DOCTOR warm: Hi, sorry, hi. I'm Dr. Lund, and we are so behind today. Okay, so your side hurts, and you put a nine for stress?
+> He sits down and opens the laptop, and there's your form. It's 2:04, and they need the room at 2:15.
+SPARE DOCTOR
+rude tired: Okay. I get it, you're hurting. Let's not do that, though.
+huh confused: Sorry, say that again?
+nice warm: Thanks. It's been kind of a day.
+ask thoughtful: I don't know. I can't really tell you that from here.
+joke amused: Ha. Okay. I needed that.
+off confused: Sorry, is that about your side?
+quiet neutral: You still with me?
+--
+?type He's looking at the screen. What do you tell him first?
+* "It wakes me up at three, and it's always the same spot." <inform>
+  ~ it wakes me up every night | I can't sleep because of it | I'm up at three in the morning with it | it hurts the most at night
+  = candor 3, focus 1; +tired
+  DOCTOR warm: Three in the morning. Yeah. That'll do it.
+  > He types "not sleeping," right under the nine.
+  # That's real, and he should know it. But he was looking at that nine when you said it, and half the people with a nine are up at three.
+* "Oh, the nine's just my job." <defend>
+  ~ the stress thing is work, this is different | forget the nine, that's work | the nine isn't about this | those are two separate things
+  = candor 3, focus 3, notice 1; +nine
+  DOCTOR curious: Okay. So what's going on with your side?
+  YOU: It's under my ribs. It's bad after I eat.
+  # He read the nine before he even sat down, and he was going to look at everything through it. You got that out of the way first.
+* "Yeah, nine. Work's been crazy since the spring." <honest>
+  ~ yeah, I'm really stressed | my job's been a nightmare | it's been a lot lately | nine, maybe a ten
+  = candor 2; +job
+  DOCTOR warm: Since the spring? Oh, wow. That's a long time.
+  > He types that in, and he keeps typing for a while.
+  # He asked, and you told him the truth. But he only gets eleven minutes, and the first one went to your job.
+* "It's under my ribs, and it's bad after I eat." <inform>
+  ~ it hurts right here under my ribs | it gets worse when I eat | it's always after dinner | on the right side, after meals
+  = candor 3, focus 2; +eat
+  DOCTOR curious: Every time you eat?
+  YOU: Pretty much. Dinner's the worst.
+  # You said where, and you said when. He can use that. He's still got that nine in front of him, though.
+--
+{job} > He leans back in his chair.
+> He's been typing this whole time. He looks up at the clock again, and then he smiles at the laptop and scrolls down past the part the nurse filled in. You pull your belt in again. It's still on the last hole.
+[DOCTOR read]
+[DOCTOR face warm]
+LOOK 2 He's got about nine minutes left. Which two of these matter the most?
+* He types the whole time you're talking. @laptop
+  # It feels like he isn't listening. He's writing down almost every word you say.
+* The nurse already typed in your weight. ! @said
+  = notice 3; +saw_weight
+  # The scale was broken, so you gave her your number from the spring. You're on the last hole of your belt now, and he thinks nothing's changed.
+* He keeps looking up at the clock. @clock
+  # They need the room at 2:15. He'd do that with anybody.
+* He's smiling. @face
+  # He smiled when he walked in, and he smiled at the laptop. It doesn't tell you what he thinks about your side.
+* He's been in that chair the whole time. ! @body
+  = notice 3
+  # So nobody's touched your side yet. Whatever he decides, it's coming from that laptop.
+* There's a heart monitor on the wall, and it's on. @room
+  # You're not hooked up to it. It's on in every room.
+--
+
+== stress
+{tired} DOCTOR calm: So you're not sleeping, and you put a nine, and your weight's the same. I think it's probably stress.
+{nine} DOCTOR calm: I know you said the nine's your job. But your weight's the same, so I still think it's probably stress.
+{eat} DOCTOR calm: Stress can do that too, the eating thing. And your weight's the same. I think it's probably stress.
+{job} DOCTOR calm: So your job's a nine, and your weight's the same. I think it's probably stress.
+> He says it to the laptop.
+[DOCTOR sit]
+? "It's probably stress," he says. What do you say?
+* "Okay, but what else could it be?" <ask>
+  ~ what if it isn't | could it be something else | what else would cause that | is there anything else it might be
+  = courage 2, candor 1, focus 2; +else
+  DOCTOR thoughtful: With your weight the same? Not a lot. Maybe reflux.
+  # He answered you, and he told you what he's going by. It's your weight.
+* "I'm not stressed right now, and it hurts right now." <defend>
+  ~ it hurts even when I'm relaxed | I was on vacation and it still hurt | I don't feel stressed and it hurts | it's not stress
+  = candor 2, courage 2; +argued
+  DOCTOR warm: I know. It doesn't really work like that, though.
+  # That's a really good point. But he's got an answer for it, and now the two of you are talking about stress.
+* "You haven't even looked at it." <confront>
+  ~ you didn't even touch it | can you at least check it | aren't you gonna look at it | you haven't examined me
+  = courage 3, notice 3, candor 1; +exam
+  DOCTOR annoyed: I was getting to that.
+  [show laptop table]
+  [DOCTOR closer]
+  > He washes his hands and presses under your ribs, and you grab the edge of the table.
+  DOCTOR surprised: That's really sore, huh?
+  # It came out kind of rude. But it got him out of the chair, and he couldn't feel that from over there.
+* "Is there something I can take for it?" <ask>
+  ~ can you give me something for the pain | is there a pill for this | what helps with that | so what do I do about it
+  = focus 1; +handout
+  DOCTOR relieved: There's actually this really good app.
+  [show papers table]
+  > It takes him a while to print it. It's called "Ten Ways to Relax."
+  # It hurts, and you want it to stop. But he only said "I think," and now he's already fixing the stress.
+--
+
+== door
+[show laptop table]
+[DOCTOR stand]
+{exam} DOCTOR thoughtful: It could still just be a muscle.
+{argued} > He explained it for two minutes. It's 2:13.
+{!else} DOCTOR neutral: See, if you had a fever, or you were dropping weight or something, I'd get you in for a scan today.
+{else} DOCTOR neutral: Like, if you had a fever, or you were dropping weight, that'd be different. Then I'd get you in for a scan today.
+{saw_weight} > He's got his hand on the door.
+{!saw_weight} > He's got his hand on the door. He's going by the number you gave the nurse.
+GUT say thanks | get mad | tell him | start crying
+?key "So let's give it three months," he says. What do you tell him?
+* "I wake up all sweaty sometimes." <inform>
+  ~ I've been really hot at night | I think I had a fever last week | I get hot and then I get cold | I felt feverish on tuesday
+  = candor 3, notice 1; +temp
+  DOCTOR thoughtful: Huh. Okay, let me check that.
+  > He puts a thermometer in your ear. It says 98.4. "That's perfect," he says.
+  # You were listening, and that's one of the two things he said. But you don't know if it was ever a fever. The other one, you do know.
+* "I've missed six days of work over this." <inform>
+  ~ I can't even work like this | I keep having to call in sick | it's messing up my whole life | I had to leave work three times
+  = candor 3, courage 1; +six_days
+  DOCTOR warm: See, that would stress anybody out.
+  # That's a big deal, and he should know it. But he's already going with stress, so that's where he put it.
+* "My pants don't fit anymore." <inform>
+  ~ I've lost a lot of weight | that weight's wrong, I gave her the old one | I have been losing weight | the number on your screen isn't right
+  = candor 3, courage 2, notice 3; +weight
+  DOCTOR suspicious: But it says here you're the same.
+  YOU: Yeah, cause the scale's broken. I just told her what I was in the spring.
+  > He lets go of the door.
+  # He told you what would change his mind, and you had it. He couldn't have known. Only you did.
+* "I can't pick up my daughter anymore." <inform>
+  ~ it hurts when I lift anything | it hurts when I take a deep breath | I can't carry the groceries | it hurts to laugh
+  = candor 3; +lift
+  DOCTOR calm: Yeah. So that's usually a muscle.
+  # It's true, and it's awful, and he should know it. But he'd just told you the two things he's looking for, and that wasn't one of them.
+* "Can we do the scan anyway? So I know?" <ask>
+  ~ can you order it just in case | I'd really like the scan | please just send me for it | I'd feel better if we checked
+  = courage 3, candor 1, focus 1; +wants_scan
+  DOCTOR tired: I'd have to put down a reason, or they're not gonna pay for it.
+  # You asked for what you want, and he's not even saying no. He needs a reason to write down, and you've got one.
+--
+{weight} -> sits
+-> desk
+
+== sits
+[DOCTOR sit]
+DOCTOR stern: Okay, so how much are we talking?
+YOU: I don't know. A lot. I kind of stopped checking.
+{job} DOCTOR stern: And you told me about your job.
+{exam} DOCTOR thoughtful: And it's right there where you almost came off the table.
+{!exam} > He washes his hands and presses under your ribs, and you almost come off the table.
+{!exam} DOCTOR ashamed: Okay. I should've done that first.
+{handout} -> gone
+DOCTOR neutral: So I want a picture of that. They've got a three-forty today, cause somebody canceled, and after that it's like January twelfth.
+> Your daughter Dot goes on at four. She's seven, and she's a raccoon, and you told her you'd be in the front row.
+? It's 3:40 today or it's January. What do you say?
+* "What about five? I can be there by five." <ask>
+  ~ can I come after the play | do they have anything later today | is there a later one | what if I come right after
+  = candor 1, focus 1; +dithered
+  DOCTOR tired: They close at five, and... no. Somebody just took the three-forty.
+  # You were trying to do both. That's normal. But there was only one spot, cause somebody canceled, and it went while he was checking.
+* "January's okay. I told her the front row." <refuse>
+  ~ my daughter has a thing at four | I can't miss that play | it's waited this long | I promised my kid
+  = candor 2, courage 1; +chose_play
+  DOCTOR tired: I'd really rather you didn't do that.
+  # You promised her, and that counts. It's also going to hurt every day till the twelfth.
+* "Do you think it's something bad?" <ask>
+  ~ is it bad | should I be scared | what do you think it is | is it serious
+  = candor 3, courage 2; +today, +asked_bad
+  DOCTOR calm: I don't know yet. That's kind of why I want it today.
+  > "Okay," you say. "Yeah. Today."
+  # You've been scared of that since August, and you hadn't said it to anybody. He told you the truth, and then you went.
+* "Okay. Three-forty." <act>
+  ~ I'll do today | today, I'll go right now | book it for today | I'll take the three-forty
+  = courage 3, focus 3; +today
+  DOCTOR relieved: Okay, good. Come on, I'm gonna walk you over there.
+  # It cost you something, and you didn't talk yourself out of it.
+--
+{today} -> today
+-> twelfth
+
+== gone
+DOCTOR embarrassed: So I want a picture of that. They had one today at three-forty, but... no, somebody just took it.
+> It went while the printer was going. The next one's January twelfth.
+-> twelfth
+
+== desk
+[set waitingroom day]
+[show papers counter]
+NURSE warm: Okay, so he wants you back in three months. How's March ninth?
+{wants_scan} > "I'd have to put down a reason," he said.
+{six_days} > He wrote down the six days. He put them under "stress."
+{lift} > He wrote "muscle?" on your paper.
+{temp} > He wrote "98.4" on your paper, with a smiley face.
+{handout} > You've got "Ten Ways to Relax" in your hand.
+? This is the nurse who asked you what you weigh. She's got the calendar open. What do you say?
+* "Can I see a different doctor this week?" <ask>
+  ~ can I get a second opinion | is there anybody else I could see | who else has something open | I want to switch doctors
+  = courage 3, candor 1; +second
+  NURSE neutral: Um, yeah. Dr. Kwan's got Thursday at eight.
+  # You didn't have to fight with anybody. You just didn't stop there.
+* "Can you call me if a spot opens up?" <ask>
+  ~ is there a waiting list | can I come in sooner if there's a spot | put me down for a cancellation | call me if somebody cancels
+  = courage 2; +march
+  NURSE happy: Yeah, sure! There's kind of a list, but you never know.
+  # That's smart, and it works a lot. But you'd get in sooner to see the same guy, with the same wrong number on his screen.
+* "That number I gave you was from the spring." <inform>
+  ~ I told you the wrong weight | I've lost a lot of weight since then | that weight's not right anymore | can you change my weight on there
+  = candor 3, courage 2, notice 1; +fixed
+  NURSE confused: Oh. Is it a lot different?
+  YOU: Yeah.
+  # You were already on your way out, and you said it anyway. It still counts.
+* "That nine I put on the form was about work." <inform>
+  ~ the stress thing was about my job | can you take the nine off | tell him the nine's just my job | that stress number's not about this
+  = candor 2, courage 1; +march
+  {nine} NURSE neutral: Yeah, he's got that in here. "Job," it says.
+  {!nine} NURSE neutral: Oh, okay. I'll put that in there.
+  # It's true, and you didn't just leave. But it wasn't really the nine that stopped him. He kept going by your weight.
+--
+{march} -> march
+
+== thursday
+{fixed} [DOCTOR enter]
+{fixed} DOCTOR nervous: Hey, so Bri says I've got the wrong number for you.
+{fixed} > He takes you back in and presses under your ribs, and you almost come off the table. He gets you a scan on Thursday.
+{second} > On Thursday, Dr. Kwan has you lie down before she even opens the computer. She sends you for a scan the same day.
+LATER: It's your gallbladder, and it's full of stones. You sit in the parking lot after, and you call Remy, your partner, and then you just laugh for a while. It's got a name.
+END It took one more try
+
+== today
+[set hospital evening]
+[show monitor right]
+> It's 4:05. You're lying in the dark with cold jelly on your side. The woman doing the scan isn't allowed to tell you anything. She's clicking a lot.
+{asked_bad} > You ask her if it's bad, too. "He'll call you," she says.
+[sound buzz]
+> It's a picture from Remy, your partner. Dot's up there in her raccoon mask, waving at the front row. Your seat's got a coat on it.
+LATER: Dr. Lund calls you himself at 7:40 that night. It's your gallbladder, and it's full of stones, and it can come out next week. You tell Dot you're sorry. She does the whole play again in the kitchen, every single part.
+END You got your answer that night
+
+== twelfth
+[set stage day]
+{dithered} > So at four you're at Dot's play, in the front row. You've got "January 12" written on your hand.
+{chose_play} > So at four you're at Dot's play, in the front row, like you said.
+{handout} > So at four you're at your daughter Dot's play, in the front row. She's seven, and she's a raccoon.
+> She finds you right away. She waves with both hands, and she's not supposed to. It hurts the whole time.
+LATER: You eat a lot of crackers till the twelfth. It's your gallbladder, and it's full of stones. Dr. Lund calls you himself, and he says he's sorry it took so long.
+END You waited till the twelfth
+
+== march
+[set carpark day]
+> It's 2:24. You're sitting in the car, and you haven't started it yet, because it hurts.
+{handout} > You read "Ten Ways to Relax." Number four is a bath.
+{!handout} > You try to relax. You really do try.
+LATER: Ten days after that it gets so bad that your partner has to drive you to the emergency room. It's your gallbladder, and it's full of stones. "How long's it been like this?" somebody asks. You say August, and they write it down.
+END They said March

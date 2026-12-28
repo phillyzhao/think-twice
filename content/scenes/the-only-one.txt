@@ -1,0 +1,318 @@
+title: The Only One in the Room
+id: the-only-one
+region: tpj
+role: colleague
+level: 2
+minutes: 6
+skills: perspective, limits, calm, candor
+cast: bram, gwen, hollis
+playing: farah
+set: bar, night
+notes: Being singled out for your religion at work. Nobody is cruel. There is no free option.
+story: Farah | 3
+logline: In this one you're Farah. It's the company party, everybody's being really nice to you, and you haven't had one minute off.
+before: You're Farah. You're 29, you're the best one on your team, and you're the only Muslim person at your company. There were meetings all day, and now there's a party.
+goal: You want one normal night out with the people you work with.
+principle: Some situations don't have a right answer
+why: In one study, living it in first person in a VR headset stuck with people longer than imagining it. A regular screen did less (Herrera, 2018). There's no score for this one. Every choice kept something and cost something. Nobody else at that table had to make a choice at all.
+takeaway: Everybody else was at a party. She was still at work.
+mission: Next time somebody gets asked to speak for a whole group of people, jump in first and ask them about something they actually do.
+ifthen: When somebody at my table gets asked to explain their people | I'll change the subject before they have to answer
+---
+
+== start
+SPARE BRAM
+rude hurt: Whoa. Okay. I was just asking.
+huh confused: Sorry, what?
+nice happy: Aw, thanks, Farah!
+ask thoughtful: I actually don't know. That's a good question.
+joke amused: Ha! See, she's funny!
+off confused: Wait, what are we talking about?
+quiet curious: Farah? You good?
+--
+BRAM proud: There she is! I told them, I was like, she doesn't drink, so you gotta make it special!
+> That's Bram, from the team next to yours, and he means your ginger ale. It's in a giant glass with a sparkler in it, and now the whole bar's looking.
+{you_were_wrong:hers} BRAM proud: And she's building the new card reader, you guys! It works with no internet!
+{the_prayer_room:kept_room} > It's 7:10. Before this you prayed upstairs, in a little room your boss had booked for you. It just said "Booked."
+{the_prayer_room:bumped_room} > It's 7:10. Before this you prayed upstairs, in a meeting room. Somebody knocked twice to see if you were almost done.
+{the_prayer_room:lost_room} > It's 7:10. Before this you prayed in the hotel stairwell.
+[GWEN sit]
+> The news is on over the bar, with the sound off. Something's going on overseas. Gwen, your boss's boss, is sitting right next to Bram, eating her salmon.
+(close BRAM)
+BRAM curious: So what does, like, your community think? About all that?
+GUT joke about it | explain everything | say that's not fair | look at Gwen
+?type "What does your community think?" Bram says, and he's looking up at the news. What do you say?
+* "I mean, it's complicated. So, like, if you go all the way back to the nineteen-twenties..." <inform>
+  ~ let me explain | there are a lot of different views | it depends who you ask, but | I tell him about the history | ok so it's a long story
+  = perspective 2, calm 3; bram +1; +explained
+  > You talk for fourteen minutes. You're clear about it and you're fair to everybody. Your food gets cold.
+  BRAM excited: That's so interesting. You should do like a lunch-and-learn!
+  # You did a really good job, and now they want you to do it again. Gwen was sitting right there. She could've jumped in at any point.
+* "I can't really speak for two billion people, Bram." <boundary>
+  ~ I don't speak for all muslims | I'm not a representative | why would I know that | that's not a fair question
+  = limits 3, candor 2; bram -1; +cooled
+  BRAM embarrassed: No, no, of course not, I was just curious.
+  > It gets a little quiet. Somebody says the salmon's really good.
+  # That was fair, and you said it nicely. If it got awkward, that's from what he asked. Anybody at that table could've said it so you didn't have to.
+* "Who, my condo board? They're so mad about the gutters." <joke>
+  ~ my community is a building with a broken elevator | my bowling league has no opinion | which community, my book club? | my gym? no idea
+  = calm 3, limits 2; bram +1; +gutters
+  [BRAM laugh]
+  BRAM amused: No, but seriously, though.
+  > You take a sip of your ginger ale and let that one go.
+  # You got out of it, you made it funny, and nobody had to feel bad. That's work, and nobody at the table knows you just did it.
+* "Uh, I don't know, what does yours think?" <reflect>
+  ~ what does your community think | what do the belgians say | you first, bram | idk what do your people think
+  = candor 2, calm 3, limits 1; bram +0; +belgians
+  BRAM confused: My what? Like... Belgians?
+  > Bram's from Belgium. He looks up at the TV and actually thinks about it.
+  BRAM thoughtful: I don't think we've really talked about it.
+  # He had to deal with that question for about five seconds. You've been getting it since seventh grade. Maybe it came out a little sharp, and that's okay.
+--
+[HOLLIS enter]
+{explained} BRAM excited: Hollis! You gotta talk to Farah, she knows everything about it!
+{gutters} BRAM amused: Hollis, ask Farah about her gutters!
+{belgians} [show phone hand BRAM]
+{belgians} > Bram gets out his phone to text his mom about it.
+{cooled} > Bram gets really busy with his napkin.
+
+== photo
+[hide phone]
+[show phone hand HOLLIS]
+> Hollis is one of the big bosses, and he's got his phone out.
+HOLLIS excited: Okay, picture time! Everybody get in here! Farah, you get in the middle. No, right in the middle!
+{you_were_wrong:hers} HOLLIS proud: That's our card reader girl!
+> You've been in the middle of every picture this company's taken since you started. You're in the spring brochure three times.
+> Hollis holds the phone way out in front of him, and he can't find the button.
+HOLD 9 Can you keep smiling until he finds the button? | You kept smiling. | You stopped smiling. | Stop smiling
+held:
+  = calm 3, focus 1; +smiled
+  > Your cheeks start to hurt. Click. "One more," says Hollis. "Just in case."
+  # All you had to do was smile. But they always want you in the middle, and nobody else ever gets told where to stand. Gwen could've just switched spots with you.
+left:
+  = calm 1, candor 2; +tired_photo
+  > You stop smiling right before he gets it. Click. Everybody else looks happy, and you look tired.
+  # You are tired. That's just your face when you're not doing anything with it, and you're allowed to have it.
+--
+
+== toast
+[music tense]
+[hide phone]
+[sound clink]
+HOLLIS happy: All right, everybody, glasses up! Wait, Farah needs a real glass. Can somebody get Farah a real drink?
+[show wineglass hand]
+> Somebody puts champagne in your hand. Ten people have their glasses up, and they're all looking at you so they can start.
+?9 You don't drink, and now you're holding champagne, and the whole table's looking at you. What do you do?
+* "I don't drink, Hollis. You've asked me like four times now." <confront>
+  ~ you know I don't drink | I've told you before | no thank you, I don't drink alcohol | I still don't drink
+  = candor 3, courage 2; hollis -2, gwen +1; +told_hollis
+  HOLLIS surprised: Have I? Oh! Well, more for Bram, then!
+  > Everybody laughs and drinks. For the rest of the night, people kind of hide their glasses when you walk up.
+  # He should know that by now. You said it straight, and somehow you're the one people are being weird around. That part's on them.
+* Hold up your ginger ale. <act>
+  ~ raise my own glass | I toast with my soda | hold up the ginger ale instead | use my own drink
+  = limits 3, calm 3; hollis +0; +raised
+  HOLLIS amused: There we go, that works! To us!
+  [show wineglass counter]
+  > You leave the champagne on the windowsill.
+  # You fixed it in two seconds, and nobody even noticed there was a problem. You do that a lot. If Hollis had thought about it first, you wouldn't have to.
+*! Hold up the champagne. Don't drink it. <wait>
+  ~ just hold the glass | pretend to sip | say nothing and hold it | fake it
+  = calm 3, limits 2; +held_glass
+  HOLLIS happy: There she is! To us!
+  > You touch it to your mouth and put it down. Nobody notices. You're still thinking about it a week later.
+  # You got through it, and what you did with that glass is nobody's business. Somebody should've thought about it before they put it in your hand.
+* "Oh, I'm good, thanks! I'm allergic!" <lie>
+  ~ I'm driving | I'm on antibiotics | not tonight, I've got a headache | can't, sorry, allergic
+  = calm 3, limits 2; +allergic
+  BRAM curious: Wait, to champagne? Is that a thing? Is it, like, the bubbles?
+  # You're allowed to say whatever gets you out of it. The only bad part is that Bram's going to be asking you about the bubbles forever.
+--
+[hide wineglass]
+{explained} BRAM happy: And Farah's gonna do a lunch-and-learn for us!
+{explained} > Everybody claps. You never said yes to that.
+
+== porch
+[set porch night]
+[music none]
+SPARE GWEN
+rude hurt: Okay. I probably earned that.
+huh confused: Sorry, say that again?
+nice warm: Oh, honey, I'm fine. I'm just tired.
+ask thoughtful: I don't know. I'd have to ask Hollis.
+joke amused: Ha. Oh, that's good.
+off confused: Hang on, what are we talking about?
+quiet thoughtful: You don't have to say anything. I get it.
+--
+[GWEN enter]
+(two GWEN)
+[show shoes hand GWEN]
+> It's 9:05. You went outside to call your sister, and Gwen comes out with her shoes in her hand.
+{told_hollis} GWEN amused: Okay, I can't believe you said that to Hollis.
+{raised} GWEN amused: That thing with the ginger ale was really smooth, by the way.
+{held_glass} GWEN neutral: I saw you didn't drink it. The champagne. I don't think anybody else did.
+{allergic} GWEN amused: You're not really allergic, are you?
+GWEN warm: Hey. You were so good in there with Bram, by the way. You're really patient with everybody.
+? Gwen was sitting right there when Bram asked you, and now she says you're really patient. What do you say?
+* "Oh, no, it was fine! It was fun." <appease>
+  ~ no problem at all | I had fun | it's okay, he means well | no worries, it was great
+  = calm 3, limits 2; gwen +0; +fine
+  GWEN relieved: Oh, good. Okay, good. I was a little worried.
+  # You're tired, and it's completely okay to just say it's fine. But if she was worried, she could've said something two hours ago.
+* "Gwen, you were sitting right next to him." <confront>
+  ~ you could have said something | why didn't you step in | you heard what he asked me | you were right there
+  = candor 3, courage 3; gwen +1; +called_gwen, +told_her
+  > She doesn't say anything for a second.
+  GWEN ashamed: Yeah, I was. I guess I thought you were handling it.
+  YOU: I was. I'm always handling it.
+  # She noticed, and she left it to you because you're good at it. That's a hard thing to say to somebody that high up. She should've said something back at the table, so you wouldn't have to.
+* "Honestly, I've been working since six this morning. I kind of just want to go home." <honest>
+  ~ I'm exhausted from explaining myself | it's a second job | that was work for me, not fun | I'm so tired, I want to go home
+  = candor 3, perspective 2; gwen +2; +said_work, +told_her
+  > She starts to say something, and then she looks back in through the window. Bram's dancing with the coat rack.
+  GWEN tired: Yeah. I guess I never thought of this part as work.
+  # You told her what the night's actually been like for you. She's fair, so she's going to keep thinking about it, and it's her job to do something about it.
+* "I wasn't being patient, I'm just the only one in there. Okay, good night, Gwen." <withdraw>
+  ~ I'm going to bed | I'm done for tonight | night, gwen | ok I'm gonna go
+  = limits 2, candor 2, calm 1; gwen +0; +outnumbered
+  GWEN surprised: Oh.
+  > You make it as far as the ice machine. She's still standing there with her shoes.
+  # You said the honest thing, and then you left. You don't have to stick around and make her feel better about it.
+--
+
+== chair
+{outnumbered} > She catches up to you at the ice machine.
+[GWEN closer]
+GWEN nervous: So, there's something I'm supposed to ask you. Hollis wants to start an inclusion committee, and he was hoping you'd run it.
+{told_hollis} GWEN embarrassed: He, um, came up with it right after the champagne thing. I think he thinks it's a compliment.
+{explained} GWEN nervous: Bram already told him you'd be amazing at it.
+{fine} GWEN hopeful: And you seemed like you were having fun, so.
+?key It's a whole committee, on top of your real job, and Gwen's waiting for an answer. What do you tell her?
+* "Yeah. Sure. No, happy to." <comply>
+  ~ yes, I'd be glad to | okay | I'll do it | if it helps | sure I guess
+  = courage 1, calm 3, perspective 1; gwen +1; +chairs
+  GWEN relieved: Oh, great. It's like four hours a week, tops.
+  # Somebody has to do it, and you'd do it better than they would. But those four hours are coming out of your real job, and nobody mentioned that.
+* "Okay, is it paid? And what comes off my plate?" <ask>
+  ~ is it paid | who's doing my work while I do that | how much time and for how much money | what do I get to stop doing
+  = limits 3, candor 3; gwen +1; +priced
+  GWEN embarrassed: It's not. And, um... nothing.
+  > She hears how that sounds.
+  GWEN thoughtful: Let me go back and ask him that.
+  # It's work, so you asked about it the way you'd ask about any other work. She should've asked him that before she came out here.
+* "No, thank you. I just want to be really good at my actual job and then go home." <honest>
+  ~ no thank you, I just want to do my job | I'd rather not be the face of it | that's not what I'm here for
+  = limits 3, candor 2; gwen +1; +no_thanks
+  GWEN neutral: You already are, though.
+  # You said no to something everybody's going to call an honor. You might feel bad about it later. Nobody else at this party even has to think about it.
+* "Ask Bram." <refuse>
+  ~ no, bram should do it | get someone else | bram seems very interested | let bram run it
+  = limits 2, calm 3; gwen +2; +bram_chairs
+  GWEN confused: Bram?
+  YOU: He's got a lot of questions.
+  [show shoes floor]
+  > It takes her a second. Then she laughs so hard she has to put her shoes down.
+  # Now the guy with all the questions can go do the reading. It only works if Gwen really asks him, so that part's up to her.
+--
+{chairs} -> fridays
+{priced} -> offer
+{no_thanks & !told_her} -> middle
+-> interested
+
+== offer
+[set office day]
+[GWEN enter]
+> It's a week after the party. Gwen comes over and pulls a chair up to your desk.
+GWEN neutral: Okay, so I went back and asked him. It's paid now. And if you want it, I'm taking two accounts off your plate.
+{said_work} GWEN thoughtful: I kept thinking about that. That you were at work the whole night.
+{called_gwen} GWEN ashamed: It's the least I could do. I was sitting right there.
+? You asked if it was paid, and now it is. Do you want to run it?
+* "Okay, yeah. But not on Fridays at one, I'm at the mosque." <boundary>
+  ~ yes, I'll do it now | sure, if it's paid | okay, but I pick the time | deal
+  = limits 3, candor 3; gwen +2; +runs_it
+  GWEN neutral: Oh. Yeah, no, of course. Whenever you want.
+  # You said yes to it as a real job, with real hours. And you told her the one thing that would've gone wrong before it did.
+* "Thank you for asking him. I still don't want it, though." <refuse>
+  ~ no thanks | it's still a no | I'd rather just do my own job | I appreciate it, but no
+  = limits 3, calm 2; gwen +1; +no_thanks
+  GWEN neutral: That's fair. Honestly, I'm just glad you made me ask him.
+  # It's allowed to be a good offer and you still don't want it. Now whoever does it gets paid, and that's because of you.
+* "You should give it to Bram. He's got so many questions." <deflect>
+  ~ ask bram | bram should do it | let bram run it | bram would love that
+  = limits 2, calm 3; gwen +1; +bram_chairs
+  GWEN amused: You know what? He does.
+  # He's the one who wants to know. Now he can go find out, and you can go do your job.
+--
+{runs_it} -> paid
+-> interested
+
+== interested
+[set meeting day]
+[music hopeful]
+[BRAM stand]
+[show book table]
+> Three weeks later the committee's having its first meeting. You just came in to get your charger. Bram's running it, and he's got three books.
+{priced} GWEN neutral: And it's paid now. Somebody asked me about that, and I didn't have a good answer.
+{!priced} GWEN neutral: He had so many questions, so I was like, great, you can go find out.
+{bram_chairs} BRAM proud: Farah actually recommended me for this.
+{no_thanks} GWEN amused: I asked Farah first. She said no, and honestly, good for her.
+BRAM ashamed: Wait, we put her in the brochure three times?
+{gutters} BRAM thoughtful: And I asked my actual condo board, by the way. They didn't know either.
+{belgians} BRAM thoughtful: And I asked my mom what Belgians think, and she was like, about what?
+{told_hollis} > Hollis sticks his head in and says they should have champagne at the first event. "Farah doesn't drink, Hollis," says Gwen. "That's five times now."
+{allergic} BRAM curious: Hey, wait, did you ever find out if it's the bubbles?
+[remember bram_did_it]
+LATER: At the next picture Hollis yells, "Farah, in the middle!" And Gwen says, "I'll get in the middle."
+END Gwen got in the middle
+
+== paid
+[set meeting day]
+[music hopeful]
+[GWEN stand]
+[BRAM stand]
+> Three weeks later you're running the first meeting. It's on a Tuesday, and you're getting paid for it.
+{explained} > There's still a lunch-and-learn on the ninth. Bram's giving it. You told him to go read three books first.
+{told_hollis} > Hollis sticks his head in and asks if anybody wants champagne. "That's five times," you say.
+{tired_photo} > You put the picture from the party up on the screen, the one where you look tired. "So this is the before," you say.
+{explained} BRAM proud: I already finished two of them!
+{!explained} BRAM happy: I brought snacks! They're halal, I checked.
+> Then somebody asks what your community thinks. You don't even have to look up.
+GWEN neutral: She can't speak for two billion people, so, moving on. What's next on the list?
+[remember ran_it]
+LATER: The first thing you fix is the brochure. There are nine different people in it now. You're only in there once, and you're laughing at something.
+END You run it, and they pay you
+
+== fridays
+[set office day]
+> On Monday you get the invite. Hollis picked the time. It's every Friday at one, and on Fridays at one you're supposed to be at the mosque.
+> You look at it for a while. Then you click accept.
+{explained} > There's another one under it, for a lunch-and-learn. Everybody else eats, and you talk.
+[BRAM enter]
+{allergic} BRAM curious: Hey, did you ever find out if it's the bubbles?
+{!allergic} BRAM happy: Hey, I heard you're running the committee! That's so great. You're gonna be so good at it.
+[show photo wall]
+{smiled} > They hung the picture from the party on the wall by your desk. You're in the middle, and you look so happy.
+{tired_photo} > They hung the picture from the party on the wall by your desk. It's the one where you look tired.
+{the_prayer_room:kept_room} > Your boss made Bram wait once, so you could keep one o'clock. Now Hollis has it every Friday.
+[remember fridays]
+LATER: You're good at it. You make name cards and everything. It takes six hours a week, not four, and nobody ever asks why you keep looking at the clock.
+END It meets on Fridays at one
+
+== middle
+[set office day]
+[show photo wall]
+> It's Monday, and the pictures from the party are up on the wall by your desk. You're in the middle.
+{tired_photo} > Somebody emails to ask if there's one where Farah looks a little more excited.
+{smiled} > You look really happy. You zoom in on your face and try to remember if you were.
+{held_glass} > In one of them you've got the champagne in your hand. You look at that one for a while.
+{raised} > In one of them you're holding up your ginger ale, and it's still got the sparkler in it.
+[GWEN enter]
+{fine} GWEN happy: That was such a fun night, wasn't it?
+{fine} > You say yeah, it was.
+{outnumbered} GWEN nervous: Hey. I wanted to, um... How are the numbers looking?
+{outnumbered} > That's not what she came over here to say. You tell her about the numbers.
+{cooled} > Bram says good morning to you, really carefully.
+> Your own boss walks by and says, "That's a really nice one of you!"
+[remember recruiter]
+LATER: At 4:15 you get an email from a recruiter, about a job at another company. You get those all the time, and you always delete them. You read this one twice.
+END You didn't delete the email

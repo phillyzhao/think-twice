@@ -1,0 +1,143 @@
+? {He} just told you not to say sorry again. {He} hasn't looked at you since you came in. What do you say or do?
+1 ~ I'm sorry, Remy, I really am. | sorry | sorry, i know you said not to | i really am sorry though
+2 ~ i was so stressed out yesterday | i didn't mean it, i was tired | i took it out on you
+3 ~ What was the form for, is Dot going someplace today? | what form | is it picture day | did you sign the picture thing
+4 ~ (Sit down at the table and wait till she looks.) | ok | sit with {him} | pull out a chair and sit
+5 ~ dump out the pot | pour the coffee down the drain | get that coffee out of here
+* {He} looks at the coffee, and then {he} looks at the table.
+REMY tired: I don't want any.
+~ Okay. Can I just pour you a coffee? | ok. want coffee? | Pour her a cup and set it next to her. | (Pour her a cup of coffee and set it by her.) | Okay. I won't. Can I just get you a fresh cup of coffee? | I pour her a cup of coffee and set it next to her. | want some coffee | pour {him} a cup | can i get you a coffee
+REMY tired: If it's sorry, then no.
+~ I'm not gonna say it. I just want to talk before you go. | ok. no sorry. can i say something tho | can i say something | can we talk | i need to tell you something
+REMY tired: I don't know. I can't even think about tonight yet.
+~ Okay, I won't say it. I was out of line, and I want to show you that instead of saying it again. Can we talk tonight after the kids are down? | Okay, I won't. I saw you're still in your clothes and there's a whole pot of coffee just sitting there, so I'm guessing you didn't sleep either. Can we talk tonight? | I wait a minute and then ask if she wants to talk now or tonight. | can we talk tonight | let's talk later | can we talk when the kids are asleep
+REMY tired: Does it look like I slept?
+~ Did you sleep at all? | did you get any sleep | were you up all night | how'd you sleep
+REMY tired: I don't know. I'm just trying to get through the morning.
+~ What can I do right now? | You're right, it's just words. I'll show you instead. | what do you need | how can i help | i'll make it up to you | tell me what to do
+REMY tired: They're not even up yet. It's fine.
+~ I'll take the kids this morning so you can shower and take your time. | i'll do the kids this morning | go take a shower, i've got the kids | i'll make breakfast
+REMY tired: No, I can't. They've got a test first period.
+~ Do you want me to call in for you so you can sleep? | call in sick | stay home today | don't go to work
+REMY tired: You don't have to leave. I just can't hear it again.
+~ Okay. I'll give you some space. | i'll leave you alone | do you want some space | i'll go upstairs
+REMY tired: I'm not acting like that. I'm trying to get Dot's bag ready.
+~ We can't just act like last night didn't happen. | we have to talk about last night | so we're just gonna pretend | we can't ignore this
+* It's already packed. {He} did her lunch, too.
+~ (Nod and quietly get Dot's bag ready.) | pack dot's bag | make dot's lunch | get the kids' stuff ready
+REMY tired: I know. I can't do that right now, either.
+~ I just want you to know I love you and I'm here. | i love you | i'm here for you | i'm not going anywhere
+* {He} gets as far as your shirt. Then {he} looks back down at the table.
+~ ok no sorry. can u look at me tho | look at me | please look at me | can you even look at me
+
+? "You never even said what for," {he} says. So what are you sorry for?
+1 ~ I'm sorry I hurt you. | I'm sorry for hurting you, I never want you to feel like that. | for hurting you like that | i'm sorry i hurt you so bad | because i hurt you
+2 ~ For all of it. For yelling. | for last night | for the whole fight | for yelling at you
+3 ~ For saying that about the coffee. It was cruel and it's not true. | For using your dad against me in a fight. | For throwing the worst thing that ever happened to you in your face. | for what i said about ur dad | You told me that because you trusted me, and I used it to win a stupid fight. That's what I'm sorry for. It wasn't your fault you stopped. | I threw your dad at you. That was cruel, and you didn't deserve it. | for the coffee thing. that was fucked up | For what I said about the coffee. I won't ever bring it up again. | I'm sorry for saying go get a coffee. You told me that because you trusted me, and you've never told another person, and I used it to win a stupid fight. | I'm sorry I used your dad against you. That was cruel. | I wanna get this right. I took the worst day of your life and threw it at you. | for the coffee thing. that was so fked up of me | for what i said about your dad | i used your dad to hurt you | for saying go get a coffee
+4 ~ because now you can't trust me | i made you regret telling me | you'll never tell me anything again
+5 ~ for being an ass | i was a total jerk | for being so mean
+REMY hurt: You really don't know which part?
+~ Which part hurt the most? | What part hurt the most? | which part | what did i say that was so bad | what was the worst part
+REMY hurt: I sat on the edge of the tub for like an hour. I didn't even turn on the light.
+~ Can you tell me what it did to you when I said it? | how did it make you feel | what did that do to you | what happened after i said it
+REMY hurt: I said stuff, yeah. I didn't say anything like that.
+~ For that line. But you said some stuff too. | I'm not sorry, you said some awful stuff too. | you said things too | i'm not sorry | you started it | you were mean, too
+* You sit there. {He}'s still waiting for you to answer.
+~ Sit down across from her and wait till she looks at me. | I pull out a chair and sit down where she can see me. | sit down | say nothing | sit next to {him} and wait
+* {He} lets you hold {his} hand for a second, and then {he} takes it back.
+~ (Look her in the eye and then take her hand.) | hold {his} hand | reach for {his} hand | take {his} hand
+REMY hurt: I already thought that. I've thought that for two years.
+~ I'm sorry for making you think it was your fault. It wasn't. | it wasn't your fault | you didn't do anything wrong | don't blame yourself
+REMY hurt: I don't know what you've been thinking. You never said.
+~ Is that what you think I've been thinking this whole time? | is that what you think of me | you think i've been thinking that | do you think i blame you
+REMY hurt: Well, I remember it. I remember every word.
+~ I don't really remember saying it like that. | i don't remember that | did i say that | that's not what i said
+
+? "Were you saving that?" {he} says. What do you say?
+1 ~ no, that's not who i am | you know me | come on, you know i'm not like that
+2 ~ No, it just came out. I was mad and grabbed the worst thing. | I wasn't saving it. I was losing the fight and I went for whatever would hurt, and that's ugly enough. I hate that it was in there at all. | No. I was hurt and I grabbed the worst thing I had. | No, but I meant to hurt you. I'm not gonna lie about that. | No. I wasn't saving it. I was mad and I grabbed the worst thing I could find. | i wanted to hurt you | i was losing, so i said the worst thing i could think of | i knew it would hurt
+3 ~ No, I wasn't. I think about it sometimes when we drive past the hospital, and I feel bad for you, and last night I turned it into something ugly. | no, but it's been on my mind | i've had that thought before | i think about it when we pass the hospital
+4 ~ I don't know. | no idea why i said that | i don't know what i was thinking
+REMY hurt: Okay, but it came out so fast. Like you had it ready.
+~ No. I swear I wasn't. | no!! god no | No, I promise. I didn't mean to. | I would never wanna hold something like that over you. | no i swear i wasnt | no. god no. it just came out | no | i wasn't | i promise i wasn't saving it | i swear | it just slipped out | it just came out | No. I wasn't saving it. I wanted to hurt you and it was the worst thing I had, and I'm so sorry.
+REMY hurt: I don't know! I didn't think you'd say it, either.
+~ Do you really think I'd do that? | do you really think that | you think i'd do that to you | is that what you think of me
+REMY hurt: Yeah. It felt like you'd had it for two years.
+~ Is that what it felt like? | I get why you'd think that. I would too. | I didn't plan it, but I can see why it feels like that to you. | i get why it feels like that | is that how it felt | i see why you'd think that
+REMY hurt: No. It doesn't.
+~ No, but I know that doesn't make it better. | i know that doesn't help | that doesn't make it any better | no, but it's still bad
+REMY hurt: I don't know. I don't know what I need.
+~ No. What do you need from me so you can believe that? | what do you need from me | how can i prove it | what can i do so you believe me
+REMY shocked: Maybe?
+~ Maybe I was, I don't know. | maybe | maybe i was | i might have been
+* {He}'s still looking at you, and {he}'s still waiting.
+~ Shake my head and reach for her hand. | (Shake my head and sit down across from her.) | I shake my head and sit down on the floor. | shake my head | say nothing | reach for {his} hand | look at the floor
+REMY hurt: Every time. I don't even look over there.
+~ Do you think about it every time we drive past there? | do you think about it too | do you think about it when we drive by | do you think about it, too, over there
+
+? {He} was up all night going through everything {he}'s ever told you. What do you say?
+1 ~ What are you most scared I'd say? | what are you worried about | what did you think of | which things
+2 ~ I'm never gonna use anything you tell me like that again. | i wont do it again i promise | Nothing I'd ever use again. I lost my temper and I was wrong. | You don't have anything to worry about, I'm never gonna do that again. | You can trust me, I love you and I want you to feel safe with me. | nothing rem, im not gonna do that to u | i'd never | i won't ever do that to you again | there won't be a next time
+3 ~ How about I tell you something about me that nobody knows. | Do you want something on me? I'll tell you the worst thing I've got. | i'll tell you a secret about me | let me tell you something bad about me | you can have something on me
+4 ~ You've got every right to feel like that. You can stop telling me things till you feel safe. | you don't have to tell me anything | don't tell me stuff till you're ready | stop telling me things for now
+5 ~ I get why you'd think that. I'm so sorry. | i'd be up all night, too | i don't blame you | i get why you did that
+REMY numb: Yes, you do. I've told you everything.
+~ Nothing. I don't have anything on you. | nothing. i dont have stuff on u | i don't have anything on you | nothing | there's nothing to use
+REMY numb: Yeah, but now I know you could.
+~ It's not ammo. It's stuff I love you for trusting me with. | I'm not keeping a file on you, Rem. I said one horrible thing. | I've got a lot, actually, but I won't use it. | i'm not keeping a list | i don't think of it like that | i know a lot, but i won't use it
+REMY numb: I don't even know what that looks like right now.
+~ What can I do so you feel safe telling me things? | I can't take it back, and I get why you were up all night. You don't have to trust me today. I'll just keep showing you. | I can't prove it to you this morning. I know I have to earn that back. | What can I do so you can tell me stuff again? | how do i fix this | i'll earn it back | what can i do so you trust me | you don't have to trust me yet
+REMY numb: It was like four in the morning, and I was still coming up with stuff.
+~ I hate that you were up all night. I'm so sorry. | I wanted to hurt you, okay? That's why I said it. And now you're going through everything you ever told me, and I did that, and I don't know how to give it back. | Did you sleep at all last night? | did you sleep at all | you were up all night? | i hate that i did that to you
+* You sit there with {him}. {He} starts counting something on {his} fingers, and then {he} stops.
+~ Sit down next to her and just listen. | (Sit down on the floor and let her talk.) | just listen | sit with {him} | say nothing
+* {He} looks at your hand, and {he} leaves {his} where it is.
+~ I reach for her hand. | hold {his} hand | take {his} hand | hug {him}
+
+? The kids are about to come down, and {he}'s waiting for an answer. What do you tell {him}?
+1 ~ it wouldn't have changed anything | he was already gone | you wouldn't have made it anyway
+2 ~ you just needed a minute | you needed a second first | you needed a break before you went in
+3 ~ No, I said it to hurt you. That's it. | no i dont, i never did. i was just being mean | i was just mad | i only said it to hurt you | no, i was being mean
+4 ~ I think you were scared and needed one minute. | I don't think you just stopped for coffee. I think you weren't ready for him to die, and anybody would've needed a second. I used the thing you already blame yourself for. | No. You stopped because you were scared. | No, I don't. I think you got a call that your dad was dying and your brain couldn't take it yet, so you did one normal thing. That's not leaving him. | No. I think you were scared, and you needed one more minute before you saw him. | you were scared | you weren't ready to see him like that | i think you were afraid to go in
+5 ~ no. not at all | no. never thought that | No. I don't think that at all. | no | never, i swear | of course not | no, i don't think that
+REMY afraid: The nurse told me to hurry, though. That's what she said, she said hurry.
+~ No. I don't think that. You didn't know. | I think you didn't know it was gonna be the last minute, and nobody would have. | Did the nurse tell you how much time you had? | you didn't know | you couldn't have known | what did the nurse say
+REMY afraid: Then why didn't I just go?
+~ I think you loved him and you did nothing wrong. | No. You were on your way to him. You loved him and he knew it. | You loved him so much, and he knew that. | you loved him | he knew you loved him | you did nothing wrong
+REMY afraid: I don't know. I've thought about it so many times, and I don't know.
+~ What do you think happened in that coffee line? | Why do you think you stopped? | why did you stop | what do you think happened | why'd you get the coffee
+REMY sad: I don't know. Some nights, yeah.
+~ Is that what you think? | is that what you think | do you think that | is that what you think about yourself
+REMY hurt: I know I stopped! I'm asking you what you think of me.
+~ Honestly? I think you stopped for coffee and you've been punishing yourself ever since. | Yeah, you did stop for coffee. That's what happened. | well, you did stop | that's what happened | you did stop for coffee
+REMY hurt: I'm not asking somebody. I'm asking you.
+~ No. And I think you should talk to somebody about it, I'll find you someone. | you should see a therapist | you need to talk to somebody about this | maybe get some help with that
+REMY tired: It's almost seven. I can't call in now.
+~ Can we both call in today and talk about your dad? | let's both stay home | call in sick | stay home and talk to me
+* You go over there and stand with {him}. {He} doesn't move away, and {he} doesn't say anything.
+~ Walk over and stand next to her at the sink. | (Come up behind her and put my hand by hers on the counter.) | I walk over and stand next to her at the sink. | hug {him} | stand next to {him} | put my hand on {his} back
+
+? {He}'s about to walk out the door. What do you say or do?
+1 ~ Go. I'll do the kids. Can we talk at eight tonight? | i'll pick up the kids | i've got the kids today | don't worry about the kids, i'll get them
+2 ~ are we good | are you gonna forgive me | do you still love me
+3 ~ Hand her the coffee in her travel mug. | (Fill her travel mug and hold it out.) | here, take your coffee | give {him} {his} travel mug | you forgot your coffee
+4 ~ Your shirt's inside out. | Hang on, your shirt's inside out. I know this isn't fixed. I'll be here tonight and you can yell at me all you want. | Your shirt's inside out, sweetheart. Come here a sec. | ur shirts inside out | Hey, wait, your shirt's inside out and thirty seventh-graders are gonna notice. I'm not trying to fix last night in ten seconds. I'll be here when you get home. | Remy, wait, your shirt's inside out. And I love you. | I stop her at the door and fix her shirt for her. | your shirt | hey, your shirt's on wrong | fix {his} shirt
+5 ~ I love you. Have a good day. | luv u. talk tonight? | I love you. You can be mad at me as long as you need. | love you | i love you, okay | i love you, bye
+REMY tired: Maybe. I don't know. I'm gonna be so tired by then.
+~ Can we talk tonight? | We don't have to fix it right now, but can we talk tonight? | can we talk tonight | let's talk when you get home | can we talk about it later
+REMY sad: I can't do this right now. I've got class at eight.
+~ I'm so sorry he was alone. That wasn't your fault. | Was he really by himself, or was the nurse there with him? | it wasn't your fault | can we talk about your dad | was somebody with him
+REMY cold: I'm not running out. I'm going to work.
+~ You can't keep running out every time it gets hard. | don't walk away from this | you always leave | don't leave like this
+REMY tired: No. Somebody's gotta be here with the kids.
+~ Do you want me to drive you? | I'm coming with you, I'll drive you to school. | i'll drive you | let me drive you to work | i'm coming with you
+REMY tired: I'll be fine. It's a worksheet and thirty kids.
+~ Are you gonna be okay at work? | Are you okay to teach today? | will you be okay | are you ok to work today | can you even teach like this
+REMY tired: Yeah. Okay. Have you seen my keys?
+~ Bye then. Say hi to the seventh graders. | drive safe. ill text u ok | bye | drive safe | have a good day | text me
+* You don't say anything. {He} can't find {his} keys, so {he}'s still there, moving the mail around.
+~ I let her go without saying anything. | say nothing | let {him} go | just watch {him} leave
+* {He} lets you, but {he} doesn't hug you back.
+~ (Stop her at the door and hug her.) | hug {him} | give {him} a hug | hold {him}
+REMY sad: You weren't last night.
+~ Just know I'm on your side, whatever you're feeling. | i'm on your side | i'm here for you | i've got your back

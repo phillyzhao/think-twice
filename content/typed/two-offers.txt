@@ -1,0 +1,139 @@
+? "So, um. Joanne is retiring," {he} says. What do you say?
+1 ~ oh damn good for her? | Oh. That's nice for her. | We should send her something. And then let's talk about Friday. | That's so nice for her, I hope she enjoys it. | good for joanne | tell her congratulations | that's great for her | let's get her a gift
+2 ~ joanne who | do i know joanne | is that the science lady
+3 ~ when could you quit | could you be done by march | how soon can you leave your job
+4 ~ Oh, good for her. So what does that mean for you? | Wait, are they offering you her job? | Who's taking over? | who's replacing her? | Okay, something tells me that's not just retirement news. Are you up for it? Tell me. | Uh-oh. Retiring, and what does that mean for you? | Joanne? She's run that department forever, I thought she'd die at that desk. Who's gonna take over? | Oh wow, what does that mean for you? | Are they gonna want you to take over? | oh shoot. who gets her job | who's gonna take her job | are you getting her job | so what happens with the department
+REMY neutral: Yeah. No, it's crazy. Thirty percent.
+~ Aw, that's nice. Can you believe Denver? | Cool, anyway, back to me and my thirty percent. | Okay, but did you hear me? Thirty percent. | Cool, anyway, can you believe I got the job? | anyway, denver | can you believe i got it | did you hear me, thirty percent | back to my news
+REMY embarrassed: No, it's just... I don't know. It's been a weird week.
+~ Is there something else about that? | Wait, that sounds like it matters. Tell me what's going on. | is there something else | what's going on | what are you not telling me | are you trying to tell me something
+REMY thoughtful: Yeah, I'm fine. It's just gonna be weird without her.
+~ Aw, she's been so good to you. Are you okay? | are you ok | are you sad about it | you're gonna miss her
+REMY embarrassed: I'm not being weird! It's stuck.
+~ Is that why you're being weird about the cork? | what's with the cork | why are you being weird | you're acting weird
+* {He} looks up at you, and then {he} goes back to the cork.
+~ Set my glass down and sit at the table. | (Put my glass down and wait for the rest.) | I stop pouring and look at her. | wait | say nothing | look at {him} | sit down
+REMY neutral: June, I think. When school's out.
+~ When's she leaving, is it at the end of the year? | when does she leave | when's her last day | how soon
+
+? {He}'s known about this since Monday. What do you say?
+1 ~ Why didn't you tell me Monday? | Honey, you should've told me. Congratulations. Now we've got a real problem. | since monday?? babe | You let me go on all week while you sat on that? Not cool. | Remy, that's amazing. Why didn't you tell me? | wait since monday?? why didnt u say | why didn't you say anything | you knew since monday? | you should've told me
+2 ~ you can do that in denver, too | denver has schools | we'll find you something like that out there
+3 ~ wait, tell me again | hold on, say that again | start from the beginning, i'm listening now
+4 ~ What did you tell them? | what'd you say | did you say yes | what did you tell joanne
+REMY embarrassed: Thanks. It's not a big deal. I mean, it's kind of a big deal.
+~ Babe, that's amazing! Congratulations. | thats huge!! congrats | Great, so we're both fancy now. | I'm so proud of you. Of course they want you. | I'm really proud of you, you deserve it. | I raise my glass to her. | congratulations | i'm so proud of you | that's amazing | you deserve it
+REMY embarrassed: I mean, yeah? I don't know. I haven't really let myself think about it.
+~ Do you want it? | Do you wanna take it? | do you want it | do you want to do it | is that something you want
+REMY embarrassed: No, you were excited. I liked it. I mean, for the first two hours.
+~ I'm so proud of you, and I feel like a jerk for talking about me all week. Let's look at both of them for real. | Head of the department, Rem, that's huge, and I feel like a jerk. I've been talking about Denver nonstop since Tuesday and you didn't even get a turn. | i feel like a jerk | i've been talking about me all week | i'm sorry, i never even asked
+REMY neutral: I don't know. They both want to know by Friday.
+~ Wow. So what are we gonna do? | Okay, let's put both on paper tonight and look at them. | Okay. I wanna think about this for real, cause it's your career too. | what do we do now | we have to think about this | so now we have to pick
+* {He} hugs you back. {He}'s still got the cork in {his} hand.
+~ Come around the counter and hug her. | (Put down the wine and hug her.) | hug {him} | kiss {him} | give {him} a big hug
+REMY cold: I didn't say I was taking it.
+~ Well, you can't take it, we're moving to Denver. | you can't take it | but we're moving | what about denver
+REMY neutral: I know. I didn't tell you.
+~ Oh. Wow. I didn't know. | i didn't know | i had no idea | oh, wow
+REMY neutral: A little more. It's a school, so, like, a little.
+~ Does it pay more than what you make now? | how much does it pay | do you get a raise | is it more money
+REMY amused: You'd flip a coin for Denver?
+~ Let's flip a coin. | flip for it | heads or tails | we should flip a coin
+
+? "It's fine, we'll go," {he} says. That's what you wanted. What do you say?
+1 ~ Are you sure? You don't sound sure. | r u sure? | u sure? doesnt sound fine | Thank you. If you're really sure. | Is it actually fine, though? | u dont sound fine tho | you sure | are you really okay with it | are you sure it's fine
+2 ~ Thank you. It means a lot. | Thank you. You're amazing for even saying that. | Thank you, I really appreciate you doing this for me. | thanks, babe | thank you so much | you're the best
+3 ~ I don't want you to go just because it's my turn again. You washed the glasses, Rem. Let's actually talk about it. | Wait, hold on, I saw those boxes in the closet, you've already done this twice for me. I want it, but I don't want you packing and hating me the whole time. | we always move for my job | you already did this twice for me | why's it always my turn
+4 ~ then let's stay | i'm telling denver no | we're not going, that's it
+REMY calm: It is fine, though. It's fine. I said it's fine.
+~ No, it's not fine. We haven't decided anything. | No, don't say fine yet. You just washed the glasses. | It's not fine. Don't do the thing where you just swallow it. | No, don't say it's fine. Let's actually talk about this. | it's not fine | don't say it's fine | no, let's talk about it | you don't mean that
+REMY calm: I want you to be happy. That's what I want.
+~ Don't say it like that. What do you really want? | Do you wanna go, or are you just going? | what do you want | do you even want to go | tell me what you really want
+REMY calm: I don't need till Friday. It's fine.
+~ What if we ask Denver for more, or till next week? | We don't have to decide tonight, we've got till Friday. | let's not decide tonight | we've got till friday | let's ask for more time | let's sleep on it
+REMY thoughtful: I don't know. An office, I guess. I never had an office.
+~ What would you be giving up? | what would you give up | what are you losing | what would you miss out on
+* You sit down with the envelope. It still says ninety-nine six.
+~ Take the envelope and sit down next to her. | (Take the envelope and sit down with it.) | I take the envelope and look at the math again. | look at the envelope | sit down | do the math again
+REMY calm: Yay. Denver.
+~ Wow, try to contain your excitement. | Great, I'll call them in the morning. | don't get too excited | you sound thrilled | wow, so excited | great, i'll tell them yes
+REMY calm: Cause they were dirty.
+~ Why'd you wash the glasses? | why are you doing the dishes | why'd you wash those | why did you clean up already
+
+? "What is it about Denver, though?" {he} says. What do you tell {him}?
+1 ~ tell me about your job first | what would you do as head of science | what do you want to do with the department
+2 ~ Mountains. Legal weed. No Joanne. | The mountains. I've never lived by a mountain. | the mountains | i want to ski | the views | the fresh air
+3 ~ I guess it feels like they really want me. | It's the first time in a long time somebody's picked me for something big. I didn't stop to think what it cost you, and I should've. | It's the first time somebody came after me for something. They asked what I'd build, and I couldn't shut up about it. I want to feel like that at work. | I want to feel like I'm good at something, and they really want me. | idk they just really wanted me and that felt nice | they wanted me | they picked me | somebody came looking for me
+4 ~ It's a chance to actually build something. | It's not the money. I'd be building something, and I want that. | i'd have a whole team | there'd be forty of us by summer
+REMY curious: Okay, but what is it? Like, what's the part you like?
+~ idk i just really want it | I guess I just got excited. I'm sorry. | It's a fair question. You're giving up a lot, so you should get to ask. | The schools are good, and I'll handle the whole move this time. | I just think it could be a really good thing for all of us. | i just really want it | i don't know, i got excited | i just like it | good question | it's a big opportunity | it's good for my career | it's a great company
+REMY tired: It's not, though. We just did the math.
+~ The money, and it's a step up. | It's thirty percent more money, that's what. | the money | it's thirty percent more | it pays more
+REMY surprised: Stuck? You never told me that.
+~ I don't know. I've been stuck for a while. | i feel stuck | i'm bored at work | i've been stuck for a while | i need a change
+REMY tired: Oh, it's your turn?
+~ idk. feels like a big deal. its my turn to be somebody | it's my turn | it's finally my turn | when's it my turn
+REMY hurt: I'm not giving you a speech. I'm asking.
+~ It's a better job. I don't think I need a speech. | do we have to do this | i don't have to explain it | it's a better job, okay
+REMY tired: It's done. I just want to know what it's for.
+~ Why, are you wishing you didn't tell them no? | Why'd you tell them no before we even talked? | Can you still call them back and take it? | why did you tell them no | can you call them back | do you wish you said yes
+REMY tired: I'm not mad. I just want to know.
+~ Are you mad at me right now? | are you mad | are you upset with me | why are you asking
+REMY surprised: Wait, you're not sure?
+~ Honestly I'm not sure anymore, especially if it's only five percent. | i'm not sure anymore | maybe it's not worth it | honestly, i don't know if i want it
+* You sit there for a while. {He} doesn't say anything, and {he} doesn't put the envelope down.
+~ Sit down and think before I answer. | I sit down next to her at the table. | think about it | sit down | say nothing | sit next to {him}
+* {He} looks at every single one. "That's a big lobby," {he} says.
+~ (Show her the pictures on my phone.) | show {him} pictures | show {him} the office | look at this place
+
+? It's Wednesday night. You've both got till Friday, and you can't do both. What do you say?
+1 ~ i'll go first and you come later | i could go out there by myself for a while | you guys can come in the summer
+2 ~ I'll turn it down. It's your turn. | lets stay. ur turn | You've moved for me twice, and you love that school. I think it's your turn, even though it stings. I'll call Denver. | its ur turn huh | Twelve people sounds cool till I look at you writing it down. You've never had a turn, Rem, and I don't think I can ask for another one. | Take the department. You've earned it, and there'll be another Denver. | I'm gonna turn it down. It's your turn. | you should take yours | we're staying, it's your turn | take the department
+3 ~ Flip a coin? | heads or tails | let's flip for it | get a quarter
+4 ~ let's ask for more time | can we get another week | let's call them both and ask for a week
+REMY thoughtful: I know you do. I want mine, too.
+~ I want it really bad, but not if it costs you this. | I want Denver, and I know that's selfish. | I'm still taking Denver, I want this too bad. | i want denver | i really want it | i know it's selfish, but i want to go
+REMY thoughtful: I'd stay. I think I'd stay. But it's not only up to me.
+~ What do you want, if I'm not in the picture? | What would you pick if it was all up to you? | ugh idk rem. what do u want | what do you want | what would you do | what would you pick
+REMY tired: I don't know, either.
+~ I honestly don't know. | I don't know. I don't wanna fight about it. | i don't know | i have no idea | i don't want to fight about it
+REMY tired: I'm just gonna lie there and think about it.
+~ Can we sleep on it and talk tomorrow? | let's sleep on it | let's talk tomorrow | i'm tired, can we do this tomorrow
+* There isn't a lot of room left on the envelope. {He} turns it sideways.
+~ Flip the envelope over and write both our names on it. | (Turn the envelope over and write department head on it.) | Let's both write down what we'd lose, and look at it tomorrow. | I take the pencil and draw a line down the middle of the envelope. | write it down | make a list | write down the pros and cons
+REMY thoughtful: Okay. So whose turn do you think it is?
+~ I say we talk about whose turn it really is. | whose turn is it | let's talk about whose turn it is | whose turn is it really
+REMY hopeful: So much. We've got, like, four microscopes that work.
+~ What would you do with that department? | what would you do with the job | what would you change | what do you want to do there
+REMY thoughtful: Would they even do that?
+~ What if I ask Denver if I can start remote for a year? | what if i work from home | maybe i can do it remote | i could do denver from here
+REMY thoughtful: I don't know. I never asked.
+~ Can the school wait any longer than Friday? | can your school wait | do they really need to know by friday | how long would they wait for you
+REMY tired: Me, too. But somebody's gotta call somebody by Friday.
+~ I just want us both to be happy, whatever that looks like. | i want us both to be happy | we'll figure it out | as long as we're together
+* You both do rock. You do it again, and you both do rock again.
+~ Rock paper scissors, best two out of three. | rock paper scissors | best two out of three | let's play for it
+
+? {He} already told the school no. You've got till Friday to tell Denver yes. What do you say?
+1 ~ i know that was a big deal for you | i won't ever forget you did this | i know how much you gave up
+2 ~ i owe you | next time we'll do yours | i promise the next one's for you
+3 ~ we weren't done talking | why did you text them already | you didn't even wait
+4 ~ Call them back. It's not too late. | call joanne back | Pick up her phone and hand it back to her. | You lit up just now about that worksheet. Call Joanne tonight and tell her you jumped the gun, and I'll ask Denver for more time. | Call Joanne back tonight. It's not too late to take it. | call her back. rn | Text the school and say you spoke too soon. I'll ask Denver for a week. | (Hand her the phone.) | Call them back in the morning and tell them you want it. I'm not taking Denver. | Is there any way you can take back that no? I wanna hear more about that worksheet. | I hand her phone back to her. | call joanne rn, its not too late | call them back | tell them you want it | say you made a mistake
+REMY numb: Don't. Then nobody gets anything.
+~ Then I should tell Denver no. | I don't wanna take it if it means you lose that. | You just lit up over a water cycle worksheet. I haven't seen you like that in a while, and I don't think I can take that job if it costs you this. | i'll tell denver no | i don't want it anymore | i can't take it if you lose yours
+REMY numb: It doesn't matter. I already sent it.
+~ Are you sure you're okay with this? | Do you wish you could take it back? | Do you wish you hadn't told them no? | are you ok with this | do you regret it | do you wish you could take it back
+REMY numb: I don't know. They need somebody by Friday.
+~ Do you think Joanne would still give it to you? | would they still give it to you | is it too late | did they find somebody else
+REMY hurt: I did it cause you said thank you.
+~ You shouldn't have sent that. You did it so I'd feel like crap. | you did that to make me feel bad | that's not fair | you shouldn't have sent that
+REMY tired: Don't feel bad. Then I've gotta make you feel better.
+~ I don't know. I feel really bad now. | i feel bad | i feel awful | i'm so sorry
+REMY sad: Okay, but it's not gonna happen, so.
+~ I love watching you talk about it. You'd be so good at it. | I love seeing you this excited, you're gonna be great wherever you are. | you'd be so good at it | you'd be a great head of science | i love how excited you were
+REMY numb: Yep. That's how it works.
+~ Well, you already said no, so I'm saying yes. | then i'm saying yes | ok, i'll take denver | so i guess we're going
+REMY numb: Like twenty years. That's a lot of kids.
+~ How long's that worksheet been wrong? | how long has the worksheet been wrong | how long did she use it | how many years did they use that worksheet
+REMY tired: Dot's gonna vote for whoever has a pool.
+~ Let's ask the kids and make them decide. | ask the kids | let the kids decide | what do the kids want

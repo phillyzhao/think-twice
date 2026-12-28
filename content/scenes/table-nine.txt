@@ -1,0 +1,303 @@
+title: The Man at Table Nine
+id: table-nine
+region: motor
+role: citizen
+level: 1
+minutes: 5
+skills: courage, judgment, calm, focus
+cast: man(The old man: he old vest), barkeep(Sol: he apron), woman(Woman with glasses: she glasses blond), customer(Man from the birthday table: he suit)
+set: restaurant, evening
+notes: A man chokes in a restaurant. It teaches first aid.
+logline: Somebody at a steakhouse is in trouble. Thirty people can see it, and they all think somebody else is gonna help.
+before: You're having dinner by yourself, at the bar. You took a first aid class once, years ago, and you remember maybe half of it.
+goal: You want to help, and you can't do every part of it by yourself.
+principle: Pick one person and point
+why: With other people around, it's easy to figure it's somebody else's job. That fades once it's clearly an emergency (Fischer, 2011). So pick one person and tell them what to do, out loud. For a choking adult, current first aid is five back blows, then five abdominal thrusts, and repeat.
+takeaway: Everybody in there wanted to help. They were just waiting for somebody to tell them to.
+mission: Put your fist right above your belly button. That's the spot. Then look up when the next first aid class is near you.
+ifthen: When something goes wrong in a crowd | I'll point at one person and give them one job
+---
+
+== start
+SPARE BARKEEP
+rude hurt: Hey, come on. I'm freaking out here.
+huh confused: What? What'd you say?
+nice nervous: Yeah. Okay. Thanks.
+ask nervous: I don't know! I don't know, I just make drinks!
+joke annoyed: Dude. Not now.
+off confused: What? What are you talking about?
+quiet nervous: What do we do? Say something!
+--
+[MAN sit]
+[show book table]
+[show wine table]
+(wide)
+BARKEEP amused: See that guy? He's been coming in here every Thursday for like nine years, and I don't even know his name. Rib eye, medium, no potato.
+> That's Sol, the bartender. He means the old man at table nine, the one with the book.
+[sound glass]
+[hide wine]
+[show spill table]
+[MAN stand]
+[MAN choke]
+> You look over. The old man's halfway out of his chair, with both hands up at his neck, and the birthday party next to him is smiling at him.
+LOOK 2 They think he's laughing. How can you tell he's not?
+* He's not making any noise. ! @sound
+  = notice 3
+  # That's the big one. If he can cough or talk, he's getting air. If he goes quiet, it's an emergency.
+* The birthday party's smiling at him. @said
+  # They're having a good night, so that's what they see. It tells you about them, not about him.
+* He's got both hands on his throat. ! @hands
+  = notice 3
+  # That's what a lot of people do when they're choking, without even thinking about it.
+* He's bent over, and he can't stand up straight. @body
+  # People do that when they're laughing really hard, too. Or when they've had too much, but that was his first glass.
+* There's wine all over his table. @spill
+  # Somebody in here does that every night. It doesn't tell you why he did it.
+--
+GUT look for a waiter | yell | stand up | wait and see
+?9 He's choking, and nobody's getting up. What do you do?
+* "Is anybody here a doctor?" <ask>
+  ~ is there a doctor in the house | we need a doctor | does anybody know first aid | is anyone a nurse
+  = courage 2, judgment 1; man +1
+  > Everybody looks around to see if somebody's a doctor. Nobody is. So you go over there yourself.
+  # That's what they do in movies. You don't need a doctor for this part. You just need two hands, and you've got those.
+* Grab a big glass of water and run it over to him. <fix>
+  ~ I give him something to drink | water, quick | here, drink this
+  = courage 2, judgment 0; man -1; +water
+  > He pushes it away, and it spills all over your shoes.
+  # You were fast, and that part was right. But if air can't get past it, water can't either. It can even make it worse.
+* Go over to him. "Can you talk?" <ask>
+  ~ I run over and ask if he can breathe | can you speak | sir, are you choking | I go to him | are you choking
+  = courage 3, judgment 3, calm 2; man +2; +asked
+  > He shakes his head. He's trying to say something, and nothing's coming out.
+  # He can't talk, so he can't breathe, so you can start. And now he knows somebody's got him.
+*! Give it a second. His waiter's right there. <wait>
+  ~ someone else will help him | I stay in my seat | I see what the staff do | I freeze
+  = courage 0, judgment 1; man -1; +waited
+  > His waiter's looking at Sol. Sol's looking at you. Nobody moves for like ten more seconds, so you get up and go over there.
+  # He is closer. He's also standing there thinking that somebody else is gonna do it.
+--
+
+== crowd
+{!asked} > You ask him if he's okay, and he can't answer you. Nothing's coming out.
+{waited} > His lips are already a funny color.
+{water} > The floor's all wet now, and you almost slip.
+[WOMAN enter]
+[show phone hand WOMAN]
+> Now everybody's standing up, and nobody's doing anything. There's a woman with glasses right in front of you, and she's got her phone in her hand.
+BARKEEP afraid: Oh my god, somebody should call somebody!
+?type Nobody's called 911, and you're about to need both your hands. What do you do?
+* "Sol! Catch! Call 911!" Throw him your phone. <act>
+  ~ I give Sol my phone | Sol, call 911 | bartender, call an ambulance | here, use my phone
+  = courage 2, judgment 2; man +0; +called, +sol
+  [show phone hand BARKEEP]
+  BARKEEP afraid: It's locked! What's your code? What's your code?
+  > You yell it at him, and he gets it on the second try.
+  # You picked one person, and that's exactly the idea. You just picked the only phone in here that nobody else can open.
+* "Somebody call 911!" <inform>
+  ~ call an ambulance, somebody | someone get help | can anyone call 911
+  = courage 2, judgment 1; man +0
+  > About ten people reach for their phones. Then they all stop to see if somebody else is doing it.
+  # You said "somebody," so everybody figured you meant somebody else.
+* "You, with the glasses. Call 911." <inform>
+  ~ you in the glasses, call 911 | you there, call an ambulance now | I point at one person and tell them to call | lady with the glasses, call 911
+  = judgment 3, courage 3, calm 2; man +2; +called, +glasses
+  WOMAN surprised: Me? Okay. Okay, yeah, I'm calling.
+  > She's already dialing.
+  # She was ready the whole time. She just needed somebody to say it was her.
+* Forget the phone. He can't breathe, so help him first. <act>
+  ~ there's no time | I just help him first | don't worry about the phone, help him | I don't have time to call
+  = courage 3, judgment 1; man +1
+  BARKEEP nervous: Do you want me to call somebody? Like, should I call nine one one?
+  > You're too busy to answer him, so he doesn't.
+  # He does need you right now. But it takes one second to tell somebody to call, and then an ambulance is coming too.
+--
+
+== back
+[music tense]
+(two MAN)
+{glasses} WOMAN afraid: They're asking me if he's awake! He's awake!
+{!called} > You don't hear anybody talking to 911. You can't worry about that right now.
+? The old man's leaning on the table with both hands, and he can't breathe. What do you try first?
+* Sit him back down and put his arms up over his head. Somebody told you that works. <fix>
+  ~ raise his arms | put his arms up in the air | make him sit and relax
+  = judgment 0, calm 1; man -1
+  BARKEEP hopeful: Yeah! My grandma always did that!
+  > Nothing happens.
+  # Everybody's grandma did that. It doesn't get anything out. He needs something that pushes the air up.
+* Bend him forward, and hit him hard between the shoulder blades. <act>
+  ~ back blows | I hit him between the shoulder blades | I bend him over and hit his back hard
+  = judgment 3, courage 3, calm 2; man +3; +hit
+  YOU: Okay, I'm gonna hit you on the back, and it's gonna be really hard.
+  # You bent him forward so it can come out and not go farther down, and you used the heel of your hand. That's the first half.
+* Tell him to open his mouth, and pull it out with your fingers. <fix>
+  ~ I reach into his mouth | I try to pull it out | I stick my fingers down his throat
+  = judgment 0, courage 1; man -3; +fingers
+  > You can't see anything in there. He bites you by accident.
+  # If you can't see it, don't go in after it. You can push it farther down.
+* Get behind him and do the Heimlich right away. <act>
+  ~ I do the Heimlich | abdominal thrusts | I squeeze his stomach from behind
+  = judgment 2, courage 3; man +2
+  > He comes up on his toes. It's still stuck.
+  # That's real first aid, and it's the second half. What they teach now is five hits on the back first, then five of these, and then you keep switching.
+--
+{!hit & glasses} > The woman with the glasses holds up her phone. "They're saying hit him on the back! Five times!"
+{!hit & sol} > Sol's got 911 on speaker. "Hit him on the back," the operator says. "Five times, as hard as you can."
+{!hit & !called} > "Hit him on the back!" somebody yells from the birthday table. "Five times!"
+HOLD 6 He needs five really hard hits on the back. Can you keep going till you get to five? | You did all five. | You stopped after two. | Stop and ask if you're hurting him
+held:
+  = courage 3, focus 2; man +2
+  > "One. Two." The whole birthday table starts counting with you. "Three. Four. Five."
+  # You've probably never hit anybody that hard. That's how hard it has to be.
+left:
+  = courage 1; man -1
+  > You do two, and they're kind of soft. You stop to ask him if you're hurting him. He can't answer you.
+  # It feels really wrong to hit an old man. But he needs you to keep going.
+--
+
+== thrusts
+{!fingers} > It's still in there, and his knees are starting to go.
+{fingers} > It's still in there. It might even be farther down now. His knees are starting to go.
+[CUSTOMER enter]
+CUSTOMER angry: Hey! Hey! What are you doing to him? You're gonna break his ribs!
+> It's a big guy from the birthday party, and he sounds really sure. Now everybody's looking at you.
+?key9 The old man still can't breathe, and somebody's yelling at you to stop. What do you do?
+* Stop, and let him sit down till help gets here. <comply>
+  ~ I keep him standing until help comes | where is the ambulance | I wait for the professionals | okay, I'll stop | you're right, sorry
+  = calm 1, judgment 0; man -4; +stopped
+  {glasses} WOMAN afraid: They're saying it's gonna be like six minutes!
+  {sol} > "They're about six minutes away," the operator says.
+  {!called} > You ask if an ambulance is coming. Everybody looks at each other. Nobody called.
+  {called} > He doesn't have six minutes.
+  {!called} > So there's no ambulance, and he's still not breathing.
+  # He sounded so sure, and you only remember half of it. But the old man can't breathe, and there was one more thing you could try.
+* "It's first aid! You do five on the back, and then you switch!" <defend>
+  ~ I know what I'm doing | I took a class | he's choking, I have to | leave me alone, I'm helping him
+  = courage 2, judgment 1; man +1; +pushed, +argued
+  CUSTOMER suspicious: Does that look like it's working to you?
+  > You lose about ten seconds on that guy. Then you get behind the old man, and you pull in and up, right above his belly button.
+  # You were right, and you even remembered it right. But you didn't have to win that one, and it was ten seconds of somebody not breathing.
+* Get behind the old man. Fist right above his belly button, then pull in and up. <act>
+  ~ five abdominal thrusts | I do the Heimlich maneuver now | arms around his waist, fist in, pull up hard | I ignore him and do the Heimlich
+  = judgment 3, courage 3, calm 1; man +3; +pushed
+  > One. Two. Somebody pulls the big guy back.
+  # Pull in and up, like you're trying to pick him up. You do five of those, then five on the back, and you keep switching till it comes out.
+* Keep hitting his back, but harder. It's gotta come out at some point. <act>
+  ~ more back blows | I keep hitting his back | again, harder
+  = courage 2, judgment 1; man +0; +pushed
+  > You hit him again, and again, and again. It's not moving.
+  BARKEEP pleading: You gotta switch! The poster in the kitchen says you gotta switch after five!
+  > So you get behind him, and you pull in and up, right above his belly button.
+  # That was the right thing to do, and you gave it a good try. Now you do the other one. It pushes the air up from below.
+*! Freeze. Look at the guy. <wait>
+  ~ I don't know what to do | I panic | I step back
+  = courage 1, calm 1; man -1; +pushed
+  BARKEEP pleading: Do the other one! From behind, the one on the poster in the kitchen!
+  > So you get behind him, and you pull in and up, right above his belly button.
+  # You froze, and that happens to people. There's a choking poster in the kitchen, and Sol remembered it. It doesn't matter whose idea it was.
+--
+[CUSTOMER back]
+{pushed & man>=5} -> out
+-> floor
+
+== out
+[sound glass]
+> It shoots out of his mouth and knocks over a glass. It's a piece of steak.
+[music hopeful]
+> Then he breathes in. It sounds awful, and it's the best thing you've ever heard.
+[sound applause]
+BARKEEP shocked: Oh my god. Oh my god, he's breathing!
+{glasses} > "He's breathing!" the woman with the glasses tells 911. "He's breathing!"
+{called} > 911 says he still needs to get looked at, and they're almost there.
+{!called} > Now somebody calls 911. They say he still needs to get looked at, so they're sending an ambulance.
+{argued} > The big guy from the birthday table says he took a class too, actually. Nobody's listening to him.
+[MAN sit]
+MAN embarrassed: I'm fine, I'm fine, everybody please sit down and eat your dinner.
+? He's wiping up the wine with his napkin, and he's looking around for his coat. What do you do?
+* "What's your name?" <ask>
+  ~ hi, I'm... who are you | what do people call you | what should I call you
+  = empathy 3, notice 2; man +3; +leonard
+  MAN surprised: Oh, it's Leonard.
+  [show coat hand MAN]
+  > Behind the bar, Sol writes it down. The old man's already got one arm in his coat.
+  # Everybody in there just watched him choke. You were the first person to ask him something normal. He's still on his way out, though.
+* "My car's right out front. I'll drive you home." <fix>
+  ~ I'll take you home | come on, let's get you out | you should go home and rest | you wanna get out of here
+  = empathy 3, judgment 0; man +1; +drove
+  MAN relieved: Would you? I don't wanna make a big thing out of it.
+  # He wants to get out of there so bad, and you noticed. But you just hit him really hard, and nobody's checked if he's okay.
+* Pull out the other chair, and sit down. <stay>
+  ~ can I sit down with you for a minute | my legs are shaking, can I sit | I need to sit down | can I sit here till they come
+  = empathy 3, notice 3, judgment 2; man +4; +sat
+  MAN annoyed: I was just about to go.
+  YOU: Sorry. I just need a second.
+  > He looks at your legs. They really are shaking.
+  MAN surprised: Oh. Okay, well, sit. Sit, sit.
+  # Everybody wanted to take care of him. You let him take care of you for a minute, so now he's got a reason to stay.
+* "Can you wait till the paramedics look at you? I hit you really hard." <boundary>
+  ~ you need to get checked out | please wait for the ambulance | they should examine you, just in case
+  = judgment 3, limits 3, candor 1; man +2; +checked
+  MAN annoyed: I feel fine, though. I really do.
+  > He waits for them. He does it standing up, with his coat on, by the door.
+  # He does need to get looked at. That can hurt you on the inside even if you feel okay. He hated it, and he stayed, and that's what matters.
+--
+{sat & called} -> chair
+{drove} -> er
+-> pie
+
+== chair
+[light night]
+> The paramedics check him out. He's got a bruise and that's about it, and they tell him no steak for a week. Then it's just the two of you, and he tells you his name. It's Leonard.
+BARKEEP happy: See you next Thursday, Leonard!
+[show coat hand MAN]
+> He stops with one arm in his coat. Nobody's ever said his name in here before.
+LATER: He's back the next Thursday. He asks if he can sit with you, and he doesn't open his book. He cuts everything up really, really small.
+END He sits with you now
+
+== pie
+[light night]
+{sat} > He pours you some water, and you sit there for ten minutes. But nobody called 911 till it was over, so they're still not here. He puts his coat back on.
+[MAN exit]
+{checked} > The paramedics say he's got a bruise and that's about it. He says thank you to everybody twice, and then he goes home.
+{!checked} > He gets as far as the sidewalk, and that's where the paramedics catch him. They say he's got a bruise and that's about it. He left forty dollars on the table, and that's too much.
+{!leonard} BARKEEP thoughtful: Nine years, and I never even asked him his name.
+{leonard} BARKEEP thoughtful: Leonard. Huh. I would've said Frank.
+[show pie table]
+LATER: The next Thursday somebody brings you a piece of pie you didn't order. The old man's at table nine, reading. He doesn't look up, but Sol says it's from him.
+END He bought you a piece of pie
+
+== er
+[set car night]
+[MAN sit]
+MAN embarrassed: I'm so sorry about your dinner.
+> He says it four times before the first light. Then he stops talking, and he's got his hand on his side.
+MAN pained: It kind of hurts when I breathe in.
+> So you don't take him home. You turn around and go to the emergency room.
+LATER: He's got two cracked ribs, and they keep him till the morning to be sure. You stay till one. His name's Leonard, and he tells the nurse that you two are friends.
+END You drove him to the hospital instead
+
+== floor
+{pushed} > It still won't come out.
+[MAN floor]
+[music dark]
+> It took too long, and he hasn't had any air. He passes out, and you get him down on the floor.
+{glasses} WOMAN anxious: They're saying push on the middle of his chest, like really hard and fast! They're gonna count with you!
+{sol} > "Push on the middle of his chest," the operator says. "Hard and fast. I'll count with you."
+{!called} YOU: You, with the glasses! Call 911 right now and put it on speaker!
+{!called} > She does it, just like that. "Push on the middle of his chest," the operator says. "Hard and fast."
+HOLD 10 He needs CPR. Can you keep pushing on his chest, hard and fast, and not stop? | You kept going till your arms were shaking. | You stopped to see if it was working. | Stop and check on him
+held:
+  = courage 3, focus 3; man +2
+  > Your arms are shaking. Sol gets down on the floor next to you and says he'll take over.
+  # If somebody who's choking passes out, you start CPR, and you look in their mouth before each breath. Pushing on the chest can move it when nothing else did.
+left:
+  = courage 2; man +0
+  > You stop to see if it's working. Sol gets down on the floor and takes over.
+  # Everybody gets tired after about two minutes, so it's good to switch. Just don't leave a gap when you do.
+--
+{stopped} > The big guy from the birthday table isn't yelling anymore. He's holding the door open for the ambulance.
+> When the paramedics come in, it's moved up enough that they can see it. They get it out, and he coughs. People start crying.
+BARKEEP crying: What's his name? They're asking me his name and I don't know his name.
+{called} LATER: He's in the hospital for eleven days. Everybody who works at the steakhouse takes a first aid class, and so does most of the birthday table. His name's Leonard. It was written inside his book.
+{!called} LATER: He's in the hospital for eleven days. The paramedics say they could've been there a lot sooner if somebody had called right away. Everybody who works at the steakhouse takes a first aid class. His name's Leonard. It was written inside his book.
+END He spent eleven days in the hospital

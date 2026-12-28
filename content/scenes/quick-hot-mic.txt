@@ -1,0 +1,107 @@
+title: What's So Funny in There?
+id: quick-hot-mic
+region: motor
+role: colleague
+level: 1
+minutes: 2
+quick: yes
+skills: courage, judgment, candor
+cast: hollis
+set: hallway, day
+notes: none
+logline: The biggest boss in the building is about to give a speech. He doesn't know it's already started.
+before: Hollis is your boss's boss. He does this once a year, and everybody has to go. They sent you out to tell him they're ready.
+goal: You want to save him from himself, and you'd like to keep your job.
+principle: Tell them while they can still use it
+why: Everybody's scared to tell a powerful person something embarrassing, so everybody waits for somebody else to do it. The news doesn't get any better while you wait. They'd almost always rather hear it from you in the hall.
+takeaway: He was going to find out in thirty seconds. You got to pick how.
+mission: Next time somebody's got something in their teeth, tell them. Quietly, and right away.
+ifthen: When I see something embarrassing and nobody's saying it | I'll be the one, and I'll do it quietly
+---
+
+== start
+SPARE HOLLIS
+rude shocked: Excuse me?
+huh confused: What?
+nice confused: Uh, thank you?
+ask confused: How would I know?
+joke annoyed: Not now, okay?
+off confused: What are you talking about? I'm on in a minute!
+quiet suspicious: What? What is it?
+--
+[show microphone hand HOLLIS]
+HOLLIS annoyed: I hate these things, half of them are asleep before I even say good morning.
+[sound crowd]
+> Hollis is your boss's boss, and he's giving a speech in a minute. Next door, three hundred people start laughing. There's a little green light on his microphone.
+HOLLIS confused: What's so funny in there?
+> They can hear him through the speakers. They can hear you, too.
+?9 He's looking right at you. What do you do?
+* "Your mic's on." <inform>
+  ~ your microphone is on | they can hear you | you're live right now | turn off your mic
+  = courage 3, judgment 1, candor 1; hollis +0; +loud
+  [sound crowd]
+  > Three hundred people hear you say it. Somebody in there claps.
+  # That took guts, and it worked. It also came out of the speakers.
+* Put a finger on your lips. <act>
+  ~ shush him | tell him to be quiet | zip your lips | make a quiet sign
+  = courage 2, judgment 1, candor 0; hollis -1; +more
+  HOLLIS suspicious: Are you shushing me?
+  [sound crowd]
+  # You didn't make a sound, and that was smart. But he hasn't been shushed in about thirty years, so he said it out loud.
+* Point at the green light. <act>
+  ~ I point at his mic | tap his microphone | make the cut sign | show him it's on
+  = courage 3, judgment 3, candor 1; hollis +2
+  > He looks down at it. He turns it off really slowly.
+  # He got it right away, and nobody next door heard you.
+*! Shrug. <wait>
+  ~ say nothing | freeze | look at my shoes | they're just excited to see you
+  = courage 0, judgment 0, candor 0; hollis -1; +more
+  HOLLIS suspicious: What, is it the tie? My ex-wife bought me this tie.
+  [sound crowd]
+  # It felt safer not to say anything. But he kept talking, and so did the speakers.
+--
+{loud} > He turns it off so fast he almost drops it.
+{more} > Then he sees the light, and he turns it off.
+HOLLIS nervous: How much of that did they hear?
+> They're still laughing in there.
+?key He's on in thirty seconds. What do you tell him?
+* "The part about half of them being asleep." <honest>
+  ~ all of it | they heard the asleep thing | everything, sorry | they heard what you said about them
+  = courage 3, candor 3, judgment 0; hollis +0; +sorry
+  HOLLIS embarrassed: Oh, god. Okay, I'll tell them I'm sorry.
+  # It's the truth, and it took guts. But they were laughing. Now he's going in there to say sorry to three hundred people who weren't mad.
+* "They thought it was funny." <comfort>
+  ~ they're laughing with you | it's fine, they liked it | nothing bad | don't worry about it
+  = courage 1, candor 1, judgment 1; hollis +1
+  HOLLIS relieved: Funny? Okay, funny's good, I've got a great one about a boat.
+  # That's true. But he doesn't know what they thought was funny, so he's going in there with the boat.
+* "They heard you say they're asleep. So go in there and yell good morning." <inform>
+  ~ enough, go yell good morning at them | say good morning really loud | ask them if they're awake | make a joke about it | wake them up
+  = courage 3, candor 2, judgment 3; hollis +1; +told
+  HOLLIS annoyed: Oh, for... the asleep thing. Okay, okay.
+  # They were laughing, so you gave him a way to laugh, too. He figured out the rest.
+* "About four seconds of it." <lie>
+  ~ not much | just some mumbling | I couldn't really make it out | I don't think they heard
+  = courage 0, candor 0, judgment 0; hollis +1
+  HOLLIS relieved: Four seconds, okay, I can live with that.
+  # That sounds really exact, and it isn't true. He feels better for thirty seconds. Then he has to open that door.
+--
+[HOLLIS exit]
+{told & more} -> knew
+{told} -> steve
+
+== snore
+{sorry} > Through the door you can hear him say he's sorry. He says it for about four minutes. Then somebody starts snoring, and then all of them do.
+{!sorry} > Through the door you can hear him say good morning. Then you can hear three hundred people snoring.
+END Three hundred people snored at him
+
+== steve
+> You can hear him through the door. "GOOD MORNING! EVERYBODY UP?" It takes them a full minute to stop laughing.
+> Then he says, "And thank you to Steve out there, who just saved my life." Your name isn't Steve.
+END Thank you, Steve
+
+== knew
+> He gets a laugh, and it goes okay. Afterward he stops next to you in the hall.
+[HOLLIS enter]
+HOLLIS cold: How long did you know about that light?
+END He wants to know how long you knew

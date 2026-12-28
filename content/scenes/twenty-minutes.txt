@@ -1,0 +1,410 @@
+title: Twenty Minutes
+id: twenty-minutes
+region: cingulate
+role: partner
+level: 2
+minutes: 6
+skills: calm, limits, repair, candor
+cast: remy
+set: livingroom, night
+notes: A loud argument between partners. Nobody is hurt.
+logline: The car's going to cost $1,900 to fix, and there's only $312 in your emergency fund. You and Remy are about to have a really loud fight about it.
+before: Remy is your partner, and {he} teaches seventh grade. You two put a little bit in an emergency fund every month, and you both said you wouldn't touch it without asking. Then your car died. Tonight you looked at the fund for the first time in a month.
+goal: You want to be able to be mad about this without saying something you can't take back.
+principle: Say when you're coming back
+why: In one small study of 19 couples, the ones whose bodies got more worked up when they talked were less happy three years later (Levenson and Gottman, 1985). When your heart's pounding you're bad at listening and really good at arguing. Slow breaths out bring it down. And if you say when you'll be back, a break doesn't feel like you walked out.
+takeaway: It was okay to leave the room. Saying when you'd be back is what made it a break.
+mission: Pick a word with somebody you live with that means "I need twenty minutes, and then I'm coming back."
+ifthen: When my heart's pounding in a fight | I will say what time I'm coming back, go, and then come back
+---
+
+== start
+[show papers table]
+[REMY sit]
+REMY nervous: Okay, don't get mad.
+[show phone hand]
+> You've got the bank app open. It says $312. It's supposed to say $852.
+[show phone table]
+REMY embarrassed: Okay, so you know the sleepover thing at the science museum? There were three kids who couldn't pay for it, so I kinda just paid for them.
+REMY nervous: It was like five hundred and forty dollars, but I was gonna put it back before you even looked.
+> In May {he} asked you for ten dollars, for the school raffle. You said no.
+SPARE REMY
+rude hurt: Wow. Are you serious?
+huh confused: What does that even mean?
+nice tired: Okay. I'm still kinda mad, though.
+ask annoyed: I don't know. I don't know, okay?
+joke annoyed: It's not funny.
+off confused: What does that have to do with the money?
+quiet annoyed: Can you say something?
+--
+? {He} took $540 out of the emergency fund, and you had to find out from the app. What do you say?
+* "That was really nice of you, and I'm kinda mad. It's my money, too." <honest>
+  ~ it's a really nice thing to do and it's my money too | that's sweet but you should've told me | it's a good thing to do but it's ours | that's nice, but you have to ask me | it's my money too
+  = candor 3, limits 1; remy +1; +my_money
+  REMY ashamed: I know, I know, I should've asked you.
+  # It was nice, and {he} should've asked. You said both. But if you say "my money" tonight, you're going to hear it again.
+* "I would've said yes, Remy." <defend>
+  ~ i would have said yes | you could've just asked me | all you had to do was ask
+  = calm 1, candor 1; remy -1; +would_have
+  REMY suspicious: Would you, though?
+  > You both think about the raffle tickets.
+  # It sounds nice, and you'd like it to be true. {He} was there for the raffle tickets, too.
+* "Is this about the raffle tickets?" <reflect>
+  ~ i would've said no | i'd have said no | you knew i'd say no | you didn't ask because i'd say no | is that why you didn't ask me | is this because i said no in may
+  = candor 3, calm 2; remy +2; +said_no
+  > {He} thinks about it for a second.
+  REMY embarrassed: I mean, yeah. Kinda.
+  YOU: Yeah. I would've said no to this, too.
+  # It sounds like you're changing the subject. But that's why you had to find out from an app, and now you've both said it.
+* "It's for kids. I'm not even mad." <appease>
+  ~ it's fine | how could i be mad about that | don't worry about it | we'll manage | it's only money | it's okay, we'll be fine | we'll figure it out
+  = calm 1; remy +1; +fine
+  REMY relieved: Really? Okay, good. I thought you were gonna be so mad.
+  > You look at the $312 again.
+  # It was generous, and you kind of meant it. But you're mad and you didn't say so, so it's going to come out about something else.
+--
+
+== slide
+{!fine} > Then you two try to figure out how to pay for a $1,900 car repair with $312, and that goes okay for about five minutes.
+{fine} > Then you two try to figure out how to pay for a $1,900 car repair with $312, and you're being really, really nice about it.
+{fine} > Then {he} says, "Well, what's left on your credit card?" And it turns out you are mad.
+{fine} REMY angry: You said you weren't mad! You literally just said, "It's for kids"!
+{would_have} REMY angry: You would not have said yes! You said no to a raffle ticket!
+{my_money} REMY angry: You keep saying it's your money! It's our money!
+{said_no} REMY angry: How am I supposed to ask you for five hundred dollars, when I can't even get ten?
+{the_dishes:scored} REMY angry: Oh, are we counting again? Okay, let's count!
+REMY angry: So I can't help three kids, but you can go buy headphones?
+YOU: They were on sale!
+REMY angry: Oh my god, you'd charge your own kids for dinner if you could! You'd like, send them a bill!
+> It's 9:15, and your ears are hot. Your watch buzzes. It says, "It looks like you're working out."
+(push REMY)
+[sound heartbeat]
+> There's something really mean you could say right now. It's about {his} mom.
+> The last time you walked out in the middle of one of these, you said ten minutes. {He} waited up for you till one.
+?12 {He}'s yelling, you're yelling, and you're about to say it. What do you do?
+* "You know who you sound like? You sound exactly like your mom." <escalate>
+  ~ you're just like your mother | you just want everybody to like you | you need people to worship you | you're exactly like gloria | you just want to be the hero
+  = candor 1; remy -3; +low_blow
+  > You keep going. You say that's why {he} gives money away, so everybody will like {him}. You say {his} mom does the same thing.
+  REMY hurt: Wow. Okay.
+  # That felt great for about one second. It might even be a little bit true, and that's why {he}'s going to remember it.
+* "I need ten minutes. I don't wanna say something mean." <honest>
+  ~ give me ten minutes | i need a minute | i need a break | i have to get out of here for a minute | i'm about to say something mean | i just need a few minutes
+  = candor 2, calm 1; remy -1; +ten_again
+  REMY furious: That's what you said last time!
+  # You do need it, and it's a really healthy thing to ask for. But the last time you said ten minutes, {he} sat there till one. {He} needs to know when.
+* "Okay. Breathe. We're both yelling." <comfort>
+  ~ can we both take a breath | let's calm down | calm down | okay let's just breathe | can we take it down a notch | deep breaths
+  = calm 2; remy -1; +breathe
+  REMY furious: Don't tell me to breathe! You're the one who's yelling!
+  # It's good advice, and you both need it. Nobody's ever taken it from the person they're yelling at.
+* "Nine-forty. We're doing this again at nine-forty." <boundary>
+  ~ stop, we start over at nine-forty | i need twenty minutes, i'll come back | let's take a break until 9:40 | i'm too worked up, back in twenty | i need a break, i'll be back at 9:40 | time out, nine-forty
+  = calm 3, limits 3; remy +2; +gave_time
+  REMY angry: Fine! Nine-forty, and I'm gonna be watching the clock!
+  # It came out like an order, and {he}'s still mad. But {he} knows what time you're coming back, so you didn't walk out on {him}.
+*! Stop talking. Look at the bill. <withdraw>
+  ~ say nothing | i shut down | i stare at the table | go silent | i don't answer
+  = calm 1; remy -2; +shut_down
+  REMY angry: Hello? Oh, great, so now you're just not gonna talk to me.
+  # You were trying really hard not to say it. {He} can't see that. It just looks like you don't care.
+--
+{gave_time} -> hall
+
+== door
+{low_blow} > It gets really quiet. You can't believe you said that. You get up, and you get as far as the door.
+{ten_again} > So now you're yelling about the last time. You can't be in this room right now. You get up, and you get as far as the door.
+{breathe} > So now you're yelling about who's yelling. You can't be in this room right now. You get up, and you get as far as the door.
+{shut_down} > {He} keeps talking, and you keep not answering. You can't be in this room right now. You get up, and you get as far as the door.
+REMY hurt: Are you coming back, or is that like, it for tonight?
+? "Are you coming back?" {he} says. What do you tell {him}?
+* "When we can both talk without yelling." <lecture>
+  ~ when you calm down | when you stop yelling | once we've both calmed down | when you're ready to talk like a normal person
+  = limits 1; remy -2
+  REMY furious: I am calm! I'm the calm one!
+  # That sounds really fair. But {he} wasn't yelling just now. {He} was asking if you're coming back, and {he} heard, "when you behave."
+* "Nine-forty, okay? Nine-forty." <boundary>
+  ~ yes, at nine-forty | i'm coming back at 9:40 | i'll be back in here at nine-forty | nine-forty on the dot
+  = calm 3, limits 3; remy +2; +gave_time
+  REMY tired: Okay. Nine-forty.
+  # You didn't say it the first time, but you said it. It still counts.
+* "I don't wanna make it any worse than it already is." <honest>
+  ~ i need to calm down | i don't want to say something stupid | i don't want to make it worse | i'm too mad right now | i already said too much
+  = candor 2, calm 2; remy +0
+  REMY cold: That's not what I asked.
+  # That's true, and it's a good reason to leave. But {he} asked if you're coming back, and {he} still doesn't know.
+* "Yeah. Ten minutes. I'm coming right back." <appease>
+  ~ in a bit | in a little while | give me ten minutes | i'll be right back | yeah, i just need a few minutes | i need some air
+  = candor 1, calm 1; remy -1; +little_while
+  REMY cold: Okay. Great.
+  # That sounds like a really good answer, and you meant it. But you said ten minutes the last time, too, and {he} sat there till one.
+--
+
+== hall
+[set hallway night]
+[music none]
+[show shoes floor]
+{gave_time} > You're out in the hallway. The clock says 9:17.
+{!gave_time & !little_while} > You're out in the hallway, and you can hear {him} not doing anything on the other side of the wall.
+{little_while} > You're out in the hallway. You said ten minutes. It's 9:17.
+? Your heart rate's 114, and it goes up every time you think about any of it. There's a pile of your daughter Dot's rain boots on the floor. What do you do?
+* Write down what you're sorry for, so you don't forget. <own>
+  ~ think about what i'll say | plan it out | make a list | go over what happened | write an apology
+  = calm 1, repair 1; +rehearsed
+  > By the third one, it's all stuff {he} should be sorry for. Now your watch says 121.
+  # That's a really good idea for tomorrow. Tonight your body can't tell the difference between thinking about the fight and being in it.
+* Look up what you could get for the headphones. <fix>
+  ~ do the math | work out a budget | figure out the money | look at the numbers | sell something
+  = calm 1; +did_math
+  > You could get ninety dollars for them. So that's $402, and a car that costs $1,900. Now your watch says 119.
+  # You'd really sell them, too, and that's sweet. But it's still the money, and the money's what got your heart going in the first place.
+* Sit down on the stairs, and close your eyes. <wait>
+  ~ sit on the stairs | close my eyes | sit down for a minute | try to relax | lie down on the floor
+  = calm 1; +eyes_closed
+  > You close your eyes, and you have the whole fight again from the beginning. This time you win. Now your watch says 124.
+  # That's what a calm person would do, and you really tried. But when you close your eyes, there's nothing in there except the fight.
+* Clean up the hallway. <act>
+  ~ do something boring with my hands | match up the boots | match the shoes | tidy the hallway | clean up the boots | sit on the stairs and sort the boots
+  = calm 3, limits 1; +boots
+  > There are five boots, and four of them are left boots. You have no idea how that happened.
+  # It's boring, and it's got nothing to do with any of it. Your watch says 109 now, and all you did was look for a right boot.
+* Call your friend Dev. He's good at this stuff. <invite>
+  ~ vent to a friend | text dev | tell someone my side | text my best friend about it | talk to somebody
+  = calm 1; +told_dev
+  > "Wait, {he} did WHAT?" Dev says. You talk for a while. In your version, you did nothing wrong.
+  # It feels good to have somebody on your side. But Dev only has your side, so he's just going to keep you mad.
+--
+{rehearsed} > You cross out the first two.
+{eyes_closed} > You think of two more things you should've said in there.
+{boots} > You get one pair out of it, and three extra left boots.
+{told_dev} [show phone hand]
+{told_dev} > Your phone won't stop buzzing. Dev's really mad at {him} now.
+{did_math} > You look up what people pay for plasma. Then you put the phone away.
+[hide phone]
+HOLD 12 {His} coat's hanging right there. Can you breathe in, and then breathe out a lot slower, about five times? Keep holding while you do it. | You kept breathing. | You stopped after three. | Stop
+held:
+  = calm 3; +slowed
+  > In for four, out for eight. Around the fifth one, you remember that you actually like {him}.
+  > Your heart rate's down to 78. Your watch says, "Nice workout."
+  # Breathing out slowly really does slow your heart down. And you needed that, because nobody can listen when it's going that fast.
+left:
+  = calm 1
+  > You take three breaths and look at your watch. It's been forty seconds. Your heart rate's 101.
+  # Yeah, it feels stupid. But it usually starts working after four or five breaths, and you stopped at three.
+--
+
+== back
+{gave_time} > It's 9:38. You said nine-forty.
+{!gave_time & !little_while} > It's 9:38. You never said when you'd be back.
+{little_while} > It's 9:38. You said ten minutes, and that was twenty-one minutes ago.
+{slowed} > You're not mad anymore. You're just really, really tired.
+{!slowed & !boots} > You're better than you were. Your heart's still going, though.
+{!slowed & boots} > The hallway looks great. Your heart's still going, though.
+GUT go back in | go to bed | ten more minutes | wait for {him}
+{slowed} ?key {He}'s on the other side of that door, and it's been quiet in there for a while. What do you do?
+* Give {him} till ten. {He} probably needs it, too. <wait>
+  ~ give {him} a little longer | wait a little more | let {him} cool off | ten more minutes won't hurt | i'll go back when it feels right | wait for {him} to come out
+  = calm 1, limits 1; remy -2; +late, -gave_time
+  [set livingroom night]
+  [REMY sit]
+  > When you go back in, {he}'s already turned most of the lights off.
+  # You were being nice about it. But you didn't tell {him} that, so {he} was just sitting in there, waiting.
+* Make {him} some tea first. <act>
+  ~ make {him} a cup of tea and bring it in | make tea | bring {him} something | get {him} a drink | make {him} a snack | bring in a peace offering
+  = repair 2, calm 1; remy +0; +late, +my_tea, -gave_time
+  > The kettle takes forever. Then you can't find a clean cup.
+  [set livingroom night]
+  [show coffee table]
+  [REMY sit]
+  > By the time you get back in there, there are already two cups of tea on the table. Now there's three.
+  # That was really sweet, and {he} spent the whole time looking at the clock. You could've come in at nine-forty with nothing.
+* Go back in. <act>
+  ~ go back when i said | i go back in | keep my word | walk back in | open the door
+  = limits 3, repair 3; remy +3
+  [set livingroom night]
+  [REMY sit]
+  {gave_time} > {He} looks at the clock, and then {he} looks at you.
+  {!gave_time} > {He} looks up really fast. {He} wasn't sure you were coming.
+  # You were calm enough, so you went. The next time you say you need twenty minutes, {he}'s going to believe you.
+* Yell through the door, "I need ten more minutes, okay? Nine-fifty!" <boundary>
+  ~ can i have ten more | not yet, ten more minutes | i'm not ready, back at 9:50 | i need a little longer
+  = candor 2, limits 2; remy +1; +gave_time
+  > "Okay," {he} says through the door. {He} sounds tired.
+  [set livingroom night]
+  [REMY sit]
+  > At 9:50 you walk back in.
+  # You're allowed to ask for more, and you asked. You were ready, though. You just didn't really want to go in there.
+* Go to bed. You'll both be a lot nicer in the morning. <withdraw>
+  ~ sleep on it | deal with it in the morning | i'm too tired for this | go to sleep | just go upstairs
+  = calm 1; remy -3; +bed
+  > You lie there. {He}'s still downstairs, and {he} hasn't even turned the TV on.
+  # You probably would be nicer in the morning. But {he}'s down there waiting for you, and {he} doesn't know you're done.
+--
+{!slowed} ?key {He}'s on the other side of that door, and it's been quiet in there for a while. What do you do?
+* Go back in. You've been out here long enough. <act>
+  ~ go back when i said | i go back in | keep my word | walk back in | open the door
+  = limits 2, repair 1; remy +1; +still_hot
+  [set livingroom night]
+  [REMY sit]
+  > {He} looks at the clock, and then {he} looks at you.
+  REMY suspicious: You still look mad.
+  # You came back, and that counts for a lot. But your heart was still going, and {he} could tell from across the room.
+* Go to bed. You'll both be a lot nicer in the morning. <withdraw>
+  ~ sleep on it | deal with it in the morning | i'm too tired for this | go to sleep | just go upstairs
+  = calm 1; remy -3; +bed
+  > You lie there. {He}'s still downstairs, and {he} hasn't even turned the TV on.
+  # You probably would be nicer in the morning. But {he}'s down there waiting for you, and {he} doesn't know you're done.
+* Make {him} some tea first. <act>
+  ~ make {him} a cup of tea and bring it in | make tea | bring {him} something | get {him} a drink | make {him} a snack | bring in a peace offering
+  = repair 2, calm 1; remy +0; +late, +my_tea, -gave_time
+  > The kettle takes forever. Then you can't find a clean cup.
+  [set livingroom night]
+  [show coffee table]
+  [REMY sit]
+  > By the time you get back in there, there are already two cups of tea on the table. Now there's three.
+  # It did calm you down, and it was really sweet. But {he} spent the whole time looking at the clock, and nobody told {him} about any tea.
+* Yell through the door, "I need ten more minutes, okay? Nine-fifty!" <boundary>
+  ~ can i have ten more | not yet, ten more minutes | i'm not ready, back at 9:50 | i need a little longer
+  = candor 3, limits 3; remy +3; +gave_time
+  > "Okay," {he} says through the door. "Nine-fifty."
+  [set livingroom night]
+  [REMY sit]
+  > At 9:50 you walk back in, and your watch has finally stopped bugging you.
+  # You weren't ready, and you said so, and you gave {him} a new time. It's kind of embarrassing to yell through a door, but it beats round two.
+--
+{bed} -> cold_tea
+
+== again
+[show coffee table]
+(two REMY)
+{!my_tea} > There are two cups of tea on the table. {He} made you one. {He} doesn't say anything about it.
+{my_tea} > One of them was for you. You both look at all the tea.
+{told_dev} > Your phone buzzes again. It's Dev, and he wants to know if you're okay. {He} sees his name on it.
+{did_math} > The headphones are on the table, too. You move them to the floor.
+{late} REMY cold: It's after ten. I thought you went to bed.
+{still_hot} REMY tired: Can we please not do the headphones again?
+{low_blow} REMY hurt: You said I just need everybody to like me.
+{low_blow} -> gloria
+REMY embarrassed: I'm sorry I said that thing about charging the kids for dinner. That was mean.
+-> talk
+
+== gloria
+? You said {he}'s just like {his} mom. What do you say now?
+* "I've thought it before. I should've said it some other way." <honest>
+  ~ it's kind of true though | i do think that sometimes | i meant it, but not like that | i should've brought it up differently
+  = candor 1; remy -3; +thought_it
+  REMY numb: So you do think that.
+  # That's honest, and it's the wrong night for it. {He} was hoping you only said it because you were mad.
+* "I love your mom. That was a shitty thing to say." <apologize>
+  ~ i'm sorry about your mom | i love your mom | sorry, i didn't mean it about your mom | i'm sorry i said that about your mom
+  = repair 2, candor 1; remy +1
+  REMY tired: I know you do. It wasn't about my mom.
+  # You do love her, and it was shitty. But you're sticking up for {his} mom, and she isn't the one you said it to.
+* "You didn't even tell anybody you paid for those kids." <reflect>
+  ~ you paid for three kids and you didn't tell anybody | if you wanted everybody to like you you would've told them | that's not true, nobody even knows you did it | you did it for the kids, not so people would like you
+  = repair 3, candor 2, calm 2; remy +4; +sorry_mom, +not_true
+  REMY sad: No. I didn't want it to be weird for them.
+  YOU: Yeah. So I was wrong.
+  > {He} picks up {his} tea.
+  # {He} was sitting there wondering if it's true. You had proof that it isn't, and {he}'s the one who gave it to you, right at the start.
+* "I did it on purpose. I knew that one would hurt." <own>
+  ~ that one was supposed to hurt | i wanted it to hurt | i knew it would hurt and i said it anyway | that was a low blow
+  = repair 3, candor 3; remy +4; +sorry_mom
+  REMY hurt: Yeah. It did.
+  > {He} picks up {his} tea.
+  # That's an awful thing to say out loud, and you said it anyway, so {he} doesn't have to guess. {He} still doesn't know if you think it's true, though.
+* "I was tired, and I was scared, and I took it out on you." <defend>
+  ~ it was the heat of the moment | i didn't mean it | i wasn't thinking | i say dumb stuff when i'm mad | you know how i get
+  = repair 1, candor 1; remy -1
+  REMY tired: Yeah, I know how you get.
+  # That's all true, and it's why you were yelling. It's not why you picked {his} mom.
+--
+{!sorry_mom} > {He} still hasn't touched {his} tea.
+{sorry_mom} > Neither of you says anything for a while. The tea's really good.
+
+== talk
+?type You still have to talk about the money, and nobody's yelling now. What do you say?
+* "What are their names? The three kids." <ask>
+  ~ tell me about the kids | who were they | did they have a good time | who are the kids | did they like it
+  = calm 3, repair 3, candor 1; remy +3; +real, +names
+  REMY warm: Abel, Precious, and this kid Danny.
+  REMY warm: And Danny had never seen a jellyfish before, and he just like, started crying. He's gonna tell you he didn't, but he did.
+  # It's not really about the car. But now you both know where the money went, and it's hard to stay mad at Danny and the jellyfish.
+* "I'm sorry I yelled. You still should've asked me." <apologize>
+  ~ sorry, but you started it | i'm sorry, but it was my money too | i shouldn't have yelled, but | sorry but you should've asked
+  = repair 1, candor 1; remy -1
+  REMY annoyed: Okay, so you're not sorry.
+  # Both of those things are true, and you didn't even say "but." {He} heard one anyway.
+* "So what are we gonna do about the car?" <deflect>
+  ~ okay, the car | back to business | where were we | what do we tell the mechanic | how do we pay for it
+  = calm 2; remy -1; +the_car
+  REMY tired: Sure. Yeah. The car.
+  # You do have to figure out the car. But you two just yelled at each other for ten minutes, and you're acting like that was the easy part.
+* "I got scared. Like, three hundred dollars is nothing." <disclose>
+  ~ that number scares me | three hundred dollars freaks me out | i was scared more than mad | i'm just really worried about money
+  = candor 3, repair 3; remy +3; +real
+  REMY embarrassed: Me too. I opened the app in the school parking lot, and then I just closed it again. Like that was gonna help.
+  # You told {him} what you were really yelling about. And {he}'s been scared too, so now you're both worried about the same thing.
+* "New rule. Anything over a hundred bucks, you ask me first." <boundary>
+  ~ from now on you gotta ask me first | you need to ask me before you spend | new rule, you ask first | no more taking money without asking | i want you to check with me
+  = limits 3; remy -1; +ask_me
+  REMY ashamed: Okay. Yeah. That's fair.
+  # It's a good rule. But you said it to {him} and not about both of you, and you're the one with the new headphones.
+--
+{real & low_blow & sorry_mom} -> mom
+{real & !low_blow} -> rule
+{ask_me & !low_blow} -> asks_first
+{remy>=0} -> weekend
+-> cold_tea
+
+== rule
+[music hopeful]
+[remember rule]
+> Once nobody's yelling, it takes about two minutes. The car goes on the credit card. And from now on, if it's more than a hundred dollars, you ask each other first.
+REMY amused: Does that include headphones?
+YOU: Yeah, fine, that includes headphones.
+{names} [show letter hand REMY]
+{names} > Remy goes and gets something out of {his} school bag. It's a thank-you card from the three kids. Danny drew a jellyfish on it, and he wrote, "I was NOT crying."
+{told_dev} > You text Dev that it's fine now. He doesn't believe you.
+{slowed} > You fall asleep before {he} does, and that never happens.
+{boots} > In the morning Dot finds all her boots lined up in a row. "Who did that?" she says.
+{gave_time} LATER: A couple of weeks later you two get into it again, about the electric bill. At 8:10 {he} gets up, looks at the clock, and says, "Eight-thirty." At 8:29 {he} walks back in.
+{!gave_time} LATER: A couple of weeks later you two get into it again, about the electric bill. {He} walks out, and {he} doesn't say when {he}'s coming back. You make two cups of tea.
+END You ask each other first now
+
+== mom
+[light night]
+> Once nobody's yelling, the money only takes about two minutes. The car goes on the credit card.
+> You turn off the lights. {He}'s still sitting there with the empty cup.
+REMY sad: Do you really think that, though? That I just want everybody to like me?
+{not_true} > You already told {him} it isn't true, and you meant it. It's just going to take longer than that.
+{!not_true} > You already told {him} why you said it. It's just going to take longer than that.
+END You figured out the money
+
+== asks_first
+[remember asks_first]
+> The car goes on the credit card. You say it one more time, so it's clear. Over a hundred dollars, {he} asks. {He} nods.
+> Nobody says anything about the headphones.
+LATER: {He} asks you about everything now. New shoes, the dentist, twenty dollars for a field trip. {He} always says it the same way: "Is it okay if..." You don't remember {him} ever talking to you like that before.
+END {He} asks you first now
+
+== weekend
+> You put the car on a credit card, and you say you'll figure out the rest of it this weekend. You're both being super polite.
+{the_car} > The car's the only thing you two talk about. It takes four minutes.
+{low_blow & !sorry_mom & !thought_it} > Nobody says anything else about {his} mom. You both know it's still there.
+{thought_it} > On Sunday {his} mom calls. {He} takes the phone outside.
+LATER: You're busy that weekend, and you're busy the next one. The $312 is still in there, and nobody's brought it up again.
+END You never really talked about it
+
+== cold_tea
+[set livingroom morning]
+[show coffee table]
+[REMY sit]
+{!my_tea} > In the morning there are two cups of tea on the coffee table. They're both full, and they're both cold.
+{my_tea} > In the morning there are three cups of tea on the coffee table. They're all full, and they're all cold.
+{bed & gave_time} REMY numb: You said you'd be back at nine-forty.
+{bed & !gave_time} REMY numb: I didn't know if you were coming back, so I just made tea.
+{!bed} REMY numb: I made you one, and you just kept talking.
+{bed} LATER: The next time you say you need a break, {he} laughs, and it's not a nice laugh. {He}'ll believe you again, but you're going to have to come back like five times first.
+{!bed} LATER: You did come back in, and that mattered more than it felt like it did. A week later you get a parking ticket, and you're both being so careful about it that Dot asks if somebody died.
+END You both went to bed mad

@@ -1,0 +1,313 @@
+title: Aisle Seven
+id: aisle-seven
+region: cerebellum
+role: parent
+level: 2
+minutes: 5
+skills: calm, empathy, focus, limits
+cast: kid(Teddy: little), woman(A shopper: old)
+set: store, day
+notes: none
+whatif: In this one, you've got a four-year-old.
+logline: You stopped at the grocery store for milk. Now your four-year-old's having a meltdown, and strangers have opinions about it.
+before: Teddy is your son. You've both been up since before five this morning, and you're out of milk. The lady at the bakery was nice to him, and that's how this started.
+goal: You want him to calm down, and you want to get the milk and go home.
+caution: Yelling or taking something away usually isn't the best way to stop a meltdown. He's four, and when he's this upset he can't just decide to be done. What works better is staying close, staying calm, and not saying much. You can still punish him in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll probably want to tell him to stop. He can't yet. Get down there with him first, and save the talking for when he's quiet.
+easy: You lean easygoing, so you'll want to buy him something to make it stop. Try letting him be sad about it for a few minutes, and just stay with him.
+away: You lean hands-off, so you might wait for it to be over. That's a lot better than yelling. But he'll calm down faster if you're right there next to him.
+steady: You're usually good at staying calm with him. What's hard here is all the people watching, so notice when you start talking to them and not to him.
+principle: You calm down first
+why: A little kid who's that upset can't talk himself down. He calms down by being near somebody who's calm, or who's at least acting like it. Talking comes later, and there shouldn't be a lot of it. Yelling barely works in the short run, and it doesn't work in the long run (AAP, 2018).
+takeaway: You couldn't take care of him and worry about that lady at the same time. He's the one who needed you.
+mission: When somebody near you is losing it today, get down on their level, don't say much, and count to ten before you explain anything.
+ifthen: When my kid melts down in public | I'll forget about who's watching and get down on the floor
+---
+
+== start
+SPARE KID
+rude crying: You're mean!
+huh confused: What?
+nice sad: I want my cookie.
+ask crying: I don't know!
+joke furious: It's not funny!
+off confused: No! My COOKIE!
+quiet sad: {Parent}? Talk!
+--
+(low)
+[KID floor]
+KID crying: It broke! I don't want it broken, I want it not broken!
+> It's a cookie. He's four, he's flat on his back in aisle seven, and he's screaming. You tried to take his hand, and he kicked.
+{style_strict} > Last time he did this in a store, you took away cartoons for a week. By the second day, he didn't remember what it was for.
+{style_easy} > Last time he did this in a store, you bought him a toy truck so he'd stop. Now he wants a truck every time you come here.
+{style_away} > Last time he did this in a store, you looked at your phone until he was done. It took twenty-five minutes.
+{style_steady} > Last time he did this in a store, you sat with him until he was done. But that time you'd actually slept.
+? His cookie broke in half, and he's screaming on the floor of the grocery store. What do you do?
+* Sit down on the floor. <stay>
+  ~ I sit down next to him | I get down next to him | I kneel | I lie down too | I get low
+  = calm 3, empathy 3; kid +2; +floor, ^steady
+  > The floor's cold, and kind of sticky. He's still crying, but he turns his head to look at you.
+  # Now he can see your face, and you're not standing over him, and you're not touching him. That helps more than anything you could say right now.
+* Sit down and pull him into your lap. <comfort>
+  ~ pick him up | I hug him | come here, buddy | I scoop him up | I hold him tight | shh, I've got you
+  = empathy 2, calm 1; kid -1; +crackers
+  > He goes totally stiff, and his feet knock over a whole bunch of crackers. You have to let go of him.
+  # A lot of times that's all it takes. But he already kicked when you went for his hand, so he doesn't want to be touched yet. Right now he needs to be flat on the floor and mad about it.
+* "Let's go get you a new one, buddy." <fix>
+  ~ we'll go and ask the lady | I'll buy you a whole box | we'll get another cookie | want a new one?
+  = empathy 2, calm 1; kid -1; +newone, ^easy
+  > The bakery's right at the end of the aisle. The only ones they have left are oatmeal raisin.
+  [KID point]
+  KID furious: That's raisins! I don't want raisins, I want the other one!
+  # Anybody would try that. But you promised him another one, and it was the wrong one. Now he's sad about two cookies.
+* Take a little bite. "See? It tastes the same." <joke>
+  ~ it's okay, it's still a good cookie | look, now you've got two | it doesn't matter if it's broken | it's only a cookie
+  = calm 1; kid -2; +ate
+  > You took a bite to show him it's still good, so now there's a piece missing.
+  [KID slam]
+  KID furious: No! That was mine and you ate it! You ate it!
+  # It does taste the same. But he doesn't care how it tastes, he wanted one that wasn't broken. And now there's a bite out of it.
+* Stand there with the cart and wait. <wait>
+  ~ ignore him | I wait it out | let him cry | look at my phone until he's done | he'll stop when he's ready
+  = calm 2; kid -1; +alone, ^away
+  > You read the back of a soup can for a while. He checks if you're watching, and then he gets louder.
+  # You're not yelling and you're not giving in, so that's something. But he really is upset, and now he's upset all by himself.
+--
+{floor} -> wait
+
+== still
+> Five more minutes go by. Every time he starts to slow down, a lady comes on the loudspeaker about the ham, and he starts all over.
+{alone} KID crying: You're not even LOOKING!
+{crackers} > A guy with a basket looks at all the crackers, and he goes around to aisle eight.
+{newone} > There's a box of oatmeal raisin in your cart now. He won't even look at it.
+? He's still on the floor, and you still don't have the milk. What do you do now?
+* Leave the cart. Take him out to the car. <act>
+  ~ I take him outside | we'll come back for the milk | let's get out of here for a minute | I carry him to the car so he can calm down | let's go sit in the car
+  = limits 2, calm 3, empathy 1; kid +0; +out, ^steady
+  > You leave the cart right there. He screams right in your ear the whole way to the front of the store.
+  # You can come back for milk. He kept trying to calm down, and the store kept starting him up again.
+* Sit down next to him. <stay>
+  ~ I get down there with him | I sit with him | I lie down next to him | just be close to him | sit on the floor
+  = calm 2, empathy 3; kid +2; +floor, ^steady
+  > He's still crying, but he turns his head to look at you.
+  # He can see your face now, and that helps him more than anything you could say. It'll take longer in here, though, with the ham lady.
+  -> wait
+* "Okay, that's it. No cartoons this week." <escalate>
+  ~ no cartoons for a week | no tv for a week | you're in big trouble | we're going home and you're losing cartoons | no more treats for a month
+  = limits 1; kid -3; +cartoons, ^strict
+  KID furious: No, I want cartoons! And I want my cookie!
+  # He was already too upset to stop, so scaring him with cartoons can't work. Now he's crying about two things, and you've got a whole week of this to stick to.
+* "What do you want, buddy? You can pick anything." <appease>
+  ~ you can have anything you want | I'll buy you a treat | do you want some chocolate | stop crying and you can pick something | okay, let's go get you a truck
+  = empathy 1; kid +0; ^easy
+  KID crying: I want it NOT BROKEN!
+  # You'd buy him the whole store right now. But there's only one thing he wants, and nobody can do it.
+--
+-> lady
+
+== wait
+(low)
+HOLD 10 You're down on the floor with him, and he's still crying. Can you just stay there and not say anything for a minute?
+held:
+  = calm 3, empathy 2; kid +3; +waited
+  > The screaming slows down. Then he's mostly just breathing hard. He scoots over and puts his foot on your leg.
+  # He couldn't calm down by himself, so he did it by being next to you. You were probably faking it a little. It still works.
+left:
+  = calm 1; kid -1
+  > You start telling him about all the other cookies he can have.
+  KID furious: No talking! You have to stop talking!
+  > So you stop talking, and you just sit there.
+  # He's kind of right. When he's that upset he can't listen, so it's just more noise.
+--
+
+== lady
+[WOMAN enter]
+{!out} > An older lady stops her cart right next to the two of you.
+{out} > You're almost at the door when an older lady stops her cart right in front of you.
+WOMAN annoyed: Well, somebody needs a nap.
+> Then she leans down and points at him.
+[WOMAN point]
+WOMAN playful: You better stop that, or I'm gonna take you home with me.
+> He stops, right in the middle of it. He looks at her, and then he looks at you.
+GUT laugh it off | tell her off | say sorry | walk away
+?key A stranger just told him she's gonna take him home with her. He's looking right at you. What do you say?
+* "No, she's not, buddy." <comfort>
+  ~ nobody's taking you anywhere, you're with me | you're staying with me | she's not taking you | you're okay, I've got you | nobody's taking you home but me
+  = empathy 3, focus 3, calm 2; kid +3; +safe, ^steady
+  WOMAN annoyed: I was only teasing him.
+  > You don't look up. He's got a handful of your shirt.
+  # She was kidding, and you knew that. He didn't. So you talked to him, and she can think whatever she wants.
+* "Please don't say that to him." <boundary>
+  ~ don't scare him | that's not funny | you can't say that to a kid | hey, don't tell him that | mind your own business
+  = limits 3, calm 2; kid +1, woman -1
+  WOMAN cold: Excuse me, I didn't say anything to you.
+  KID afraid: Is she gonna take me?
+  YOU: No, buddy. Nobody is.
+  # You stood up for him, and you were pretty polite about it. But you told her, and he's the one who needed to hear it.
+* "You can have him. He comes with a car seat." <joke>
+  ~ please, take him | he's all yours | how much will you give me for him | you want him? he's free
+  = calm 1; woman +2, kid -3; +gave_away
+  WOMAN amused: Oh, don't tempt me.
+  KID afraid: No! I wanna stay with you! I wanna stay with you!
+  # You were just being friendly, and she laughed. But he's four. He looked at you to find out if it was true, and you said yes.
+* "You hear that, bud? So you better stop." <escalate>
+  ~ see, she's gonna take you | you better listen to her | that's right, so stop crying | she means it
+  = limits 1; kid -3, woman +1; +used_it, ^strict
+  > He doesn't start again. He's not making any noise at all.
+  WOMAN smug: See? Works every time.
+  # It worked, and it was fast, and you're exhausted. But he's quiet because he thinks she's really going to do it.
+* "She's kidding, buddy." <inform>
+  ~ she's just being silly | she's only joking | it's just a joke | she didn't mean it | she's teasing you
+  = empathy 2, calm 2; kid +0; +kidding, ^easy
+  WOMAN amused: That's right, honey. I'm only teasing.
+  KID confused: But she SAID.
+  # That's true, and you said it really nicely. But he's four, and he doesn't get kidding yet. He just wants to know if he's staying with you.
+--
+{gave_away} > He's holding on to your leg with both arms now.
+{used_it} > He gets behind you, so he can't see her.
+{safe & waited} > Some guy's trying to get by with his cart. She looks at Teddy for a second, and she doesn't move hers.
+{safe & waited} [WOMAN hips]
+{safe & waited} WOMAN stern: Oh, can you go around, hon? He just needs a minute.
+[WOMAN exit]
+{out} [set car day]
+{out} [car park]
+
+== line
+[KID sit]
+{!out} > After a while he sits up. He's got half of the cookie in each hand.
+{out & style_steady & !used_it} KID crying: No, you have to sit down! You have to sit with me!
+{out} > You get him in his car seat and sit down next to him. It takes a while. He's got half of the cookie in each hand.
+{style_away & floor} KID curious: You're on the floor too.
+{kidding} KID nervous: Is that lady gone?
+KID sad: I wanted a whole one, not a broke one.
+{ate} KID sad: And you ate some of it.
+? "I wanted a whole one," he says. He's got half of it in each hand. What do you say?
+* "Which one's bigger?" <deflect>
+  ~ which half is bigger | huh, let me see, which one's the big one | are they the same size | ooh, which one do you want first
+  = focus 3, empathy 2, calm 1; kid +2; +bigger, +ok, ^steady
+  KID thoughtful: This one. No, this one.
+  > He holds them next to each other for a really long time.
+  # The crying was done, and he was just stuck. So you gave him something to look at. Ten minutes ago that would've been way too soon.
+* "Now you've got two." <joke>
+  ~ look, that's two cookies | well, now you've got two | two halves is a whole one | two's better than one
+  = calm 1, focus 1; kid -1
+  KID annoyed: I don't want two! I want ONE!
+  # Every grandpa in the world has tried that one, and it's a good try. But he just told you he wanted one, and he's four, so he meant it.
+* "You wanted the whole one, and it broke." <reflect>
+  ~ you wanted it whole | you're sad that it broke | it broke and you're mad | you didn't want it to break
+  = empathy 3, calm 2; kid +2; +ok, ^steady
+  KID sad: Yeah, and it broke.
+  {!out} > He leans on you.
+  {out} > He holds it up so you can see.
+  # That's all he's been trying to tell you this whole time. You got it, so he can stop saying it.
+* "We'll get you a whole one next time." <appease>
+  ~ I'll get you a new one next week | next time we'll be more careful with it | you can have another one later | we'll come back for a whole one
+  = empathy 1, calm 1; kid +0; ^easy
+  KID hopeful: Is it next time now?
+  # You meant next week. He's four, so next time is whenever you stop talking.
+* "You can't scream like that in the store, Teddy." <lecture>
+  ~ that was not okay | big boys don't scream in the store | you embarrassed me in there | we don't do that
+  = limits 1; kid -1; ^strict
+  KID sad: But it broke.
+  # You're right, and you can tell him that later, when he's had a snack and a nap. He's still trying to tell you about the cookie.
+--
+{bigger} > He checks one more time, just to make sure.
+{!ok} > He looks at the cookie again, and his chin starts to shake.
+{out & gave_away} -> scared
+{out & used_it} -> scared
+{out & cartoons} -> engine
+{out & ok} -> half
+{out} -> engine
+
+== milk
+> It takes a few more minutes, but he's done crying.
+{style_strict} KID sad: I wasn't being bad.
+{style_easy} KID hopeful: Can I get a truck?
+? He's still sitting on the floor, and you still don't have the milk. What do you say to him?
+* "Okay. Up we go. Let's get the milk." <boundary>
+  ~ all done, let's go | come on, time to get up | ok let's go get the milk | come on bud, milk
+  = limits 3, calm 2; kid +1; ^steady
+  > He gets up and wipes his nose on the cart.
+  # No speech, and no questions. He's been up since five in the morning, and you still need milk.
+* "You wanna push the cart, or ride in it?" <invite>
+  ~ want to help me push | you can drive | push or ride?
+  = limits 1, empathy 2, calm 1; kid +1; ^steady
+  KID thoughtful: I wanna push it AND ride in it.
+  > You talk about that for a while. In the end he pushes it.
+  # Most days that works great. Today he's worn out, and it was one more thing he had to figure out.
+* "You calmed down all by yourself, buddy." <praise-work>
+  ~ I'm proud of you for calming down | good job, buddy | you did such a good job | thank you for stopping
+  = empathy 1, calm 1; kid +0
+  > He thinks about that. Then he remembers the cookie, and his chin starts to shake. It takes another few minutes.
+  # He did, and you can tell him that at bedtime. Right now he was done with it, and you brought it back up.
+* "Let's go tell that lady sorry for the yelling." <lecture>
+  ~ apologize to everyone | what do we say | tell her you're sorry | say sorry to the lady
+  = limits 1; kid -2; +sorry, ^strict
+  KID nervous: Do I have to go with her?
+  > You tell him no. He says sorry to her from behind your leg.
+  # He wasn't being mean to her. He was sad about a cookie, and then she scared him, and now he's the one who has to say sorry.
+* "If you're good till we get to the car, you get some candy." <appease>
+  ~ if you're good all the way to the car I'll get you candy | be good and you'll get a treat | I'll buy you a chocolate | if you behave you can pick something | if you're good you get a treat
+  = calm 1; kid +1; +candy, ^easy
+  KID hopeful: Can I have it now?
+  # You're tired, and you don't want him to start again. But he'd already stopped. Now he's gonna remember that he cried on the floor and then he got candy.
+--
+{gave_away} -> scared
+{used_it} -> scared
+{candy} -> thursday
+{sorry} -> engine
+{cartoons} -> engine
+{ok} -> half
+-> engine
+
+== half
+{!out} [set carpark day]
+[music hopeful]
+{!out} > You got the milk. Out in the parking lot he stops and holds out his hand. He's got half of the cookie in there, all smushed.
+{out} > He looks at it for a while. Then he holds out his hand. He's got half of the cookie in there, all smushed.
+{ate} > It's the half you took a bite out of.
+[KID reach]
+{bigger} KID calm: Here, you can have the small one.
+{!bigger} KID calm: Here, you can have this one.
+{out} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke and you sat in the car with him. Then Remy asks you where the milk is.
+{!out & safe} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke, and a lady wanted to take him home, and you said no. That's the whole story.
+{!out & !safe & floor} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke and you sat on the floor. That's the whole story.
+{!out & !safe & !floor} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke. That's the whole story.
+END He gave you half
+
+== thursday
+> You get the milk, and he's really good all the way to the car. So he gets his candy.
+[set store day]
+> It's Thursday, and you're at the store again. He walks over to aisle seven, lies down on the floor, and waits.
+[KID floor]
+KID calm: Okay, now I get candy.
+{style_easy} KID calm: Or a truck.
+LATER: You say no, and you keep saying no. It takes him about three weeks to stop trying, and he screams through most of it.
+END He lies down for candy now
+
+== scared
+[set kidroom night]
+[KID lie]
+> It's eight o'clock, and he won't let go of your arm.
+KID afraid: Is the lady coming?
+YOU: What lady?
+KID afraid: The one that's gonna take me home.
+{gave_away} KID sad: You said she can have me.
+{used_it} KID nervous: I'm not crying. See? I'm not even crying.
+LATER: You tell him nobody's coming, and you sit there until he falls asleep. You tell him again on Tuesday. For a long time he won't go down aisle seven.
+END He thinks the lady's coming
+
+== engine
+{!out} [set car day]
+{!out} [car park]
+{!out} [KID sit]
+{!out} > You got the milk. He's in his car seat, singing. He's totally fine.
+{out} > You sit there with him for a while. Ten minutes later he's singing, and he's totally fine. You still don't have the milk.
+> You're the one who needs a minute before you can drive.
+{sorry} KID curious: Why did I have to say sorry?
+{cartoons & !sorry} KID hopeful: Can I watch cartoons at home?
+{cartoons} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke, and now he can't watch cartoons. Remy asks him why. He thinks about it, and he doesn't know.
+{sorry & !cartoons} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke and he had to say sorry.
+{ate & !sorry & !cartoons} LATER: At dinner he tells your partner, Remy, all about it. He says his cookie broke and then you ate it.
+{!ate & !sorry & !cartoons} LATER: At dinner he tells your partner, Remy, that his cookie broke. Remy says, "Oh no, it broke?" And Teddy says yeah, and then he's done. That's all he wanted somebody to say.
+END He told Remy all about it

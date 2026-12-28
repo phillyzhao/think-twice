@@ -1,0 +1,394 @@
+title: The Dishes, Again
+id: the-dishes-again
+region: tpj
+role: partner
+level: 2
+minutes: 6
+skills: perspective, candor, courage, repair
+cast: avatar(Your partner: home)
+playing: remy
+set: kitchen, evening
+story: Dishes | 3
+notes: A twelve-year-old gets burned in a classroom accident. He is going to be fine.
+logline: It's the same Thursday night and the same dirty pan as "The Dishes." But this time you're Remy, and something bad happened at work.
+before: You're Remy. You teach seventh-grade science, and you live with your partner and your kids, Cal and Dot. A boy named Desmond got hurt in your science club today. He's going to be fine, but you've been sitting in your car in the driveway for twenty-five minutes, trying to figure out how to walk in and say it.
+goal: You want to tell your partner what happened today, and not end up in a fight about dishes instead.
+principle: They can't guess, so you have to say it
+why: We're not very good at imagining what somebody else is thinking. In 25 experiments, trying to imagine it didn't make people any more accurate. In the last one, some of them got to ask, and that did (Eyal, 2018). It's a lot easier for somebody to ask if you give them something to ask about.
+takeaway: You were both standing in the same kitchen, waiting for the other one to ask.
+mission: Before you complain about anything at home tonight, say one real thing about your day.
+ifthen: When I walk in the door already mad | I will say what happened to me before I say anything about the house
+---
+
+== start
+[show laptop table]
+[show dish sink]
+[show foil counter]
+[show papers table]
+[show coat table]
+[AVATAR sit]
+[sound door]
+AVATAR neutral: Hey! One sec, I just gotta finish this.
+> It's 7:40, and your sleeve's still wet from the sink at school. You practiced one sentence all the way up the walk: "This kid burned his hand today."
+> There's a lasagna pan in this sink. It's been there since Tuesday. And for weeks now there've been slides all over the table.
+SPARE AVATAR
+rude hurt: Hey. What did I do?
+huh confused: Sorry, what?
+nice warm: Thanks, babe.
+ask confused: I don't know. Why?
+joke amused: Okay, that was pretty good.
+off confused: Wait, what are we talking about?
+quiet nervous: Remy? You okay?
+--
+?type Your partner's typing and hasn't looked up. What do you say?
+* "Oh, cool. The pan's still here." <deflect>
+  ~ nice to see the pan again | the sink's still full | great, dishes | wow, the pan | are you ever gonna wash that
+  = candor 1; avatar -1; +pan_first
+  AVATAR neutral: I know, I know, I'm gonna do it right after this.
+  # You had one thing to say, and you said it about a pan. It's a lot easier to be mad at a pan.
+* "This kid burned his hand today. I was right there." <disclose>
+  ~ desmond burned his hand | something happened at school | a student got burned but he's okay | a kid got hurt at work today | something bad happened today
+  = candor 3, courage 1; avatar +1; +told, +first
+  AVATAR shocked: What? Oh my god, is he okay?
+  YOU: Yeah, no, he's fine.
+  AVATAR relieved: Oh, thank god. Okay, just give me two seconds and then I wanna hear about it.
+  # That was really hard to say, and you said it. But they'd asked for a second, and they've still got both hands on the keyboard. They heard about half of it.
+* "Okay, one sec. And then close that, though." <comply>
+  ~ go ahead, then come talk to me | take your time but I need to talk to you | when you're done, I need you | finish up, I've gotta tell you something | okay, I'll wait
+  = candor 3, perspective 2, courage 1; avatar +2; +closed
+  AVATAR neutral: Yeah, yeah, two seconds.
+  > It takes about forty. Then the laptop closes.
+  [hide laptop]
+  # It came out like an order. But they asked for a second, and you gave them exactly one second, and now you've got all of them.
+* "Hey. How was your day?" <ask>
+  ~ how are you | good day? | how did it go | hey, how was today | how was work
+  = perspective 2, courage 1; avatar +1; +said_fine
+  AVATAR tired: It was so long. I'll tell you in a sec. How was yours?
+  YOU: Fine.
+  # You asked, and you got asked right back, and you said "fine." You were kind of hoping they could tell.
+--
+{closed} -> whats_up
+
+== never
+{first} > They go back to typing. It's been a lot longer than two seconds.
+{said_fine} > They nod, and they go back to typing.
+{pan_first} > They don't even stop typing.
+> You keep seeing Desmond's hand. He's twelve. He was just reaching for his pencil. You've got like forty pencils on your desk, and you could've handed him one.
+? Your partner's still typing, and you're standing next to the pan. What do you say?
+* Start washing the pan. "I got it." <withdraw>
+  ~ it's fine, i'll just do it | never mind | i've got it | don't worry about it | forget it, i'll do it myself | fine, i'll wash it
+  = courage 1; avatar -1; +banged
+  > You move a pot around, really loudly.
+  AVATAR annoyed: Okay, that didn't sound fine.
+  # You said you've got it, and then you banged a pot so they'd know you don't. That's a hard way to get somebody to ask what's wrong.
+* "You never do the dishes. You always say you're gonna, and then I do it." <blame>
+  ~ you always say that | it's always me | you never help | why am i the only one who does this | you never do them
+  = candor 1; avatar -2; +fought
+  {the_dishes:heard} AVATAR tired: I mean, yeah. You've been doing like all of it.
+  {the_dishes:heard} > That's not what you were ready for. You feel a little less mad, and a lot more like crying.
+  {the_dishes:sorry_pan} AVATAR guilty: You're right. I said I'd do it this morning, and I didn't. I'm sorry.
+  {the_dishes:sorry_pan} > It's a good apology. It's just for the wrong thing.
+  {the_dishes:about_to} AVATAR annoyed: I was literally about to. Go sit down, I'll do it right now.
+  {the_dishes:about_to} > You don't want to sit down.
+  {the_dishes:scored} AVATAR tired: I did them Sunday. That's like once in two weeks, though.
+  {!the_dishes:heard & !the_dishes:sorry_pan & !the_dishes:about_to & !the_dishes:scored} AVATAR hurt: Okay, but I did them Sunday! And I've made Dot's lunch every day this week!
+  {!the_dishes:heard & !the_dishes:sorry_pan & !the_dishes:about_to} YOU: So we're counting now? Fine, let's count, cause I've got a list.
+  # You meant, "I had a terrible day and I'm alone with it." But you said "dishes," so now you're both talking about dishes.
+* "Can you stop typing? Like, just stop for a second." <boundary>
+  ~ please stop typing | i need you | can i have your attention | come here a second | close the laptop
+  = candor 3, courage 3; avatar +2; +closed, +needed
+  > Your partner closes the laptop.
+  [hide laptop]
+  AVATAR surprised: Yeah, yeah, of course. What's up?
+  # It came out kind of snappy. But you said what you needed, and it took like two seconds.
+* "I had a really bad day. My sleeve's still wet." <disclose>
+  ~ it was such a long day | today was awful | today sucked | worst day ever | i had a rough one | look at my sleeve
+  = candor 2, courage 1; avatar +1; +bad_day
+  AVATAR sad: Aw, babe. Mine was so long, too.
+  # You kind of left it there for them to ask about. But they're looking at a screen, so all they heard was "day."
+--
+{needed} > You open your mouth, and nothing comes out.
+-> look
+
+== whats_up
+AVATAR warm: Okay, hi. What's up?
+> So here it is, your turn. Desmond's twelve. He was reaching for his pencil. You've got like forty pencils on your desk.
+? The laptop's closed, and your partner's looking right at you. What do you say?
+* "It was a long one. How was yours?" <deflect>
+  ~ nothing, it was just a long day | it was okay | same as always | nothing special | never mind | no, it's nothing | just tired
+  = courage 1; avatar -1; +nothing
+  AVATAR tired: Oh my god, mine too.
+  > They open the laptop back up.
+  [show laptop table]
+  # They stopped what they were doing for you, and you gave the question right back. And now you're a little mad that they took it.
+* "Can you help me with this pan? I can't do it tonight." <deflect>
+  ~ can you just wash the pan | it's the pan | the sink is gross | i'm just sick of the dishes | wash the pan please | it's the dishes
+  = candor 1, courage 1; avatar -1; +asked_pan
+  AVATAR confused: That's what you wanted? The pan?
+  # You asked for help, and that part was right. But you had their whole attention, and you used it on the pan.
+* "Desmond burned his hand in science club." <inform>
+  ~ this kid burned his hand | a boy in my science club got hurt | i was there when he got burned | a kid got hurt and i was right next to him | i had to hold his hand under the water
+  = candor 3, courage 3; avatar +3; +told
+  AVATAR shocked: Wait, what? Whose hand?
+  YOU: Desmond's. He's twelve. He reached over the hot plate.
+  # You said it first, and you didn't start with "he's fine." There's no way they could've guessed it, so you had to say it.
+* "I was out front this whole time. I couldn't come in." <disclose>
+  ~ i was sitting in the driveway | i didn't want to come in | i've been home since 7:15 | i couldn't get out of the car
+  = candor 2, courage 2; avatar +1; +waiting, +car
+  AVATAR sad: Wait, how long were you sitting out there?
+  YOU: Like twenty-five minutes.
+  > They wait for the rest of it. They don't open the laptop back up.
+  # That's true, and it's a weird enough thing to say that they know there's more. You just told them the end of the story first.
+* "I don't know how to say it. Give me a second." <honest>
+  ~ i don't know where to start | hold on | give me a minute | it's hard to say | let me think
+  = candor 2, courage 2, calm 1; avatar +2; +waiting
+  AVATAR nervous: Okay. Yeah. Take your time.
+  > They wait. They don't open the laptop back up.
+  # You couldn't get it out, and you told them that. Now they know there's something.
+--
+
+== look
+{told & !first} > Your partner's got a hand over their mouth. You can't really look at them.
+{nothing} > They're typing again.
+{asked_pan} > "In a sec," they say.
+{waiting} > Your partner waits. You still don't know how to start.
+{fought} > Nobody says anything for a minute.
+{bad_day} > They're already typing again.
+> You turn on the cold water and hold your hand under it. It's the same thing you did for Desmond, for twenty minutes. You told him everything you know about penguins.
+> Everybody at school kept saying he's fine, he's fine. And he is. Your sleeve never did dry.
+(close AVATAR)
+[AVATAR rubeyes]
+LOOK 2 You've been staring into the sink this whole time. What's different about today?
+* There's a jacket on the table. ! @coat
+  = notice 2, perspective 2
+  # That's the good one. It only comes out for big days, and so does the shirt. So something was going on today.
+* They're rubbing their eyes. @face
+  # They do that every night. It's the laptop.
+* There's only one plate out, with foil on it. @foil
+  # It looks like everybody ate without you. That one's yours, and somebody's keeping it warm.
+* The slides are in one neat pile. ! @papers
+  = notice 2, perspective 3; +saw_card
+  # They've got today's date on them. That's the big presentation. They've been getting ready for it for weeks. It was today, and you totally forgot.
+* That pan's right where it was this morning. @dish
+  # Yep. That's not different at all.
+--
+-> reach
+
+== reach
+[AVATAR stand]
+{asked_pan} AVATAR annoyed: Okay, okay. I'm doing the pan.
+{fought} AVATAR annoyed: Okay, move. I'm doing it right now.
+{banged} AVATAR annoyed: Just let me do it, okay?
+{told & !first} AVATAR sad: Oh, babe. Come on, go sit down. Let me get this out of your way.
+{needed} AVATAR nervous: Is it the pan? I'll do the pan. I said I'd do the pan.
+{waiting} AVATAR nervous: Here, go sit down. Let me just get this out of your way.
+{nothing} > Your partner hits send, shuts the laptop, and gets up to finally do the pan.
+{bad_day} > Your partner hits send, shuts the laptop, and gets up to finally do the pan.
+{nothing} [hide laptop]
+{bad_day} [hide laptop]
+> They reach right past you to get it.
+YOU: Don't touch it!
+[sound slam]
+[hide dish]
+[show spill floor]
+> You knock it right out of their hand. That's how Desmond did it. He reached right past you. Now there's dishwater all down the front of your partner's good shirt, and you're up against the fridge with both hands in the air.
+{the_dishes:laughed} AVATAR amused: Well, it's not soaking anymore.
+{the_dishes:snapped} AVATAR angry: Remy, this is my good shirt! What was that?
+{the_dishes:asked_ok} AVATAR nervous: Hey, hey. Are you okay? You look terrified.
+{the_dishes:hands_down} AVATAR nervous: Hey, hey, it's okay, you can put your hands down.
+{!the_dishes:laughed & !the_dishes:snapped & !the_dishes:asked_ok & !the_dishes:hands_down} AVATAR shocked: Whoa, okay, it's just the pan!
+?9 Your partner's dripping, and your hands are still up. What do you do?
+* "It was loud. Everything's been so loud since like five o'clock." <deflect>
+  ~ it was just loud | i'm fine | it startled me | sorry, it slipped | it just scared me | it was loud, that's all
+  = candor 1, calm 1; avatar -1; +loud
+  > They look at your wet sleeve, and then at you.
+  # You almost said it. But "loud" could be anything, and you almost never get a better chance than that.
+* "My sleeve's wet, too." <disclose>
+  ~ i show the wet sleeve | feel my sleeve | i hold out my sleeve | i held a boy's hand under cold water | look at my sleeve | my sleeve's still wet
+  = candor 3, courage 3; avatar +3; +sleeve
+  > You hold it out. Your partner takes hold of it and doesn't let go.
+  {!told} YOU: It's been wet since like five o'clock.
+  {!told} AVATAR sad: Why, what happened at five o'clock?
+  {!told} YOU: That's when Desmond burned his hand, this kid in my science club. I had to hold it under the water for like twenty minutes.
+  {told} AVATAR sad: Is that from the kid?
+  {told} YOU: Yeah. And the don't touch it thing, that's what I yelled at him.
+  # That sounds kind of petty, with them standing there dripping. But you couldn't find the words for it, so you showed them. That works too.
+* Get the dish towel, and start drying off their shirt. <act>
+  ~ i'm so sorry | sorry about your shirt | i ruined your shirt | let me get a towel | oh no, your shirt
+  = repair 2, calm 1; avatar +1; +shirt
+  AVATAR calm: It's okay. It's a shirt.
+  # That was nice, and you did soak them. But you've got your head down over a shirt, and now you're both looking at the shirt.
+* "You've got cheese on your neck." <joke>
+  ~ you've got lasagna on you | i laugh | that's one way to clean it | well, it's not soaking anymore | there's cheese on you
+  = calm 3, perspective 1; avatar +2; +cheese
+  [AVATAR laugh]
+  AVATAR amused: Ew, is that from Tuesday?
+  # You two are on the same side for like thirty seconds. This would be a really good time to say something.
+*! "Why would you reach over me like that? I was standing right there." <blame>
+  ~ what are you doing | why'd you do that | you can't just reach over somebody | don't do that | i was standing right there
+  = candor 1; avatar -3; +snapped
+  AVATAR hurt: I was doing the pan! You wanted me to do the pan!
+  # You know why you yelled. They don't. All they know is that they tried to wash a pan and got yelled at twice.
+--
+[AVATAR closer]
+GUT "it's nothing" | hug them | just say it | go upstairs
+{told} -> okay
+{sleeve} -> okay
+
+== asked
+{loud} > They don't believe you about the loud thing. You can tell.
+{snapped} > They wipe their face off with a dish towel. It takes them a while to say anything.
+{cheese} > You both kind of laugh. Then it gets quiet again.
+{shirt} > They take the towel out of your hand, and they don't use it.
+{the_dishes:are_we_ok} AVATAR nervous: Are we okay? I don't wanna go to bed mad.
+{the_dishes:sorry_again} AVATAR guilty: I've been walking past that pan since Tuesday. I'm sorry.
+{the_dishes:kitchen} AVATAR warm: Go sit down. I'll finish in here, and there's a plate for you on the stove.
+{!the_dishes:are_we_ok & !the_dishes:sorry_again & !the_dishes:kitchen} AVATAR nervous: Something happened today, right? Like, before you got home.
+?key Your partner's standing right in front of you, soaking wet, and still doesn't know about Desmond. What do you say?
+* "I yelled cause I was mad about the dishes. I'm sorry." <apologize>
+  ~ it's just the dishes | it was about the pan | i was mad about the pan, sorry | sorry i yelled, i was mad about the sink | it's nothing, i'm sorry i yelled
+  = repair 1; avatar +0; +said_pan
+  AVATAR relieved: Okay. I'm sorry, too.
+  # That's a really good way to make up after a fight about dishes. It wasn't about the dishes, though, and now they think it was.
+* "This kid burned his hand, and I told him everything I know about penguins. He's fine." <inform>
+  ~ a kid got hurt but he's fine | there was an accident at school, everybody's okay | desmond got burned but it's not bad | a kid got burned, no big deal
+  = candor 2, courage 1; avatar +1; +told
+  AVATAR relieved: Oh my god. Okay, well, good. I mean, as long as he's fine.
+  # You told them the nice part, and then you said he's fine, and they were so relieved. They think they've heard the whole thing now.
+* "Can you come here first?" <ask>
+  ~ can you hug me | i just need a hug | hold on to me for a minute | come here | hug me first
+  = candor 2, courage 3; avatar +3; +told, +open
+  [AVATAR hug]
+  > They're soaking wet, and now you are too.
+  YOU: This kid burned his hand today. I was like three feet away.
+  # You didn't answer them. But you asked for the thing you needed, and after that it was easier to say.
+* "I told him not to touch it." <disclose>
+  ~ i yelled at him not to touch it | this kid touched it anyway | i turned around for one second | he was just reaching for his pencil | i could've just handed him a pencil | that's what i yelled at him
+  = candor 3, courage 3; avatar +3; +told, +open
+  AVATAR confused: Told who?
+  YOU: This kid Desmond. He reached right over the hot plate to get his pencil. I yelled, and he already touched it.
+  > Your partner doesn't say anything, and just holds on to your wet sleeve.
+  # You started in the middle, and it made no sense. But it's the part you can't stop thinking about, so that's where it came out.
+--
+-> card
+
+== okay
+{snapped} > They wipe their face off with a dish towel. They're still looking at you kind of carefully.
+{cheese} > You both kind of laugh. Then they stop.
+{loud} > They don't believe you about the loud thing. You can tell.
+{shirt} > They take the towel out of your hand, and they don't use it.
+{!sleeve} AVATAR nervous: Wait, is this about that kid?
+{!sleeve} YOU: Yeah.
+AVATAR relieved: But he's okay, though. So it's okay, right?
+?key "He's okay, though. So it's okay, right?" your partner says. What do you say?
+* "I mean, he is. I don't know about me." <honest>
+  ~ he's fine but i'm not | i'm still shaking | i'm not okay | he is, i'm not | i feel awful
+  = candor 3, courage 2; avatar +3; +open
+  [AVATAR hug]
+  > Your partner's shirt is soaking wet, and it smells like the pan. Neither of you moves for a while.
+  # They were asking about Desmond, because that's all they knew to ask about. Now they know there's two of you.
+* "Can you not say he's okay? I've heard that like ten times today." <boundary>
+  ~ everybody's been saying that to me all day | stop saying he's okay | everybody keeps telling me he's fine | please don't say that | i don't need to hear that he's fine
+  = candor 2, limits 2; avatar -1; +stop_saying
+  AVATAR hurt: Okay. I don't know what else to say, though.
+  # You told them what's not helping, and that's fair. They still don't know what would.
+* "He just wanted his pencil. I've got like forty of them." <disclose>
+  ~ i keep thinking about the pencil | i turned around for a second | i should have been watching | i could've just given him a pencil
+  = candor 3, courage 3; avatar +3; +open
+  AVATAR sad: Babe, you couldn't have known that.
+  YOU: They always need a pencil, like every single day.
+  [AVATAR hug]
+  > Your partner puts their arms around you, wet shirt and all.
+  # It doesn't answer the question at all. But you've been thinking about that pencil since five o'clock, and now you're not the only one.
+* "His mom hugged me. In the parking lot." <disclose>
+  ~ his mom was so nice | his mom hugged me | she should've yelled at me | his mom wasn't even mad
+  = candor 2, courage 1; avatar +1; +mom_hug
+  AVATAR warm: Aw. That's so nice.
+  # It wasn't nice. It would've been a lot easier if she'd yelled at you. But you'd have to say that part out loud, or it just sounds like a nice mom.
+* "Yeah. No, yeah, he's fine." <comply>
+  ~ yes he's fine | it's all good | nothing to worry about | yeah, it's okay | yep, all good
+  = calm 1; avatar +0; +hes_fine
+  AVATAR relieved: Okay. Good.
+  > You both just look at the wet floor.
+  # He is fine. They asked if it's okay, and you told them yes, so now they think it is.
+--
+
+== card
+{said_pan} > You both start wiping up the floor. It's kind of nice, actually. It's also not what happened.
+{hes_fine} > You both start wiping up the floor.
+{stop_saying} > Neither of you says anything. You both start wiping up the floor.
+{mom_hug} > It wasn't nice. You kept wishing she'd yell at you. You don't say that, though, and you both start wiping up the floor.
+{open} > It's a while before either of you lets go.
+> Your partner's still in that shirt. The good one.
+{saw_card} > It's for the big presentation. It was today, and nobody's said a word about it.
+{!saw_card} > And then you get it. That's the shirt for the big presentation, the biggest one of the whole year. It was today.
+[hide spill]
+? You forgot the biggest day of your partner's year. What do you say?
+* "How come you didn't say anything?" <blame>
+  ~ why didn't you say something | you should have reminded me | you could have told me | how was i supposed to know | you never told me it was today | why didn't you tell me
+  = candor 1; avatar -2
+  {!first} AVATAR hurt: Why didn't you?
+  {first} AVATAR hurt: I mean, you walked in and said a kid got hurt. When was I supposed to say it?
+  # That's a fair question. But they were hoping you'd ask, and you know exactly what that's like, because you were doing the same thing.
+* "That was today. I forgot all about it. I'm sorry." <apologize>
+  ~ oh my god, that was today | i'm so sorry, i totally forgot | i'm sorry i forgot | it was today and i missed it | i didn't even ask, i'm so sorry | oh no, your thing was today
+  = repair 3, candor 2; avatar +2; +asked_them
+  AVATAR amused: You also threw a pan at me.
+  # You said it before they had to, and they're making fun of you, so that's a good sign. You still haven't asked how it went, though.
+* "Go change your shirt. Then I want all of it." <act>
+  ~ go change, and then tell me about the presentation | okay your turn, how did it go | tell me everything | i want to hear all of it | how was the presentation
+  = perspective 3, repair 3; avatar +3; +asked_them
+  AVATAR surprised: You remembered?
+  YOU: Like ten seconds ago.
+  AVATAR happy: Okay, so first of all, the projector wouldn't turn on.
+  # You didn't make a big thing out of forgetting. They'd been holding that projector story in since three o'clock.
+* "I forgot. My head's been somewhere else all day." <defend>
+  ~ it wasn't exactly a normal thursday | i was busy with a hurt kid | it slipped my mind, i had a day | today was not the day | i had a lot on my mind | i had a lot going on
+  = candor 2; avatar -1
+  AVATAR tired: Yeah, I know. I kinda had a day, too.
+  # That's all true, and you said you forgot. They had a big day, too, though, and it's still just sitting there.
+--
+{open & asked_them & !snapped} -> floor
+{open} -> across
+{told} -> half
+{sleeve} -> half
+-> upstairs
+
+== floor
+[music hopeful]
+[AVATAR ground]
+(two AVATAR)
+> You both end up on the kitchen floor, eating dinner off the same plate, and you tell the whole thing from the beginning.
+AVATAR warm: Wait, twenty minutes? What do you even say to him for twenty minutes?
+YOU: I just told him like everything I know about penguins. He really liked the one where they give each other rocks.
+{fought} AVATAR amused: You said I never do the dishes.
+{fought} YOU: You don't.
+> Then it's their turn. The projector never did turn on.
+LATER: Desmond's back on Monday with a big bandage on his hand. He looked up a bunch of stuff about penguins, and he wants to tell you all of it.
+END You told the whole story
+
+== across
+[AVATAR sit]
+{snapped} > They go change, and they come back and sit down across the table from you. Not next to you. Across.
+> You tell them all of it. The pencil, the cold water, his mom hugging you in the parking lot, and how you sat out there in the car.
+{!car} AVATAR sad: Wait, how long were you sitting out there?
+{!car} YOU: Like twenty-five minutes.
+{snapped} AVATAR tired: You could've just come in and said that. I would've left the pan alone.
+{!asked_them} > It's almost midnight when you finally think to ask how the presentation went. "Good," they say. "It was good." They're already half asleep.
+{asked_them} > You hear about the presentation, too. It's just the short version.
+END You told them. It took all night
+
+== half
+{asked_them} > You hear all about the presentation while your partner washes the pan. Then it's your turn, and you tell about half of what happened.
+{!asked_them} > You eat standing up. Your partner washes the pan, and you tell about half of what happened.
+AVATAR tired: You should've called me.
+YOU: I don't know. I figured you were busy.
+LATER: The other half comes out on Sunday, in the car, at a red light. Your partner doesn't even notice when it turns green.
+END You told about half of it
+
+== upstairs
+{asked_them} > Your partner tells you all about the presentation while you eat, and you laugh in the right places. You never say anything about Desmond.
+{!asked_them} > Your partner washes the pan, and neither of you says much.
+> You go up to say goodnight to Dot, and you fall asleep on her floor, holding on to her hand.
+LATER: On Tuesday another parent stops your partner at pickup and says, "Poor Desmond! Remy must've been so upset." Your partner has to ask who Desmond is.
+END Your partner heard it from somebody else

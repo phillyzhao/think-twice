@@ -1,0 +1,402 @@
+title: Fourth of July
+id: fourth-of-july
+region: insula
+role: friend
+level: 1
+minutes: 6
+skills: notice, empathy, calm, judgment
+cast: woman(Jo: she short tan), dot, ray
+set: backyard, golden
+notes: Fireworks, and a veteran who has a hard time with them. If that's you, call 988 and press 1, any time.
+logline: It's the Fourth of July, and your backyard's full of people. One of them came home from the army two years ago.
+before: You and Jo met in college. She was gone for nine years, and she's been back for two. She doesn't bring it up much, and this is the first one of these she's come to. The town fireworks are at 9:15 tonight.
+goal: You want Jo to have a good time, and you want her to come back next year.
+principle: Don't make it a thing, and don't let her leave alone
+why: Loud bangs can set something off in people who've been in a war, even when they know exactly what it is. It's worse when they don't know it's coming, so a heads-up helps. Everybody's different about the rest, and there are treatments that work. What hurts for a long time after is thinking you're not safe to have around.
+takeaway: You never told her you trust her. You put Dot in the car with her.
+mission: Got a friend who hates loud noise? Before the next party, text them what time it gets loud.
+ifthen: When a friend's embarrassed and says they're just gonna go home | I will ask them to come do something boring with me
+help: 988
+---
+
+== start
+[WOMAN stand]
+[RAY lean]
+WOMAN amused: Okay, one more question, and then I'm getting a burger.
+DOT curious: Did you ever shoot anybody?
+SPARE WOMAN
+rude neutral: Okay. Wow.
+huh confused: What?
+nice warm: Aw. You're sweet.
+ask neutral: I don't know. Ask me later.
+joke amused: Ha. Yeah, okay.
+off confused: What are you talking about?
+quiet nervous: What? Why's everybody so quiet?
+--
+> Dot's your daughter. She's seven, and she's been asking your friend Jo about being a soldier for ten minutes. Everybody by the grill just stopped talking.
+? "Did you ever shoot anybody?" Dot asks Jo, and everybody heard it. What do you do?
+* "She drove a truck, Dot, like, a really big one." <inform>
+  ~ no, she drove a truck | jo was a driver | she didn't shoot anybody, she drove trucks | jo had a really big truck
+  = empathy 2, calm 1; woman +0; +truck
+  WOMAN amused: Hey, she was asking me.
+  # You wanted to make it easy for Jo. But she'd already said one more question, and you answered it for her.
+* Keep flipping burgers. <wait>
+  ~ I wait and see what jo says | let jo handle it | I don't jump in | stay out of it, jo's got it
+  = calm 3, perspective 3; woman +2; +truck
+  WOMAN amused: Nope, I just drove a truck.
+  DOT excited: How big?
+  WOMAN happy: Oh, it was so big.
+  # You wanted to jump in so bad. But she'd been doing this for ten minutes, and she was having a good time.
+* "Jo, you don't have to answer that." <boundary>
+  ~ dot, that's kind of a private question | you can't ask people that | maybe jo doesn't want to talk about that | dot, that's rude
+  = limits 1, empathy 1; dot -1, woman -1; +hushed, +movies
+  WOMAN neutral: It's okay. I told her she could.
+  DOT embarrassed: Was that a bad one?
+  # You were looking out for Jo, and with somebody else you'd be right. But they had a deal, and now it's a question nobody's supposed to ask.
+* Walk over and hand Jo her burger. <act>
+  ~ give jo a burger | bring jo some food | I hand her a plate | here, jo, your burger's ready
+  = judgment 2, calm 2; woman +1; +burger, +movies
+  DOT annoyed: But she said one more question!
+  WOMAN amused: I did, and I just drove a truck. Can I eat now?
+  # That was smooth, and you gave her a way out. She didn't need one, though. She was having fun.
+--
+{truck} -> truck
+
+== movies
+{hushed} > For the next hour Dot doesn't ask anybody anything. She goes to look for bugs, and it's just you and Jo by the cooler.
+{burger} > Dot asks her about the truck, one question for every bite. Then she runs off, and it's just you and Jo by the cooler.
+[DOT exit]
+[RAY exit]
+WOMAN amused: You know what I did last Fourth? I went to the movies. Like, three in a row.
+YOU: Were they any good?
+WOMAN neutral: No. But you can't hear anything in there.
+[RAY enter]
+> Then your uncle Ray comes over for a beer, and she gets him laughing so hard that he cries.
+[DOT enter]
+-> box
+
+== truck
+[show stroller floor]
+> Jo finds Dot's old stroller in the shed, and she teaches her how to back it up like a truck.
+DOT proud: Beep. Beep. Beep.
+WOMAN amused: Whoa, whoa, whoa. You just ran over your uncle.
+[RAY floor]
+> That's your uncle Ray. He's lying in the grass with his tongue out, and Dot's laughing so hard that she gets the hiccups.
+
+== box
+{far_ray} > You and Ray aren't really talking these days. But he's funny, and she's having a good time.
+[light dusk]
+[RAY lean]
+> It's 8:30. Next door, the kids are carrying a box of fireworks out on the lawn. It's as big as your cooler. Last year they promised you they'd wait for the town's, and they didn't.
+? The town fireworks are at 9:15, and now there's a box next door, too. What do you do?
+* Go next door and ask them to wait till 9:15. <act>
+  ~ talk to the neighbor kids | ask the kids next door to hold off | tell the neighbors about jo | go over and ask them nicely to wait
+  = courage 2, judgment 1; +went_over
+  > "Oh, yeah, for sure," the oldest one says. He's about sixteen, and he's already holding a lighter.
+  # You went over there, and you were nice about it, and you got a yes. You got one last year, too. And Jo still doesn't know about the box.
+* "The kids next door have their own, and I don't know when." <inform>
+  ~ heads up, the neighbors have fireworks | just so you know, it might get loud before 9:15 | there's a box next door, jo | they're gonna set some off next door
+  = judgment 3, empathy 3; woman +2; +told, +inside
+  WOMAN neutral: Okay. Yeah, good to know. I'm gonna take off before nine, anyway.
+  [WOMAN exit]
+  [DOT exit]
+  > Then she says somebody should really do those dishes, and she goes in the house. Dot goes in after her.
+  # That's all you said, and you even said the part you don't know. She can't get ready for it if nobody tells her.
+* "Are you gonna be okay at 9:15?" <ask>
+  ~ will you be all right tonight | are you okay with fireworks | are you good with all the noise later | is it okay that there's gonna be fireworks
+  = empathy 1; woman -1; +asked
+  WOMAN neutral: Yeah, why wouldn't I be?
+  > Ray looks at her, and then he looks at you.
+  # You were being nice. But Ray's standing right there, so there was only one thing she could say. And now he's wondering why you asked.
+* Get everybody to go inside. Blame it on the mosquitoes. <lie>
+  ~ move the party indoors | tell everyone to come in, the bugs are bad | let's all go in, it's getting buggy | dessert's inside, everybody
+  = empathy 2, judgment 1; +inside
+  RAY annoyed: What mosquitoes? It's the Fourth of July!
+  [WOMAN exit]
+  [DOT exit]
+  > Nobody goes in, except Jo. She says she'll get started on the dishes. Dot goes in after her.
+  # It was a sweet idea, and you never said her name. You even got her in the house. But she's still got no idea what's next door.
+--
+{inside} -> kitchen
+{asked} > Jo's pretty quiet after that.
+
+== yard
+[sound fireworks]
+[DOT ground]
+[WOMAN ground]
+> 8:41. BANG, right on the other side of the fence. Before you even know what it is, Jo's on the ground behind the cooler. She's got Dot under her.
+DOT crying: Get off, get off, you're squishing me!
+RAY shocked: Whoa! It's just a firecracker, sweetheart!
+{went_over} > "Sorry! That was an accident!" somebody yells over the fence.
+SPARE DOT
+rude crying: Get off, get off, you're squishing me!
+huh crying: Get off, get off, you're squishing me!
+nice crying: Get off, get off, you're squishing me!
+ask crying: Get off, get off, you're squishing me!
+joke crying: Get off, get off, you're squishing me!
+off crying: Get off, get off, you're squishing me!
+quiet crying: Get off, get off, you're squishing me!
+--
+?12 Dot's yelling, Jo isn't moving, and thirty people are looking at them. What do you do?
+*! Stay where you are, and give them a second. <wait>
+  ~ I don't move | wait for jo to get up by herself | don't crowd her | I freeze
+  = calm 2, perspective 1
+  > It's a really long second. Then Jo rolls off of her and sits up.
+  WOMAN shocked: Oh my god, Dot, oh my god, I'm so sorry.
+  # You didn't want to make it any bigger. But Dot was scared, and nobody told her what was going on. Nobody told Jo, either.
+* Get Dot out from under her. <act>
+  ~ pull dot away | grab dot | pick dot up and check on her | get my kid out of there
+  = courage 1, calm 1; woman -2; +grabbed, +car
+  > You've got her. She's fine. When you look up, Jo's backing away from you with both hands in the air.
+  # You went for your kid, and of course you did. But Jo saw your face when you did it.
+* "It's okay, Dot, hold still, Jo's got you." <comfort>
+  ~ jo's protecting you, dot | dot, jo's keeping you safe | she's got you, dot, you're okay | stay there, dot, jo's covering you
+  = empathy 3, judgment 3; woman +3, dot +1; +covered
+  DOT confused: From what?
+  > Nobody says anything. Jo lets go of her, one hand at a time.
+  # You told Dot what was going on, and thirty other people heard it, too. So did Jo.
+* "Jo was in a war, Dot. She can't help it." <inform>
+  ~ she's a veteran, dot, give her a minute | it's not her fault, it's ptsd | it's from the army, dot | everybody back up, she was in the war
+  = courage 1, empathy 0; woman -3; +outed, +car
+  RAY warm: Aw, sweetheart. You should've said something.
+  # You said it to Dot, and you were kind about it. But thirty other people heard it, too, and Jo's still on the ground.
+--
+[WOMAN exit]
+> Dot's got a scrape on her elbow. It's about as big as a dime. By the time you've looked at it, Jo's gone.
+
+{car} -> car
+
+== porch
+[set porch dusk]
+[WOMAN sit]
+> She's out front, sitting on her hands on the porch steps. Her arms are still shaking.
+{covered} WOMAN sad: You told her I had her.
+-> ask
+
+== car
+[set street dusk]
+[WOMAN stand]
+[show keys hand WOMAN]
+> You catch up with her at her car. She's got her keys out, and her hand's shaking so hard that she can't get the door open.
+{grabbed} WOMAN ashamed: You should've seen your face.
+{outed} WOMAN annoyed: You didn't have to, like, tell everybody.
+
+== ask
+WOMAN pained: She was yelling at me to get off, and I couldn't move. Like, I could hear her, and I couldn't do anything.
+-> leaving
+
+== kitchen
+[set kitchen dusk]
+[show dishes counter]
+[WOMAN stand]
+[DOT stand]
+[sound dishes]
+WOMAN amused: Nope. Still wet. Do it again.
+{told} > Jo's washing the big bowls, with the water on all the way, and Dot's drying. You just came in for more ketchup.
+{!told} > Jo's washing the big bowls, and Dot's drying. You just came in for more ketchup.
+[sound fireworks]
+[sound glass]
+[show brokenglass floor]
+[WOMAN ground]
+[DOT ground]
+> 8:41. BANG, right outside the window. There's glass all over the floor, and Jo's down behind the counter. She's got both arms around Dot, really tight.
+DOT playful: Are we hiding? Who are we hiding from?
+SPARE DOT
+rude playful: Are we hiding? Who are we hiding from?
+huh playful: Are we hiding? Who are we hiding from?
+nice playful: Are we hiding? Who are we hiding from?
+ask playful: Are we hiding? Who are we hiding from?
+joke playful: Are we hiding? Who are we hiding from?
+off playful: Are we hiding? Who are we hiding from?
+quiet playful: Are we hiding? Who are we hiding from?
+--
+?12 "Who are we hiding from?" Dot says. Jo isn't moving, and she isn't letting go. What do you do?
+*! Stand there with the ketchup. <wait>
+  ~ I don't move | give them a second | wait for jo to get up by herself | I freeze
+  = calm 2, perspective 1
+  > You don't move, and Jo doesn't either. Out in the yard somebody's laughing.
+  # You didn't want to crowd her. But it was only you three in there, and nobody told her what that noise was.
+* "It was the kids next door. It's over, you guys can come out." <comfort>
+  ~ it's all done, you can come out | you're safe, jo, it's over | that was it, it was just one | it's okay, come on out
+  = empathy 2, calm 1; woman -1
+  > Jo starts to let go of her.
+  [sound fireworks]
+  DOT excited: That one was even bigger!
+  > Now Jo's holding on to her tighter than before.
+  # You told her what it was, and you really wanted it to be over. But you saw that box, and it was as big as your cooler.
+* "Uncle Ray. Shh, stay with Jo." <lie>
+  ~ we're hiding from uncle ray | shh, he's gonna find us | yeah, we're hiding, be really quiet | stay there, dot, it's a game
+  = empathy 3, judgment 2; woman +2, dot +1
+  > "Shh!" Dot tells Jo, really loud. Jo's still shaking, but she looks down at her.
+  # You kept it a game, so Dot never got scared, and Jo didn't have to explain anything. She did have to get out of it by herself, though.
+* "Jo. It's the kids next door. You're in my kitchen." <inform>
+  ~ jo, it's just the neighbor kids | it was a firecracker, jo, you're at my house | jo, hey, that was fireworks, you're in my kitchen | jo, it's me, you're at my house
+  = empathy 3, judgment 3; woman +3
+  > It takes a second. She looks at the sink, and then she looks at you.
+  WOMAN shocked: Okay. Yeah. I'm in your kitchen.
+  DOT confused: Where else would you be?
+  # You told her what the noise was and where she was, and that's what she needed. It was only you three, so you could just say it.
+* "Dot, come out of there. Come here, honey." <act>
+  ~ come here, dot | get dot out of there | dot, come stand by me | let go of her, jo
+  = courage 1, calm 1; woman -2; +grabbed
+  DOT annoyed: But we're hiding!
+  > You've got your hand out. Jo looks at it, and then she looks at you.
+  # You went for your kid, and of course you did. But Jo saw your face when you did it.
+--
+DOT annoyed: Ow. That's my elbow.
+[WOMAN exit]
+> Jo lets go of her really fast. Dot's got a scrape on it, about as big as a dime. By the time you've looked at it, Jo's gone.
+
+== hall
+[set hallway dusk]
+[WOMAN stand]
+[show keys hand WOMAN]
+> She's out in the front hall, going through everybody's bags, looking for her keys. They're in her hand.
+{grabbed} WOMAN ashamed: You should've seen your face.
+WOMAN pained: She thought we were playing. She kept asking me who we're hiding from, and I couldn't even talk.
+{told} WOMAN pained: And you even told me, like, I knew it was coming.
+
+== leaving
+WOMAN pleading: I'm just gonna go home, okay? Please don't make it a thing.
+SPARE WOMAN
+rude neutral: Okay. Wow.
+huh confused: What?
+nice tired: Okay. Thanks.
+ask neutral: I don't know. Ask me later.
+joke amused: Ha. Yeah, okay.
+off confused: What are you talking about?
+quiet pleading: I'm just gonna go home, okay? Please don't make it a thing.
+--
+GUT hug her | let her go | say it's fine | get her to stay
+?key "I'm just gonna go home," Jo says. "Please don't make it a thing." What do you say?
+* "You weren't hurting her, Jo, you were covering her." <validate>
+  ~ you were protecting her | you kept her safe | you did exactly what you were trained to do | you were trying to save her
+  = candor 3; woman -1
+  WOMAN annoyed: No, don't, please don't make it nice.
+  # It's true, and one day she'll want to hear it. But that's making it a thing, and she'd just asked you not to.
+* "Dot wants to go get ice with you." <lie>
+  ~ come get ice with us | let's go for a drive, you, me and dot | we're out of ice, come with us | don't go yet, come help us get ice
+  = empathy 3, judgment 3, notice 1; woman +3; +ice
+  WOMAN suspicious: What, right now? You've got like thirty people here.
+  YOU: We need ice.
+  [DOT enter]
+  DOT excited: Can I sit in the front?
+  > Jo looks at Dot's elbow, and then she looks at you.
+  WOMAN tired: You're seven. You sit in the back.
+  # You've got two bags of ice in the cooler, and she knows it. She was scared she'd hurt your kid, so you put your kid in the car with her.
+* "Okay, text me when you get home." <comply>
+  ~ okay, drive safe | no problem, get some rest | I get it, go home | sure, talk to you tomorrow
+  = calm 1; woman +0; +text_me
+  WOMAN relieved: Okay. Thanks.
+  # You did what she asked, and you were sweet about it. But now she's by herself with it, and she thinks it's better if she stays away from Dot.
+* "She's fine, she's showing everybody her elbow." <minimize>
+  ~ dot's okay, it's a tiny scrape | she's already telling everybody about it | dot thinks it's cool | she's not even crying anymore
+  = empathy 2, calm 2; woman +1; +elbow
+  WOMAN amused: She is?
+  > For a second she almost laughs.
+  WOMAN tired: Tell her I'm sorry, okay?
+  # That helped, because Dot's the part she was worried about. She's still going home by herself, though.
+--
+{elbow} -> fifth
+{!ice} -> gone
+
+== store
+[set store night]
+[WOMAN stand]
+[DOT stand]
+> You drive to the big grocery store out by the highway. It's nine o'clock on the Fourth of July, and it's just you three and a guy mopping. There's music on. You can't hear anything from outside.
+{movies} WOMAN tired: This is better than the movies.
+{truck} > Dot's backing the cart up, all the way down the aisle. She's doing the beeping, too.
+DOT confused: Why do they make this many kinds of ketchup?
+WOMAN amused: Nobody knows.
+{hushed} DOT nervous: Okay, this might be another bad one.
+DOT curious: Did you think it was a bomb?
+> Jo opens her mouth, and nothing comes out. She looks at you.
+SPARE DOT
+rude curious: Did you think it was a bomb?
+huh curious: Did you think it was a bomb?
+nice curious: Did you think it was a bomb?
+ask curious: Did you think it was a bomb?
+joke curious: Did you think it was a bomb?
+off curious: Did you think it was a bomb?
+quiet curious: Did you think it was a bomb?
+--
+? "Did you think it was a bomb?" Dot asks. Jo's looking at you. What do you do?
+* Look at the ketchup, and let Jo answer. <wait>
+  ~ I don't say anything | let jo handle it | wait for jo to say something | it's jo's question
+  = perspective 1, calm 1; woman -1
+  > It takes her a really long time.
+  WOMAN sad: Um. Yeah. Kind of.
+  # At the party she was having fun, and she had it. This time she looked at you for help.
+* "Her brain thought it was a bomb." <inform>
+  ~ jo has something called ptsd | loud noises can mix up jo's brain | jo's brain thinks it's still over there | her brain got confused
+  = candor 1, empathy 0; woman -2; +brain
+  DOT nervous: Is her brain broken?
+  > Jo puts the ketchup back on the shelf. She gets the label lined up with all the other ones.
+  # You kept it simple, and you were kind about it. But Jo's standing right there, and now it's about what's wrong with her.
+* "She thought something was gonna fall on you." <inform>
+  ~ she thought you might get hurt | jo was trying to keep you safe | she thought there was something dangerous | yeah, so she got on top of you
+  = candor 2, empathy 3; woman +2
+  DOT thoughtful: Oh. Okay, but next time you have to tell me first.
+  WOMAN amused: Okay. I'll tell you first, and then I'll squish you.
+  # It's true, and it's something a seven-year-old can use. Jo couldn't find the words, and you had some.
+* "Dot, go see if they've got popsicles." <deflect>
+  ~ dot, go find the ice | why don't you go pick a candy | hey dot, look at that | let's go get the ice first
+  = judgment 2, calm 1; woman +1
+  > She's gone before you finish saying it. Jo lets out a really long breath.
+  WOMAN tired: Thanks.
+  # You got her out of it, and fast. Dot's going to ask again in the car, though.
+--
+{brain} -> dropped
+{outed} -> clap
+{asked} -> clap
+
+== icebags
+[set backyard night]
+[RAY lean]
+[WOMAN stand]
+[DOT stand]
+> It's 10:05 when you get back. You've got six bags of ice, because Jo kept saying, "One more."
+RAY confused: What the hell's all that for?
+DOT stern: We were out.
+> Jo laughs so hard that she has to put the ice down.
+DOT curious: Next year, can we do it at lunch?
+END Six bags of ice
+
+== clap
+[set backyard night]
+[RAY lean]
+[WOMAN stand]
+> It's 10:05 when you get back with the ice. Everybody stops talking.
+{!outed} > Ray told them. He heard you ask her if she'd be okay, and then he saw her on the ground, and he put it together.
+RAY warm: There she is! Come on, everybody, let's hear it for Jo!
+[sound applause]
+WOMAN embarrassed: Oh, thank you. No, thank you, I'm just gonna go put this in the cooler.
+> She smiles at every single person. Then she puts the ice down and leaves through the side gate.
+[WOMAN exit]
+END Everybody was so nice about it
+
+== dropped
+WOMAN neutral: Um, can you just drop me at my place? And I'll get my car tomorrow, and tell everybody I said bye.
+[WOMAN exit]
+> You and Dot go home with the ice. In the morning Jo's car is already gone, and she didn't text.
+END You took her home
+
+== fifth
+[WOMAN exit]
+[sound buzz]
+> At 9:20 you get a text. "hows the elbow". You send her a picture of it. Then Dot makes you send nine more.
+[set porch morning]
+[WOMAN sit]
+[DOT sit]
+> At ten in the morning she's at your front door. She says she left a bowl here last night. She didn't bring a bowl. She and Dot eat cold hot dogs on the porch steps.
+END She came back on the fifth
+
+== gone
+[WOMAN exit]
+> There are three more bangs from next door.
+[sound buzz]
+{text_me} > At 9:20 you get a text. "home." That's all it says.
+{!text_me} > At 9:20 you get a text. "so much fun!! sorry i had to run, early morning tmrw."
+> On Sunday you ask her to come over and help you finish the burgers. "aw man, work thing!! next time for sure." She doesn't work on Sundays.
+END She's got a work thing

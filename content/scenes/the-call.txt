@@ -1,0 +1,372 @@
+title: The Call
+id: the-call
+region: insula
+role: partner
+level: 2
+minutes: 6
+skills: empathy, calm, notice
+cast: remy
+set: kitchen, night
+notes: The sudden death of a parent.
+story: Remy and Arthur | 2
+logline: Your partner just got off the phone. {His} dad died. You're the only other person in the room.
+before: Remy's dad, Arthur, is seventy-four. He used to be a mailman, and he's always out in the garage fixing his lawnmower. He lives a flight away, with Remy's mom, Gloria. You all went to see them two weeks ago, and he was fine. It's nine at night, you're finally making dinner, and your kids, Cal and Dot, are upstairs.
+goal: You want to help {him} get through tonight.
+principle: Stay close, say less
+why: People who've lost someone say the same things helped: somebody was there, somebody listened, somebody did small stuff for them. Advice and "at least" mostly didn't. There's no sentence that fixes it, so you can stop looking for one.
+takeaway: Nothing you said fixed it. What helped was that you didn't leave.
+mission: Think of someone who lost a person this year. Text them one line with that person's name in it.
+ifthen: When someone tells me something terrible | I'll get closer and say less
+---
+
+== start
+[REMY phone]
+REMY numb: Okay. No, I'm here, Mom. I'm here. Is somebody with you?
+[sound kettle]
+[REMY stand]
+> Remy, your partner, puts the phone down. The pasta water's boiling over.
+REMY numb: That was my mom.
+REMY numb: My dad died.
+SPARE REMY
+rude hurt: Don't. Please don't. Not tonight.
+huh confused: What? Sorry, what'd you say?
+nice sad: I know. Thank you. I know.
+ask numb: I don't know. I don't know anything yet.
+joke confused: What? Why would you say that?
+off confused: I can't think right now. What are you talking about?
+quiet numb: Are you still there?
+--
+(close REMY)
+?type {His} dad just died, and it's just the two of you in the kitchen. What do you say or do?
+* "Oh, Remy." Go over there and hug {him}. <comfort>
+  ~ I'm so sorry come here | I hug him | I hold her | oh god
+  = empathy 3, calm 3; remy +2
+  [REMY hug]
+  REMY numb: The pot's boiling over.
+  YOU: I know. I know it is.
+  > You reach over and turn it off.
+  # There's nothing to say, and you didn't try to say it. {He}'s talking about the pot because {he} can't talk about the other thing yet.
+* "What? What happened?" <ask>
+  ~ how did he die | what do you mean, he died | oh my god, how | was it his heart
+  = empathy 3, notice 2, calm 2; remy +2; +told_how
+  REMY confused: She said he was in the garage. She went to go get him for dinner and he was just... yeah. The radio was still on.
+  # Everybody asks what happened. It's okay. {He} had to say it out loud for the first time to somebody, and it was you.
+* "Who's with your mom?" <ask>
+  ~ is your mom okay | is somebody with her | is she by herself | where's your mom right now
+  = notice 2, empathy 2; remy +0; +with_mom
+  REMY numb: Nobody. She's by herself. She said she's gonna do the dishes.
+  # It's a good question, and {he} already asked it on the phone. {He} just didn't have an answer {he} could do anything with.
+* "He had a good, long life." <minimize>
+  ~ he's in a better place | at least it was quick | he's at peace now | at least he's not in pain
+  = empathy 1, notice 0; remy -2; +long_life
+  REMY cold: He was seventy-four. Like, he was fine two weeks ago.
+  # People say it at every funeral. This one's five minutes old, and it sounded like {he}'s supposed to be okay with it.
+* "Come sit down. I've got the stove." <act>
+  ~ come sit | here, take a chair | let me get you some water | sit before you fall down
+  = calm 2, empathy 1, notice 1; remy +1; +chair
+  REMY numb: I don't wanna sit down.
+  # {He} can't sit yet. But you turned off the burner, and that's one less thing making noise in there.
+--
+== pot
+{!told_how} REMY confused: She said he was in the garage. She went to go get him for dinner and he was just... yeah. The radio was still on.
+{told_how} > You turn off the burner.
+{with_mom} > You turn off the burner. You're both thinking about Gloria, washing two plates.
+{chair} > You pull out a chair anyway. {He} puts {his} hand on the back of it, and that's as far as {he} gets.
+{long_life} > You turn off the burner. You don't know what else to say.
+[REMY pace]
+REMY anxious: Okay, I have to call my brother. And I need a flight, and there's conferences on Thursday so somebody has to cover my class, and I don't even know where the big suitcase is.
+? {He}'s going through the kitchen drawers, looking for a suitcase. What do you do?
+* "Use mine. It's under our bed." <fix>
+  ~ take my suitcase | there's a small one upstairs | use the little one | take the one under the bed
+  = notice 1, calm 2; remy -1; +mine
+  REMY sad: That one's for like a weekend. I don't know how long I'm gonna be there.
+  # You found {him} a suitcase in about one second. But {he} asked for the big one, and now {he}'s had to say why.
+* "It's behind the vacuum in the hall closet. You get it, and I'll email the school." <fix>
+  ~ the suitcase is in the closet | hall closet, behind the vacuum | you get the suitcase, I'll find a flight | it's in the closet, go grab it
+  = calm 3, empathy 2, notice 2; remy +3; +suitcase
+  [show suitcase floor]
+  > {He} comes back with it. {He}'s just standing there, looking inside.
+  REMY numb: What do I even put in it?
+  # {He} asked where the suitcase was, and you told {him}. You did half and {he} did half, and that's about as much as anybody can do right now.
+* Turn off the light over the stove. Sit down on the floor next to the drawers. <stay>
+  ~ I sit down next to him | I turn everything off and stay | I don't say anything, I just sit | sit with her on the floor
+  = calm 3, empathy 3; remy +3; +sat
+  [REMY ground]
+  > After a second {he} sits down on the floor too. {He}'s holding a whisk.
+  REMY numb: I don't know why I have this.
+  # You got quiet and sat down, and {he} sat down with you. You didn't have to tell {him} to.
+* "It's in the hall closet. Stay there, I'll get it." <act>
+  ~ let me handle all of it | I'll take care of everything | I'll get the suitcase, you sit | you don't have to do anything
+  = calm 2, empathy 2; remy +0; +got_it
+  REMY pleading: No, I need to do something. Just let me do something.
+  # It's a nice thing to offer, and it's the wrong night for it. {He}'s pulling out drawers because {he} can't stand still, and you told {him} to stand still.
+* "Breathe. You don't need a suitcase tonight." <comfort>
+  ~ stop and breathe | don't think about that now | forget the suitcase | you don't have to do that tonight
+  = calm 1, empathy 0; remy -3; +breathe
+  REMY angry: Please don't tell me what I need right now!
+  # Looking for the suitcase is how {he}'s getting through the next five minutes. It sounded like you were telling {him} {he}'s doing it wrong.
+--
+== floor
+[music tender]
+{suitcase} [REMY ground]
+{suitcase} > {He} sits down on the kitchen floor next to it. You sit down too.
+{!sat & !suitcase} [REMY ground]
+{got_it} [show suitcase floor]
+{got_it} > You go get it anyway. When you come back {he}'s sitting on the kitchen floor with every drawer open. You sit down next to {him}.
+{!sat & !suitcase & !got_it} > {He} goes through every drawer, and when there aren't any more drawers, {he} sits down on the kitchen floor. You sit down next to {him}.
+(close REMY)
+HOLD 10 It's really quiet. Can you just sit there with {him} and not say anything?
+held:
+  = empathy 3, calm 3; remy +2; +stayed
+  > You can hear the fridge.
+  [REMY cry]
+  REMY crying: He called me on Sunday. And I saw it was him, and I was like, I'll just call him back later.
+  # Ten seconds is a really long time to be quiet. {He} finally had room to say the worst part.
+left:
+  = empathy 1, calm 0; remy -1
+  > You tell {him} how much Arthur loved {him}. {He} nods.
+  REMY sad: He called me on Sunday. I didn't pick up.
+  # It was a kind thing to say. But you said it because the quiet was hard for you. {He} was about to tell you something.
+--
+? {His} dad called on Sunday, and Remy didn't pick up. What do you say?
+* "Did he leave a message?" <ask>
+  ~ is there a voicemail | did he say what he wanted | check your voicemail | maybe he left you something
+  = empathy 1, notice 2; remy +0; +message
+  REMY crying: No. He never leaves one. He just calls back.
+  # You were hoping there'd be something for {him} to keep. There isn't, and now {he}'s thinking about how he won't call back.
+* "I did that to my mom last week." <minimize>
+  ~ I ignore my parents' calls too | everyone does that | I've done the same thing | don't beat yourself up
+  = empathy 1; remy -3; +my_mom
+  REMY cold: Okay, well, you should call her.
+  # You were trying to say it's normal, and it is. But your mom's still alive, and that's all {he} heard.
+* "He knew you loved him." <comfort>
+  ~ he knew how you felt | he loved you | you were a good kid to him | he knew
+  = empathy 3, calm 3, candor 1; remy +3; +story
+  REMY pained: Did he, though? All we ever talked about was lawnmowers.
+  YOU: What about them?
+  REMY amused: Like, the noise his was making. He'd hold the phone up to it so I could hear.
+  [REMY cry]
+  REMY crying: And I'd be like, Dad, I can't tell anything from that.
+  # {He} didn't believe you, and {he} might not for a long time. But you said it, and then you let {him} talk about lawnmowers.
+* "What do you think he was calling about?" <ask>
+  ~ what would he have said | what did he usually call about | tell me about him | what'd you guys talk about
+  = empathy 3, notice 3; remy +3; +story
+  REMY amused: Oh, the lawnmower. Definitely the lawnmower. He'd hold the phone up to it so I could hear the noise it was making.
+  [REMY cry]
+  REMY crying: And I'd be like, Dad, I can't tell anything from that.
+  # You didn't try to talk {him} out of feeling guilty. You asked about Arthur, and for a second {he} got to have him back.
+--
+
+== keys
+{story} > You both stay down there for a long time. {He} does the lawnmower noise for you, twice.
+{my_mom} > Remy gets up and washes {his} face in the sink. {He} leaves the water running for a while.
+{message} [show phone hand REMY]
+{message} > {He} scrolls through {his} missed calls for a while. A lot of them say "Dad." Then {he} gets up.
+{message} [hide phone]
+[REMY stand]
+[light night]
+{suitcase} > By 10:40 there are three sweaters in the suitcase, and a can opener. The first flight's at 6:15 in the morning.
+{got_it} > By 10:40 the suitcase is packed. {He}'s packed it twice. The first flight's at 6:15 in the morning.
+{mine} [show suitcase floor]
+{mine} > You found the big one behind the vacuum. By 10:40 {he}'s got both of them open on the floor, and nothing in them. The first flight's at 6:15 in the morning.
+{sat} > It's 10:40, and {he}'s still got the whisk. You've been looking at flights. The first one's at 6:15 in the morning.
+{breathe} [show suitcase floor]
+{breathe} > {He} found the suitcase {himself}. It was in the hall closet. Now it's 10:40, and the first flight's at 6:15 in the morning.
+REMY anxious: I can't just sit here till six. My brother can't get there till tomorrow night, so she's gonna be in that house all by herself.
+{did_glorias_visit} REMY sad: When she stayed with us he called her like six times a day. He couldn't even find the colander. What's she gonna do in there?
+[show keys hand REMY]
+REMY anxious: I'm just gonna drive. It's like eight hours. If I leave now I'm there by seven.
+> You've both been up since six this morning.
+GUT take the keys | go with {him} | let {him} go | hide the keys
+?key {He}'s got the car keys in {his} hand, and it's eight hours in the dark. What do you say?
+* "You're not driving. Your mom can't lose two people." <refuse>
+  ~ no, you can't drive like this | you're in no shape to drive | give me the keys | I'm not letting you do that
+  = calm 1, notice 2; remy -3
+  REMY angry: You don't get to tell me I can't go to my mom!
+  # You're right that {he} shouldn't drive. But you said the scariest thing you could think of, and {he}'s still not with {his} mom.
+  -> cold
+* "Then I'm driving. Go get your shoes." <act>
+  ~ I'm coming with you, I'll drive | we'll go together | move over, I'm driving | I'll take you
+  = empathy 3, calm 2, notice 2; remy +2; +drove
+  REMY confused: What about the kids?
+  YOU: I'll go wake up Mirela.
+  # {He} had to go, and {he} couldn't drive, so it's a good call. But you've been up since six, too, and that's eight hours in the dark. And your kids are going to wake up without you.
+  -> road
+* "Take the early flight." <inform>
+  ~ wait for the flight | the flight gets you there almost as fast | there's a 6:15, you'd be there by nine | stay, I'll sit up with you till then
+  = empathy 3, calm 3, notice 2; remy +2; +flight
+  REMY annoyed: And do what till then?
+  YOU: I don't know. Eat toast. I'll stay up with you.
+  # {He} didn't love it, and {he} has to go by {himself}. But {he}'s there by nine, nobody's out on the highway at three in the morning, and you'll be there when the kids wake up.
+  -> table
+* "Take my charger. Call me when you stop for gas." <comply>
+  ~ okay, go | go be with your mom | text me when you're there | drive careful, I love you
+  = empathy 1; remy +0
+  REMY numb: Yeah. Okay. I'll call you.
+  # It's {his} dad, so you didn't feel like you could say no. But an hour ago {he} was looking for a suitcase in the silverware drawer, and now {he}'s on the highway.
+  -> alone
+== road
+[set car night]
+[car drive]
+> Mirela from next door came over in her robe, and you left Cal a note. Now it's 2:10 in the morning, and you're halfway there.
+{story} > {He} told you Arthur stories for the first hundred miles. Then it got quiet.
+{!story} > {He} hasn't said anything in about a hundred miles.
+{with_mom} > Gloria's called twice. She finished the dishes, and then she started on the good plates.
+{long_life} REMY tired: Don't say that to my mom, okay? About the good long life.
+REMY afraid: Can you slow down? Cause once we get there it's real.
+? {He}'s looking straight ahead, and {he} just asked you to slow down. What do you do?
+* Get off at the next exit and buy {him} some fries. <act>
+  ~ I pull over at a gas station | get some food | we stop for a minute | let's get something to eat
+  = empathy 3, notice 3; remy +2; +fries
+  > {He} eats all of them before you're even back on the highway.
+  REMY tired: I totally forgot about food.
+  # {He} got to stop for ten minutes, and it turned out {he} was starving. Getting there by seven can wait.
+* "It's already real, babe." <honest>
+  ~ it's real now | it already happened | slowing down won't change it | I know, but it is real
+  = empathy 1, calm 1; remy -2; +real
+  REMY crying: I know it's real! I know that!
+  # It's true, and {he} knows it's true. {He} was asking you for a few more minutes.
+* Hold {his} hand and keep driving. <comfort>
+  ~ I take {his} hand | I reach over and hold {his} hand | I squeeze {his} hand | I put my hand on {his} knee
+  = empathy 2, calm 1; remy +0; +hand
+  > {He} holds on to it.
+  REMY afraid: Can you still slow down, though?
+  # Any other time, that's exactly what you'd do. {He} just asked you for something else, and {he} had to ask you twice.
+* Move over to the right lane and slow down. <comply>
+  ~ okay, I slow down | I take my foot off the gas | sure, we've got time | I go fifty-five
+  = empathy 3, calm 3, notice 1; remy +2; +slow
+  > Trucks keep passing you. You go like that for forty miles.
+  REMY tired: Okay. You can go now.
+  # {He} asked you for one thing, and you did it. You didn't have to say anything about it.
+* "Your mom's sitting up waiting for you." <lecture>
+  ~ she needs you there | the sooner we get there the better | your mom's all alone | we can't stop now
+  = calm 1; remy -3; +hurry
+  REMY ashamed: No, I know. I know she is. Just go.
+  # You were thinking about Gloria, and that's fair. But {he} told you {he}'s scared, and it sounded like you said hurry up.
+--
+{remy>=10} -> radio
+-> handled
+
+== radio
+[light morning]
+[car park]
+> It's ten after seven, and you're parked in front of the house. Neither of you has opened a door yet. The garage is open, and you can hear a radio.
+[sound muffled]
+{real} > "So that's it," {he} says. "It's real."
+REMY numb: It's still on. Nobody turned it off.
+{story} REMY crying: That's his station. It's just some guy talking about gutters.
+REMY pained: Can you come in there with me?
+YOU: Yeah.
+{slow} LATER: Months later, {he} can't remember one thing you said that night. {He} remembers you got in the right lane.
+{fries} LATER: Months later, {he} can't remember one thing you said that night. {He} remembers the fries.
+{hand} LATER: Months later, {he} can't remember one thing you said that night. {He} remembers holding your hand for about three hundred miles.
+{!slow & !fries & !hand} LATER: Months later, {he} can't remember one thing you said that night. {He} remembers that you went in with {him}.
+END You drove all night
+
+== table
+[REMY sit]
+> You said you'd stay up. Around one you fell asleep on the couch anyway. At 2:10 you wake up, and the kitchen light's on.
+{chair} > {He}'s sitting down, finally.
+{sat} [show phone table]
+{sat} > The whisk's on the table, next to {his} phone.
+{with_mom} > Gloria's called twice. She finished the dishes, and then she started on the good plates.
+{long_life} REMY tired: If you came in here to tell me he had a good long life, just go back to bed.
+{!long_life} REMY tired: You should go back to sleep. You have work tomorrow.
+[show plate table]
+> You make some toast and sit down. {He} eats a little bit of it.
+{story} REMY amused: He always burned the toast. Like every single day. He said it was better for you.
+> A door opens upstairs. It's Dot, getting a glass of water. She's seven. You both wait until her door closes.
+REMY afraid: Oh my god. What do we tell Dot? I'm gonna be gone when she gets up.
+? {His} flight's at 6:15, and somebody has to tell the kids. What do you say?
+* "I'll tell them at breakfast." <fix>
+  ~ I'll handle it | leave it to me | don't worry about the kids | I'll tell her in the morning
+  = calm 2, empathy 1; remy -1; +breakfast
+  REMY sad: No, he was my dad. I wanna be there when we tell her.
+  # You were trying to take something off {his} plate. This one {he} wants to keep.
+* "I'll keep them home. Call when you get there." <invite>
+  ~ we'll tell them on the phone together | wait till you land and we'll both do it | call us and we'll do it together | tell them on speaker
+  = candor 2, empathy 2, calm 2; remy +1; +together
+  REMY relieved: Okay. Yeah. Like on speaker. Okay.
+  # It's a good plan. {He} gets to be part of it, and the kids hear it from both of you. {He} just won't be able to hug them.
+* "We'll say he died in his sleep. It didn't hurt." <lie>
+  ~ he's sleeping | he went on a long trip | he's an angel now | say he fell asleep
+  = calm 1; remy -3; +sleep_lie
+  REMY confused: She's never gonna go to sleep again if we tell her that.
+  # It sounds softer. But he was in the garage, and kids her age take it literally, and then she's scared of bedtime.
+* "Wake them up before you go." <act>
+  ~ let's get them up now | we'll wake them up and tell them together | tell them before the cab comes | she's awake right now, let's go up
+  = candor 3, empathy 3, notice 1; remy +2; +woke_them
+  REMY afraid: Now? In their pajamas?
+  YOU: You wanna be there, right?
+  # Nobody wants to wake up a kid for this. But {he} said {he}'d be gone when she gets up, and this way {he} isn't.
+* "We'll tell them Sunday, all four of us." <wait>
+  ~ let's wait till you're home | I'll make something up for now | they can hear it on Sunday | I'll say Grandma needs you
+  = empathy 2, calm 2; remy +1; +sunday
+  REMY thoughtful: Cal's gonna know, though. He's gonna look at you for like one second.
+  # {He}'d get to be there for it, and that matters to {him}. You'd just have to act normal around a fifteen-year-old till Sunday.
+--
+{remy>=10} -> stayed_up
+-> handled
+
+== stayed_up
+[REMY stand]
+> At 4:30 there's a cab out front with its lights on.
+{suitcase} > You took the can opener out of the suitcase around three.
+REMY anxious: Did I pack socks? I don't think I packed socks.
+YOU: I put in like nine pairs.
+{mine} > {He} takes both suitcases. One of them's pretty much just socks.
+{woke_them} > You woke them up at four. {He} said it, sitting on Dot's floor, and you couldn't have. Cal carries the suitcase out to the cab in his socks.
+[hide suitcase]
+{together} [show phone table]
+{together} > {He} calls at 8:20, and you put the phone on the table between Cal and Dot. {He} says it. You couldn't have.
+{breakfast} [show phone table]
+{breakfast} > You make breakfast, and you don't say anything. {He} calls at 8:20, and you put {him} on speaker.
+{sleep_lie} > {He} tells the kids {himself}, on the phone from the airport. {He} says "in the garage," and {he} says "died."
+{sunday} > Cal comes down at seven. He looks at you for about one second, and then he sits down on the stairs.
+{stayed} LATER: A little after nine {he} calls you from {his} dad's garage. {He} doesn't say anything, and you don't either. You can hear the radio. Nobody ever turned it off.
+{!stayed} LATER: A little after nine {he} calls you from {his} dad's garage. {He} doesn't say anything. You almost do, and then you just stay on the phone. You can hear the radio. Nobody ever turned it off.
+END You stayed up
+
+== handled
+{drove} [light morning]
+{drove} [car park]
+{drove} > You get there a little after seven. {He}'s out of the car before you've stopped all the way.
+{woke_them} > You wake them up at four, and {he} tells them {himself}, sitting on Dot's floor.
+{flight} > At 4:30 you carry the suitcase out to the cab. You packed it over again, and you found the boarding pass, and you wrote down the gate.
+{flight} [hide suitcase]
+{together} > At 8:20 {he} calls, and you put {him} on speaker. Dot wants to know who's going to fix the lawnmower now.
+{sleep_lie} > {He} tells the kids {himself}, on the phone from the airport. {He} says "in the garage," and {he} says "died."
+{drove} > Your phone buzzes. It's Cal. "why is mirela making us eggs"
+{hurry} > {He} hasn't said anything since you told {him} {his} mom was waiting.
+REMY tired: You've been amazing. Seriously.
+{breathe & drove} REMY tired: Just don't tell my mom to breathe, okay? She's not gonna like it.
+{my_mom} > You do call your mom, from the driveway. You don't tell Remy you did.
+LATER: It's Remy's brother who tells you {he} hasn't been sleeping. When you ask {him} about it, {he} says, "It's fine. You did so much stuff."
+END You took care of everything
+
+== cold
+[REMY turnaway]
+REMY cold: I'm gonna go call my brother. I'll be in the car.
+[REMY exit]
+> You can see {him} through the window with the light on. {He} talks for a long time.
+{story} > At one point {he}'s doing the lawnmower noise for {his} brother.
+{long_life} > You can hear one thing, because {he} yells it. "Everybody keeps saying that. He had a good long life."
+LATER: {He} was out there until four, and then {he} took the early flight. You could've knocked on the window and gotten in. You wouldn't have had to say anything.
+END {He} went and sat in the car
+
+== alone
+[remember alone]
+[REMY exit]
+[sound door]
+> The headlights go across the kitchen wall, and then it's just you. You don't go to bed.
+{suitcase} > {He} forgot the suitcase. It's open by the door, with the can opener in it.
+{got_it} > {He} forgot the suitcase. It's right there by the stairs, all packed.
+{mine} > {He} forgot both suitcases. They're still open on the floor.
+[light morning]
+[sound phone]
+[REMY call]
+> It's ten to eight.
+REMY numb: I'm here. I'm at my mom's.
+REMY numb: I don't remember driving. Like, at all. I think I pulled over for a while. I don't know.
+LATER: {He}'s okay. Gloria tells you that {he} sat out front with the engine running until she came out and turned it off.
+END {He} drove there by {himself}

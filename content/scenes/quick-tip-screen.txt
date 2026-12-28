@@ -1,0 +1,100 @@
+title: The Tip Screen
+id: quick-tip-screen
+region: parietal
+role: citizen
+level: 2
+minutes: 2
+quick: yes
+skills: number, candor, empathy
+cast: clerk(Milo: he young apron)
+set: cafe, morning
+notes: none
+whatif: In this one, you're broke till Friday.
+logline: You just gave the guy at the coffee place a hundred bucks by accident. He's so happy he can't stand still.
+before: You come in here every morning before work, and Milo knows your order. It's Wednesday, and payday's Friday. You've been adding up what's left since about Sunday.
+goal: You want to keep your phone on, and you want to be able to show your face in here tomorrow.
+principle: Take it back while it's still small
+why: Once somebody starts counting on your mistake, it gets harder to take back every minute. And when you're embarrassed, it's easy to say a number that sounds nice and skip the math.
+takeaway: You can be embarrassed for ten seconds. You can't go till Friday without a phone.
+mission: Next time you pay with a card, read the total before you hit the button.
+ifthen: When I make a mistake with money | I'll say so right then, and I'll do the math before I say a number
+---
+
+== start
+SPARE CLERK
+rude hurt: Whoa, okay, sorry.
+huh confused: Sorry, what?
+nice warm: Aw, thanks.
+ask confused: Um, I don't know, I just work here.
+joke amused: Ha, that's good.
+off confused: Okay, but, like, the tip, though?
+quiet nervous: Hello? There's kind of a line.
+--
+[show coffee counter]
+CLERK shocked: Wait, a hundred dollars? Are you serious right now?
+> It's a five-dollar coffee. You meant to leave one dollar, so you typed 1-0-0. The screen doesn't do cents.
+CLERK excited: Oh my god, my car's been in the shop for like two weeks.
+?9 There's a line behind you, and everybody heard that. What do you say?
+* "Sorry, can I change that?" <deflect>
+  ~ hang on, can I see that | is there a way to undo that | wait, let me fix it | can you turn that around for me
+  = candor 1, empathy 1; clerk +0; +mom
+  CLERK excited: Like, make it more? Oh my god, I'm texting my mom!
+  # You were polite, and you were getting there. But he didn't hear that it was a mistake, so he got even more excited.
+* "Put it toward the car." <lie>
+  ~ yeah, it's for you | you deserve it | of course I'm serious | yep, go fix your car
+  = candor 0, empathy 1; clerk +1; +mom
+  CLERK crying: I'm gonna cry, I'm literally texting my mom.
+  # It's a nice thing to say, and he believed it. Now you have to pay for it or take it back.
+* "No! One dollar. I meant one dollar!" <honest>
+  ~ that's a mistake | I'm so sorry, I typed it wrong | oh god no, i hit the wrong thing | wait, that's not right
+  = candor 3, empathy 1; clerk +0
+  CLERK embarrassed: Oh. No, yeah, of course you did, that makes sense.
+  # That was a bad two seconds for both of you. But he hasn't told anybody yet, so it can still be funny.
+*! Look at the screen. Look at him. <wait>
+  ~ say nothing | freeze | I just stare at him | I don't know what to say
+  = candor 1, empathy 1; clerk +0; +mom
+  > You don't say anything, so he figures that's a yes. He starts texting his mom.
+  # Everybody freezes. But he needed an answer, so he picked one for you.
+--
+> The register beeps at him. It hasn't really gone through yet.
+{mom} CLERK happy: Sorry, it always makes me ask twice. So it's a hundred?
+{!mom} CLERK embarrassed: Okay, I've gotta type it in again. So, just one?
+> You had $131 before the coffee.
+?key Your phone bill's $123, it's two weeks late, and it comes out tonight. What do you tell him?
+* "Just put one." <honest>
+  ~ one dollar | put a dollar, that's what I meant | just make it 1 | a buck, sorry
+  = number 3, candor 3; clerk +0
+  > He types it in. He's not really looking at you.
+  # You can afford one, and it's what you meant. It feels cheap for about a minute, and then it's over.
+* "Just put five." <appease>
+  ~ make it five | five bucks | let's do five dollars | 5 is good
+  = number 0, candor 1, empathy 2; clerk +1; +short
+  CLERK warm: Aw, thank you, you didn't have to do that.
+  # Five sounds fair. But $131 minus the coffee minus five is $121, and the bill's $123.
+* "Just put two." <fix>
+  ~ make it two | two dollars | let's do two | 2 is what I've got
+  = number 3, candor 2, empathy 3; clerk +2
+  CLERK warm: Two's good, two's more than you usually do.
+  # You did the math. Two is more than you meant to leave, and you can still pay your phone bill, with a dollar left over.
+* "Just leave it at a hundred." <comply>
+  ~ a hundred, leave it | you know what, keep it | yes, a hundred | it's yours
+  = number 0, candor 0, empathy 2; clerk +3; +short
+  CLERK crying: Nobody's ever done anything like that for me.
+  # It's a really big thing to do for somebody. You've got $26 now, and the phone company wants $123.
+--
+{short} -> off
+{mom} -> told
+
+== fine
+CLERK amused: For like four seconds there I was so rich.
+END He was rich for four seconds
+
+== told
+[show phone hand CLERK]
+> He looks at his phone. His mom already sent back eleven hearts.
+CLERK sad: No, it's fine, I'll tell her it was a mistake.
+END He already told his mom
+
+== off
+> At midnight your phone bill bounces, and the bank charges you $35 for that. In the morning your phone says No Service.
+END No service till Friday

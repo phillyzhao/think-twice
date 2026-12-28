@@ -1,0 +1,351 @@
+title: The Flinch
+id: the-flinch
+region: amygdala
+role: partner
+level: 3
+minutes: 6
+skills: repair, candor, calm, courage
+cast: remy, dot
+set: kitchen, night
+notes: A parent frightens a child and a partner. Nobody is hit.
+whatif: In this one, you've got a temper, and it's getting worse.
+logline: You got mad about a permission slip, and now your whole family's looking at your hand.
+before: Remy's your partner, and Dot's your daughter. She's seven. You've had an awful week at work. In March you slammed a door so hard that it broke, and you promised both of them that was the last time.
+goal: You want Dot and Remy to feel safe around you again.
+principle: Say what you did, and what you'll do next time
+why: When people rated apologies, owning what you did counted the most, and asking to be forgiven counted the least (Lewicki, 2016). A scared family can't do much with "I feel terrible." They can do something with a real plan, with a day of the week in it.
+takeaway: They didn't need you to feel worse. They needed to know what you're going to do next time.
+mission: Figure out what your body does right before you lose your temper. Tell one person you live with what it is.
+ifthen: When my jaw gets tight and there are people in the room | I'll put my hands down, say "ten minutes," and go outside
+help: dv, childhelp
+---
+
+== start
+[show backpack floor]
+YOU: Dot. The permission slip. It was due Tuesday, I've asked you like three times.
+DOT nervous: Um, I don't know where it is. Maybe it's in my backpack?
+> It's 6:45, and you just got home.
+[sound slam]
+[DOT flinch]
+> You hit the counter, really hard. A fork bounces off and lands on the floor. Dot throws her arms up over her head.
+(close DOT)
+DOT neutral: I'm fine. I'm fine, it was just really loud.
+SPARE DOT
+rude afraid: Okay. Sorry.
+huh confused: What?
+nice nervous: Okay.
+ask nervous: I don't know.
+joke confused: Is that a joke?
+off confused: Um. Okay.
+quiet nervous: Are you still mad?
+--
+[REMY between DOT]
+[REMY face nervous]
+[DOT lookdown]
+> The onions on the stove are starting to burn, and nobody's looking at them.
+> You've never hit her. You've never hit anybody.
+LOOK 2 It's been about one second. What matters most right now?
+* Your hand hurts a lot more than you thought. @hands
+  # It does. It's going to be fine.
+* Dot's watching your hand, not your face. ! @face
+  = notice 3
+  # She wants to know what it's going to do next.
+* The onions are burning on the stove. @room
+  # They can burn.
+* Remy's standing between you and Dot. ! @body
+  = notice 3; +saw_remy
+  # A second ago {he} was over by the stove. {He} doesn't look like {he} knows {he} moved.
+* That permission slip still isn't signed. @said
+  # That's what this was about, about ten seconds ago. Nobody's thinking about it now but you.
+--
+?12 Dot and Remy are both looking at your hand. What do you do?
+* Pick the fork up off the floor. <fix>
+  ~ I pick up the fork | get the fork off the floor | clean it up | I go get the fork | I bend down and get it
+  = calm 1, notice 1; dot -3, remy -2; +reached
+  > You reach down for it. Dot's off her chair before you get there.
+  DOT nervous: I have it! I have it, it's right here, I have it.
+  > She puts it on the counter and backs away from you.
+  # You just wanted to clean up. But she was watching your hand, and it came down right next to her.
+* Get down on one knee, and hold out both hands. <comfort>
+  ~ come here, dot | come give me a hug | I go over and hug her | let me hold you | I pick her up | show her my hands are empty
+  = empathy 2, calm 1; dot -1, remy -1; +arms
+  [DOT hug]
+  > She thinks you want a hug, so she comes over and gives you one. She's stiff the whole time.
+  # You got down to where she is, and you wanted to make it better right away. But that's the hand she's scared of, and you held it out to her. She's still watching it.
+* "I'm sorry, Dot. I was being a monster." <apologize>
+  ~ oh my god, I'm such a monster | I'm a terrible parent | I'm the worst | I hate myself | please forgive me | what is wrong with me | oh god I'm so sorry
+  = repair 2; dot -1, remy -1; +monster
+  [DOT closer]
+  DOT anxious: No you're not! You're not a monster. It's okay. It's okay, {Parent}.
+  > She's patting your arm. She's seven.
+  # You said sorry, and you meant it. But "monster" is a big word when you're seven. She's the one who got scared, and now she's taking care of you.
+* Put your hands in your pockets. <withdraw>
+  ~ I put my hands down and take a step back | I step away | I lower my hands | I back off and don't come closer | I put my hands down
+  = calm 3, notice 2; dot +2, remy +2; +back
+  > You take a step back, too. Remy lets out a breath. Dot finally looks up at your face.
+  # They weren't going to hear anything you said until they knew where your hands were.
+*! Don't move. <wait>
+  ~ just stand there | say nothing | I freeze | I can't think of anything | I don't say anything
+  = calm 3; +froze
+  > Nobody says anything. They're both looking at you.
+  # You didn't make it any worse, and you scared yourself too. They can't see that, though. They can't tell if you're done.
+--
+
+== fork
+{back} > Dot gets down to pick up the fork. She walks right past you to get it.
+{monster} > Then she picks up the fork, so you don't have to.
+{arms} > Then she wiggles out and picks up the fork, so you don't have to.
+{reached} > Then she takes the fork over to the sink. She goes all the way around the table so she doesn't have to walk by you.
+{froze} > Dot goes to pick up the fork. She goes all the way around the table so she doesn't have to walk by you.
+?type Now she's washing the fork in the sink, and she's being really, really quiet. What do you say to her?
+* "Did I scare you?" <ask>
+  ~ are you scared | was that scary | did that scare you | were you scared of me
+  = notice 2; dot -1; +scare_q
+  DOT neutral: No.
+  > She says it really fast, and she keeps washing the fork.
+  # You both know the answer. Now she has to decide if it's okay to say it to you, so she says no.
+* "I wouldn't hurt you, Dot. You know that." <comfort>
+  ~ you know I'd never hurt you, right | I would never hurt you | I'd never lay a hand on you | you know I love you | you know you're safe with me | you know I wouldn't hurt you, ok?
+  = empathy 2; dot -1; +never_hurt
+  DOT neutral: Yeah. I know.
+  > She says it really fast, and she keeps washing the fork.
+  # She can't really say no to that. You wanted to hear yes, and she could tell, so she said yes.
+* "I hit the counter and I scared you. That wasn't about you." <own>
+  ~ I slammed my hand and frightened you, that's my fault | it wasn't because of you | that was wrong and it was me | I scared you and I'm sorry, that's on me | you didn't do anything wrong
+  = repair 3, candor 3; dot +3; +owned
+  [DOT think]
+  DOT thoughtful: I wasn't even that scared. It was only for like one second.
+  DOT curious: Does your hand hurt? Cause that was really hard.
+  # You said what you did, and you said it wasn't her. Now she doesn't have to lie in bed trying to figure out what she did wrong.
+* "I'm the one who knocked that down. Give it here, I'll wash it." <fix>
+  ~ let me do that | give me the fork, I did that | I'll clean it up, it's my mess | you don't have to wash that, I will | leave the fork, dot, that was me
+  = repair 3, notice 2, empathy 1; dot +3; +owned
+  DOT curious: Does your hand hurt? Cause that was really hard.
+  # She was washing it like it was her mess. You took it back and you said whose it was, and it took about four seconds.
+* "Grown-ups get mad, too. I bet your teacher gets mad." <minimize>
+  ~ everybody gets mad sometimes | everyone loses their temper | it happens | it was just a noise | people get mad, it's normal | well, grown-ups get mad sometimes
+  = candor 2; dot -1; +everybody
+  DOT confused: Ms. Okafor doesn't do that. She just turns the lights off.
+  > That's her teacher.
+  # Everybody does get mad, and so does her teacher. Her teacher doesn't hit things, though, and she knows that's different.
+--
+
+== again
+[REMY back]
+{owned} YOU: My hand's okay. But I shouldn't have done that.
+{never_hurt} > She dries the fork. Then she dries it again.
+{scare_q} > She dries the fork. Then she dries it again.
+{everybody} > She puts the fork back in the drawer really slowly, so it doesn't make any noise.
+{monster} DOT anxious: Are you still being a monster?
+DOT curious: Are you gonna do it again?
+{back} > Remy's back at the stove, but {he}'s not cooking. {He}'s listening too.
+{!back} > Remy turned the stove off. {He}'s waiting to hear this, too.
+? "Are you gonna do it again?" Dot says. What do you tell her?
+* "I don't want to. I'm gonna have somebody teach me how not to." <honest>
+  ~ I'm gonna go ask somebody how you stop | I don't want to, I'm gonna get somebody to help me with it | I'm going to see someone who teaches people how to stop | I'm going to learn how not to | I'm going to ask somebody to help me with it | I don't know, but I'm getting help
+  = candor 3, repair 3; dot +2, remy +2; +help
+  DOT curious: Like a tutor? Nora has a tutor for fractions.
+  YOU: Yeah. Kinda like a tutor.
+  DOT thoughtful: She's had one for like a whole year.
+  # You didn't promise her something you can't promise. You told her what you're going to do about it, and she gets that.
+* "If I ever get like that again, you say 'stop,' and I'll go right outside." <invite>
+  ~ next time you say stop and I'll stop | you can tell me to stop | not if we all help each other stay calm | not if everybody listens | only if you listen | not if you behave | that depends on you | let's all try to stay calm
+  = calm 1, candor 1; dot -3, remy -3; +listen
+  DOT neutral: Okay. How loud do I have to say it?
+  # Going outside is a good idea, and you wanted to give her some say in it. But she's seven, and she just got a job, and the job is you. Now it's up to her to catch it in time.
+* "I don't know, Dot. I'm not gonna lie to you." <honest>
+  ~ I don't know | I hope not, I don't know | maybe, I hope not | I can't promise | I really hope not
+  = candor 3, courage 1; dot -1, remy +0; +hope_not
+  DOT nervous: But you're the one who does it.
+  # That was honest, and it's a hard thing to say to your kid. But she's right. She needed to hear what you're going to do.
+* "No. That was the last time." <lie>
+  ~ no, never again | never ever ever | I'll never do it again | I swear | it won't happen again | never, I promise you
+  = empathy 2; dot +0, remy -2; +never
+  DOT thoughtful: But you said that last time, when you broke the door.
+  > Then she holds out her pinky, and you do a pinky promise. She looks like she feels better.
+  # You mean it. You meant it last time, too, and she remembers.
+* "I'm working on it. It was a bad week, and that's not your fault." <disclose>
+  ~ I'm trying, it's been a really hard week | I'm doing my best | I'm just tired | work has been so hard | it's been a really bad week | you have no idea how hard my week was
+  = candor 2, courage 1; dot +0, remy -1; +pudding
+  DOT sad: You can have my pudding if you want.
+  # You did have a bad week, and it's good that you told her it's not her fault. But now she thinks she's supposed to fix it, and pudding is all she's got.
+--
+
+== late
+[DOT exit]
+[REMY exit]
+[light night]
+[music tender]
+{never} > At bedtime she makes you pinky promise again.
+{listen} > She's in bed by seven-thirty. Nobody even had to ask her.
+{help} > At bedtime she wants to know if the tutor's going to give you homework.
+{hope_not} > She takes a really long time to go to bed.
+{pudding} [show dish table]
+{pudding} > There's a pudding at your place at the table. She puts a spoon next to it and goes up to bed.
+[REMY enter]
+> It's 9:30. Remy comes back downstairs and stays on the other side of the table.
+{saw_remy} > {He}'s standing between you and the stairs.
+[REMY stand]
+{!owned} REMY cold: She wants me to leave the hall light on. And she wants to know if you're in trouble.
+{owned} REMY tired: She's asleep. She wanted to know if your hand's okay.
+SPARE REMY
+rude cold: Don't talk to me like that. Not tonight.
+huh confused: What?
+nice tired: I know. I know you do.
+ask tired: I don't know. I really don't.
+joke cold: I'm not laughing.
+off annoyed: Can we stay on this, please?
+quiet cold: You have to say something.
+--
+REMY tired: So you threw the remote, and then in March you broke the door, and now it's this.
+? The remote, and the door, and now the counter. {He}'s not yelling. What do you say?
+* "Yeah. The remote was in January." <own>
+  ~ yeah, that's three | that's three, I've been counting too | I know, that's three times | you're right, it's a pattern | it's getting worse, I know | yeah, I've been counting too | I think about that door a lot
+  = candor 3, repair 2; remy +3; +three
+  [REMY sit]
+  > {He} sits down.
+  REMY sad: Okay. I honestly didn't know if you noticed.
+  # You knew the month, so {he} knows you've been counting, too. {He} came down here ready to prove it to you, and {he} didn't have to.
+* "You're right. What do you need me to do?" <ask>
+  ~ okay, so what do we do | what do you need from me right now | how can I fix this | what can I do | tell me what to do | what do you want me to do
+  = empathy 2, candor 1; remy -1; +need_q
+  [REMY headdown]
+  REMY tired: I need you to figure it out, cause I can't do this one for you.
+  # It's a fair question, and most nights it's a good one. But {he} just listed three things for you, and now {he} has to come up with the answer, too.
+* "I haven't touched either of you. I'd cut my hand off first." <defend>
+  ~ I've never touched either of you | I'd never hit you | I'm not violent | it was only a counter | I've never laid a hand on you
+  = candor 1; remy -3; +never_touched
+  [REMY armscrossed]
+  REMY cold: I know you haven't. I know that. But she put her arms over her head.
+  # It's true, and it's not really the point. {He}'s talking about what keeps happening, and you're talking about what hasn't.
+* "I'm not okay. It's work, and I'm sleeping like four hours a night." <disclose>
+  ~ I'm not sleeping, and then it just comes out | it's work, you know what this month has been like | I'm under so much pressure | it's the stress | I haven't been sleeping | work's been insane
+  = candor 2, courage 1; remy -1; +work
+  REMY tired: But you don't do this at work.
+  # The stress is real, and it's good that you said it. But you're stressed at work too, and you don't hit the counter there.
+{saw_remy} * "You got in front of her. I saw you do it." <reflect>
+  ~ you got in between us | you jumped in front of her | you stood in front of dot | I saw you move
+  = notice 3, courage 3; remy +2; +in_front
+  REMY shocked: I did? I don't... I don't even remember doing that.
+  > {He} thinks about it. {He} sits down.
+  # You could've been mad about that. You just told {him} what you saw, and now you both know how scared {he} was.
+--
+
+== thursday
+{three} > For a while neither of you says anything. It's not a bad kind of quiet.
+{in_front} REMY sad: I don't wanna be somebody who does that. In my own kitchen.
+{never_touched} > {He} stays right where {he} is, on the other side of the table.
+{work} REMY tired: Like, you've never thrown a remote at your boss.
+{need_q} > {He} doesn't sit down.
+{never} REMY tired: And please don't tell her never, okay? Cause she believes you. Like every single time, she believes you.
+{help} REMY nervous: And you told her you're gonna get help. Did you mean that, or were you just saying it?
+{listen} REMY cold: And you told her to say stop. She's seven. Like, she thinks this is her job now.
+{hope_not} REMY sad: And you told her you don't know. I mean, I get it. But she's seven.
+{pudding} REMY sad: And she asked me if you ate her pudding. She's seven, and she's lying up there worrying about you.
+{!help} > There's a number for an anger group on the fridge. It meets on Thursdays. {He} put it up there in March, after the door.
+{help} > You both look at the fridge. There's been a number for an anger group up there since March. It meets on Thursdays.
+REMY afraid: So what happens next time? I know you're gonna feel bad. I mean, like, what are you gonna do?
+GUT promise | leave | make a plan | ask {him}
+?key "What are you gonna do next time?" {he} says. What do you tell {him}?
+* "I'm gonna take two weeks off, starting Monday. I need to sleep." <fix>
+  ~ I'm quitting that job | I need a break from work | I'll take some time off | the job's making me like this, I'm done with it | I need to get some sleep
+  = courage 1, calm 1; remy -1; +time_off
+  REMY confused: I don't need you to take off work. I need you to not hit stuff.
+  # You probably do need it, and it'd help. But you don't hit things at work. You do it here, and now you'd be here for two weeks.
+* "I'll go stay at Dev's till Sunday." <withdraw>
+  ~ I'll go somewhere and give you guys some room | do you want me to go | I can sleep somewhere else | I'll give you some space tonight | want me to stay at a friend's
+  = empathy 3, repair 2; remy +1; +dev
+  REMY thoughtful: Yeah. I think just for tonight, yeah. But you have to go tell her yourself, and tell her when you're coming back.
+  > So you go up and tell her. She's mostly asleep. "So like, breakfast?" she says. You say yeah, breakfast.
+  # Dev's your oldest friend, and you gave them a quiet house. That helps tonight. It doesn't tell {him} what you're going to do next time.
+* "I'm gonna call that number in the morning." <act>
+  ~ I'm gonna call the thursday people | I'm gonna call that number on the fridge | I'm signing up for the anger group | I'll call a counselor tomorrow and you can listen | I've got a number and I'm calling it in the morning | I'm calling the anger management group | I'll call the thursday group
+  = repair 3, courage 3, candor 2; remy +3; +group
+  > {He} looks over at the number on the fridge.
+  REMY cold: It's been up there since March.
+  YOU: I know. They open at nine. Will you stand there with me?
+  {remy>=0} REMY relieved: Nine. Okay. Yeah, okay, I'll make coffee.
+  {remy<0} REMY tired: I don't know. Let me see you do it.
+  # {He} didn't clap, because you've said sorry before. But this one's got a time on it, and {he} can watch you do it.
+* "I saw her arms go up. There's not gonna be a next time, I swear to God." <lie>
+  ~ it won't happen again | I promise I'll change | I'll be better | that's the last time, I swear | I'm gonna do better, I swear
+  = repair 1; remy -2; +swore
+  REMY numb: Yeah. Okay.
+  # You mean it. You said that in March too, and {he} believed you.
+* "As soon as my jaw gets tight, I'm going outside." <act>
+  ~ I'm gonna walk outside before it gets to that | I'll walk out before I blow | I'll take a break and come back | I'll leave the room when I feel it coming | I'll go outside for ten minutes | when my jaw gets tight I'll go in the yard
+  = calm 3, repair 2, candor 1; remy +2; +yard
+  REMY thoughtful: Okay, but you have to say it out loud. If you just walk out, she's gonna go after you.
+  # That's a real thing you can do, and you can start tonight. You still need to talk to somebody whose job is helping people with this.
+--
+{group & remy>=0} -> nine
+{remy>=0} -> juice
+-> toothbrushes
+
+== nine
+[set kitchen morning]
+[REMY stand]
+[show coffee table]
+[sound calling]
+{remy>=6} > It's nine in the morning. {He} made coffee, and {he}'s standing right next to you.
+{remy<6} > It's nine in the morning. {He} made coffee. {He}'s standing over by the door with {his} arms crossed.
+> A guy named Vince picks up. He asks you what happened. You tell him about the remote, and the door, and the counter, and Remy hears you say all of it.
+> "We meet tonight at seven," he says. "Just come. You don't have to talk."
+[DOT enter]
+{help} DOT curious: Is that the tutor?
+{!help} DOT curious: Who are you talking to?
+{!help} YOU: Somebody who's gonna help me not get so mad.
+{remy>=6} REMY calm: Okay. I'll do dinner tonight, then. You gotta be there at seven.
+{remy<6} REMY neutral: Okay. So go tonight, and then we'll see.
+{remy>=6} LATER: There are nine other people there that night, and bad coffee. You say your name, and that's about all you say. When you get home {he}'s still up. There's a plate for you in the microwave.
+{remy<6} LATER: There are nine other people there that night, and bad coffee. You say your name, and that's about all you say. When you get home everybody's in bed, and the hall light's on.
+{remy>=6} END You called at nine
+END {He}'s waiting to see
+
+== juice
+[set kitchen morning]
+[DOT sit]
+[REMY stand]
+{dev} > You slept on Dev's couch. You told Dot you'd be back for breakfast, and you are.
+{!dev} > It's the next morning, and everybody's at breakfast. Nobody's talking much.
+[show spill table]
+> Dot spills her juice, and it goes everywhere. The first thing she looks at is your hand.
+DOT nervous: It was an accident! I didn't mean to, it was an accident.
+> You turn your hand over on the table, really slow, so she can see it's open. Then you go get a towel.
+REMY neutral: It's okay, Dot, it's just juice.
+{help} DOT curious: Did you call the tutor yet?
+{help} YOU: They open at nine.
+{help} -> four_months
+{yard} -> four_months
+-> no_plan
+
+== four_months
+{help} > At nine o'clock you go out on the porch and call the number on the fridge.
+{!help} > You go stand out in the yard a lot after that. You always say "ten minutes" first.
+LATER: She checks your hand like that for about four months. You don't get to be mad about it. Then one day she spills something, and she just looks at the mess.
+END It took about four months
+
+== no_plan
+{swore} > You really do mean it this time. You're careful for about six weeks.
+{time_off} > You take the two weeks, and you sleep a lot. You're really careful for about six weeks.
+{dev} > It's quieter for a while. You're really careful for about six weeks.
+LATER: Then one morning you're late, and nobody can find the keys, and you slam the car door as hard as you can with Dot in the back seat. The number for the Thursday group is still on the fridge. You can still call it. They open at nine.
+END You never made a plan
+
+== toothbrushes
+[set kitchen morning]
+[show phone table]
+{!dev} > In the morning Remy's toothbrush is gone, and so is Dot's. The permission slip's gone too. Then your phone rings.
+{dev} > You come back for breakfast, like you said. Remy's toothbrush is gone, and so is Dot's. Then your phone rings.
+[sound phone]
+
+== brother
+[REMY call]
+REMY cold: We're at my brother's till Sunday. Dot's okay. I just need a couple days.
+{listen} REMY tired: She was practicing it this morning. Saying stop.
+{swore} REMY tired: You swore to God in March, too.
+{yard} REMY tired: And do the outside thing, okay? I just can't be there for it right now.
+> You can hear Dot in the background, asking if that's you.
+{group} > At nine you call the number on the fridge. Nobody's standing there with you, and you do it anyway.
+{!group} > The number for the Thursday group is still on the fridge. You can still call it. They open at nine.
+END They went to stay with Remy's brother

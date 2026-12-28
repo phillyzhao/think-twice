@@ -1,0 +1,347 @@
+title: The Near Miss
+id: the-street
+region: amygdala
+role: parent
+level: 1
+minutes: 5
+skills: calm, candor, empathy, limits
+cast: dot
+set: street, day
+notes: A child is nearly hit by a car. Nobody is hurt.
+logline: A car just missed your seven-year-old by about three feet. She's fine. You're not.
+before: Dot is your daughter, and she's seven. You're walking home from the dentist with her, and you stopped at the store on the way. She was good today, so they gave her a prize.
+goal: You want to get her home safe, and you want her to know what to do the next time.
+caution: Almost everybody yells when they're this scared, so don't feel bad if you do. But yelling and taking things away usually isn't the best way to teach a kid about the street. She'll remember that you were mad, and not what to do when there's a car. What works better is getting her safe, telling her you were scared, and then making it really clear. You can still get tough with her in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll want to make a rule so big that this can never happen again. A small one that she can do with her own two feet works better. And tell her you were scared, or she'll think it was all mad.
+easy: You lean easygoing, so you'll want to tell her everything's fine and get her a new ball. She heard the brakes. She can handle one true sentence and one real rule.
+away: You lean hands-off, so once she's safe you'll want to just get home and forget about it. She won't forget about it. Take five minutes with her on the sidewalk.
+steady: You're usually good at staying calm and explaining things. This one's gonna scare you too much for that, and that's okay. If it comes out loud, you can still fix it later.
+principle: Get her safe, hold her, then talk about it
+why: In a brain-scan study, finding the word for the feeling on a face calmed the brain's alarm a little (Lieberman, 2007). That's not the same as saying your own out loud, but it does tell a kid what the yelling was about. Until a grown-up says "I was scared," she just thinks she's in trouble.
+takeaway: You looked mad. She needed you to tell her you were scared.
+mission: Think of the last time you got loud because you were scared. Tell that person that's what it was.
+ifthen: When I'm scared and it comes out as yelling | I'll get everybody safe first, and then say "I was scared"
+---
+
+== start
+SPARE DOT
+rude hurt: That's a bad word! You already said one!
+huh confused: What? Your voice is all weird.
+nice nervous: Okay. Are you okay?
+ask confused: I don't know. I was just looking at my ball.
+joke confused: Is that a joke? You don't look like it's a joke.
+off confused: That's not about the car.
+quiet nervous: Why aren't you saying anything?
+--
+(wide)
+[show ball hand DOT]
+[DOT point]
+DOT proud: Look, it's got Saturn in it, and you can see the ring and everything!
+{style_strict} > She can say the whole street rule by heart. You've never practiced it.
+{style_easy} > She's supposed to hold your hand. She hates it, so you stopped asking.
+{style_away} > You're a little bit behind her, answering a text.
+{style_steady} > She always stops at the curb and waits for you. Every single time.
+[show ball front]
+> The ball bounces off the sidewalk, and she runs out after it.
+[sound brakes]
+YOU: Oh, shit! Dot!
+> A gray car stops. She's right in front of it, looking for her ball. Another car's coming the other way.
+?7 She's in the street, and there's another car coming. What do you do?
+* Grab her arm and pull. <act>
+  ~ I grab her | I yank her back | get her arm and pull | I drag her to the sidewalk
+  = courage 3, calm 2, focus 2; dot -1; +grabbed, ^strict
+  [DOT flinch]
+  DOT afraid: Ow! Ow, you're hurting my arm!
+  > The other car goes right by. You don't let go till you're both on the sidewalk.
+  # She's out of the street, and right then nothing else mattered. It did hurt, though, and she's going to tell you about it.
+* Drop the bags, pick her up and carry her. <act>
+  ~ I run and get her | I scoop her up | get her off the road | pick her up
+  = courage 2, calm 3, empathy 1; dot +1; +carried, ^steady
+  > You hear the eggs break. The other car has to stop for you, and then it goes around.
+  DOT annoyed: But I was getting it! It's right there!
+  # You got her out of there, and she's not hurt. It took a couple of seconds longer than you had, and you got lucky.
+* Get in front of her and hit the hood of the car. <escalate>
+  ~ I yell at the driver | slow down | are you blind | watch where you're going | I bang on the hood
+  = courage 2, calm 0; dot -1; +driver
+  > The driver's just a teenager. She's got both hands over her mouth. The other car stops, too. Dot's still in the street, and she's watching you.
+  > Then you take her back to the sidewalk.
+  # You got between her and the car, and that was brave. But that car had already stopped, and Dot was still in the street.
+* "Dot, come here, right now!" <confront>
+  ~ get out of the street | come here right now | I scream her name | move!
+  = courage 1, calm 1; dot -1; +shouted
+  > She stands straight up, and she doesn't move.
+  DOT afraid: Which way?
+  > The other car stops. You run out and get her.
+  # Yelling's fast, so it makes sense. But she's seven and you scared her, and when you scare her she freezes.
+*! Stand there. <wait>
+  ~ I freeze | I can't move | nothing | I just stare
+  = calm 0, empathy 0; dot +0; +froze
+  > You can't move. The other car stops, too. The driver from the gray one gets out, takes Dot's hand, and walks her over to you.
+  DOT neutral: This lady says I have to stand by you.
+  # That happens to a lot of people, and nobody does it on purpose. She's on the sidewalk now, and you can take it from here.
+--
+
+== curb
+{grabbed} > She's rubbing her arm. Across the street the driver's sitting on the curb with her head down. She's about nineteen.
+{carried} > One of the bags is still in the road, with egg all over it. Across the street the driver's sitting on the curb with her head down. She's about nineteen.
+{driver} > Across the street the driver's sitting on the curb, and she's crying. She's about nineteen.
+{shouted} > Your throat hurts. Across the street the driver's sitting on the curb with her head down. She's about nineteen.
+{froze} > You can move again, but your legs feel really weak. The driver goes and sits down on the curb. She's about nineteen.
+(close DOT)
+[hide ball]
+[DOT lean]
+DOT anxious: Where's my ball? Did it get squished?
+HOLD 8 She wants her ball, and you're shaking. Can you just hold on to her for a second before you say anything?
+held:
+  = calm 3, empathy 3; dot +2; +hugged
+  > At first she's all stiff. Then she leans on you really hard.
+  DOT nervous: How come you're shaking?
+  # You both needed that. Nobody can learn anything about the street with their heart going that fast.
+left:
+  = calm 1; dot +0
+  > She wiggles away from you and goes to look down the storm drain.
+  DOT sad: It went in the hole, and I can see it, it's like right there.
+  # She's already back to thinking about her ball. You might have needed that hug more than she did.
+--
+
+== mad
+> Then she looks up at your face.
+DOT nervous: Are you mad? Cause you said the S-word.
+{style_strict} DOT nervous: Am I in trouble?
+{style_steady} DOT nervous: You never say the S-word.
+?type "Are you mad?" she says. What do you say?
+* "No, that was just my loud voice." <comfort>
+  ~ no I'm not mad | it's okay, nothing happened | I'm not mad, everything's okay | it's fine, I was just being loud
+  = empathy 2, calm 1, candor 0; dot +0; +fine, ^easy
+  DOT suspicious: But your voice sounds all weird.
+  # You're trying to make it better, and it's true you're not mad. But she can hear there's something, and you didn't say what.
+* "Kind of, yeah, you ran in front of a car." <honest>
+  ~ yes I'm mad | a little bit | yes, that was really dangerous | you ran in the street, so yeah
+  = candor 3, calm 1; dot -1; +mad, ^strict
+  DOT annoyed: No I didn't. It came when I was already there.
+  # That's honest, and you didn't yell it. But now you're both arguing about who was there first.
+* "I just said it cause I was scared." <disclose>
+  ~ I got really scared | that really scared me | I'm not mad, I was really scared | you scared me | I just got really scared, cause that car almost hit you
+  = candor 3, empathy 2, calm 2; dot +3; +scared, ^steady
+  [DOT closer]
+  DOT thoughtful: Wait, so you're not mad at me?
+  YOU: No. I was scared of the car.
+  DOT relieved: Oh. I was kinda scared too, but like after.
+  # She thought she was in trouble. You told her what it really was, and then she could tell you she was scared too.
+* "Yeah, at me, cause I wasn't holding your hand." <own>
+  ~ I'm mad at myself | it's my fault | I should've been holding your hand | I wasn't watching you | not at you, at me
+  = candor 2, empathy 1; dot +0; +blamedme, ^away
+  DOT confused: But I'm the one who ran.
+  YOU: I know, but I'm the grown-up.
+  DOT nervous: So you're in trouble?
+  # You're not wrong, and it's nice that you didn't put it on her. But now she's worried about you, and she still doesn't know what that word was about.
+* "How many times have I told you about the street?" <interrogate>
+  ~ you never listen | what did I tell you about the road | I've told you a hundred times | how many times do I have to say it
+  = candor 1, calm 0; dot -2; +raged, ^strict
+  [DOT coverface]
+  DOT crying: I don't know! Like ten? I don't know how many times!
+  # You're still shaking, so of course it came out loud. But she thinks you really want a number, and she's trying to get it right so you'll stop.
+--
+{raged} > It takes her a while to stop crying. The girl across the street gets in her car and drives off really slow.
+{mad} > She folds her arms. She's pretty sure she was there first.
+{blamedme} > She pats your leg a couple of times.
+{fine} > She keeps looking at your face.
+
+== rule
+[DOT ground]
+{hugged} > You both sit down on the curb. Her ball's gone down the storm drain.
+{!hugged} > You get her to sit down on the curb with you. She keeps looking over at the storm drain.
+{style_easy} DOT hopeful: Can we get another ball?
+YOU: Dot, you can't go in the street for a ball, okay? Ever.
+DOT curious: But what if it's a really, really good ball?
+? "What if it's a really, really good ball?" she says, and she's serious. What do you tell her?
+* "A car weighs like two tons, and you weigh forty-four pounds." <inform>
+  ~ cars are really heavy | cars are dangerous | you could have been killed | cars can't stop that fast
+  = candor 2, calm 1; dot -1; +tons, ^away
+  DOT curious: So how much does a truck weigh?
+  # All of that's true. But it's a lot of numbers, and now she's thinking about trucks.
+* "Okay, then no more balls out front." <fix>
+  ~ no more balls | backyard only from now on | that's it, you're staying inside | you're not playing out front anymore
+  = limits 1, candor 1; dot -2; +banned, ^strict
+  [DOT armscrossed]
+  DOT angry: For how long? Like for my whole life? That's not fair!
+  # You never want to feel like this again, and that makes sense. It keeps her away from this street. She still doesn't know what to do at the next one.
+* "Yeah, then you lose a really good ball." <refuse>
+  ~ then you let it go | then it's gone | you still don't go, you lose it | too bad, you leave it there
+  = limits 3, candor 3, calm 1; dot +1; +lose, +learned, ^steady
+  DOT shocked: Even if it's got Saturn in it?
+  YOU: Even then.
+  # That sounds kind of mean, and it isn't. She asked you a real question, and now she knows exactly what happens to the ball.
+* Lie down on the grass. "Okay, I'm the ball, and I'm rolling into the street." <joke>
+  ~ let's practice, I'll be the ball | you be the grown-up | pretend I'm the ball | ok i'm the ball, what do you do
+  = empathy 3, calm 2, limits 1; dot +3; +feet, +learned, ^steady
+  > You roll across the grass, and you go right over a rock.
+  YOU: Ow!
+  > She comes running after you, and she stops with her toes on the curb.
+  DOT excited: My feet stopped! They did it all by themselves!
+  DOT amused: And you can't say ow, balls don't say ow!
+  # Now it's not a thing you told her, it's a thing her feet did. That's what she needs when there's a real ball.
+* "Then you just come get me, and I'll go get it." <boundary>
+  ~ just come get me | come get me first, okay | you get a grown-up | I'll get it for you | we'll get you a new one
+  = limits 2, empathy 2, calm 1; dot +2; +getme, +learned, ^easy
+  DOT curious: But what if you're in the bathroom?
+  YOU: Then you wait.
+  DOT suspicious: But what if you're in there for like an hour?
+  # That's a real rule, and she can do it. It only works when you're around, though, and it took her one second to figure that out.
+--
+{feet} > You do it three more times. You're the ball every time.
+{lose} > She lies down on her stomach and says bye to it through the grate.
+{tons} > She guesses trucks the whole way home. You tell her they're all heavy.
+{banned} > She doesn't say anything the whole way home.
+{getme} > So you go try to get it out of the drain with a stick. You look both ways first, and she watches you do it.
+
+== night
+[set kidroom night]
+[DOT lie]
+{feet} > 8:15. She's in bed. At dinner she told Cal all about her feet.
+{lose} > 8:15. She's in bed. At dinner she told Cal her ball lives in the drain now.
+{getme} > 8:15. She's in bed. At dinner she told Cal you have to go get all the balls now.
+{learned} > She told the fish, too, so now the fish knows the rule.
+{!learned} > 8:15. She's in bed. She was really quiet at dinner.
+{style_away} DOT thoughtful: You didn't even look at your phone at dinner.
+{raged} DOT hurt: You yelled at me really, really loud.
+{driver} DOT hurt: You hit that lady's car, and she was crying.
+{!grabbed} -> dark
+DOT hurt: You hurt my arm, you know.
+? "You hurt my arm, you know," she says. What do you say?
+* "Yeah, I'm sorry I grabbed you so hard." <apologize>
+  ~ I'm sorry I did that | I grabbed you way too hard | that was wrong of me | I was too rough, I'm sorry | I feel terrible about your arm | I never should've grabbed you like that
+  = repair 3, empathy 2; dot +1; +sorry, ^easy
+  DOT confused: But there was a car.
+  # You're sorry it hurt, and she needed to hear that. She's got a point, though. There was a car, and now she's not sure if you'd do it again.
+* "I'm sorry it hurt. I'd do it again, though." <defend>
+  ~ yeah I know, but I'd do it again | I had to, there was a car | I'd grab you again if I had to | I'm sorry it hurt, but I'd do it again | I had to get you out of there
+  = candor 3, limits 3; dot +1; +again, ^steady
+  DOT hurt: Even if it hurts?
+  YOU: Even if it hurts.
+  DOT thoughtful: Okay, but do the other arm next time.
+  # You didn't take it back, and you didn't get mad at her for bringing it up. Now she knows it hurt and it was still the right thing, and she's got a plan.
+* "Oh, let me see, does it still hurt?" <ask>
+  ~ let me look | show me where | is it still sore | do you want some ice | which part
+  = empathy 3, notice 1; dot +1; +looked, ^steady
+  DOT neutral: No. It hurt when it was happening, though.
+  # You looked, and that's most of what she wanted. She's not mad about it. She just thinks you should know.
+* "But you were in the street, so what did you want me to do?" <interrogate>
+  ~ you ran into the road | what did you expect | I was trying to keep you safe | would you rather get hit | what was I supposed to do
+  = candor 1, repair 0; dot -2; +blamed, ^strict
+  DOT sad: I don't know.
+  # That really is why. But she's lying in the dark thinking you want an answer, and she doesn't have one.
+--
+{sorry} > She looks at her arm for a while, like maybe she missed something.
+{blamed} > She pulls the blanket up over her arm.
+{again} > She practices holding out the other one.
+{looked} > You kiss it anyway.
+
+== dark
+(close DOT)
+[light night]
+> You turn off the light.
+DOT curious: If that car hit me, would I be dead?
+{the_cartwheel:caught} DOT suspicious: And say it for real. Not like with my cartwheel.
+GUT say no | say yes | change the subject | hug her
+?key "If that car hit me, would I be dead?" she says. What do you tell her?
+* "But it stopped, Dot." <deflect>
+  ~ the car stopped, you're right here | let's not talk about that | go to sleep | that's not a nice thought | think about something else ok | but it didn't | let's not think about that right now
+  = calm 2, candor 0; dot -1; +dodged, ^away
+  DOT anxious: But what if it DIDN'T stop?
+  YOU: But it did.
+  DOT tired: Okay.
+  # That's true, and it's a nice thing to hear. But she asked you what happens if it doesn't. Now she just has to think about it by herself.
+* "I don't know, what do you think?" <ask>
+  ~ what made you think of that | what do you think would happen | have you been thinking about it | idk, what do you think
+  = empathy 2, calm 2, candor 1; dot +1
+  DOT thoughtful: I think yeah. And then Cal gets my room, and he'd put all his stinky shoes in it.
+  > She's really been thinking about this.
+  # She was gonna think about it either way. At least now you know what's in her head.
+* "No, nothing bad is gonna happen to you." <lie>
+  ~ of course not | you're safe, I'd never let that happen | don't be silly | no baby you're safe
+  = empathy 2, candor 0; dot +1; +promised, ^easy
+  DOT curious: Like not ever?
+  YOU: Not ever.
+  DOT relieved: Oh. Okay, good.
+  # She feels better, and you'd do anything to make that true. But she's seven, and she believes the things you tell her.
+* "Yeah, probably. Cars are really heavy." <honest>
+  ~ yeah, probably | yes, you could have been | you might have been | it could have happened, and it didn't | yeah, maybe. that's why i was so scared | um, yeah, you might
+  = candor 3, calm 2, empathy 2; dot +2; +scared, +truth, ^steady
+  > She thinks about that for a minute.
+  DOT thoughtful: I'm glad I'm not dead.
+  YOU: Me too. That's why I was so scared.
+  # That's a hard thing to say to a kid in the dark. She kind of knew already, and now she knows you'll tell her.
+* "Yes. That's why we have a rule." <lecture>
+  ~ yes, and that's why you listen to me | you'd be dead, so never do it again | yes. do you get it now | that's exactly why we have rules
+  = candor 3, calm 1; dot -2; +warned, ^strict
+  DOT nervous: Okay. I'll do the rule. I'll do it every time.
+  # You told her the truth, and she needed that. But she asked you about dying, and what she got was the rule again. Now she's scared of getting it wrong.
+--
+{promised} > She's asleep in about two minutes.
+{!promised} > She's asleep by nine. You stand in her doorway for a long time and just watch her breathe.
+{banned} -> shelf
+{promised} -> nothing_bad
+{!learned} -> looks
+{raged} -> looks
+{driver} -> looks
+{blamed} -> looks
+{warned} -> looks
+{dodged} -> looks
+
+== shout
+[set street day]
+[music hopeful]
+[show pizza hand DOT]
+> On Friday you see the girl from the gray car. She runs into the pizza place where she works, and she comes back out with a pizza for you guys. She wrote GLAD SHE'S OK on the box.
+[hide pizza]
+[show ball front]
+> On Saturday Dot's friend Nora drops her ball, and it rolls into the street.
+[DOT hips]
+{feet} DOT stern: Feet! Nora, feet!
+{lose} DOT stern: No, Nora! You just lose it! You have to lose it!
+{getme} DOT stern: Nora, wait! You have to get a grown-up!
+> Nora stops right at the curb.
+DOT calm: You're not in trouble, I just got scared of the car.
+{feet} LATER: Now all the kids on your street yell it. Last week you said it to a guy at a crosswalk.
+{feet} END All the kids yell "feet" now
+{getme} > She runs in and gets you, and the two of them stand on the curb and wait.
+{getme} LATER: You've gone out in the street for eleven balls since then. She stands on the curb and tells you if there's a car.
+{getme} END You get all the balls now
+LATER: Nora's ball goes down the same storm drain. They stop there after school every day and say hi to both of them.
+END She lets the ball go
+
+== looks
+[set street day]
+[show ball front]
+> On Saturday you're both out front, and she's got a different ball. It gets away from her, and she stops at the curb. Then she turns around and looks at your face.
+[DOT turnback]
+{feet} DOT nervous: I did feet, see? I did it. Are you mad?
+{lose} DOT nervous: I let it go, see? I didn't go get it. Are you mad?
+{getme} DOT nervous: I waited, see? I didn't go get it. Are you mad?
+{!learned & !scared} DOT nervous: I didn't go, see? I just stopped. Are you mad?
+{!learned & scared} DOT hopeful: I didn't go, see? So you don't have to be scared.
+> She's not looking at the street at all. She's looking at you.
+LATER: She's really careful when you're there. You don't know what she does when you're not.
+END She looks at you first
+
+== nothing_bad
+[set street day]
+[show ball front]
+> On Saturday you're both out front, and she's got a different ball. It gets away from her, and it rolls into the street.
+{learned} > She stops at the curb, just like she's supposed to. She thinks about it for a second. Then she walks right out after it.
+{!learned} > She walks right out after it. She doesn't even run.
+> You get there first. There's no car this time.
+DOT confused: But you SAID! You said nothing bad's ever gonna happen to me!
+LATER: You sit down on the curb with her and you start over. It's a lot harder to explain the second time.
+END You said nothing bad would happen
+
+== shelf
+[set kitchen day]
+> You said no more balls out front, so all the bouncy balls are on top of the fridge now. It's been a week.
+[DOT armscrossed]
+DOT annoyed: I can still see them, you know.
+{truth} DOT neutral: I know I could be dead. I just wanna bounce it one time.
+{promised} DOT stern: And you said nothing bad's ever gonna happen to me, so.
+LATER: On Saturday she goes to her friend Nora's house. Nora lives on a busy street too, and Nora's got a ball. You never told Dot what to do if it goes in the road. You think about that till four, and then you call Nora's mom.
+END Nora lives on a busy street too

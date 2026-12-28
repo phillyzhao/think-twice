@@ -1,0 +1,436 @@
+title: Burned Out
+id: burnout
+region: brainstem
+role: colleague
+level: 1
+minutes: 6
+skills: candor, limits, calm, courage
+cast: thandi, gwen
+set: office, night
+notes: Exhaustion from work, crying, and being sick from stress.
+whatif: In this one, you haven't been okay for a while.
+logline: It's 9:40 at night, you're still at work, and you're crying in front of the printer. Then somebody walks in.
+before: You've been working till nine or ten since March. Lately you've been throwing up on Sunday nights, because you know you have to go back on Monday. You haven't told anybody about that. Your boss, Gwen, keeps saying there's something big coming for you. It's the Harlow job, and you've wanted it for two years.
+goal: You want to stop feeling like this. For that, somebody has to know, and some of this work has to go away.
+principle: Tell them what has to go
+why: Five minutes a day of long, slow exhales puts people in a better mood (Balban, 2023), but it doesn't make your work any smaller. For that you need one friend who knows how bad it is, and then one sentence to your boss about what has to come off your list. It might cost you something. So does this.
+takeaway: Don't tell your boss you're sorry. Tell her what has to go.
+mission: Write down everything you're doing at work right now. Circle the one thing nobody would miss for a month.
+ifthen: When I catch myself apologizing for being tired | I'll name one thing that has to come off my list, and then stop
+help: 988
+---
+
+== start
+[show printer]
+[sound door]
+[THANDI enter]
+SPARE THANDI
+rude tired: Okay. You can be mad at me. I'm still not leaving.
+huh confused: What?
+nice warm: I know. I love you, too. Don't change the subject.
+ask neutral: I don't know. But we're gonna figure it out.
+joke tired: Ha. Okay. I'm still worried about you, though.
+off confused: Hang on. What does that have to do with anything?
+quiet warm: It's okay. Take your time.
+--
+THANDI neutral: Hey. So I told the security guard I'm your lawyer, and he just let me up. He didn't even check.
+[show papers hand]
+> You're standing at the printer, crying. It's out of paper, and you're holding the paper. Thandi's your best friend. You were supposed to have dinner with her at 7:30, and you completely forgot.
+[hide papers]
+(close THANDI)
+{far_thandi} THANDI neutral: I know we're kind of not talking right now. We can go back to that tomorrow.
+THANDI neutral: I don't care about dinner. I ate yours, it was great. What's going on with you?
+?type Thandi just asked what's going on with you. What do you say?
+* "I forgot you. You were sitting there by yourself, and I forgot you." <own>
+  ~ I can't believe I forgot dinner | I left you sitting there | I'm so sorry about dinner | I'm the worst friend | please forgive me, I'll buy you dinner
+  = candor 2, calm 0; thandi +0; +sorry_first
+  THANDI annoyed: Okay, what did I just say?
+  # You do feel bad about it, and you said it straight. But she'd just told you she doesn't care about dinner, and she asked you something else.
+* "I don't know. I can't stop." <disclose>
+  ~ I'm not okay | I can't stop crying | I don't know what's wrong with me | I think I'm falling apart | I started crying and I can't stop
+  = candor 3, courage 3; thandi +3; +told
+  > She puts her stuff down on the floor and comes over.
+  THANDI warm: Okay. Hey. It's okay, I'm here, I'm not going anywhere.
+  # That's not even an answer, and it was enough. You're not doing this by yourself anymore.
+* "It's out of paper." <joke>
+  ~ it's this stupid printer | the printer's out of paper | it's just the printer, honestly | I hate this printer
+  = candor 2, calm 2; thandi +1; +blamed_printer
+  [show papers hand]
+  > You hold the paper up so she can see it.
+  THANDI thoughtful: Uh-huh. So you're crying about the printer.
+  [hide papers]
+  # It's true, and it's kind of funny, and it's not what she asked. She's not going anywhere, though.
+* "Can you drive me home?" <ask>
+  ~ can we just go | let's talk in the car | get me out of here first | I wanna go home
+  = candor 1, limits 1; thandi +0; +car
+  > You tell her you'll explain it in the car.
+  THANDI stern: You're gonna tell me in the car that you're just tired.
+  # You wanted to get out of there, and that makes sense. But she's known you for nine years. She knows what happens in the car.
+--
+{blamed_printer} -> slides
+{car} -> slides
+
+== exhale
+[music tender]
+{told} > You try to say something else, and you start crying again. You're breathing way too fast.
+{sorry_first} > You start to say sorry again, and it won't come out right, and then you're really crying. You're breathing way too fast.
+THANDI neutral: Breathe out for me. No, out. You keep breathing in.
+HOLD 9 Can you breathe out really slowly, and keep going even when you want to stop? | You kept breathing out, all the way. | You stopped and breathed back in. | Breathe in
+held:
+  = calm 3; thandi +1
+  > It goes on way longer than you thought it would. Your hands stop shaking.
+  THANDI neutral: I make my clients do that in the elevator on the way up to court. It works on pretty much everybody.
+  # It's not going to fix your job. But your body calms down a little, and then you can actually think.
+left:
+  = calm 1
+  THANDI neutral: No, that was in. You did it again.
+  > You try one more time, and it's a little better.
+  # It's harder than it sounds when you've been this stressed for this long. You can try it again later.
+--
+[THANDI ground]
+THANDI thoughtful: How long's it been this bad?
+{told} > She sits down on the floor next to you. She's got her coat on, and she's still not leaving.
+{!told} > She sits down on the floor, with her back against the printer. She can wait all night. She does it for a living.
+-> how_long
+
+== slides
+[remember slides]
+[show phone right]
+{blamed_printer} > You try to laugh, and it comes out wrong, and then you're really crying.
+{car} > You get as far as picking up your bag, and then you're really crying.
+[sound buzz]
+> Your phone buzzes on top of the printer. It's Bram. "u still there? need those slides by 8. ur a lifesaver"
+THANDI confused: Who's Bram?
+YOU: He's got the same job as me. I do his slides.
+THANDI confused: So why are you doing his slides?
+YOU: He asked me one time. In the spring.
+? The slides are due at eight in the morning, it's ten at night, and you can't stop crying. What do you do?
+* "It's like twenty minutes. Let me get them done, and then we'll go." <comply>
+  ~ i'll do them real quick | let me just finish these | it's faster if i do it | twenty minutes and then we can go
+  = calm 1, limits 0; thandi -1; +did_slides
+  > It's fifty minutes, and you cry through most of it. He sends back a thumbs up.
+  # You got them done, and now you don't have to think about them. That's also how they got to be your slides.
+* Write him back, and tell him why you can't. <inform>
+  ~ text him that i'm not feeling well | say sorry, i can't | write back that it's been a crazy week | tell him i can't tonight, and explain
+  = limits 2, candor 1; thandi +1; +told_bram
+  > You type, "hey! so sorry, it's been kind of a crazy week and i think i might be," and it keeps going. Thandi reaches over and deletes all of it, and she types, "can't tonight."
+  > He writes back, "np!!"
+  # You said no to him, and that's the hard part. He didn't need the rest of it. He didn't even ask.
+* Give Thandi the phone. <invite>
+  ~ hand her the phone | here, you tell him | you do it | take this away from me | i can't, you answer him
+  = courage 2, limits 2; thandi +2; +gave_phone
+  [show phone hand THANDI]
+  THANDI stern: Okay. As your lawyer, I'm telling you not to answer that.
+  [hide phone]
+  > She puts it in her coat pocket. You can hear it buzz in there one more time.
+  # You couldn't say no to him tonight, so you gave it to somebody who could. That counts.
+* Turn it over, and don't answer. <withdraw>
+  ~ ignore it | don't answer him | leave it | i'll deal with it tomorrow | put it on silent
+  = limits 2, calm 1; thandi +0; +ignored
+  > It buzzes again. Then it buzzes again.
+  # You didn't say yes, and that's good. But you didn't say no, either, so he's still waiting for them, and you're still thinking about it.
+--
+[THANDI ground]
+{did_slides} > When you look up, Thandi's sitting on the floor, with her back against the printer. She waited the whole time. She does it for a living.
+{told_bram} > She puts your phone back, and she sits down on the floor next to the printer, with her coat on.
+{gave_phone} > Then she sits down on the floor, with her back against the printer, like she's got all night.
+{ignored} > Thandi sits down on the floor. She's watching you look at it.
+> You tell her you're fine. You tell her it's usually not this bad.
+THANDI stern: Okay, no. Back up. You're not fine. How long has it been like this?
+
+== how_long
+> You've been telling people it's been busy since March. There's one thing you haven't told anybody, and it's the Sundays.
+? She just asked how long it's been like this. What do you tell her?
+* "Since March. It's over on the thirtieth." <minimize>
+  ~ it's just a busy time | it'll calm down soon | after this project it gets better | a couple months, it's almost over
+  = candor 1, calm 1; thandi -1; +quarter
+  THANDI thoughtful: You said that at my birthday, and that was in May.
+  > She's right. You did.
+  # That's the end of the quarter. You really do believe it every time you say it, and there's always another one.
+* "Long enough that I should've told you. I didn't want you to worry." <own>
+  ~ I should have said something sooner | I'm sorry I didn't tell you | too long, and I kept it from you | I've been hiding it from you, I'm sorry
+  = candor 2, calm 0; thandi +0; +kept_it
+  THANDI annoyed: Okay, no, we're not doing that. I just asked how long.
+  # That's true, and it's about her. She's trying to find out how worried to be, and you still didn't tell her.
+* "It's kind of all of us. Gwen's got a toothbrush in her desk." <defend>
+  ~ that's just what the job is | we're all exhausted | it's the same for everyone here | my boss works even more
+  = candor 1, limits 0; thandi -1; +everybody
+  THANDI neutral: I didn't ask about everybody, I asked about you.
+  # That toothbrush is real. It just means everybody there is tired. It doesn't mean you're okay.
+* "It's always Sundays." <honest>
+  ~ I feel sick every sunday | I throw up on sunday nights | since march, and sundays are bad | I get sick before every monday
+  = candor 3, courage 3; thandi +2; +sundays
+  THANDI confused: What happens on Sundays?
+  YOU: I throw up. Cause I know I have to come back here.
+  THANDI angry: Wait, what? Like, every Sunday?
+  YOU: I mean, most of them.
+  # You didn't say how long. You said the one thing nobody knew, and that told her how worried to be.
+--
+== list
+[THANDI stand]
+[show papers hand THANDI]
+{blamed_printer} > "Well, we've got paper now," she says. She takes it out of your hand and gets a pen out of her bag.
+{!blamed_printer} > She takes the paper out of your hand and gets a pen out of her bag.
+{sundays} > She writes "Sundays" on the back of her hand, and she underlines it.
+{quarter} > She writes "the thirtieth" on the back of her hand, and then she crosses it out.
+{everybody} > She looks around. All the other desks are empty.
+{kept_it} > You tell her March. She just nods.
+{slides} THANDI neutral: Okay, so Bram's slides. What else have you got?
+{!slides} THANDI neutral: Tell me everything you're supposed to be doing right now. Like, all of it.
+{slides} > It's thirteen more things. She circles Bram's slides before you're even done. "He can make his own," she says.
+{!slides} > It's fourteen things. She stops you at number three. You make slides for Bram every week, and he's got the same job as you. She circles that one. "He can make his own," she says.
+> She's writing down whatever you say about each one, too.
+LOOK 3 You could maybe do ten of these, so four have to go. That's one. Which three more wouldn't anybody miss? | Those three
+* The birthday cards. @papers
+  # It sounds like the first thing to go. But it's Luis's birthday tomorrow, and he'd notice.
+* The newsletter. ! @papers
+  = notice 3
+  # You never sent the August one, and nobody said a word. That's how you know.
+* Ordering the printer paper. @papers
+  # It's out of paper right now. You were just standing there, crying about it.
+* The weekly report. ! @papers
+  = notice 3
+  # Everybody already saw those numbers in the Friday meeting. You're typing them up for nobody.
+* The help line on Thursdays. @papers
+  # It's only about three calls. But that's three stores that can't take a card.
+* The budget numbers. ! @papers
+  = notice 3
+  # It sounds like the scary one. But Gwen does them over every time anyway.
+> You go down the list one more time, and you end up with the newsletter, the weekly report, and the budget numbers. "There's a newsletter?" Thandi says. With Bram's slides, that makes four.
+[hide papers]
+> She writes "Which four can go?" across the top, folds it up, and puts it in your coat pocket. "That's for your boss," she says.
+THANDI stern: And when you give her this, don't explain it. You always explain.
+{car & sundays} > In the car she turns the radio off and waits. "That was it," you say. "It was the Sundays." She says she's calling you Sunday night. She's not asking.
+{car & !sundays} > In the car she turns the radio off and waits. You said you'd tell her in the car. You almost tell her about the Sundays, and then you tell her you're just tired.
+{!car & sundays} > She drives you home. In the car she says she's calling you on Sunday night. She's not asking.
+{!car & !sundays} > She drives you home. In the car you almost tell her about the Sundays. Then you're there.
+== gwen
+[set bossoffice morning]
+[music none]
+[GWEN sit]
+SPARE GWEN
+rude hurt: Okay. Wow. What's going on with you?
+huh confused: Sorry, what?
+nice warm: Thank you. Are you sure you're okay?
+ask tired: I don't know yet. Ask me after lunch.
+joke confused: Ha. Wait, are you kidding?
+off confused: I'm not following you. Sit down for a second.
+quiet curious: Hey. What is it?
+--
+GWEN neutral: Oh, wow, you look terrible. Are you getting sick?
+{sundays} > It's 8:35 on Friday morning, and you slept a little, for once. This is Gwen, your boss. The list's in your pocket.
+{quarter} > It's 8:35 on Friday morning. You were up half the night, and you counted. It's nineteen days till the thirtieth. This is Gwen, your boss. The list's in your pocket.
+{everybody} > It's 8:35 on Friday morning, and you didn't really sleep. This is Gwen, your boss. Her toothbrush is right there on the desk, next to the stapler. The list's in your pocket.
+{kept_it} > It's 8:35 on Friday morning, and you didn't really sleep. Thandi's already texted you, "did you do it yet." This is Gwen, your boss. The list's in your pocket.
+{told} > You practiced in the elevator. You got as far as "I can't."
+{sorry_first} > You practiced in the elevator. Every version started with "I'm sorry."
+{blamed_printer} > You practiced in the elevator. It kept turning into a joke.
+{car} > You practiced in the elevator. You ran out of floors before you got to the point.
+{did_slides} > Bram was just coming out when you got here. "Loved the slides," she was telling him.
+{told_bram} > You passed Bram in the hall. He did his own slides. He didn't even bring it up.
+{ignored} > There are six texts from Bram on your phone, and you haven't opened any of them.
+{gave_phone} > Thandi gave you your phone back when she dropped you off. There's one text from Bram on there. "all good??"
+GWEN excited: You can't be sick today. Hollis wants a name for the Harlow job, like by noon, and I'm giving him yours.
+{sundays} > Hollis is her boss, and Harlow's the job you've wanted for two years. It's a lot more money. It's also a lot more Sundays.
+{!sundays} > Hollis is her boss, and Harlow's the job you've wanted for two years. It's a lot more money. It's also a lot more work.
+GUT say thank you | say you've got a cold | give her the list | tell her everything
+?key14 She's smiling at you, and the list is in your pocket. What do you do?
+* "I think I'm just getting a cold. Yeah, give him my name." <lie>
+  ~ just a cold | I didn't sleep well, I'm fine | must be a bug | I'm okay, just a little sick
+  = candor 0, limits 0, calm 1; gwen +1; +cold
+  GWEN neutral: Ugh, well, don't give it to me. Hey, do you have two minutes for the Harlow thing?
+  # Nobody could blame you. She was so happy, and it was right there. Now she thinks you've got a cold, and you've got the Harlow job on top of the fourteen things.
+* "Thank you. I'd need Monday off first, though." <boundary>
+  ~ that's amazing, I just need a couple days | yes, can I have a long weekend before I start | I just need a little break first | I'd love to, after a day off
+  = candor 1, limits 1; gwen +1; +monday_off
+  GWEN happy: Oh my god, of course. Take the whole Monday!
+  # You asked for something, and that's not nothing. But she thinks you want a day to celebrate, and all fourteen things are still going to be there on Tuesday.
+* "I was crying at the printer last night. I've got fourteen things, and I can do ten." <honest>
+  ~ I'm burned out and something has to go | I'm not okay, I need less work | I'm at my limit | before you do that, I'm not okay
+  = candor 3, courage 1; gwen +1; +explained
+  > She stops smiling. She takes her glasses off.
+  GWEN thoughtful: Oh. Okay, sit down.
+  GWEN tired: I used to go cry in the stairwell, like a few years ago, and I never told anybody.
+  > You talk about the stairwell for ten minutes. Then she asks if you want to take the day off. You've still got the list in your pocket, so you take it out.
+  # It was true, and it was brave, and she's been there. But you explained it, so for ten minutes it was about crying, and the list almost didn't come up.
+* Write "Bram" on a sticky note, and push it across her desk. <refuse>
+  ~ give it to somebody else | tell her to pick bram | bram wants it more than me | give him bram's name
+  = limits 2, candor 0; gwen -1; +gave_bram
+  GWEN confused: Bram? You've been asking me about this for two years.
+  > You tell her you're sure. She looks at you for a while, and then she types it in.
+  # You turned down the extra work, and that was the scary part. She still doesn't know why, and all fourteen things are still yours.
+*! Put the list on her desk, and don't say anything. <wait>
+  ~ say nothing | I can't get any words out | hand her the list | give her the piece of paper
+  = candor 3, courage 3; gwen +2
+  [show papers table]
+  > You had a whole speech ready, and you don't give it. She reads the top of it, and then she reads all fourteen.
+  GWEN thoughtful: Oh. Okay, sit down.
+  # Thandi was right. It's all on there, and there's a question at the top, and you didn't have to get one sentence right.
+--
+{cold} -> tea
+{monday_off} -> webinar
+{gave_bram} -> more_slides
+== pen
+(close GWEN)
+[show papers table]
+{weekend_four:came_in} GWEN guilty: And I had you in here on all those Saturdays.
+{explained} GWEN neutral: Just tell me what you need from me.
+{!explained} GWEN neutral: What comes off? Just tell me what to cross out.
+> You show her the four. The newsletter, the weekly report, the budget numbers, and Bram's slides. She gets her pen out.
+GWEN confused: Wait, why are you doing Bram's slides?
+{slides} > That's two people who've asked you that since last night.
+GWEN tired: Here's the thing, though. I can't cross these out and then go tell Hollis you're ready for Harlow.
+> Harlow's about six more things, all by itself. And Hollis needs a name by noon.
+? She can take four things off your list, or she can give Hollis your name. What do you tell her?
+* "Ask him if it can wait till January. I'd be ready in January." <wait>
+  ~ let's wait and see | can we decide in a few weeks | let me get through this quarter first | give me till january
+  = calm 1, candor 1; gwen +0; +stalled
+  GWEN relieved: Yeah. Yeah, okay. Let's do that.
+  {quarter} > You told Thandi the thirtieth. Now it's January.
+  # It sounds so reasonable. But she just told you he needs it by noon, so all she can do is ask, and he's going to say no.
+* "Give him my name. I'll give the newsletter to the new people." <fix>
+  ~ I can do both if you take one off | cross out the newsletter and send my name | I'll hand something off | I can make it work
+  = limits 1, judgment 1, candor 1; gwen +1; +one_off
+  GWEN hopeful: You think you could do that?
+  > You don't know. You say yes.
+  # You really want that job, and that's fair. But that's one thing off and six things on, and you were crying at fourteen.
+* "Then cross them out. Bram can have it." <act>
+  ~ take my name off, and cross them out | give it to somebody else | do the four things | I pick the list
+  = limits 3, candor 2, courage 1; gwen +1; +four
+  GWEN pained: You're sure? It's not gonna come around again for a while.
+  > You say you're sure. You're not. She crosses out all four of them.
+  # Two years, and you gave it to Bram. That cost you something, and you knew it when you said it. You've got ten things now.
+* "I think I need to see a doctor first. Then ask me again." <disclose>
+  ~ I need medical leave | I need a few weeks off | I'm not well, I need help | I need to stop for a while
+  = candor 3, courage 2; gwen +2; +doctor
+  > She gets up and closes the door. Then she comes and sits down next to you.
+  GWEN warm: Then that's what we're gonna do. Don't even worry about the list.
+  # Sometimes taking a few things off isn't enough. You said it while you still could.
+--
+{four & sundays} -> newsletter
+{four} -> ten_things
+{doctor} -> dont_answer
+-> webinar
+
+== tea
+[set office day]
+[show mug table]
+> It's lunchtime. Gwen told everybody you've got a cold, and somebody left you a cup of tea with a note that says "Feel better!" At 11:15 she gave Hollis your name.
+[THANDI enter]
+> Thandi comes by to see how it went. She reads the note.
+THANDI stern: So how's your cold?
+> Gwen's at her desk right now, eating. You've got a meeting with her every Friday at four, and she's moved it three weeks in a row.
+? You told Gwen you had a cold, and now you've got the Harlow job. What do you tell Thandi?
+* "I see her at four anyway." <wait>
+  ~ not right now, at four | I'll do it this afternoon | later today, I promise | after lunch
+  = candor 1, courage 1; thandi -1
+  > Your phone buzzes. Gwen's moving your four o'clock to next week.
+  THANDI tired: Okay. Which day next week?
+  # That was a real plan, with a real time on it. But she's moved that meeting three weeks in a row.
+* "Okay. Don't let me sit down." <act>
+  ~ go tell Gwen right now | okay, I'm going back in there | take the list to gwen | go talk to her again
+  = courage 3, candor 3; thandi +2; +went_back
+  THANDI proud: Okay, go. I'll wait right here.
+  # You said the wrong thing this morning, and you went back by lunch. Most people just stick with the cold.
+* "I'll send her the list. I took a picture of it last night." <inform>
+  ~ I'll email it to her | I'll text it to her right now | she can read it on her phone | I'll put it in writing
+  = candor 2, calm 1; thandi -1; +sent_picture
+  [show phone hand]
+  > You send it. Then you both look at your phone for a while.
+  THANDI neutral: Okay. And what time do you get out of here tonight?
+  [hide phone]
+  # It's in writing, and it's off your chest. But she thinks you've got a cold, and she's looking at a picture of a wrinkled piece of paper.
+* "You didn't see her face, though." <defend>
+  ~ I couldn't do that to her | I don't want to let her down | she's got her own stuff going on | it's not gwen's fault
+  = candor 2, courage 0; thandi -1
+  > You tell her how happy Gwen was, and that you couldn't do that to her.
+  THANDI annoyed: She's your boss! It's literally her problem.
+  # You were being nice to Gwen, and that's who you are. But she can't take anything off your list if she thinks you have a cold.
+--
+{!went_back} -> june
+
+== lunch
+[set bossoffice day]
+[GWEN sit]
+[show papers table]
+> Gwen's eating at her desk. You tell her it's not a cold, and you put the list down in front of her.
+GWEN thoughtful: Oh. Okay, sit down.
+GWEN pained: Oh, man. I already sent him your name. Like an hour ago.
+> She crosses out all four things, right then. But Hollis already told Harlow, and they're really excited about you.
+LATER: So you've got ten things, and Harlow. You go home at seven now, not ten. Thandi says it's a start.
+END You told her at lunch
+
+== newsletter
+[set office day]
+[music hopeful]
+> It's the next Wednesday, and you're leaving work at 5:30. It's still light out. On Sunday night Thandi called, and you had soup and watched TV. It's the first Sunday in a long time that you didn't throw up.
+> Bram got the Harlow job. He sent everybody an email about it, with four exclamation marks. Then he asked you for help with his slides, and you said no.
+{explained} > Gwen asks you how you're doing every morning now. You say fine, and she waits a second to see if there's more.
+{blamed_printer} [show printer]
+{blamed_printer} > Somebody finally put paper in the printer. It was you.
+[THANDI enter]
+{sorry_first} > You're taking Thandi to dinner, and you're on time.
+THANDI happy: Look at you, leaving work! So she just took all four? Like, that was it?
+YOU: Yeah. She just crossed them out.
+LATER: It's five weeks before anybody even asks what happened to the newsletter.
+END Nobody missed any of it
+
+== ten_things
+[set office day]
+[music none]
+> It's the next Wednesday, and you're leaving work at 5:30. The four things are gone, and nobody's even noticed. Bram got the Harlow job.
+[THANDI enter]
+THANDI happy: Look at you, leaving work! So she just took all four? Like, that was it?
+YOU: Yeah. She just crossed them out.
+{everybody} THANDI warm: See? And I bet everybody else is still up there.
+> She asks how you're doing, and you say good. You threw up on Sunday night. You were on the bathroom floor for an hour, and you didn't tell her that part.
+LATER: You've got ten things now, and it's a lot better. Every Sunday around six you still start to feel sick. Nobody knows about that but you.
+END You didn't tell her about Sundays
+
+== dont_answer
+[set livingroom morning]
+[music tender]
+> It's a Tuesday morning, and you're on the couch in your socks. You saw a doctor yesterday. She asked how you were doing, and you talked for twenty minutes.
+[THANDI sit]
+THANDI neutral: I've got court at one, so I'm just gonna hang out here till then. We don't have to talk or anything.
+{sundays} > She came over on Sunday night, too. You didn't throw up.
+[show phone table]
+> There's a message from Gwen. It says, "Don't answer this. Just rest."
+LATER: At noon your phone buzzes. It's Bram. He's got Harlow now, and he can't find the price list. Thandi reads it out loud, and then she puts your phone in her coat pocket.
+END You took the time off
+
+== webinar
+[set office night]
+{monday_off} > You take Monday off. You work for most of it. On Tuesday you've got fourteen things, and Harlow.
+{one_off} > The newsletter comes off, and Harlow goes on. Harlow is about six things.
+{stalled} > Hollis couldn't wait, so Gwen gave him your name after all. You tell yourself it's just till January.
+> Gwen's really nice about it. She brings you a plant. She also signs you up for a webinar about stress. It's on Thursday at seven at night, so that's one more thing.
+[GWEN exit]
+> Two weeks later it's 9:40 at night again, and Thandi's here to drive you home.
+[THANDI enter]
+THANDI thoughtful: What actually came off the list, though?
+{one_off} > You tell her the newsletter. She waits for you to say something else.
+{!one_off} > Nothing. Nothing came off.
+{monday_off} LATER: It's not too late. The list's still in your coat pocket. You can go back in there tomorrow and tell her.
+{!monday_off} LATER: It's not too late. You've still got the list, and Gwen's already read it once. You can go back in there tomorrow and put it on her desk again.
+END You've got more to do than before
+
+== more_slides
+[set office night]
+> Bram gets the Harlow job. He's so happy. He needs a lot more slides now, and he keeps asking you for them.
+> Gwen stops you by the elevator one day. "I still don't get it," she says. "You really wanted that one." You tell her it wasn't a good time.
+[show printer]
+> It's two weeks later, it's ten at night, and you're standing at the printer. Thandi doesn't even call first anymore.
+[THANDI enter]
+THANDI confused: Wait, you gave him the job, and you're STILL doing his slides?
+> It does sound pretty bad when she says it like that.
+LATER: The list's still in your coat pocket. It still says "Which four can go?" across the top. You can put it on Gwen's desk tomorrow, and you don't have to say anything.
+END You've got more to do than before
+
+== june
+{sent_picture} > At six Gwen writes back. "Feel better!!" She didn't open it.
+> You don't tell Gwen that week, or the week after that. You're really good at the Harlow job. Everybody says so.
+{sundays} > Thandi still calls every Sunday night. You tell her you're fine, and then you go throw up.
+{!sundays} > You're still throwing up most Sundays. You still haven't told anybody about that.
+LATER: Your back goes out. Then you start getting headaches. The doctor asks if there's anything going on, and you say, "No, just work."
+END You said it was a cold

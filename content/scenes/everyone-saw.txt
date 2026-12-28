@@ -1,0 +1,335 @@
+title: Everyone Saw It
+id: everyone-saw
+region: motor
+role: colleague
+level: 1
+minutes: 6
+skills: courage, candor, perspective, notice
+cast: hollis, emiko, gwen
+set: meeting, day
+notes: Somebody new gets humiliated in a meeting.
+story: Emiko | 4
+logline: Hollis is yelling at the newest person on your team about one wrong number. She'd asked you to check it.
+before: Emiko's been here about eight months, and this is the first time she's ever presented anything. Last night she sent you all fifteen pages and asked you to look them over. You wrote back, "Looks great!" You never opened it. Hollis is your boss's boss. He pretty much runs the place, and everybody's a little scared of him. That includes you.
+goal: You want to help her, and you'd really like it if nobody finds out you never looked.
+principle: Say your part out loud
+why: People are less likely to step in when there are other people around who could do it (Fischer, 2011). So somebody has to go first. And this time you've got something nobody else in there has: you know it isn't only her mistake. It takes one sentence, and nobody else can say it for you.
+takeaway: She got eleven nice texts afterward. What she needed was for somebody to say, right then, that it wasn't only her.
+mission: Think of something somebody else got blamed for that you had a part in. Tell them your part this week, in one sentence.
+ifthen: When someone's getting yelled at for something I had a part in | I'll say my part out loud before I look away
+---
+
+== start
+SPARE HOLLIS
+rude furious: Excuse me?
+huh annoyed: What?
+nice annoyed: I'm fine. I'd be better if I could read this.
+ask annoyed: I'm the one asking the questions right now.
+joke cold: Is that funny to you?
+off annoyed: What does that have to do with page four?
+quiet stern: Anybody?
+--
+[EMIKO stand]
+[HOLLIS stand]
+[GWEN sit]
+[show papers hand HOLLIS]
+[show crowd back]
+HOLLIS angry: No, hold on. Fourteen percent? It was forty last month! Can anybody read this? Cause I can't read this.
+> He's holding up page four, and you've never seen it until right now. Emiko looks over at you for about half a second. Then she looks at the floor.
+[EMIKO headdown]
+{eleven_minutes:outed} HOLLIS sarcastic: Emiko, right? With the card readers? Okay. This makes sense now.
+{eleven_minutes:at_her & !eleven_minutes:outed} HOLLIS sarcastic: Oh, you're the other one. Okay. This makes sense now.
+{eleven_minutes:nickname & !eleven_minutes:outed & !eleven_minutes:at_her} HOLLIS sarcastic: Wait, is this the one you guys call Nineteen-Eight?
+{eleven_minutes:owned & !eleven_minutes:nickname & !eleven_minutes:outed} HOLLIS sarcastic: And who approved this one? Same person?
+HOLLIS sarcastic: My granddaughter makes charts. She's six, she does them in crayon, and I can read hers.
+> There's a copy in front of everybody. You turn the page, just to look somewhere else.
+LOOK 2 Somebody starts to laugh, and then they stop. What do you notice?
+* It says forty-one on page five. ! @papers
+  = notice 3; +typo
+  # So it's a typo. She flipped two numbers, one time, in fifteen pages. You would've seen it last night in about a minute.
+* Emiko hasn't said one word this whole time. @face
+  # He hasn't let her. Every time he asks a question, he answers it himself.
+* Somebody laughed at the crayon joke. @sound
+  # They stopped right away. People laugh when they're nervous, and they're glad it's not them up there.
+* Emiko looked at you first, and then at the floor. ! @face
+  = notice 2
+  # She knows who had these pages last night. She's not going to say it, either.
+* Gwen's looking at you, not at Hollis. @face
+  # She's your boss, and she wants somebody to say something. She doesn't know about last night. She'd take anybody.
+* Hollis is smiling a little. @face
+  # He liked his own joke. It doesn't mean he's done.
+{typo} > You go back a page, to make sure. Fourteen. Then forty-one.
+{!typo} > You go back a page, and then you see it. Page four says fourteen, and page five says forty-one. She flipped two numbers around.
+GUT look at the table | yell back | say it's one number | text her later
+?12type He's right about the number, and he's not done yelling. What do you do?
+* "She sent me that last night. I told her it was fine." <own>
+  ~ that's on me | I told her it looked great | it's my fault, I was supposed to check it | she asked me to check it and I didn't | blame me, I was supposed to look at it | I never opened it | that one's mine
+  = courage 3, candor 3; emiko +3, hollis -1; +did, +owned_it
+  HOLLIS stern: Great. Then you two can fix it.
+  # He's still mad. But now it's a mistake two people made, and she's not up there with it by herself.
+* "It's a typo, Hollis. It says forty-one on the very next page." <inform>
+  ~ it's a typo | it says forty-one on page five | she flipped the numbers | it's one number, everything else is right | hollis, it's just a typo, can we go on
+  = courage 2, candor 1; emiko +1, hollis -1; +did, +corrected
+  HOLLIS annoyed: Then why doesn't it say forty-one?
+  # That's true, and it helps. Everybody knows it's only one number now. You also know how it got past you, and you left that part out.
+* "Can we talk about this after?" <boundary>
+  ~ let's talk about this in private | can we come back to this | could we take five | not in front of everybody | can we go on to the next thing
+  = courage 1, perspective 2; emiko +1; +did, +private
+  HOLLIS annoyed: No, I think everybody should see this.
+  # You tried to get her out from in front of everybody, and that's a good instinct. He said no, though, and she's still the only one who looks bad.
+*! Text Gwen under the table. "Say something." <invite>
+  ~ look at gwen | text my boss | get gwen to stop him | nudge gwen | wait for gwen to do it
+  = notice 1; emiko -1; +silent
+  [sound buzz]
+  [show phone hand GWEN]
+  > Gwen looks at her phone. Then she looks at you, and she tips her head at Hollis, like, "You say something."
+  [hide phone]
+  # She outranks you, so it makes sense that it should be her. She was thinking the same thing about you.
+--
+
+== floor
+[music tense]
+{corrected} [show papers table]
+{corrected} > He puts page four face down on the table. "One number," he says, like that's even worse.
+{owned_it} [show papers table]
+{owned_it} > He drops page four on the table, right in front of you.
+{private} > He holds it up a little higher. "Fourteen percent," he says again.
+{silent} > He goes on about page four for three more minutes. Everybody looks at the table, and so do you.
+{!owned_it} HOLLIS neutral: All right, can somebody else walk us through the rest of this? Whoever made it?
+{!owned_it} EMIKO neutral: Um, I made it.
+{!owned_it} HOLLIS neutral: Well, somebody else, then.
+{owned_it} HOLLIS neutral: All right. Since it's yours, you can walk us through the rest of it.
+> There are eleven pages left. Nobody else in here has even seen them, and that includes you.
+?key He's taking it away from her, and she's still standing up there with the clicker. What do you do?
+* "I kind of want to hear it from Emiko. She made it." <confront>
+  ~ let her finish | go ahead, emiko | I want emiko to keep going | no, emiko's doing it | it's her presentation
+  = courage 3, candor 1; emiko +2; +gave_floor, +stood_up
+  HOLLIS sarcastic: Okay. Let's all hear it from Emiko, then.
+  > He sits back with his arms crossed.
+  EMIKO nervous: Okay. Um. So, on page five...
+  # You just told your boss's boss no in front of twelve people, and she got the floor. He's going to make every one of those pages hard, though.
+* "Emiko, do you want to keep going, or do you want me to?" <ask>
+  ~ are you okay to keep going | it's up to you, emiko | do you want to stop | want me to jump in | I can do the rest if that helps
+  = perspective 2; emiko -1; +asked_her, +took_over
+  EMIKO nervous: Um. You can do it.
+  > She hands you the clicker and sits down.
+  [EMIKO sit]
+  HOLLIS relieved: Great, thank you!
+  # Anywhere else, that's a really good question. With Hollis standing there and twelve people watching, there's only one answer she can give.
+* "There isn't anybody else. She's the only one who knows it." <refuse>
+  ~ nobody else can do it | emiko knows it best, she should do it | nobody else has seen it | it has to be her | she's the one who knows the numbers
+  = courage 3, perspective 2; emiko +3; +gave_floor
+  HOLLIS stern: We've got twenty minutes.
+  > Nobody says anything. Then Gwen goes, "Go ahead, Emiko."
+  EMIKO nervous: Okay. Um. So, on page five...
+  # It doesn't sound like you're sticking up for her, and that's why it worked. You gave him a reason he could live with, and she got her presentation back.
+* "Can we stop here? She can finish it on Thursday." <deflect>
+  ~ let's do this another day | can we reschedule | let's take the rest offline | we can finish this later | let's give her some time
+  = calm 1; emiko -2; +thursday
+  HOLLIS happy: Perfect. Thursday. And somebody clean that up by then.
+  # You got her out of there, and you got her some time, and that's kind. But everybody just heard that it needs to get cleaned up, and it doesn't.
+--
+
+== hearts
+[set hallway day]
+[music none]
+[EMIKO ground]
+[EMIKO text]
+(close EMIKO)
+SPARE EMIKO
+rude hurt: Um. Okay.
+huh confused: Sorry, what?
+nice neutral: Thanks. I'm okay.
+ask neutral: I don't know. I don't really know anything right now.
+joke numb: Ha. Yeah.
+off confused: Um, what?
+quiet neutral: You don't have to say anything.
+--
+{gave_floor} > It's 11:50. Emiko got all the way to page fifteen, and then she walked out. Now she's sitting on the floor in the hallway, and her phone keeps lighting up.
+{!gave_floor} > It's 11:50. The second it was over, Emiko was out the door. Now she's sitting on the floor in the hallway, and her phone keeps lighting up.
+EMIKO neutral: I got eleven texts, and they're all from people who were in there.
+{!gave_floor} EMIKO neutral: It's mostly just hearts. Bram sent me a cat with boxing gloves on? I don't really know what that means.
+{gave_floor} EMIKO warm: But, um, thank you for letting me finish.
+{stood_up} EMIKO tired: He stopped me nine times. I counted.
+{asked_her} EMIKO neutral: You did a really good job with the rest of it, by the way.
+{asked_her} EMIKO neutral: I didn't really want you to do it, though. I just didn't know how to say that in there.
+{thursday} EMIKO neutral: It's one number, though. I fixed it already. It took, like, four seconds.
+{silent & !gave_floor} > You typed one, too, on your way out here. You haven't sent it yet.
+> Every time it buzzes, she picks it up and starts typing "I'm okay!" Then she deletes it.
+?type Eleven people texted her, and you're the only one who came out here. What do you do?
+* "He did that to me once, like, in front of Harlow." <disclose>
+  ~ he's like that with everybody | that happened to me too | I've been there | don't take it personally | he yelled at me last year
+  = candor 1; emiko -3; +me_too
+  EMIKO cold: Is he like that with Bram?
+  > You think about it. He's not.
+  # You wanted her to know she's not the only one. But then it sounds like that's how it goes in here, and she's already noticed who it doesn't happen to.
+* Bring her some water, and leave her alone for a minute. <comfort>
+  ~ get her a water and go | give her some space | bring her a coffee | let her sit by herself for a bit
+  = perspective 1, calm 1; emiko +0; +water
+  EMIKO neutral: Oh. Thanks.
+  > She holds the cup with both hands. When you look back from the end of the hallway, she's typing again.
+  # That's kind, and you didn't make her talk. You also left, and there was one thing she wanted to ask you.
+* Sit down on the floor next to her. <wait>
+  ~ sit with her | I just sit down next to her | say nothing, just sit there | sit on the floor with her for a minute
+  = perspective 3, calm 2; emiko +3; +asked, +sat
+  > You sit there for a while. Her phone stops lighting up.
+  EMIKO thoughtful: Um. Did you see it? Like, last night, when you looked?
+  # Everybody else sent her something she has to answer. You didn't, so she had a minute, and she got to the thing she really wanted to know.
+* "What do you need?" <ask>
+  ~ what would help | do you want me to do something about it | is there anything you want me to do | do you want company or do you want to be left alone | how can I help
+  = perspective 2, candor 1, courage 1; emiko +2; +asked
+  [show phone hand EMIKO]
+  [show phone floor]
+  > She puts her phone down, and she thinks about it for a really long time.
+  EMIKO thoughtful: Um. Did you see it? Like, last night, when you looked?
+  # It's the right thing to want to know. It's also a twelfth person who needs an answer from her. What she came up with was a question for you.
+{silent & !gave_floor} * "I should've said something in there. I'm sorry." <own>
+  ~ I'm sorry I didn't say anything | I froze, I'm sorry | I should have helped you | I let you down in there
+  = candor 2, courage 1; emiko +2
+  EMIKO neutral: It's okay. I mean, everybody did.
+  > You delete the heart you were going to send her.
+  # You told her what you did, and you didn't ask her to make you feel better about it. She's still sitting on the floor, though.
+--
+{eleven_minutes:safe & !water} EMIKO nervous: Hey, um, should I leave my stuff where it is?
+{eleven_minutes:safe & !water} YOU: Yeah. Leave it.
+{!asked} -> gwens_office
+
+== last_night
+(close EMIKO)
+{the_quiet_one:emails} > A few months ago you found out she'd been emailing you before every single meeting. You told yourself you'd open all of them from then on.
+? You never opened it. What do you tell her?
+* "I never opened it. I just wrote back." <honest>
+  ~ I didn't look at it | I never even opened it | I said it looked great and I didn't look | honestly, I didn't open it | no, I never looked at it, I'm sorry
+  = candor 3, courage 2; emiko -2; +told_her
+  EMIKO hurt: Oh.
+  > She looks down at her phone. Your "Looks great!" is still on there.
+  EMIKO neutral: I could've just asked Luis.
+  # She gets to be mad about that. But until now she thought two people looked at it and nobody saw it. Now she knows what really happened.
+* "I went through it really fast. I must've missed it." <deflect>
+  ~ I looked, I just didn't see it | I must have missed it | I only skimmed it | I looked at it pretty late | I didn't catch it either
+  = perspective 1; emiko +1; +fibbed
+  EMIKO neutral: Yeah. I missed it, too.
+  # It made her feel a little better, and it isn't true. Now she thinks somebody checked it, so she'll send you the next one, too.
+* "It's one number. Nobody's gonna remember it by Monday." <comfort>
+  ~ nobody's going to remember | it doesn't matter, it's one number | don't worry about it | it happens to everybody | he yells about everything
+  = calm 1; emiko -1
+  EMIKO neutral: Um. That's not what I asked, though.
+  # You're trying to make it smaller for her. She asked you a yes or no question, and she noticed that you didn't answer it.
+* "Send me the next one, too. I'll really look at it." <act>
+  ~ next time I'll check it for real | I'll look at the next one better | send me the next one and I'll go through it | I'll do better next time | let me check the next one
+  = perspective 1, candor 1; emiko -1; +told_her
+  EMIKO confused: What did you do this time?
+  # You just told her by accident. She got the rest by herself, and it would've been better coming from you.
+--
+
+== gwens_office
+[set bossoffice day]
+[GWEN sit]
+[show laptop table]
+SPARE GWEN
+rude ashamed: Okay. Fine. I deserve that.
+huh confused: What?
+nice tired: I'm fine. I'm just typing.
+ask tired: I don't know. I really don't.
+joke tired: Ha. Not today, okay?
+off confused: Wait, are we talking about the meeting?
+quiet tired: Just say it. Whatever it is.
+--
+> You can't stop thinking about it, so you go find Gwen. She's in her office, typing up the notes from the meeting.
+{gave_floor} GWEN tired: I should've said it before you did. I know.
+{!gave_floor} GWEN tired: I know, I know, okay? You don't have to say it.
+{!thursday} > On her screen it says, "Mistake on page four (Emiko)."
+{thursday} > On her screen it says, "Page four to be fixed by Thursday (Emiko)."
+? She's sending these notes to everybody who was in that room. What do you say to her?
+* "You were about to say something. Why'd you stop?" <ask>
+  ~ you just sat there | you should have stopped him | why didn't you say anything | you're his next in line | what was it you were about to say
+  = candor 2, courage 1; gwen -1
+  {!silent} GWEN ashamed: Cause you did, and I was so relieved I just sat there.
+  {silent} GWEN cold: I was waiting for somebody else to do it, same as you.
+  # You saw it, and she knows you saw it. But it doesn't change what's on her screen, and there's something about page four that only you can tell her.
+* "Can you leave page four out of it? Everybody already heard." <comfort>
+  ~ don't put any of that in there | just skip page four | can you keep her name out of it | take that part out
+  = perspective 1; gwen +1; +left_out
+  GWEN relieved: Yeah. Yeah, of course.
+  > She deletes it.
+  # You didn't want it following her around, and that's kind. But everybody already heard it. All they know is that Emiko got it wrong.
+* "Put my name on that, too. I was supposed to check it." <own>
+  ~ put my name next to hers | write that I was supposed to look at it | it was both of us, put that in there | she sent it to me first, can you write that | put me on there, I told her it was fine
+  = candor 3, judgment 2; gwen +1; +minutes
+  GWEN thoughtful: He's gonna see that, you know.
+  > She types it in anyway. She reads it back to you, and then she makes it bold.
+  # It's one line, and it goes to everybody who was in there. That includes him. Hers isn't the only name next to page four now.
+* "Can you put in there that he yelled?" <confront>
+  ~ write down what he did | he should have to say sorry | it should say he was out of line | he needs to apologize to her | put that he was wrong to yell
+  = courage 2; gwen +0; +yelled
+  GWEN thoughtful: Well, is that what she wants?
+  > You don't know. You didn't ask her that. Gwen puts, "There was a lot of energy around page four."
+  # It happened, and somebody should say so. But hers is still the only name on there, and you know why it shouldn't be.
+--
+{gave_floor & minutes & did} -> page_four
+{took_over} -> asks_for_you
+-> your_page
+
+== page_four
+[set office day]
+[music hopeful]
+[EMIKO sit]
+[sound buzz]
+> The notes go out at ten after one, and every phone in the office buzzes at the same time. One line's in bold. It says who missed it, and it's got two names in it, hers and yours.
+{told_her} > Emiko reads it twice. She's the only one in here who knows you never even opened it.
+{!told_her} > Emiko didn't know that was coming. She reads it twice.
+[show papers hand EMIKO]
+> Then she prints page four again, with a forty-one on it, and she gets on the elevator. Hollis walked out of that meeting with the wrong one.
+[EMIKO exit]
+> Nobody's really working. Everybody's looking at the elevator.
+[hide papers]
+[EMIKO enter]
+> Ten minutes later she comes back without it. He was on the phone, she tells you, so she had to say "excuse me." He looked at it for a while. Then he said, "Okay," and he went back to his call.
+> Her hands are shaking. She sits down, and she straightens the whole stack.
+[remember spoke_up]
+LATER: At five o'clock four people tell her good night, out loud. This morning all they did was text her. You're still at your desk. Hollis just sent you an invitation for eight in the morning, and it doesn't say what it's about.
+END She took page four up there herself
+
+== asks_for_you
+[set meeting day]
+[EMIKO sit]
+[HOLLIS stand]
+> It's the next week. You did such a good job finishing Emiko's presentation that now Hollis wants you to do all of them.
+HOLLIS happy: There you go! See, that's how you do a page four. Love it.
+> It's Emiko's page four. All she did was fix the one number. She's sitting in the back.
+{minutes} > Last week's notes have your name next to that mistake, right next to hers. Hollis never read them.
+{left_out} > There's nothing about page four in last week's notes. It's like it didn't happen.
+{told_her} > You told her you never opened it. She's the only one who knows.
+{fibbed} > She still thinks you looked at it that night.
+{yelled} > Gwen must've said something to him, though. He did kind of apologize to Emiko. It was in the elevator, and nobody else was there.
+{sat} > You two sat on the floor in the hallway last week. She hasn't said anything about it since.
+EMIKO neutral: You did really good.
+[remember in_the_back]
+LATER: The next one's on Tuesday. She makes it, and she sends it to you the night before. This time you open it. Every page is right.
+END You present, and Emiko sits in the back
+
+== your_page
+[set meeting day]
+[music dark]
+[EMIKO sit]
+[EMIKO headdown]
+[GWEN sit]
+[GWEN headdown]
+[HOLLIS stand]
+{thursday} > It's Thursday. Emiko called in sick, and then she came in anyway. You're doing the first half, and you're on page three.
+{!thursday} > It's the next week, and it's your turn to present. You're on page three.
+HOLLIS angry: What is this? No, seriously, can somebody tell me what I'm looking at here?
+> You look around the room for somebody to help. Everybody's looking at the table. Gwen's mouth is open a little.
+{me_too} > You told Emiko he did this to you once. Now it's twice.
+{silent} > You know what they're all thinking, because you thought it last time. Somebody else will say something.
+{corrected} > Last time you could tell him it was a typo. This time there isn't one. He just doesn't like it.
+{water} > After a minute somebody slides you a cup of water. It's Emiko. She doesn't look up.
+{owned_it} > You almost say it's your fault. It's the first thing that comes to you, and there's nothing wrong with the page.
+{private} > You think about asking him if you two can talk about it after. You already know what he'd say.
+{gave_floor} > Emiko looks up like she's about to say something. Then she looks back down.
+{told_her} > You sent Emiko this last night, and she really looked at it. She checked every number.
+{fibbed} > She still thinks you looked at hers that night.
+[remember alone]
+{minutes} LATER: After the meeting your phone starts lighting up. It's mostly hearts. Then the notes come out, and there's a line in bold that says page three was right. Emiko asked Gwen to put it in.
+{!minutes} LATER: After the meeting your phone starts lighting up. It's mostly hearts. One of them's from Emiko, and it says, "Page three was right."
+END Nobody said anything

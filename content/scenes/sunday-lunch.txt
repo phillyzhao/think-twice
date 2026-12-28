@@ -1,0 +1,465 @@
+title: Sunday Lunch
+id: sunday-lunch
+region: cingulate
+role: child
+level: 1
+minutes: 7
+skills: calm, notice, limits, empathy
+cast: mom, dad, val, nico
+set: livingroom, day
+prop: dining
+story: Nico | 2
+notes: A brother who is drinking too much. A mother who is starting to forget things.
+logline: It's Sunday lunch at your parents' house. Your brother's drinking, your sister's counting, and everybody's about to yell about a freezer.
+before: Your parents do a big lunch every other Sunday. Your little brother Nico's 27, and he lost his job at the restaurant three weeks ago. Your big sister Val lives ten minutes away from your parents, so she ends up doing everything for everybody. You haven't been over in a month.
+goal: You want to get through lunch without a fight, and you want to find out how everybody's really doing.
+principle: Pick one person
+why: You can't take care of four people at once, and when you try, all four of them get tense. If you pick one thing that matters and let the rest be a mess, you'll have enough attention left to actually notice something.
+takeaway: You couldn't take care of all four of them. You could go stand next to one.
+mission: Before your next family thing, pick one person. Give them ten real minutes, and let the rest of it go however it goes.
+ifthen: When everybody starts up at once | I'll pick one person and go stand next to them
+---
+
+== start
+SPARE MOM
+rude hurt: Not at my table, please.
+huh confused: What's that, honey?
+nice warm: Oh, you're sweet. Did you eat?
+ask neutral: Oh, I wouldn't know. You'd have to ask Val.
+joke amused: Oh, stop it, you two.
+off confused: Well, I don't know what that means.
+quiet warm: You're so quiet. Eat something.
+--
+[MOM sit]
+[DAD sit]
+[VAL sit]
+[NICO sit]
+[show dish table]
+[show plate near DAD]
+[show plate near MOM]
+[show plate near VAL]
+[show plate near NICO]
+[show wine near NICO]
+[show flowers table]
+MOM warm: Oh, there you are! So tell me, how's work?
+{nico_drinks:told_mom} MOM warm: You know Nico called me? He told me the whole thing about the battery, all by himself.
+{nico_drinks:bushes} NICO sarcastic: Oh, good, the cops are here.
+{nico_drinks:drove} VAL cold: He drove home drunk from your house. He tells it like it's a funny story.
+{nico_drinks:let_off & !nico_drinks:drove} VAL cold: So he says you told him he's fine.
+DAD stern: We could be having beef right now, if people knew how to close a freezer.
+VAL annoyed: Dad, I was in Cleveland!
+> Fifteen years ago somebody left the big one in the garage open, and half a cow went bad. He brings it up every single time.
+DAD stern: I'm not saying who, I'm just saying somebody left it open.
+NICO amused: Don't look at me, I was twelve.
+> Nico pours himself some more wine.
+? Now they're all looking at you. What do you say?
+* "What'd you do with the other half?" <ask>
+  ~ what happened to the rest of it | did you guys eat the rest | so you still had half a cow | what'd you do with the good half
+  = notice 1; dad +1, val -2; +half
+  DAD stern: We ate it! That's how I know what we lost!
+  # It sounds like a normal question. But he brings this up every single time, and you just asked him to keep going.
+* "I mean, she was in Cleveland, Dad." <defend>
+  ~ val wasn't even here | it wasn't her | leave val alone, she was in cleveland | stop picking on val
+  = candor 3, limits 2; val +2, dad -1; +sided
+  VAL relieved: Thank you!
+  DAD annoyed: Oh, so now it's two against one.
+  # Val's been waiting fifteen years for somebody to say that. Your dad's annoyed, and he'll live. You picked one person and stood next to them.
+* "Okay, it was me, I ate it, can somebody pass the potatoes?" <joke>
+  ~ I'd like to confess | I ate the whole cow | you got me, it was me | the cow forgives us
+  = calm 3, empathy 1; dad +1, val +1; +joked
+  [DAD laugh]
+  DAD amused: Half a cow! Where'd you put it?
+  # Nobody won, but everybody got to stop. With this family, that's pretty good.
+* "Wait, wasn't it you, Dad? You go out there for ice." <blame>
+  ~ dad it was you | you left it open | maybe it was you, dad | you're always in that garage
+  = candor 2; dad -2, val +1; +accused
+  DAD angry: I closed that lid! I heard it close!
+  # It's a fair guess. But he's never going to say so in front of everybody, and now he's really going.
+--
+{half} > He goes through it roast by roast. Val's looking right at you.
+{sided} > Val gives you the good piece of chicken.
+{joked} > He passes you the potatoes himself.
+{accused} > He tells you the whole layout of the garage, with his fork.
+
+== watch
+(wide)
+[show wineglass near NICO]
+[DAD armscrossed]
+MOM warm: So how's work, honey, is it good?
+> So you tell her about the guy with the stapler. She laughs so hard she has to put her fork down.
+> Nico brought the flowers. He got them at the gas station on the way over.
+LOOK 3 There's a lot going on at this table. What should you keep an eye on?
+* Your dad's telling the freezer story again. @said
+  # He tells it every single time, and he knows he does. That's just Dad.
+* Nico's glass is full again. ! @wineglass
+  = notice 2; +saw_glass
+  # That's three. He fills it when your dad's talking, because that's when nobody's looking at him.
+* Your mom asked you how work is. ! @said
+  = notice 3; +saw_mom
+  # She asked you that when you walked in, too. Same question, same smile. She doesn't know she already did it.
+* Nico got the flowers at the gas station. @flowers
+  # He never remembers until he's on the way. He's done that since high school, way before he was drinking.
+* Your mom didn't say anything about the freezer. ! @said
+  = notice 3; +saw_quiet
+  # Everybody else got louder, and she got really quiet.
+* Your dad's sitting there with his arms crossed. @body
+  # It looks like he's mad. He sits like that at the movies, too.
+
+== job
+(two DAD)
+DAD to NICO neutral: So, you find a job yet?
+NICO amused: I'm, uh, I'm kind of in between things right now.
+DAD to NICO stern: In between what, breakfast and lunch?
+> The restaurant let him go three weeks ago. Everybody laughs, and Nico laughs the loudest.
+?10 Your dad just made fun of Nico, and Nico's reaching for the wine. What do you do?
+* "Dad, that wasn't funny." <boundary>
+  ~ that's enough | dad stop | not cool dad | that was mean
+  = limits 3, candor 2; nico +2, dad -2; +told_dad
+  DAD annoyed: It was a little funny.
+  # You said it once, and you said it about the joke, not about him. He heard you. He'd be a lot louder if he hadn't.
+* "Nico, do the one about the guy who called in sick." <invite>
+  ~ nico, tell a story | you've got a funny one, right | tell them the one from work | do the sick guy story
+  = empathy 2; nico -1; +sick_guy
+  NICO embarrassed: That's, um. That's from the restaurant.
+  # He's the funny one, so you gave him something funny to do. But all his good stories are from the place that let him go.
+*! Keep eating your chicken. <withdraw>
+  ~ say nothing | stay out of it | silence | I just keep eating
+  = calm 1; nico -2; +ate
+  [NICO drink]
+  > Nico looks over at you. Then he fills his glass all the way up to the top.
+  # It's easier to stay out of it. But he looked at you first.
+* "Nico, come help me with the gravy." <deflect>
+  ~ come to the kitchen with me | help me carry something | give me a hand, nico | let's go get the gravy
+  = empathy 3, calm 3, notice 1; nico +2; +kitchen
+  [NICO stand]
+  NICO relieved: Oh, yeah, no, I'm so good at gravy.
+  # You didn't fight with your dad, and you didn't make it a big thing. You just gave Nico a reason to get up.
+--
+{kitchen} -> gravy
+{told_dad} > Nobody says anything. Nico fills his glass up, and your mom asks who wants more beans.
+{sick_guy} > He tells it anyway, and everybody laughs. Then he fills his glass up.
+{ate} > Your dad's already talking about something else.
+-> hallway
+
+== gravy
+[set kitchen day]
+[NICO enter]
+[NICO lean]
+SPARE NICO
+rude hurt: Okay, there it is. I knew it.
+huh confused: What? Dude, I can't hear you over the gravy.
+nice warm: I'm good. I'm good, I'm just hungry.
+ask amused: I don't know. Ask Val, she's got it written down.
+joke amused: Okay, okay. That was good.
+off confused: What does that have to do with anything?
+quiet nervous: Just say it. This is worse.
+--
+> The gravy's fine. It doesn't need any help, and you both know it.
+NICO amused: Wow, okay, real subtle.
+{saw_glass} > He brought his glass. He puts it behind the toaster. When he was little he used to hide his vegetables back there.
+> Whenever you ask him how he's doing, he's great. When he told you about the restaurant, you two were talking about baseball, and you hadn't asked him anything.
+{nico_drinks:said_it} NICO tired: And don't do the thing where you ask me why it's not a zero, cause I can't do that again today.
+NICO tired: Okay, just say it, cause you've got that look on your face.
+?type It's just the two of you in here, and he's waiting. What do you say?
+* "Are you okay, like, after what Dad said?" <ask>
+  ~ are you okay after that | that was rough | how are you doing | dad was kind of a jerk just now
+  = empathy 3; nico +1; +asked_okay
+  NICO amused: What, that? No, that's just Dad, that's like how he says hi.
+  # It's a kind question. But he told you he's waiting for a talk, and that's how a talk starts. So he got out of it.
+* "What happened at the restaurant?" <ask>
+  ~ why'd you lose the job | did you get fired | what happened with work | how come you're not there anymore
+  = notice 2; nico +0; +restaurant
+  NICO embarrassed: I missed a shift, and then I missed like another one, and they were like, okay, bye. It's fine, I hated it there.
+  # He told you what happened. He didn't tell you how it's going.
+* "What look? This is my face." <joke>
+  ~ I don't have a look | this is how I always look | it's just my face, man | I'm not looking at you like anything
+  = calm 3, empathy 1; nico +2; +face
+  NICO amused: That's the Val face. You've both got it.
+  # He laughed, so that's good. But he still thinks there's a speech coming, and he's not gonna tell you anything until it's over.
+* "That's three, Nico, and you know Val's counting." <inform>
+  ~ val's counting your glasses | she's watching you | maybe take it easy, they're counting | people are noticing
+  = candor 1; nico -2; +counting
+  NICO sarcastic: Oh, cool, is there like a chart?
+  # You were giving him a heads-up. What he heard is that everybody's keeping score, and now he'll hide it better.
+* "Say what? I've got nothing." <deflect>
+  ~ I needed help with the gravy | nothing, stir the gravy | no speech, I swear | I just wanted to get you out of there
+  = calm 3, empathy 3; nico +3; +stung
+  NICO warm: Oh my god, that's so much worse. If you yell at me, then I get to yell at you.
+  > He stirs the gravy for a while.
+  NICO sad: I had an interview on Thursday, and I wore the suit and everything, and I got there, and then I just sat in the car. Like, I never even went in.
+  # He was ready for a speech, and there wasn't one. So he told you the thing he was scared you'd find out.
+--
+{asked_okay} > He eats a piece of chicken off the cutting board. He doesn't look at you.
+{restaurant} > He used to brag that he never missed a shift.
+{face} > He does an impression of you doing it. It's pretty good. Then he takes his glass and goes back out there.
+{counting} > He takes his glass and goes back out there. He's standing up really straight.
+{stung} > He eats some gravy off the spoon. Then he fixes his hair in the microwave door, and he goes back out.
+[NICO exit]
+-> pie
+
+== hallway
+[set hallway day]
+[VAL enter]
+(close VAL)
+SPARE VAL
+rude cold: Wow. Okay. Very helpful.
+huh confused: What?
+nice tired: I'm fine. I'm fine! I'm always fine.
+ask annoyed: I don't know! Why does everybody always ask me?
+joke annoyed: Can you not? For like one minute?
+off confused: What does that have to do with Nico?
+quiet annoyed: Hello? Are you gonna say anything?
+--
+> You get up to get the pie, and Val grabs your arm in the hall, next to the coats. It's about Nico and the wine.
+VAL angry: That's four, I counted, and it's ten after one! You have to say something to him, cause he listens to you and he doesn't listen to me.
+? She's holding a serving spoon, and she's not letting go of your arm. What do you tell her?
+* "You're counting?" <ask>
+  ~ you counted | why are you counting | it's just wine, val | you're keeping track of his drinks
+  = calm 1; val -2; +brushed
+  VAL hurt: Well, somebody has to!
+  # You were surprised, that's all. But she's the only one who's been keeping an eye on him, and you made that the weird part.
+* "I can't, not today, Val." <refuse>
+  ~ I can't be in charge of him | it's not my job | don't put it on me | he's an adult, val | I've got my own stuff
+  = limits 2, candor 1; val -1; +not_me
+  VAL hurt: Well, I can't either! But I'm still gonna be the one who has to drive his ass home!
+  # You're allowed to say no to that. But she's not asking because she's got nothing else going on.
+* "Okay, I'll talk to him." <comply>
+  ~ I'll say something | fine, I'll do it | let me handle it | okay, leave it to me
+  = empathy 2, courage 2; val +1; +promised
+  VAL suspicious: Today? Like, today today?
+  # That's what she needed to hear. Now you have to do it, and it's not up to you if he listens.
+* "Yeah, I saw it, too." <honest>
+  ~ I've noticed too | I know, I counted | me too, I've been watching | yeah, it's a lot
+  = candor 3, empathy 3; val +2; +with_val
+  VAL tired: You saw it?
+  VAL relieved: Okay. Okay, good. I seriously thought it was just me.
+  # She didn't need you to have a plan. She needed somebody else to have seen it.
+--
+{brushed} > She goes back in there by herself.
+{not_me} > She lets go of your arm and fixes her hair in the mirror, and she goes back in smiling.
+{promised} > You say yeah, today. She makes you shake on it.
+{with_val} > She puts the spoon down on the coats. Neither of you says anything for a second, and it's kind of nice.
+
+== pie
+{!kitchen} [set kitchen day]
+[MOM enter]
+[show pie counter]
+(close MOM)
+[music tender]
+SPARE MOM
+rude hurt: Not at my table, please.
+huh confused: What's that, honey?
+nice warm: Oh, you're sweet. Did you eat?
+ask neutral: Oh, I wouldn't know. You'd have to ask Val.
+joke amused: Oh, stop it, you two.
+off confused: Well, I don't know what that means.
+quiet warm: You're so quiet. Eat something.
+--
+{kitchen} > Your mom comes in to get the pie. She opens a drawer, and then she just stands there looking into it.
+{!kitchen} > You go in the kitchen to get the pie, and your mom's in there. She's got a drawer open, and she's just standing there looking into it.
+MOM warm: Oh, there you are! So tell me, how's work?
+{saw_mom} > It's the exact same way she said it at the door.
+{half} > You can hear your dad in the other room. He's still on the short ribs.
+? That's three times today. What do you say?
+* "Mom, you asked me that already." <honest>
+  ~ I already told you | we talked about this | you've asked me three times | you already asked me that
+  = candor 2; mom -2; +corrected
+  MOM embarrassed: Oh, did I? Well, silly me.
+  # It's true. But now she's embarrassed, and next time she might just not ask you anything.
+* "It's right there, Mom, by your hand." <fix>
+  ~ the pie server's right there | is this what you're looking for | it's in front of you | here, I found it
+  = notice 2, empathy 2; mom +1; +pie_server
+  MOM amused: Oh, for heaven's sake. It's always right there.
+  # You found her the pie server. The other thing, you both walked right past.
+* "Not great, they let two people go on Friday." <honest>
+  ~ it's kind of bad right now | they're firing people | they had layoffs | honestly, I'm a little worried
+  = candor 2; mom -1; +worried
+  MOM anxious: Oh, no. Not you, though? They didn't let you go?
+  # That's the truth, and you don't usually tell her that stuff. But now she's scared, and pretty soon she's gonna ask you how work is again.
+* "It's good, so there's this guy with a stapler, right?" <lie>
+  ~ work's good, let me tell you | answer like it's the first time | it's good, listen to this one | it's great, wait till you hear this
+  = empathy 3, calm 3; mom +2; +told_again
+  [MOM laugh]
+  MOM amused: He did not! With the stapler?
+  # You told her that one an hour ago, and she loved it. She doesn't have to find that out in the middle of lunch.
+* "When's the last time you saw Dr. Feldman, Mom?" <ask>
+  ~ have you been to the doctor | are you forgetting things | are you feeling okay, mom | is something wrong
+  = notice 2; mom -1; +doctor
+  MOM suspicious: Why, do I look sick?
+  # Somebody should ask her that. But there are people waiting for pie, and you just scared her.
+--
+{corrected} > She shuts the drawer. She forgot to take the pie server out.
+{pie_server} > She cuts the pie, and she asks you if you want a big piece or a small piece. She asks you that twice, too.
+{told_again} > She laughs at all the same parts.
+{worried} > She cuts the pie, and then she asks you how work is. This time you say it's good.
+{doctor} > She cuts the pie, and she gives you the smallest piece.
+
+== cow
+[set livingroom day]
+(wide)
+[music tense]
+[DAD stand]
+[VAL stand]
+[NICO sit]
+{sided} DAD to VAL stern: Okay, so you were in Cleveland. But you came home that Easter.
+{sided} VAL to DAD furious: I was in Ohio, Dad! I was in a whole other state!
+{joked} > Your joke bought everybody about an hour. Then somebody asks if there's any ice cream.
+{half} DAD to VAL furious: That was four hundred dollars' worth of meat!
+{!accused & !sided} VAL to DAD annoyed: I was living in Cleveland! Like, how many times do I have to say I was in Cleveland?
+{!accused & !sided} DAD to VAL furious: Well, somebody was in that garage!
+{accused} > Your dad's still mad at you. He's just taking it out on Val.
+{accused} VAL to DAD annoyed: Then just say it was you! Oh my god, just say it!
+{accused} DAD to VAL furious: I closed that lid! I heard it close!
+[MOM enter]
+[show plate hand MOM]
+{told_again} > Your mom's right behind you with the plates. A minute ago she was laughing, and now she's not moving.
+{corrected} > Your mom's right behind you with the plates. She's not moving, and she won't look at you.
+{pie_server} > Your mom's right behind you with the plates and the pie server. She's not moving.
+{doctor} > Your mom's right behind you with the plates, and she's not moving. You figure it's about the doctor.
+{worried} > Your mom's right behind you with the plates, and she's not moving. You figure she's still worried about your job.
+HOLD 9 They're really yelling. Can you stay out of it for a second? | You stayed out of it. | You broke it up. | Break it up
+held:
+  = calm 3, notice 2; mom +2; +peas
+  MOM calm: It was me.
+  > Everybody stops.
+  MOM embarrassed: I went out there to get some peas, and then the phone rang, and it was my sister, and she was crying, and I just... I forgot. I never went back out there.
+  MOM ashamed: And everybody was so mad, so I thought, well, I'll just tell them next week, and then, I don't know, then it was fifteen years.
+  # You were quiet for nine seconds, and that's all she needed.
+left:
+  = calm 1
+  > You go, "Okay! Okay! Who wants pie?" and they both sit down.
+  > Your mom was about to say something. Then she just starts handing out the plates.
+  # You got them to stop yelling, and that's good. But she had her mouth open, and now it's closed.
+--
+{peas & saw_quiet} > So that's why she got so quiet before.
+{peas} DAD shocked: It was you?
+{peas & sided} VAL relieved: Thank you! I was in Cleveland!
+{peas} [NICO laugh]
+{peas & !joked & !accused} > Nico starts laughing, and then Val does, and then your dad's laughing so hard he has to sit back down.
+{peas & joked} NICO amused: Wait, so you didn't eat the cow?
+{peas & !accused} DAD amused: Fifteen years! You let me yell at everybody for fifteen years!
+{peas & !accused} MOM amused: Well, you were so loud about it!
+{peas & accused} > Everybody's laughing. Then your dad points at you.
+{peas & accused} DAD amused: And you! You told everybody it was me!
+{!peas} [show plate table]
+{!peas} [show pie table]
+{!peas} > You all eat your pie. Nobody mentions beef.
+
+== door
+[set porch day]
+(wide)
+[MOM stand]
+[show coat hand MOM]
+[NICO turnaway]
+{peas} > Then it's four o'clock, and everybody leaves at once, in four directions. Nico says he'll walk, it's only three miles, and he's already halfway down the driveway. Val's loading her car by herself. Your dad's gone out to the garage to look at the freezer. Your mom's at the door, holding out your coat. It's Val's coat.
+{!peas} > Then it's four o'clock, and nobody's really talking. Nico says he'll walk home, it's only three miles, and he's already halfway down the driveway. Val's loading her car by herself. Your dad's out in the garage, moving stuff around. Your mom's at the door, holding out your coat. It's Val's coat.
+{promised} VAL annoyed: You said today.
+{counting} > Nico hasn't said bye to you.
+{stung} > Nico's still got the gravy spoon in his back pocket.
+{sick_guy} > Nico did three more restaurant stories after that one. He looks really tired.
+{ate} > Nobody's said one word to Nico about the wine.
+{told_dad} > Your dad told Nico he was only kidding. He said it pretty quietly, on his way out to the garage.
+{with_val} > Val looks at you over the roof of her car, and then she looks at Nico.
+GUT go after Nico | help Val | stay with Mom | take a picture
+?key You can really talk to one of them before they're gone. What do you do?
+* Go after Nico. "Hey. That was four glasses. Call me tomorrow, okay?" <honest>
+  ~ talk to nico | catch up with nico | nico, call me tomorrow | tell nico I noticed | walk with nico
+  = candor 3, courage 3, empathy 1; nico +3; +to_nico
+  NICO embarrassed: It was five.
+  # You told him you saw it, and you didn't yell. And he told you the real number. He doesn't do that with anybody.
+* Go see your dad in the garage. "Ask Nico what he's been cooking. Not about the job." <fix>
+  ~ talk to dad | tell dad to go easier on nico | dad, ask him something else | go find my father
+  = perspective 3, candor 2; dad +2; +to_dad
+  DAD thoughtful: He cooks?
+  # You gave him one thing he can actually say. He wants to talk to Nico. The job's just the only thing he knows how to ask about.
+* Stay with your mom. "Can I come over on Tuesday? Just me." <invite>
+  ~ talk to mom | can I visit you this week | mom, let's have coffee | I'll come see you by myself
+  = empathy 3, notice 3; mom +3; +to_mom
+  MOM warm: Just you? On a Tuesday?
+  # You didn't bring up the coat, and you didn't bring up the rest of it. You got some time alone with her, and you can do it then.
+* Get all four of them back up on the porch for one picture. <invite>
+  ~ take a family picture | let's get one with everybody | say goodbye to everybody | hug everyone
+  = empathy 1; +to_all
+  > It takes ten minutes to get them all up there. "Say beef," your dad says.
+  # You didn't want to leave anybody out. So you got ten minutes with all four of them, and nobody told you anything.
+* Help Val load the car. "Don't drive yet. Just sit in there for ten minutes." <comfort>
+  ~ talk to val | help val | tell val to take a break | val, sit down for a second
+  = empathy 3, notice 2; val +3; +to_val
+  VAL confused: What am I supposed to do for ten minutes?
+  # She took care of everybody today, and nobody took care of her. You noticed.
+--
+{to_nico & nico>=5} -> nine
+{to_mom & mom>=2} -> tuesday
+{to_val} -> nap
+{to_dad} -> soup
+-> home
+
+== nine
+[set livingroom night]
+[sound phone]
+[NICO call]
+> It's nine o'clock. You said tomorrow, and he's calling you tonight.
+NICO nervous: Hey. So I walked by that bar on the corner, and I went in, and then I walked back out.
+NICO embarrassed: So I'm not gonna drink tomorrow. Like, that's it, that's the whole thing, I just wanted to tell somebody.
+{stung} NICO amused: Also I called that interview guy back, and I told him my battery died.
+{!stung} NICO tired: And don't tell Val yet, okay? Cause she's gonna make a chart.
+[remember quit]
+[NICO exit]
+{!peas} > You keep thinking about your mom, too, standing there with those plates. You never asked her what she was going to say.
+{peas} > You keep thinking about your mom, too, holding out the wrong coat. You didn't say anything to anybody about that.
+END He called you that night
+
+== tuesday
+[set kitchen day]
+[MOM sit]
+[show coffee table]
+[music tender]
+[show calendar wall]
+> It's Tuesday, and it's just you and your mom. She wrote it on the calendar twice.
+{worried} > Under that she wrote, "ask about work."
+{doctor} MOM embarrassed: You asked me about Dr. Feldman, and I was a little short with you, and I'm sorry about that.
+{told_again} MOM amused: Oh, tell me that one with the stapler again.
+MOM thoughtful: You know, I've been forgetting things, and I didn't want to say it in front of everybody.
+{!peas} MOM embarrassed: Oh, and the freezer, that was me, by the way. Don't tell your father.
+[show phone hand MOM]
+> She lets you sit there while she calls the doctor. She holds the phone out so you can hear, too.
+> You haven't heard from Nico since Sunday. You watched him walk off, and you picked your mom.
+[remember told_you]
+END She told you she's been forgetting things
+
+== nap
+[set livingroom evening]
+[sound phone]
+[VAL call]
+VAL embarrassed: So I fell asleep in their driveway. And then Dad's out there knocking on the window, like, he thought I was dead.
+{promised} VAL annoyed: And you never talked to him, did you? You said today.
+{!promised} VAL warm: I slept for like two hours. I can't remember the last time I did that.
+> You ask her how Nico got home. She doesn't know. She thought you knew.
+[VAL exit]
+END Val took a nap
+
+== soup
+[set livingroom evening]
+[sound phone]
+[DAD call]
+DAD neutral: What's a roux?
+> He went after Nico in the truck, and he drove him the rest of the way home. It took them an hour. It's a ten-minute drive.
+DAD thoughtful: He says you can't walk away from it or it burns. You know he knows a lot about that stuff?
+> You can hear your mom behind him, asking who's on the phone. He tells her. A minute later she asks him again.
+[DAD exit]
+END Your dad gave Nico a ride home
+
+== home
+[set livingroom evening]
+{to_nico} > You told Nico to call you tomorrow. What you get tomorrow is a thumbs up. He had a pretty bad lunch, and he doesn't want to talk about it.
+{to_mom} > Your mom did write it on the calendar. On Tuesday she calls and says she's got a headache, and maybe next week.
+{to_all} [show phone hand]
+{to_all} > It's a great picture. Everybody's smiling, and your mom's got Val's coat on. You look at it for a while, and you still don't know how any of them are doing.
+{promised & !to_nico} [show phone hand]
+{promised & !to_nico} > Then there's a text from Val. "so did you talk to him"
+[hide phone]
+{peas} > By six o'clock your dad's called your uncle Ray, the guy at the hardware store and the butcher, just to tell them who left the freezer open.
+{peas} END It was your mom the whole time
+{!to_mom} > You keep thinking about your mom standing there with those plates. She was about to say something.
+> You're all going back on the fourteenth. Your dad says this time it's beef.
+END You're all doing this again in two weeks

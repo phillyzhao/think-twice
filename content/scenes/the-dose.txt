@@ -1,0 +1,377 @@
+title: The Dose
+id: the-dose
+region: parietal
+role: parent
+level: 1
+minutes: 6
+skills: number, judgment, calm, focus
+cast: dot, remy
+set: kitchen, night
+notes: A sick child. She gets better.
+logline: It's the middle of the night, and your seven-year-old has a fever of 103. You have to get the dose right, and you're both exhausted.
+before: Dot's your daughter, and she went to bed a little warm. You and your partner, Remy, have been taking turns getting up with her all night, and you're both wiped out. Now it's worse.
+goal: You want to get the right amount of medicine into her, and then you want everybody to get some sleep.
+strict: You lean strict, so you'll want her to just open up and take it. If half of it ends up on the counter, you can't give her any more. Ten extra seconds is worth it.
+easy: You lean easygoing, so it's tempting to go along with whatever Remy says, just to keep the peace. Tonight's a good night to say "hang on" one time.
+away: You lean hands-off, so you might want to let your partner handle this one. But Remy's just as tired as you are. Stay in the kitchen until it's done.
+steady: You'll probably stay pretty calm, and that helps everybody. Just don't mix up being calm with being sure. Check the number anyway.
+principle: Have somebody else do the math too
+why: Mistakes with kids' liquid medicine are common, and mixing up the units is one of the main ways they happen. If a second person does the math alone, before they hear your answer, they can catch something you missed. And if you get two different numbers, don't pick one. Find out why.
+takeaway: Two tired people got two different numbers. That's the good part. It means you caught it.
+mission: Find the medicine you'd grab at 2 a.m. Read the label today, while you're awake, and tape the syringe to the bottle.
+ifthen: When I'm tired and I'm sure about a number | I'll ask somebody to work it out before I tell them mine
+---
+
+== start
+SPARE REMY
+rude hurt: Oh my god. Not right now.
+huh confused: What?
+nice tired: Thanks, babe.
+ask tired: I don't know. I can't even think right now.
+joke tired: Babe. It's two in the morning.
+off confused: Wait, what are you talking about?
+quiet nervous: Babe? Are you awake?
+--
+(wide)
+[DOT counter]
+[REMY pace]
+DOT confused: Why's the ceiling so big?
+> It's 2:06 in the morning, and she's burning up. The thermometer says 103.1.
+REMY afraid: A hundred and three? Is that, like, the emergency room? That's the emergency room, right? Oh my god, where's the thing? The medicine thing, the squirter. It was in the drawer.
+> Remy's your partner. {He}'s been up since five yesterday. Dot's on the counter, drinking her water and looking right at you.
+{style_strict} > The last time Dot needed medicine, you told her to quit whining and swallow it. She spit it on your shirt.
+{style_easy} > The last time Dot needed medicine, it took you forty-five minutes and two cupcakes.
+{style_away} > Remy usually does the medicine. You're not totally sure which bottle it is.
+{style_steady} > The last time Dot needed medicine, you told her it was going to taste bad. She was mad about it, and she took it.
+? Remy's opening every drawer in the kitchen and asking you things without waiting for the answers. Dot's got a fever of 103. What do you do first?
+* "You find the squirter. I'll call the nurse." <fix>
+  ~ I'll call the nurse line, you look for the medicine | you look for it, I'll call | let's call the nurse | find the medicine thing and I'll make the call
+  = calm 3, judgment 3; remy +1; +team, +inked, ^steady
+  REMY annoyed: I'm LOOKING for the squirter!
+  > But {he} quits going in circles, and {he} starts with the drawer by the stove.
+  # {He} snapped at you, and it still helped. {He} was already looking for it, and {he} can't stand still long enough to talk to a nurse right now.
+* "You call the nurse. I'll find the squirter." <fix>
+  ~ can you call the nurse, I'll look for it | you make the call and I'll find the medicine | call the nurse line, I'll get the stuff | you talk to the nurse
+  = judgment 3, calm 1; remy +0; +phoned
+  REMY afraid: Hi, um, she's really hot. What? I don't know! She was fine yesterday!
+  > You find the syringe in with the birthday candles, and then you end up taking the phone, too.
+  # Calling was the right idea. But {he}'s asking things and not waiting for the answers, and you can't talk to a nurse like that. {He}'d be better off with the drawers.
+* "You sit with her. I'll call, and I'll find the squirter." <fix>
+  ~ you hold her, I'll look | stay with dot, I've got this | I'll find it, you stay with her | you keep an eye on her and I'll get the stuff
+  = calm 2, judgment 1; remy +0; +sit, +inked
+  REMY afraid: She's so hot. Babe, feel her, she's so hot.
+  > {He}'s holding on to Dot's foot and staring at the thermometer. You look through the drawers with one hand, and you call the nurse line with the other.
+  # That was nice, and Dot likes having {him} there. But {he} can't sit still right now, and you gave {him} the job where there's nothing to do.
+* "You get her shoes. I'll start the car. We're going to the ER." <escalate>
+  ~ we're going to the ER | call 911 | get in the car | we need a doctor now | hospital, now
+  = calm 1, judgment 3; remy +1, dot -1; +shoes
+  REMY afraid: Where are her shoes? I can't find her shoes!
+  DOT crying: I don't wanna wear shoes!
+  > While {he}'s looking for the shoes, you call the nurse line to ask if you should come in.
+  # Sometimes that's exactly what you should do. Go if she's hard to wake up, or she's fighting to breathe, or her neck's stiff, or she can't keep a drink down. But you only looked at the number. Look at her too.
+* "You run a cool bath. I'll get the towels." <fix>
+  ~ let's put her in a cool bath | run a cold bath | put her in cold water | ice | get a cold washcloth all over her | cool her down fast | cold bath
+  = calm 1; dot -2; +bath
+  DOT angry: No! I don't want a bath! It's freezing!
+  > Okay, no bath. You call the nurse line instead.
+  # A lot of us got the cold bath as kids. But it makes them shiver, and shivering warms them up. Light clothes, little sips and the right medicine work better.
+--
+
+== label
+{team} > Remy finds it before the nurse even picks up. It's a little plastic syringe, and it was in with the birthday candles.
+{!team & !sit & !phoned} > You're on hold for ten minutes. Remy finds the syringe in with the birthday candles.
+{sit} > You're on hold for ten minutes. You find the syringe in with the birthday candles.
+[show phone counter]
+> The nurse asks if Dot knows where she is, if she's drinking, if she's breathing okay, and if she can touch her chin to her chest. It's all yes. Then she asks what Dot weighs, and you tell her. It's 44 pounds. She's little for seven.
+> "Okay, you can stay home," the nurse says. "For her weight, give her 240 milligrams, as long as she hasn't had any in the last four hours." Then she has to get off the phone.
+[hide phone]
+{shoes} > Remy's standing there with one shoe.
+{inked} -> ink
+
+== vanilla
+[REMY reach]
+REMY tired: Here. It's this one.
+> It's vanilla extract. You put it back and get the right bottle. It's the purple one, the grape.
+-> bottle
+
+== ink
+{team} > Remy's got the medicine out, too. There's something on the back of {his} hand, in marker. "10:05."
+{sit} > Remy's still holding on to Dot's foot. There's something on the back of {his} hand, in marker. "10:05."
+YOU: What's ten-oh-five?
+REMY ashamed: Oh my god. That's when I gave her some. I wrote it down so I wouldn't forget, and then I forgot.
+> That's more than four hours ago, cause it's 2:20 now. So she can have some.
+
+== bottle
+[show medicine table]
+> It's the bottle you opened in October, when your son, Cal, was sick. The label says 160 mg in every 5 mL. Milligrams is how much medicine. Milliliters is how much liquid.
+LOOK 2 You turn the bottle around and read the back. What else matters tonight?
+* Don't use it if the seal's broken, and it's broken. @medicine
+  # You're the one who broke it, in October. It's fine.
+* You can give it every 4 hours, up to 5 times a day. ! @medicine
+  = focus 2, notice 2; +saw_hours
+  # So you also need to know when she had it last, and who gave it to her.
+* It's for kids from 2 to 11 years old. @medicine
+  # She's seven, so that part's fine. You checked that when you bought it.
+* There's a chart, with ages and weights. ! @medicine
+  = focus 2, notice 2
+  # The age side is for an average kid. The nurse asked what she weighs.
+* See a doctor if the fever lasts more than 3 days. @medicine
+  # That's good to know later this week. Tonight's the first night.
+--
+{inked} -> sum
+
+== when
+{saw_hours} YOU: Wait, did she already have some tonight?
+{!saw_hours} DOT tired: I already had the purple one.
+{!saw_hours} > That's the one in your hand.
+[REMY headdown]
+REMY shocked: Oh my god. Yeah, I gave her some at ten, when she woke up. I told you. Didn't I tell you?
+REMY nervous: Or was it eleven? No. It was ten. I think it was ten.
+? It has to be four hours, and it's 2:20 now. Remy can't remember if it was ten or eleven. What do you do?
+* "Then she can't have any till three." <refuse>
+  ~ then we'll wait till three | let's just wait till three | wait until we know it's been long enough | three o'clock, to be safe | we'll give it to her at three
+  = judgment 3, calm 2, focus 2; dot -1; +waited, ^steady
+  DOT crying: I don't wanna wait! My head hurts!
+  > So you wait. You all sit there and look at the clock on the stove.
+  # Ten or eleven, by three o'clock it's been four hours. So nobody has to be right about it. It's forty more minutes of this, though, and she's mad at you for all of them.
+* "Dot, what was on TV when you had the purple one?" <ask>
+  ~ dot, do you remember when you had it | what were you watching when you took it | hey dot, when did you have the purple stuff | ask dot what was going on
+  = judgment 2, focus 2, calm 1; dot +1, remy +1; +asked_dot
+  DOT tired: The man dropped his whole cake.
+  REMY relieved: Oh my god, the cake guy! That was right at the beginning! That show's on at ten!
+  # She's the one who remembers stuff like that, so it was a good idea, and it was fast. You're still going by a TV show and a kid with a fever, though. Three o'clock didn't need anybody to remember anything.
+* "You said ten first. Let's go with ten." <appease>
+  ~ it was ten, you said ten | let's say ten | ten's probably right | I trust you, it was ten
+  = calm 1, judgment 1; +guess, ^easy
+  REMY nervous: Okay. Yeah. It was probably ten.
+  # You were being nice about it, and {he} probably was right. But "probably" is how a kid ends up getting two doses.
+* "Did you write it down anywhere?" <ask>
+  ~ is it written down somewhere | did you put it in your phone | you didn't write it down? | why didn't you write it down | how do you not know
+  = focus 1; remy -2; +blamed, ^strict
+  REMY angry: No, I didn't write it down! I told YOU, and you went "mm-hm"!
+  # You asked it nicely, and writing it down is a good idea for next time. But {he}'d just said "didn't I tell you?" So {he} already felt bad about it, and what {he} heard was that it's {his} fault.
+--
+{asked_dot} > So it was ten, and she can have some now.
+{waited} > At three o'clock on the dot, you get up.
+{guess} > So you're going with ten. {He} counts it on {his} fingers one more time anyway.
+{blamed} DOT sad: Stop it. It was when the man dropped his cake.
+{blamed} > That's the baking show. It's on at ten. So it was ten, and she can have some now.
+
+== sum
+CALC She needs 240 mg. The bottle says 160 mg per 5 mL, and the syringe only has mL on it. How many mL is that? | 7.5 ~0.1 | mL
+right:
+  = number 3, focus 1
+  > You fill it up to your number. You're pretty sure about it.
+wrong:
+  = number 0; +dose_off
+  > You fill it up to your number. You're pretty sure about it.
+  # 240 / 160 = 1.5, so she needs one and a half of those 5 mL amounts. 1.5 x 5 = 7.5 mL.
+--
+[REMY lean]
+> Remy's leaning on the fridge with {his} eyes closed.
+? The syringe is full, and Dot's waiting. What do you do?
+* "Here, you do it. Don't look at mine." <invite>
+  ~ can you work it out too | do the math yourself and tell me | check me, but don't look first | what do you get | you do it too, I'm not telling you what I got
+  = judgment 3, focus 2, calm 1; remy +1; +checked, ^steady
+  REMY annoyed: Are you giving me a quiz right now?
+  {dose_off} [show pizza counter]
+  {dose_off} > But {he} opens {his} eyes. {He} picks up the bottle, and {he} works it out on an old pizza box.
+  {!dose_off} > But {he} opens {his} eyes. {He} picks up the bottle, and {he} reads it for a while.
+  # {He} wasn't thrilled about it. But if you'd told {him} your number, {he} would've just said yes to it.
+* "Check me on this, babe." <invite>
+  ~ look at this with me | does this look right | that's right, right? | this is right, yeah? | tell me if I messed up | can you check this with me
+  = judgment 1, calm 1, focus 1; remy +0
+  > You go through the whole thing out loud, and you hold up the syringe.
+  REMY tired: Yeah. Looks right.
+  > {He} didn't open {his} eyes.
+  # You did ask {him} to check it, and that's a good habit. But {his} eyes were closed, and you told {him} the answer first. {He} just had to say yes.
+* "Read me the label again. I'm gonna do it one more time." <ask>
+  ~ let me check it again | I'll do the math one more time | start over from the top | read it to me and I'll do it again
+  = judgment 2, focus 2; remy +0; +reread
+  REMY tired: Okay, um. 160 in every 5. Every four hours. It's grape.
+  > You get the same number.
+  # That's better than not checking. But you did it the same way, so you got the same thing. If there's a mistake in there, you just made it twice.
+* "Go lie down, babe. I did it twice, and I got the same thing." <comfort>
+  ~ I've got it, go lie down | I did the math, go to bed | I'll handle it | you rest, it's under control | go lie down babe
+  = calm 2; remy -1; +sent
+  REMY tired: I'm not gonna go lie down. She's sick.
+  # That's really sweet. But {he}'s the only other person here who can check your math, and you just sent {him} to bed.
+--
+{checked & !dose_off} REMY thoughtful: Okay, so I got ten. What'd you get?
+{checked & dose_off} REMY thoughtful: Okay, so I got seven and a half. What'd you get?
+{sent} > {He} picks up the bottle to put it away, and then {he} stops.
+{!checked & !sent & !reread} > You're about to give it to her. Remy picks up the bottle.
+{reread} > You're about to give it to her. Remy's still looking at the bottle.
+{!checked} [REMY closer]
+{!checked & !dose_off} REMY nervous: Wait, hold on. It says ten. It says ten right here.
+{!checked & dose_off} REMY nervous: Wait, hold on. I'm getting seven and a half.
+GUT go with {hisp} | go with yours | do the smaller one | start over
+?key You got one number, Remy got a different one, and Dot's sitting right there. What do you say?
+* "Hang on. Where'd you get that one?" <ask>
+  ~ where'd you get that | show me where you got that | how'd you get that | walk me through it | say it out loud, step by step | let's look at it together | where does it say that
+  = judgment 3, calm 3, focus 2; remy +2; +solved, ^steady
+  {!dose_off} REMY annoyed: It's right on here. Six to eight years old, ten. She's seven.
+  {!dose_off} YOU: Yeah, but the nurse asked what she weighs.
+  {!dose_off} > You both look at the other side of the chart, the one with the weights. For 44 pounds it says seven and a half. That's what's in the syringe.
+  {!dose_off} REMY shocked: Oh my god.
+  {dose_off} REMY annoyed: It's 240 divided by 160. That's one and a half. So it's five, and then half of five.
+  {dose_off} > You do it with {him} this time, out loud. It's seven and a half. Yours was wrong. You squirt it down the sink and fill it again.
+  # You didn't pick one, and you didn't fight about it. One of you had a mistake in there, and it took about a minute to find it.
+* "You're the science teacher. Let's go with yours." <comply>
+  ~ okay, we'll do yours | I trust you more than me | you're better at this stuff | let's do your number
+  = calm 1; remy +0; +his_number, ^easy
+  REMY nervous: Okay. Yeah. Okay.
+  > You change it to {his} number. Neither of you knows why you got two different ones.
+  # {He} does this for a living, and you were being nice. But {he}'s been up for twenty-one hours, and you never asked where {his} number came from. If you ever think a kid got the wrong amount, call Poison Control at 1-800-222-1222, even if she looks fine.
+* "I used the nurse's number." <defend>
+  ~ I'm telling you, mine's right | I already checked it | trust me on this one | I know what I'm doing | I did the math already
+  = calm 1, judgment 1; remy -2; +insisted, ^strict
+  REMY tired: Okay. Fine. Do yours.
+  # You might even be right. But {he} got a different number for some reason, and now nobody's going to find out what it was.
+* "Let's do the smaller one. Then it can't be too much." <fix>
+  ~ just give her less to be safe | go with the lower number | the smaller one's safer | let's do less
+  = judgment 2, calm 2; remy +0; +less
+  REMY nervous: Okay. Yeah, that's probably safer.
+  # Less is safer than more, so that's not a crazy idea. But if it's too little, she can't have any more for four hours. And one of you still got it wrong, and you don't know who.
+* "I'm calling the nurse back." <act>
+  ~ let's ask the nurse | call the nurse line again | we should double check with the nurse
+  = judgment 3, calm 2, focus 1; remy +1; +called
+  [show phone counter]
+  > You're on hold for twenty-five minutes. Dot almost falls asleep sitting up.
+  > "Seven and a half," the nurse says. "You go by what she weighs, not how old she is."
+  {dose_off} > So yours was wrong. You squirt it down the sink and fill it again.
+  {!dose_off} > So yours was right the whole time.
+  [hide phone]
+  # If you can't figure it out, that's what the nurse is there for. It just took a while, and the answer was on the side of the bottle.
+--
+
+{inked} -> purple
+
+== easy_one
+(close DOT)
+{solved} > So now it's right, and you both know it. Dot opens her mouth before you even ask. She's too tired to argue.
+{!solved} > You're finally ready, and Dot opens her mouth before you even ask. She's too tired to argue.
+{style_easy} DOT suspicious: Last time I got two cupcakes.
+{style_away} DOT confused: Wait, are you doing it? You never do it.
+DOT disgust: It's still gross.
+{bath} DOT suspicious: And I'm not getting in the bath.
+-> after
+
+== purple
+(close DOT)
+[DOT coverface]
+{solved} > So now it's right, and you both know it. And Dot's got both hands over her mouth.
+{called & dose_off} > So now it's right. And Dot's got both hands over her mouth.
+{called & !dose_off} > So now you both know it's right. And Dot's got both hands over her mouth.
+{!solved & !called} > You're finally ready. And Dot's got both hands over her mouth.
+{style_easy} DOT suspicious: Last time I got two cupcakes.
+{style_away} DOT confused: Wait, are you doing it? You never do it.
+DOT suspicious: You guys always say on three, and then you go on TWO.
+{style_strict} DOT nervous: And you can't get mad.
+{style_steady} DOT annoyed: And you said no more tricks.
+? "You always say on three, and then you go on two," she says. She's not moving her hands. What do you say?
+* "You count, then." <comply>
+  ~ okay, you count, I won't go till you say three | you do the counting | you say when | this time you count | real three, I swear
+  = calm 3, judgment 3; dot +3; ^steady
+  DOT suspicious: Real three?
+  YOU: Real three.
+  > She counts really slowly. On three, she opens her mouth.
+  # She had it at ten, so she knows it's gross. She was mad about the counting, so you fixed the counting.
+* "On three, for real this time." <comfort>
+  ~ I'll go on three, for real | on three, I promise | no tricks this time | I won't go on two | this time it's really three
+  = calm 2, judgment 1; dot +0; ^easy
+  DOT suspicious: That's what you said LAST time.
+  > You go back and forth about it for a while. In the end she lets you do it.
+  # You meant it. But she's heard that one, and it was a two. It's hard to believe somebody who's holding the syringe.
+* "You hold it, then." <invite>
+  ~ you wanna hold it? go whenever you're ready | you can hold it | here, you push it | you do it, take your time | tell me when you're ready | you wanna do it yourself
+  = calm 2, judgment 1; dot +1; ^away
+  DOT proud: Okay. I'm gonna do it all by myself.
+  > She holds it for twenty minutes. She's almost ready. She's almost ready. Then she does it.
+  # In the afternoon that's a great idea. In the middle of the night, waiting till she's ready takes a really long time. And it was the counting she was mad about.
+* "It's so gross, I know." <honest>
+  ~ it's over in like one second | yes, it's disgusting, but it's quick | it's pretty bad, I know | it tastes awful, one second and it's over | yep, super gross
+  = calm 2, judgment 1; dot +0
+  DOT annoyed: I KNOW it's gross! I'm talking about the TWO!
+  > It takes a few minutes, but she lets you do it.
+  # Most of the time that's what a kid wants to hear. She just wasn't asking about the taste.
+* "Hands down, honey. One second, and we can all go to bed." <boundary>
+  ~ open your mouth now | come on, just take it | stop it and open up | hold still | open up right now
+  = calm 1; dot -2; +spilled, ^strict
+  [show spill counter]
+  > About half of it goes in. The rest goes all over the counter.
+  DOT crying: I wasn't ready! You didn't even let me be ready!
+  # You weren't mean about it, and everybody's exhausted. But now you don't know how much she got, so you can't give her any more. Waiting for her to count to three would've been a lot faster.
+--
+
+== after
+{spilled} -> counter
+{his_number & !dose_off} -> too_much
+{insisted & dose_off} -> too_much
+{blamed} -> cabinet
+{insisted} -> cabinet
+{less} -> cabinet
+{his_number} -> cabinet
+-> pizza_box
+
+== pizza_box
+[set livingroom night]
+[DOT lie]
+[REMY sit]
+[music tender]
+> An hour later Dot's fever is down to 100.9. She's almost asleep on the couch, on top of both of you.
+{checked} REMY amused: That was smart, by the way. The "don't look at mine" thing. I'm gonna start doing that with my seventh graders.
+{solved & !dose_off} REMY ashamed: I would've given her ten.
+{solved & !dose_off} YOU: You didn't, though.
+{solved & dose_off} REMY tired: I wasn't even sure about mine. I just said it.
+{called} REMY tired: I can still hear the hold music.
+{guess} REMY nervous: It was ten, though, right? It wasn't eleven?
+{guess} > You look down at {his} hand. There's something on the back of it, in marker. "10:05."
+{waited} > Then you see the back of {his} hand. There's something on it, in marker. "10:05." You both look at it for a while.
+{far_remy} > Remy falls asleep on your shoulder. That hasn't happened in a while.
+LATER: The next day you put the bottle and the syringe in a bag together, and you put a marker in there too, so whoever's up can write down what time it was.
+END You both did the math
+
+== cabinet
+[set kidroom night]
+[DOT lie]
+[REMY sit]
+> An hour later Dot's fever is down to 100.9. Remy's sitting on the edge of her bed, and you're standing in the doorway.
+{insisted} > Nobody's said sorry yet.
+{blamed & !insisted} > Nobody's said sorry yet.
+{insisted} REMY tired: I wasn't saying you're stupid, you know.
+{insisted} YOU: Yeah, I know.
+{blamed & !insisted} REMY tired: I really did tell you, you know. About the ten o'clock one.
+{blamed & !insisted} YOU: Yeah, I know.
+{blamed} > Then {he} looks at the back of {his} hand. It says "10:05," in marker. So somebody did write it down.
+{less & !blamed} REMY nervous: So which one of us was right?
+{less & !blamed} YOU: I don't know.
+{his_number & !blamed} REMY nervous: So how come you got something else?
+{his_number & !blamed} YOU: I don't know.
+LATER: A week later there's a note taped inside the cabinet, in {his} handwriting. It says 240 mg = 7.5 mL. You check it on your phone anyway, and it's right.
+END There's a note in the cabinet now
+
+== counter
+> You call the nurse back. "How much did she get?" she says. You both look at the counter.
+REMY tired: I don't know, half? Maybe half?
+> The nurse says not to give her any more for another four hours, and to call back if anything changes. So you take turns sitting up with her.
+DOT tired: I was gonna open it. You just had to wait.
+LATER: She's down to 99.8 by breakfast, and she wants pancakes. You and Remy each got about an hour of sleep.
+END Half of it went on the counter
+
+== too_much
+[set livingroom night]
+[DOT lie]
+[REMY stand]
+[music tense]
+> Twenty minutes later Dot's lying on the couch. Remy's still reading the bottle.
+{!dose_off} REMY shocked: Wait. This is by how old they are. The nurse went by what she weighs. We gave her the one for a bigger kid.
+{dose_off} REMY shocked: Okay, I did it three more times. It's seven and a half. How much did you give her?
+[show phone hand REMY]
+> You call Poison Control. They ask what she weighs and how much she got, and they're really nice about it. It's not enough to hurt her. She can't have any more until the morning, and somebody should keep an eye on her.
+{his_number} REMY ashamed: That was my number.
+{his_number} YOU: I'm the one who said let's go with it.
+{insisted} REMY tired: I'm not gonna say it.
+DOT tired: Can you guys stop looking at me?
+LATER: She's fine. She sleeps till ten. You and Remy don't sleep at all.
+END You called Poison Control

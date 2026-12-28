@@ -1,0 +1,105 @@
+title: Is This a Bad Time?
+id: quick-bad-time
+region: auditory
+role: child
+level: 1
+minutes: 2
+quick: yes
+skills: notice, judgment, calm
+cast: mom
+set: meeting, morning
+notes: A health scare in the family. Nobody dies.
+logline: Your mom calls two minutes before the biggest meeting of your month. She says it's nothing.
+before: Your parents live half an hour away, and your sister Val lives close to them. Your mom hardly ever calls you at work, because she hates to bother people. Harlow is your company's biggest customer.
+goal: You want to be nice to your mom, and you want to be off the phone when Harlow walks in.
+principle: Listen to what's behind the words
+why: Four beeps and a stop, over and over, is what a carbon monoxide alarm does. You can't see that gas or smell it. The first signs are a headache and getting really sleepy. Everybody goes outside first, and you call 911 from out there.
+takeaway: Your mom's always going to say it's nothing. Ask one more question.
+mission: Find the carbon monoxide alarm in your home and push the test button. If you don't have one, get one this week.
+ifthen: When somebody says it's nothing | I'll ask one more question before I hang up
+---
+
+== start
+SPARE MOM
+rude shocked: Well, somebody's in a mood!
+huh confused: What, honey? You're breaking up.
+nice warm: Aw, I love you, too, honey.
+ask confused: I don't know, honey.
+joke amused: Oh, stop it.
+off confused: What's that got to do with anything, honey?
+quiet confused: Honey? Are you still there?
+--
+[MOM call]
+MOM warm: Oh, good, you picked up! Is this a bad time?
+[sound smokealarm]
+> It is. Your biggest customer's on the way up in the elevator. Something's beeping on her end.
+MOM neutral: It's nothing, honey, I just can't get this thing in the hall to stop. It's been going since last night.
+? You've got about two minutes. What do you tell your mom?
+* "Is it the battery again?" <fix>
+  ~ take the battery out | it's just the battery, mom | pull the battery, I'll call you at noon | unplug it
+  = notice 0, judgment 0, calm 1; mom +1; +battery
+  MOM relieved: Oh, maybe, let me go get the chair.
+  # That's what most people would ask, and sometimes it is. But a dying battery is one little chirp about every minute. You didn't ask her what this one sounds like.
+* "Did you two sleep at all?" <ask>
+  ~ were you up all night | you must be exhausted | did it keep you awake | are you and dad okay
+  = notice 2, judgment 1, calm 1; mom +1
+  MOM neutral: Oh, we slept right through it, your father's still in bed.
+  # That was nice of you to ask, and she told you something strange. It was beeping all night long, and it didn't wake them up.
+* "What's it sound like?" <ask>
+  ~ what kind of beep | how many beeps | which one is it | wait, what's it doing
+  = notice 3, judgment 2, calm 1; mom +1
+  MOM thoughtful: It's four, and then it stops, and then it's four again.
+  # You asked one more question, and you got a real answer.
+* "Can Dad get up and look at it?" <deflect>
+  ~ ask dad to fix it | get dad | dad's good at that stuff | I'm walking into a meeting, can dad do it
+  = notice 1, judgment 2, calm 1; mom +0
+  MOM neutral: He went back to bed, he doesn't feel good.
+  # He was an electrician, so it's a good question. And he's never gone back to bed in his life.
+--
+{battery} > You can hear her drag a chair across the floor. The beeping stops.
+MOM tired: I'm gonna go lie down, we've both got this headache, and your father can't keep his eyes open.
+[sound door]
+?key Your customer's at the door, and she's about to hang up. What do you say?
+* "Mom, don't move. I'm calling 911." <act>
+  ~ I'm calling an ambulance | stay right there, I'm getting help | the fire department's coming, sit tight | don't go anywhere, I'm calling 911
+  = notice 2, judgment 2, calm 1; mom +0; +stayed
+  MOM confused: 911? Honey, it's just a beeping thing.
+  # 911 is right, and you knew something was wrong. But they're waiting for the truck inside, and that's where the problem is. Out first. Then 911.
+* "Mom, open the windows. I'll be there in thirty minutes." <act>
+  ~ open all the windows | let some air in | I'm coming over right now | I'll come by after work
+  = notice 1, judgment 1, calm 1; mom +1; +coming
+  MOM warm: You don't have to do that, honey.
+  # You're dropping everything for them, and she'll remember that. But a window isn't enough for this, and they're in there breathing it for thirty more minutes.
+* "Mom, get Dad up and go stand outside." <act>
+  ~ go outside and call 911 | get out of the house | wake dad up and get out | leave the house now, mom
+  = notice 3, judgment 3, calm 2; mom +2; +out
+  MOM confused: Outside? Honey, I'm still in my robe.
+  > You stay on the phone till you hear the front door. Then you call 911.
+  # You put it together: the beeping, two headaches, and your dad can't stay awake. She doesn't have to get it. She has to go outside.
+* "Mom, sit down and stay on the phone." <stay>
+  ~ don't hang up | keep talking to me | take an advil and sit down | stay on the line with me
+  = notice 1, judgment 0, calm 1; mom +1
+  MOM tired: I can't, honey, I'm just gonna close my eyes for a little bit.
+  # You could tell something was wrong, and you didn't want to let her go. But she's sitting down right in the middle of it.
+--
+{out & battery} -> counter
+{out} -> lawn
+
+== inside
+{stayed} [sound siren]
+{stayed} > It was the furnace. The fire department's there in nine minutes, and by then your dad can't stand up. They have to carry him out.
+{coming} > It was the furnace. When you get there, your mom's asleep in the hall, and it takes you a long time to wake your dad up.
+{!stayed & !coming} > It was the furnace. Your sister Val stops by after lunch, and she finds them. It takes her a long time to wake your dad up.
+> Your parents are in the hospital for two nights. They're both going to be okay.
+END They were still inside
+
+== lawn
+[sound siren]
+> It was the furnace. The fire department says it's good they didn't lie down.
+MOM embarrassed: There's a whole fire truck out here, and your father's asking them how it runs.
+END They were out on the lawn
+
+== counter
+[sound siren]
+> It was the furnace. They were already out on the lawn when the fire department went in. Nothing was beeping in there. The battery was on the kitchen counter.
+END The battery was on the counter

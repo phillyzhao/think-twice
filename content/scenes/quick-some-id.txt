@@ -1,0 +1,101 @@
+title: Can I See Some ID?
+id: quick-some-id
+region: occipital
+role: citizen
+level: 1
+minutes: 2
+quick: yes
+skills: notice, courage, perspective
+cast: clerk(Peg: she old glasses), man(Mr. Ellis: dark gray vest)
+set: store, evening
+notes: A Black man gets treated differently at a store counter.
+logline: You're picking up a prescription, and so is the man behind you. It should take about a minute.
+before: You come in here once a month. Peg's been working here forever, and she calls everybody "hon." You've always liked her.
+goal: You want to get home, and you want to feel okay about how you left.
+principle: Say what you saw
+why: Most of the time this isn't somebody being mean. One person gets looked up and the next one gets checked, and you only see it if you watch both. A plain "you didn't ask me that" is hard to argue with, and it doesn't call anybody a name.
+takeaway: He can't prove she didn't ask you. You can.
+mission: Next time you're done in a line, watch how the person after you gets treated.
+ifthen: When somebody gets asked for something I wasn't | I'll say out loud that nobody asked me
+---
+
+== start
+SPARE CLERK
+rude shocked: Well! There's no need for that!
+huh confused: What was that, hon?
+nice warm: Aw, thanks, hon.
+ask annoyed: I don't know, hon, I just do what it says to do.
+joke confused: Okay, hon. Do you need anything else?
+off confused: Was there something else you needed?
+quiet neutral: You okay there, hon?
+--
+CLERK warm: Last name? Okay, here you go, hon, you're all set!
+> That's Peg, at the pharmacy counter. It took her ten seconds. A man you've never seen before steps up behind you and tells her his last name, too.
+CLERK neutral: I'm gonna need to see some ID.
+[MAN reach]
+> He's already holding it out. He had it out before she asked.
+? You've got your bag, and you can go. What do you do?
+* "That's Mr. Ellis, Peg, he's in here all the time." <lie>
+  ~ I know him, he's fine | he's my neighbor | come on peg, he's a regular | I can vouch for him
+  = courage 2, notice 1, perspective 0; man -1; +vouched
+  MAN confused: Do I know you?
+  # You wanted to help, and Peg likes you. But all you know is the name he just gave her. And why does he need you to say he's okay?
+* "They started doing that this week." <lie>
+  ~ it's probably some new rule | they're just being careful | I think they have to ask | don't take it personally
+  = courage 0, notice 0, perspective 0; man -2; +excused
+  MAN neutral: Mm-hm. Is that right.
+  # You made that up so it would be less awkward. But he comes in here every month, too. He knows what's new and what isn't.
+* "How come he needs one?" <confront>
+  ~ you didn't ask me for ID | why are you asking him | why does he have to show it | that's not what you did with me
+  = courage 3, notice 2, perspective 0; man +0
+  CLERK annoyed: Because I have to check, okay?
+  # It's a fair question, and it took guts. She didn't really answer it.
+* Hold out your license. "Do I need this?" <act>
+  ~ did you need mine | do you need my ID, too | should I show you mine | you didn't check mine | here's my license
+  = courage 2, notice 3, perspective 2; man +1
+  CLERK embarrassed: Oh, no, hon, I don't need yours.
+  # You didn't have to explain it. She heard herself say it.
+--
+{vouched} > Peg looks at you, and then at him, and then at you.
+CLERK neutral: And I'm gonna need your insurance card, and can you spell that last name for me?
+MAN tired: It's all in there, it's the same as it was last month, and my bus is in five minutes.
+?key She hasn't typed anything yet. What do you do?
+* "Is your manager here?" <escalate>
+  ~ can you go get your manager | who's in charge here | I'm reporting this | I want to talk to your manager
+  = courage 2, notice 1, perspective 0; man -1
+  > "He's in the back," she says. "It'll be a few minutes."
+  # You're not wrong to want that. But he's got a bus to catch, and you just used up his five minutes.
+* "He's gonna miss his bus." <inform>
+  ~ he's in a hurry | can you speed it up | come on, he has to go | he's got five minutes
+  = courage 2, notice 1, perspective 1; man +0
+  CLERK annoyed: Well, I'm going as fast as I can, hon.
+  # You stuck up for him, and it's true. But now it's about how fast she is. It's not about why she needs all that from him.
+* "You found mine in ten seconds." <reflect>
+  ~ you found mine with just my last name | can't you just look it up like you did for me | you didn't ask me for any of that | try his last name first
+  = courage 3, notice 3, perspective 2; man +2; +spoke
+  CLERK cold: I'm just... okay, fine, Ellis, let me look.
+  # You didn't call her anything. You said what she did for you, so now she has to do it for him or say why not.
+* "Do you want me to say something?" <ask>
+  ~ should I say something to her | do you need help | are you okay with this | what do you want me to do
+  = courage 1, notice 2, perspective 1; man +0
+  MAN tired: No, I just wanna get my pills and go.
+  # A lot of the time that's a good thing to ask. But she's standing right there, so he'd have to say it in front of her.
+--
+{spoke & excused} -> old
+{spoke} -> bus
+
+== missed
+> It takes her twelve minutes. His bus goes by the window.
+CLERK warm: Good night, hon, you get home safe!
+> She's talking to you.
+END He missed his bus
+
+== bus
+> She finds it. It takes ten seconds.
+MAN thoughtful: Huh, so she can do that.
+END It took ten seconds
+
+== old
+> She finds it in ten seconds. He stops next to you on his way out.
+MAN calm: It's not a new rule.
+END It's not a new rule

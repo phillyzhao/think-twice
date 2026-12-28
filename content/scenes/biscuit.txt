@@ -1,0 +1,366 @@
+title: Biscuit
+id: biscuit
+region: insula
+role: parent
+level: 1
+minutes: 7
+skills: candor, empathy, courage
+cast: dot, doctor(Dr. Lee: scrubs black bun)
+set: livingroom, day
+notes: The death of a family dog, told to a child in plain words.
+whatif: In this one, you've got an old dog named Biscuit.
+logline: The vet's coming at four to put your dog down. Your seven-year-old thinks he just needs medicine, and nobody's told her yet.
+before: You had Biscuit for seven years before your daughter Dot was even born, and she's seven now. His kidneys stopped working, the medicine didn't help, and on Monday you and the vet decided it was time. The vet's coming to your house today at four. Dot knows he's sick. She thinks he's going to get better.
+goal: You want Dot to hear the truth from you before the vet gets there, and you want her to get to say goodbye.
+strict: You lean strict, so you'll probably just say it, and that's a good thing here. Watch out for "be a big girl," though. Tell her the truth, and then let her be as sad as she is.
+easy: You lean easygoing, so you'll want to make it sound nicer than it is. That's how she ends up thinking he's taking a nap. Say the word "die" one time, and then be as sweet about it as you want.
+away: You lean hands-off, so you're probably going to want to go do something in the kitchen. You don't need the perfect words. Just stay in the room until she runs out of questions.
+steady: You usually tell her the truth, and you'll probably get there today too. What's different is that he's your dog too. It's okay if she sees that.
+principle: Say "die," not "sleep"
+why: Little kids take words literally. "Put to sleep" can make them scared of bedtime, and "say goodbye" sounds like he's coming back. "Die" is a word they can ask you questions about. And if they see you being sad, they learn how that goes.
+takeaway: "He's going to die" was really hard to say. But it's the one she could understand.
+mission: Think of something you've been talking around with somebody. Say the real word once today, gently, and see what they ask you.
+ifthen: When a kid asks me something really big | I'll answer that one question in plain words, and then wait for the next one
+---
+
+== start
+SPARE DOT
+rude sad: That's mean.
+huh confused: What?
+nice sad: Okay.
+ask sad: I don't know.
+joke annoyed: That's not funny.
+off confused: What does that mean?
+quiet nervous: {Parent}? How come you're not saying anything?
+--
+(wide)
+[show dog floor]
+[DOT kneel]
+DOT calm: I can hear his heart! It's going like, really slow. I think he needs the pink medicine.
+> Biscuit's fourteen, and he's got about an hour left. She's listening to him with her toy stethoscope.
+DOT hopeful: Cause when I had my ear thing I took the pink medicine, and then I was all better.
+{style_strict} > When her fish died last year, you told her it was just a fish, and she still had to go to school.
+{style_easy} > When her fish died last year, you went out and got another one before she came home. Her brother Cal knows. She doesn't.
+{style_away} > When her fish died last year, you went and stood in the kitchen for a while, and you didn't bring it up. She figured it out from the empty bowl.
+{style_steady} > When her fish died last year, you told her the truth, and you told her it's okay to cry. This is a lot harder than a fish.
+DOT hopeful: So is he gonna be better by Saturday? Cause Nora's coming over.
+? The vet's coming at four to put him down. "Is he gonna be better by Saturday?" she says. What do you say?
+* "No, bug. Not by Saturday." <honest>
+  ~ no, he won't be | no sweetie, he's not gonna be better | not by saturday | no, honey, he's not getting better | no, he's not
+  = candor 3, courage 3; dot +1; +no, ^steady
+  DOT confused: What about Sunday?
+  # You didn't say all of it yet. But you said no, and it was true, and now she can ask you the next thing.
+* "The medicine's not working, bug." <honest>
+  ~ his medicine isn't working | the medicine didn't help | nothing's helping him | we tried medicine and it didn't work
+  = candor 3, courage 1; dot +0; +pink
+  DOT hopeful: Cause it's the wrong kind! He needs the pink kind!
+  # That's true, and you said it to her straight. But she already told you what she thinks about medicine. So what she heard is that he needs a different one.
+* Get down on the floor with them. "Can I listen too?" <stay>
+  ~ I sit down next to her | let me hear his heart | I get on the floor with her and biscuit | can I have a turn
+  = empathy 3, courage 1; dot +2; +floor
+  DOT proud: Okay, but you have to be really quiet. No, there. You put it right there.
+  # You got down there with the two of them, and that's a good place to be for this. You didn't answer her, though.
+* "He's fourteen, Dot." <inform>
+  ~ that's really old for a dog | he's an old dog | dogs get old | he's really old, honey | that's like a hundred in people years
+  = candor 2; dot +0; +old, ^strict
+  DOT neutral: I know. He had a birthday.
+  # You were hoping she'd put it together by herself. She's seven, so fourteen sounds great to her.
+* "The vet's coming at four. Let's see what she says." <deflect>
+  ~ we'll see | let's ask the vet | maybe, the vet's coming over | the vet's gonna take a look at him
+  = empathy 1; dot +0; +stalled, ^easy
+  DOT relieved: Oh, good. She can bring the dog kind.
+  # It's not exactly a lie. But you already know what the vet's going to do, and now Dot's looking forward to it.
+--
+{no} > You don't answer that one right away.
+{floor} > She lets you listen for a while. Then she takes it back.
+{pink} > She goes and gets the little plastic cup from when she had her ear thing. She puts it down next to him.
+{old} > She scratches him under the chin. He likes that.
+{stalled} > She gets a crayon and writes MEDISIN on a piece of paper, so she won't forget to tell the vet.
+> Nora's her best friend. Dot stops, and she looks up at you.
+DOT anxious: Nora's cat got sick, and she went to the vet and then she never came back. Is that what's happening?
+{she_didnt_tell_you:newrule} DOT suspicious: I have to show you the bad ones. So you have to tell me the bad ones too.
+{style_steady} DOT suspicious: You always just tell me stuff.
+GUT say no | say yes | hug her | leave the room
+?key Nora's cat went to the vet and never came back. "Is that what's happening?" she says. What do you say?
+* "Yeah. He's gonna die, bug. It's today." <honest>
+  ~ he's dying | yes, he's going to die today | biscuit is dying | yeah, he's really sick and he's gonna die | yes honey, that's what's happening
+  = candor 3, courage 3, empathy 2; dot +2; +said, ^steady
+  DOT confused: Like, die die? Like for real?
+  YOU: Yeah. For real.
+  DOT sad: Today? But I just got home.
+  # You said the real word. It made her sad, but she's not confused, and she can ask you about it.
+* "Yeah. Nora's cat died, and he's gonna die, too." <honest>
+  ~ that cat died, and so will he | it's the same as nora's cat, he's dying | nora's cat died and biscuit will too | yeah, same thing, they die
+  = candor 3, courage 2; dot +0; +cat
+  DOT shocked: Wait, she DIED?
+  > She thought the cat got to live at the vet's now. It takes her a while to get back to Biscuit.
+  # All of it's true, and you said the real word. But all she knew was that the cat never came back. So now she's got two of them to be sad about.
+* "We have to say goodbye to him, bug." <honest>
+  ~ we're gonna have to say goodbye to him today | today's his last day | we have to say bye to him | he's going to leave us today | it's time to say goodbye
+  = candor 2, courage 1, empathy 1; dot +1; +goodbye
+  DOT confused: Okay. When's he coming back?
+  YOU: He's not, bug. He's gonna die.
+  # That's a kind way to put it, and any grown-up would know what you meant. But she says goodbye to people every day, and then they come back.
+* "The vet's gonna put him to sleep, so he won't hurt anymore." <inform>
+  ~ he's going to go to sleep | the vet will help him sleep | we're putting him to sleep | he'll be put down | they're gonna put him to sleep today
+  = candor 1, empathy 1; dot +0; +sleep, ^easy
+  DOT relieved: Oh, good, cause he's so tired. Can he have a treat when he wakes up?
+  YOU: He's not gonna wake up, honey. He's gonna die.
+  DOT confused: From sleeping?
+  # That's how most of us say it. But she goes to sleep every night and wakes up in the morning, so she thought he would too.
+* "No, honey. That was a cat." <lie>
+  ~ no, that was something else | no, this is different | it's not the same thing | don't worry about that | no, he's gonna be fine
+  = empathy 1; dot -2; +dodged, ^away
+  > She goes back to his checkup. Then she stops.
+  DOT afraid: Why's your face like that? Is he gonna die?
+  > You nod.
+  # You wanted five more minutes of her not knowing. So she had to be the one to say it, and she's seven.
+--
+
+== cheese
+[music tender]
+(close DOT)
+{said} [DOT floor]
+{said} > She takes the stethoscope off, and she lies down right next to him.
+{goodbye} > She says "bye" to him, really quietly. Then she looks at you to see if that's how you do it.
+{cat} > She asks you if Nora knows about the cat. You tell her Nora knows.
+{dodged} > She doesn't say anything to you for a long time.
+{sleep} > She checks his eyes to see if he's sleeping.
+{!said} [DOT kneel]
+> She's got her hand on his stomach, and she's feeling it go up and down.
+DOT afraid: Um. Is it cause of the cheese?
+? "Is it cause of the cheese?" she says. What do you say?
+* "No. I give him cheese all the time." <disclose>
+  ~ it's not the cheese, I gave him cheese too | no, I feed him cheese every day | it can't be the cheese, I do it too | he gets cheese from me all the time
+  = candor 3, empathy 3; dot +2; +cheese_too
+  DOT suspicious: You're not ALLOWED to.
+  YOU: I know.
+  # If you did it too, it can't be her fault. That's a lot easier to believe than "it's not your fault."
+* "No. I gave him a whole hot dog once." <disclose>
+  ~ I've given him way worse | he ate a whole hot dog and he was fine | I gave him a hot dog on the fourth of july
+  = candor 2, empathy 1; dot -1; +hotdog, ^easy
+  DOT shocked: Is it cause of the HOT DOG?
+  > You tell her it's not the hot dog, and it's not the cheese.
+  # You were trying to get it off her, and that was nice. But she thinks something he ate one time did this. You gave her one more thing.
+* "Nothing you did made him sick, honey." <comfort>
+  ~ no, it wasn't you | no, honey, you didn't cause this | it's not your fault | nothing you did, sweetie
+  = empathy 3, candor 2; dot +1; ^steady
+  DOT nervous: What about two cheeses?
+  YOU: Nope. Not even two.
+  # That's what she needed to hear. She just had to check about the second one.
+* "What cheese?" <ask>
+  ~ when did you give him cheese | tell me about the cheese | how much cheese | wait, what cheese
+  = notice 2; dot +0
+  DOT ashamed: On Sunday. I gave him two, cause he was looking at me. And I know I'm not allowed.
+  > You tell her it wasn't the cheese. It takes you a second, though, and she's watching you the whole time.
+  # Now you know what she's been worried about. But for a second there she thought she was right.
+* "Cheese isn't good for dogs, but no. It's his kidneys." <inform>
+  ~ you're not supposed to give him cheese, but that's not it | it didn't help, but no | dogs can't have cheese, but it's his kidneys | it's his kidneys, not the cheese
+  = candor 1; dot -2; +guilty, ^strict
+  [DOT coverface]
+  DOT crying: But I gave him TWO! I gave him two whole ones!
+  # You said no, and you said why. But you said the cheese part first, and that's the only part she heard.
+--
+{guilty} > You tell her it wasn't the cheese. She nods, but she won't look at you.
+{hotdog} > She puts her ear on his stomach to check for the hot dog.
+{cheese_too} > She goes and gets him a piece out of the fridge. It's the orange kind. He eats it really, really fast.
+
+== bargain
+[DOT pace]
+> It's 3:25. Biscuit hasn't gotten up all day. Dot's walking around and around the rug.
+DOT pleading: What if they come on Saturday instead? Cause that's only three more days, and Nora didn't even get to say bye to him.
+DOT pleading: And I won't have dessert. Like I won't have any dessert until I'm ten.
+? The vet's coming at four. "What if they come on Saturday instead?" she says. What do you say?
+* "It can't be Saturday. You can call Nora, though." <refuse>
+  ~ we can't wait, but nora can say bye on the phone | let's call nora so she can say bye | no, but let's call nora | it can't be saturday, you wanna call nora?
+  = empathy 3, candor 2, courage 1; dot +2; +nora
+  DOT angry: I don't WANNA call her! I want Saturday!
+  > Then she goes and gets the phone.
+  [show phone hand DOT]
+  [DOT kneel]
+  DOT sad: Nora? You have to say bye to Biscuit. I'm putting it on his ear.
+  # You couldn't give her Saturday. But Nora was half of what she was asking for, and you could do something about that part.
+* "I'd give up dessert too. I wish it worked like that." <comfort>
+  ~ I'd trade anything too | I wish it worked like that, bug | if that worked I'd do it as well | me too, I'd never eat dessert again
+  = empathy 3, candor 2; dot +2; ^steady
+  [DOT closer]
+  DOT crying: It should! It should work like that!
+  # That's still a no. But now she knows you want the same thing she does.
+* "It has to be today, Dot." <refuse>
+  ~ no, it has to be today | it can't be saturday | we can't wait | I'm sorry, it's today
+  = candor 3, courage 1; dot +1
+  [DOT cry]
+  DOT crying: But I said till I'm TEN! That's three whole years!
+  # There's no nice way to say that one. But she can stop trying to think of a better deal now.
+* "He hurts, honey. Can you be a big girl for him?" <lecture>
+  ~ you have to be brave for him | I need you to be a big girl | be a big girl for biscuit | can you be brave for him
+  = candor 2; dot -1; ^strict
+  DOT crying: I don't WANT to be a big girl!
+  {style_strict} DOT crying: You always say that!
+  # You're right about him. But she's seven and her dog's dying, and you asked her to be a grown-up about it.
+* "Let me call the vet and ask her." <appease>
+  ~ let me ask about saturday | let me see what they say | maybe we can wait | let me see if we can move it | alright, three more days
+  = empathy 1; dot +0; ^easy
+  > You pick up the phone. Biscuit tries to get up to see what's going on, and his back legs won't do it. You put the phone down.
+  DOT sad: Never mind. He can't even get up.
+  # You both want Saturday. But he's the one who'd be hurting for three more days, and she had to be the one to say it.
+--
+{nora} > You can hear Nora through the phone. She says bye to him like ten times. His ear moves.
+
+== tears
+> Now you're about to cry. You had this dog for seven years before she was even born.
+HOLD 8 You want to go in the other room so she won't see. Can you stay here and let her see you cry? | You stayed, and she saw you cry. | You went in the kitchen. | Go in the kitchen
+held:
+  = courage 3, empathy 2; dot +2; +cried
+  > You cry. Dot looks at you for a second, and then she goes and gets the whole roll of paper towels.
+  [DOT closer]
+  DOT sad: Here. You can use as many as you want.
+  {style_strict} DOT surprised: I never saw you cry before.
+  {style_away} DOT surprised: You didn't go in the kitchen.
+  {style_steady} DOT sad: It's okay. You said it's okay to cry.
+  # She wasn't sure if this was a thing you cry about. Now she knows it is, and she saw that you're okay after.
+left:
+  = courage 1; dot -1
+  > You go in the kitchen and run the water so she can't hear you. You're in there for a few minutes.
+  DOT suspicious: Were you crying in there? Your eyes are all red.
+  {style_away} DOT sad: You always go in there.
+  {style_steady} DOT confused: But you said it's okay to cry.
+  > Then the doorbell rings, so you don't have to answer.
+  # She could tell. And now she might think it's something you're supposed to hide.
+--
+
+== four
+[sound doorbell]
+[DOCTOR enter]
+> It's four o'clock. That's Dr. Lee, the vet. She says hi to Dot, and then she sits right down on the floor next to him and opens her bag. Dot's trying to see what's in there.
+[DOCTOR kneel]
+[DOT kneel]
+DOT nervous: Do I have to go in my room?
+? The vet's here. "Do I have to go in my room?" Dot says. What do you tell her?
+* "No. He gets a shot, and then his heart stops. You can stay." <inform>
+  ~ here's what happens, and you can stay | he gets a shot and then he dies, you can be here | it won't hurt him, you can stay or go | you can stay, I'll tell you what happens
+  = candor 3, empathy 2, courage 2; dot +2; ^steady
+  DOT afraid: Does it hurt?
+  YOU: No. He's just gonna get really still.
+  DOT thoughtful: Okay. I'm gonna stay. But I might go.
+  # She couldn't decide until she knew what was going to happen. So you told her all of it.
+* "No. You can hold his paw if you want." <invite>
+  ~ it's up to you | whatever you want, sweetie | you can stay and pet him | you decide | you can be right here with him
+  = empathy 3, courage 2; dot +1; ^easy
+  DOT confused: I don't know. What are they gonna do to him?
+  > You tell her. He gets a shot, and then his heart stops, and it doesn't hurt. She thinks about it, and she takes his paw.
+  # That was a really nice thing to give her. She just couldn't pick until she knew what was going to happen.
+* "My dog died while I was at school. I still think about it." <disclose>
+  ~ I think you should stay, you're gonna be sad later if you don't | you have to say goodbye | he needs you here | you'll regret it if you don't | I wasn't there for my dog
+  = candor 2, empathy 1; dot -1
+  DOT afraid: But what if I do it wrong?
+  > Dr. Lee tells her she can't do it wrong. She can just pet him.
+  # That's true, and it's a good reason to stay. It's your reason, though. And now staying is something she could mess up.
+* "You go draw him a picture, and I'll come get you after." <fix>
+  ~ you don't need to see this | go to your room for a little while | I'll call you when it's done | go play upstairs for a bit
+  = empathy 1; dot -1; +sent, ^away
+  DOT sad: But I already drew him one yesterday.
+  [DOT exit]
+  # You're trying to protect her. But she's going to sit in there and picture it, and what she pictures is probably worse.
+--
+
+== shot
+[light golden]
+{!sent} (close DOT)
+{!sent} > Dot doesn't move. She's listening to him with her stethoscope the whole time.
+{!sent} DOT sad: It's going slow. It's going really, really slow. I can't hear it anymore.
+{!sent} > It's a toy. You can't hear anything with it. Nobody says that.
+{!sent} > Dr. Lee checks with her real one, and then she nods at you. He's dead.
+{sent} > It only takes a few minutes. You go get her, and she's been sitting on the floor right behind her door.
+{sent} [DOT enter]
+{sent} DOT sad: Is he dead now? I heard you guys saying good boy.
+{sent} > You tell her yes.
+[wait 2]
+
+== night
+[set kidroom night]
+> It's 8:30, and you're putting her to bed.
+{cried} > The paper towels are on her nightstand. She says they're for you.
+[DOT lie]
+{sent} DOT sad: I didn't even get to say bye to him.
+DOT thoughtful: Where is he right now? Like, I know the vet took his body. But where's the real him?
+? "Where's the real him?" she says. What do you tell her?
+* "I don't think anybody knows, bug." <honest>
+  ~ I don't know, bug, I really don't | nobody knows | I'm not sure | I'd like to know that too | I don't know, dot | I keep thinking about that too
+  = candor 3, empathy 2; dot +2; ^steady
+  DOT calm: Okay. If you find out, can you tell me?
+  # You didn't know, so you said you didn't know, and you stayed there with her. She was fine with that.
+* "In heaven, with a whole bunch of other dogs." <inform>
+  ~ he's in heaven with the other dogs | he's in dog heaven | he's up there with the other dogs | he went to heaven
+  = empathy 2, candor 2; dot +1
+  DOT curious: Is he allowed to have cheese there?
+  # If that's what you believe, it's a good answer. If you're just saying it so she'll go to sleep, she can usually tell.
+* "He's right here, in your heart." <comfort>
+  ~ he's always gonna be in there | he's always with you | he lives in our memories | in here | he's in our hearts now
+  = empathy 2; dot +0
+  DOT confused: But that's just where your blood goes.
+  # It's a nice thing to say. But she asked you where he is, and she's seven, so she's picturing an actual heart.
+* "Where do you think he is?" <ask>
+  ~ what do you think | where do you think he went | what do you think happens | where would you want him to be
+  = empathy 2, candor 1; dot +0; ^steady
+  DOT annoyed: I don't know. That's why I'm asking YOU.
+  # Lots of times that's a really good thing to ask. But she wants to know what you think, and she noticed you didn't say.
+* "That's a big one. Let's talk about it tomorrow." <deflect>
+  ~ we'll talk tomorrow | close your eyes | not now, bug | it's late, go to sleep
+  = calm 1; dot -2; +shushed, ^away
+  [DOT turnaway]
+  DOT sad: I was just asking.
+  # You're worn out, and it really is a big question. But she's the one who has to lie there in the dark with it.
+--
+{style_easy & !shushed} DOT suspicious: Also, Cal told me my fish is a different fish.
+{style_easy & !shushed} > You tell her Cal's right. She thinks about that for a while.
+{sleep} -> awake
+{sent} -> blanket
+{dodged} -> math
+{guilty} -> math
+{shushed} -> math
+-> mailman
+
+== mailman
+[set livingroom day]
+> It's Thursday. The mailman comes up to the house, and nobody barks at him. Biscuit always barked at him.
+> Dot goes over to the rug and gets down on her hands and knees.
+[DOT kneel]
+DOT calm: Woof. Woof woof.
+DOT neutral: Well, somebody has to do it. He always does it.
+{nora} > On Saturday Nora comes over, and she does it too.
+{cried} LATER: She barks at the mailman every day for about two weeks. When she gets sad about Biscuit, she comes and finds you, and she brings the paper towels.
+{!cried} LATER: She barks at the mailman every day for about two weeks. When she's got a question about Biscuit, she comes and asks you, cause you told her the truth about the rest of it.
+END Dot barks at the mailman now
+
+== blanket
+[set livingroom day]
+[show blanket floor]
+[DOT ground]
+> It's Thursday. His blanket's still on the living room floor, and she's sitting next to it.
+DOT sad: Bye, Biscuit.
+> She sees you standing there.
+DOT sad: I'm doing it now. Cause I was in my room.
+LATER: You sit down on the floor with her, and you say it too. You leave the blanket there till Sunday.
+END She said bye to his blanket
+
+== awake
+[DOT sit]
+> It's 1:15 in the morning, and her light's on. She's sitting up against the wall so she won't fall asleep.
+DOT afraid: I'm not tired. Cause what if I go to sleep and I don't wake up, like Biscuit?
+DOT afraid: You said she was gonna put him to sleep. And then he was dead.
+LATER: You sit on her floor and tell her he didn't go to sleep, he died, and it's not the same thing. She asks you a whole bunch of questions, and after that she can sleep.
+END She was scared to go to sleep
+
+== math
+[set classroom day]
+{!guilty} > On Friday her teacher, Ms. Okafor, comes over to you at pickup. She says Dot raised her hand in the middle of math and asked if dead means forever.
+{guilty} > On Friday her teacher, Ms. Okafor, comes over to you at pickup. She says Dot raised her hand in the middle of math and asked if cheese can kill a dog.
+[DOT shrug]
+{!guilty} DOT neutral: She said yeah. I just wanted to ask somebody else too.
+{guilty} DOT neutral: She said no. I just wanted to ask somebody else too.
+{dodged} DOT neutral: Cause first you said it was different.
+{shushed & !dodged} DOT neutral: Cause when I asked you stuff, you said tomorrow.
+{!cried & !shushed & !dodged} DOT neutral: Cause I didn't want you to go cry in the kitchen again.
+LATER: So you talk about it in the car, all of it, and she's got a lot of questions. She keeps asking for weeks. It gets easier to answer.
+END She asked her teacher too

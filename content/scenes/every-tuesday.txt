@@ -1,0 +1,295 @@
+title: Every Tuesday
+id: every-tuesday
+region: occipital
+role: citizen
+level: 1
+minutes: 6
+skills: notice, perspective, courage, empathy
+cast: man(Walter: he old beard coat), guard(Man from the bank: he uniform)
+set: street, morning
+notes: none
+logline: There's somebody you've walked past once a week for a whole year without saying a word. Today he talks to you first.
+before: You work downtown on Tuesdays. You broke your arm in August, and the cast finally came off on Friday. You always get your breakfast from the same place and walk the same way.
+goal: You want to finally do something for him, and you want it to be something he can actually use.
+principle: Ask his name, then ask what he needs
+why: In 25 experiments, trying to imagine what somebody thinks didn't make people any better at guessing it. In the last one, some of them got to ask, and that worked (Eyal, 2018). You would've brought him socks. He needed a bathroom.
+takeaway: You never would've guessed what he needed. You had to look, and then ask.
+mission: Pick one person you see all the time and never talk to. Ask their name, and tell them yours.
+ifthen: When I walk past somebody I always walk past | I'll stop, say good morning, and tell them my name
+---
+
+== start
+SPARE MAN
+rude hurt: All right. You have a good day, then.
+huh confused: Say that again? My ears aren't so good.
+nice warm: Well, thank you. That's nice of you.
+ask thoughtful: Oh, I don't know about that.
+joke amused: Ha. You're all right.
+off confused: I'm not following you.
+quiet neutral: You okay there?
+--
+[MAN sit]
+[show suitcase right]
+[show boxes right]
+[show papers hand MAN]
+(wide)
+MAN warm: Hey, look at that! You got your cast off!
+> It's the old man on the bench by the bank. He's homeless, and he's got a cardboard sign that says ANYTHING HELPS. The lettering's really nice. He's never said anything before, and neither have you.
+GUT walk faster | hand him something | look at your phone | say good morning
+? You've got two egg sandwiches, and the light's about to change. What do you do?
+* Show him your arm. "Look how skinny it got." <disclose>
+  ~ look at this | I pull up my sleeve | it's so pale, look | haha yeah, it looks so weird
+  = notice 2, empathy 2; man +1; +skinny
+  MAN amused: Ha. You're all right.
+  > The light changes, and you go. You're halfway down the block before you think of asking him his name.
+  # He laughed, and so did you. That's the most you two have ever said to each other. You still don't know who he is, though.
+* "Friday. Here, have an egg sandwich." <act>
+  ~ I give him the sandwich | yeah, finally, are you hungry | here, I bought you breakfast | you want this?
+  = empathy 2, notice 1; man +1; +egg
+  MAN neutral: Thank you. I can't eat eggs, though, they mess up my stomach.
+  > You're already crossing the street when he says it, so you kind of wave.
+  # You gave him half your breakfast. But you were already leaving, so you never found out what he'd like instead.
+* "Yeah! What's your name?" <ask>
+  ~ hi, I'm sorry I never asked your name | good morning, what's your name | hello, I'm... what's your name | hey what's your name
+  = courage 3, perspective 2; man +2; +knows
+  MAN warm: Walter. What's yours?
+  > You tell him. He says it back to himself, so he'll remember it. You offer him the extra sandwich, but he can't eat eggs.
+  # You thought you were the one who saw him every week. He's been seeing you too, and now you both know who you're nodding at.
+* "Yeah. Wait, how'd you know I had a cast?" <ask>
+  ~ have you been watching me | how do you know that | do I know you | how did you know about my arm
+  = notice 2, candor 1; man +0
+  MAN neutral: I sit here. I see everybody.
+  # You were surprised, and he answered you. But it sounded a little bit like he did something wrong, and all he did was notice you.
+--
+
+== tuesday_two
+[light morning]
+{knows} > It's the next Tuesday, and this time he waves you over.
+{skinny} > It's the next Tuesday. He sees you from half a block away, and he taps his arm.
+{!knows & !skinny} > It's the next Tuesday. The light's red, so you're stuck standing right next to him, and you say good morning.
+{knows} MAN playful: There you are! How's the arm?
+{skinny} MAN playful: There you are! How's the arm?
+{!knows} MAN neutral: I'm Walter, by the way.
+{egg} MAN amused: You didn't bring me eggs again, did you?
+> You just came out of the coffee place on the corner. There's a new sign on their door that says NO LARGE BAGS.
+> He keeps looking at the library across the street, and then back at his suitcase and his boxes. That's everything he owns.
+? You've got a few minutes before work. What do you say to him?
+* "It's supposed to freeze tonight. You got warm socks?" <fix>
+  ~ do you need warm clothes | I'll bring you a coat | I can get you some supplies | what about gloves | do you need a blanket
+  = empathy 2, perspective 0; man +0; +socks
+  MAN calm: I got so many socks. Everybody brings me socks.
+  # You were looking out for him, and it's what everybody else thought of too.
+* "What would you get, if you had ten bucks right now?" <ask>
+  ~ what do you need | is there anything you need | what would be useful right now | what would help
+  = empathy 2, perspective 2; man +1
+  MAN calm: No, no, I'm all right. Thank you, though.
+  # You asked him, and you didn't guess, and that's more than most people do. But he figured you were offering him money, so he said what he always says.
+* "What's at the library?" <reflect>
+  ~ you keep looking at the library | are you waiting for the library | do you need to go over there | is something wrong over there
+  = notice 3, perspective 3; man +3; +asked
+  MAN embarrassed: Honestly, I gotta go to the bathroom. The library's about to open, but they won't let me bring my stuff in there.
+  # You never would've guessed that. You saw him looking, and you asked about it.
+* "Did you do that sign yourself? Where'd you learn to do letters like that?" <praise-person>
+  ~ your sign is really nice | who did the lettering | are you an artist or something | how'd you end up out here
+  = notice 2, perspective 1; man +1; +sign
+  MAN neutral: It's kind of a long story.
+  > He isn't even looking at you. He's looking at the library.
+  # Nobody ever asks him that, and any other morning you'd be there for an hour. But something's bugging him right now, and you talked right past it.
+--
+{!asked & !sign} > He looks at the library again.
+{!asked} MAN embarrassed: Are you in a hurry? I gotta go to the bathroom over there, and they won't let me bring my stuff in.
+
+== cart
+? He needs somebody to stay with his things. It's 8:09, and you've got a meeting at 8:30. What do you say?
+* "The coffee place has one. You could take your stuff in there." <fix>
+  ~ they'll let you use theirs on the corner | go to the coffee shop | the coffee place has a bathroom | try the coffee shop on the corner
+  = perspective 1, empathy 1; man +0; +left_him
+  MAN calm: No, that's all right. You go on.
+  # You were trying to find him one where he doesn't need anybody. But you walked past that sign five minutes ago. No large bags.
+* "Yeah, go. I got it." <act>
+  ~ sure, take your time | I'll watch it | no problem, go ahead | I'll stand here | go I got it
+  = empathy 3, courage 2; man +3
+  MAN relieved: If the guy from the bank comes out, don't let him move it. He always says he's just moving it.
+  # That's everything he owns, and he left it with you. He probably doesn't get to do that very often.
+* "Okay. What's in it, in case somebody asks?" <ask>
+  ~ is there anything illegal in there | what do you keep in there | is it safe | what if somebody asks about it
+  = judgment 2, candor 2; man +0; +inside
+  MAN neutral: It's my tent and my clothes and some paint. You wanna look?
+  YOU: No, no. It's fine. Go ahead, I'll watch it.
+  # He had to list everything he owns before he could go to the bathroom. But if somebody does ask you, now you know.
+* "I've got till 8:20. Go." <boundary>
+  ~ I have to leave at 8:20, can you be quick | okay, but I've got a meeting | only if you hurry | I can give you ten minutes
+  = candor 2, courage 2; man +1; +rushed
+  MAN relieved: If the guy from the bank comes out, don't let him move it. He always says he's just moving it.
+  # You told him what you've really got, and it's enough. He's gonna hurry now, though, and he's not very good at hurrying.
+--
+{left_him} -> crosswalk
+
+== stool
+[MAN exit]
+[music light]
+{!rushed} > He crosses the street. You feel weird just standing there, so you sit down in his spot.
+{rushed} > He crosses the street as fast as he can, and that's not very fast. You feel weird just standing there, so you sit down in his spot.
+HOLD 10 Can you keep an eye on his things for a few minutes, and not look at your phone? | You kept your eyes on it. | You checked your phone. | Check your phone
+held:
+  = notice 3, focus 2, perspective 3; +seen
+  > People walk around you without looking at you. A woman from your own office comes by. She looks at the sign, and then at the boxes, and then she looks away. She doesn't even notice it's you.
+  # She wasn't trying to be mean. She saw the sign and stopped looking, so she never saw it was you. You did the same thing to Walter for a year.
+left:
+  = notice 1
+  > You check your email. There's nothing important in there.
+  # It's what everybody does when they have to sit still. But you looked away, and that's when things happen.
+--
+-> guard
+
+== crosswalk
+[MAN exit]
+> He ties the suitcase to the bench with a piece of rope, and he goes in as fast as he can. You're waiting at the crosswalk when somebody in a uniform comes out of the bank. So you go back.
+
+== guard
+[music tense]
+[GUARD enter]
+{seen} > A man in a uniform comes out of the bank. You see him before he sees you.
+{!seen & !left_him} > When you look up, there's a man in a bank uniform with his hand on Walter's suitcase.
+> There's a sign on the wall right behind him. It says UNATTENDED ITEMS WILL BE REMOVED.
+GUARD neutral: Morning. Is this yours?
+?key Walter won't be back for a few more minutes. What do you say to the man from the bank?
+* "It's Walter's. He's in the bathroom, he'll be two minutes." <honest>
+  ~ it belongs to the man who sits here | it's not mine, but he's coming back | he went to the library for a minute | no, it's not mine
+  = candor 2, empathy 1, judgment 0; man -2; +lost
+  GUARD neutral: So nobody's with it. Okay. I'm just gonna move it around back.
+  > He's really polite about it. He unhooks the boxes and rolls it all away while you're still talking.
+  # You told him the truth, and it was reasonable. But the truth is what he needed. If it isn't yours, then nobody's with it, and he's got a sign that says he can take it.
+* Put your hand on the suitcase. "You're not taking this." <confront>
+  ~ get your hands off that | leave it alone | you can't take that | hey, don't touch that, it's all he's got
+  = courage 2, judgment 0; man -1; +lost
+  GUARD stern: Okay, I'm gonna need you to step back.
+  > He says something into his radio, and another guy comes out. The two of them roll it around back, and you can't do anything about it.
+  # You stuck up for Walter, and that took guts. But this guy's got a radio and a rule, and you gave him a reason to use both.
+* "Yeah, it's mine." <lie>
+  ~ it's mine | that's my stuff | yes, it belongs to me | yep, all mine
+  = judgment 3, courage 3; man +3; +kept, +mine
+  {inside} GUARD suspicious: Yeah? What's in it?
+  {inside} YOU: My tent and my clothes and some paint.
+  {!inside} > He looks at your shoes, and then at your work bag.
+  GUARD cold: Okay. Well, you can't be here all day.
+  > He goes back in. He doesn't say "have a good one."
+  # It wasn't true, and it's the one thing he couldn't argue with. For about a minute he looked at you the way people look at Walter.
+* "Can you give him ten minutes? I'll move it myself." <ask>
+  ~ can you wait a little | please, just a few minutes | I'll take care of it, give me a second | we'll be gone in ten minutes
+  = judgment 2, empathy 2; man +1; +kept
+  GUARD annoyed: You've got five. I've got customers coming in.
+  > So you push it halfway down the block yourself. It's a lot heavier than it looks.
+  # It worked, and you didn't have to fight or lie. But now you're half a block away, and Walter's gonna come out and see an empty bench.
+--
+[GUARD exit]
+
+== back
+[MAN enter]
+{kept & !mine} > When Walter comes out, he sees the empty bench first. He stops in the middle of the street. Then he sees you waving from down the block.
+{kept & !rushed} [show newspaper hand MAN]
+{kept & !rushed} > He washed his face, and he's got a newspaper. You're gonna make your meeting.
+{kept & rushed} > He's out of breath, and his face is still dirty. He didn't stop to wash it. It's only 8:14.
+{kept & seen} MAN amused: They walk right around you, don't they? Like you're not even there.
+{kept} MAN amused: Did the guy from the bank come out and say he was just moving it?
+{kept & !mine} YOU: He did. He gave me five minutes, so I moved it myself.
+{mine} YOU: He did. I told him it was mine.
+{mine} MAN happy: Ha! And he believed you?
+{lost} [hide suitcase]
+{lost} [hide boxes]
+{lost} MAN afraid: Where is it? Where's my stuff?
+{lost} > It takes you half an hour to find it. It's behind the bank, next to the dumpsters, and one of the boxes isn't there anymore.
+{lost} MAN numb: They got the little one. My little box is gone.
+{lost} > He won't tell you what was in it. You never make it to your meeting.
+
+== tuesday_five
+[weather rain]
+[music tender]
+[MAN sit]
+(close MAN)
+{kept & !left_him} > It's November now, and it's pouring. You watch his things every Tuesday. You sit in his spot, and he goes to the library.
+{kept & left_him} > It's November now, and it's pouring. You say hi to each other every Tuesday. He's never asked you to watch his things again.
+{lost} > It's November now, and it's pouring. He still says good morning to you. But he doesn't go to the library anymore. He just holds it.
+MAN tired: So the city's clearing everybody out of here Thursday. Whatever we can't carry, they throw it out.
+{seen & kept} MAN amused: You're gonna have to find someplace else to sit.
+?type In two days he can't be here anymore. What do you say?
+* "I'm calling the mayor's office. What time on Thursday?" <confront>
+  ~ what, they can't do that | I'll make some calls | somebody has to stop them | I'm going to post about this
+  = courage 2, perspective 0; man +0; +mayor
+  MAN amused: You tell the mayor I said hi.
+  # You should call. It might even help somebody. But he has to be somewhere else in two days, and a phone call won't fix that by Thursday.
+{!lost} * "Is there anything in there you really can't lose?" <ask>
+  ~ can I keep something safe for you | I could store something | do you want me to look after anything | do you want me to hold on to anything
+  = empathy 3, perspective 3; man +2; +offered
+  {!left_him} > He thinks about it. Then he opens the little box. It's full of paintbrushes, and they're all really clean.
+  {!left_him} MAN stern: I painted signs for thirty-one years, so you gotta keep them flat or it ruins the bristles.
+  {!left_him} MAN calm: I'll be at Saint Anne's, over on Fourth. You bring them there. Go around the back.
+  {left_him} > He puts his hand on the little box, and he thinks about it for a while.
+  {left_him} MAN calm: No, that's all right. You go on.
+  # You didn't guess what he needs this time. You asked him what he can't lose, and whether he tells you depends on what you did the last time he asked you for something.
+{lost} * "Is there anything in there you really can't lose?" <ask>
+  ~ can I keep something safe for you | I could store something | do you want me to look after anything | do you want me to hold on to anything
+  = empathy 2, perspective 1; man +0; +offered
+  MAN tired: There was.
+  > He means the little box. It had his brushes in it. He painted signs for thirty-one years.
+  # It's the right question, and it's too late for it. They took that one behind the bank.
+* "Where do I find you on Friday?" <ask>
+  ~ where will you go | where can I find you | how do I find you after that | so where are you gonna go
+  = perspective 2, notice 2, empathy 1; man +2; +where
+  MAN thoughtful: Probably Saint Anne's, over on Fourth. You gotta go around the back, they let you sit on the steps back there.
+  > St. Anne's is a church. It's about six blocks from here.
+  # He already had a plan. You asked the one thing you need to know if you want to see him again.
+* "I've got a couch. It's yours till Sunday." <invite>
+  ~ I have a couch | come to my place | you could stay with me for a while | stay at my house
+  = empathy 3, limits 0; man +1; +couch
+  MAN warm: Oh, no. No, I couldn't do that. That's really nice of you, though.
+  # You said it before you thought about it, and he could tell, so he let you off the hook. It's okay to offer something smaller that you can really do.
+--
+
+== last_tuesday
+[set street morning snow]
+> It's the next Tuesday, and it's snowing. The bench is empty. There's no suitcase, no sign, and no Walter.
+{offered & kept & !left_him} -> menu
+{where} -> anne
+-> gone
+
+== menu
+[set street day snow]
+[music hopeful]
+[MAN stand]
+[MAN write]
+[show sign left]
+> His brushes have been on top of your fridge all week, lying flat. On your lunch break you walk them over to St. Anne's. It's a church, and he's out back, painting a menu for the coffee truck.
+MAN happy: Look who it is! Come here, come here. Does that N look straight to you?
+> He's been doing it with a brush from the dollar store. He opens his box before he says anything else.
+MAN proud: You kept them flat! Look at that, they're perfect.
+{mine} MAN amused: That guy from the bank came by here. I told him all this stuff was yours.
+{sign} > You ask him again where he learned to do letters like that. He's got time now, and it really is a long story.
+LATER: When he's done, he signs it at the bottom, really small. "W. Hale." You knew him for a year, and that's the first time you ever heard his last name.
+END He signed it at the bottom
+
+== anne
+[set street day snow]
+[MAN sit]
+[show newspaper hand MAN]
+> On your lunch break you walk over to St. Anne's and go around the back, like he said. He's sitting on the steps reading a newspaper.
+[show suitcase left]
+{lost} > He's still got the suitcase. There's a piece of cardboard next to him with nothing on it yet.
+{!lost} > He's got the suitcase with him, and one box. They threw out the rest.
+MAN surprised: Well, look at that, you actually came.
+{sign} > You ask him about his sign again. This time you get the whole story, and it takes up your whole lunch break.
+LATER: Some weeks he's there and some weeks he isn't. It's six blocks out of your way, so you leave the house ten minutes early on Tuesdays now.
+END You leave ten minutes early now
+
+== gone
+{mayor} > You did call the city. A nice woman took your name and said somebody would get back to you.
+{couch} > You keep thinking about the couch. You never even told him where you live.
+{offered & kept} > You keep thinking about how long he looked at that box before he said no.
+{offered & lost} > You went back behind the bank and looked for the little box. It wasn't there.
+{sign} > You never did get to hear the long story about his sign.
+{socks} > You buy socks anyway. You keep them in your work bag, just in case.
+> You go back a few more times. You ask the guy at the coffee truck about "the homeless man who used to sit here." He says, "Which one?"
+{knows} > Nobody asks about your arm anymore.
+{skinny} > Nobody asks about your arm anymore.
+LATER: You read every cardboard sign you walk past now. None of them are his. You saw him every Tuesday for a year, and you don't even know his last name.
+END You don't know his last name

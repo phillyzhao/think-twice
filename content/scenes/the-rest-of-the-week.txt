@@ -1,0 +1,381 @@
+title: You've Been Good All Week
+id: the-rest-of-the-week
+region: cingulate
+role: parent
+level: 1
+minutes: 6
+skills: calm, repair, limits, empathy
+cast: dot
+set: kitchen, evening
+notes: A parent who may yell at a kid, and a kid who takes it personally.
+logline: You've been patient all week. It's Thursday, you've got nothing left, and your daughter wants to show you something.
+before: Dot's your daughter, and she's seven. You've been really good this week. On Monday she cut her own bangs, and you stayed calm. On Tuesday she called you boring, and you stayed calm. Tonight you've got a headache and way too much work.
+goal: You want to get through tonight. And if you lose it, you want to know how to come back from it.
+caution: Yelling and big punishments usually aren't the best way to go. The American Academy of Pediatrics says yelling at kids barely works in the short run and doesn't work in the long run. But every parent yells sometimes, and it isn't the end of the world. What matters most is what you do in the next ten minutes.
+strict: You lean strict, so when you're tired you might reach for a punishment. It was an accident. She can help you clean it up, and that's enough.
+easy: You lean easygoing, so if you yell you'll probably feel so bad that you let her off the hook for everything. Say sorry, and still hand her a towel.
+away: You lean hands-off, so you might send her away until it's over. That's fine for two minutes. Then go find her.
+steady: You're usually the calm one, so it's going to feel awful if you lose it. You didn't ruin anything. She needs to see how you say sorry.
+principle: Say sorry without a "but"
+why: Nobody stays calm all the time, and kids don't need that. When people rated apologies, saying plainly that it was your fault counted the most (Lewicki, 2016). When you do that, she also finds out how a person says sorry.
+takeaway: One bad minute doesn't undo a good week. She'll remember how you fixed it.
+mission: If you snapped at somebody this week, go say sorry in one sentence. No "but."
+ifthen: When I yell at my kid | I'll go find them and say "I'm sorry I yelled" and stop there
+---
+
+== start
+SPARE DOT
+rude crying: You're being mean!
+huh confused: What?
+nice nervous: Okay.
+ask nervous: I don't know.
+joke confused: Is that a joke?
+off confused: What are you talking about?
+quiet nervous: {Parent}? Are you mad?
+--
+(wide)
+[show laptop table]
+[DOT carry]
+DOT excited: Watch this! I can carry three at once!
+> Three full glasses of juice. Your report's due at eight, your laptop's open on the table, and she's coming straight at it.
+{style_strict} > Last week she dropped a plate, and she lost dessert for it. She really wants to show you she can do it.
+{style_easy} > You told her "no carrying glasses" on Sunday. She did it again on Monday, and you laughed.
+{style_away} > You've been saying "in a minute, honey" since about four o'clock.
+{style_steady} > You haven't yelled once since Sunday. You were kind of proud of that.
+?8 She's about four steps away. What do you do?
+* Reach for one of the glasses. <fix>
+  ~ here, let me take one | give me one of those | I'll carry one | hang on, I'll help you | get up and take one from her
+  = calm 3, limits 2; dot +1; ^steady
+  > You get one of them. She looks up at you, and the other two go, right across the keyboard.
+  DOT annoyed: I HAD it!
+  # That was the right idea. You didn't yell, and you didn't laugh, and you tried to help. It's still juice.
+* Grab the laptop. <act>
+  ~ move the laptop | save the computer | pick up my laptop | get my stuff out of the way
+  = calm 2, limits 2; +saved
+  [hide laptop]
+  > You get it off the table just in time. She looks at you instead of the glasses, and all three of them go.
+  # Good reflexes. The laptop's fine. She saw what you went for first, though.
+* "Two hands, honey. Use two hands." <inform>
+  ~ slow down | easy, easy | be careful with those | use both hands
+  = calm 1, limits 1; ^easy
+  DOT confused: But I've got three!
+  > She looks down to count them. And all three glasses go, right across the keyboard.
+  # You could see it coming, and you tried to be nice about it. You just can't use two hands on three glasses.
+* "Stop. Stop, stop, stop." <confront>
+  ~ stop right there | put those down right now | put them down now | no no no | freeze
+  = limits 2; +startled, ^strict
+  > It comes out loud, and she jumps. And all three glasses go, right across the keyboard.
+  # You had to say something. It just came out loud, and loud makes people jump.
+*! "One second, honey." Keep typing. <deflect>
+  ~ ignore it | in a minute | just a second | don't look up
+  = calm 1; dot -1; ^away
+  > You hear "uh oh." And then all three glasses go, right across the keyboard.
+  # You were in the middle of a sentence. Everybody's been there.
+--
+
+== spill
+[sound glass]
+[show spill table]
+[DOT stand]
+[DOT flinch]
+{saved} > There's juice all over the floor, and all over the report you printed out, and all over you.
+{!saved} > There's juice all over your laptop. The screen flickers, and then it goes black.
+DOT nervous: It was an accident! I didn't mean to!
+{startled} DOT crying: You yelled, and I jumped!
+{the_street:raged & !startled} DOT afraid: Don't yell, okay? Please don't yell.
+{style_strict} DOT afraid: Please don't take my dessert again.
+{style_easy} DOT nervous: But you laughed last time.
+{style_away} DOT sad: I was just trying to show you.
+{style_steady} DOT nervous: Um, you're breathing really loud.
+> On Tuesday you told her everything was fine, and she said, "You're doing the smile." Right now you can feel a really big yell coming.
+GUT scream | cry | laugh | walk out
+?type There's juice everywhere, your report's due at eight, and you've got nothing left. What comes out of your mouth?
+* "I'm going outside for a minute." <withdraw>
+  ~ I need two minutes, I'm going outside | I'm going outside, set the timer | I'll be right back | I'm mad, I need a minute | give me two minutes by myself | I need a break and then I'm coming back
+  = calm 3, repair 1, limits 1; dot +0; +timer, ^steady
+  DOT nervous: Are you coming back?
+  > You set the kitchen timer, and you give it to her.
+  YOU: Yeah. In two minutes. When it beeps.
+  # You didn't put it on her, and you didn't pretend. You told her when you're coming back, and she's got the timer, so she can check.
+* "I'm really mad right now." <honest>
+  ~ I'm so mad | I'm mad | I am so angry | I can't believe this, I'm really mad
+  = calm 2, repair 1, limits 1; dot -1; +mad
+  DOT afraid: At me?
+  > You tell her no. But you're looking at the juice when you say it, and it's still dripping.
+  [DOT exit]
+  > When you turn around, there's nobody there.
+  # That's honest, and it's a whole lot better than yelling. You even told her it's not her. But you weren't looking at her when you said it, and she's seven, so she's not so sure.
+* "Are you kidding me? What is wrong with you?" <escalate>
+  ~ what were you thinking | I can't believe you did that | how many times have I told you | what is the matter with you
+  = calm 0, repair 0, limits 1; dot -3; +yelled, ^strict
+  [DOT coverface]
+  > It's really loud. You've never heard yourself that loud. She puts her hands over her face, and then she runs.
+  [DOT exit]
+  # You held it in all week, and it all came out in one second. She heard one word of it, and the word was "wrong."
+* "It's okay. I'm okay. Go get me a towel." <comfort>
+  ~ it's fine, don't worry about it | it was just an accident | accidents happen | no big deal, get a towel | it's okay, these things happen
+  = calm 1, repair 1; dot -1; +fake, ^easy
+  > Your voice comes out really weird. She gets you a towel.
+  DOT anxious: You're not fine, though. Your neck's all red.
+  > You don't answer. You just wipe the table, so hard that it moves.
+  [DOT exit]
+  > When you look up, there's nobody there.
+  # That's exactly what you'd say on a good day. This isn't one, and she can see your neck. She'd rather hear that you're mad.
+* "Go to your room for ten minutes, please." <dismiss>
+  ~ can you go to your room for a little while | leave me alone for a bit | go away, I'll clean it up | I can't do this right now, just go
+  = calm 2; dot -2; +sent, ^away
+  [DOT headdown]
+  DOT sad: Okay.
+  [DOT exit]
+  # You needed space, and you even said please and how long. But you didn't say why, so she's going to make up her own reason. And she's the one who had to leave.
+--
+{timer} -> porch
+{mad} -> envelope
+{sent} -> envelope
+-> tub
+
+== porch
+[set porch evening]
+> You're standing out on the porch. You can see her through the window. She's got the kitchen timer in both hands.
+[sound buzz]
+[show phone right]
+> Your phone's buzzing. It's Gwen, your boss.
+HOLD 9 You said two minutes. Can you leave the phone alone, and just breathe out slowly until the timer goes off? | You let it ring, and you breathed until the timer went off. | You picked up the phone. | Pick up the phone
+held:
+  = calm 3; dot +1
+  > Your shoulders come down. By the second minute you can almost see how this is going to be funny someday.
+  # You weren't walking out on her. You were getting ready to walk back in.
+left:
+  = calm 1; dot -1; +late
+  > "It's just a quick question," Gwen says. It isn't. You're out there for fifteen minutes.
+  # It was your boss, so you picked up. Most people would. But Dot's in there with a timer, and it went off a long time ago.
+--
+{late} -> tub
+[set kitchen evening]
+[DOT stand]
+[show spill table]
+> The timer goes off right when you open the door.
+DOT nervous: Are you still mad?
+?key You came back when you said you would. "Are you still mad?" she says. What do you say?
+* "Yeah, still kinda mad." <honest>
+  ~ a little bit | yeah, kinda, grab a towel | still a little, come help me | kind of, you wanna help me with this | a little, get some towels
+  = repair 3, limits 3; dot +3; +together, ^steady
+  DOT relieved: Okay! I already got the towels.
+  > She got every towel in the house. You wipe it all up together.
+  # You didn't pretend it was gone, and she can live with "kinda." She knows how mad you are now, and she's got something to do about it.
+* "No. I'm good now, honey." <comfort>
+  ~ no, I'm fine now | not at all, don't worry about it | I'm not mad, sweetie | no, I'm not mad at all
+  = repair 1, calm 1; dot +0; ^easy
+  DOT suspicious: You're doing the smile.
+  # You came back, and that's the big thing. But you're still a little mad, and she knows that smile.
+* "I'm sorry. I shouldn't have walked out like that." <apologize>
+  ~ sorry I left | I'm sorry I went outside | I shouldn't have left you in here | sorry, I needed a minute
+  = repair 1, empathy 2; dot +0
+  DOT confused: But you said two minutes. It was two minutes.
+  # You told her what you were going to do, and then you did it. There's nothing to say sorry for. And she still doesn't know if you're mad.
+* "I'm not mad. I'm disappointed." <lecture>
+  ~ I'm not mad, I'm sad | I expected more from you | I just thought you'd be more careful
+  = calm 1, limits 1; dot -2; +letdown, ^strict
+  DOT sad: Is that worse?
+  # You wanted to say it in a nice way. She doesn't know what that word means exactly, but she knows it's about her.
+* "Yeah, I am. No tablet till Saturday." <escalate>
+  ~ yes, and there's a consequence | you're still in trouble | yes, no TV tonight | I told you not to carry glasses
+  = limits 1; dot -3; +punished, ^strict
+  DOT sad: But I was just trying to help.
+  # You did the hard part. You calmed down and you came back. And then you punished her for an accident.
+--
+-> after
+
+== tub
+[set hallway evening]
+[DOT unseen]
+{yelled} > Ten minutes later you go look for her, and she's not in her room.
+{fake} > Ten minutes later you go look for her, and she's not in her room.
+{late} > You go back in. The juice is still there, and the kitchen's empty.
+> She's in the bathroom, sitting in the empty bathtub in all her clothes, with the shower curtain closed.
+{yelled} DOT crying: Is something wrong with me?
+{yelled} > You said that. You said, "What is wrong with you?" She's been thinking about it for ten minutes.
+{fake} DOT sad: You said it's okay, but you were like really, really mad.
+{late} DOT sad: It went off already. It went off like a hundred times.
+{saved} DOT sad: You love your computer more than me.
+?key She's in the bathtub with the curtain closed, and she's not coming out. What do you say to her?
+* "I'm so sorry, bug." <apologize>
+  ~ that wasn't you, that was me | I'm sorry | I'm sorry, that was wrong of me | nothing's wrong with you, I was wrong | that was my fault, not yours | you didn't do anything wrong, I did | I shouldn't have done that to you
+  = repair 3, empathy 3; dot +4; +sorry, ^steady
+  > The curtain opens about two inches.
+  {yelled} DOT sad: You were really loud.
+  {yelled} YOU: I know. I was way too loud.
+  {fake} DOT suspicious: So you WERE mad.
+  {fake} YOU: Yeah. I was really mad, and I said it was okay.
+  {late} DOT sad: You said two minutes.
+  {late} YOU: I know. I picked up the phone, and I shouldn't have.
+  YOU: That wasn't you. That was me.
+  # You said sorry, and then you stopped. You didn't explain it, and you didn't say "but." So she could tell you what it was like, and you could say yeah.
+* "Move over. I'm getting in." <stay>
+  ~ scoot over | can I come in | I get in the tub with her | I climb in with her | is there room for me in there
+  = empathy 2, calm 1; dot +1; +tub, ^easy
+  DOT annoyed: There's no room.
+  > You get in anyway. You both sit there with your knees up, and nobody says anything.
+  # It's nice of you, and she lets you stay. But she's been in there trying to figure out what she did, and you still haven't told her.
+* "That wasn't really me, bug. It's been a long week." <apologize>
+  ~ I'm sorry, it's been a really long week | I'm sorry, I'm just really tired | sorry, I've got so much going on | I'm sorry, I had a bad day | sorry, honey, I'm so stressed out
+  = repair 1, empathy 1; dot +0
+  DOT sad: It's only Thursday.
+  # It has been a long week, and you wanted her to know it isn't about her. But who else was it? She only saw one of you in there.
+* "You didn't do anything wrong, bug. It was an accident." <comfort>
+  ~ it's not your fault | it was just an accident, honey | you're not in trouble | it could've happened to anybody
+  = empathy 3, repair 1; dot +1
+  {yelled} DOT sad: Then how come you yelled?
+  {fake} DOT sad: Then how come you were so mad?
+  {late} DOT sad: Then how come you didn't come back?
+  # That's true, and she needed to hear it. But it's only half. She still doesn't know what happened with you.
+* "I'm sorry I got upset. You have to be more careful, though." <defend>
+  ~ I'm sorry, but you scared me | sorry, but you know better | I'm sorry, but that was my work | sorry, but I told you not to carry those
+  = repair 1; dot -1; +but, ^strict
+  DOT cold: But I was being careful.
+  # You might be right, and that can wait an hour. Right now all she heard was the second half.
+--
+-> sticky
+
+== envelope
+[set hallway evening]
+[remember envelope]
+[DOT unseen]
+[show envelope floor]
+{sent} > Ten minutes later you go get her. Her door's closed, and there's an envelope on the floor in front of it. It's got your name on it.
+{mad} > You find her ten minutes later. Her door's closed, and there's an envelope on the floor in front of it. It's got your name on it.
+{!saved} > There's four dollars in there, and a note. "FOR A NEW COMPUTR. SORY."
+{saved} > There's four dollars in there, and a note. "FOR NEW PAPER. SORY."
+{sent} DOT sad: Do I still have to be in my room?
+{mad} DOT sad: Are you mad at me, or are you mad at the juice?
+?key She's on the other side of the door, and you're holding all her money. What do you say to her?
+* "Thank you, bug. That's so nice of you." <validate>
+  ~ aw, thank you | that's really sweet | wow, thanks, that'll help | you're so generous
+  = empathy 1; dot -1; +took, ^easy
+  [hide envelope]
+  [show money floor]
+  > It's quiet in there for a second. Then another dollar comes out from under the door.
+  # It IS sweet. But she wasn't giving you a present. She's trying to pay you back for the juice, and you just told her it's working.
+* "I'm so sorry, bug." <apologize>
+  ~ that wasn't you, that was me | I'm sorry | I'm sorry, that was wrong of me | nothing's wrong with you, I was wrong | that was my fault, not yours | you didn't do anything wrong, I did | I shouldn't have done that to you
+  = repair 3, empathy 3; dot +4; +sorry, ^steady
+  > The door opens about two inches.
+  {sent} DOT sad: I thought you didn't want to see me.
+  {sent} YOU: I always want to see you. I was just mad.
+  {mad} DOT suspicious: So it was the juice?
+  {mad} YOU: It was the juice, and it was work.
+  YOU: That wasn't you. That was me.
+  # You said sorry, and then you stopped. You didn't explain it, and you didn't say "but." So she could tell you what it was like, and you could say yeah.
+* "I don't need your money. Can I come in?" <ask>
+  ~ can I come in | you keep your money, honey | open the door, bug | I'm coming in, okay
+  = empathy 2, calm 2; dot +1; +came_in, ^easy
+  DOT neutral: It's your house.
+  > You sit down on her floor. She sits down next to you, and nobody says anything.
+  # You didn't take it, and she let you in. But she was in there trying to figure out what she did, and you still haven't told her.
+* "You didn't do anything wrong, bug. It was an accident." <comfort>
+  ~ it's not your fault | it was just an accident, honey | you're not in trouble | it could've happened to anybody
+  = empathy 3, repair 1; dot +1
+  {sent} DOT sad: Then how come I had to go away?
+  {mad} DOT sad: Then how come you were so mad?
+  # That's true, and she needed to hear it. But it's only half. She still doesn't know what happened with you.
+* "I'm sorry I got upset. You have to be more careful, though." <defend>
+  ~ I'm sorry, but you scared me | sorry, but you know better | I'm sorry, but that was my work | sorry, but I told you not to carry those
+  = repair 1; dot -1; +but, ^strict
+  DOT cold: But I was being careful.
+  # You might be right, and that can wait an hour. Right now all she heard was the second half.
+--
+
+== sticky
+[set kitchen evening]
+[DOT stand]
+[show spill table]
+> You get her to come back down. It's 7:20, nobody's had dinner, and the juice is getting sticky.
+{sorry} DOT nervous: I wanna clean it up. I can do the whole thing by myself.
+{!sorry} DOT nervous: I'm gonna clean it up. Like I'm gonna do the whole thing, I promise.
+? She's got a towel, and she says she'll do the whole thing by herself. What do you say?
+* "You do under the table. I'll do the rest." <invite>
+  ~ let's clean it up together | we'll do it together, you get under the table | I'll help you | you do the floor, I'll do the table | we're a team, let's go
+  = limits 3, repair 2; dot +2; +together, ^steady
+  DOT warm: Okay, I'll do the under-the-table part.
+  # You messed up, and the floor still needs cleaning. Both can be true.
+* "Thank you, bug. That'd be a big help." <validate>
+  ~ okay, thanks | sure, go ahead | yes please, that's so nice of you | okay, you made the mess, you clean it up
+  = limits 1; dot -1; +alone, ^strict
+  > She's seven, and it's three glasses of juice. It takes her almost an hour, and she keeps looking over to see if you're still mad.
+  # You said yes to what she offered. But she wasn't trying to help. She was trying to pay you back.
+* "You go rest, honey. I'll do it." <fix>
+  ~ no, no, you don't have to help | I'll do it, go play | don't worry about the mess | you've had enough for one night
+  = repair 1, calm 1; dot +0; ^easy
+  > She stands in the doorway with the towel and watches you do it.
+  # You're trying to make up for it. But she wanted to help fix it, and now she's just watching you clean up her mess.
+* "It's juice. Let's go eat something." <deflect>
+  ~ leave it | forget the floor | it can wait, let's eat | who cares, let's have dinner | we'll do it later, come eat
+  = calm 2, repair 2; dot +1; ^away
+  DOT surprised: We can just LEAVE it?
+  > You make grilled cheese. Your socks stick to the floor the whole time, and after a while she thinks that's funny.
+  # She just found out she's more important than the floor. It would've been nice if she got to help fix it, too.
+--
+
+== after
+{saved} > You send your report in at 7:58. The kitchen's still a little sticky.
+{!saved} > The laptop turns back on around ten, after a few hours in front of a fan. Your boss says tomorrow morning is fine for the report. It was always fine.
+{envelope} > When she's asleep, you put her money back in her piggy bank.
+{punished} -> toes
+{took} -> toes
+{alone} -> toes
+{letdown} -> toes
+{but} -> toes
+{sorry} -> nora
+{timer & together & !late} -> swing
+-> three
+
+== swing
+[set street day]
+[music hopeful]
+[DOT stand]
+> It's Saturday, and you're walking her home from the park. She was there with Nora, her best friend. She stops on the sidewalk.
+DOT thoughtful: Nora made me so mad today. So I was like, I need two minutes.
+YOU: What did you do?
+DOT proud: I just counted on the swing, and then I came back.
+> You know exactly where she got that. You have to look at a tree for a second.
+LATER: You do lose it, sooner or later. It's about shoes. It takes you four minutes to go find her and say you're sorry.
+END She took two minutes, too
+
+== nora
+[set street day]
+[music hopeful]
+[DOT stand]
+> It's Saturday, and you're walking her home from the park. She was there with Nora, her best friend. She stops on the sidewalk.
+DOT thoughtful: So I told Nora she runs like a duck, and then she started crying.
+YOU: What did you do?
+DOT proud: I said, that wasn't you. That was me.
+> You know exactly where she got that. You have to look at a tree for a second.
+{late} LATER: You start leaving your phone inside when you go out on the porch.
+{!late} LATER: You lose it again in about two weeks. It's about shoes. It takes you four minutes to make it right this time.
+END She got that from you
+
+== three
+[set kitchen evening]
+[show laptop table]
+[DOT carry]
+> It's the next Thursday. She's got three glasses again, and you're on your laptop again.
+DOT excited: Watch this!
+{tub} > You never talked about it. You sat in the tub together for a while, and then you had dinner.
+{came_in} > You never talked about it. You sat on her floor together for a while, and then you had dinner.
+{!tub & !came_in} > You never talked about it. You were both so glad it was over that nobody brought it up.
+LATER: You buy her plastic cups with lids. That fixes the juice. The other part comes back about every two weeks.
+END Nobody talked about it
+
+== toes
+[set kitchen evening]
+[DOT stand]
+> It's the next Thursday, and she's setting the table again. She's carrying one glass, with two hands, and she's walking on her toes.
+DOT nervous: Is this okay?
+{letdown} DOT nervous: Are you disappointed?
+{punished} DOT nervous: I'm only doing one. See? I'm only doing one.
+{alone & !punished & !letdown} DOT nervous: I can clean it if it spills. I know how.
+{but & !alone} DOT nervous: I'm being careful. I'm being so careful.
+{took} > There's a dollar next to your plate.
+> She asks you that a lot this week. Is this okay. Are you mad. Is this okay.
+LATER: One night you sit down on her bed and tell her you were wrong about the juice. She says, "It's okay." Then she says, "Are you sure you're not mad?" It takes a while.
+END She walks on her toes now

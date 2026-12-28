@@ -1,0 +1,318 @@
+title: Telling the Kids
+id: telling-the-kids
+region: cingulate
+role: partner
+level: 3
+minutes: 6
+skills: candor, empathy, calm, perspective
+cast: dot, cal, remy
+set: livingroom, evening
+notes: Two parents tell their kids they're splitting up. Nobody gets hurt, and it's still sad.
+whatif: In this one, you and Remy are splitting up.
+logline: Tonight you and Remy tell Cal and Dot. Dot thinks it's a family meeting about a dog.
+before: You and Remy tried to fix things for two years. In October you said you were done, and after a while Remy said it too. {He}'s moving into an apartment ten minutes away on the first. There's only one thing {he} really wants tonight, and that's to tell the kids {himself}. Cal's 15 and Dot's 7, and as far as you know, they've got no idea.
+goal: You want them to understand it, and you want them to know they've still got both of you.
+principle: Say it plain, and don't let them fix it
+why: Little kids often think it happened because of something they did, so they try to fix it by being good. Teenagers usually know more than you think, and they can tell when you're covering something up. What helps is a couple of plain sentences, the same story from both of you, and what happens next.
+takeaway: She doesn't have to be good for this. She gets to be mad.
+mission: If something's about to change at home, tell the kids one plain thing about it today, and tell them what's staying the same.
+ifthen: When a kid tries to fix something that isn't theirs | I will tell them it's decided, and it was never up to them
+---
+
+== start
+[REMY sit]
+[CAL sit]
+DOT excited: Is it a dog? It's a dog, right? You guys got us a dog!
+[DOT jump]
+CAL bored: It's not a dog.
+DOT to CAL stern: You don't know that, Cal, cause the last family meeting was the beach!
+SPARE DOT
+rude hurt: You're not supposed to say that.
+huh confused: What?
+nice nervous: Um, okay.
+ask confused: I don't know. I'm seven.
+joke annoyed: Stop, that's not funny.
+off confused: What does that have to do with it?
+quiet nervous: Why's nobody saying anything?
+--
+> It's not the beach this time, either. You and Remy are splitting up.
+REMY nervous: Okay, so. Um. We wanted to talk to you guys, because...
+> Remy asked if {he} could be the one to say it. {His} mouth's open, and nothing's coming out.
+? Remy can't get it out, and now both kids are looking at you. What do you do?
+* "It's not a dog, Dot." <inform>
+  ~ no, sweetie, it's not a dog | sit down, dot, it's something hard | we have to tell you something hard | it's not a good surprise, dot
+  = empathy 1, candor 1; dot -1; +guessing, +went_up
+  DOT hopeful: Is it a cat?
+  YOU: No. It's... we're splitting up. The two of us.
+  # You wanted to get the dog out of the way first. So then she was guessing pets, and you had to say the real thing right on top of a cat.
+* Take {his} hand and wait. <wait>
+  ~ wait for {him} | give {him} a second | squeeze {his} hand | let {him} say it | I don't say anything
+  = calm 3, empathy 2; remy +2
+  > It takes about ten seconds. Dot stops bouncing.
+  REMY crying: We're splitting up. We're not gonna live together anymore. We're so sorry, you guys.
+  # Those ten seconds were awful. But it's the one thing {he} asked you for, and now the kids have heard it from {him}.
+* Pull Dot onto your lap. <comfort>
+  ~ I hug dot | put my arm around dot | get down next to dot | hold dot's hand
+  = empathy 2; remy -1, cal -1; +cal_said, +went_up
+  [DOT sit]
+  DOT confused: Why are you hugging me?
+  CAL cold: Just say it. You're splitting up.
+  # You went to the little one first, and that makes sense. But {he} was still sitting there with {his} mouth open, so Cal ended up being the one who said it.
+* "So we're splitting up, you guys. Like, we're not gonna live together anymore." <inform>
+  ~ we're getting divorced | we decided to split up | we're separating, you guys | remy's moving out
+  = candor 3, courage 1; remy -1; +you_said
+  [REMY nod]
+  > Remy shuts {his} mouth and nods. {He} keeps nodding.
+  # The kids got it right away, and that part's good. But {he} asked for one thing tonight, and you couldn't give {him} ten seconds.
+--
+{went_up} -> slam
+
+== couch
+DOT confused: Splitting up what?
+CAL to DOT tired: They're getting divorced, Dot. Like Nora's mom and dad.
+{you_said} > Remy hasn't said one word since.
+{i_hate_you:saidno} CAL hurt: I asked you that when Jonah's dad left, like I literally asked you, and you said no.
+CAL cold: I knew, anyway. I heard you guys in the kitchen, like two weeks ago. I heard all of it.
+CAL cold: So whose idea was it?
+> He's not looking at Remy when he says it. He's only looking at you.
+? "Whose idea was it?" Cal says. He heard you two in the kitchen. What do you tell him?
+* "Both of ours." <comfort>
+  ~ it was both of us | nobody's, we decided together | we both wanted this | we both agreed on it
+  = candor 1, empathy 1; cal -2
+  CAL angry: That's not true! I was on the stairs. I heard you say you were done.
+  # That's what everybody tells you to say, and a lot of the time they're right. But he'd just told you he heard all of it.
+* "I said it in October, and after a while {he} said it, too." <blame>
+  ~ me, but {he} wanted it too | I said it first, but {he} wasn't happy either | it was me, but {he} gave up first | I said it, {he} was thinking it
+  = candor 2, empathy 1; remy -2, cal -1; +blamed
+  REMY hurt: Seriously? In front of them?
+  > Cal looks at Remy, and then he looks at you. Dot's not moving at all.
+  # It's true, and you were trying to be fair about it. But he heard you in the kitchen, so he was only asking about you. Now he's trying to figure out which one to be mad at, and he needs both.
+* "You heard right, Cal." <own>
+  ~ it was me | it was my idea, I said it first | mine, I brought it up in october | I did, I'm sorry
+  = candor 3, courage 3; cal -1; +owned
+  CAL cold: Yeah. I knew it was you.
+  # He already knew, and he wanted to see if you'd say so. He's mad at you now. He'll also believe the next thing you tell him.
+* "What did you hear?" <deflect>
+  ~ how much did you hear | what exactly did you hear | you were listening to us | that's between us, cal | that's private
+  = calm 2, empathy 1; cal -1
+  CAL cold: I heard all of it. I just told you that.
+  # You didn't answer him, and he noticed. He's been alone with this for two weeks, and he still is.
+--
+{owned} > He doesn't say anything else. But he stays on the couch.
+{!owned} [CAL armscrossed]
+{!owned} > Cal crosses his arms and looks at the floor.
+{blamed} > Remy's crying now. Nobody hands {him} anything.
+DOT nervous: So, um, where's my bed gonna be?
+> Dot's got a calendar over her bed with a sticker for everything, even the dentist. So you and Remy made her one, blue for here and yellow for the apartment. It's in your pocket.
+? "Where's my bed gonna be?" Dot asks. What do you do?
+* "Right where it is now." <comfort>
+  ~ your bed's staying right here | your room stays exactly the same | you keep your room, don't worry | nothing's changing with your room
+  = calm 2; dot +1
+  DOT relieved: Okay. So I'm staying here? Like, every night?
+  YOU: Not every night.
+  # You wanted one thing to stay the same for her, and her room does. But half of that calendar's yellow, so ten seconds later you had to take some of it back.
+* Get out the calendar and show her which days are which. <act>
+  ~ show her the calendar | I take out the calendar | blue days here, yellow days there, look | explain the schedule with the calendar
+  = candor 3, empathy 2; dot +2, cal -1; +chart
+  [show papers table]
+  DOT curious: What color's my birthday?
+  CAL disgust: You guys made a chart? Before you even told us?
+  # You know how she works. She has to see the squares. Cal thought it was disgusting, and you can see why, but this one wasn't for him.
+* "Where do you want it?" <ask>
+  ~ where would you like it | you can decide | where do you want to sleep | it's up to you, sweetie
+  = candor 0, empathy 0; dot -1; +made_pick
+  > Dot looks at you. Then she looks at Remy. Then she looks at you again.
+  DOT nervous: Um. Which one am I supposed to say?
+  # You wanted her to have a say in it. But she's seven, and what she heard was, "Pick one of us."
+* Show her the picture of her new room on your phone. <inform>
+  ~ show her a photo of the apartment | you'll have a bed at both places | you get two beds | there's one here and there's gonna be one there
+  = candor 2, empathy 2; dot +1; +photo
+  DOT nervous: But there's only one Captain.
+  > Captain's the stuffed octopus she sleeps with.
+  YOU: Then he goes wherever you go.
+  # Now she knows there's a bed there, and that's a real answer. She doesn't know which nights, though, and she's going to ask you that about a hundred times.
+--
+{chart} > Dot's got her finger on the yellow squares. She's counting them.
+{!chart} > Dot's got her hand up now, like she's at school. She's got more questions.
+{did_through_the_wall} DOT sad: I could hear you guys through my wall, like when you were fighting.
+DOT nervous: What if me and Cal don't fight anymore? Like, ever?
+DOT hopeful: And I'll go to bed the first time you say it, like every single time, and then you guys can just stay.
+-> deal
+
+== slam
+{guessing} > Remy shuts {his} mouth. That was supposed to be {his} part.
+{guessing} DOT confused: Splitting up what?
+{guessing} CAL to DOT tired: They're getting divorced, Dot. Like Nora's mom and dad.
+{cal_said} REMY crying: We're getting divorced, Dot. We're so sorry.
+{cal_said} > {He} was supposed to be the one who said it first.
+{i_hate_you:saidno} CAL hurt: I asked you that when Jonah's dad left, like I literally asked you, and you said no.
+> Remy gets the rest of it out, really fast. {He}'s getting an apartment, ten minutes away.
+CAL angry: Okay, I can't do this, I'm going upstairs, and nobody come up.
+[CAL exit slam]
+DOT crying: Is Cal moving out too?
+? Cal just slammed the door, and Dot's asking if he's moving out, too. What do you do?
+* "Remy, can you go up there? I'll stay with Dot." <act>
+  ~ remy, you go after him | can you go check on cal | you take cal, I'll take dot | one of us should go up there
+  = empathy 2, judgment 1; cal -1; +sent
+  [REMY exit]
+  [CAL unseen]
+  CAL angry: I said nobody!
+  [REMY enter]
+  # You didn't want either one of them to be alone, and that's a good plan. But he'd just told you what he wants, and Dot watched one more person walk out.
+* "He'll be down when he's hungry." <inform>
+  ~ no, he's not moving out | he's coming back down, he just needs a minute | no, cal's staying right here | no, he's just mad
+  = candor 3, calm 3; dot +2, cal +1; +space
+  DOT nervous: Is he mad at me?
+  YOU: No. At us.
+  # You let him have his door, and she heard the part she needed, that he's coming back down. He'll be easier to talk to in an hour. She couldn't wait an hour.
+* Go up and sit down outside his door. Don't say anything. <stay>
+  ~ sit in the hallway by his room | go sit by his door | I just sit there so he knows I'm there | go up and wait outside his room
+  = empathy 2, calm 1; cal +0; +feet
+  [CAL unseen]
+  CAL angry: I can see your feet.
+  # You wanted him to know you're there. He knows. He'd asked you not to come up, though, and Dot's question is still sitting there on the couch.
+* "Not tonight, Dot." <joke>
+  ~ shh, it's okay | come here, it's gonna be okay | let's not worry about that tonight | I hug her
+  = calm 1; dot +0; +shh
+  DOT crying: But is he, though?
+  # She asked you a yes or no question, and you gave her something in between. She's seven. Tonight she believes everything you say.
+--
+{sent} [REMY sit]
+{sent} > Remy comes back and sits down again. {He} shakes {his} head.
+{feet} > You come back down after a while. Remy's got Dot on {his} lap, and she's looking at the stairs.
+{space} > You can hear Cal's music through the ceiling. It's loud, and then it's not that loud.
+{shh} > She's got a whole handful of your shirt.
+
+== fridge
+[set kitchen evening]
+[CAL stand]
+> Around seven-thirty Cal comes down for some food. Remy's upstairs, giving Dot a bath and telling her about the apartment, so it's just you two.
+CAL cold: I was on the stairs, you know, like two weeks ago. And I heard all of it.
+> Two weeks ago you stood right here and told Remy you were done.
+CAL tired: So I'm gonna go live at the apartment, okay? So {he}'s not, like, eating by {himself} every night.
+? Cal says he's gonna go live with Remy, so {he} doesn't have to eat by {himself}. What do you say?
+* "{He}'s a grown-up, Cal. You don't have to look after {him}." <honest>
+  ~ that's not your job | {he}'ll be okay, you're the kid | you don't have to take care of {him} | {he} can take care of {himself}
+  = candor 3, empathy 3; cal +1; +owned
+  CAL annoyed: So who's gonna do it? You?
+  YOU: Yeah. I'm still gonna call {him}. Like, a lot.
+  > He doesn't say anything. He makes a sandwich, and then he makes another one, for Dot.
+  # He's been worrying about that for two weeks, all by himself. You told him it isn't his job, and then you told him whose it is.
+* "Do you want to live there?" <ask>
+  ~ is that what you want | do you really want to go | would you want to live over there | are you sure that's what you want
+  = empathy 3, calm 2; cal +1; +owned
+  CAL confused: I mean... no.
+  YOU: Okay. Then you don't have to.
+  > He looks in the fridge for a really long time. "We don't have anything," he says.
+  # He never said he wanted to. He said somebody should. So you asked him, and now he doesn't have to go just to be nice.
+* "So then I'm the one eating by myself?" <joke>
+  ~ what about me | you're just gonna leave me here | who's gonna eat with me | I'd miss you way too much
+  = candor 1; cal -2; +guilt
+  CAL cold: Yeah, well. You're the one who said you were done.
+  # You were mostly kidding, and you'd really miss him. But now he's got two parents to worry about, and he's fifteen.
+* "Remy's got {his} brother, like, ten minutes away." <inform>
+  ~ {he}'s not gonna be all alone | {he}'s got {his} brother | {his} brother's right there | {he}'s got a lot of people
+  = calm 2, empathy 1; cal -1
+  CAL cold: That's not the same, and you know it.
+  # It's true, and it'll help Remy. But he wasn't asking who else lives around there. He was telling you he's worried.
+--
+{!owned} > He eats standing up, and then he goes back upstairs.
+
+== list
+[set kidroom night]
+[DOT sit]
+[REMY stand]
+[show papers hand DOT]
+> Dot's supposed to be asleep. She's sitting up in bed with a piece of paper, and Remy's standing in the doorway.
+{did_through_the_wall} DOT sad: I could hear you guys through my wall, like when you were fighting.
+DOT hopeful: I made a list. Number one is I go to bed the first time you say it.
+DOT hopeful: And number two is I don't fight with Cal, not even one time. And then you guys can just stay.
+
+== deal
+GUT say okay | hug her | tell her no | cry
+?key Dot says she'll be really, really good, and then you and Remy can stay together. What do you say?
+* "We love you when you're bad, too." <comfort>
+  ~ we love you no matter what | none of this is because of you | you don't have to be good
+  = empathy 3, candor 1; dot +1; +half
+  DOT hopeful: So then you'll stay?
+  # It's true, and she should hear it a lot. But she was making you an offer, and she still doesn't know if you took it.
+* "You'd last about a day, Dot." <joke>
+  ~ no you won't, silly | you couldn't do it if you tried | you'd be fighting by breakfast | I'll believe it when I see it
+  = calm 1; dot +0; +dare
+  DOT stern: No, I can do it! I can do it for like a year!
+  # On any other night that's funny, and she'd laugh. But you didn't tell her it won't work. You told her it'd be hard, so now she's going to try really hard.
+* Hug her, and don't say anything. <stay>
+  ~ I just hold her | pull her into my lap | give her a big hug | I can't say anything, I just hug her
+  = empathy 1; dot +2; +hope
+  DOT hopeful: Okay. So it's a deal.
+  # You couldn't say no to her face right then, and who could? But she made you an offer, and you hugged her. To her, that's a yes.
+* "It's not gonna work, Dot. I'm so sorry." <honest>
+  ~ being good won't change it | you can't fix this one, dot | it wouldn't matter how good you are | even if you never fought again we'd still be splitting up | it's already decided, no matter what you do
+  = candor 3, empathy 3, courage 2; dot +1, remy +1
+  DOT confused: Even if I'm super good?
+  REMY sad: Even if you're super good. Even if you bite me.
+  > She thinks about that. Then she starts crying again, the loud kind.
+  # She thought she could fix it, and that means she thought she broke it. Now she knows it was never up to her. It's sad, and she can quit trying.
+--
+{hope} -> working
+{dare} -> year
+{blamed} -> even
+{made_pick} -> even
+{guilt} -> even
+
+== mad
+{half & !went_up} > She asks you one more time at bedtime, if cleaning her whole room would help. This time you just say no.
+{half & went_up} > She asks you one more time when you turn the light off, if cleaning her whole room would help. This time you just say no.
+[set kitchen morning]
+[music light]
+[REMY lean]
+DOT furious: No! I hate these shoes and I hate Wednesday and I hate the stupid apartment!
+[sound slam]
+> One of the shoes hits the fridge.
+REMY tired: Good morning.
+> Last night she was gonna be good forever so you two would stay. Now she's just mad at you, and she's really loud about it. She's not trying to fix anything.
+{owned} [CAL enter]
+{owned} CAL tired: Dot, come on. Give me your foot.
+{owned} > He does her shoes. Then he asks you if there's any more waffles. That's the first thing he's said to you since last night.
+{!owned} > Cal's already at the bus stop. He said bye to Dot, and he didn't say anything to you.
+{!owned} END Cal still isn't talking to you
+END She gets to be mad
+
+== working
+[set kitchen morning]
+[show plate table]
+[REMY lean]
+> When you come down in the morning, Dot's already dressed. She made her bed. She made yours, too, while you were in the shower, and she set the table for four.
+DOT hopeful: I brushed my teeth for like five whole minutes, and I'm not gonna fight with Cal today, not even one time.
+> She looks at you, and then she looks at Remy.
+DOT hopeful: So is it working?
+LATER: She's perfect for nineteen days. Then Remy carries {his} boxes out to the car, and Dot asks you what she did wrong.
+END She thinks she can fix it
+
+== year
+[set kitchen morning]
+[show papers wall]
+[REMY lean]
+[DOT stand]
+> In the morning there's a chart on the fridge. Dot made it. There's a square for every day, and the first one's already got a sticker on it.
+DOT proud: That's a whole year. And I already did one.
+> She looks at you, and then she looks at Remy.
+DOT hopeful: So how many do I have to do?
+LATER: She gets to nineteen. Then Remy carries {his} boxes out to the car, and Dot asks you if she has to start over.
+END She thinks she can fix it
+
+== even
+{half} > You tell her no. She doesn't say anything else that night.
+[set livingroom morning]
+[music tender]
+[show toy floor]
+[DOT ground]
+> In the morning Dot's on the rug with all of her stuffed animals. She's putting them in two piles.
+DOT thoughtful: Five for here, and five for the apartment. So it's fair.
+{!photo} > There are eleven. She's still holding the last one. That's Captain, the octopus she's slept with since she was two.
+{photo} > There are eleven. She's still holding the last one, and it's Captain.
+DOT nervous: Who's gonna be sad if I give him to the other one?
+{blamed} > Cal already picked. "You said it, too," he told Remy. He says he's not coming to the apartment.
+{made_pick & !blamed} > Last night you asked her where she wants to sleep. She's been trying to get it right ever since.
+{guilt} > Cal's got it worked out, too. He says he'll do one week here and one week there, so nobody has to eat by themselves.
+END She's trying to make it fair

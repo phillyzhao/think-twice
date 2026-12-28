@@ -1,0 +1,71 @@
+? Farah just told you she's quitting. What do you say?
+1 ~ did i do something | is it because of me | was it me
+2 ~ What are they paying? Let me see if I can match it. | how much are they paying you | i'll match it | i can get you more money
+3 ~ Wow. Congratulations. Where are you going? | Oh. Um, congratulations. | Wow, okay, I did not see that coming today. You've been here four years and you're the best I've got. Can you tell me where you're going? | I'm happy for you, you look excited. You've earned it. | Wow, congratulations. I'm really happy for you, even though I hate this. | Where are you going? | congrats, where to | what's the new job | wow that's great, tell me about it
+4 ~ is this about the scales | is it because i gave bram the project | it's the bram thing, isn't it
+FARAH guilty: I'm pretty sure about it. I'm sorry.
+~ Is there anything I can do to keep you? | wait what?? ur leaving | wait what. noooo | No. You can't, not this month. | wait fr?? what can i do to keep u | please don't go | are you serious | can i change your mind | you can't leave
+FARAH thoughtful: It's been a while, honestly. It's not like one big thing.
+~ Oh no. Can I ask why? | Is this about money? | Wow, okay, I'm not gonna lie, that's a punch in the gut. I'm happy for you if it's a good thing. Can you tell me what made you start looking? | Honestly, that sucks for me. Why? | What made you start looking? | Okay. Let's sit down. Can you tell me how long you've been thinking about it? | why | what happened | why are you leaving | since when | is it the money
+FARAH neutral: I don't know yet. Two weeks, probably? I haven't signed anything.
+~ Okay. When's your last day? | Well, good for you. When's your last day, and what would it take to change it? | When would your last day be? Are we talking before Bell's decides? | when do you leave | when's your last day | when do you start there
+* You sit down across from her. She's got her hands folded on the table.
+~ Sit down and close my laptop. | Close the door and sit down | I close my laptop, shut the door, and pull out a chair for her. | sit down | shut my laptop | pull up a chair
+
+? The first meeting never happened, and the second one got ten minutes, during your lunch. What do you say?
+1 ~ Was that the one over my lunch? | i was eating soup | i remember, i had soup | i ate the whole time
+2 ~ Why didn't you just tell me it was serious? | you should've said it was important | why didn't you push harder | if i'd known i would've made time
+3 ~ What did you wanna talk about? Tell me now. | my bad. what was it about | You're right, and I dropped it. What were you trying to tell me? | shit. im sorry. what was it about | I've got all the time you want right now. Start with November. | I should've made real time for you. Would you be willing to tell me now what you wanted to talk about? | What did you want to talk about in November? | What did you need from me that you didn't get? | what did you want to say in november | so what was it about | tell me now
+4 ~ I'm sorry. I kept putting you off and that's on me. | I didn't realize how important it was. I should've made time. | You're right, you did try. The first one never happened and the second one got ten minutes while I ate a sandwich. I'm really sorry, and I wanna hear it now if you're willing. | I'm sorry. I should've asked. | I blew you off, didn't I? | I see it now. I bumped the first one and gave you ten minutes over my sandwich. That was lousy, and I want to hear it this time. | You're right. I kept pushing you off, and I'm really sorry. | crap that was my bad | i'm sorry i kept moving it | that's my fault | i blew you off, i'm sorry
+FARAH neutral: I mean, it's kind of late. But I'm here.
+~ Is it too late to have that conversation? | Can we have that meeting right now? I'll cancel everything. | is it too late | can we talk about it now | let's do that meeting now
+FARAH neutral: It's on there. November and February.
+~ I don't remember you asking me that. | i don't remember that | are you sure | when did you ask me
+* She sees you do it. She doesn't say anything, she just waits.
+~ Put my head in my hands for a second. | Turn my phone over and close my laptop | I put my phone face down and give her my whole attention. | close my laptop | put my phone away | cover my face
+FARAH neutral: Thanks. I mean, I figured you were busy.
+~ You were really patient to ask twice. Thank you for trying. | You're so important to this team, and I hate that you felt that way. | you matter a lot here | thanks for trying | you're so important to us | i was really busy
+
+? She wrote the whole plan, and you gave the project to Bram. What do you say?
+1 ~ do it together with bram | you could share it | what if you both ran it
+2 ~ Has Bram been taking credit for it? | did bram know you wrote it | does he say it's his | did you tell bram it was yours
+3 ~ Do you want it back? It's yours if you want it. | It's yours again, starting today. I'll tell Bram myself. | What if I gave it back to you tomorrow? | I email Bram right in front of her and tell him it's her project. | i'm giving it back to you | it's your project now | i'll tell bram it's yours
+4 ~ i wanted to promote you in october | i was gonna give you his job | you're up for a promotion this fall
+FARAH tired: Yeah. I was pretty upset about it, honestly.
+~ I'm really sorry. That was your project and I just gave it away. | I honestly didn't think about it when he asked. I should've. | wow yeah i messed up | I didn't even connect it. He asked in the elevator and I said sure without thinking, and that's awful. I can fix that this week if you let me. | That was your project, and I gave it away. I'm sorry. | oh man. that was so bad of me | I didn't think about it. I'm so sorry. | I screwed that up. Bram had no business getting it. | He asked me in the elevator and I said sure without even thinking who wrote it. Four pages, and I handed it off like a parking pass. That's completely on me. | I messed up. That was your plan, and it should've been your project. | I didn't think it through, and I see now what that told you. I can't defend it. | ugh i just said yes in the elevator i didnt even think | i'm so sorry | i messed up | i wasn't thinking | that was yours and i gave it away
+FARAH tired: It was already his. What was I gonna say?
+~ Why didn't you say anything when I gave it to him? | why didn't you tell me | you should've said something | you never said you wanted it
+FARAH neutral: I worked on that one for like three weekends.
+~ Did you want to run it, the whole thing? | That was a really good plan, and the credit's yours. I'll make sure people know. | Your work's always been amazing, and I never wanted you to feel overlooked. | it was a great plan | did you want to run it | you should get the credit | your work is amazing
+FARAH amused: No, not really. That's why he's always at my desk.
+~ Does Bram even know how it's supposed to work? | Bram can't even work the label printer. | does bram know what he's doing | bram's useless | bram can't do it without you
+FARAH cold: I would've made time. Nobody asked me.
+~ Bram had time for it and you had Bell's. It made sense. | you were busy with bell's | i thought you had too much to do | bram had more time
+
+? It's Tuesday, and she's supposed to give the other place an answer on Friday. What do you say?
+1 ~ Don't answer them yet. What would it take for you to stay? | ok what can i do before friday | Is there any way you'd still think about staying? | What would make you say no to them? | what would make you stay | what do you want | what can i do to keep you
+2 ~ Can you give me till Friday morning to put something together for you? | friday at three, i'll have an offer in writing | come see me friday, it'll be on paper | give me till friday for a real offer
+3 ~ can you wait till monday | give me the weekend | i need till monday to get you a team
+4 ~ you should take it | take the job, how can i help | go for it, i'll write you a reference
+FARAH neutral: I'm with Bell's all day tomorrow and Thursday, though.
+~ Can you give me till Thursday to put something together? | Open my calendar and block off Wednesday morning for her. | Okay, give me till Thursday. I'm gonna talk to Gwen about your title and pay, and the scale plan goes back to you. If it's not enough, no hard feelings. | Don't answer them yet. Give me till Thursday. | I'll have something in writing by Thursday: the scale project, your name, more money. | Okay, Friday. That gives me three days, and I'm not gonna waste them like I did November. Can we talk Thursday, a real meeting, as long as you want? | I open my calendar and block an hour with her Thursday. | let's meet thursday | give me till thursday | can we talk tomorrow
+FARAH neutral: I mean, I've got till Friday. I'm not gonna call them before that.
+~ pls dont answer yet | I don't want you to go, and I'll fight for it. | Whatever you pick, I get it. I just hope you let me try. | I don't want to make promises I can't keep. Let me find out what I can actually do before then. | pls dont answer them till u hear from me | don't say yes yet | wait for me | let me try something first | i'm gonna fight for you
+FARAH guilty: I'm, like, mostly sure. I'm not a hundred percent.
+~ I get it. If you've already decided, I'm happy for you. | Sounds like your mind's made up, so I'm not gonna fight it. | Whatever you decide, I'm in your corner. | Have you told them yes in your head already? | have you decided already | are you sure | i support you either way | sounds like you made up your mind
+FARAH neutral: It's a team of six people, and they'd be mine.
+~ What are they offering you? | What are they offering that you're not getting here? | what are they giving you | what's their offer | what do they have that we don't
+FARAH thoughtful: I mean, that'd be nice. It's not only about the scales, though.
+~ If I give you the scale project back, with your name on it, would you think about it? | I'll walk into Bram's office with you and tell him it's yours. | you can have the scale project | i'll take it back from bram | what if you got the scales back
+
+? Hollis is on the phone for you, and Farah's coming in at three. What do you tell Gwen?
+1 ~ Sure, I've got a couple minutes, put him through. | ok, two minutes | put him through but i hang up at three | fine, i'll take it
+2 ~ Tell him I can't, I've got Farah at three. I'll call him back at four. | Say I'm with somebody and it can't move. | Can you take a message? | Tell Hollis it's about keeping Farah and I'll call right after. | cant, got farah at 3 | Shake my head, point at the clock and walk into my office. | I can't do it right now. I've bumped Farah too many times and I'm not doing it today. Tell him I'll call at three thirty. | Tell him I died. Just for half an hour. | Tell him I'm busy. I'll call him after four. | tell him i cant. farah first | Um, could you tell him I'm in a meeting? | Tell Hollis no. I'm not losing Farah over a two-minute call. | Ask him to email it and I'll answer by five. | Shake my head, shut the door, and wait for Farah | Tell him I've got Farah at three and it really can't move. Last time two minutes was forty. I'll call him the second we're done. | Thank him for me and ask if tomorrow morning works | Tell Hollis I can't, I've got Farah at three and I'm not moving it. | Ask him if I can call him back at three thirty. If it's urgent, tell me what it is. | I'm so sorry, Gwen, I'd love to help, I've just got something really important. | I shake my head, point at the clock, and shut my door. | tell him im not here lol | tell him i'm not here | no, farah's coming | i'll call him back later | tell him i'm in a meeting
+3 ~ ask farah if she can wait | move farah to 3:15 | can farah come a little later
+4 ~ um | look at the clock | i don't know
+GWEN nervous: He didn't really say. He just said it's quick.
+~ Do you know what he wants? | what's it about | what does he want | is it urgent | is it bad
+GWEN nervous: Me? He asked for you.
+~ Gwen, can you handle him for me? | can you talk to him | you take it | can you deal with hollis
+GWEN neutral: I saw her getting up from her desk.
+~ Is Farah already outside the door? | is farah here yet | where's farah | is she waiting

@@ -1,0 +1,307 @@
+title: Room 14
+id: room-14
+region: insula
+role: friend
+level: 3
+minutes: 6
+skills: empathy, notice, calm, candor
+cast: woman(June: gray short), teacher(Barb: gray bun tan)
+set: hospital, day
+notes: A friend who is dying.
+logline: Your friend June's really sick, and she won't stop making jokes about it.
+before: You met June on the train, back when you took it to work. You sat together for nine years, and you did the crossword every single morning. Four days ago the doctors told her she's not going to get better. This is the first time you've come to see her.
+goal: You want to be a good friend to June, and you don't really know how to act around her now.
+principle: Laugh when they joke, and stay when they stop
+why: A lot of people who are really sick say the lonely part is everybody being so careful around them. If you laugh when they're joking and get quiet when they get quiet, they still get to decide what you talk about.
+takeaway: She was still June, and she wanted somebody to act like it.
+mission: Call or visit somebody who's sick, and talk about anything else for ten minutes. If they bring it up, don't change the subject.
+ifthen: When somebody who's sick makes a joke about it | I'll laugh, and I'll stick around when they stop joking
+---
+
+== start
+SPARE WOMAN
+rude amused: Ha! Nobody's said that to me all week.
+huh confused: What, hon?
+nice tired: I know, hon. Thank you.
+ask thoughtful: Oh, I don't know. Ask me an easy one.
+joke happy: There you go. That's more like it.
+off confused: Where'd that come from?
+quiet warm: You can talk, you know. It's just me.
+--
+[WOMAN sit]
+[TEACHER headdown]
+[show flowers table]
+WOMAN playful: Oh, thank god, you didn't bring me a plant.
+> That's June. She's dying. She knows it, and so does her sister Barb, who's over by the door, trying to cry quietly.
+WOMAN amused: They all come in here and they go, how are we doing, June? Like I'm a baby.
+(close WOMAN)
+WOMAN playful: You know how I knew it was bad? I asked the doctor what I'm allowed to eat, and he goes, oh, anything you want.
+? June just made a joke about dying, and she's looking at you. Barb's been holding her hand since Friday. What do you do?
+* "Did they say how long?" <ask>
+  ~ how long do you have | what did the doctor say | oh june, don't say that | so it's really bad
+  = candor 2, empathy 1; woman -1; +how_long
+  WOMAN tired: Couple of weeks. That was a joke, hon.
+  # It's a brave thing to ask, and you probably had to know. But she was trying to make you laugh, and Barb's right there.
+* Sit down and take her hand. <comfort>
+  ~ I hold her hand | I hug her | I put my hand on her arm | you're gonna beat this | stay positive
+  = empathy 2, calm 1; woman -1; +hand
+  WOMAN amused: Oh, not you, too. That hand's been held since Friday.
+  # It's what most people would do, and that's kind of the problem. She told you a joke, and she got her hand held.
+* "So what'd you get?" <joke>
+  ~ what did you order | so what did you eat | please tell me you got cake | what'd you ask for
+  = empathy 3, notice 2; woman +3; +ordered
+  WOMAN happy: Pudding! I had three puddings! And they just kept bringing them!
+  # You wanted to know, and she got to tell you about the pudding. It was kind of a good joke, too, though, and nobody's laughed at it yet.
+* "How are you doing today?" <ask>
+  ~ no, but how are you really doing | how are you really feeling | be serious for a second | how are you holding up | are you scared
+  = empathy 2; woman -1; +really
+  WOMAN annoyed: Well, I'm telling you a joke, so that's how I'm doing.
+  # You do wanna know. But she just got done telling you that everybody comes in here and says that, like she's a baby.
+* Laugh, with her sister crying right there. <joke>
+  ~ haha | I crack up | lol that's really funny | I laugh
+  = empathy 3, notice 3, candor 1; woman +3; +laughed
+  [WOMAN laugh]
+  WOMAN happy: See? Thank you! Barb, you hear that? That was a joke! You're supposed to laugh!
+  # She's been telling jokes all day, and everybody just looks sad at her. You laughed because it was funny.
+--
+{how_long} > Barb isn't crying quietly anymore.
+{hand} > She gives your hand a pat, and then she gives it back.
+{really} > Barb says that's what she keeps asking her.
+{ordered} > There are three empty pudding cups on the windowsill. Barb didn't know about the puddings.
+{laughed} > Barb looks at you like you broke something. Then she goes out in the hall.
+
+== clue
+[TEACHER exit]
+{!laughed} > June sends Barb out to get coffee, and she gets out today's crossword. You two used to do it together on the train.
+{laughed} > So now it's just you and June, and she gets out today's crossword. You two used to do it together on the train.
+[show newspaper hand WOMAN]
+WOMAN playful: Okay, you've gotta help me with this one. It's fourteen across, seven letters. "End of the line."
+? "The second letter's an A," she says, and she's waiting with her pen. What do you say?
+* "Do you think about that a lot?" <ask>
+  ~ do you wanna talk about that | are you thinking about dying | how do you feel about that | is that on your mind
+  = empathy 2, candor 1; woman -1; +asked_end
+  WOMAN annoyed: No, I wanna know what fourteen across is.
+  # That took guts. But this time it really was just a crossword. When she wants to talk about dying, she'll tell you.
+* "You rest. I'll read you the clues." <fix>
+  ~ let me do it | you should get some sleep | put that away and rest | you look tired
+  = empathy 1; woman -2; +rest
+  WOMAN cold: Oh, I'm gonna get plenty of rest.
+  # You were being nice. But the crossword's about the only thing in here that she still does for herself.
+* "Let's do fifteen first." <deflect>
+  ~ um, let's skip that one | let's do a different one | maybe not that one | move on to another clue | next one
+  = calm 1; woman -1; +skipped
+  WOMAN amused: It's a crossword, hon. You can say it.
+  # You got weird about it, and she saw you get weird about it. Now she has to make you feel okay.
+* "Station." <inform>
+  ~ is it station | train station | last stop | station, right
+  = language 1, empathy 3; woman +1; +station
+  > She counts the squares.
+  WOMAN thoughtful: Seven. Ooh, that's so close. The A's gotta go second, though.
+  # That's a good guess, and you're really doing it with her. It's the right number of letters, and the A's in the wrong place.
+* "Caboose." <inform>
+  ~ oh, it's caboose | C A B O O S E | caboose, obviously | the answer is caboose
+  = language 3, empathy 3, calm 1; woman +3; +caboose
+  > She counts the squares.
+  [WOMAN laugh]
+  WOMAN happy: Caboose! I've been up since five in the morning looking at that, and I thought it was about me!
+  # She asked you for help with the crossword, so you helped her with the crossword.
+--
+{caboose} > You two get six more after that. It's just like being on the train.
+{station} > It takes you two another ten minutes to get to "caboose." She writes it in really big.
+{asked_end} > She writes something in fourteen across. It's got eight letters, and it doesn't fit.
+{rest} > She keeps the pen. You sit there and watch her do the easy ones.
+{skipped} > So you skip it. The next one's a type of fish, and you both pretend to think about it.
+WOMAN neutral: Everybody who comes in here tells me I look good. I know I don't look good.
+WOMAN curious: Come on, you sat next to me for nine years. How do I look?
+? She's got lipstick on today, and it's really red. "How do I look?" she says. What do you tell her?
+* "You look tired." <honest>
+  ~ kinda tired | you look worn out | like you didn't sleep | you've looked better
+  = candor 2, notice 1, empathy 1; woman +1; +truth, +looks_tired
+  WOMAN amused: Well, I'm dying, hon. It takes a lot out of you.
+  # That's true, and she could tell you meant it. It's the careful version, though, and she's had four days of careful.
+* "You look like you." <validate>
+  ~ you look beautiful | you look the same to me | you're still you | same as on the train
+  = empathy 2, calm 1; woman -1; +like_you
+  WOMAN amused: Oh, shut up.
+  # It's a really sweet thing to say, and you meant it. But she asked you a real question, and you found a nice way not to answer it.
+* "Terrible. The lipstick's good, though." <honest>
+  ~ awful, honestly | you look like hell but I like the lipstick | pretty bad, great color though | not great lol
+  = candor 3, empathy 2, notice 2; woman +3; +truth, +terrible
+  [WOMAN laugh]
+  WOMAN relieved: Thank you! I put it on for the night nurse, and he didn't even notice!
+  # You told her the truth, and then you told her something nice that was also true. Nobody else in here's doing that.
+* "You look peaceful." <comfort>
+  ~ you look at peace | you have a glow | you look rested | you look calm
+  = empathy 1; woman -2; +peaceful
+  WOMAN disgust: Peaceful? Oh, please don't say peaceful.
+  # That's what people say at funerals. She's right here, and she asked you a question.
+* "Your lipstick's crooked. Hold still." <fix>
+  ~ it's crooked, let me help | hold still, I'll fix your lipstick | you've got some on your chin | your lipstick's messed up
+  = candor 2, empathy 3, notice 1; woman +2; +truth, +fixed_it
+  WOMAN surprised: It's crooked? I've had it on since six o'clock this morning!
+  > You fix it for her. She holds really still.
+  # You told her the truth, and then you did something about it. Everybody else let her walk around like that all day.
+--
+{looks_tired} > She tells you Barb said she looks rested.
+{like_you} [show newspaper table]
+{like_you} [show phone hand WOMAN]
+{like_you} > She looks at herself in her phone. She doesn't say what she thinks.
+{like_you} [hide phone]
+{peaceful} [hide newspaper]
+{peaceful} > She puts the crossword away. She asks you how work is, and she doesn't really listen to the answer.
+{terrible} [show phone hand]
+{terrible} > She makes you hold up your phone so she can see for herself. She laughs so hard she has to stop for a minute.
+{terrible} [hide phone]
+{fixed_it} WOMAN amused: Barb was in here for three hours. Three hours!
+
+== night
+[light dusk]
+[music tender]
+{!peaceful} [show newspaper table]
+> It's getting dark out. You put your coat on, and you tell her you'll be back on Thursday. You ask if she needs anything, and she says no. She says that to everybody. Then she puts the pen down.
+(close WOMAN)
+WOMAN afraid: I don't like it here at night. It gets really quiet, and I can hear the ice machine down the hall, and I just lie here and listen to it.
+GUT make a joke | get the nurse | sit back down | say something nice
+?key June just told you she doesn't like it here at night. Your train's in fifteen minutes. What do you do?
+* "Do you want me to stay?" <ask>
+  ~ should I stay | I can stay if you want | do you need me to stay | want some company
+  = empathy 2, calm 1; woman +0; +offered
+  WOMAN neutral: No, hon. Go. You'll miss your train.
+  # You really would've stayed, and she knows that. But she says no when people ask, so that's what she said.
+* "You want me to go unplug it?" <joke>
+  ~ tell it to keep it down | at least you've got ice | I'll go break it | I'll go yell at it
+  = empathy 1, calm 1; woman -1; +unplug
+  > She smiles, but only because you did.
+  WOMAN tired: Yeah. Go ahead, go unplug it.
+  # You two joke around, so you tried that, and it's been working all day. This time she wasn't joking.
+* "I'm here, June." <comfort>
+  ~ you're not alone | we're all here for you | so many people love you | I'm always here for you
+  = empathy 2; woman -1; +not_alone
+  WOMAN tired: Well, not at three in the morning, you're not.
+  # You mean it, and it's true until visiting hours are over. She's talking about after that.
+* "Can they give you something to sleep?" <fix>
+  ~ let me go find the nurse | let me ask for something to help you sleep | did you tell the doctor | I'll see if they can turn it off
+  = empathy 1, calm 2; woman +0; +nurse
+  WOMAN numb: They already gave me something, hon. I can still hear it.
+  # That makes sense, but she already tried it. She wasn't asking you to fix it.
+* "What time does it get bad?" <ask>
+  ~ when is it the worst | I'll call you tonight | what time do you wake up | can I call you in the middle of the night
+  = empathy 3, notice 2, calm 1; woman +3; +three
+  WOMAN thoughtful: Like three. Three's really long.
+  YOU: Okay. I'll call you at three.
+  WOMAN suspicious: You will not. You go to bed at nine-thirty.
+  # You didn't tell her it would be fine. You found out when it isn't, and you said you'd be there then. She doesn't believe you yet.
+* Miss your train. <stay>
+  ~ I sit back down | I stay with her | I'll stay a while | I take my coat off and don't say anything
+  = empathy 3, calm 3, notice 2; woman +3; +stayed
+  [show coat right]
+  > You take your coat off, and you sit back down.
+  [WOMAN reach]
+  > This time she puts her hand where you can reach it.
+  WOMAN sad: You're gonna miss your train.
+  YOU: There's another one.
+  # She stopped being funny, and you didn't leave. You didn't ask if you should, either. She would've said no.
+--
+{!stayed} -> favor
+HOLD 12 It's quiet now, and you can hear the ice machine. Can you just sit there with her in the dark and not say anything?
+held:
+  = calm 3, empathy 2; woman +2
+  [sound muffled]
+  > You both just sit there and listen to it.
+  WOMAN calm: It's not so bad when somebody's here.
+  # You didn't say anything for twelve seconds, and that's a really long time. She got to hear it with somebody sitting there.
+left:
+  = calm 1; woman -1
+  > You turn the light on and tell her about the new conductor on the train. She listens.
+  WOMAN warm: That's nice, hon. That's really nice.
+  # It was getting sad, so you changed the subject. She let you do it. She's been letting people do that all week.
+--
+
+== favor
+[light night]
+{three} [show phone hand]
+{three} > You set an alarm on your phone, and you show it to her. 3:00.
+{three} [hide phone]
+{unplug} [show tv wall]
+{unplug} > You button your coat back up. She turns the TV on, and she turns the sound off.
+{not_alone} > You button your coat back up. She looks over at the clock.
+{offered} > You button your coat back up, really slowly. She tells you to go catch your train.
+{nurse} > The nurse comes by anyway. She writes something down, and she goes.
+[TEACHER enter]
+{!laughed} [show coffee hand TEACHER]
+{laughed} > Barb comes back in. She heard you two laughing before, and she's kind of smiling. She goes to get her coat.
+{!laughed} > Barb comes back in with the coffee. She's still whispering. She goes to get her coat.
+[TEACHER exit]
+{!truth & three} -> phone
+{!truth} -> half
+> June waits until she's gone.
+WOMAN thoughtful: Do me a favor. When Barb writes the obituary, don't let her say I "passed." I hate that. Passed what?
+{!laughed & !ordered} WOMAN tired: And I don't wanna be a fighter in there, okay? Like, I didn't fight anything, I just got sick.
+? Visiting hours are over, and June's asking you for a favor about her obituary. What do you say?
+* "Let's do that on Thursday. I'll bring a notebook." <deflect>
+  ~ we've got plenty of time for that | don't talk like that | you're not going anywhere | let's not think about that now | we don't have to do this today
+  = empathy 1; woman -2; +dodged
+  WOMAN tired: Okay, hon. Sure.
+  # Thursday's only two days away, and you really would've brought the notebook. But she asked you for one thing, tonight, and you acted like it could wait.
+* "I'm gonna miss you, June." <disclose>
+  ~ I'm gonna miss you so much | goodbye, I love you | you've meant so much to me | thank you for everything | you've been such a big part of my life
+  = empathy 2, candor 2; woman +0; +dodged
+  WOMAN amused: What are you doing? It's Tuesday, I'm gonna see you Thursday.
+  # You mean it, and it's a good thing to tell her. But she asked you for a favor, and you started saying goodbye.
+* "What do you want it to say?" <ask>
+  ~ what should it say instead | I'll write it down, go ahead | tell me how you want it | what do you want me to put
+  = empathy 3, notice 2, calm 1; woman +2; +told, +obit
+  WOMAN playful: Just put "died." And you can put that I was good at crosswords.
+  > You write it down. She makes you show it to her.
+  # Everybody else would've told her not to talk like that. You got a pen.
+* "I'll fight her on it." <comply>
+  ~ died, got it | okay, I'll tell her | I'll make sure it says died | I promise | okay, no passed | I'll take care of it, see you thursday
+  = candor 3, calm 3, empathy 1; woman +3; +told, +thursday
+  WOMAN warm: Okay. And bring me a new pen on Thursday, cause this one's terrible.
+  # She asked you for one thing, and you said yes to it. You didn't tell her not to talk like that, and you didn't get all quiet. That's all she wanted.
+--
+{caboose} WOMAN playful: Good night, Caboose.
+{!caboose} WOMAN warm: Good night, hon. Get home safe.
+{three} -> phone
+{dodged} -> passed
+{stayed & woman>=8} -> company
+-> half
+
+== company
+> You're waiting for the elevator, and you can hear her telling somebody the joke about the doctor.
+{terrible} > Somebody laughs. It's the night nurse. He tells her he likes her lipstick.
+{fixed_it} > Somebody laughs. It's the night nurse. He tells her he likes her lipstick, and she tells him it was crooked all day.
+{thursday} LATER: You see her that Thursday, and four more times after that. She dies on a Sunday. In the paper it says "died," because you made sure. After the funeral, Barb mails you June's last crossword. She finished it.
+{obit} LATER: You see her that Thursday, and four more times after that. She dies on a Sunday. In the paper it says "died," and it says she was good at crosswords. After the funeral, Barb mails you June's last one. She finished it.
+END You were good company
+
+== phone
+[set bedroom night]
+[sound alarm]
+> It's three in the morning. You sit up, and you call her.
+[sound calling]
+[WOMAN call]
+> She picks up before it even rings all the way.
+WOMAN surprised: Oh my god. You did it.
+> You can hear it, too. It's a really loud ice machine.
+{dodged} WOMAN playful: Good, you're up. So, about my obituary.
+{!dodged} WOMAN playful: Okay. I've got nine down here. It's six letters, and it's a kind of cheese.
+END You called her at three
+
+== passed
+[WOMAN lie]
+> Out in the hall, Barb asks you what June wanted. You tell her it was nothing.
+{thursday} > You go back on Thursday.
+LATER: You see her a few more times. She doesn't bring it up again. She dies on a Sunday, and in the paper it says she "passed." It says she fought hard. Nobody told Barb.
+END The paper said she "passed"
+
+== half
+[WOMAN lie]
+{told} > You tell Barb on your way out. "Not passed. Died." Barb looks at you for a while, and then she writes it on her hand.
+{!told & woman<0} > When you look back from the door, June's eyes are closed. She's not really asleep. She's just worn out from everybody being so careful with her all day.
+{!told & woman>=0} > She's asleep before you even get to the door.
+{stayed} > You missed two trains. You catch the next one, and it's almost empty.
+{!stayed} > You make your train. Nobody sits next to you.
+{unplug} > You think about the ice machine the whole way home.
+LATER: You go back on Thursday. She saved you half of the crossword.
+END She saved you half the crossword

@@ -1,0 +1,303 @@
+title: The Interpreter
+id: the-interpreter
+region: tpj
+role: child
+level: 3
+minutes: 6
+skills: courage, candor, limits, perspective
+cast: doctor(Dr. Amsel), woman(Mẹ: black bun)
+playing: teen(Linh)
+set: hospital, day
+notes: A frightening diagnosis, told through a fourteen-year-old. There is no option that makes it not happen.
+logline: You're Linh, you're 14, and you're at the hospital translating for your mom. Nobody told you it was going to be this.
+before: You're Linh. You're 14. Your mom had some kind of scan last week, and today she has to go back to the hospital and talk to the doctor. She speaks Vietnamese and only a little English, so you're missing school to translate for her. She told you it wouldn't take long.
+goal: You want to get through this without messing it up, and you want your mom to be okay.
+principle: This was never a kid's job
+why: In one study, living it in first person in a VR headset stuck with people longer than imagining it. A regular screen did less (Herrera, 2018). US hospitals that take federal money have to offer a qualified interpreter for free, and they're not supposed to use a kid unless it's an emergency. There's no score here. Nothing Linh did was wrong.
+takeaway: She did it as well as anybody could, and nobody should've asked her to.
+mission: If you work with the public, find out how to get an interpreter where you work and how long it takes. If you don't, learn how to say one neighbor's name right.
+ifthen: When I see a kid translating for their parent | I'll ask for an interpreter, and I'll look at the parent when I talk
+---
+
+== start
+(wide)
+SPARE WOMAN
+rude hurt: Linh. Don't talk like that.
+huh confused: What? What did you say?
+nice warm: I'm okay. You're a good girl.
+ask calm: I don't know. We'll see.
+joke tired: Not now, okay?
+off confused: What does that mean?
+quiet nervous: Linh? What are you thinking?
+--
+DOCTOR warm: Hi there! So you're the daughter? And you speak English? Oh, that's great, you're a lifesaver.
+[show openbook hand DOCTOR]
+[show note wall]
+[show tablet back]
+> You're Linh. You've got a bio quiz at one, and you call your mom Mẹ. It means Mom. There's a tablet on a stand in the corner, and nobody's plugged it in.
+> Your mom's got her church shoes on. She smiles at the doctor, and then she leans over and says something to you in Vietnamese.
+WOMAN amused: Oh, those are nice shoes, ask how much they were.
+[DOCTOR read]
+LOOK 2 The doctor's looking for the right page. What do you notice while you're waiting?
+* The doctor closed the door all the way. @room
+  # They always do that. It doesn't mean anything.
+* Your mom's wearing her church shoes. ! @clothes
+  = notice 3; +saw_shoes
+  # She only wears those for important stuff. She thinks this is going to be bad, and she didn't tell you.
+* The doctor's looking through a big green book. @openbook
+  # That's everybody she's seeing today. Your mom's a couple of pages of it.
+* There's a hospital bed, and it's all made up. @room
+  # There's one in every room. Nobody said she's staying.
+* There's a poster in five languages. ! @note
+  = notice 3; +poster
+  # One of them's yours. It says you have the right to an interpreter, and it's free.
+--
+
+== sure
+[DOCTOR stand]
+DOCTOR neutral: Okay, so we got her scan back. Can you tell your mom for me? I'll go nice and slow.
+> You've been doing this since you were eight. You did the bank, and the landlord, and the cable company. You've never done a hospital.
+GUT say sure | ask for somebody else | look at my mom | look at the door
+? The doctor just asked you to tell your mom what's on her scan. What do you say?
+* "Yeah, sure." <comply>
+  ~ okay | yes | I can do that | no problem
+  = calm 3, empathy 2; +said_sure
+  DOCTOR relieved: Oh, you're the best, thank you.
+  # You always say yes, so you said yes. That's not on you. The doctor shouldn't have asked a kid.
+* "Um, is there, like, a real interpreter?" <ask>
+  ~ can we get an interpreter | could we use the tablet | isn't there somebody who does this | can someone else do it
+  = limits 3, courage 2; +asked
+  DOCTOR embarrassed: There is, but it's like a forty-minute wait, and I've got six people after you. You're doing great, though!
+  {poster} > You look at the poster. The doctor looks at the clock.
+  # You asked the right question. The answer was supposed to be yes, and all you got was a compliment.
+* "I have a quiz at one, though. It's bio, and I'm kinda bad at bio." <honest>
+  ~ I have a test | I need to get back to school | I'm supposed to be in class | I can't miss bio
+  = candor 3, limits 2; +quiz
+  DOCTOR warm: Oh, this'll be really quick, I promise.
+  # You were trying to say you don't want to do this. The doctor should've picked up on that.
+* "My Vietnamese isn't that good, though. Like, I don't know any medical stuff." <honest>
+  ~ I don't know the medical words | I might get it wrong | I only know regular words | I'm not that good at it
+  = candor 3, limits 1; +not_good
+  DOCTOR amused: Well, it's better than mine!
+  # That was true. You know the words for food, and church, and getting in trouble. The doctor thought you were just being modest.
+--
+{said_sure} > Your mom pats your knee. She likes it when you help people.
+{asked} > Your mom wants to know what you asked. You tell her it was nothing.
+{quiz} > The doctor talks faster after that, to be nice.
+{not_good} > The doctor talks louder after that, to be nice.
+
+== mass
+[show monitor right]
+(close DOCTOR)
+[music tense]
+DOCTOR calm: Okay, so there's a mass on her liver, and it's about four centimeters. We need to do a biopsy this week, so we know what we're dealing with.
+> You know two kinds of mass. There's the one in science, and there's the one at church. And you've never heard the word "biopsy" before.
+> But the doctor's pointing at a gray spot on the scan, so it's some kind of lump. And then the doctor shows you with two fingers how small a piece they'd take out.
+WOMAN curious: What? What did the doctor say? Why are you making that face?
+? The doctor just told you something bad about your mom, and now she's asking you what it was. What do you tell her?
+* "They saw something, so they have to do one more test." <minimize>
+  ~ it's just another test | they want to check something | it's probably nothing, just a test | they need to do another test
+  = empathy 3, calm 2; +left_out, +no_lump
+  WOMAN suspicious: That's it? But the doctor was talking for a long time.
+  # You left out the lump. Almost every kid who has to do this leaves something out. The doctor has no way of knowing, and that's one reason it's not supposed to be a kid.
+* "Um, sorry, what's a mass?" <ask>
+  ~ I don't know that word | can you explain that | what is that in normal words
+  = candor 2, courage 2; +knew_first
+  DOCTOR embarrassed: Oh! Sorry. It's a, um, it's a growth, it's like a lump. It could be nothing, and it could also be something.
+  > So you find out first. Then you have to turn around and tell your mom.
+  # The doctor should've used normal words the first time. And for a minute there, you knew and your mom didn't. That's a lot to put on a kid.
+* "There's a lump on your liver. It's four centimeters. They have to take a little piece out and look at it." <inform>
+  ~ I tell her exactly what the doctor said | they found a lump and need to test it | I translate all of it | there's a lump and they have to check it
+  = candor 3, courage 2; woman +1; +all_of_it
+  WOMAN calm: Four? How big is four? Show me.
+  > You show her with your fingers. She looks at your hand for a long time.
+  # You didn't know the words, so you used the ones you had, and you got it right. Grown-ups get trained to do this, and they don't have to say it to their own mom.
+* Don't say anything. Look at the floor. <withdraw>
+  ~ I don't say anything | I freeze | I can't | I need a minute
+  = calm 3, limits 2; +needed_minute
+  WOMAN stern: Linh, what did the doctor say?
+  > You tell her. There's a lump, it's four centimeters, and they want to take a piece of it.
+  # You needed a minute. Real interpreters are allowed to ask for one. Nobody told you that you could too.
+--
+
+== ask_it
+[WOMAN lean]
+(two WOMAN)
+{no_lump} > She's looking right at the gray spot on the screen. She can see it, too.
+{knew_first} > She's stopped looking at the doctor. She's fixing the collar on your jacket.
+{all_of_it} > She's still got two fingers up, about four centimeters apart. With the other hand she's fixing your collar.
+{needed_minute} > She isn't mad that you took so long. She's fixing the collar on your jacket.
+WOMAN calm: Ask if it's cancer, okay? Just ask it normal.
+?14 She just asked you to ask the doctor if she has cancer. What do you do?
+* "Um, she wants to know if it's cancer." <inform>
+  ~ is it cancer | my mom is asking if she has cancer | I ask the doctor | does she have cancer
+  = courage 3, candor 2; woman +2; +asked_it
+  DOCTOR calm: We don't know yet. It might be, but I don't want to guess.
+  > So now you have to turn around and tell her that, too.
+  # You had to say that word twice, in two languages, about your own mom. That's a lot for anybody, and you're 14.
+* Don't ask. Tell her, "They said it's too early to know." <lie>
+  ~ I make up an answer | I tell her it's fine | I say the doctor doesn't know | I pretend I asked
+  = empathy 3, calm 1; +left_out, +faked
+  WOMAN tired: Linh, I know that word in English, I watch TV. You didn't say it.
+  # You didn't want to say it, and you didn't want her to have to hear it. That makes total sense.
+* "I don't wanna ask that. Can you ask?" <refuse>
+  ~ please don't make me | you ask | I can't say that | no, mom
+  = limits 3, candor 2; woman +1; +refused
+  > Your mom looks at you. Then she turns around and asks it herself, in English. "Is it cancer?" You didn't know she could say that.
+  DOCTOR thoughtful: We don't know yet, but it might be.
+  # You did all the rest of it, and you said no to this one. She already knew that word. She's been scared of it all week.
+*! Freeze. Look at the tablet in the corner. <wait>
+  ~ I freeze | I say nothing | I can't talk | I just stand there
+  = calm 3, limits 2; +left_out, +parking
+  DOCTOR curious: Sorry, is she asking me something?
+  YOU: Um, she wants to know about parking.
+  DOCTOR warm: Oh! Yeah, no, we can validate that for you.
+  # You said the first thing you could think of. Anybody might've done that. You weren't supposed to be the one asking.
+--
+
+== thursday
+(wide)
+[DOCTOR phone]
+{asked_it} > You tell her. Nobody says anything while the doctor makes a phone call.
+{refused} > The doctor turns away to make a phone call. Your mom keeps looking at the scan.
+{faked} > The doctor turns away to make a phone call. Your mom's still looking at you.
+{parking} > The doctor stamps your parking ticket, and then makes a phone call. Your mom's looking at the stamp.
+[DOCTOR stand]
+DOCTOR warm: Okay! So we got her in for Thursday at nine, and nothing to eat after midnight. And somebody has to go over the consent form with her, so you'll be there, right?
+{asked} > You already asked for an interpreter once. You're wondering if you asked it wrong.
+? The doctor's asking you to come back Thursday and explain a hospital form to your mom. What do you say?
+* "I can come, but I can't be the interpreter." <boundary>
+  ~ I'll be there as her daughter | please get a real interpreter | someone else has to do the translating | no, I can't do that part
+  = limits 3, courage 3; +request
+  DOCTOR embarrassed: Right. No, yeah, that's fair. I'll put in a request.
+  # You can go and just be her kid. The other part is somebody's actual job, and you said so.
+* "Yeah, I can do it." <comply>
+  ~ sure | I'll be there | okay | I have band, but okay
+  = empathy 3, calm 2; +said_yes
+  DOCTOR relieved: You're the best. I don't know what we'd do without you.
+  # It's really hard to say no to a doctor, especially when it's about your mom. If you'd said no, they would've had to go plug in that tablet.
+* "What's a consent form? Like, what does it say on it?" <ask>
+  ~ what's that | what would I have to explain | is it a lot of words | how long is it
+  = candor 3, courage 2; +form
+  DOCTOR neutral: Oh, it just says that she understands the risks.
+  > You don't know what the risks are.
+  # That was a really good question. The form says she understood everything, and they want a 14-year-old to make sure she did.
+* "Can you look at her when you talk? She's the one who's sick." <confront>
+  ~ talk to my mom, not me | she's right there | she understands more than you think | you're supposed to talk to her
+  = courage 3, perspective 3; woman +1; +look_at_her
+  > The doctor turns to your mom for the first time, and starts talking really loud and really slow.
+  WOMAN amused: Why is the doctor yelling at me? I'm not deaf.
+  # Somebody needed to say that, and you did. It shouldn't have had to be you.
+--
+
+== shoes
+[DOCTOR exit]
+[music tender]
+[WOMAN sit]
+{request} > The doctor writes it on a sticky note, and goes to find somebody.
+{said_yes} > The doctor writes your name down on a form, next to "interpreter," and goes to find somebody.
+{form} > The doctor goes to print you a copy.
+{look_at_her} > "NICE TO MEET YOU," the doctor says to your mom, and goes to print something.
+{!saw_shoes} > Your mom takes one shoe off and rubs her foot. Those are her church shoes. She only wears them for important stuff.
+{saw_shoes} > Your mom takes one of her church shoes off and rubs her foot.
+{left_out} WOMAN calm: Okay. Now tell me what you left out.
+{!left_out} WOMAN calm: Good, so you told me everything, I can tell.
+?key It's just you and your mom now, and she's looking right at you. What do you say?
+{left_out} * "I left something out. I got scared." <honest>
+  ~ I didn't tell you everything | I made it up, sorry | okay, there's more | I'm sorry, I didn't say all of it | there's something I didn't tell you
+  = candor 3, courage 3; woman +2
+  {no_lump} > You tell her. It's a lump, it's on her liver, and that's what the test is for.
+  {!no_lump} > You tell her you never asked the doctor about cancer. You said something else.
+  WOMAN calm: I know. I could see it on your face.
+  # She already knew, and she isn't mad at you. Now you're not the only one holding it. It still shouldn't have been your job.
+{left_out} * "That was everything, I swear." <lie>
+  ~ that's it | I told you all of it | don't worry about it | it's fine, mom
+  = empathy 3, calm 2; +hid
+  WOMAN tired: Okay. Okay, good.
+  > She looks at you for a while. She knows you're scared.
+  # You were trying to make it easier on her, and she let you. She's trying to make it easier on you, too.
+{!left_out} * "I'm fine. Can we just go?" <withdraw>
+  ~ let's go home | I don't wanna talk about it | can we leave now | I'm okay, let's go
+  = calm 3, limits 2; +hid
+  WOMAN tired: Okay. Okay, good.
+  > She looks at you for a while. She knows you're not fine.
+  # You used up everything you had in there. You're allowed to not talk about it.
+* "You wore your church shoes. You thought it was gonna be bad?" <ask>
+  ~ you already knew, didn't you | did you think it was bad | you got dressed up for this | did you know it was gonna be bad
+  = notice 3, empathy 3; woman +3
+  WOMAN amused: Yeah, I thought, if I look nice, maybe it's good news. And now my feet hurt.
+  # She's been scared since last week, and she didn't tell anybody. Now you know, so she doesn't have to hide it from you.
+* "Why is it always me? You've been here nineteen years! Why can't you just learn English?" <blame>
+  ~ why don't you learn English | I hate doing this | it's not fair | I shouldn't have to do this
+  = candor 3, limits 2; woman -1; +angry
+  WOMAN ashamed: I only know English for work. Like, "start the line," and "who left this open."
+  > She puts her shoe back on.
+  WOMAN ashamed: I know. I'm sorry. I know.
+  # You're allowed to be mad, you've been doing this since you were eight. It's the hospital that was supposed to get somebody. But your mom's the one who was there to yell at.
+* "I was really scared I was gonna say it wrong." <disclose>
+  ~ I'm scared | what if I got it wrong | I didn't know the words | I didn't want to mess it up
+  = candor 3, courage 3; woman +3; +scared
+  WOMAN hurt: No, no, no. You did good. You did so good.
+  > She puts your hood up, and then she takes it down again and fixes your hair.
+  WOMAN warm: Are you hungry? I have an orange in my bag.
+  # You've been worrying about that the whole time. Somebody who does this every day should've been the one worrying about it.
+--
+{hid} -> ducks
+{angry} -> finger
+{scared} -> finger
+{request} -> next_to_her
+-> page_two
+
+== finger
+[music hopeful]
+[DOCTOR enter]
+{angry} > The doctor comes back with the papers. Your mom hasn't said anything since you yelled at her. She gets up.
+{scared} > The doctor comes back with the papers. Your mom gives you the orange, and she gets up.
+[WOMAN point]
+> She goes over to a poster on the wall. It says you can get an interpreter for free. She points at the line in Vietnamese. Then she talks to the doctor herself, in English, and you can tell she practiced it in her head first.
+WOMAN calm: Doctor. On Thursday, I want this one. I want an interpreter, please.
+> She got the whole thing out, and she didn't even look at you.
+{request} DOCTOR embarrassed: Yes. Your daughter just asked me the same thing. It's already in.
+{!request} DOCTOR ashamed: Yes. Yeah, of course. We should've done that today. I'm so sorry.
+{refused} WOMAN amused: See? I can say no, too.
+{angry} LATER: The interpreter's name is Mr. Lâm. He tells her everything, even the really hard parts, and you're down the hall the whole time. It is cancer, but they found it early, and she's doing okay. She's taking an English class on Saturdays now. You feel bad about that, and she says it's fun.
+{scared} LATER: The interpreter's name is Mr. Lâm. He tells her everything, even the really hard parts, and you're down the hall eating crackers the whole time. It is cancer, but they found it early, and she's doing okay. She tells you about it when she's ready, in her own words, and you don't have to look any of them up.
+END Somebody else got to do it
+
+== ducks
+[set kitchen night]
+[WOMAN sit]
+[show book table]
+> It's one in the morning, and the kitchen light's on. Your mom got somebody to cover her shift tonight. She has your old picture dictionary from second grade, and she's trying to look up "biopsy." It's not in there.
+{left_out} > She knows you left something out. She's not going to wake you up and ask you.
+{!left_out} > She knows you weren't fine. She's not going to wake you up and ask you.
+[light morning]
+[show bag counter]
+> When you get up, there's a lunch on the counter for you. She cut the crusts off. She hasn't done that since you were in third grade.
+{request} LATER: On Thursday there's an interpreter, Mr. Lâm, and he tells her all of it. She doesn't say anything to you about it. It is cancer, but they found it early, and she's doing okay.
+{!request} LATER: On Thursday it's you again, and you both act like it's a normal day. It is cancer, but they found it early, and she's doing okay.
+END She made you lunch
+
+== page_two
+[set hospital morning]
+> It's Thursday at 9:05. You're missing band. Nobody got an interpreter, so it's you again.
+[show papers hand WOMAN]
+{form} > The consent form's four pages long. You asked for it on Tuesday, so you've already looked up every word on it.
+{!form} > The consent form's four pages long. There's a word on page two that you have to look up on your phone.
+{look_at_her} > The doctor looks at your mom the whole time, and talks really loud.
+WOMAN warm: It's okay, take your time.
+{left_out} > You don't leave anything out this time. She holds the other side of the page.
+{!left_out} > You read her every word of it. She holds the other side of the page.
+LATER: It is cancer, but they found it early, and she's doing okay. You know all the words now, in both languages. She introduces you to the nurses as "my doctor." You got a C on the bio quiz, and nobody asked you why.
+END You did it again, and she held the page
+
+== next_to_her
+[set hospital morning]
+[DOCTOR sit]
+> It's Thursday at 9:05. There's a man on the tablet named Mr. Lâm. Somebody finally plugged it in.
+{look_at_her} > The doctor looks at your mom the whole time, and talks in a normal voice.
+{!look_at_her} > The doctor keeps talking to you. "Please talk to the patient," Mr. Lâm says, really politely.
+> He says every word of it, even the bad ones. Your mom keeps looking over at you out of habit, and you don't have to do anything.
+WOMAN warm: You can look at your phone. It's okay.
+LATER: It is cancer, but they found it early, and she's doing okay. He got one word wrong that day, for something about her stomach, and you're the only one who noticed. You told her in the car. You kind of liked telling her.
+END You got to just be her kid

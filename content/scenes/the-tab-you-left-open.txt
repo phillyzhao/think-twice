@@ -1,0 +1,251 @@
+title: The Tab You Left Open
+id: the-tab-you-left-open
+region: striatum
+role: partner
+level: 2
+minutes: 5
+skills: candor, courage, repair, empathy
+cast: remy
+set: bedroom, night
+notes: Porn, talked about honestly. Nothing is shown or described.
+logline: Remy borrowed your laptop to print something, and there was porn open on it. You've been saying you were up late doing the taxes.
+before: Remy is your partner. For about three weeks now you've been staying up till one in the morning, and you told {him} it's because of the taxes. Mostly it isn't. Tonight you asked {him} to print the estimate for the new gutters, so {he}'s got your laptop.
+goal: You want to get through this without making it worse, and you want {him} to be able to believe you again.
+principle: The lie hurts more than the thing
+why: People feel all kinds of ways about porn, and couples work it out in all kinds of ways. What usually hurts is the hiding. Once somebody finds out one thing you told them wasn't true, they start wondering about everything else.
+takeaway: The porn was pretty easy to explain. The taxes thing was a lot harder.
+mission: Tell somebody one small, kind of embarrassing thing today, before they find it out on their own.
+ifthen: When I get caught | I will start with the part I lied about
+---
+
+== start
+[show laptop hand REMY]
+[REMY sit]
+REMY neutral: Hey, I was trying to print the gutter estimate.
+REMY neutral: You've got twenty tabs open, and they're all about gutters. Except one.
+> You're in the bathroom door with a mouth full of toothpaste. {He}'s sitting up in bed, and {he} turns the screen around. It's porn. It's from last night.
+SPARE REMY
+rude hurt: Okay. Don't do that.
+huh confused: What?
+nice embarrassed: Okay. Thanks. This is still really weird, though.
+ask embarrassed: I don't know. I've never had this conversation before either.
+joke annoyed: Stop. I'm trying to be serious.
+off confused: Can we just do the one thing, please?
+quiet nervous: Babe? Say something.
+--
+?12 You both look at the screen. Then {he} looks at you. What do you do?
+* "Oh my god. Close it. I'm so embarrassed." <honest>
+  ~ i'm so sorry | please close it | turn it around | i'm gonna die
+  = candor 2, courage 1; remy +0; +embarrassed
+  > {He} closes it. Then {he} just sits there, with both hands on top of it.
+  # That's true, and anybody would be. But you told {him} how you feel about it, and you kind of skipped the part where it's yours.
+* "You were supposed to print the gutters." <deflect>
+  ~ why are you going through my laptop | that's private | don't touch my laptop | why are you on my computer | you had no right to look
+  = courage 1; remy -3; +snooping, +bad_start
+  REMY angry: I wasn't going through it! I was printing something! For the gutters! Cause you asked me to!
+  {the_notification:snooped} REMY angry: And you went through my whole phone, by the way!
+  # If you talk about what {he} did, you don't have to talk about you. But now there are two fights going on, and you started one of them.
+* Nod. <own>
+  ~ yep | yes | yeah, that's mine | okay, that's me | I'm not going to lie, it's mine | yep, I was watching that | that's exactly what it looks like
+  = candor 3, courage 3; remy +2; +owned
+  > "Yeah," you say, and some of the toothpaste falls out.
+  REMY surprised: Oh. Okay, wow. I really thought you were gonna say it was a pop-up.
+  # It's not much of an answer. But {he} was ready for a whole story, and there wasn't one.
+* "Yeah, that's mine. That's from like a month ago." <lie>
+  ~ it's old | I forgot it was even open | I never even use that | it's from forever ago
+  = candor 1; remy -3; +denied, +bad_start
+  REMY sarcastic: Okay. It says last night.
+  # You said it was yours, and that was the hard part. Then you threw in the month. {He}'s holding the laptop, so now there's something you said tonight that isn't true.
+*! Keep brushing your teeth. <wait>
+  ~ I freeze | say nothing | stand there | I just keep brushing
+  = courage 1, candor 1; remy -1; +brushing
+  > You brush your teeth for a really, really long time.
+  REMY tired: You're gonna have to spit at some point, babe.
+  # You were hoping you'd think of something. You didn't, and {he}'s still sitting there.
+--
+
+== lake
+{owned} > You go spit, and you come back out. {He}'s closed the laptop.
+{brushing} > You go spit, and you come back out. {He}'s closed the laptop.
+{embarrassed} > You go spit. When you come back out, {he} still hasn't moved.
+{snooping} > {He} closes the laptop, kind of hard. You go spit.
+{denied} > {He} closes the laptop. {He} doesn't say anything else about the month. {He} doesn't have to.
+{!bad_start} REMY thoughtful: I mean, I'm not gonna faint. I know people watch it.
+{!bad_start} REMY hurt: But I asked you, though. Like, in the car, coming back from the lake. I was like, "Do you ever watch that stuff?" And you said, "Not really."
+{bad_start} REMY hurt: And I asked you. I literally asked you! We were driving back from the lake, and I was like, "Do you ever watch that stuff?" And you said, "Not really."
+{!bad_start} > You remember. You said, "Not really," and then you turned the radio up.
+{bad_start} > You remember the lake. You said, "Not really," and then you turned the radio up.
+? "And you said, 'Not really,'" {he} says. What do you say?
+* "It felt like a trap, and I got scared." <defend>
+  ~ you were fishing | you'd have been angry whatever I said | that was a loaded question | you were trying to catch me
+  = candor 2, courage 1; remy -1; +trap, +dug_in
+  REMY hurt: It wasn't a trap! I was just asking you a question!
+  # You did get scared, and that's a real answer. But {he} only heard the word "trap," and {he} was trying to have a real conversation.
+* "I thought you'd look at me different." <disclose>
+  ~ I was scared you'd be disgusted | I was ashamed | I didn't want you to think less of me | I thought you'd think I was gross
+  = candor 3, courage 2; remy +2; +scared
+  REMY sad: I'm looking at you right now. You look the same. You've got toothpaste on your chin.
+  # That's what you were actually scared of, and you said it. {He} looked right at you, and it wasn't true. {He}'s still waiting to hear about "not really," though.
+* "When was this? I'm trying to remember." <lie>
+  ~ when was that | I don't think I said that | are you sure | I don't remember saying that | I don't remember that
+  = candor 0; remy -2; +radio, +dug_in
+  REMY cold: Yeah, you do. You turned the radio up.
+  # {He} remembers the radio, so {he} remembers all of it. So do you.
+* "And then I turned the radio up." <own>
+  ~ I know, and then I turned the radio up, I'm sorry | I'm sorry I lied when you asked | you gave me a chance and I ducked | I should have told you in the car | I should've just told you then
+  = candor 3, repair 3; remy +2; +sorry_lake
+  > {He} nods for a while.
+  YOU: I'm sorry. I should've told you right there.
+  REMY sad: Okay. Good, cause that's the one I'm mad about.
+  # You didn't make {him} prove it. You even gave {him} the part about the radio. {He} said "that's the one," though, and there's another one.
+--
+
+== mine
+{radio} > {He} waits, in case you want to take that back.
+{scared} > You wipe it off with your sleeve. You get into bed.
+{trap} > You get into bed. Nobody's touching anybody.
+{sorry_lake} > You get into bed. {He} moves over a little.
+{!dug_in} REMY embarrassed: And I wasn't checking up on you, by the way. In the car. I was gonna tell you mine.
+{!dug_in} > So {he}'s got something like that, too. {He} pulls the blanket up to {his} chin.
+{!dug_in} REMY embarrassed: You know what, never mind. Forget it.
+{dug_in} REMY hurt: You wanna know why I even asked? I was gonna tell you mine.
+{dug_in} YOU: Your what?
+{dug_in} REMY cold: Never mind. Forget it.
+?type "Never mind. Forget it," {he} says. What do you do?
+* "Okay. You don't have to." <withdraw>
+  ~ that's fine, you don't have to tell me | it's okay, forget it | no pressure | whenever you want | okay, never mind then
+  = calm 2, empathy 1; remy -1; +let_drop
+  > {He} waits a second. Then {he} says okay, too.
+  # Most of the time that's exactly right. But {he} tried to tell you once already, and you turned the radio up. So that's twice now.
+* "Is it worse than mine?" <interrogate>
+  ~ it can't be worse than mine | tell me, tell me | you have to say it now | what's yours, then | no way, what is it | wait, you've got one too?
+  = courage 1; remy -1; +jumped
+  REMY annoyed: You didn't tell me yours, I found yours! I was trying to print something!
+  # You were trying to make it easier. But you were so happy it wasn't just you that you kind of jumped on {him}.
+* "You can tell me. I'm not gonna laugh." <invite>
+  ~ only if you want to | I promise I won't make fun of it | I'd like to know | I won't laugh | what is it, I won't laugh
+  = empathy 3, courage 2; remy +2; +lighthouse
+  REMY embarrassed: Okay, it's audiobooks. Like, sexy audiobooks. It's a whole series, and there's this guy who runs a lighthouse.
+  > You don't laugh. It's really hard.
+  REMY embarrassed: There's nine of them.
+  # You said you wouldn't laugh, and you didn't. That's the only reason you know there are nine.
+* "I'm not touching the radio this time." <joke>
+  ~ no, tell me, I'm listening | go ahead, I won't turn the radio up | I'm listening this time | I blew it last time, tell me | no, I wanna hear it
+  = empathy 3, courage 2, repair 1; remy +3; +lighthouse
+  > {He} looks at you for a second, and then {he} kind of laughs.
+  REMY embarrassed: Okay, it's audiobooks. Like, sexy audiobooks. It's a whole series, and there's this guy who runs a lighthouse.
+  REMY embarrassed: There's nine of them.
+  # {He} tried to tell you once, in the car, and you turned the radio up. {He} just needed to know you weren't going to do that again.
+--
+
+== taxes
+[hide laptop]
+[REMY lie]
+[light night]
+{lighthouse} > {He} tells you about the lighthouse guy. He's got a beard and a secret. You're both laughing so hard you have to be quiet for the kids.
+{lighthouse} > Then {he} turns off the lamp, and it's nice for a minute.
+{jumped} > {He} turns off the lamp. You can hear {him} thinking.
+{let_drop} > {He} turns off the lamp. It's nice of you, and it's also really quiet.
+REMY thoughtful: So how are the taxes going?
+GUT "good" | tell {him} | change the subject | pretend to be asleep
+?key You've been up till one every night for three weeks, and you told {him} it was the taxes. "So how are the taxes going?" {he} says. What do you say?
+* "I keep sitting down to do them, and then I don't." <deflect>
+  ~ slow, I keep getting distracted | slow | not great | I keep putting it off | ugh, don't ask | can we not talk about taxes
+  = courage 1; remy -2; +dodged
+  REMY cold: Okay. We can talk about the tea.
+  # That sounds a lot like the truth. But you weren't sitting down to do them. You said half of it and hoped {he}'d do the rest.
+* "I did them for like two nights." <own>
+  ~ I did like two nights of taxes, that's it | there weren't that many taxes | the rest wasn't taxes | I wasn't doing the taxes | I lied about the taxes | I just said taxes cause I was embarrassed | there are no taxes
+  = candor 3, courage 3; remy +2; +taxes
+  REMY hurt: Two nights.
+  > You can hear {him} counting.
+  # It would've been so easy to just say "good." You didn't, and now {he} knows about the worse one.
+* "Almost done. I'll finish them this weekend." <lie>
+  ~ good | fine | they're going fine | almost finished | slow, but good | pretty good
+  = candor 0; remy -4; +lied_again
+  REMY numb: Almost done.
+  > {He} just says it back to you. Then {he} turns the lamp on again.
+  # It came out by itself. You've been saying it for three weeks. But {he} already knew, and {he} was hoping you'd say something else.
+* "Are you asking about the taxes, or about the other thing?" <ask>
+  ~ is that a real question | what are you really asking | do you mean the porn | are you asking what I was doing
+  = candor 2, courage 1; remy +0; +taxes, +made_him_ask
+  REMY hurt: I'm asking about the taxes.
+  > So you tell {him}. It was like two nights of taxes.
+  # You got there. But you made {him} say it out loud first, and {he} was trying to give you a chance to do that.
+--
+
+== tea
+{taxes} REMY hurt: Cause I made you tea. I left it outside the door so I wouldn't bug you.
+{taxes} REMY hurt: I told my mom you were working too hard, and now she's making you soup!
+{!taxes} REMY angry: I made you tea every night! I left it outside the door so I wouldn't bug you!
+{!taxes} REMY angry: My mom's making you soup! She's making you soup, cause you're working so hard!
+{sorry_lake & !lied_again} REMY hurt: And you just said sorry for one! You didn't say there were two!
+{dodged} > So now you both know there weren't any taxes.
+{lied_again} > {He} knows. {He} knew when {he} asked.
+{!lied_again & !dodged} REMY thoughtful: I don't know if I'm okay with it. Like, maybe I am, I don't know. I'm definitely not okay with the tea thing.
+? "I made you tea," {he} says. What do you say?
+* "I'll stop. Tonight. That was the last time." <appease>
+  ~ I'll never do it again | I promise I'll quit | it's over, I swear | I'm done with it | I'll delete everything
+  = courage 1, candor 1; remy -1; +ill_stop
+  REMY tired: No, don't promise me that. Then I have to, like, check.
+  # Maybe you'll stop and maybe you won't. But if you slip up you're going to hide it, and then you're right back here.
+* "If I'm up late, I'll just tell you why. Even if it's that." <honest>
+  ~ no more cover stories | I'll be straight with you from now on | I'll just say what I'm doing | I'm not gonna make stuff up anymore
+  = candor 3, repair 3; remy +2; +squared, +no_cover
+  REMY amused: And what if it actually is taxes?
+  YOU: Then you can bring me tea.
+  # You didn't promise to be a different person. You promised not to lie about it, and you can actually do that.
+* "I kinda want our laptops to be private. I should've said that." <boundary>
+  ~ I'd like some privacy | we shouldn't look at each other's stuff | can we agree not to snoop | some stuff's just private
+  = candor 1; remy -2
+  REMY sad: They are private! You could've said it was private! You said it was taxes!
+  # You're allowed to want that, and "it's private" would've been true. That's not what you told {him}, though, for three weeks.
+* "I drank it, too. I felt like such a jerk, and I drank it." <disclose>
+  ~ I drank the tea | I felt so bad every time | it was really good tea | I drank every one of them and felt horrible
+  = candor 3, courage 2, empathy 2; remy +3; +squared, +drank
+  REMY hurt: You drank it?
+  YOU: It was really good tea.
+  > {He}'s trying really hard not to laugh.
+  # You didn't explain it, and you didn't ask {him} for anything. You just told {him} what it was like on the other side of that door.
+--
+{lighthouse & taxes & squared} -> earbud
+{lied_again & !squared} -> soup
+{squared} -> tabs
+{remy>=-3} -> tabs
+-> soup
+
+== earbud
+[music tender]
+[REMY lie]
+(two REMY)
+{made_him_ask} REMY tired: Next time can you just say it, though? Like, don't make me ask.
+> It's quiet for a while. Then {he} finds {his} earbuds, and {he} gives you one.
+> So you're lying there in the dark with one earbud each, listening to {his} audiobook. It's chapter one, and the lighthouse guy just showed up.
+REMY nervous: It gets better, I swear.
+YOU: No, I like it.
+{drank} LATER: You really do finish the taxes. {He} leaves you a cup of tea outside the door. The sticky note says, "actually taxes???"
+{no_cover} LATER: You really do finish the taxes. {He} brings you tea, and {he} makes you show {him} the forms first.
+END You listened to chapter one
+
+== tabs
+[light morning]
+[REMY stand]
+> In the morning the gutter estimate's sitting in the printer. {He} didn't look at anything else, and {he} makes sure you know that.
+{owned} REMY tired: You did just say it was yours, though. Like, right away. I'll give you that.
+{denied} > "A month ago," {he} says to the mirror, while {he}'s brushing {his} teeth.
+{lied_again} > You ask {him} if {he}'s ready to go. "Almost done," {he} says. That's going to be a thing for a while.
+{taxes} > There's a cup of tea by the sink. The sticky note says, "For whatever you're doing."
+{ill_stop} > {He} doesn't check your laptop. You can tell {he}'s thinking about not checking it.
+{no_cover} LATER: Now when you're going to be up late, you say why. {He} says "okay" and goes to sleep. It's a really short conversation.
+{!no_cover & lighthouse} LATER: The gutters finally get done. You close all your tabs before you go to bed now, and {he} notices that, too.
+{!no_cover & !lighthouse} LATER: One day you borrow {his} phone in the car, and it starts playing an audiobook. It's about a guy who runs a lighthouse, and it gets really sexy really fast. So that's what {hisp} was.
+END {He} mostly believes you
+
+== soup
+[REMY turnaway]
+> {He} turns the lamp off and rolls over so {he}'s facing the wall. After a while {he} says, "Good luck with the taxes."
+{sorry_lake} REMY sad: And I heard you, okay? About the car. I'm just really tired.
+{scared} REMY sad: I don't look at you different. I just don't really believe you right now.
+{!lighthouse} > {He} never does tell you what {hisp} was.
+LATER: On Thursday there's a big box from {his} mom on the porch. It's soup, packed in ice. The note says, "Don't work so hard!" It lasts four days, and neither of you says anything about it.
+END You ate the soup

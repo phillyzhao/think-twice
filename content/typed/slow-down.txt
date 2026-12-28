@@ -1,0 +1,99 @@
+? {He} hasn't said anything for about three minutes, and {his} hand stopped moving on your back. What do you do?
+1 ~ Ask her, "Do you wanna keep going?" | u ok? | hey u good? | is this ok | you good? | do you want me to keep going
+2 ~ Slow down and look at her. | keep going but slower | see what {he} does
+3 ~ Smile and tell her we've got all the time in the world, no rush. | we can take it slow | there's no rush | we've got time
+4 ~ Stop and ask, "You okay?" | Stop and just cuddle for a bit. | Where'd you go just now? | stop and sit back a little | I stop and ask if she's doing all right. I tell her we don't have to do anything else, we can just hang out. | Stop and ask if she's okay. | Stop and give her a little space without saying anything. | "You checked out on me. What's up?" | "Where'd you go just now?" | sit up and hand her a blanket | I stop kissing her and say, "Hey, you got quiet, and your hand stopped. We don't have to do anything else, we can just lie here." | I stop and ask her, "Hey, you okay?" | I pause and pull back a little so she has room to say whatever she wants. | You got quiet, what's going on in there? | Are you still with me, or are you looking at that lamp? | i sit up and hand her a blanket | stop | stop and ask if {he}'s ok | pull back and give {him} some space | hey, you got really quiet
+DATE nervous: No, I'm okay. I'm fine. Do you want to stop?
+~ "Wanna take a break? I'll get us some water." | I hold her and tell her we don't have to do anything. | let's take a break | want some water | we don't have to do anything
+* {He} laughs a little. {His} hand still isn't moving.
+~ Did the lamp distract you? | I make a joke about my sweater and see if she laughs. | make a joke | joke about the lamp | say something funny
+* {He} doesn't really kiss you back. {His} hand still isn't moving.
+~ I keep kissing her, she's probably just into it. | keep kissing {him} | don't stop | {he}'s probably fine | just keep kissing
+
+? "If you want to," {he} said. "I don't wanna ruin it." What do you do?
+1 ~ I keep going, she said it was okay. | ok, keep going | keep going, {he} said it's fine | alright, tell me if you want to stop
+2 ~ What do you actually want right now? | What do you want to do? | but do you want to | what do you actually want | do you even want to
+3 ~ Did something I did make you freeze? | did i do something | was it something i did | are you mad at me
+4 ~ Stop. Say, "Let's just take a break." | Sit up and hand her her sweater. | Say, "It's not fine if you're not into it." | we can stop its ok | pull back and put a blanket around her | "Fine" isn't good enough for me. Let's stop, and you're not ruining anything. | Let's put on a bad movie instead. | Stop. "We're not doing anything you're not into." | nah we can stop. its all good | Stop and say sorry. | "Fine isn't good enough for me. Let's stop." | Put my shirt on and offer to make some food. | sit back and pull the blanket over both of us | You're not ruining anything. I'd way rather eat cereal with you on this couch than keep going when you're just being polite, so let's stop. | I stop. It's not fine if you're not into it. | Let's stop here. You're not ruining anything, I'd rather just hang out. | i move back and get us some water | nah lets chill. wanna snacks | Put your sweater on, we're making grilled cheese. | let's stop | no, i'm stopping | you're not ruining anything, let's just hang out
+5 ~ did somebody do something to you | did this happen with somebody else | did somebody hurt you before
+DATE nervous: Nothing. It's nothing. I'm just being weird.
+~ Ask her what's going on. | what's going on | what's wrong | talk to me | what are you thinking about
+DATE nervous: I don't know. Whatever you want.
+~ "What would feel okay right now?" | what would feel good | what are you ok with | what would you like to do instead
+DATE nervous: I like you, too. I really do.
+~ "I like you a lot, and it's totally okay to not want to. Nothing's wrong with you." | I like you a lot, and there's no rush at all. | i like you a lot | i really like you, there's no rush | nothing's wrong with you
+
+? "I should probably go, right?" {he} says. What do you say?
+1 ~ no, stay | don't go, we can just cuddle
+2 ~ Yeah, it's late, you should probably head out. | yeah, probably | ok, let me get your coat | yeah it's getting late
+3 ~ You don't have to leave unless you want to. I like you, and I'm fine just sitting here eating snacks with you. | Stay, I'll make grilled cheese and we'll put on something dumb. | are you hungry? i'm making food | stay or go, but i'm making a sandwich | want a grilled cheese
+4 ~ i'm kinda disappointed | i was hoping tonight would go different | it's fine, i'm just a little bummed
+DATE embarrassed: You're not just saying that, right?
+~ You can stay or go, whatever you want. | Do you wanna go? I'm not upset. | u can stay if u want | You don't have to go. You can stay, or I'll call you a ride, whatever you want. | Only if you want to. | I'm not being nice to get rid of you. I liked tonight, including the part where you hit the lamp, so stay if you want and go if you want. | No pressure either way. I still really like you. | You don't have to go. You can stay and we'll just watch something, or go if you want. | Only if you want to. I'm not upset, and I'd like to see you again either way. | I just want you to feel comfortable. | no stay if u want | You don't have to go. We can just watch something. | I'd like you to stay, no pressure. | u dont gotta go. we can just hang | only if you want to | it's up to you | you don't have to go | i'm not upset | stay and we'll just watch tv
+DATE embarrassed: I don't know. I guess I think I should.
+~ Do you wanna go, or do you think you should? | Do you wanna go, or do you think I want you to? | do you want to go | do you want to, or do you think you have to | why do you think you should go
+DATE embarrassed: I don't know. I'm just, like, really embarrassed.
+~ What would make you feel better right now? | What's going on in your head right now? | what are you thinking | how are you feeling | what do you need right now
+* You hold out the other sock. {He} takes it, but {he} doesn't put it on.
+~ hand her the other sock | i hand her the other sock | give {him} {his} sock | hand {him} the sock | find the other sock
+DATE amused: Watch me.
+~ You can't leave with one sock. | You can't leave with one sock, that's the law. | not with one sock on | you only have one sock | you forgot a sock
+* You make some tea. {He} holds the cup with both hands.
+DATE embarrassed: You really don't have to do all this.
+~ make us some tea | make tea | get {him} some water | get {him} a blanket
+DATE embarrassed: I drove. I'm parked, like, right outside.
+~ You want a ride, or did you drive? | do you need a ride | how are you getting home | should i call you a car
+
+? "I just started counting," {he} says. What do you say?
+1 ~ aw im sorry. stay? | Oh. I'm sorry you felt like that. | Forty-one, huh, that's a lot of counting. I'm sorry I didn't catch it, and you don't have to go, we can sit here and you can count them out loud if you want. | oh. im sorry i didnt catch that | i'm sorry i didn't notice | sorry it took me so long | i should've seen it
+2 ~ Forty-one? I've only read like three. | Forty-one? That's more than I thought, I don't even read. | Did you count the ones on the bottom shelf too? | forty-one? really? | i didn't know i had that many | did you count the ones in the bedroom
+3 ~ throw a pillow at me next time | just hit me with a pillow | tap me on the arm if you wanna stop
+4 ~ you should've said stop | you could've told me
+DATE embarrassed: I don't know. It just happens sometimes. It's not, like, a you thing.
+~ I'm sorry you froze up. Did I do something? | What made you freeze up? | Was it something I did that made you freeze? | why did you freeze | did i do something wrong | what happened
+DATE embarrassed: I almost didn't. I was just gonna say I liked your books.
+~ I'm so glad you told me. | That makes sense, it's hard to say something in the moment. Thank you for telling me now. | I'm sorry you froze up. I'm really glad you told me. | thank you for telling me | i'm glad you said something | that must've been hard to say
+DATE thoughtful: I know. It's just, like, the words don't come out.
+~ You can always just tell me to stop. | You don't have to know what to say, you can just say wait. I'd way rather stop than have you counting books. | I'm glad you told me. Next time just say stop, I'll be fine. | Thank you for telling me. Next time you can just say stop, or anything, and we'll stop. | You never have to do anything you don't want to with me. | wait sit down. why didnt u tell me | you can just say stop | you can tell me anything | just say wait and i'll stop | you never have to do anything you don't want to | why didn't you tell me | You could've just told me. I'd way rather stop and count books with you than have you freeze up. Do you wanna sit for a bit?
+DATE amused: Lamp? What if I just really need to talk about a lamp?
+~ Let's have a word you can say, like "lamp," and everything stops. | let's have a code word | the word can be lamp | let's pick a word that means stop
+DATE embarrassed: Not really. I mean, that's kind of all of it.
+~ Sit back down. Do you wanna talk about it? | do you wanna talk about it | wanna sit and talk | tell me more about it
+* You put your keys down. {He} looks at them, and then {he} looks at you.
+~ put my keys down and sit on the floor by the bookshelf | put my keys down | i put my keys down and sit on the floor | put the keys down | sit on the floor | sit down by the bookshelf
+DATE warm: No, I'm the one who said I should go.
+~ I thought you wanted to leave. I'm an idiot for grabbing my keys. | i thought you wanted to go | i shouldn't have grabbed my keys | i didn't mean you had to leave
+DATE amused: Then you'd only have forty.
+~ Pick one of the forty-one and take it home, so you have to come back. | take one with you | you can borrow one | pick a book and take it home
+
+? You saw {him} go quiet, and you kept going, and now {he}'s leaving. What do you do?
+1 ~ but i asked you | you told me it was fine | you said i could keep going
+2 ~ Stop her and say, "I'm sorry, I should've stopped." | I don't try to talk her out of leaving. I tell her I saw her go quiet and I shouldn't have kept going, and I'm sorry. | Let her go, but tell her you're sorry you didn't stop. | hey im sorry. i shoulda stopped | "I saw you go quiet and I didn't stop. That's my fault." | "Sasha, you don't have to make up a thing. I noticed you got quiet and I kept going anyway, and I'm really sorry." | I tell her I'm sorry, I saw her go quiet and I shouldn't have kept going. | i'm sorry, i should've stopped | i saw it and i didn't stop | that was wrong, i'm so sorry
+3 ~ I block the door until she tells me what's wrong. | please don't go | wait, talk to me | stay, let's talk about this
+4 ~ hand her the other shoe and step back so the door's clear | step back from the door and give her room | i sit down far from the door so shes not crowded | get out of {his} way | step back and let {him} go | open the door for {him}
+* {He} nods, but {he} doesn't look up. {He} still can't get the shoe on.
+~ Let her go and tell her to text me when she gets home. | Just say "okay, get home safe." | Tell her it's totally okay and to text when she's home. | I let her leave and act like nothing happened. | I tell her to get home safe and that I had a really nice time. | hey im sry. text me when ur home? | ok, get home safe | text me when you get home | ok, good night | i had a nice time
+DATE numb: I'm fine. I just gotta go.
+~ Ask if she's okay. | sorry. u ok? | are you ok | you ok? | is everything alright
+DATE numb: I drove. I'm fine.
+~ Offer to call her a ride. | Call her a cab and wait with her outside. | I give her space, and ask if she wants me to call her a ride. | can i call you a ride | want me to get you a cab | i'll walk you to your car
+DATE numb: I don't wanna talk about it right now. Sorry.
+~ Did I push you? Please tell me. | "Did you want me to stop back there?" | Is it really the early thing, or was it me? | did you want me to stop | is it because of me | did i push you
+DATE numb: No. I've got it.
+~ Can I help you find your other shoe? | let me help you with your shoe | do you need help | can i help you find your stuff
+DATE numb: Yeah. Really early.
+~ Early thing, sure. | what do you have tomorrow | what early thing | you didn't say you had something tomorrow
+
+? {He} just asked you not to text {him}. What do you do?
+1 ~ Don't text her back. | Delete the draft and leave her alone. | dont reply | put the phone down and don't answer | She asked me not to, so I don't. I feel awful, but that's mine to deal with, not hers. | Block my own thumbs. | Don't text back. Respect it. | dont text. just leave her alone | Cry a little and put my phone away. | I earned that. No reply, no explaining. | Delete the thread so I'm not tempted to send anything. | put the phone face down and don't answer | I don't write back, not even sorry again. She told me what she needs, and I've gotta sit with the fact that I saw it and kept going. | Let her have her space. She was brave to say it. | I don't text her back. She asked me not to. | I leave her alone and think hard about why I kept going. | i delete the thread and put my phone down | don't answer | leave {him} alone | i won't text back
+2 ~ I text her a long apology explaining I didn't know. | can we talk please
+3 ~ you told me it was ok | but you said yes | you said i could
+4 ~ I write it all out in my notes and never send it. | write it down for myself | write about it and don't send it | write it in a notebook
+* You text a friend and ask if they can talk tonight. "yeah of course," they write back. {His} text's still right there, too.
+~ Talk to a friend about it. | Is there someone I can talk to about what I did? | Talk to a friend or a therapist about what I did. | Should I tell a friend about this and get their take? | call a friend | talk to somebody about it | see a therapist
+* You hope somebody's with {him} today. You can't ask.
+~ I hope she's okay and has people to talk to. | i hope {he}'s ok | i hope {he} has somebody to talk to | i'm worried about {him}
+* You look around. {He} didn't leave anything here.
+~ Does she still have anything at my place? | did {he} leave anything here | does {he} still have stuff here | should i give {his} things back
+* You type it. Then you look at what {he} wrote. "Please don't text me." You don't hit send.
+~ Send one short "I understand, I'm sorry" and nothing else. | send one last msg sayin ok sry | just say sorry one time | text ok, i'm sorry | text sorry | send one last apology

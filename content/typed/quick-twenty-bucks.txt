@@ -1,0 +1,51 @@
+? You're his boss, and you don't owe him anything. What do you tell him?
+1 ~ I don't have cash, can I Venmo you? | i'll send it to you later | i'll pay you tomorrow | can i venmo you
+2 ~ i gave it to you thursday in the parking lot, check your coat | I paid you Thursday. Check your coat. | I swear I gave it to you Thursday out in the parking lot, you stuck it in your coat. Check there first, and if it's not in there I'll give you another one. | I thought I gave it to you Thursday in the parking lot, but here's another one just in case. Check your coat. | Did you check the coat you had on Thursday? | check your coat pocket | i gave it to you in the parking lot | look in your coat
+3 ~ Oh man, yes, of course. Here, and sorry you had to ask. Lunch is on me today too. | Oh yeah, sorry, here you go. | ya my bad one sec | pull out my wallet and hand him a twenty | Of course. Here you go, and thanks for covering me. | ya sorry man here | Oh, I thought I did. Here, take another one. | hand him a twenty | Yeah, of course, I've got it right here. Thanks for covering me. | i pull out a twenty and hand it to him | ya lol here u go | here you go | give him a twenty | yeah, sorry, here | sure, here
+4 ~ do you need more | how much do you want | do you need more than twenty
+LUIS embarrassed: Oh. Did you? I don't think so. I feel like I'd remember.
+~ I thought I gave it back already. | I don't think I owe you anything, didn't I hand it to you? | i already paid you | i gave it back | pretty sure i paid you back
+LUIS nervous: Oh, um, cash would be kind of better, if you've got it.
+~ Let me Venmo you right now so you've got it. | i'll venmo you right now | what's your venmo | is venmo okay
+LUIS embarrassed: Oh, no, that's okay, I brought something.
+~ Yeah, and let me buy you lunch too. | Let me buy you lunch today too, the crackers are bumming me out. | let me buy you lunch | come get lunch with me | is that all you're eating
+LUIS nervous: The pizza? Like two weeks ago. It's fine if you forgot.
+~ When was that again, Thursday? | when was that | what pizza | which lunch was that
+LUIS relieved: Okay, cool. So, um, do you have it on you?
+~ No need to feel awkward, you did me a favor. | No worries at all, I'll take care of you. | it's not awkward | don't feel bad about asking | no worries | thanks for covering me
+LUIS embarrassed: Oh, no, you don't have to go out just for that.
+~ Sorry, I totally spaced on it. I'll hit an ATM right now. Don't feel weird asking. | i'll go to the atm | let me go get cash | i've gotta get some cash first
+LUIS nervous: Ha. Okay. I was like, oh no.
+~ What twenty? Kidding, kidding. | what twenty, just kidding | what money? kidding | i'm just messing with you
+LUIS embarrassed: Yeah, no, I'm fine. I just kinda need that twenty.
+~ You doing okay till Friday? | Hey, is everything okay money-wise till Friday? | are you okay for money | are you short | you okay till friday
+
+? His face is red, and he's got the money in his hand. What do you say?
+1 ~ coffee's on you | you're buying | now you can get me lunch
+2 ~ No worries, it happens. | Ha, I've done that so many times. | Look at you, rich already. | No worries, happens to me all the time. | I've found money in my coat from two winters ago, so you're way ahead of me. Go get yourself something better than crackers. | Don't be sorry, I do that all the time. | np lol happens | happens to me all the time | everybody does that | i find money in my coat all the time
+3 ~ Keep it, and I still owe you lunch. | Seriously, don't sweat it. I should've made sure you knew I'd paid you. Come on, lunch is on me. | I say now that you're rich again, I'm still buying you a sandwich because I owe you for the awkward. | i'll buy you lunch | here's another twenty | lunch is on me
+4 ~ i saw what you're eating | i know money's tight right now | you don't have to pretend
+LUIS embarrassed: I literally had it the whole time. I feel so dumb.
+~ Don't be sorry, I'm glad you found it. | no worries lol | laugh and wave it off | lol ur good | It's okay, don't worry about it. | Dude, relax, it's twenty bucks. | smile and give him a thumbs up | Hey, you were nice enough to cover me in the first place. Nothing to be sorry about. | It's totally fine. You asked, which is what you should do. | No big deal at all, honestly. | i laugh a little and wave it off | no worries | you're good | it's okay | don't worry about it | laugh
+LUIS embarrassed: I mean, I'm kind of already eating.
+~ Do you wanna go grab something real to eat? | Go grab something real for lunch with it. | Hey, have you had lunch yet? | go get some real lunch | did you eat yet | wanna go get lunch
+LUIS embarrassed: What? Yeah, no, I'm fine. We get paid on Friday.
+~ You doing all right money-wise? | are you okay with money | is everything okay | do you need help with money
+LUIS embarrassed: What? No! I swear, I totally forgot!
+~ Wow, so you were gonna get forty bucks out of me. | were you trying to get paid twice | so you wanted forty | nice try
+LUIS embarrassed: Yeah. I had my hand in there this morning, too.
+~ Is that the coat you had on Thursday? | is that the same coat | where was it | was it in there the whole time
+
+? His face is red, and he's got a twenty in each hand. What do you say?
+1 ~ Is that the one from the parking lot? | yes, on thursday | i already paid you back | yeah, in the parking lot
+2 ~ No, I didn't. Keep both. | i don't think so | not that i remember | no, that's yours
+3 ~ Great, now give me one back before you find a third. | Yep, Thursday, parking lot. Just hand me one back. | lmao yeah i did. gimme that | laugh and take one back | Looks like you found the old one. No harm done, just hand me one back whenever. | i take one twenty back and give him a pat on the shoulder | take one back | i'll take that one back | give me one of those
+4 ~ Keep it. Lunch money. | keep it lol | Wanna go get tacos with it? | Want to use one of those to get some real lunch? | keep it, get lunch | buy yourself lunch | just keep it
+LUIS embarrassed: Oh my god, I'm so sorry. So one of these is yours.
+~ No, that's from before. I forgot I paid you. | Ha, yeah, I guess I did. Don't worry about it. | Yes, you did. Check your pockets before you ask next time. | Don't even sweat it, asking's hard and you did fine. | Yeah, I did, Thursday, but it's my fault for not reminding you. | Don't even worry about it, you're good. | haha yeah in the lot, ur good | yeah, i guess i did | i forgot too | don't worry about it | it's my fault, i forgot
+LUIS embarrassed: No, no, I can't keep both. It's your money.
+~ laugh and close his hand around both of them | Yeah, I gave it to you Thursday and forgot too. Keep it, you covered me when I needed it. | I think so, but it's okay if you want to keep it. | Keep it as interest for six years of putting up with me. | you can keep them both | you earned it | close his hand around them | i want you to have it
+LUIS confused: I can just give it back, though. It's right here.
+~ Just buy me lunch sometime. | Keep both and buy us lunch Friday. | Out in the parking lot on Thursday, remember? Tell you what, hang onto it till payday and pay me Friday if you want. | pay me back friday | get me lunch sometime | hang on to it for now
+LUIS embarrassed: Yeah, no, I'm fine. It's just been a long week.
+~ You okay? You seemed pretty stressed about it. | are you okay | is everything all right | you seem stressed

@@ -1,0 +1,318 @@
+title: Cal, Fifteen
+id: cal-fifteen
+region: tpj
+role: parent
+level: 2
+minutes: 6
+skills: perspective, candor, limits, notice
+cast: avatar({Parent}: home)
+playing: cal
+set: hallway, evening
+notes: none
+story: Cal | 3
+logline: In this one, you're Cal. You're 15, you just got out of the shower, and one of your parents is out in the hallway going through your phone.
+before: You're Cal. You're 15. You live with your parents and your little sister, Dot, who's seven. Your friend Jonah's dad moved out last month. Jonah asked you for help with something, and he made you swear you wouldn't tell anybody. You haven't.
+goal: You want to keep your promise to Jonah, and you want your phone back.
+principle: Ask before you look
+why: In one study, living it in first person in a VR headset stuck with people longer than imagining it. A regular screen did less (Herrera, 2018). Teenagers need some things to be private. The ones who get that usually end up telling you more.
+takeaway: It was just granola bars. You couldn't say that without telling on your friend.
+mission: Before you check up on anybody this week, just ask them. If they say "fine," ask one more time, like you really want to know.
+ifthen: When I want to go through somebody's stuff | I will knock and ask them about the thing I'm worried about
+---
+
+== start
+SPARE AVATAR
+rude hurt: Hey. I know you're mad, but don't.
+huh confused: What? I don't know what that means.
+nice sad: Okay. Thank you. I'm just kind of freaked out right now.
+ask tired: I don't know, Cal. I really don't.
+joke stern: Cal, come on. This isn't funny.
+off confused: What does that have to do with it?
+quiet anxious: Cal? Please say something.
+--
+(wide)
+[AVATAR ground]
+[AVATAR text]
+[show phone hand AVATAR]
+AVATAR stern: Your passcode's still Dot's birthday, by the way.
+> {Parent}'s sitting on the floor outside your room, in slippers, with your phone, scrolling up through all your texts. You left it on your bed. Your hair's still wet. There's one thread in there that's supposed to be a secret.
+{i_hate_you:snooped} > {Parent} read your texts one other time, the night Jonah's dad left. You figured that was over.
+{i_hate_you:took & !i_hate_you:snooped} > {Parent}'s taken your phone before. {Parent}'s never gone through it.
+{i_hate_you:deal & !i_hate_you:took} > You guys had a deal. At night the phone goes on {Parent}'s nightstand, and nobody reads it.
+{i_hate_you:hard & !i_hate_you:took} > You put it on the kitchen counter every single night, like you're supposed to. It's seven-thirty.
+?type {Parent}'s reading your texts right in front of you. What do you say?
+* "What are you looking for?" <ask>
+  ~ what is this about | what do you want to know | what do you think you'll find | why are you doing this
+  = calm 2, perspective 1; avatar +0; +lookingfor
+  AVATAR stern: You tell me.
+  # It's a fair question, and you asked it really calmly. But there is something in there. Now {Parent}'s looking at your face instead of the phone.
+* "How far back did you go?" <ask>
+  ~ how much did you read | what did you read | did you read all of it | like what month
+  = candor 2, calm 2; avatar +0; +march
+  AVATAR neutral: I don't know, Cal. March?
+  # It's November. So that's eight months of stuff you never thought anybody would read. And now {Parent} knows you're worried about something in there.
+* "That's mine, can I have it back?" <boundary>
+  ~ give it back | you can't read that | can I have my phone please | that's private | you had no right
+  = limits 3, calm 2, candor 1; avatar +0; +calm_ask
+  AVATAR stern: No, not until we talk about this.
+  # You didn't grab it and you didn't yell, and you didn't give anything away. It's still a lot harder to be mad at somebody who asks like that.
+* "Is that the only thing you went through?" <confront>
+  ~ did you go through my drawers too | find anything good | want to check my backpack | did you look under the bed too
+  = limits 2, candor 1; avatar -1; +drawers
+  AVATAR guilty: That's not the point.
+  # So that's a no. And now you're both mad.
+* Don't say anything yet. Just stand there. <withdraw>
+  ~ I don't answer | I just stand there | silence | I shrug
+  = calm 2; avatar -1; +stood
+  AVATAR annoyed: Cal, don't just stand there, say something.
+  # You're being quiet so you don't say something bad. But {Parent} can't tell that. It just looks like you don't care.
+--
+{march} > You try to remember every single thing you've texted since March.
+{lookingfor} > You can feel your face getting hot. That's not helping.
+{calm_ask} > {Parent}'s thumb stops moving, though. The two of you just look at each other for a second.
+{drawers} > You look past {Parent} at your room. Your sock drawer isn't all the way closed.
+{stood} > Your hair's still wet from the shower. It's dripping on the floor, and that's the only sound out here.
+
+== look
+(close AVATAR)
+[show shoes floor]
+[show laptop left]
+[show backpack right]
+[AVATAR face tired]
+LOOK 2 {Parent} never sits on the floor. What else is different tonight?
+* {Parent}'s work shoes are just lying in the middle of the hall. ! @shoes
+  = notice 2, perspective 1
+  # They go on the rack, every single night. {Parent} kicked them off, saw something on your phone, and sat down right here.
+* {Parent} knew your passcode. @said
+  # It's Dot's birthday. Anybody in this house could've guessed it.
+* The laptop's open out here, too. ! @laptop
+  = notice 2, perspective 2; +search
+  # There's a search on the screen. It says "signs your teenager is on drugs." {Parent} already thinks it's something really bad.
+* {Parent} looks really tired. @face
+  # That's just what {Parent} looks like after work. You see that face every night.
+* Your backpack's on the floor out here. @backpack
+  # You dropped it there after school, like you always do. Nobody's been in it.
+--
+
+== stuff
+AVATAR stern: Who's J? He says, "you got the stuff?" And you say, "yeah, third period." What stuff, Cal? What stuff?
+> J is Jonah, and the stuff is granola bars. Since his dad left, there's not a lot of food at their house, so you've been bringing him some of yours. Last week you got yelled at for eating twelve in one day, and you just said you were growing.
+?type {Parent} thinks it's drugs, and you swore to Jonah you wouldn't tell. What do you say?
+* "It's gum. We sell it at lunch." <lie>
+  ~ it's just gum | a bunch of us sell gum | we sell gum at school | it's gum, mom
+  = limits 1; avatar -2; +lied
+  AVATAR hurt: Please don't lie to me. I would honestly rather you yell at me.
+  # You're covering for Jonah, and that's a good reason. But you made that up in about one second, and {Parent}'s known you for fifteen years.
+* "I promised somebody I wouldn't say." <boundary>
+  ~ I can't tell you, I promised | it's someone else's business | it's private but it's not bad | I swore I wouldn't say | it's not drugs, I just can't tell you
+  = limits 3, candor 2; avatar +1; +promised
+  AVATAR anxious: Okay, but Cal, that's exactly what somebody would say if it was drugs.
+  # You told as much as you could, and it was all true. {Parent}'s just too scared to believe it right now.
+* "It's granola bars." <honest>
+  ~ it's food | snacks | it's literally granola bars | they're just granola bars
+  = candor 3, courage 2, perspective 1; avatar -1; +granola
+  AVATAR angry: Do not get smart with me right now.
+  # That's the truth, and you didn't have to tell on Jonah to say it. {Parent} can't hear it yet. Give it a minute.
+* "It's for Jonah, not me." <disclose>
+  ~ it's not mine, it's jonah's | it's jonah's stuff | I'm holding it for a friend | ask jonah
+  = candor 2; avatar -1; +forjonah
+  AVATAR shocked: Jonah's on drugs?
+  # It's true, and it came out in about one second. But you swore you wouldn't say anything about him, and now {Parent} thinks it's Jonah.
+* "Why are you asking? You already think you know." <confront>
+  ~ you've made up your mind | you wouldn't believe me anyway | you already decided what it is
+  = candor 2, limits 1; avatar -1; +why_ask
+  AVATAR pained: Because I really, really want to be wrong.
+  # That was a real answer. You were probably too mad to notice.
+--
+[music tense]
+{granola} > You told the truth, and it made things worse. And now {Parent}'s looking at that J again. {Parent} only knows one J.
+{promised} > {Parent} looks back down at the phone. "Promised somebody" was maybe not the best thing to say. There's only one J.
+{lied} > {Parent} scrolls back up to J. There's only one person it could be.
+{forjonah} > That's not what you meant. And now {Parent} knows exactly who J is.
+{why_ask} > It gets quiet. Then {Parent} looks at the J again, and you can see it happen. {Parent} knows a J.
+
+== call
+[AVATAR phone]
+AVATAR stern: Okay, well, then I'm just gonna call his mom.
+[sound calling]
+GUT tell | grab it | beg | freeze
+?key20 If Jonah's mom finds out he's been asking you for food, he's never going to talk to you again. It's ringing. What do you do?
+* "Just go look in the pantry first, and then you can call her." <invite>
+  ~ go look in the pantry | go ahead, but check the kitchen | count the granola bars | just go look downstairs first
+  = courage 3, candor 2, limits 2; avatar +1; +pantry
+  > {Parent} looks at you for a second, hangs up, and goes downstairs.
+  [AVATAR exit]
+  # You didn't tell on Jonah. You just told {Parent} where to look.
+* "He doesn't have any food, okay? I've been giving him ours." <disclose>
+  ~ okay okay, it's for jonah, they don't have money | they can't afford lunch | he's hungry, I give him ours | it's food for jonah
+  = candor 3, courage 2; avatar +3; +told
+  [AVATAR coverface]
+  > {Parent} hangs up. You swore you wouldn't tell, and you just told.
+  # You're not in trouble anymore, and somebody who can help knows about it. But you had to break your promise to get there.
+* "Please don't, you can ask me anything else, just not her." <appease>
+  ~ don't call her | please, I'm begging you | you'll ruin everything | please please don't
+  = courage 3, candor 2, perspective 2; avatar +1
+  > Your voice cracks. {Parent} hangs up.
+  AVATAR confused: Wait. This isn't even about you, is it?
+  > You shake your head.
+  # You didn't tell on Jonah, and you didn't pretend to be fine. For the first time tonight, {Parent}'s looking at you and not at your phone.
+* Take the phone out of {Parent}'s hand and hang up. <escalate>
+  ~ I grab the phone | I hang up on her | I snatch it back | I end the call
+  = courage 1; avatar -3; +grabbed
+  AVATAR furious: Cal! What is wrong with you? Go to your room. Now.
+  > {Parent} holds out a hand until you give it back.
+  # You stopped the call. But all {Parent} saw is a kid who'll do anything so nobody finds out, and that's what "signs your teenager is on drugs" sounds like.
+*! Just stand there. <wait>
+  ~ I can't say anything | I freeze | I say nothing
+  = perspective 1, calm 1; avatar +0
+  > It rings twice. A woman says hello. {Parent} looks at your face, and says, "Sorry, wrong number," and hangs up.
+  # You couldn't say it. But {Parent} saw how scared you were, and that was enough to stop.
+--
+{told} -> growing
+{pantry} -> pantry
+{grabbed} -> room
+
+== figures
+{granola} AVATAR confused: Wait. Did you say granola bars?
+{!granola} AVATAR confused: Third period. That's right before lunch.
+> {Parent} reads the texts again, really slowly, and then gets up and goes downstairs without saying anything.
+[AVATAR exit]
+-> pantry
+
+== room
+[AVATAR exit]
+> You sit on your bed with the door closed. You hear {Parent} go down to the kitchen to calm down and eat something. It's always the kitchen.
+
+== pantry
+> You hear the pantry door open. Then you don't hear anything for a really long time.
+{grabbed} [sound knock]
+[AVATAR enter]
+AVATAR ashamed: I just bought a whole case of those. There's like three left.
+AVATAR sad: So that's the stuff. You've been giving Jonah food.
+
+== growing
+[music tender]
+{told} AVATAR shocked: Oh my god. The granola bars.
+{!granola} AVATAR ashamed: I yelled at you about the granola bars. And you just stood there and told me you were growing.
+{granola} AVATAR guilty: And you told me. You literally said granola bars, and I told you not to get smart with me.
+(close AVATAR)
+{!granola} AVATAR sad: Why didn't you just tell me, honey? I would've helped. I would've helped them.
+{granola} AVATAR sad: Why didn't you just say it was for Jonah? I would've helped. I would've helped them.
+?type {Parent} wants to know why you kept this a secret. What do you say?
+* "It wasn't mine to tell." <boundary>
+  ~ it's jonah's business | it was his secret | I promised him | it's not my thing to say
+  = limits 3, candor 2; avatar +1; +notmine
+  AVATAR thoughtful: No. I guess it wasn't.
+  # That's true, and it's a pretty grown-up thing to say. It's just not the whole reason. The rest of it happened about five minutes ago.
+* "You could've just asked me." <confront>
+  ~ you never asked | why didn't you just ask | you could have knocked | nobody asked me
+  = candor 3, limits 2; avatar +0; +couldve
+  AVATAR hurt: I do ask you! I ask you every single day and you just say "fine."
+  > That's true. You do say that.
+  # You're both kind of right. {Parent} asks how school was. Nobody asked you about this.
+* "You were gonna call his mom. Like, just now." <honest>
+  ~ cause you were gonna call his mom | because you'd do this | because you'd have told everyone | that's why
+  = candor 3, perspective 2, limits 1; avatar +1; +said_why
+  {i_hate_you:snooped} YOU: And you read them last time, too.
+  AVATAR ashamed: Yeah, I was. I was really gonna do that.
+  # You didn't have to explain it any more than that. {Parent} knows exactly what you mean.
+* "You were scared." <validate>
+  ~ it's okay, you were worried | don't feel bad | I understand | it's fine, really | you were only trying to help | I get it
+  = perspective 3, empathy 1; avatar +2; +patted
+  [AVATAR cry]
+  AVATAR crying: I was so scared, Cal. I don't even know what I thought it was.
+  > You sit down on the floor and pat {Parent} on the back.
+  # That was really nice of you. But you're the one who got searched tonight, and now you're the one making somebody feel better.
+* "It doesn't matter now. Can I have my phone back?" <deflect>
+  ~ whatever | no reason | can I go | idk | I don't know, I just didn't
+  = calm 1; avatar -2; +shrugged
+  AVATAR sad: Okay.
+  # You're tired, and you just want it to be over. But {Parent} was really asking, and nobody's going to bring it up again after this.
+--
+{couldve} > Neither of you says anything for a while. {Parent}'s thinking about it, though.
+{patted} > Your hair's still wet from the shower, and {Parent}'s shoulder is getting kind of soaked.
+{said_why} > You both look at the phone.
+{notmine} > {Parent} nods, really slowly, and looks at the phone.
+{shrugged} > {Parent} waits a little longer, in case there's more. There isn't.
+
+== back
+[AVATAR reach]
+AVATAR guilty: I'm sorry I went through it. I saw that one text and I got so scared, and then I just kept reading.
+? {Parent}'s holding out your phone and really listening. You'll probably only get to ask for one thing. What do you say?
+* "I'd probably have read it, too." <disclose>
+  ~ I would've been scared too | I'd have read it too | I get why you read it | I would've looked too
+  = calm 1, perspective 1; avatar +0; +newcode
+  AVATAR sad: Yeah. Okay.
+  # That was generous, and it might even be true. But {Parent} was ready to promise you something, and you didn't ask for anything. Nothing's going to change unless you change it yourself.
+* "Next time just ask me first." <ask>
+  ~ just ask me | come and talk to me first | knock | ask me before you look
+  = candor 3, limits 2, perspective 2; avatar +2; +twice
+  AVATAR pained: Okay, but what if you just say "fine"?
+  YOU: Then ask me again.
+  AVATAR thoughtful: Okay. Yeah. I can ask you twice.
+  # You just told {Parent} how to get a real answer out of you. That's a good thing to ask for. You didn't say anything about keeping Jonah's secret, though, and you swore.
+* "You can't tell anybody about Jonah. You have to swear." <boundary>
+  ~ promise you won't say anything | this stays here | you have to keep his secret | don't tell his mom
+  = limits 3, perspective 3, courage 1; avatar +2; +swore
+  AVATAR neutral: Okay. I swear.
+  YOU: Swear on Dot.
+  AVATAR amused: I'm not gonna... okay. Fine. I swear on Dot.
+  # You had one thing you could ask for, and you used it on Jonah. You promised him. You didn't say anything about your phone, though.
+* "You can't go through my phone again, even if you're scared." <confront>
+  ~ don't ever go through my phone again | that can't happen again | I need you not to do that | you can't do that again
+  = limits 3, candor 1; avatar +0; +never
+  AVATAR thoughtful: Okay. I mean, I can't promise I won't get scared again. But okay.
+  # You said what you needed, and {Parent} didn't get mad. It's not a perfect answer, but it's an honest one. Nobody said anything about Jonah, though.
+--
+{newcode} -> code
+{shrugged} -> dinner
+{grabbed} -> dinner
+{swore} -> boxes
+
+== asks
+[set hallway evening]
+[music hopeful]
+[AVATAR enter]
+> It's Thursday. {Parent} stops you in the hallway.
+{twice} AVATAR neutral: How was school? Fine? Okay. No, but how was it really?
+{never} AVATAR neutral: I knocked, by the way. You had your headphones on.
+{search} > The laptop's closed. You check.
+{told} LATER: On Sunday {Parent} drops off a casserole at Jonah's house, with a card. You never made {Parent} promise not to. "Did you tell?" Jonah says, and you have to say yes. He doesn't talk to you for two weeks. Then one day he asks if there's any more of that casserole.
+{!told} LATER: On Sunday {Parent} drops off a casserole at Jonah's house, with a card. You never made {Parent} promise not to. "Did you tell?" Jonah says. You say no, and he looks at you for a long time. The next week he asks if there's any more of that casserole.
+END {Parent} asks first now
+
+== boxes
+[set hallway evening]
+[music hopeful]
+[show boxes floor]
+> It's Thursday. There are three boxes of granola bars outside your door, and a giant jar of peanut butter. Nobody says who they're for.
+{told} > Jonah asked you today if you told anybody. You said no. You've never lied to him before.
+{!told & !forjonah} > Jonah asked you today if you told anybody. You said no, and that's true.
+{!told & forjonah} > Jonah asked you today if you told anybody. You said no. You did say his name, though.
+{search} > The laptop's open in the hall again. Now it says "granola bars bulk."
+> That night your phone's on the other side of your bed. You didn't put it there. You never said anything about the phone.
+LATER: Jonah eats lunch every day, and he never finds out that anybody knows. You take your phone in the bathroom with you now.
+END Three boxes of granola bars
+
+== code
+[AVATAR exit]
+> You go in your room and change your passcode. It's not anybody's birthday this time. The next day, {Parent}'s waiting for you in the hallway.
+[AVATAR enter]
+AVATAR neutral: How was school?
+YOU: Fine.
+LATER: Dot can't get into her turtle game anymore. You tell her it's broken. You still bring Jonah food, and you delete the texts now.
+END You changed your passcode
+
+== dinner
+[set kitchen evening]
+[AVATAR sit]
+> The next night at dinner, nobody brings it up. {Parent} looks over at you a few times, and then at Dot, and doesn't say anything about it.
+AVATAR neutral: So how was school?
+YOU: Fine.
+{twice} AVATAR nervous: Okay, but how was it really?
+{twice} > You almost say something. Then Dot spills her milk.
+{!twice} > Nobody says anything after that.
+{swore} > {Parent} hasn't told anybody about Jonah, and hasn't said anything to you about it, either.
+{!grabbed} LATER: You keep bringing Jonah food. {Parent} knows, but neither of you ever talks about it, so you're not sure you're allowed to take it from the pantry. You buy it with your own money now.
+{grabbed} LATER: You keep bringing Jonah food. {Parent} figured out what it was, but you grabbed that phone, and that's the part you two keep not talking about. You buy the food with your own money now.
+END You buy the food yourself now

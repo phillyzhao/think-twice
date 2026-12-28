@@ -1,0 +1,270 @@
+title: Platform Two
+id: platform-two
+region: brainstem
+role: citizen
+level: 2
+minutes: 6
+skills: calm, judgment, perspective, empathy
+cast: teen(Saoirse: she red long), man(Her dad: he red beard coat)
+set: platform, evening
+notes: A panic attack on a train platform. She is all right.
+logline: A teenager at the train station thinks she's having a heart attack. You're the one she's looking at.
+before: You had a meeting in the city, and you've got a few minutes until your train home. You're not a doctor or anything like that. You've never had to help a stranger with something like this before.
+goal: You want to help her, and you really don't want to make it worse.
+principle: Stay calm where she can see you
+why: A panic attack usually peaks within about ten minutes. Breathing out slowly helps a body calm down, and people copy what they can see. Doing it every day also puts you in a better mood (Balban, 2023). If there's chest pain or fainting, or you're just not sure, call 911.
+takeaway: You couldn't make her calm down. You could stay calm next to her, and call when it counted.
+mission: Tonight, breathe in for four and out for six, ten times. Learn it on a good day, so you know how on a bad one.
+ifthen: When someone near me is panicking | I will ask before I touch them, breathe out slowly where they can see me, and call 911 if their chest hurts
+---
+
+== start
+SPARE TEEN
+rude hurt: Wow. Okay. That's really mean.
+huh confused: What? Sorry, I can't think right now.
+nice embarrassed: Okay. Thanks. Just, like, don't leave, okay?
+ask anxious: I don't know. I can't think right now.
+joke annoyed: Are you making a joke right now? Seriously?
+off confused: What? What does that have to do with anything?
+quiet nervous: Are you still there? Can you say something?
+--
+[show bag floor]
+[TEEN ground]
+(wide)
+[TEEN hugself]
+TEEN afraid: I can't... I can't breathe. I'm dying. Oh my god, I'm actually dying.
+> She's sitting on the ground by the vending machine with a hockey bag, and she's breathing so fast she can hardly talk. She's maybe seventeen. The platform's packed, and everybody's staring at their phones.
+GUT hug her | tell her to calm down | call 911 | look for her parents
+? She looks right at you, and nobody else is moving. What do you do?
+* "You're fine, I promise. These things are over in like ten minutes." <comfort>
+  ~ you're okay | relax | calm down | don't panic | it's all in your head
+  = calm 2, empathy 1; teen -1
+  TEEN angry: I'm not fine! Do I look fine to you?
+  # You might even be right about the ten minutes. But she thinks she's dying, and you just told her she isn't.
+* Kneel down, and take her hand. <comfort>
+  ~ I hug her | I grab her hands | I put my arm around her | I hold on to her
+  = empathy 2, perspective 0; teen -2; +grabbed
+  [TEEN flinch]
+  TEEN afraid: Don't! Don't touch me! Please don't touch me!
+  # You'd want somebody to do that for you, maybe. But she's already scared, and now a stranger's got a hand on her.
+* "Is anybody here a doctor? Or like, a nurse?" <ask>
+  ~ help | I shout for help | is there a doctor here | I call people over | somebody help, she can't breathe
+  = judgment 2, calm 0; teen -2; +crowd
+  > Nobody is. But about twelve people come over anyway. They stand around her in a circle and look at her.
+  # It makes sense to look for somebody who knows more than you do. But now there's a crowd staring at her, and you still don't have a doctor.
+* "Can I sit down here?" <stay>
+  ~ do you want some company | can I sit with you | hi, is it okay if I stay here | I crouch down and ask if she wants help | can I help you
+  = calm 3, perspective 3; teen +3
+  > You sit down on the ground, too, a few feet away. She nods, like, nine times in a row.
+  # You got down where she is, and you asked first. So she got to decide something, and that helps when everything feels out of control.
+* "Hey. What's your name?" <ask>
+  ~ hi, what's your name | what do people call you | can you tell me your name | who are you here with
+  = calm 2, empathy 3; teen +0; +asked_name
+  > She tries to tell you, and she can't get it out. She points at her hockey bag. It says SAOIRSE.
+  # It's a good thing to ask. But she can't get enough air to say one word, and now that scares her, too.
+--
+
+== check
+(close TEEN)
+{grabbed} YOU: Okay, sorry, I'm sorry, I'm not gonna touch you.
+{crowd} YOU: Okay, can everybody back up, please? Just give her some room. Thank you.
+TEEN afraid: My hands are all tingly and my heart won't slow down and I don't know what's happening. Is this a heart attack? Am I having a heart attack?
+? You're not a doctor, and you don't know. What do you do?
+* "I think it's a panic attack. My sister gets those." <disclose>
+  ~ it's just anxiety | it's just a panic attack | I'm sure it's not a heart attack | you're too young for that
+  = calm 2, empathy 1; teen -1; +guessed
+  TEEN afraid: How do you know that? Are you a doctor?
+  # You're probably right. But you didn't ask her anything first, and she can tell you're guessing.
+* "What'd you have today? Like, coffee, energy drinks, anything?" <ask>
+  ~ are you on drugs | have you been drinking | did you take something | what did you take
+  = judgment 2, empathy 0; teen -2
+  TEEN furious: What? No! I came from hockey practice!
+  # Sometimes you do have to ask that. But all she heard is "are you on something," and there's a more important question.
+* "I don't know. Does your chest hurt, or is it just fast? Did this ever happen before?" <ask>
+  ~ have you had this before | any pain anywhere | do you have asthma or a heart problem | does it hurt | does your chest hurt
+  = judgment 3, calm 2, candor 2; teen +2; +knows
+  TEEN anxious: Um, at the dentist. And like, in tenth grade. It doesn't hurt, it's just really, really fast.
+  # That's pretty much what a nurse would ask. It's happened before and nothing hurts, so it's probably a panic attack. If she had chest pain, or she passed out, or you weren't sure, you'd call 911 right now.
+* Call 911 and put it on speaker, so she can hear it. <inform>
+  ~ I call an ambulance | I dial 911 right away | I get emergency services | call 911
+  = judgment 3, courage 2, calm 1; teen +0; +called, +knows
+  > They ask if it's happened before, and if her chest hurts. It's happened two other times, she says, and it doesn't hurt. "Okay, stay with her," they tell you. "We're sending somebody to check on her."
+  TEEN afraid: Is it that bad? Why are they coming?
+  YOU: They just wanna make sure you're okay, and I'm gonna stay right here till they come.
+  # If you're not sure, it's never wrong to call. It scared her a little, and she also got to answer the two questions that matter most.
+--
+
+== breathe
+[music tender]
+{guessed} > You're not a doctor, so you stop talking.
+> She's breathing in over and over, and she's barely breathing out.
+HOLD 12 Breathe in for four, and out for six, where she can see you. Can you keep doing that until she starts to copy you?
+held:
+  = calm 3, focus 2; teen +3; +mattress
+  > At first she looks at you like you're weird. By the third one she's trying to do it, too. By the fifth one she's pretty much got it.
+  TEEN tired: You sound like... like an air mattress.
+  # You never told her to do anything. She just started copying you. It's the long breath out that helps.
+left:
+  = calm 1; teen -1
+  > You lose count. "Okay, just take a big deep breath!" you say. She takes a huge one, and then another one right on top of it.
+  TEEN afraid: That's worse! That's making it worse!
+  # She's already breathing in too much. What helps is breathing out slowly, and it's easier to copy somebody than to follow directions.
+--
+TEEN sad: I'm gonna die at a train station, and nobody's even gonna know how to say my name. They're gonna say it wrong at my funeral.
+{!asked_name} > Her name's written on her hockey bag in big letters. It says SAOIRSE.
+{asked_name} > You look at the bag again. SAOIRSE.
+? You have no idea how to say that either. What do you say to her?
+* "Sweetheart, I'll spell it for them myself." <comfort>
+  ~ I'll spell it for them | I'll tell them how to say it | I'll write it down for them | I'll make sure they get it right
+  = empathy 2, perspective 0; teen -1
+  TEEN annoyed: Don't call me sweetheart, I'm dying.
+  # You went along with her joke, and that part was good. But she's seventeen, and you're a stranger on a train platform. "Sweetheart" was a lot.
+* "What does it mean?" <ask>
+  ~ where is that name from | that's such a pretty name | I love your name
+  = empathy 1, calm 1; teen +0
+  TEEN pained: It means freedom. I think I'm gonna throw up.
+  # You were curious, and it got her talking. But now she has to come up with an answer, and she can't catch her breath.
+* "Is it like, Say-oh-eers?" <joke>
+  ~ sow-ear-see | I try to pronounce it and get it wrong | is it Sah-oh-ruse
+  = empathy 3, courage 2, calm 1; teen +2; +laughed
+  [TEEN laugh]
+  TEEN amused: Oh my god, that's the worst one I've ever heard.
+  # You were really bad at that, and it made her laugh. It's hard to laugh and panic at the same time.
+* "How do you say it?" <ask>
+  ~ how do you pronounce it | tell me how to say your name | what's the right way to say that
+  = perspective 3, empathy 2; teen +3; +said_it
+  TEEN calm: It's Sur-sha. It rhymes with inertia.
+  > She gets that whole thing out in one breath.
+  # You asked her something she's said a million times. She had to slow down to tell you.
+--
+
+== train
+{laughed} > She says it for you, really slow. Sur-sha. She's almost smiling.
+{!laughed & !said_it} > A couple of people are watching now. She pulls her hood up.
+[sound train]
+[TEEN reach]
+TEEN anxious: That's my train. No, no, no, that's my train, my dad's gonna be standing there waiting for me and I can't get up. I can't get up!
+TEEN afraid: And now my chest hurts. It didn't hurt before.
+?key10 The doors are open, and they're gonna close in a few seconds. What do you do?
+* Help her up and get her on. Her dad's right there at the other end. <fix>
+  ~ let's go, get up | I help her onto the train | hurry, you'll miss it | I pull her up | come on, you can make it
+  = empathy 1, judgment 0; teen +1; +on_train
+  > You get her on, one second before the doors close. She slides down and sits on the floor in there. You can see her saying thank you. Then the train's gone.
+  # She was begging you, and you helped her do what she wanted. But her chest hurts, and now she's on a moving train by herself.
+* Get on with her, and ride with her till her stop. <stay>
+  ~ I go with her | I get on the train too | I'll ride with you | I stay with her on the train
+  = empathy 3, courage 1; teen +3; +rode
+  > You grab her bag, and you both make it on. Somebody gets up so she can sit, but she sits down on the floor.
+  # She wasn't by herself, and that counts for a lot. But when somebody's chest hurts, you want to be where help can get to you, and that's not a moving train.
+{!called} * "No. Let it go. I'm calling 911." <boundary>
+  ~ I call an ambulance | miss the train, I'm calling | we're not getting on, I'm calling somebody | let it leave and call 911
+  = judgment 3, courage 3, calm 2; teen -2; +stopped
+  TEEN angry: No! Please, I'm fine, I have to get on that train!
+  > The train leaves, and she won't look at you. The operator says to keep her sitting down, and that somebody's four minutes away.
+  # You've been letting her decide things, and that was right. This is the one she doesn't get to decide. If somebody's chest hurts, you call, even if it's probably panic, and even if she's mad about it.
+{called} * "No. Let it go. They're almost here." <boundary>
+  ~ miss the train | we're waiting for the ambulance | there's another train later | let it leave
+  = judgment 3, courage 3, calm 2; teen -2; +stopped
+  TEEN angry: No! Please, I'm fine, I have to get on that train!
+  > The train leaves, and she won't look at you. You call 911 back and tell them her chest hurts now. They say two minutes.
+  # You've been letting her decide things, and that was right. This is the one she doesn't get to decide. If somebody's chest hurts, she needs to get checked, even if it's probably panic, and even if she's mad about it.
+*! Stay next to her, and let her decide. <wait>
+  ~ do you want to get on or wait | your choice, no pressure | I don't know what to do | I freeze | I hold the doors for her
+  = perspective 2, calm 1; teen +1; +late
+  > She looks at the train, and she looks at you. She can't do it, and the doors close.
+  {!called} > Two minutes later her chest still hurts, so you call 911.
+  # Letting her decide has been working. But she's seventeen and her chest hurts, and you're asking her to be the one who knows what that means.
+--
+{on_train} -> bag
+{rode} -> ride
+
+== medics
+[TEEN sit]
+[sound siren]
+> Two paramedics come down the stairs. They check her heart for a long time. They say it looks good, and it was a panic attack, and calling was the right thing to do.
+{late} > They ask when her chest started hurting. You have to think about it.
+{stopped} TEEN annoyed: See? I told you I was fine.
+> One of them calls her dad, and the other one starts packing up.
+{!knows} TEEN embarrassed: This happened at the dentist once, and then in tenth grade in front of my entire class.
+{crowd} > Some of the people you called over are still standing there watching.
+TEEN embarrassed: I'm so sorry, you probably think I'm insane.
+? Her dad's driving over to get her. She's pulling at her sleeves, and she won't look at you. What do you say?
+* "My sister sees somebody for that. Tuesdays at four." <lecture>
+  ~ have you tried therapy | you need to talk to a doctor | you should get help for that | you should really talk to somebody
+  = judgment 1, empathy 1; teen -2; +lectured
+  TEEN cold: Yeah. I know.
+  # It's good advice, and she's heard it before. But she just asked if you think she's insane, and that sounded like a yes.
+* "No. And hey, it stopped. It stopped the other two times, too." <honest>
+  ~ it always ends | you got through it | it passed, like the others | you've survived all of them
+  = candor 2, empathy 2, calm 1; teen +3
+  TEEN thoughtful: I mean, yeah. I guess it did. It always feels like it's not gonna, though.
+  # In the middle of it, she thinks it's never going to end. Now she has three times when it did.
+* "You're funny. Who plans their funeral at a train station?" <joke>
+  ~ you were pretty funny about the funeral | you made jokes the whole time | I think you're hilarious | the funeral thing was good
+  = empathy 3, notice 3; teen +3
+  [TEEN laugh]
+  TEEN amused: Oh my god. I did do that, didn't I?
+  # You remembered something she said while she thought she was dying, and it was a joke. So you told her what you really saw, and it wasn't "insane."
+* "My boss gets those, and he's like fifty." <minimize>
+  ~ lots of people have them | it's really common | no big deal at all | it happens to everybody | I've had them too
+  = empathy 2, perspective 0; teen +0
+  TEEN neutral: Oh. Okay. Cool.
+  # You wanted her to feel normal, and it is really common. But now you're talking about your boss.
+--
+{stopped & mattress & teen>=8 & !lectured} -> dad_breathes
+
+== flashers
+[sound horn]
+[MAN enter]
+> Somebody's honking up on the street. It took her dad eleven minutes to get here, and he runs down the stairs so fast that he almost falls.
+{lectured} > She hasn't said anything since you told her about your sister.
+TEEN embarrassed: Dad. Dad, I'm fine. This is, um. I don't know who this is, actually. They sat with me.
+MAN relieved: Oh, thank God. Thank you. Thank you so much. What happened?
+> She looks at the ground, so you tell him. You leave out the part about the funeral.
+{mattress} > She does the breathing by herself while you talk. In for four, out for six.
+LATER: He carries the hockey bag up the stairs for her. At the top she turns around for a second, like she's gonna say something. Then she just waves.
+END Her dad came and got her
+
+== dad_breathes
+[music hopeful]
+[sound horn]
+[MAN enter]
+> Her dad comes down the stairs two at a time. He left his car out front with the flashers on.
+MAN afraid: I'm fine, I'm fine, I just ran down here. Is she okay? Are you okay? I can't... hang on. I'm fine.
+> He isn't fine. He's breathing way too fast, and he has to lean on the wall.
+[TEEN stand]
+> Saoirse looks at you. Then she gets right in front of him, and she breathes out, really slow, so he can see it.
+TEEN calm: Okay, Dad, breathe out. No, like, longer. You gotta sound like an air mattress.
+LATER: He gets them too. He's had them since he was nineteen, and he never told her. They sit out in the car with the flashers on and talk about it for an hour.
+END She did it for her dad
+
+== ride
+[set train evening]
+[TEEN ground]
+[show bag floor]
+{called} > You call 911 back, so they don't go looking for her on the platform. They say to get her checked the second she's off the train.
+> It's six stops. You sit down on the floor across from her and breathe out, really slow, the whole way.
+{mattress} > By the third stop she's doing it with you. Her chest still hurts a little.
+{!mattress} > By the third stop she's stopped shaking. Her chest still hurts a little.
+TEEN tired: You're gonna miss your train.
+YOU: I'm on a train.
+TEEN amused: Oh my god. Not this one.
+[MAN enter]
+> Her dad's standing right there when the doors open.
+TEEN embarrassed: Dad. Dad, I'm fine. This is, um. I don't know who this is, actually. They sat with me.
+LATER: You tell him her chest was hurting, so he takes her straight to the emergency room. Her heart's fine. You're six stops down the wrong line, and there's no train back until 8:15.
+END You rode the whole way with her
+
+== bag
+[TEEN exit]
+[hide bag]
+> It gets really quiet. Then you look down. You've still got her hockey bag in your hand.
+[sound phone]
+> There's a phone ringing in the side pocket. The screen says DAD.
+[MAN call]
+MAN warm: Hey, kiddo. Are you on the train?
+YOU: Hi. Um, no, this is... She's on it. I've got her bag. Her chest was hurting.
+MAN afraid: What do you mean, her chest was hurting? Is somebody with her?
+{!called} LATER: She's okay. He met the train with an ambulance. He comes to the station two days later to pick up the bag, and he asks you why you didn't call anybody. He isn't even mad. He just really wants to know.
+{called} LATER: She's okay. He met the train with an ambulance. The one you called found you standing there with a hockey bag. Two days later her dad comes to pick it up, and he asks you why you didn't make her wait. He isn't even mad. He just really wants to know.
+END You were still holding her bag

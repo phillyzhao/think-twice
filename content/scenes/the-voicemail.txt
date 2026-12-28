@@ -1,0 +1,452 @@
+title: The Voicemail
+id: the-voicemail
+region: precuneus
+role: self
+level: 1
+minutes: 6
+skills: courage, notice, calm, empathy
+cast: dad, val, mom
+set: livingroom, night
+notes: Grief for a parent, two years on. A mother who is starting to forget things.
+logline: Your dad died two years ago. You've got one voicemail left from him, and all you remember about it is a ladder.
+before: Your dad hated leaving messages, so he never left you anything longer than a minute. He died two years ago, and you saved the last one. Your mom's been getting mixed up ever since the funeral. Your big sister Val lives near her, and she keeps saying something's wrong. You keep telling Val it's grief.
+goal: You want to hear him again, and you want to still have him tomorrow.
+whatif: In this one, it's a few years from now, and your dad's gone.
+story: Mom's memory | 1
+principle: Call somebody who knew him, and tell them all of it
+why: Grief doesn't end on a certain date. It comes back years later, and it's usually something small that sets it off. It helps to call somebody who knew him. And when a parent starts forgetting things, the other one often covers for it and doesn't tell anybody. So if you notice something, say it out loud to the rest of the family.
+takeaway: The boring messages are the ones you're going to want later.
+mission: Save one regular voicemail tonight, from somebody who's still alive.
+ifthen: When something small makes me miss somebody | I'll call one person who knew them, and I'll start with the small thing
+help: alz
+---
+
+== start
+SPARE VAL
+rude hurt: Wow. Okay. You woke me up for that?
+huh confused: What? You're mumbling.
+nice warm: Don't be nice to me, I'm half asleep.
+ask tired: I don't know. It's midnight, I don't know anything.
+joke annoyed: Are you seriously joking right now?
+off confused: What are you talking about?
+quiet nervous: Hello? Are you still there?
+--
+[show phone table]
+[DAD call]
+DAD neutral: Hey, it's your father.
+[DAD exit]
+> You hit stop. He's been gone two years, and there's thirty-eight more seconds of him on here.
+> It's your old phone. The store wants it back at nine in the morning, the battery's at 6 percent, and you can't find the charger.
+?type It's 11:20 at night, and that's his voice. What do you do with the rest of it?
+* Call your sister first. <invite>
+  ~ call val | wait till somebody's with me | don't do this alone | ring my sister first
+  = empathy 1, calm 1; +rang, +stopped
+  > It rings twice, and you hang up. It's 11:20, and she gets up at five. Then you look at the battery, and you press play.
+  # You're going to want her for this, you're right about that. But you hung up before she could say hello, and now she's wondering what's wrong. And he's still only in one place, on a phone that's at 6 percent.
+* Press play. It's been two years. <act>
+  ~ play it | listen to it | just hit play | play the rest of it
+  = courage 3, calm 1
+  > You press it. The battery goes down to 5.
+  # You just did it. He hated it when people made a fuss. But that's the only copy there is.
+* Get it onto your laptop before you do anything else. <fix>
+  ~ save it | back it up | copy it to my laptop | email it to myself | make a copy first
+  = calm 3, notice 3; +saved
+  [show laptop table]
+  > It takes twenty minutes, and the phone dies right after it's done. You sit there thinking about that. Then you press play on the laptop.
+  # That was twenty minutes of not listening to him. But now nobody can lose it.
+* Screenshot what the phone typed out, so you've got it in writing. <deflect>
+  ~ read the transcript | take a picture of the words | look at the text version | check what it says first
+  = calm 2, notice 1; +read_it
+  > It got most of it wrong. "It's your father. I've got your lather." You laugh out loud, and then you press play.
+  # Now you've got it in writing, sort of. But it's his voice you wanted, and that's still only in one place, at 6 percent.
+--
+
+== message
+[music none]
+[DAD call]
+DAD neutral: So I've got your ladder, the good one. You left it up against the house, and it's supposed to rain, so I came and got it. It's in my garage. So, you know, nobody stole it. It's here.
+{read_it} > Okay, ladder. He's got your ladder.
+DAD annoyed: They've got that whole road torn up over by you, by the way. It took me forty minutes.
+{saved} > You watch the little line on the laptop go up and down while he talks.
+{!saved & !read_it} > Four percent. You turn the brightness all the way down.
+DAD thoughtful: And your mother, uh, she asked me what day it is like six times this morning, so somebody oughta have a look at that. I'm not saying it's you.
+{rang} -> callback
+DAD thoughtful: Oh, and your sister's got the extension cord, so don't go looking for that either.
+DAD neutral: You don't have to call me back. Okay. So that's it. It's your father. Bye.
+> That was a Tuesday in March. You didn't call him back. He said you didn't have to.
+HOLD 11 He thinks he hung up, but he didn't, and there's eleven seconds left. Can you listen to the end? | You listened to the end. | You turned it off. | Turn it off
+held:
+  = courage 3, notice 2
+  [sound muffled]
+  DAD calm: All right, come on, you. Up we go.
+  > You can hear him moving something, and he's humming a little. Then he turns the light off, and that's the end.
+  # He was talking to the ladder. You forgot that part was even on there.
+left:
+  = calm 1, courage 1; +stopped
+  > You stop it at thirty seconds. It's really quiet in here now.
+  # That's as much as you could do tonight, and that's okay. The rest of it's still there.
+--
+[DAD exit]
+
+== floor
+{!saved} > You remembered the ladder. You didn't remember the part about your mom. He was still alive, and she was already asking what day it is.
+{!saved} > Val's been telling you stuff for a year. The stove. The same question over and over. How the phone woke Mom up one night, and she went outside to wait for him. How she said the word doctor in August, and Mom didn't talk to her for a week. And you said, "It's grief, Val."
+{saved} > You didn't remember the part about your mom. And the laptop got everything else off that phone, too. There's a video from his last Christmas. You're filming the tree, and she's somewhere behind you. "Did the kids call?" she says. "They're right here," your dad says.
+{saved} > Eight seconds later she asks him again. He says it again, the exact same way.
+{saved} > You were standing right there. And Val's been telling you for a year. The stove. How the phone woke Mom up one night, and she went outside to wait for him. How she said the word doctor in August, and Mom didn't talk to her for a week. And you said, "It's grief, Val."
+{read_it} > Your screenshot says, "She asked me what Dave it is." That's probably all you read, back in March.
+{stopped} > You keep looking at the eleven seconds you've got left.
+{!stopped} > You can still kind of hear him humming.
+{!saved} > The phone's at 3 percent.
+
+? It's 11:43, and you're the only one who knows he said that. What do you do?
+* Text Val, and let her sleep. <wait>
+  ~ text my sister | send val a text | write her a message for the morning | message her first
+  = empathy 2, calm 2; +texted
+  > You type, "did mom seem ok to you, before dad died?" Your phone rings about ten seconds later. She sleeps with hers on loud now, because of Mom.
+  # You were trying to let her sleep. But she keeps that phone on for one reason, so now she thinks this is about Mom.
+* Call Val, and let it ring till she wakes up. <invite>
+  ~ ring my sister | phone val | call her anyway | I call my sister
+  = courage 3, empathy 3
+  > It's ringing before you know what you're going to say.
+  # She's been by herself with this for a year. It was okay to wake her up for it.
+* Call your mom. You want to hear how she sounds. <act>
+  ~ ring my mom | check on mom | I phone mom | call my mother
+  = courage 1, empathy 0; +woke_mom
+  [sound calling]
+  [MOM call]
+  MOM nervous: Hello? Where are you? It's so late.
+  YOU: Mom? It's me.
+  MOM warm: Oh, honey, hi. I thought you were your father. He's not back yet.
+  YOU: Mom. Go to bed, okay?
+  MOM warm: Okay. I'll just leave the porch light on for him.
+  [MOM exit]
+  > She hangs up. You sit there for a minute. Then you call Val.
+  # You just wanted to hear her. But Val told you what happens when the phone wakes her up.
+* Leave a message at your mom's doctor's. <fix>
+  ~ leave a message at the doctor's | call the doctor | get her an appointment | call somebody who can check on her
+  = calm 2, courage 1; +machine
+  > The machine says they open at eight. You say your mom's name, and then you can't think of how to put it. You hang up, and you call Val.
+  # Somebody's going to have to do that. But you only know about today, and there's a person who's been trying to tell you the rest of it for a year.
+--
+-> val
+
+== callback
+[DAD exit]
+[sound phone]
+> Your other phone's ringing, so you hit stop. It's Val. You don't get to hear the rest of him.
+> He left you that on a Tuesday in March, and you never called him back. You remembered the ladder. You didn't remember the part about your mom.
+> Val's been telling you for a year. She said the word doctor in August, and your mom didn't talk to her for a week. And you said, "It's grief, Val."
+
+== val
+{texted} [sound phone]
+{!texted & !rang} [sound calling]
+[VAL call]
+{!texted & !rang} VAL afraid: Hello? What's wrong? Who died?
+{rang} VAL afraid: You called me and hung up! What's wrong? Who died?
+{!texted} YOU: Nobody. No, nobody died. Everybody's fine.
+{!texted & !rang} VAL tired: Oh my god, okay, it's midnight, you can't just call me at midnight. What is it?
+{rang} VAL tired: Okay, so why would you do that? I thought it was Mom. I've already got my shoes on. What is it?
+{texted} VAL anxious: What, what happened? Is it Mom?
+{texted} YOU: No, no. She's fine. I thought you'd see it in the morning.
+{texted} VAL tired: Okay, you can't text somebody that at midnight. What is it?
+{close_val & !rang} VAL warm: I mean, you can. You know you can. What's going on?
+{far_val} VAL suspicious: We don't talk for like a month, and then it's midnight?
+? It's the middle of the night, and she's wide awake now. What do you tell her?
+* "You were right about Mom." <own>
+  ~ you were right about mom | mom's really sick, isn't she | I should've listened to you about mom | it's not just grief
+  = courage 3, empathy 1; val +0; +right
+  VAL afraid: Why, what happened? Where is she? Is she at the hospital?
+  YOU: No, no. She's fine. She's at home.
+  # She's been waiting a year to hear that, and it was hard to say. But it's the middle of the night, and she thinks somebody died. So the first thing she heard was that something happened to Mom.
+* "So I've got this voicemail from Dad. It's about a ladder." <invite>
+  ~ I have a message from dad | I found dad's voicemail | can I play you something | I've got dad's voicemail
+  = courage 3, empathy 2; val +2; +told
+  VAL shocked: Wait, what? You still have one?
+  # You just told her what it was. That's a lot to hear at midnight, so give her a second.
+* "Did I wake you up? It's nothing." <deflect>
+  ~ never mind | I just wanted to talk | sorry, it can wait | I missed you
+  = empathy 1, courage 0; val -1; +nothing
+  VAL annoyed: Yeah, you woke me up. And it's not nothing, you never call me.
+  # You got her up, and then you couldn't say it. She knows you. Now she's awake, and she's worried.
+{!rang} * "Hey, do you still have Dad's extension cord?" <joke>
+  ~ where's the extension cord | you've got dad's extension cord | did you ever give back the extension cord | it's about the extension cord
+  = courage 3, notice 3; val +3; +cord
+  VAL suspicious: What? The extension... wait, how do you know I have his extension cord?
+  YOU: He told me.
+  > She doesn't say anything. Then you hear her turn on the lamp.
+  # That's a weird way to start, and it worked. She knows what cord you're talking about, and nobody else would.
+--
+{told} -> hers
+{cord} -> box
+
+== supper
+[remember his_chair]
+[music tender]
+{right} > "Oh my god," she says. "You can't start with that." It takes her a minute to calm down.
+{nothing} > She doesn't hang up, though. You can hear her go in the kitchen and turn the water on. Then she starts telling you about Mom.
+VAL tired: I was over there tonight till like nine. And she had the table set for two, and I'm like, oh, who's coming? And she goes, your father. He's just washing his hands.
+VAL tired: So I sat in his chair and I ate it. Cause I didn't know what else to do. I just sat there and ate his dinner.
+YOU: You never told me that.
+VAL cold: I tell you stuff all the time. And you go, it's grief, Val.
+{right} VAL suspicious: So why am I right all of a sudden?
+{nothing} VAL tired: So what's the nothing?
+YOU: I found a voicemail. It's from Dad.
+VAL shocked: From Dad? Like, Dad Dad?
+> She had one too. She says it's gone, and she doesn't say what happened to it.
+{machine} YOU: I already called Mom's doctor. I got the machine.
+{machine} VAL hurt: You called the doctor before you called me?
+{woke_mom} YOU: I called Mom before I called you. She thought I was Dad.
+{woke_mom} VAL nervous: You called her? You can't call her at night! Okay. Okay, play it, and then I gotta check on her.
+{!woke_mom} VAL pleading: Okay, play it. Play the whole thing. I don't care how long it is.
+-> play
+
+== hers
+[music tender]
+[VAL hugself]
+VAL sad: I deleted mine. I was trying to turn the volume up, I was sitting in my car at the pharmacy, and I was trying to turn it up and I hit delete.
+> She's never told you that before. She says it really fast, to get it over with.
+YOU: What'd he say in it?
+VAL thoughtful: Um, it was like, "It's your father. Somebody's gotta do those gutters. I'm not saying it's you."
+[VAL laugh]
+> She does a really good Dad. And that's how he said it to you, too, about your mom. It's how he asked for things.
+> "And I never did them," she says. "They're still full of leaves."
+VAL nervous: Does he sound okay? On yours?
+{woke_mom} YOU: I called Mom before I called you. She thought I was Dad.
+{woke_mom} VAL nervous: You called her? You can't call her at night! Okay. Okay, play it, and then I gotta check on her.
+{!woke_mom} VAL pleading: Okay. Play me yours. Play it right now.
+> "The whole thing," she says. "Even if it's boring."
+-> play
+
+== box
+[music tender]
+> You can hear her go in the closet and pull out a box.
+VAL embarrassed: And yeah, I have the cord. It's for the Christmas lights.
+VAL confused: Huh. I don't know why I kept these. It's those papers he had on the fridge. He'd write the day on them, like, every morning.
+> You just found out what those were for. You don't say it.
+YOU: I've got this old voicemail from Dad. I was just listening to it.
+VAL shocked: Wait, what? You still have one?
+> She had one too. She says it's gone, and she doesn't say what happened to it.
+{woke_mom} YOU: I called Mom before I called you. She thought I was Dad.
+{woke_mom} VAL nervous: You called her? You can't call her at night! Okay. Okay, play it, and then I gotta check on her.
+{!woke_mom} VAL pleading: Okay. Play me yours. Play it right now.
+> "The whole thing," she says. "Even if it's boring."
+
+== play
+{woke_mom & his_chair} > "The whole thing," she says.
+GUT play it | warn her | skip that part | not tonight
+?key Val's never heard this one, and your mom's right in the middle of it. What do you do?
+* Play her the ladder part, and tell her the rest tomorrow, in person. <comfort>
+  ~ skip the part about mom for tonight | just play the ladder part | tell her about mom face to face | stop it before mom
+  = empathy 1, courage 0; val +2; +skipped
+  > She laughs at "the good one." She laughs at the forty minutes. You stop it right there.
+  VAL crying: Oh my god, that's him. That's exactly him.
+  # You wanted her to have him for one night without the rest of it, and that's why you did it. But she asked you for the whole thing, and now you know something she doesn't.
+* "It's late. I'll send it to you, and we can talk about it on Sunday." <invite>
+  ~ let's do it on sunday | go back to sleep, I'll send it | not tonight, I'll just send it to you | we can talk about it this weekend
+  = calm 2, empathy 0; val -2; +stalled
+  VAL annoyed: No. You don't get to wake me up at midnight and tell me that, and then not play it. What's on it?
+  > So you play it.
+  # It is late, and you were going to send it. But she lost hers two years ago, and you had his voice on there and told her Sunday. Now she knows you're nervous about something.
+* Hit play. <act>
+  ~ just play it | play it all | let her hear it from him | play it from the beginning and don't say anything
+  = courage 3, empathy 3; val +1; +played
+  > She laughs at "the good one." She laughs at the forty minutes. Then he gets to your mom.
+  # She got to hear him the way you did, and she'd asked for all of it. The other part was going to hurt no matter when she heard it.
+* "Hang on. There's something in here about Mom." Then you play it. <honest>
+  ~ warn her first | tell her about mom first | there's a part about mom | you should know something before I play it
+  = courage 3, empathy 2; val +1; +warned
+  VAL suspicious: What do you mean, about Mom?
+  > She doesn't laugh at the ladder. She's waiting. Then he gets to it.
+  # She got a second to get ready. But she didn't really get to hear him. She was listening for that part the whole time.
+--
+{woke_mom} -> porch
+{skipped} -> pharmacy
+
+== heard
+[DAD call]
+DAD thoughtful: And your mother, uh, she asked me what day it is like six times this morning, so somebody oughta have a look at that. I'm not saying it's you.
+[DAD exit]
+{played} VAL hurt: Wait, stop. Stop it. When is this from?
+{warned} VAL numb: When is this from?
+{stalled} VAL cold: And you were gonna let me hear that by myself? When is this from?
+YOU: March. The month before he died.
+{played} > She doesn't say anything for so long that you check if she's still there.
+{warned} > You can hear her sit down on something.
+{stalled} > You can hear her walking around.
+{!cord} VAL shocked: He had the day on the fridge. Like, every morning he'd write it on this piece of paper, and I thought that was for him.
+{told} > "You said it was about a ladder," she says.
+{right} > "You said I was right," she says. "You didn't say he knew."
+{nothing} > "And you said it was nothing," she says.
+{cord} > You can hear paper. "So these were for her," she says. She's got the whole stack out of that box. "Tuesday," she's reading. "Wednesday. Thursday."
+{machine & !his_chair} YOU: I already called her doctor. I got the machine.
+{machine & !his_chair} VAL hurt: You called the doctor before you called me?
+{!told} VAL hurt: I had one, too, and it was about cleaning out the gutters. And I never even did it, and then I hit delete trying to turn it up.
+VAL hurt: And he told you. He called you up and told you about Mom, and he told me about gutters.
+? He asked you for the big thing and her for the small one. What do you say?
+* "He asked you because he knew you'd really do it." <praise-person>
+  ~ he trusted you to do it | he knew you'd get it done | he could count on you | he picked you because you do things
+  = empathy 2, courage 0; val -2
+  VAL cold: Well, I didn't, did I?
+  # You meant that as the nicest thing you could say. But she'd just told you she never did them. So what she heard is that he was counting on her.
+  -> morning
+* "Yeah, and I never called him back. He told the wrong one." <own>
+  ~ he should've told you | I didn't even call him back | he picked the wrong kid | I missed it, val
+  = courage 3, empathy 2; val +2; +owned
+  VAL crying: I mean, you didn't know. You thought it was about a ladder.
+  # That's true, and it was hard to say. She stopped being mad at you. But now she's taking care of you, and nobody's talking about Mom.
+* "I'll call her doctor at eight. I'll take Monday off and drive her." <fix>
+  ~ I'll call the doctor | let me handle it | I'll take her to get checked | I'll make the appointment
+  = courage 2, empathy 1; val +1; +doctor
+  VAL tired: She won't go, though. I said the word doctor in like August, and she didn't talk to me for a week.
+  # That's a real offer, and somebody does have to do that. But Val told you about August, and you're starting where she started.
+* "Somebody's gotta do Mom's gutters, though. I'm free Sunday." <invite>
+  ~ let's go do mom's gutters | come to mom's with me on sunday | let's both go over there | we'll do them together
+  = empathy 3, notice 3; val +3; +gutters
+  VAL confused: What? You wanna do gutters?
+  YOU: I'm not saying it's you.
+  [VAL laugh]
+  VAL crying: Okay. Okay, yeah. Sunday.
+  # She's been going over there by herself for two years. You just told her you're coming, and you said it the way he would've.
+--
+
+== ladder
+{stopped & !rang} > There's still the end. You didn't listen to that part before. This time you let it play.
+{!stopped} > There's still the end, the part where he thinks he hung up. You play her that.
+{rang} > There's more of it. You never got to hear the rest, so you hear it together.
+[DAD call]
+{rang} DAD thoughtful: Oh, and your sister's got the extension cord, so don't go looking for that either.
+{rang} VAL shocked: Oh my god. I do. I've still got it.
+{rang} DAD neutral: You don't have to call me back. Okay. So that's it. It's your father. Bye.
+{rang} > He thinks he hung up. He didn't.
+DAD calm: All right, come on, you. Up we go.
+> You can hear him dragging something across the garage, and he's humming a little.
+[DAD exit]
+{!saved} > Then the screen goes black. That was the last of the battery.
+[VAL cry]
+VAL crying: Who's he talking to?
+YOU: The ladder.
+{owned} > Neither of you says anything for a while. You can both picture him doing it.
+{doctor} > She laughs, and then she's not laughing. You don't bring up the doctor again.
+{gutters} > Neither of you says anything for a while. It's a nice kind of quiet.
+VAL embarrassed: So, um. I have your ladder.
+YOU: Wait, you have my ladder?
+(close VAL)
+VAL embarrassed: I took it when we were cleaning out the garage. I knew it was yours, and I just, I don't know, I just took it.
+{gutters & !stalled} YOU: Good. Bring it Sunday.
+{gutters & !stalled} VAL amused: Is it supposed to rain?
+{gutters & !stalled} -> gutters
+-> sister
+
+== pharmacy
+> She asks you to send it to her. You can't think of a reason not to, so you do. You're going to tell her the rest tomorrow.
+VAL warm: Okay, I got it. I'm saving it like nine times. Thank you. Seriously.
+[VAL exit]
+[light evening]
+[sound phone]
+> The next day she had to work late, and then you did. Now it's Thursday, almost six, and it's Val. She's in her car, at the pharmacy.
+[VAL call]
+VAL cold: So I've been playing the ladder part all week, right? And just now I didn't stop it in time. Did you know that was on there?
+YOU: Yeah.
+{told} > "You said it was about a ladder," she says.
+{right} > "You told me I was right," she says. "And then you didn't tell me why."
+{nothing} > "I asked you what it was," she says, "and you said it was nothing."
+{cord} > You can hear something sliding around on the back seat. It's probably the extension cord.
+VAL hurt: I've been telling you this for like a year! And you're like, it's grief, Val, it's grief.
+> You don't have anything to say to that. You can hear her turn signal going. She's not even moving.
+{his_chair} > "I told you about dinner," she says. "I told you that, and you just sat there."
+VAL tired: I'm going over to Mom's. She's gonna want dinner.
+END She heard the rest of it in her car
+
+== porch
+[sound buzz]
+VAL nervous: Wait, hang on, somebody's calling me. That's Mrs. Pruitt, that's Mom's neighbor.
+> You're on hold for about a minute.
+VAL afraid: Okay, so Mom's out on the porch in her nightgown, and she told Mrs. Pruitt she's waiting for Dad.
+VAL angry: What did you say to her?
+? Val's ten minutes from there, and you're thirty. You can hear her looking for her keys. What do you say?
+* "Stay on the phone with me." <stay>
+  ~ don't hang up | keep me on the phone | I'll stay on the line with you | put me on speaker
+  = empathy 2, calm 1; val +0
+  VAL tired: I can't, I've still got Mrs. Pruitt on the other line.
+  # That's a nice thing to say to somebody who's scared. She can't do it, though, and you'd still be sitting on your couch.
+* "I'll call the police. They can be there in two minutes." <fix>
+  ~ call 911 | let's get the police over there | somebody has to get there faster | I'll call for help
+  = calm 1, courage 1; val -1
+  VAL angry: No! She's on her own porch, she's not lost!
+  # They'd be fast. But Mrs. Pruitt's already with her, and she's out there waiting for Dad. Two guys with flashlights would scare her to death.
+* "I'll call her back. I can talk her into going inside." <fix>
+  ~ let me talk to her | I'll call mom | give me a second, I'll call her | I can calm her down
+  = courage 1, calm 0; val -2
+  VAL furious: You don't call her at night! I told you that! I tell you this stuff, and you don't listen!
+  # You were trying to fix it from where you are. But it's the phone that got her out there in the first place.
+* "I'm getting in the car. You'll get there first." <act>
+  ~ I'm coming | I'm on my way | I'm leaving right now | I'll be there in half an hour | I'll meet you there
+  = empathy 3, courage 3; val +2; +came
+  VAL surprised: You are? Okay. Okay, bring a coat for her, I don't know where any of hers are.
+  # You can't get there before her. She still doesn't have to do this one by herself.
+--
+[VAL exit]
+{came} [set kitchen night]
+{came} [MOM sit]
+{came} [VAL lean]
+{came} > It's ten to one. Your mom's at her kitchen table in Val's coat, and Val's making toast. Nobody's told her off.
+{came & his_chair} > There's a clean plate out, in front of your dad's chair.
+{came} MOM happy: Oh, good, everybody's here! Your father's not back yet.
+{came & played} > Val hasn't said a word about the voicemail. She's still got it going around in her head. You can tell.
+{came & stalled} VAL tired: What else is on that thing? Is there more?
+{came} > Val looks at you. It's not grief. You both know that now.
+{came} END You both sat up with her
+> At 12:40 she texts you. "she's in bed. i'm staying over." That's it. You type back about four different things, and you don't send any of them.
+{!saved} > Then you go look at the old phone, and the screen's black.
+END Val went and got her
+
+== gutters
+[set backyard day]
+[music hopeful]
+> It's Sunday, at your mom's. You're up on the ladder, and Val's holding it. There's two years of leaves in there.
+[VAL hips]
+VAL stern: You're leaning. Hey, don't lean like that!
+{cord} > She brought the extension cord too. You don't need it for anything. She just brought it.
+{saved} [show phone hand VAL]
+{saved} > She's got the voicemail on her phone now. She's played it so much that she says the ladder part along with him.
+{!saved} > A guy at the store found a charger, and you saved it standing at the counter. You sent it to her from there.
+{machine} > Your mom's doctor called you back. They've got something on the ninth. You're going to tell your mom it's lunch.
+[MOM enter]
+> Your mom comes out in her slippers and looks up at you.
+MOM warm: Oh, you don't have to do that, honey. Your father's gonna do those this weekend.
+> Nobody says anything. Val looks up at you, and you look at her. She's been hearing that by herself for two years.
+VAL warm: I know, Mom. We're just helping him out.
+[remember saw_her]
+END You both heard it this time
+
+== sister
+> You stay on the phone till ten after one. You talk about the garage, and your brother Nico's new job, and whether Dad was humming or that was just the pipes. Nobody wants to hang up first.
+{stalled} > She asks you why you didn't want to play it for her. You don't really have an answer.
+{warned & saved} > She makes you play it again, from the beginning. This time she laughs at "the good one."
+{warned & !saved} > She wants to hear the beginning again, but the phone's dead. So you do it for her, in his voice, and this time she laughs at "the good one."
+{his_chair} > She tells you what she had for dinner, in his chair. It was meatloaf. She doesn't even like meatloaf.
+{machine} > You tell her what you said to the doctor's machine. It was your mom's name, and then nothing.
+{texted} > "Don't text me stuff like that," she says. "Just call me."
+{rang} > She asks why you hung up on her the first time. You tell her you didn't want to do it by yourself, and then you did.
+{doctor & !machine} > Then she's the one who brings up the doctor again.
+{doctor} VAL tired: I mean, call them if you want. I'm still gonna be the one who has to get her in the car.
+{owned} > You ask her if you should go check on Mom.
+{owned} VAL tired: I'll go over there tomorrow. No, it's fine. I got it. I always got it.
+{gutters & stalled} VAL tired: I'll see how I feel about Sunday, okay?
+{saved} > You send it to her while you're still talking, and the Christmas one, too. You hear her phone ding twice.
+VAL tired: Okay, I gotta go to bed. So that's it. It's your sister. Bye.
+[remember both_know]
+{!saved} LATER: In the morning the guy at the store finds a charger, and you save the voicemail right there at the counter. Then you send it to her.
+END You stayed on the phone till one
+
+== morning
+> It gets quiet, and it's not the good kind.
+VAL tired: Okay, just go to bed. Drink some water or something. I'm fine if you're fine.
+{!stopped} > You tell her you're fine, and she hangs up. She never got to hear the end of it, where he's talking to the ladder.
+{stopped & !rang} > You tell her you're fine, and she hangs up. There are eleven seconds at the end that neither of you ever listened to.
+{rang} > You tell her you're fine, and she hangs up. You never did get to the rest of it.
+{!saved} > In the morning the phone won't turn on. You stand in the store while a guy looks for a charger, and it takes him ten minutes.
+{saved} > In the morning you take the old phone back. You've still got him on your laptop.
+> There's a text from Val when you get to the car. "going over to moms after work. dont worry about it."
+END She hung up before the end

@@ -1,0 +1,395 @@
+title: Nine Years
+id: nine-years
+region: hippocampus
+role: child
+level: 3
+minutes: 6
+skills: limits, candor, calm, courage
+cast: dad
+set: cafe, day
+notes: Meeting a parent who left.
+logline: Your dad called last week, out of nowhere. He wants to get coffee, and he wants to say something.
+before: Your dad used to drink a lot. Nine years ago he walked out on your mom, your sister Val, your brother Nico, and you, and nobody heard from him again. Your son Cal was six, and Dot wasn't born yet. Then last week he called and asked if you'd meet him. You said yes before you really thought about it.
+goal: You want to find out what he's after, and you don't want to say yes to anything you don't mean.
+whatif: In this one, your dad walked out nine years ago.
+principle: Say what you're okay with, and stop there
+why: Forgiving somebody and seeing them again are two separate decisions, and there's no deadline on either one. People do fine after a yes, after a no, and after coffee once a month. What's hard on everybody is a maybe.
+takeaway: You didn't have to yell at him, and you didn't have to forgive him.
+mission: Think of somebody where you've never really said what you're okay with. Write it down in one sentence, just for you.
+ifthen: When somebody who hurt me wants back in | I'll tell them exactly what they can have, even if it's nothing
+---
+
+== start
+SPARE DAD
+rude ashamed: Yeah. I had that coming.
+huh confused: Sorry, what was that?
+nice embarrassed: Thank you. You don't have to do that.
+ask nervous: I don't know. I didn't think I'd get this far.
+joke nervous: Ha. Okay. Yeah.
+off confused: I, uh. I don't know what you mean.
+quiet nervous: It's okay. Take your time. I've got all day.
+--
+[show coffee table]
+[DAD stand]
+DAD nervous: Hey, you came. I, uh, I got you a hot chocolate.
+> He's early. He used to be late for everything. He's got a clean shirt on, and he keeps wiping the table with a napkin.
+> You've never liked hot chocolate. Nico's the one who likes hot chocolate.
+> On the way over you told yourself you'd let him do the talking.
+{far_dad} DAD nervous: I didn't know if you were gonna come. I don't know if I would've.
+(close DAD)
+?type You haven't seen him in nine years, and he got you mixed up with your brother. What do you say?
+* "That's Nico, Dad. I don't like hot chocolate." <honest>
+  ~ nico's the one who likes hot chocolate | wrong kid | nico likes that, not me | that's nico's thing dad
+  = candor 3, calm 2; dad +0; +tea
+  DAD ashamed: Oh. Right, Nico, right, I'm sorry. What do you drink?
+  YOU: Tea.
+  # You didn't yell, you just told him. And now he's sitting there wondering what else he got wrong.
+* "Thanks." Sit down and drink some of it. <appease>
+  ~ thank you | I drink it | hi dad, you look well | it's so good to see you
+  = calm 1, candor 0; dad +2; +drank
+  [DAD sit]
+  DAD relieved: Good, huh? That's the real whipped cream.
+  # It's one hot chocolate, and you were being nice. But you came here so you wouldn't say yes to stuff you don't mean, and it took you about ten seconds.
+* "Hi." Sit down across from him, but leave your coat on. <wait>
+  ~ hello | I sit and don't say much | I sit down and wait | hey
+  = calm 3, limits 3; dad +1; +coat
+  [DAD sit]
+  DAD nervous: Hi. Hey. Okay, good, okay. Hi.
+  # You said hi, and that was it. He can't tell if you're mad, so now he has to be the one to start.
+* Push the cup back over to him. "So what did you want to tell me?" <confront>
+  ~ what do you want | why did you call me | nine years, dad | let's get to it
+  = candor 2, calm 1; dad -2; +pushed
+  DAD ashamed: I had a whole thing I was gonna say, and then you walked in and I forgot it.
+  # It's what you came to find out, so you asked. But you haven't even sat down yet, and now he's too nervous to tell you.
+--
+{coat} -> card
+{pushed} -> card
+
+== pool
+[remember pop]
+[DAD sit]
+{tea} > He goes up to the counter and comes back with two teas, because he didn't know which kind.
+{drank} > It's really sweet. You keep drinking it, because then you don't have to say anything.
+> He tells you about his knee, and his condo at the shore. He says he'll be four years sober in May, and he says that part really fast.
+DAD happy: And they finally fixed the pool. So there's Lorraine, across the hall, and she's got her granddaughter on the weekends, and I've been teaching her how to swim.
+[show phone hand DAD]
+> He's got a picture of it on his phone. She's about seven, and she's got goggles on. He's in the water next to her, laughing.
+DAD happy: She calls me Pop.
+? He's still smiling at the picture. What do you say?
+* "She looks like she's having fun." <validate>
+  ~ that's sweet | aw, that's nice | she's cute | that's great, dad
+  = calm 2, candor 1; dad +2; +nice_pic
+  DAD happy: Oh, she's a riot. You should see her. She jumps right in.
+  # She's a cute kid, and you were being polite. Now he thinks that part went great, and he's going to bring up the pool again.
+* "You never took us swimming." <blame>
+  ~ you never taught us to swim | you never did that with us | must be nice for her | you didn't do that with me
+  = candor 3, calm 1; dad -1; +no_swim
+  DAD ashamed: No. No, I know. I was, uh. I know I didn't.
+  # It's true, and you didn't yell it. There's nothing he can say to that, though, and he hasn't even gotten to the part he practiced.
+* "Does Lorraine know about us?" <ask>
+  ~ did you tell lorraine about us | does she know you've got kids | does she know you've got grandkids | what did you tell her about your family
+  = candor 3, courage 3; dad -1; +never_came_up
+  DAD embarrassed: I mean, it never came up.
+  # You came to find out what he's after, and that tells you a lot. There's a whole building at the shore that thinks he never had a family.
+* Give him the phone back. "So what did you want to tell me?" <deflect>
+  ~ I hand it back and ask why I'm here | okay, so why did you call me | let's get to it | change the subject
+  = calm 3, limits 2; dad -1; +phone_back
+  DAD nervous: I had a whole thing I was gonna say, and then you walked in and I forgot it.
+  # You don't have to look at that, so you didn't. He can't tell what you think about it, though, and now he's nervous.
+--
+
+== card
+[DAD sit]
+{coat} > He looks at your coat. He doesn't say anything about it.
+{pushed} > You sit down. He moves the hot chocolate over to his side.
+{nice_pic} > He looks at the picture one more time before he puts the phone away.
+{nice_pic} [hide phone]
+{no_swim} [show phone table]
+{no_swim} > He turns the phone over on the table.
+{never_came_up} [show phone table]
+{never_came_up} > He turns the phone over on the table. He starts to explain it, and then he doesn't.
+{pushed} DAD nervous: No, it's okay, I wrote it down. I've got it on a card, so I wouldn't mess it up.
+{phone_back} [show phone table]
+{phone_back} DAD nervous: No, it's okay, I wrote it down. I've got it on a card, so I wouldn't mess it up.
+{!pushed & !phone_back} DAD nervous: So, uh, there's something I wanted to say to you, and I wrote it down so I wouldn't mess it up. I've got it on a card.
+[show letter hand DAD]
+DAD nervous: "I want to say I'm sorry for any pain I may have caused you."
+> There's a list of names on the back, and you can see it through the card. It's everybody he hurt when he was drinking. Somebody named Phil's first, and he's already got a check next to his name. You're second.
+[show letter table]
+? He puts the card down, and he looks at you. What do you say?
+* "I don't forgive you. I'm not trying to be mean." <refuse>
+  ~ I'm not ready to forgive you | I can't forgive that | I'm not going to say it's all right | no, I don't forgive you
+  = candor 3, limits 2; dad +0; +unforgiven
+  DAD neutral: No, yeah. The guys at my meeting said you might say that.
+  [show letter hand DAD]
+  > He folds the card up, and then he opens it again and looks at it.
+  DAD thoughtful: I still wanted to say it, though.
+  # He's allowed to say sorry, and that doesn't mean you have to forgive him. You told him the truth, and nobody yelled.
+* "Okay. Thank you for saying it." <comfort>
+  ~ thanks, dad | it's okay | I appreciate that | it's in the past
+  = candor 0, limits 0, calm 1; dad +3; +okay
+  > You can see his whole face relax. He gets a pen out, and he puts a little check next to your name.
+  # That's what people say when somebody says sorry. But he's going down a list, and he thinks he's done with you now. You don't even know yet if it's okay.
+* "Read that last part again." <confront>
+  ~ may have? | what do you mean, may have | any pain you may have caused? | not may have, you did
+  = candor 3, courage 3; dad +1; +may
+  [show letter hand DAD]
+  > He reads it again, slower this time, and he stops at "may have." Then he gets a pen out and crosses that off.
+  DAD ashamed: No, you're right. That I caused. I'm sorry for the pain that I caused you.
+  # You didn't tell him what was wrong with it. You let him hear it, and he fixed it himself.
+* "Why's Phil first?" <deflect>
+  ~ who's phil | is that a list | what'd you do to phil | is this one of the steps
+  = calm 3, candor 1; dad +1; +phil
+  DAD embarrassed: Oh, I rewired his kitchen for him, back when I was drinking.
+  YOU: Is he okay?
+  DAD embarrassed: He's fine, he's fine. There was a little bit of a fire.
+  # You didn't answer him, and you don't have to. You both kind of smiled, and that hasn't happened yet today. He's still waiting to hear what you think, though.
+--
+
+[music tender]
+{unforgiven} > It's quiet for a minute. Then he puts the card away.
+{unforgiven} [hide letter]
+{may} [show letter table]
+{may} > Neither of you says anything for a minute. He keeps looking at the part he crossed off.
+{phil} > He tells you the rest of it. It's actually a pretty funny story. You don't really want it to be.
+{okay} > He orders a muffin. He asks if you want half.
+{pop} -> picture
+
+== hall
+{unforgiven} DAD thoughtful: Can I just ask you one thing, and then I'll leave you alone?
+{!unforgiven} DAD thoughtful: Can I ask you something? You don't have to answer it.
+DAD thoughtful: I had that hall light all taken apart when I left. Did anybody ever fix that?
+> He means the hall light at your mom's house. Your sister Val wanted to call a guy, but you said you'd do it. It took you a whole weekend and a bunch of videos.
+? He's tearing up a napkin into little pieces. What do you tell him?
+* "You left it in pieces. Mom was using a flashlight to get to the bathroom." <blame>
+  ~ you left us in the dark | mom was using a flashlight | that's your question? the light? | you just left it like that
+  = candor 3, calm 0; dad -2; +flashlight
+  DAD ashamed: Yeah. I know. I know I did.
+  # You've been mad about that for nine years, and you finally got to say it to him. He didn't argue. But he asked you who fixed it, and he still doesn't know.
+* "Yeah, I did. It took me a whole weekend." <honest>
+  ~ yes, I fixed it | I finished it myself | I did it | me
+  = candor 3, calm 3; dad +2; +light
+  DAD anxious: You turned the power off first, though, right?
+  YOU: Yes, Dad. I turned the power off.
+  [DAD turnaway]
+  > He looks out the window and doesn't say anything for a minute.
+  # You only said a little, and he got it. You had to fix it because he wasn't there.
+* "Val got a guy. It took ten minutes." <lie>
+  ~ someone fixed it | it's fine, don't worry about it | we hired an electrician | we got somebody to come do it
+  = calm 2, limits 1; dad +0; +a_guy
+  DAD relieved: Oh, good. Okay, good. As long as he was licensed.
+  # You don't have to tell him it was you. But now he feels better about it, and it isn't even true.
+* "It got fixed." <deflect>
+  ~ it's fixed | yeah, it works now | somebody did | it's fine now
+  = calm 3, limits 1; dad +0; +got_fixed
+  DAD embarrassed: I think about that hallway all the time. I don't know why. I just left it like that.
+  > He waits, in case there's more. You don't give him any more.
+  # He doesn't get to know about it if you don't want him to. But it was your whole weekend, and you were kind of proud of it.
+--
+
+== picture
+(two DAD)
+{got_fixed} > He sweeps all the little pieces of napkin into his hand.
+{a_guy} > He nods about that for way too long.
+{flashlight} > He gets up to throw out the napkin. It takes him a while to come back.
+{light} [DAD turnback]
+{light} > Then he wipes his glasses off and puts them back on.
+{pop} [show phone hand DAD]
+{pop} > Then he's looking at his phone again. It's still on that picture from the pool.
+{!pop} DAD hopeful: So Nico showed me a picture of your little girl. She looks like a handful.
+{pop} DAD hopeful: And you've got one the same age, right? Nico showed me a picture.
+> So your brother's been talking to him. You didn't know that.
+{!pop} DAD nervous: I'd like to meet her. I mean, I'm not saying Christmas or anything like that. I'd just like to meet her.
+{pop} DAD nervous: I could teach her, too. To swim. I mean, I'm not saying Christmas or anything. I'd just like to meet her.
+{!pop} > That's Dot. She's seven. He doesn't say anything about Cal.
+{pop} > That's Dot. She's seven, too. He doesn't say anything about Cal.
+{nice_pic} > "She looks like she's having fun," you said. He's been holding on to that.
+{never_came_up} > You never came up, and now he wants to meet your kid.
+{no_swim} > You think about that little girl with the goggles on.
+{phone_back} [show phone table]
+{phone_back} > His phone buzzes on the table. It says LORRAINE. He turns it over.
+> Cal was six. The last thing your dad ever told him was "maybe Sunday," and Cal sat out on the front steps every Sunday that whole summer.
+{may} > The card's still on the table between you, with those two words crossed off.
+{phil} > He's easier to talk to than you thought he'd be. That's not helping.
+{unforgiven} > The card's sticking out of his shirt pocket. You can see your name through it.
+{okay} > He's still got half a muffin. Anybody walking by would think you two do this every week.
+{pop} [show phone table]
+GUT say no | say maybe | get up and leave | ask about Cal
+?key He's got both hands flat on the table, and he's not talking anymore. What do you tell him?
+* "I have to talk to my {husband} first." <wait>
+  ~ maybe sometime | we'll figure something out
+  = limits 0, candor 0, calm 1; dad +2; +maybe
+  DAD happy: That's great! Okay, great, I'll get her something. What does she like, does she like horses?
+  YOU: Um. Kites, I guess.
+  # That's a pretty normal thing to say, and you were trying to be nice about it. But you meant no, or you meant you don't know, and you gave him a maybe. That's what he gave Cal.
+* "No." <refuse>
+  ~ not going to happen | no, I'm sorry | that's not happening | absolutely not
+  = limits 3, courage 3; dad -1; +no
+  DAD sad: No. Okay. No, no, that's fair.
+  [DAD nod]
+  > He keeps nodding for a while.
+  # You said no, and you didn't explain it or say sorry for it. Now nobody has to wonder. It also means that's probably it for you two.
+* "Not the kids. I could get coffee with you, though. Like once a month." <boundary>
+  ~ you can see me, not them | let's start with coffee | not her, not yet, but I'll have coffee with you | just me for now
+  = limits 3, candor 2, courage 1; dad +2; +tuesday
+  DAD neutral: Yeah? Okay.
+  YOU: First Tuesday of the month. Right here.
+  DAD hopeful: First Tuesday, okay. I can do Tuesdays. I can do any day, I'm retired.
+  # Now he knows what he's getting and what he's not getting. And you just gave up a Tuesday a month, and you've got to go home and tell people.
+* "That's up to Cal. He's the one who remembers you." <deflect>
+  ~ you'd have to ask cal | it's cal's decision | cal gets to decide | I'll ask my son
+  = candor 2, limits 0; dad +1; +cal
+  DAD surprised: He remembers me?
+  # It sounds fair, and Cal should get a say. But he's fifteen, and you just made him the one who has to say no.
+--
+{maybe} -> kite
+{cal} -> cal_decides
+
+== push
+{tuesday} > He looks down at the table. "But I can't see her," he says.
+{okay} DAD confused: But you said it was okay. Before.
+{!okay} DAD pleading: Not even for like five minutes? I'm not the same guy. I swear to god.
+{drank} DAD hopeful: You drank the whole hot chocolate. I thought you were gonna throw it at me.
+{pushed} DAD ashamed: I know it's been nine years. You think I don't count them?
+{tea} DAD nervous: I'm gonna get better at this. Tea, you like tea. I'm gonna remember that.
+{coat} > He looks at your coat again. You still haven't taken it off.
+> He gets a coin out of his pocket and puts it on the table. It's from his meetings. It's got a big three on it, for three years.
+? He slides it over so you can see it. What do you say?
+* "That's a long time, Dad." <praise-work>
+  ~ good for you | I'm proud of you | three years is huge | congratulations
+  = calm 2, limits 0; dad +2; +coin
+  DAD hopeful: Take it. Give it to her for me. You can say it's from some guy you know.
+  > He puts it in your hand, and he closes your fingers around it.
+  # It is a long time, and it was nice of you to say it. But he put that coin on the table to get a yes, and now you're the one holding it.
+* "Cal sat on the front steps every Sunday that summer." <inform>
+  ~ you told cal maybe sunday | cal waited for you | he waited for you all summer | do you know what you did to cal
+  = candor 3, courage 2; dad -1; +steps
+  YOU: You told him maybe Sunday.
+  DAD ashamed: I said that?
+  > He takes the coin back, and he holds on to it.
+  DAD numb: I don't remember saying that.
+  # You weren't trying to win. He asked about the kid who doesn't know him, and he should know about the one who does. He still doesn't have an answer from you, though.
+* "Okay. Five minutes. I'll be there the whole time." <comply>
+  ~ fine, five minutes | just once | okay, but only for a little while | okay, you can meet her
+  = limits 1, candor 0; dad +3; +five
+  DAD crying: Oh, thank you. Thank you. Five minutes, that's all, I just want five minutes.
+  # He's trying really hard, and it's really hard to look at that coin and say no. You said what you meant a minute ago, though.
+* "I'm glad you've got that. It's the same answer." <boundary>
+  ~ I believe you. it's still no | I'm glad you're sober, but no | I believe you, and it's still just coffee | that's great, and it doesn't change anything
+  = limits 3, candor 3; dad +0
+  {no} DAD ashamed: Yeah. No, I know. I had to ask.
+  {tuesday} DAD ashamed: Yeah. No, okay. Just you. That's good. That's a lot.
+  # Both of those are true, and you didn't make him choose one. He can be better, and it can still be too soon.
+{okay} * "I said okay, before. It's not okay." <own>
+  ~ actually it's not okay | I shouldn't have said it was okay | it's not okay, dad | I take that back
+  = candor 3, courage 2; dad +0; +took_back
+  DAD thoughtful: Yeah. No, I kind of figured. Thanks for telling me, though.
+  [show letter hand DAD]
+  > He gets the card out, and he crosses off the check.
+  # You didn't yell, and you didn't have to explain it. You just quit saying something that wasn't true.
+--
+{five} -> kite
+{okay & !took_back} -> checked
+{tuesday} -> tea
+
+== salad
+[DAD stand]
+{took_back} [hide letter]
+[show money table]
+> You put four dollars on the table for the hot chocolate.
+DAD sad: Come on, you don't have to do that.
+YOU: I know.
+{light} DAD thoughtful: I bet you did a really good job on that light.
+{never_came_up} DAD ashamed: I'm gonna tell her. Lorraine. I should've told her about you guys.
+{no_swim} > "I should've taken you guys swimming," he says. You don't know what to say to that.
+{steps} > He doesn't ask you to tell Cal anything. He starts to, and then he doesn't.
+{flashlight} DAD ashamed: So who fixed it? The light?
+{flashlight} YOU: Me.
+{got_fixed} DAD thoughtful: You fixed it, didn't you? The light.
+{got_fixed} > You don't say anything, and he nods.
+{a_guy} DAD curious: What was his name? The guy who did the light?
+{a_guy} YOU: I don't remember.
+{tea} > There are two teas on the table, and you didn't finish either one.
+{coin} > You try to give him the coin back. He won't take it.
+> You don't hug him. You just go to your car. You can see him through the window, and he's wiping the table off again.
+[DAD exit]
+{coin} LATER: You sleep fine that night. On Saturday Dot's looking for batteries, and she finds the coin in the kitchen drawer. "What's the three for?" she says. You tell her it's for three years. "Of what?" she says.
+{!coin} LATER: Your brother Nico calls that night. "He's three years sober," he says. "You couldn't give him a coffee?" You tell him no, you couldn't. He gets really quiet, and then he says he's gotta go. You sleep fine, though.
+END You said no, and you're okay
+
+== tea
+[DAD stand]
+> He gets up when you do. Nobody tries to hug anybody, and that's fine.
+{phil & !steps} DAD embarrassed: Phil's gonna be so mad I told you about the kitchen.
+{never_came_up} DAD ashamed: I'm gonna tell her. Lorraine. I should've told her about you guys.
+{no_swim} > "I should've taken you guys swimming," he says. You don't know what to say to that.
+{unforgiven} DAD neutral: I won't do the card again, I promise.
+{may} > He puts the card back in his pocket, with that part still crossed off.
+{may} [hide letter]
+{light} DAD thoughtful: So what kind of wire did you use? In the hall?
+{light} YOU: I don't know, Dad. The white kind.
+{light} DAD warm: The white kind. Okay. No, that's good, that's probably what I would've used.
+{flashlight} DAD ashamed: So who fixed it? The light?
+{flashlight} YOU: Me.
+{flashlight} > He nods for a long time.
+{got_fixed} DAD thoughtful: You fixed it, didn't you? The light.
+{got_fixed} > You don't say anything, and he nods.
+{a_guy} DAD curious: What was his name? The guy who did the light?
+{a_guy} YOU: I don't remember.
+{steps} > He starts to say something about Cal, and then he doesn't.
+{coin} > You try to give him the coin back. He won't take it. "Whenever," he says. "No rush."
+[DAD exit]
+> You tell Val that night. It gets so quiet that you look at your phone to see if the call dropped. "Okay," she says. "Don't tell Mom."
+{tea} LATER: On the first Tuesday he's early again. He remembered that you drink tea. He put milk in it, though, and you don't take milk. You tell him, and he goes and gets you another one.
+{drank} LATER: On the first Tuesday he's early again, and he's got a hot chocolate waiting for you. He's so happy about it. You drink it. You still haven't told him it's Nico who likes those.
+{!tea & !drank} LATER: On the first Tuesday he's early again. There's no hot chocolate this time. He asks you what you drink, and then he writes it down on a card.
+END He gets the first Tuesday
+
+== checked
+[DAD stand]
+[show letter hand DAD]
+{!coin & !steps} > He looks at the card, at the little check next to your name. Then he puts it in his pocket and picks up the coin.
+{steps} > He looks at the card, at the little check next to your name. Then he puts it in his pocket, with the coin.
+{coin} > He looks at the card, at the little check next to your name. Then he puts it in his pocket. He lets you keep the coin.
+[hide letter]
+DAD relieved: Well. That's all right. I said what I came to say. I gotta tell you, I feel a lot better.
+> He hugs you. You didn't really get to decide if you wanted that.
+{tuesday} [show keys hand DAD]
+{tuesday} > "First Tuesday," he says, and he's already got his keys out.
+DAD happy: You want this muffin?
+{pop} [hide keys]
+{pop} [show phone hand DAD]
+{pop} > He's on the phone before he gets to the door. "Lorraine? Yeah. No, it went great," he says.
+[DAD exit]
+> You sit in your car for a while. You can see him in his. He's got the card up on the steering wheel, and he's looking at who's next.
+END He checked you off the list
+
+== cal_decides
+[DAD exit]
+[set kitchen evening]
+{unforgiven} > You told him you don't forgive him. And then you put the rest of it on your kid.
+{pop} > There's a seven-year-old at the shore who calls him Pop. You don't tell Cal that part.
+> You practice it in the car the whole way home. Cal's in the kitchen, eating cereal for dinner. You tell him who you had coffee with, and you tell him it's up to him.
+> He doesn't look up. "So if I say no, then it's me," he says.
+> You hadn't thought about it like that.
+> He puts his bowl in the sink, and he runs the water for a long time. "Did he say why he never came?" he says.
+> You didn't ask.
+END You left it up to Cal
+
+== kite
+[DAD stand]
+{maybe} > He hugs you at the door. You didn't really get to decide if you wanted that.
+{five} > He hugs you at the door, and he holds on. You can feel him shaking.
+[DAD wave]
+DAD happy: Okay, soon, then! I'll call you!
+{okay} > You said okay about the card, too. So now he thinks everything's okay.
+{drank} > You drank the hot chocolate, too. He probably tells people it's your favorite.
+{pushed} > He leaves the hot chocolate on the table. Nobody ever touched it.
+[DAD exit]
+[set kitchen evening]
+[sound phone]
+{nice_pic} > He calls on Sunday, right when you're doing the dishes. He's already bought Dot a kite, and goggles. You know that because Cal's the one who picks up.
+{!nice_pic} > He calls on Sunday, right when you're doing the dishes. He's already bought Dot a kite. You know that because Cal's the one who picks up.
+[show phone hand]
+> Cal doesn't say anything. He holds the phone out to you. Then he goes out and sits on the front steps.
+END He already bought her a kite

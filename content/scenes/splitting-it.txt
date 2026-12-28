@@ -1,0 +1,404 @@
+title: Splitting It
+id: splitting-it
+region: parietal
+role: partner
+level: 1
+minutes: 5
+skills: number, perspective, candor, limits
+cast: remy
+set: livingroom, day
+notes: none
+whatif: In this one, you and Remy don't have kids, and you're just moving in together.
+logline: The rent's $2,400 a month, you make a lot more than Remy does, and there's only room for one couch.
+before: You and Remy have been together for two years. You make $78,000 a year, and {he} makes $42,000. You both know that, and you've never really talked about it. The last time {he} lived with somebody it didn't go well, and {he} doesn't like to get into it.
+goal: You want this place to feel like it belongs to both of you.
+principle: Equal isn't always fair
+why: If you split the rent by what you each make, it takes the same share of both paychecks. If you split it down the middle, you both pay the same dollars. Either one can work. It goes bad when the person who pays more also gets to decide more, and nobody says it out loud.
+takeaway: The rent was just math. The couch was about who gets a say.
+mission: Ask somebody you split costs with if it feels fair to them. Don't pull up the spreadsheet.
+ifthen: When I'm paying the bigger share of something | I will check that I'm not also making all the decisions
+---
+
+== start
+[show boxes left]
+REMY happy: Couches later. Let's do the money stuff first, and then lunch, and then we'll do the couches.
+SPARE REMY
+rude hurt: Wow. Okay. We've lived together for like an hour.
+huh confused: What? Sorry, I was counting boxes.
+nice happy: Aw, babe. I'm really happy we're doing this.
+ask confused: I don't know. I don't even know where the forks are.
+joke amused: Okay, focus. There are boxes everywhere.
+off confused: What does that have to do with anything?
+quiet nervous: Babe? You're doing the thing where you don't say anything.
+--
+(wide)
+> It's moving day for you and Remy. One couch is already up here, and it's yours. The other one's still out in the hallway.
+[show phone hand REMY]
+REMY proud: It's twenty-four hundred a month, so that's twelve hundred each. I already set up the transfer and everything.
+[hide phone]
+> {He} says it really fast, and {his} phone's already back in {his} pocket.
+? Remy's splitting the rent right down the middle. You make $78,000 a year, and {he} makes $42,000. What do you say?
+* "Deal. Twelve hundred each, and lunch is on me." <comply>
+  ~ sounds good, twelve hundred each | perfect, half and half | sounds good to me | great, let's do that | works for me | twelve hundred, easy | ok cool
+  = calm 1, candor 0; remy +1; +easy
+  REMY proud: Yep. Easy.
+  # It's what {he} wanted to hear, so you both felt good for a second. Then {he} did some math, and you didn't ask about it.
+* "What if I do the rent, and you do the food and the internet?" <fix>
+  ~ i'll pay the rent, you get groceries | don't worry about the rent | i've got this, you buy food | let me cover the rent
+  = candor 2; remy -2; +guest
+  REMY cold: Okay, so then it's your apartment and I'm just staying there.
+  # A lot of couples do it like that, and you meant it nicely. But whoever pays the rent kind of owns the place, and {he} noticed that right away.
+* "What if I do fourteen hundred, and you do a thousand?" <invite>
+  ~ i'll pay a bit more | how about i pay fourteen hundred | you do a thousand and i'll do the rest | let me do more since i make more
+  = candor 2; remy +0; +by_income
+  REMY suspicious: No, I can pay half. I always pay half.
+  # That's a generous number. But you made it up, and {he} can tell it's a discount.
+* "Could we do it by what we each make? Like a percentage?" <inform>
+  ~ let's split it proportionally | we could go by income | you pay your percentage, i pay mine | maybe we go by what we make | by percentage
+  = candor 2, perspective 2; remy +1; +by_income
+  REMY suspicious: No, I can pay half. I always pay half.
+  # It's a fair idea, and you two will get there. But that "no" came out really fast, and you still don't know why {he} was in such a hurry.
+* "What does that leave you with, after everything?" <ask>
+  ~ can you afford that | how much would you have left | is that okay for you every month | is that gonna be tight for you | wait what does that leave you with
+  = notice 3, candor 2; remy +1; +asked_left
+  REMY embarrassed: Enough.
+  YOU: How much, though?
+  REMY embarrassed: Like a hundred and ninety. It's fine, I don't really go anywhere.
+  # {He} was hurrying past something, and that was it. Half sounds fair until you know what's left after it.
+--
+
+== box
+{easy} [show phone hand REMY]
+{easy} > Ten minutes later {he}'s still looking at the calculator on {his} phone. It says $190. That's what {he}'d have left every month.
+{easy} [hide phone]
+{easy} > So you get a marker, and you try it another way, on the side of a moving box.
+{guest} > Nobody says anything for a minute. Then you get a marker, and you try it another way, on the side of a moving box.
+{by_income} > {He} gets a marker anyway. {He} starts writing on the side of a moving box.
+{asked_left} > A hundred and ninety dollars. You get a marker, and you try it another way, on the side of a moving box.
+CALC You make $78,000 and Remy makes $42,000. If you split the $2,400 rent by what you each make, how much does Remy pay a month? | 840 ~5 | dollars
+right:
+  = number 3
+  {by_income} > It's $840. So you'd pay $1,560.
+  {!by_income} > You've got it before you write anything down. It's $840, so you'd pay $1,560.
+  REMY thoughtful: Wait, did you just do that in your head?
+wrong:
+  = number 0
+  > {He} does it again underneath, and {he}'s nice about it. It's $840 for {him} and $1,560 for you.
+  # Here's how it works: 78,000 + 42,000 = 120,000. Remy makes 42,000 of that, which is 35%. And 35% of 2,400 is 840. That way, rent is 24% of what each of you makes.
+--
+{easy} > The two numbers don't look even at all. {He} keeps looking at them.
+{guest} > {He} looks at the box for a while. One number's a lot bigger than the other one.
+{by_income} > {He} stops writing. It doesn't look even at all.
+{asked_left} > {He} looks at the box for a while. It really doesn't look even.
+REMY annoyed: I pay eight-forty and you pay fifteen-sixty. So what am I, like your charity case?
+? "What am I, like your charity case?" {he} says. What do you say?
+* "It's three hundred and sixty bucks, babe. It's just money." <minimize>
+  ~ come on, nobody's keeping score | it's only three-sixty | why does it matter | don't make it a thing | who cares who pays what | it's not a big deal | it's just money
+  = empathy 1; remy -3; +tally
+  REMY hurt: Yeah, it's just money cause you have it.
+  # You wanted to make it feel smaller. It's only small if you're the one who has more of it.
+* "What's so bad about me paying more, though?" <ask>
+  ~ why is half so important to you | what happened before | who made you feel that way about it | what's the thing with half | why does it have to be half
+  = perspective 2, empathy 2; remy +2; +lamp
+  REMY embarrassed: Cause at my last place I was broke, so I paid like four hundred, and my ex paid the rest.
+  REMY sad: I couldn't do anything in there. I moved a lamp one time and it was like this whole thing.
+  REMY tired: Or I'd get, like, "Fine, whatever, do what you want." And then I'd feel bad about it for a week.
+  # So that's why it has to be half. The last time {he} paid less, {he} didn't get a say in anything.
+* "No, hey. I love you. I like that I can do this for you." <comfort>
+  ~ you're not a charity case | i love you, let me do this | i want to look after you | it's my pleasure to pay more | let me take care of you
+  = empathy 2; remy -1; +care
+  REMY tired: I love you too. But I don't wanna get taken care of, I just wanna live here.
+  # You meant that. But getting taken care of is the exact thing {he}'s worried about.
+* "It's twenty-four percent of mine and twenty-four percent of yours." <inform>
+  ~ we'd both pay the same percentage | it hurts us equally | it costs each of us the same share | it's the same for both of us | it's twenty-four percent for both of us
+  = candor 3, perspective 2; remy +2; +bite
+  > {He} checks it on the box.
+  REMY thoughtful: Twenty-four and twenty-four. Huh. Okay, yeah.
+  # It didn't sound very romantic. But the thing bugging {him} was that it didn't look even, and now {he} could check it {himself}.
+* "You make dinner every night, though. I can't even boil eggs." <praise-work>
+  ~ but you do all the cooking | you do so much other stuff | it evens out, you cook | you bring other things | you do more around the house
+  = empathy 1, candor 1; remy -1; +trade
+  > "So I'm working it off," {he} says.
+  # You were saying thank you, and you meant it. But it came out like dinner is how {he} pays for the rest of the rent.
+--
+
+{tally} > {He} writes "$360" on the box, right next to your number. That's what {he} thinks {he} owes you now, every month.
+{bite} > {He} draws a big square around the two numbers on the box.
+{care} > {He} looks at the two numbers for a little longer, and {he} puts the cap back on the marker.
+{trade} > {He} picks up the marker. Next to {his} number, {he} writes "plus dinner."
+{lamp} > {He} circles both numbers on the box, and {he} puts the cap back on the marker. So that's the deal.
+{tally} -> lunch
+{lamp} -> lunch
+
+== neighbor
+[remember neighbor]
+[sound knock]
+> It's the guy from across the hall. He's being really nice about it, but Remy's couch is in front of his door, and he can't get his bike out.
+> So you two carry it in. It's orange plaid, it used to be {his} dad's, and it ends up sideways in the middle of the room. You eat lunch on it.
+[show pizza floor]
+[REMY sit]
+{easy} [show money hand]
+{easy} > {He} gives you exactly half of what the pizza cost, in ones.
+{easy} [hide money]
+REMY nervous: Is it okay if it's in here? Just for lunch?
+YOU: Why are you asking me?
+REMY embarrassed: Cause at my last place I paid like four hundred, and my ex paid the rest. And I brought this couch.
+REMY sad: And I got, like, "Fine, whatever, do what you want." And a week later it was in the garage.
+REMY tired: I used to go out there and sit on it.
+? {He} used to go sit on {his} couch in {his} ex's garage. What do you say?
+* "Your ex sounds like a real jerk." <blame>
+  ~ what an ass | that's so mean | your ex was the worst | who does that to somebody | i can't believe they did that
+  = empathy 1, candor 1; remy -1; +ex_jerk
+  REMY embarrassed: No, I mean. It IS an ugly couch.
+  # You were on {his} side. But now {he}'s sticking up for {his} ex, and it's about how ugly the couch is. {He}'s really used to losing this one.
+* "You don't have to ask me where stuff goes." <comfort>
+  ~ you can put things wherever you want | you never have to ask me | it's your place too, you don't have to ask | put it wherever
+  = empathy 2, candor 1; remy +0; +dont_ask
+  REMY calm: Okay. Yeah, no, I know.
+  # It's true, and it's a nice thing to say. But {he}'s heard nice things before. {He}'s going to find out by watching what happens to the couch.
+* "Well, we don't have a garage." <joke>
+  ~ good thing we don't have a garage | no garage here | there's nowhere to put it anyway | joke's on them, we don't have a garage
+  = calm 2, perspective 3; remy +3; +no_garage
+  [REMY laugh]
+  REMY amused: That's true. We don't even have a closet.
+  # It's a joke, and {he} heard the other part, too: nobody's putting it anywhere. You kind of promised something there. {He}'s going to remember that.
+* "What'd you do out there?" <ask>
+  ~ what did you do in the garage | like, in the dark? | for how long | did you watch tv out there | by yourself?
+  = perspective 2, empathy 2; remy +2; +garage_ask
+  REMY thoughtful: Graded papers, mostly. It was kinda nice out there, actually.
+  # You wanted to know, and now you can picture it. That's what "do what you want" turned into: {him} and forty lab reports in a garage.
+--
+{ex_jerk} > {He} wipes off the arm of the couch with a napkin, really carefully.
+{dont_ask} > A minute later {he} asks you if it's okay to open a window.
+{no_garage} > {He} puts {his} feet up on a moving box and has two more slices.
+{garage_ask} > You reach down between the cushions, and there's a red pen in there.
+-> couch
+
+== lunch
+[show pizza floor]
+[REMY ground]
+{easy} [show money hand]
+{easy} > You eat lunch on the floor. {He} gives you exactly half of what the pizza cost, in ones.
+{easy} [hide money]
+{!easy} > You eat lunch on the floor, because nobody knows which box the plates are in.
+{tally} [REMY stand]
+{tally} > Then {he} gets up. {He} moves {his} lamp over by the window a little, and {he} looks at you.
+{tally} REMY nervous: Is it okay if I put this here?
+{tally} YOU: Why are you asking me?
+{tally} REMY embarrassed: Cause at my last place I was broke, so I paid like four hundred, and my ex paid the rest.
+{tally} REMY sad: I couldn't do anything in there. I moved a lamp one time and it was like this whole thing.
+{tally} REMY tired: Or I'd get, like, "Fine, whatever, do what you want." And then I'd feel bad about it for a week.
+{lamp} > {He} moves {his} lamp over by the window a little. {He} looks at you to see if that's okay. Then {he} laughs, because {he} just did it again.
+{lamp} > {He} looks over at the two numbers on the box.
+{tally} > {He} looks over at the $360 on the box.
+REMY curious: What if it changes, though? Like, what if I'm making more than you someday?
+? "What if I'm making more than you someday?" {he} says. What do you say?
+* "Then we do it again. New numbers, same box." <honest>
+  ~ we'll redo the math | we adjust it every year | whenever it changes, we change it | then we just recalculate | then we do the math again
+  = candor 3, reasoning 1; remy +2; +january
+  REMY thoughtful: Every January? Like, you'd actually do that?
+  YOU: Sure. Every January.
+  # It's kind of boring, and that's what's good about it. {He} won't ever have to bring it up.
+* "Then I'm quitting my job, and you're buying me a boat." <joke>
+  ~ then you're buying me a boat | then i'm retiring | then i'll quit and you can support me | then you can buy me a car
+  = calm 2; remy +0; +later
+  [REMY laugh]
+  > {He} laughs. Then {he} looks at the box again.
+  # That's funny, and {he} liked it. It isn't an answer, though, and {he} was really asking.
+* "Then I'll be the charity case." <joke>
+  ~ then you pay for me | then i'll be the cheap one | then i get to be the thirty-five percent | then it's my turn | then i'm the charity case
+  = calm 2, candor 1, perspective 2; remy +3; +discount
+  [REMY laugh]
+  REMY happy: Oh my god, you'd be so good at it.
+  # It's a joke, and it's also a real answer. If it can be you someday, then it isn't something that's wrong with {him}.
+* "That'd be nice. Teachers top out at like seventy thousand, though." <honest>
+  ~ nobody goes into teaching for the money | that probably won't happen | teachers don't make that much | be realistic | come on, on a teacher's salary | you didn't get into it for the money
+  = candor 1; remy -3; +teacher
+  REMY cold: No. Yeah, I guess not.
+  # You might be right about the number. But {he} was dreaming a little, and you told {him} it's not going to happen.
+--
+
+== couch
+[REMY stand]
+{january} > {He} writes "do this again in January" on the box. {He} underlines "January" twice.
+{discount} REMY playful: Okay, charity case. Couches.
+{later} > You eat the rest of the pizza and you don't talk about money anymore.
+{teacher} > {He} doesn't finish {his} pizza.
+[hide pizza]
+{neighbor} > The truck has to be back by four, and you've got two couches in here and room for one. You both get up and look at them.
+{!later & !teacher & !neighbor} > The truck has to be back by four. You both go stand in the doorway and look at Remy's couch. It's orange plaid, it used to be {his} dad's, and there's only room in here for one.
+{teacher} > The truck has to be back by four. {He} goes over to the doorway, so you go too. That's {his} couch out there. It's orange plaid, it used to be {his} dad's, and there's only room in here for one.
+{later} > Then it's three o'clock, and the truck has to be back by four. Remy's couch is still in the doorway. It's orange plaid, it used to be {his} dad's, and there's only room in here for one.
+{tally} > {He} looks back at the box, where it says $360.
+REMY neutral: Well, you're paying more. So I guess we keep yours.
+{!tally} > {He}'s got one hand on the arm of the plaid one.
+GUT take it | give it to {him} | keep both | argue
+?key "You're paying more. So I guess we keep yours," Remy says. You really can't stand the plaid one. What do you say?
+* "Yeah, okay. Mine's newer, and it goes with the walls." <comply>
+  ~ yeah, mine makes more sense | it does match the walls | thanks, i think mine is better | yeah let's keep mine | mine is newer | ok we keep mine
+  = candor 1; remy -3; +won
+  REMY calm: No, yeah, it's newer. That makes sense.
+  # It does make sense. But now you both know how it works around here. If you pay more, you get to pick.
+* "It's your place too. Which one do you want?" <ask>
+  ~ we both get a say | what do you want to do | paying more doesn't mean i get to pick | it's your place too | which do you like better | rent doesn't buy you votes
+  = perspective 3, limits 1; remy +1; +polite
+  REMY neutral: No, yours is fine. It's newer.
+  > {He}'s holding on to the arm of the plaid one.
+  # That's a nice question. But {he} told you what {he} thought you wanted to hear. {He} got pretty used to doing that at {his} last place.
+* "No, keep yours. It was your dad's. Do what you want." <appease>
+  ~ keep yours, i don't mind | yours has so much character | we'll get rid of mine | i've always liked the plaid | keep yours, it's fine | let's keep yours i love it | whatever you want
+  = empathy 2; remy -1; +gave
+  REMY suspicious: You told Dev it looked like a crime scene.
+  > You did say that. Dev's your oldest friend, and he tells Remy everything.
+  # You were being generous. But it's a lie, and {he} knows it. "Do what you want" is also what {his} ex used to say.
+* "No way. Yours is ugly. You've gotta at least fight me for it." <confront>
+  ~ no you don't get to do that | yours is hideous, defend it | let's argue about it like normal people | i want mine, you want yours, go | nope, tell me why yours is better | that's not how it works, fight for it
+  = perspective 3, limits 2, candor 2; remy +3; +argued
+  REMY annoyed: That's my dad's couch!
+  {!tally} YOU: I know! So tell me why we're keeping it.
+  {!tally} REMY playful: Fine. Yours looks like it came from a bank.
+  {!tally} YOU: Yours smells like pickles!
+  {!tally} REMY playful: That's just what my dad's house smells like!
+  {tally} YOU: I know! So tell me why we're keeping it.
+  {tally} REMY tired: I can't. I owe you money.
+  # You could've been nice about it. You fought {him} for it instead, like it's {his} place as much as yours.
+--
+
+== after_couch
+{won} -> dad_call
+{argued & tally} -> dad_call
+{polite & !neighbor} > Nobody picks. At ten to four the truck has to go back, so you just shove them both in here.
+{polite & neighbor} > Nobody picks. At ten to four the truck has to go back, and both couches just stay in here.
+{gave & !neighbor} > You carry the plaid one in, and yours goes out to the curb. You look back at it on the way up.
+{gave & neighbor} > Yours goes down to the curb. You look back at it on the way up.
+{argued & !neighbor} > You're still arguing when you carry the plaid one in, just to see how it looks.
+{argued & neighbor} > You're still arguing when you push the plaid one up against the wall, just to see how it looks.
+{discount & remy>=3} REMY playful: Hey, charity case, come here. We've got one more thing.
+{teacher} > There's one more thing to do. {He} gets it out without saying anything.
+[show papers hand REMY]
+> The building manager left you a blank label for the mailbox. It's for your names.
+REMY neutral: You know my dad's gonna look at this, right? He was a mailman for thirty-one years, so he's gonna come over and go right to the mailbox.
+? There's one label, and {he}'s holding it. Whose name goes first?
+* "Let's do alphabetical, by last name. That's the fairest way to do it." <fix>
+  ~ let's flip a coin for it | a to z | by last name | alphabetical order | alphabetical
+  = reasoning 1, calm 1; remy +0; +alpha
+  REMY amused: You know that puts you first, right?
+  # It is fair. It also happens to put you first. When the fair way works out great for you, take a second look at it.
+* "Put yours first. It's your dad." <comply>
+  ~ yours first | you first, he's gonna look | remy first | your name should be first | put your name on top
+  = perspective 2, empathy 1; remy +2; +first
+  REMY happy: Really? He's gonna be so weird about it. He's gonna take a picture.
+  # That was sweet, and it's a big deal in {his} family. It's also you deciding who goes first again.
+* "He'll find us either way. That was his whole job." <joke>
+  ~ he's not gonna care, just put whatever | who cares | just put anything | nobody writes letters anymore | it's a mailbox | does it matter | it's just a label
+  = calm 1; remy -2; +whatever
+  REMY hurt: I literally just told you why it matters.
+  # It's kind of funny. But {he} was telling you it's a big deal in {his} family, and you went right past it.
+* "You're the mailman's kid. How's it supposed to look?" <ask>
+  ~ how would your dad do it | you know this stuff, how does it go | what does a good label look like | you're the expert, show me | show me how it's done | what would your dad say
+  = perspective 3, empathy 2; remy +3; +pen
+  > {He} knows exactly how it's supposed to look. It takes {him} three tries. {He} writes both names on one line, the exact same size.
+  REMY proud: That looks good, right? I think that looks really good.
+  # You didn't pick, and you didn't say you don't care. You asked, because {he} knows more about mailboxes than you do. And {he} did it so nobody's first.
+--
+[hide papers]
+{gave} -> favor
+{argued & remy>=8} -> marker
+-> two_couches
+
+== dad_call
+{won} > You two get the plaid couch down the stairs and leave it on the curb.
+{argued} > {He} looks at the $360 on the box again. Then {he} picks up one end of the plaid couch. {He}'s taking it down to the curb.
+[show phone hand REMY]
+[sound phone]
+> You just got back upstairs when {his} phone rings. It's {his} dad, Arthur, on video. He wants to see the new place.
+REMY nervous: He wants to see the couch. He keeps asking me where the couch is.
+? {His} dad's on the phone, and his old couch is down on the curb. What do you do?
+* "Tell him it looks great in here. Say it fits perfectly." <lie>
+  ~ say it looks good | tell him we love it | say it's perfect | just tell him it's fine
+  = calm 1; remy -1; +lied_dad
+  REMY calm: It looks great in here, Dad.
+  > He's so happy. He wants {him} to send a picture.
+  # It's a nice thing to tell somebody's dad. But {he}'s the one who had to say it, and {he}'s the one who has to come up with a picture.
+* Lean in. "It's on the curb, Arthur. That was me." <own>
+  ~ tell him the truth | it was my idea, arthur | i wanted to keep mine, that's on me | tell him it's my fault
+  = candor 3, courage 1; remy +1; +told_dad
+  > Arthur doesn't say anything for a second. "Oh, thank god," he says. "That thing killed my back for twenty years."
+  # You took that one, so {he} didn't have to. And it turns out Arthur never even liked it. {He} still didn't get to say which one {he} wanted, though.
+* "Show him the kitchen." <deflect>
+  ~ show him something else | point it out the window | show him the view | tell him it's still in the truck
+  = calm 2; remy +0; +kitchen_tour
+  > {He} shows him the kitchen. {He} shows him the bathroom. Then {he} shows him the kitchen again.
+  # That gets you out of it for today. But he's going to come over, and he's going to want to sit down.
+* Run down and get it back. <act>
+  ~ go get the couch | i go back down for it | bring it back up | we're going to get it | hang on, i'm getting the couch
+  = perspective 2, courage 2; remy +2; +ran
+  > It takes you ten minutes. You come up the stairs backwards with one end of it, and some guy from the second floor's got the other end.
+  > "What are you DOING?" {he} says. {He}'s laughing, and so's the phone.
+  # You changed your mind, and you didn't make a speech about it. You still don't know which one {he} wants. But {his} dad got to see it.
+--
+[hide phone]
+{ran} -> two_couches
+-> curb
+
+== marker
+[light golden]
+[music hopeful]
+[REMY sit]
+> It's six o'clock. You argued about the couches for an hour, and you lost. The plaid one's staying. Yours is going to Dev, your oldest friend.
+{asked_left} REMY warm: I've got like five hundred and fifty dollars left, and I just keep looking at it. I might go somewhere!
+{easy} REMY warm: I've got like five hundred and fifty dollars left, and I just keep looking at it. I might go somewhere!
+{!asked_left & !easy & bite} REMY playful: Twenty-four percent, and I got the couch.
+{!asked_left & !easy & !bite} REMY warm: This is a really good apartment. I like our apartment.
+{first} > {He} sends {his} dad a picture of the mailbox. Both your names are on it, and {hisp} is first.
+{pen} > {He} sends {his} dad a picture of the mailbox, and then a close-up.
+{whatever} > {He} wrote both names on the label. You didn't notice till later that yours is first.
+{alpha} > {He} asks you what else you want to do in alphabetical order.
+{no_garage} > "And we don't have a garage," {he} says, and {he} puts {his} feet up on it.
+> You sit down on the plaid couch. It's really, really comfortable. You're not telling {him} that.
+END You lost the argument
+
+== two_couches
+[light golden]
+[REMY sit]
+{polite} > So now there are two couches in here. When people come over, you're going to have to tell them how to get to the kitchen.
+{ran} > So now there are two couches in here. When people come over, you're going to have to tell them how to get to the kitchen.
+{argued & !ran} > You argue about the couches for an hour, and after a while it isn't funny anymore. So you just leave them both in here.
+{teacher} REMY tired: Just keep them both. It's not like I'm gonna be buying a new one.
+{!teacher & argued & !ran} REMY tired: Okay, both. I'm too tired to fight about a couch.
+{!teacher & ran} REMY amused: This is so dumb. I love it.
+{!teacher & polite & bite} REMY playful: Twenty-four percent each, and I still have to climb over your couch.
+{!teacher & polite & !bite} REMY amused: This is so dumb. I love it.
+{first} > You can hear {him} on the phone with {his} dad, reading him the label.
+{pen} > {He} goes down to look at the label one more time.
+{polite} LATER: That night you get up for some water, and you walk right into {his} couch. "You okay?" {he} says from the bedroom. "Yeah, I'm fine," you say. An hour later you hear {him} walk into yours. "I'm fine," {he} says.
+{ran} LATER: Around nine somebody knocks. It's the guy from the second floor who helped you carry it up. He saw you've got two couches now, and his sister needs one. "So which one is it?" he says. You look at Remy, and {he} looks at you.
+{argued & !ran} LATER: Nobody put the bed together, so you both sleep out there, {him} on {his} couch and you on yours. Around midnight {he} says, "Mine's way more comfortable." You pretend you're asleep.
+END You kept both couches
+
+== favor
+[light golden]
+[REMY sit]
+> It's six o'clock. You're both on the plaid couch. You keep moving around, trying to get comfortable.
+REMY hurt: You hate it.
+YOU: No, it's fine. I said it's fine.
+REMY tired: I know. You keep saying it's fine.
+> You told {him} to do what {he} wants. That's what {his} ex used to say.
+> {He} gets up. {He} drags it out the door by {himself}.
+[REMY exit]
+> You can hear it going down the stairs, one step at a time. So now nobody has a couch.
+END {He} didn't want it as a favor
+
+== curb
+[light golden]
+{argued} > You told {him} to fight you for it. But {he} thinks {he} owes you $360 a month, so {he} just gave up.
+> By six the plaid couch is gone. {He} watches out the window while two teenagers carry it down the street.
+{no_garage} > At lunch you said you don't have a garage. You've got a curb, though.
+{lied_dad} > {His} dad's still waiting for that picture.
+{kitchen_tour} > {His} dad calls back to ask about the couch again. {He} lets it ring.
+{told_dad} > {He} laughed for a while about how {his} dad never even liked it. {He} didn't say if {he} did.
+YOU: Mine looks good in here, though. Right?
+REMY calm: No, it looks good in here. It does.
+> Then {he} picks up {his} lamp, and {he} stops.
+REMY nervous: Is it okay if I put this here?
+END {He} asks you before {he} moves anything

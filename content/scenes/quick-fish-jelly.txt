@@ -1,0 +1,103 @@
+title: You Like It?
+id: quick-fish-jelly
+region: orbital
+role: citizen
+level: 1
+minutes: 2
+quick: yes
+skills: candor, empathy, courage
+cast: mirela
+set: kitchen, day
+notes: none
+logline: Your neighbor made you something to eat. It's looking at you.
+before: You shoveled Mirela's steps last week, so she had you over. She's 78, and she came here from Romania in 1981. Nobody leaves her house hungry.
+goal: You want to get out of here without seconds. And you don't want to lie to her, because she can always tell.
+principle: Taste it, and then tell the truth
+why: A small lie is fine when it ends there. This one doesn't. She's got more, and she lives next door, so you'd be eating that lie every week. And some people would just rather have the truth.
+takeaway: You can hate the food and still like the cook.
+mission: Think of one thing you keep saying you like. Tell the person you don't, and tell them something you do like.
+ifthen: When a nice lie means I'll have to do it again next week | I'll just say it now
+---
+
+== start
+SPARE MIRELA
+rude stern: In my kitchen you don't talk like this.
+huh confused: What is this, what you say?
+nice warm: Yes, yes, okay, now eat.
+ask confused: Who knows this? I don't know.
+joke suspicious: This is a joke? I don't get it.
+off confused: We talk about this later. Now you eat.
+quiet suspicious: Why you don't say anything?
+--
+[show dish table]
+[show dishes counter]
+[MIRELA armscrossed]
+MIRELA warm: You look terrible. Sit, sit. You eat.
+{good_mirelas_story} MIRELA warm: You listen to all my stories, so now I cook for you.
+> Mirela's your neighbor. It's a whole cold fish in gray jelly, with some bread, and there are three more bowls on the counter. At Christmas her son took one little bite. She still talks about it.
+? She's standing there with her arms crossed. What do you do?
+* "I had lunch at nine." <lie>
+  ~ I already ate | I'm not hungry | I'm so full, I had a huge breakfast | no thank you, I just had lunch
+  = courage 0, candor 0, empathy 0; mirela -1; +full
+  MIRELA suspicious: It's ten in the morning, who is full at ten in the morning?
+  # You had to think fast, and that's what you came up with. She didn't believe it for a second.
+* Take a little bite. <appease>
+  ~ try a tiny piece | just a taste | nibble on the edge | be polite and take a small one
+  = courage 1, empathy 1, candor 0; mirela -1
+  MIRELA stern: This is not a bite.
+  # It's polite, and it works on most people. But that's exactly what her son did, and she's still mad at him.
+* "What kind of fish is it?" <ask>
+  ~ what is it | is that fish | what's in it | how do you eat it | what do you call this
+  = courage 1, empathy 1, candor 0; mirela +0
+  MIRELA confused: It's fish, you don't know what is fish?
+  # You were being curious, and that's nice. It also bought you about ten seconds.
+* Take a big bite. <comply>
+  ~ just eat it | try it | I take a bite | go for it
+  = courage 3, empathy 2, candor 0; mirela +2; +bite
+  > It's worse than it looks. You get it down.
+  # She made it for you, and you really tried it. Now you're allowed to have an opinion.
+--
+{!bite} > She puts the fork back in your hand. So you take a big one. It's worse than it looks.
+MIRELA hopeful: So? You like it?
+?key She's already got the lid off the second bowl. What do you say?
+* "It's not my thing, but thank you." <refuse>
+  ~ I'm not a big fish person | I appreciate it, but no | it's just not my favorite | thank you for making all this
+  = candor 2, courage 1, empathy 1; mirela -1
+  MIRELA confused: What is this, not my thing? It's good or it's bad?
+  # That's a perfectly good answer for most people. But she asked you yes or no, and you didn't say either one. So she's going to go with yes.
+* "No. It's terrible." <honest>
+  ~ I don't like it, sorry | honestly? no | um, no, it's the jelly | no, it's awful
+  = candor 3, courage 3, empathy 1; mirela +2; +truth
+  MIRELA neutral: Yes, it's terrible, I hate this thing.
+  # About a minute ago she told you that you look terrible. That's how she talks, and she doesn't mind it when you do it back.
+* "I really like the bread." <deflect>
+  ~ this bread is great | your kitchen smells good | it's really interesting | where'd you get this bread
+  = candor 1, courage 0, empathy 1; mirela -1
+  MIRELA suspicious: Well, the bread is from the store.
+  # You looked for something nice you could say that was true, and you found it. She didn't make it, though.
+* "Can Remy have mine?" <blame>
+  ~ you know who'd love this? remy | my partner would love it | can I take some home for remy | remy loves fish
+  = candor 0, courage 0, empathy 0; mirela +1; +remy
+  MIRELA happy: Oh, yes, good, I bring some for Remy tonight!
+  # You got out of it. Remy didn't do anything to deserve this.
+--
+{truth & full} -> eggs
+{truth} -> husband
+
+== more
+{remy} [sound doorbell]
+{remy} > That night Remy opens the door and looks at the fish. Then {he} looks at you.
+{!remy} [sound knock]
+{!remy} > You go home with three bowls. On Sunday there's a knock on your door.
+{!remy} MIRELA happy: I made more!
+END There's always more fish
+
+== husband
+MIRELA thoughtful: My husband, he loved it, and he's dead eleven years, and every year I still make it. I don't know why.
+> She scrapes the plate into the garbage, and you two eat the bread.
+END Nobody likes the fish
+
+== eggs
+MIRELA stern: So you don't like it, and you didn't have lunch, so sit, I make you eggs.
+> It's six eggs. She watches you eat all of them.
+END Six eggs

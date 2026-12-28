@@ -1,0 +1,299 @@
+title: Week Five
+id: week-five
+region: insula
+role: partner
+level: 1
+minutes: 5
+skills: empathy, notice, candor
+cast: remy
+set: kitchen, day
+notes: Grief after the death of a parent.
+story: Remy and Arthur | 3
+logline: You're just trying to clean out the fridge, and you almost throw out the last thing Remy's dad ever made.
+before: Remy is your partner. {His} dad, Arthur, died five weeks ago. For the first couple of weeks there were cards and casseroles every single day, and now it's gotten really quiet. You never know what to say to {him} about it, so you've been doing stuff around the house instead. It's Saturday.
+goal: You want to help {him}, and you want to stop feeling like everything you say comes out wrong.
+principle: Say the person's name
+why: People used to get told to let go of somebody who died. Most people never do, and they're okay. They keep a recipe, or a joke, or one of that person's bad habits. When you say the name out loud, they finally get to talk about it.
+takeaway: Nobody's over it in a month.
+mission: Think of somebody who lost someone. Say that person's name to them today, and ask one small thing about them.
+ifthen: When somebody's sad and it comes out as being mad at me | I will say the name of the person they miss
+---
+
+== start
+[REMY enter]
+REMY angry: What are you doing? Stop! That's my dad's!
+[show jar hand]
+> You're holding an old pickle jar over the sink. There's one pickle left in it. The tape on the lid says "Dill, August," and that's Arthur's handwriting. Remy's got both arms full of laundry.
+SPARE REMY
+rude hurt: Wow. Okay. Great.
+huh confused: What?
+nice sad: I'm okay. I mean, I'm not, but I'm okay.
+ask tired: I don't know. Can we not do questions right now?
+joke annoyed: I'm not in the mood, okay?
+off confused: What does that have to do with anything?
+quiet annoyed: Are you gonna say something?
+--
+(close REMY)
+?type You almost poured it out, and {he}'s standing right there. What do you say or do?
+* "It's still here. I didn't pour it out." <comfort>
+  ~ sorry, I didn't know it was his | nothing happened | it's fine, I didn't throw it out | see, it's right here | no harm done
+  = candor 2, notice 1; remy -1; +set_down
+  REMY angry: Yeah, cause I walked in! If I don't walk in, it's gone!
+  # It's safe now, and that's all you were looking at. {He}'s looking at how close that was.
+* Put the lid back on and put it back in the fridge. <act>
+  ~ I put it back where it was | I close it and put it back | I stop pouring | I put it away again
+  = notice 3, empathy 3, calm 1; remy +3; +stopped, +fridge
+  > It takes {him} a second to calm down.
+  REMY embarrassed: It's the last one. I know that's stupid. I know it's just a pickle.
+  # {He} said stop, and you stopped, and it's back where it was. You can explain yourself some other time.
+* Move the pickle into a clean jar. <fix>
+  ~ I'll find a better jar for it | let me clean the jar | put it in something clean | I'll save the pickle and toss the jar
+  = notice 1, empathy 1; remy -2; +set_down, +clean_jar
+  REMY cold: It's got his handwriting on it, like right there on the lid!
+  # You were trying to save it. But the old jar's the part with Arthur's handwriting on it, and you were about to put that in the recycling.
+* Hand {him} the jar. <act>
+  ~ I give it to {him} | here, take it | I give it back | I hold it out to {him}
+  = notice 2, empathy 3; remy +1; +stopped, +socks
+  [show jar hand REMY]
+  > {He} tries to grab it and hold on to the laundry, and now there are socks all over the floor. {He}'s got the jar, though.
+  REMY embarrassed: It's the last one. I know that's stupid. I know it's just a pickle.
+  # {He} wanted it back, and you gave it back. {He} also had both arms full, and you were only looking at the jar.
+* "It's one pickle. It's from August." <minimize>
+  ~ it's just a pickle | relax, it's a jar | there's only one left | it's old
+  = candor 1; remy -3; +one_pickle
+  [REMY point]
+  REMY furious: I know it's one pickle! There were nine! There were nine of them, and now there's one!
+  # There were nine left when Arthur died. {He}'s been making them last, and {he} knows exactly how many there are.
+--
+== mail
+[show jar counter]
+{!stopped & !set_down} > You put the jar down on the counter, really carefully.
+{set_down & !clean_jar} > The jar's sitting there on the counter between you. Neither of you touches it.
+{clean_jar} > The old jar's on the counter between you, with the pickle still in it. You put the clean one back in the cabinet, really quietly.
+{fridge} > {He} gets it right back out, and {he} sets it on the counter, as far from the sink as it can go.
+{socks} > {He} sets it on the counter, as far from the sink as it can go. You pick up the socks.
+> Remy starts matching socks, way too hard.
+REMY tired: Wendy at the front desk asked me if I'm feeling better. Like I had the flu.
+REMY numb: And nobody's sending cards anymore. It was like every single day, and then it just stopped, and now it's just his bills. His bills come to our house.
+{the_call:drove} REMY sad: And I keep thinking about how you just drove all night, and I don't think I even said thank you.
+{the_call:alone} REMY numb: And I still don't remember driving there. Like, I've tried.
+REMY ashamed: It's been five weeks, and I should be better at this by now.
+? "I should be better at this by now," {he} says. What do you say?
+* "You were laughing on Sunday." <reflect>
+  ~ you were doing so well | I thought you were better | you were okay last week | you were fine last week
+  = notice 1; remy -3; +last_week
+  REMY hurt: I was okay last week! And now I'm not okay! I don't know what you want me to say!
+  # You meant that as a good thing. But it sounds like {he} was doing great and then {he} messed it up.
+* "Five weeks is nothing." <validate>
+  ~ that's not long | it's only been five weeks | five weeks is no time at all | it's barely been a month
+  = empathy 3, candor 2, notice 1; remy +2; +nothing
+  > {He} stops with a sock in each hand.
+  REMY sad: It feels like a year. And then the dryer makes that noise, and I'm like, oh, I'll just ask Dad.
+  # {He} thought {he} was behind. You told {him} {he}'s not, and it only took you four words.
+* "There's a group at the library on Tuesdays. I'd go with you." <fix>
+  ~ maybe see a therapist | there are support groups | have you thought about counseling | you could talk to somebody
+  = empathy 2, candor 1, notice 1; remy +0; +group
+  REMY numb: Maybe. Yeah, maybe.
+  # It's a good idea, and {he} might want it at some point. Today it sounds a little like you want {him} to go talk to somebody else.
+* "Says who? Wendy?" <joke>
+  ~ who told you that | is that what wendy thinks | what does wendy know | I'm gonna go fight wendy
+  = empathy 3, notice 3, candor 1; remy +3; +denise
+  [REMY laugh]
+  REMY amused: Oh my god. When her cat died she took two weeks! Two weeks, for a cat!
+  # {He}'s been thinking {he}'s bad at this, and you got mad at Wendy with {him}. That's a lot better than a speech.
+--
+
+== name
+[show jar hand REMY]
+{denise} > {He} does Wendy's voice for a while. It's really good. Then {he} picks up the jar.
+{nothing} > The dryer buzzes, and you both look at it. Then {he} picks up the jar.
+{group} > {He} puts two socks together that don't match. Then {he} picks up the jar.
+{last_week} > {He} doesn't say anything for a whole pile of socks. Then {he} picks up the jar.
+[REMY reach]
+REMY annoyed: And everybody changes the subject on me. I'll say "my dad," and they're like, "Oh, so how's school?" You can watch them do it.
+{the_call:long_life} REMY cold: Or they go, "He had a good long life." You did that one.
+?type "Everybody changes the subject on me," {he} says. What do you say?
+* "I've got some pictures of him from July. You want them?" <invite>
+  ~ let's get the photo albums out | we could make a scrapbook | I found some videos of him | want to look at old photos
+  = empathy 2, candor 1, notice 1; remy +0
+  REMY nervous: No. Not pictures. I can't do pictures yet.
+  # You didn't change the subject, and {he} knows that. Pictures are just a lot, and it's only been five weeks.
+* "Is it too hard to talk about him?" <withdraw>
+  ~ only if you want to | we can leave it | I don't want to upset you | we don't have to talk about him
+  = empathy 1; remy -3; +dodged
+  REMY tired: See, you're doing it too! I do want to! Nobody ever lets me!
+  # You were scared you'd make {him} sad. {He}'s already sad. {He} wants to talk about {his} dad.
+* "Did he write the recipe down anywhere?" <ask>
+  ~ do you know how he made them | is there a recipe | we could make some more | could we make them ourselves
+  = empathy 1, notice 1, candor 1; remy -1; +recipe
+  REMY crying: No. And I never asked him.
+  # That's a question about pickles, and {he} was talking about {his} dad. Now {he}'s thinking about all the stuff {he} didn't ask him.
+* "How did Arthur even get into pickles?" <ask>
+  ~ tell me about your dad | tell me about Arthur | what was Arthur like when he made them | tell me an Arthur story
+  = empathy 3, notice 3, candor 1; remy +3; +story
+  > {He} looks up when you say Arthur's name.
+  [REMY lean]
+  REMY amused: Oh my god. Okay, so he retires on a Friday, and by Monday there's like sixty cucumbers in the bathtub. My mom had to go shower next door for weeks!
+  REMY amused: And they were so bad! They were always so bad, and we'd all be like, "Oh, Dad, these are so good, can we get another jar?"
+  # You said Arthur's name like it's normal to talk about him. It is, and nobody else has done it in weeks.
+* "I haven't been saying his name. I thought it'd make you sad." <own>
+  ~ I've been doing it too, I'm sorry | I didn't know if I was allowed to bring him up | I was scared to say arthur | I do that too, I just get scared
+  = candor 3, empathy 2, notice 1; remy +2; +said_why
+  REMY tired: I'm already sad, though. Like, you can't make me sad. Just say it.
+  YOU: Arthur.
+  REMY crying: Yeah.
+  # {He} was talking about everybody, and that includes you. You said so, and then you said his name, and nothing bad happened.
+--
+
+== jar
+[music tender]
+(two REMY)
+[show jar table]
+{story} > {He}'s still laughing a little when {he} puts the jar down between you.
+{dodged} > {He} puts the jar down between you, kind of hard.
+{said_why} > "Arthur," {he} says again, to {himself}. {He} puts the jar down between you.
+{recipe} > {He} reads the tape again, like there might be more on there. Then {he} puts the jar down between you.
+{!story & !dodged & !said_why & !recipe} > {He} puts the jar down between you. You both look at it.
+REMY sad: He hated it when people saved them. He'd get so mad. He was like, "Just eat them! I'll make more!"
+{one_pickle} REMY annoyed: Go ahead, say it again. It's one pickle.
+GUT eat it | save it | ask {him} | throw it out
+?key There's one pickle left, and Arthur's not making any more. What do you do?
+* "What do you wanna do with it?" <ask>
+  ~ it's up to you | what would you like to happen to it | you decide | whatever you want
+  = empathy 3, notice 2; remy +1; +kept
+  REMY sad: I want there to be nine.
+  {!one_pickle} > There were nine left in the jar when Arthur died. {He}'s been making them last.
+  [hide jar]
+  > You can't do anything about that. You put it back in the fridge, right in front.
+  # {He} knows that's not possible. {He} just needed to say it to somebody.
+* "You can't keep it till next August." <honest>
+  ~ it'll go bad | you'll have to let go of it sometime | it's only an object | you have to throw it out at some point
+  = candor 1; remy -3; +let_go
+  REMY cold: Why not? It's not hurting anybody!
+  # You're trying to help {him} let go. It's been five weeks. {He} doesn't have to let go of anything yet.
+* Clear off the whole top shelf and put the jar right in the middle. <act>
+  ~ I put it back in the fridge | give it its own shelf | I put it somewhere safe | it gets its own shelf
+  = empathy 3, notice 3; remy +2; +kept, +top
+  [hide jar]
+  > It's one pickle, all by itself, with the fridge light on it.
+  REMY amused: Okay, that looks insane. Leave it.
+  # You gave it a spot. It can stay there as long as {he} wants it to.
+* Get a knife and two plates. "Come on. Let's eat it." <invite>
+  ~ let's split it | share it with me | we eat it together right now | half each
+  = empathy 3, candor 2, notice 2; remy +2
+  [show plate counter]
+  {remy>=7} REMY annoyed: What? No. Are you serious? No.
+  {remy>=7} > You put the plates down anyway. {He} looks at the knife for a long time. Then {he} holds out {his} hand for it.
+  {remy>=7} > Remy cuts it crooked and gives you the bigger half. It's so sour your eyes water.
+  {remy>=7} [REMY laugh]
+  {remy>=7} REMY crying: Oh my god, it's disgusting! That's exactly what they taste like!
+  {remy>=7} [remember ate]
+  {remy<7} REMY cold: No. Put that away. Why would you even get that out?
+  {remy<7} [hide jar]
+  {remy<7} > You put the knife back in the drawer. {He} puts the jar in the fridge {himself}, all the way in the back.
+  {remy<7} [remember kept]
+  # Arthur made them so people would eat them, and {he} told you that about a minute ago. It's still a huge thing to ask. It only works if {he} knows you're on {his} side.
+--
+
+== dinner
+(close REMY)
+{ate} [show jar hand REMY]
+{ate} > You wash the plates. {He} washes the jar, really slowly, and {he} dries it.
+{let_go} > {He} goes back to the socks.
+{kept} > The fridge hums. Neither of you says anything for a while.
+REMY nervous: So Oscar's dinner thing is at seven. And everybody's gonna do the face.
+> Your friend Oscar's having everybody over to his restaurant. Remy does the face for you. It's the one people make when they feel sorry for somebody.
+? {He} says everybody at Oscar's is going to do the face all night. What do you say?
+* "They mean well, though." <defend>
+  ~ they care about you | nobody knows what to say | they're trying to be nice | they all love you
+  = empathy 1, notice 1; remy -1; +mean_well
+  REMY tired: I know they mean well. I'm just really, really tired of it.
+  # You're right about them. But {he} was telling you {he}'s tired, and you stuck up for everybody else.
+* "I'll tell Oscar I've got a stomach thing." <lie>
+  ~ let's stay home | I'll cancel, I'll say it's me | we don't have to go, I'll say I'm sick | I'll make something up
+  = empathy 3, notice 2, candor 1; remy +2; +home
+  REMY relieved: Can we do that? Oh my god. Can we just do that?
+  # It's a small lie, and you put it on yourself, so nobody's going to call and check on {him}. {He} doesn't always have to be brave.
+* "We'll go for an hour. I'll set a timer." <fix>
+  ~ let's do one hour and then leave | we'll stay till eight | we only have to stay for a little bit | one drink and we go home
+  = calm 2, empathy 1; remy +0; +timer
+  REMY tired: An hour's a really long time to look at the face.
+  # It's a good plan if you hate parties. But {he} might be done in ten minutes, or not at all, and the timer's not going to know.
+* "Say the word, and I'll get the coats." <comply>
+  ~ we'll have a code word | give me a signal and we'll leave | say the word and we're out of there | we can leave whenever you want
+  = empathy 3, notice 3, candor 1; remy +3; +pact
+  REMY suspicious: Okay, what's the word?
+  YOU: Pickle.
+  [REMY laugh]
+  REMY amused: What if there's actual pickles, though?
+  YOU: Then we're gonna be up and down all night.
+  # Now {he} can go, because {he} knows {he} can leave whenever {he} wants.
+* "You've been sitting in here for five weeks." <lecture>
+  ~ you need to get out more | it'll take your mind off it | you have to start living again | you can't stay home forever
+  = candor 1; remy -3; +pushed
+  [REMY armscrossed]
+  REMY cold: I'm not just sitting in here! I'm doing the laundry, cause somebody has to do the laundry!
+  # Getting out might really help. But it sounded like you're sick of {him} being sad.
+--
+{let_go} -> rack
+{pushed} -> without
+{home} -> stayed_in
+{ate} -> bathtub
+-> shelf
+
+== bathtub
+[set restaurant night]
+[music hopeful]
+> It's about 8:40 when somebody at the end of the table does the face.
+{story} REMY amused: Okay, so my dad made the worst pickles in Ohio. Did I ever tell you guys about the bathtub?
+{!story} REMY amused: You guys, my dad made the worst pickles in Ohio. Arthur. They were so bad, and nobody ever told him.
+{pact} > Around ten {he} says "pickle" by accident, in the middle of a story, and you're already up getting the coats.
+{!pact & !timer} > {He} talks for like twenty minutes. Nobody's doing the face anymore.
+{timer} > Your timer went off at eight, and {he} reached over and shut it off. {He} talks for like twenty minutes. Nobody's doing the face anymore.
+LATER: {He} cries the whole way home. "There's none left," {he} says, like four times. You go around the block until {he}'s ready to go in.
+END {He} told everybody about Arthur
+
+== stayed_in
+[light night]
+[REMY sit]
+> You text Oscar that you've got a stomach thing. He texts you back a picture of soup.
+[show plate table]
+{ate} REMY sad: It smells like his garage in here.
+{ate} > It does. It's vinegar and dill, and you leave the window closed.
+{kept} > You have cereal for dinner. {He} gets up twice to look in the fridge, and you both know what {he}'s looking at.
+{story} REMY amused: So by the third week my mom's got a key to the neighbors' house, right? For the shower?
+{!story} REMY amused: Wait, did I ever tell you about the bathtub? With like, the cucumbers?
+LATER: At eleven {he}'s still talking about Arthur. You've heard some of it before. You don't say so.
+END {He} told you about Arthur
+
+== shelf
+{pact} > You go to Oscar's. At 8:30 Remy says "pickle," really quietly, and you go get the coats. Nobody said Arthur's name all night.
+{!pact & !timer} > You go to Oscar's, and you're home by nine. Nobody said anything bad. Nobody said Arthur's name, either.
+{timer} > You go to Oscar's. Your timer goes off at eight, in the middle of somebody's story, and everybody looks at Remy. Nobody said Arthur's name all night.
+{mean_well} > On the way home {he} says it in your voice. "They mean well, though."
+{top} > The jar's still got the whole top shelf. Everything else is crammed in at the bottom.
+{!top} > {He} moves the jar to the top shelf when {he} thinks you're not looking.
+{group} > There's a flyer for the thing at the library on the fridge door now. You didn't put it there.
+REMY tired: Can you not clean in there for a while? Please?
+LATER: You two move twice after that. Both times {he} won't let you pack the jar, and {he} holds it on {his} lap in the car.
+END {He} kept the jar
+
+== without
+REMY tired: No, you go. Just tell everybody I'm fine.
+[REMY exit]
+[set restaurant night]
+> So you go by yourself. Eleven people ask you how {he}'s doing. You can feel yourself doing the face.
+{ate} LATER: When you get home {he}'s asleep on the couch, and the empty jar's on the floor next to {him}.
+{kept} LATER: When you get home {he}'s asleep on the couch. All the socks are matched. The jar's in the way back again, where nobody could knock it over.
+END You went to Oscar's by yourself
+
+== rack
+[REMY turnaway]
+{home} > You text Oscar that you're sick, and you both watch something. You couldn't say what it was.
+{!home} > You go to Oscar's. Remy smiles at everybody all night, and {he} doesn't mention {his} dad once.
+[show jar counter]
+> In the morning the jar's upside down in the dish rack. {He} threw out the pickle, and the tape came off in the water.
+{one_pickle} REMY numb: You were right. It was one pickle.
+{!one_pickle} REMY numb: It was just taking up room.
+LATER: {He} doesn't bring up {his} dad all day, and {he} doesn't bring him up the next day, either. You still can. All you have to do is say his name.
+END {He} stopped talking about him

@@ -1,0 +1,1857 @@
+== base-rates | 2 | number | Base Rates
+> At a wedding you meet a woman who stands very straight, with her feet turned out like a duck. Is she a ballet dancer or an accountant?
+> Dancer, says everything you can see. But before you look at the person, look at the crowd she came from. For every professional ballet dancer in the country there are well over a hundred accountants.
+> Say half of all dancers stand like that, and only one accountant in fifty. Take one dancer and a hundred accountants: you get half a dancer and two accountants. The odds are four to one for accountant.
+> The number you start from, before any details, is the base rate. Details should move you away from it. They should not make you forget it.
+? You have had a headache for two days. A website lists the signs of a brain tumor, and you have four of the six. What is the base-rate question?
+* How many people with a two-day headache have a tumor? !
+* How many people with a tumor have these four signs?
+* How likely is a tumor to kill me if nobody finds it?
+* How many of the six signs would worry a good doctor?
+# Start with the crowd you belong to, which is everyone with a two-day headache, and almost none of them have a tumor. Counting the signs in tumor patients runs backward, since you don't know that you are one.
+? Your nephew, 15, is the best player his school has had in ten years. His coach says he has what the pros have. Which number tells you most about his chances?
+* The share of pros who were once the best at their school
+* The share of school stars like him who turned pro !
+* The number of hours a week that pros trained at 15
+* How his scoring compares with what pros scored at 15
+# Nearly every pro was a school star, and nearly no school star becomes a pro. Your nephew is a school star, so that is the group to count from.
+? Your company has 60 people in sales and 3 in security. You hear about a colleague who trusts nobody and checks every door twice. Say two in three security people are like that, and one in ten salespeople. Where does he probably work?
+* Security, because the description fits them far better
+* Security, by about six to one
+* Sales, by about three to one !
+* It is a coin toss, since the two effects cancel out
+# One in ten of 60 is six salespeople, and two in three of 3 is two security people. The description does point at security, but there are twenty salespeople for every guard.
+? The man across from you on the train is small and shy, and he's reading poetry. Is it more likely that he teaches Latin at a university or that he drives a truck?
+* Teaches Latin, because everything about him fits
+* About the same, since you only saw him for a minute
+* Drives a truck, because there are so many more of them !
+* Neither one, because you can't judge people by a book
+# There may be a few thousand people in the country who teach Latin at a university, and there are millions of truck drivers. Even if only one driver in a hundred is shy and reads poetry, that's still far more people than all the Latin professors put together.
+? Your smoke alarm goes off while you're making toast. Which question starts from the base rate?
+* How loud does it get when there's a real fire?
+* Of the last twenty times, how many were fires? !
+* How often does toast make enough smoke for an alarm?
+* Is this the kind that goes off when the battery's low?
+# Start with everything that has ever set it off. If all twenty were toast, this one is probably toast. Look anyway, since looking takes two seconds and a fire doesn't wait.
+
+== regression | 2 | number | Regression to the Mean
+> A town council lists its ten worst street corners for accidents last year and puts a garden gnome on each one. This year, accidents on those corners fall by a third. The council orders more gnomes.
+> Every corner has a usual level, and some luck on top. To get on a list of the ten worst, a corner has to be bad, and it also has to have had bad luck that year. The badness stays. The luck does not repeat on schedule. So the next number slides back toward that corner's usual level, gnome or no gnome.
+> This happens whenever you pick out the best or the worst and then measure again. Before you thank the gnome, ask what would have happened anyway.
+? After your daughter's worst recital of the year you were stern, and the next one went better. After her best one you praised her, and the next was worse. What have you learned about being stern?
+* That praise makes her relax, so it should come later.
+* That it works better on her than praise does.
+* Very little. Both recitals were likely to drift back to her usual. !
+* That she plays her best when she has something to prove to you.
+# Extreme performances are followed by more ordinary ones whatever you say. That makes sternness look like a cure and praise look like a curse, and a lot of parents and bosses have learned the wrong lesson from it.
+? Your back is the worst it has been in years, so you finally see a healer in a strip mall. Ten days later it is much better. What is the best first guess?
+* It was going to ease off around now. !
+* The healer found the real cause of the pain.
+* Believing in the treatment healed your back.
+* The pain was mostly in your head to begin with.
+# People look for help when things are at their worst, and the worst usually passes. That is how almost any treatment for a bad back collects happy customers. To judge the healer you would need people in the same state who stayed home.
+? The salesperson of the month for March has an ordinary April. The manager says the prize made her lazy. Which pattern would really support him?
+* Winners drop after the prize in most months of the year.
+* Equally strong sellers who got no prize did not drop. !
+* Her April is below her own March by more than a third.
+* Sellers who have never won keep about the same numbers.
+# A winner always comes off an unusual month, so a drop by itself proves nothing. You need sellers who had the same kind of March and no prize. If they drop too, it was the March that was odd.
+? Your first date with somebody was the best one of your life. The second one is only nice. What's the best first guess?
+* They've lost interest since the first one.
+* You were trying too hard this time.
+* The first one wasn't as good as you remember.
+* This is closer to what a normal date with them is like. !
+# If the first one was the best of your life, a lot had to go right that night. The next one was always likely to be more ordinary. "Nice" is good news about the usual level.
+? In September a school picks its twenty weakest readers and gives them a tutor. By January they've moved up a lot. What do you need to see before you thank the tutor?
+* How weak readers without a tutor did over the same months !
+* How the best readers in the school did over the same months
+* Whether the twenty of them like reading more than they used to
+* Whether the tutor had been trained to teach reading
+# They were picked at their worst, and some of them were having a bad September. Part of that comes back by itself. Children who were just as weak and got no tutor show you how much. The tutor gets the rest.
+
+== sunk-cost | 1 | judgment | Sunk Cost
+> Ingrid has spent four years and $9,000 growing a hedge maze behind her house. It is knee-high. It needs three more years and $5,000 before anyone can get lost in it, and she has noticed that she no longer wants a maze.
+> "But I've put nine thousand dollars into it," she says. She has. And the nine thousand is gone if she finishes and gone if she stops, so it can't tell her which to do. It weighs the same on both sides of the scale.
+> What differs is ahead of her: three years and $5,000, in exchange for a maze she doesn't want.
+> Money, time and effort you can't get back are sunk costs. Ask one question. If somebody handed me this today, exactly as it stands, would I put in the next dollar?
+? You have been together six years, and most of the last two were bad. Which reason for staying is a sunk cost?
+* Breaking the lease would cost us $2,000.
+* My kids adore him, and he is good with them.
+* I think next year could be better than this one.
+* We have given this six years of our lives. !
+# The six years are spent whether you stay or go. The lease is a real cost, because you only pay it if you leave. The other two are about what happens from here.
+? A friend read about sunk costs and wants to abandon his half-done kitchen. He has spent $30,000. Finishing takes $2,000 more and adds $15,000 to what the house would sell for. What do you tell him?
+* Stop now. The $30,000 is gone either way.
+* Stop now. He has already lost too much on it.
+* Finish it. Otherwise the $30,000 was wasted.
+* Finish it. He pays $2,000 and gets $15,000. !
+# Ignoring the past is not the same as quitting. Leave the $30,000 out, look ahead, and finishing is a bargain. "Otherwise it was wasted" reaches the right answer for a reason that will fail him next time.
+? Dmitri is two years into a three-year nursing program and has found out that he can't stand hospitals. Which question leaves the sunk cost out?
+* What does one more year cost, and what does it buy? !
+* Can I really throw away two years of hard work?
+* How much have I paid so far, and how much of that would be lost?
+* Wouldn't everyone who helped me get this far be let down?
+# He only controls the next year. A nursing license might still be worth a year to someone who works in a school or a clinic, or it might not. That question points at the right thing either way.
+? You paid $18 for a movie. Forty minutes in, it's awful. Which thought is about what's ahead of you, and not about what's behind?
+* "I've already sat here for forty minutes."
+* "I drove all the way across town for this."
+* "I could be eating tacos in ten minutes." !
+* "I paid for the whole thing, so I'm staying."
+# The money, the drive and the forty minutes are gone whether you stay or not. The only thing that's still up for grabs is the next hour. It could go to this movie or to tacos.
+? Your company has put $2 million into an app. It would take $500,000 more to finish it, and it's expected to bring in $300,000. What do you say?
+* Finish it. We can't throw away two million.
+* Stop. It would take five hundred to get three. !
+* Stop. Two million was far too much from the start.
+* Finish it, and try to do it for half of that.
+# Leave out the two million, because it's the same on both sides. What's left is a bad trade. "Two million was too much" gets to the right answer for the wrong reason, and that reason would also have stopped a good app.
+
+== opportunity-cost | 1 | judgment | Opportunity Cost
+> Your neighbor is moving and offers you her piano. It is free. Two of her cousins will carry it over for nothing. You like the idea of being someone with a piano.
+> It would take up one corner of the living room, the only corner where a bed fits when your mother comes to stay. So the piano costs you your mother's visits. That price was never on a tag, which is why it is easy to miss.
+> The opportunity cost of a thing is the best other thing you could have done with the same space, money or hour. Not everything else you could have done. Only the best one. "Free" means that nobody is asking you for money. It does not mean that there is no price.
+? You own your apartment outright, so you say you live there rent-free. A similar one across the hall rents for $1,500 a month. What does staying cost you, besides taxes and repairs?
+* The interest you once paid the bank on the loan
+* Nothing, as long as the place is paid off
+* What you paid for it, spread over the years you stay
+* About $1,500 a month you could be collecting !
+# Somebody would pay you that to live there, so living there yourself costs you that much. It may well be worth it, and plenty of people pay it gladly. What you spent on the place long ago is sunk, so it is no longer a cost of staying.
+? You have one opening. A decent candidate can start Monday. What is the opportunity cost of hiring him?
+* His salary and the weeks it takes to train him
+* All the other people who might have applied for it
+* The money you would save by leaving it empty
+* The best person who could have had that chair !
+# Salary is the ordinary cost, and you would pay it to anyone. The hidden price of a seat is who else could be sitting in it. If the only alternative is an empty chair in a busy month, hire him.
+? "Join the committee," says a friend. "It's one evening a week, it won't cost you anything." You have one free evening, and you spend it playing cards with your son. What is the price?
+* An evening of your time
+* The card games with your son !
+* Nothing you would still notice by spring
+* Some energy and a little sleep
+# "An evening" sounds like small change because it has no face. Name the thing that would have filled it. Then you can decide whether the committee is worth that.
+? You win a free weekend at a hotel. It has to be this weekend, and you'd promised your sister that you'd finish the video for her wedding by Monday. What's the price of the free weekend?
+* Nothing, because you won it
+* What the hotel would've charged you
+* The gas, and what you'd spend on food
+* Your sister's video !
+# Nobody's asking you for money, so it looks free. But those two days were already going to buy something. If somebody else can finish the video, the price just dropped to a phone call.
+? Your gutters need cleaning. You'd need six hours. A neighbor's kid would do it for $150. You could also take an extra shift on Saturday, for $40 an hour. What does doing it yourself really cost you?
+* $150, because that's what the job is worth
+* $240, because that's what you'd earn in that time !
+* Nothing, as long as you've already got a ladder
+* Six hours, and those are free on a Saturday
+# Six hours at $40 is $240. So you'd pay the kid $150 and still be $90 ahead. If you like being up on a ladder, do it anyway. Just know that it's a $90 hobby.
+
+== expected-value | 2 | number | Expected Value
+> Parking downtown costs $6. You have noticed that inspectors check your street about one day in ten, and the fine is $45. So on average, not paying costs you a tenth of $45, which is $4.50. Cheaper than the meter.
+> Then you remember the sign about towing. That happens about one day in two hundred, and it costs $400. A two-hundredth of $400 is $2. Now the average is $6.50, and the meter is the bargain.
+> Expected value is each outcome times its chance, added up. It tells you what a choice costs or pays per go, if you made it many times. The part people leave out is the rare, expensive one, because on most days it isn't there.
+> It is only an average. It can't help you with a loss you would not survive.
+? A store offers a three-year warranty on a washing machine for $90. About one machine in ten breaks in that time, and a repair runs about $200. What is the warranty worth, on average?
+* $200
+* $90
+* $20 !
+* $9
+# One tenth of $200 is $20, and they are asking $90 for it. If a $200 repair would sink you, paying extra for certainty can still make sense. For most people it is a small bad bet, offered at every checkout.
+? You think there is a one in five chance that Priscilla says yes to dinner. A no would sting for an evening. A yes might change your year. What does expected value add to "she'll probably say no"?
+* It shows that you lose four times out of five
+* It proves you should ask as many people as you can
+* It says to wait until the odds are better than even
+* It weighs the size of the yes, not only its odds !
+# "Probably not" looks only at the chance. A small cost four times out of five, set against something large once in five, can be well worth one sweaty minute.
+? A cousin offers you a bet with 60 to 40 odds in your favor. If you win, he gives you twice the value of your house. If you lose, he gets the house. The average result is excellent. Why say no?
+* The odds are too close to even to be worth the trouble.
+* The expected value must be negative, or he would not offer it.
+* You play once, and four times in ten you have no house. !
+* Winning would mean taking money from someone in the family.
+# An average belongs to someone who can play many times. You get one go, and the bad result means you never play again. Set aside the bets you could not survive, then compare averages among the rest.
+? A school raffle sells 500 tickets for $5 each. There's one prize, and it's worth $1,000. What's a ticket worth, on average?
+* $2 !
+* $5
+* $20
+* 50 cents
+# One chance in five hundred at $1,000 is $2. You're paying $5 for it, and the other $3 goes to the school. That's a fine reason to buy one. It just isn't an investment.
+? If you leave for the airport at noon, there's a 1 in 20 chance that you'll miss your flight, and a new ticket is $600. If you leave at eleven, you lose an hour of work that's worth $25. What does expected value say?
+* Leave at noon. You'll make it 19 times out of 20.
+* Leave at noon, since $25 is certain and the $600 isn't.
+* Leave at eleven. An hour costs less than the risk does. !
+* It's a tie, so do whatever you feel like.
+# A twentieth of $600 is $30, and the hour costs you $25. It's close, so it wouldn't take much to flip it. If you're on your way to a wedding, the flight is worth a lot more than $600.
+
+== compounding | 2 | number | Compounding
+> Sourdough starter is flour, water and patience. Feed it and it doubles. Say you begin with two ounces and never throw any away. After ten feedings you have 128 pounds. After twenty you have about 65 tons, and the kitchen floor has given up.
+> Nothing dramatic happened on any one day. Each feeding just worked on a bigger lump than the last. That is compounding: growth that adds to the thing that grows. It looks like nothing for a long time, and then it looks like an emergency.
+> Money does it too. Divide 72 by the yearly rate and you get, roughly, the number of years it takes to double. At 6 percent, twelve years. At 24 percent, which plenty of credit cards charge, three.
+? You owe $3,000 on a card at 24 percent and pay nothing for six years. Roughly what do you owe?
+* $3,700
+* $7,300
+* $12,000 !
+* $18,000
+# At 24 percent a debt doubles about every three years: $6,000 after three, $12,000 after six. You get $7,300 if interest is charged only on the first $3,000. The card does not do you that favor.
+? Two sisters each put away $5,000 once, at about 6 percent. Priya does it at 25, Anna at 37. How do they compare at 61?
+* Priya has about 12 percent more
+* Priya has about 50 percent more
+* Priya has about twice as much !
+* Priya has about four times as much
+# Twelve years at 6 percent is one doubling, so Priya stays one doubling ahead: about $40,000 against $20,000. The amounts were the same. The twelve years were not.
+? Which of these compounds?
+* Putting $50 a month in a coffee can
+* Walking the same two miles each morning
+* Getting a flat $500 raise every January
+* Reading more, so that reading gets easier !
+# Compounding needs a loop, where the result feeds the next round. The coffee can grows by the same $50 forever, which is a fine habit and a different shape.
+? The lily pads on a pond double every day. After thirty days they cover the whole pond. On which day did they cover half of it?
+* Day 15
+* Day 20
+* Day 25
+* Day 29 !
+# If it doubles every day, then the day before it was full, it was half full. On day 25 they covered about 3 percent, and everybody said there was plenty of time.
+? Prices go up by about 3 percent a year. Roughly how long does it take until everything costs twice as much?
+* 24 years !
+* 33 years
+* 12 years
+* 50 years
+# Divide 72 by 3 and you get 24. It would take 33 years if each year added the same few cents. But the 3 percent is taken on last year's higher price, so it gets there sooner. Money in a coffee can loses half its value in that time.
+
+== conditional-probability | 3 | number | Conditional Probability
+> Nearly everyone who has been hit on the head by a coconut was standing near a palm tree. Nearly everyone who stands near a palm tree goes home fine.
+> Both sentences are true, and they are about the same two things, a coconut and a palm. The difference is where each one starts. Given a bruise, what is the chance there was a palm? Almost certain. Given a palm, what is the chance of a bruise? Tiny.
+> The chance of A given B is one number. The chance of B given A is another, and they can be as far apart as 99 percent and nearly zero. People swap them all day long, in courtrooms, in clinics, and in arguments about teenagers.
+> When you hear a percentage, finish the sentence. Percent of whom?
+? A father reads that most people addicted to heroin tried marijuana first. He has just found marijuana in his son's desk. Which number should he look for?
+* The share of heroin users who began with marijuana
+* The share of heroin users who started as teenagers
+* The share of teenagers who have tried marijuana
+* The share of marijuana users who go on to heroin !
+# He already has the number that starts from heroin users, and his son is not one. Start from the group his son is in and the number is far smaller, though there are other good reasons to have the conversation.
+? "Eight of our ten best engineers went to the same college. Let's do all our recruiting there." What do you need to know first?
+* How good that college's engineering program is
+* Whether we picked those ten best in a fair way at all
+* How many of our competitors recruit at that college
+* How the rest of our hires from there turned out !
+# Eight in ten is the chance of that college, given a star. You want the chance of a star, given that college. If you hired two hundred people from there and got eight stars, the place is ordinary.
+? "People who are having affairs work late. He has worked late three times this month." What is wrong with the worry?
+* Three times is too few to count as a pattern.
+* Most people who work late are not having an affair. !
+* It doesn't say what share of cheating partners work late.
+* Affairs are too rare for anyone to know what the signs are.
+# The rule starts from affairs. What you have is a late evening, and of all the late evenings in the world very few are romantic. Most are spreadsheets.
+? There's a sign at the lake: "Eight out of ten people who drowned here knew how to swim." Your friend says, "So swimming lessons don't help." What would you need to know?
+* How far from the shore those people were
+* How many of all swimmers drown here, and how many of all non-swimmers !
+* How many people have drowned here in the last ten years
+* How well the other two out of ten could swim
+# The sign starts from people who drowned. Most people who go into deep water can swim, so most of the drowned could too. You want to start from the other end: if you can swim, how likely is it that you'll drown, compared with somebody who can't?
+? "Nearly everybody who's won a medal in rowing got up at five every morning. So if you get up at five, you've got a good shot." What's wrong with that?
+* Some people row better in the evening.
+* Getting up at five isn't good for everybody.
+* Most people who get up at five never win anything. !
+* It leaves out how many medals there are.
+# The first sentence starts from winners. You're not one yet, so start from all the people who get up at five. That's bakers, nurses, parents and a lot of rowers, and hardly any of them have a medal.
+
+== simpsons-paradox | 4 | number | Simpson's Paradox
+> Two driving instructors each take 100 students to the test. 82 of Novak's pass. Only 67 of Ito's do. You would pick Novak.
+> Now split the students up. Of Novak's 100, 80 were confident and 72 of those passed, which is 90 percent. The other 20 were nervous and 10 passed, 50 percent. Of Ito's 100, only 20 were confident and 19 passed, 95 percent. The other 80 were nervous and 48 passed, 60 percent.
+> Ito is better with confident students and better with nervous ones. She looks worse overall because people send her the nervous ones.
+> This is Simpson's paradox: a comparison can flip when you pour the groups together. It happens when the two sides have different mixes. So before you trust a total, ask what is in it.
+? Northside Hospital loses 4 percent of its surgery patients. Lakeview loses 2 percent. Yet Northside does better than Lakeview on simple operations, and also on difficult ones. How can that be?
+* One of the two hospitals is counting its deaths wrongly.
+* Northside does far more of the difficult operations. !
+* Lakeview has more patients, so its rate is steadier.
+* Northside has better surgeons and worse nurses.
+# Difficult operations are more dangerous everywhere. Fill a hospital with them and its total looks bad, even if it beats the other one at every kind of surgery. If you are the patient, compare the rates for your operation.
+? Every single person at a company got a raise this year. The average salary went down. What is the likeliest explanation?
+* The raises were smaller than inflation.
+* A few of the biggest salaries were cut.
+* It hired a lot of people into junior jobs. !
+* Somebody has made a mistake in the payroll.
+# Everyone who was there did get more. The mix changed underneath them, and the new, low salaries pulled the average down. Cutting big salaries could do it too, but then not everyone got a raise.
+? A dating coach notices that clients who use his scripted first message get fewer replies than clients who write their own. He wants to drop the script. What could make that a mistake?
+* A script needs a few months before it shows results.
+* Some clients changed the script, so it was never properly tested.
+* Replies matter less than whether the dates go well.
+* He gave the script mostly to clients who were struggling. !
+# If the hard cases got the script, it has to be compared with other hard cases, and among those it may be doing well. These are Ito's nervous students again.
+? Out of all the patients, fewer got better with the new pill than without it. But look at men alone, and more got better with the pill. Look at women alone, and it's the same. How can that be?
+* Somebody made a mistake when they added it up.
+* The pill works for men and women, but not for everybody.
+* The pill helps only the people who would've gotten better anyway.
+* Most of the people who took it were from the group that gets better less often. !
+# If men get better less often, pill or no pill, and most of the pills went to men, then the pill's total is full of hard cases. The total is right, and it answers the wrong question. You're a man or a woman, so look at your own group.
+? At every single airport it flies to, Blue Air is on time more often than Red Air. But over the whole country, Red Air is on time more often. What's the likeliest reason?
+* Blue Air has older planes than Red Air does.
+* Blue Air flies a lot more to the airports where everybody's late. !
+* Red Air doesn't report all of its late flights.
+* Red Air has more flights, and that evens things out.
+# Some airports are foggy, and everybody's late there. If that's where you do most of your flying, your total looks bad even if you beat the others in the fog and in the sun. Compare them at your airport.
+
+== survivorship | 1 | judgment | Survivorship Bias
+> Your grandmother's recipe box holds forty cards, and every dish in it is wonderful. What a cook.
+> Maybe. But she cooked for sixty years, and she must have tried hundreds of recipes. The one with the canned shrimp isn't in the box. Neither is the gray one. The duds went in the trash, and what you inherited is what was left.
+> When the failures are thrown out before you look, success starts to seem normal. The same goes for old houses and old songs. The ugly houses were torn down, and nobody plays the dull songs.
+> So when you see a row of winners, ask where the losers went, and whether they did the same things.
+? An investment firm advertises that all ten of its funds beat the market over the past ten years. What should you ask first?
+* Whether the next ten years will be as good for the market
+* What the managers of those funds are paid
+* How much each fund beat the market by
+* Whether it quietly closed any funds along the way !
+# Start thirty funds, quietly shut the twenty that do badly, and you have ten geniuses. The other questions are reasonable, but this one decides whether the claim means anything.
+? A reporter asks 200 couples who have been married for fifty years for their secret. Most of them say, "We never went to bed angry." What is missing?
+* The other reasons why those 200 marriages lasted
+* A count of how often they really did go to bed angry
+* Couples who have been married for only ten years
+* Couples who did the same thing and divorced !
+# The divorced couples weren't invited. If just as many of them made up before bed, the rule explains nothing. It is fair to doubt their memory, but perfect memories would still leave those couples out.
+? A speaker who trained through a broken foot and won a medal tells a gym full of teenagers to ignore pain. Whose story should they hear next?
+* Another champion who trained through an injury
+* A doctor who has looked after several champions
+* Someone who did the same and never ran again !
+* A champion who won without ever being hurt
+# People whose careers ended that way don't get invited to speak. The doctor would help, but the missing evidence is the athletes who followed this advice and lost.
+? In a war, planes come back with bullet holes in the wings and the tail, and hardly any in the engines. You can put extra armor in one place. Where?
+* On the wings, because they get hit the most
+* On the tail, because the pilot can't see it
+* Spread out evenly, since bullets go everywhere
+* On the engines, because planes hit there don't come back !
+# You're only looking at the planes that made it home. Holes in the wings are holes that a plane can live with. The missing holes are on the planes that are missing. A statistician named Abraham Wald worked this out in the Second World War.
+? "My grandfather's tools still work after sixty years. They just don't make them like that anymore." What's missing?
+* All of his tools that broke and got thrown out !
+* What he paid for those tools back then
+* How well he took care of the ones he had
+* Whether new tools have a longer warranty
+# Out of everything he ever bought, you're holding the few that lasted. In sixty years somebody will hold up a drill from today and say the same thing. Taking good care of them helped, too, but he took care of the ones that broke as well.
+
+== selection | 2 | judgment | Selection Effects
+> A company phones two thousand people to ask how they feel about phone surveys. Of those who take part, 94 percent say they don't mind them at all.
+> Think about who isn't in that number. Everyone who saw a strange number and let it ring. Everyone who said a short word and hung up. The survey only reached people who put up with surveys, so it could only come out one way.
+> That is a selection effect. The way these people reached you, and others didn't, decided the answer before you asked the question. It needs no liars and no bad arithmetic.
+> Ask this of any group. How did they get in here, and who was left out on the way?
+? "Everyone I meet on this app is scared of commitment," says Marisol, after two years on it. What is the selection effect?
+* People who want something serious write better profiles.
+* Those who pair up leave, and the rest stay on. !
+* She remembers the dates that went badly.
+* She may be the one who is scared of commitment.
+# Someone who wants to settle down may be on the app for a month. Someone who doesn't can be on it for years. On any evening she is mostly choosing from the second kind, and so is everybody else.
+? A private school's students score far above the town average. It has an entrance exam. What do the scores tell you about the teaching?
+* Not much, because it chose children who test well !
+* That it is better than the town's, though perhaps by less than it seems
+* That strong students need less help from their teachers
+* Nothing, because test scores never show what children learn
+# The school picked its scores at the door. To judge the teaching you need to know how far the children moved after they got in. Saying that scores never show anything throws out a useful measure along with a bad comparison.
+? People who run marathons at seventy have excellent hearts. A friend of seventy, who doesn't run, signs up for one. What has he missed?
+* Running is worse for the knees than for the heart.
+* Seventy is too late to get much out of exercise.
+* People who run marathons also tend to eat better.
+* A bad heart kept other people off the start line. !
+# Some of that health came from running, and some of it was the price of admission. He is looking at the people who were able to. He should still exercise, starting with a doctor and a shorter distance.
+? "Everybody has terrible teeth," says a dentist, after thirty years at work. What's the selection effect?
+* Dentists notice teeth more than other people do.
+* People with bad teeth are more likely to talk about them.
+* People with good teeth hardly ever come in. !
+* Teeth get worse as people get older.
+# He's not lying, and he's seen thousands of mouths. They're just the ones that hurt. If you want to know about everybody's teeth, you'd have to look at people who are out buying apples.
+? A restaurant leaves a comment card on every table. In May it got forty back. Twenty said "Amazing!" and twenty said "Never again." What do you know about the average guest?
+* That half of them loved it and half of them hated it
+* Not much, since people who thought it was fine don't write cards !
+* That the restaurant is very different from night to night
+* That it was somewhere in the middle between the two
+# It takes a strong feeling to pick up a pen. Hundreds of people ate there in May, thought "that was okay," and went home. They're the average guest, and there's no card from any of them.
+
+== correlation | 1 | judgment | Correlation and Cause
+> Streets with speed bumps have more accidents than streets without them. Should the town dig up the bumps?
+> When two things go together, there are four stories to try. One: the first causes the second, and bumps make people crash. Two: the second causes the first. The town puts bumps where there have been crashes. Three: something else causes both. There is a school on the street, so there are more children crossing and more parents asking for bumps. Four: it is chance, and next year's list will look different.
+> Our minds like story one, because that is the order in which we heard the sentence. Here story two is the likely one, and digging up the bumps would be a mistake that somebody else pays for.
+? Children whose parents help with homework every night get lower grades, on average. What is the likeliest reason?
+* Help makes children lazy, so they stop trying.
+* It is chance, and would vanish in a bigger study.
+* Most parents have forgotten the material.
+* Children who struggle get more help. !
+# The grades come first here and the help follows. Story one may be true in some families, but you can't learn it from this number, because most of the children who needed no help are in the other group.
+? Couples who go to counseling divorce more often than couples who never go. A friend says that counseling breaks up marriages. What is the best reply?
+* "Counselors do make money from unhappy couples."
+* "Most couples who go to counseling stay together."
+* "People don't go until something is wrong." !
+* "It depends on how good the counselor is."
+# Trouble sends people to counseling, and trouble also ends marriages. To learn anything you would compare couples in equal trouble, some who went and some who didn't. It may be true that most couples who go stay together, and that still leaves his claim standing.
+? You want to know whether an evening walk makes people sleep better. Which of these would tell you most?
+* Ask 5,000 walkers how well they sleep
+* Toss a coin to decide who walks for a month !
+* Ask very good sleepers whether they take walks
+* Compare the sleep of walkers and non-walkers
+# A coin doesn't know who is retired and who has a new baby. It spreads those people over both sides, so if the walkers sleep better, the walk is the likeliest reason. Five thousand walkers can't tell you how non-walkers sleep.
+? On days when you see more umbrellas, there are more car accidents. Which of the four stories fits?
+* The first causes the second, because umbrellas block the view.
+* The second causes the first.
+* It's chance, and it would go away if you counted longer.
+* Something else causes both. !
+# It's the rain. It brings out the umbrellas, and it makes the road slippery. You could take everybody's umbrella away, and they'd crash just as often and be wet.
+? Whenever you and your partner have a bad fight, it turns out that you both slept badly the night before. "See? Fighting ruins our sleep," your partner says. What fits better?
+* Bad sleep makes it easier to fight. !
+* It's only by chance, since everybody sleeps badly sometimes.
+* You both sleep badly because you're not right for each other.
+* The fight and the bad sleep have nothing to do with each other.
+# Look at the order. The bad night comes first and the fight comes the next day, so the fight can't have caused it. It may go around in a circle after that. But it's a good reason not to talk about money when you're both tired.
+
+== confounders | 3 | judgment | Confounders
+> In 1999 a study found that children who had slept with a light on before the age of two were much more likely to become nearsighted. Some parents went home and unplugged the night-light.
+> Other researchers looked again and could not find the link. They did find something else. Nearsighted parents were more likely to leave a light on, perhaps because they wanted to see where they were walking. And nearsightedness runs in families.
+> So the parents' eyes could explain both the lamp and the child. A hidden third thing that pushes on both sides is called a confounder. It makes two strangers look like cause and effect.
+> To hunt for one, ask what kind of person, place or day would have more of both.
+? In many studies, people who have a glass of wine with dinner live longer than people who drink nothing. Which of these would be a confounder?
+* Some people lie about how much they drink.
+* Wine has a compound that may protect the arteries.
+* Some of the wine drinkers also drink beer.
+* People who have wine with dinner tend to be richer. !
+# Money buys better care and an easier life, and it also buys wine, so it pushes on both sides. The compound would be a way for the wine itself to work, so it isn't a confounder.
+? Employees who take the leadership course get promoted twice as often. Before you credit the course, what should you check?
+* Whether they enjoyed it and would recommend it
+* Whether managers send the people they already like !
+* How much the course costs for each person
+* Whether the promotions came soon after it
+# If managers send the people they already have their eye on, the managers' opinion explains both the course and the promotion. A quick promotion after the course looks convincing, and it fits that story just as well.
+? Children who eat dinner with their family most nights do better in school. Which of these would explain it without dinner doing anything?
+* Parents with steady hours can manage dinner and homework both. !
+* Talking at the table builds a child's vocabulary and patience over the years.
+* Family dinners keep children from snacking all evening.
+* Some families count eating in front of the TV as dinner.
+# Steady hours put food on the table at six and a parent at the desk at seven. The vocabulary story is about dinner working. It could still be true, but you would have to compare families with similar lives.
+? In an elementary school, the children with bigger feet read better. Why?
+* Bigger children get more help from their teachers.
+* Children who read a lot sit still, and they grow more.
+* Older children have bigger feet, and they've had more years of school. !
+* It must be chance, because feet can't help you read.
+# Age pushes on both. Compare children who are all eight years old, and the feet stop mattering. When something this silly shows up in the numbers, look for the thing that both sides have in common.
+? People who take vitamins every day are sick less often. Before you buy some, what's the most likely hidden third thing?
+* Vitamins cost more in some stores than in others.
+* People who take vitamins also tend to sleep, eat and exercise better. !
+* Some people forget to take theirs on the weekend.
+* The vitamins might be helping their immune system.
+# Somebody who remembers a pill every morning is often somebody who looks after herself in ten other ways. Those ten could do all the work. "It helps the immune system" would be the pill working, so that's not a hidden third thing.
+
+== sample-size | 3 | number | Sample Size
+> A bakery chain ranks its 200 shops by complaints per customer. The ten best are all tiny shops in small towns. "Small is friendly," says the boss. Then someone turns the list over. The ten worst are tiny shops in small towns too.
+> Small towns can't make bread both better and worse. Toss a coin four times and you get all heads or all tails one time in eight. Toss it a hundred times and you will never see it. A few customers are like a few tosses. One bad afternoon can put a tiny shop at the bottom, and one quiet month can put it at the top. A big shop averages its luck out.
+> So extremes come from small samples. When something looks amazing or awful, ask how many.
+? One restaurant has 5.0 stars from 4 reviews. Another has 4.7 stars from 900. You want a safe choice for dinner with her parents. Which one, and why?
+* The first, because nobody has found a fault in it yet
+* The second, because 900 people can't be wrong
+* The second, because its number is less likely to be luck !
+* Either, because 0.3 stars is too small a gap to notice
+# Four perfect scores could be the owner, his brother and two lucky nights, while the 4.7 has been through every kind of evening. Popularity isn't the point. A 3.1 from 900 people would be just as reliable, and you should stay away.
+? Two math teachers. In Mr. Abara's class of 8, scores rose 14 points. Across Ms. Lindqvist's 140 students, they rose 7. If you had to bet on one result happening again next year, which one?
+* His, because 14 is twice as much as 7
+* His, because small classes learn faster
+* Hers, because luck evens out over 140 children !
+* Neither, because next year's children will be different
+# With 8 children, two good guessers can move the average a long way. His method may be better, and it deserves a second look with more students. But bet on the big number of children, not the big number of points.
+? You are the weaker player, and you get to choose the length of the table tennis match. Which gives you the best chance of beating her?
+* First to 3 points !
+* First to 11 points
+* First to 21 points
+* It makes no difference, since she is better at every point
+# Luck is loudest in a small sample. Over 21 points her skill has room to show, and over 3, two lucky bounces can make you champion. Take it, and don't offer a rematch.
+? About ten babies are born every day at a small hospital, and about a hundred at a big one. Over a year, which one has more days when at least 70 percent of the babies are boys?
+* The big one, because it has more babies
+* About the same, because half of all babies are boys
+* It depends on the parents who go there
+* The small one !
+# Seven boys out of ten happens all the time. Seventy out of a hundred almost never does. Small numbers swing further, so the strange days are at the small hospital. So are the days with hardly any boys.
+? Your best friend tried a new allergy pill, and it worked great. A study with 4,000 people says it doesn't do anything. What do you go with?
+* The study, because one person can get better by luck !
+* Your friend, because you know her and she'd never lie to you
+* Something in the middle, since both of them count
+* Neither, until you know two more people who tried it
+# She isn't lying. She took a pill, and she felt better, and that might've been the weather. Four thousand people average out the weather. Two more friends would just be two more stories.
+
+== necessary-sufficient | 2 | judgment | Necessary and Sufficient
+> A ticket is necessary to see the play. Without one you stay in the lobby. But it isn't sufficient, because you can hold a ticket and still be turned away for arriving in the third act.
+> A fire alarm is the other way around. It is sufficient to empty the theater: every time it rings, everyone leaves. But it isn't necessary. A bad enough second act has done the same job.
+> Necessary means you can't have the result without it. Sufficient means that having it guarantees the result. A thing can be one, both or neither, and a great many quarrels start when one is said and the other is heard.
+> Two quick tests. Can I find the result without this? Then it isn't necessary. Can I find this without the result? Then it isn't sufficient.
+? "If you loved me, you would have remembered my birthday." What does this treat love as?
+* Necessary for remembering a birthday
+* Sufficient for remembering a birthday !
+* Both necessary and sufficient for it
+* Neither, since love is a feeling and not a condition
+# It says that love guarantees remembering, so forgetting proves there is no love. But you can find love without a good memory in almost any house. The hurt is real, and the proof isn't.
+? "Every great chef I know has worked eighty-hour weeks. Put in the hours and you'll be great." Suppose the first sentence is true. What does it show?
+* That long hours may be needed, not that they are enough !
+* That long hours are enough, given some talent
+* That great chefs would be even better if they slept
+* That talent has very little to do with becoming a chef
+# If all the great ones did it, it might be necessary. To call it sufficient you would have to check on the tired people who put in the same hours and still make ordinary soup.
+? "My aunt can't have lung cancer. She never smoked a day in her life." What mistake is this?
+* Thinking that smoking has little to do with it
+* Treating smoking as sufficient for lung cancer
+* Treating smoking as necessary for lung cancer !
+* Relying on one person instead of on a large study
+# Smoking causes most lung cancer, and people who never smoked get it too. Treating it as sufficient is the other popular mistake: "My uncle smoked for fifty years and was fine, so it can't be the cigarettes."
+? "You can't have a good relationship without trust," says Ama. "Well, we trust each other completely, and we're miserable," says Jo. Who's right?
+* Ama, because Jo probably doesn't really trust her partner
+* Jo, because one example is enough to prove Ama wrong
+* Both of them, because Ama said you need it, and not that it's enough !
+* Neither one, because every relationship is different
+# Ama says trust is necessary. Jo shows that it isn't sufficient. Those fit together just fine. To prove Ama wrong, Jo would need a couple who are happy and don't trust each other.
+? The sign on the door says, "No shoes, no service." You're wearing shoes. What does the sign promise you?
+* That you'll get a table
+* Nothing !
+* That people with shoes come first
+* That they'll serve you if they're open
+# It says shoes are necessary. It never says they're enough. They could still turn you away because they're full, or because you've got a goat with you.
+
+== falsification | 3 | judgment | Falsification
+> Marek is sure that his new manager wants him gone. On Monday she criticized his report. "See?" On Wednesday she praised it in front of everyone. "She's covering herself." On Friday she said nothing at all. "Now she's freezing me out."
+> It feels as if the evidence is piling up. But his theory had an explanation ready for anything she did, so nothing she did could count for it or against it. A theory that fits every possible week tells you nothing about this one.
+> A useful belief sticks its neck out. It says: if I'm right, this will happen, and if that happens, I'm wrong. So ask Marek, or yourself, one question. What would you expect to see if it weren't true? If there is no answer, there was never any evidence, only a mood.
+? You think that someone is interested in you. Which version of that belief could turn out to be wrong?
+* "They like me, but they may be too shy to ever show it."
+* "If it is meant to happen, then it will happen."
+* "They like me in their own way, and I can feel it."
+* "If they like me, they'll suggest a day by Sunday." !
+# Sunday will come, and you will know something. The other three survive any weekend at all, which is why they are so comfortable. They could miss Sunday for some other reason, but now there is a real question on the table.
+? A diet's founder says it works for everyone who truly follows it. People who don't lose weight didn't truly follow it. What is the trouble?
+* No result could ever count against the diet. !
+* It blames people for something that isn't their fault.
+* It has not been tested on enough people yet.
+* Most people can't follow a strict diet for long.
+# "Truly" is doing all the work. Every success goes to the diet, and every failure goes to the dieter. Blaming people is unkind too, but the deeper trouble is a claim that has been fixed so that it can't lose.
+? A coach says his team plays better when he wears the green jacket. What would put that belief at risk?
+* Listing the big games they won while he wore it
+* Asking the players whether the jacket helps them
+* Wearing it in every game, so there is plenty of data
+* Letting a coin decide when he wears it, and keeping score !
+# He has to be able to lose. With a coin, jacket days and plain days get the same mix of opponents, and the score could embarrass him. Wearing it every time gives him lots of data and nothing to compare it with.
+? The psychic takes your twenty dollars. "I see news coming, and it'll make you think about your life," she says. "It'll come soon." What's the trouble with that?
+* It's vague, so it can't scare anybody.
+* She'd say something better if you paid her more.
+* She didn't tell you if it's good news or bad news.
+* There's no way it could turn out to be wrong. !
+# Some news comes to everybody, every week, and nobody said when "soon" ends. A prediction that could be wrong would be, "Your sister calls you on Thursday." She'll never say that one, because on Friday you'd want your money back.
+? You've decided that the new guy at work is lazy. What's a fair way to find out if that's true?
+* Write down now what a hard worker would have done by Friday, and look on Friday !
+* Write down every time you see him on his phone
+* Ask two other people if they've noticed it as well
+* Give him something really hard, and see if he complains about it
+# The first one lets him pass. You said beforehand what would prove you wrong, so you can't move it later. If you only count the phone, you'll fill up a page, and you'd fill up a page about yourself too.
+
+== steelmanning | 2 | judgment | Steelmanning
+> The town wants to paint a crosswalk outside the school, and Mr. Petrakis is the only one against it. The easy version of him hates children, or taxes.
+> Ask him and you get something else. The road is wide and fast. There would be paint but no light. He thinks children will trust the stripes and step out, and drivers won't stop. He would vote for the crosswalk tomorrow if it came with a light.
+> A straw man is the weak version of somebody's view, the one that is fun to knock over. A steel man is the strongest version, put so well that the person would sign it. You build it for your own sake. If you can beat the strong version, you know something. If you can't, you have just been saved from a mistake.
+? Your ex says that your daughter, 11, shouldn't have a phone yet. Which is the steel man?
+* "He wants to control who she talks to."
+* "He thinks she'll sleep less, and that a yes is hard to take back." !
+* "He is anxious, like every parent these days."
+* "He thinks phones are bad for every child, whatever their age or their reasons."
+# These are reasons he would sign, and you could lose an argument to them. Calling him anxious sounds kind, but it turns a reason into a mood. A ban for every child at every age is easier to beat than "not yet."
+? How can you tell whether you have built a good one?
+* It makes you feel less sure about your own view.
+* The other person says, "Yes, that's what I mean." !
+* A neutral listener finds the two sides about equal.
+* It uses facts in the places where they used feelings.
+# They are the judge of what they meant. Feeling less sure may happen along the way, but a fair version of a bad argument can leave you exactly as sure as you were.
+? A colleague wants to keep the weekly meeting you would love to cancel. You ask why, and she says, "It's the only hour when the warehouse and the office hear the same thing." What is the strongest next move?
+* Ask what went wrong before the meeting existed !
+* Offer to cut it to thirty minutes as a compromise
+* Point out that an email would reach both of them
+* Tell her she has a point and let the matter drop
+# You don't know yet how strong her reason is. An email may well be the answer, but right now it answers the short version of her. Find the strong version, then see whether an email can beat it.
+? Your son wants to quit the school band after three years. Which is the strongest version of his side?
+* "He's fifteen, and nothing's cool enough for him anymore."
+* "He's given it three years, and he wants the time for something he picked himself." !
+* "He's scared of the big concert, and he won't say it."
+* "He probably feels bad about it, and he just needs a push."
+# That's a reason he'd nod at, and it's hard to beat. If you still think he should stay, you now have to answer that one. The others are things you know about him that he'd never say.
+? You're going to speak against a new tax to fix the bridges. First you want to show that you've understood the other side. Which sentence does it best?
+* "They mean well, but they haven't thought about what this costs."
+* "They've never seen a tax that they didn't like."
+* "They think a small bill now is better than a huge one when a bridge fails." !
+* "They're worried about the bridges, like all of us are."
+# The people on the other side would say, "Yes, exactly." So now you have to talk about whether it's true, how small the bill is, and how bad the bridges are. That's the talk the town needs.
+
+== premortem | 1 | judgment | The Premortem
+> Four months before their wedding in a barn, a couple sat down with his mother, the caterer and a bottle of wine. The bride said, "It is the day after. It was a disaster. Write down what happened."
+> They wrote for five minutes. The generator died. Uncle Stan found the microphone. It rained, and the parking field turned to soup. The caterer wrote: one toilet, 140 guests.
+> Nobody had mentioned the toilet in eleven weeks of planning. When you ask "Any worries?" people look for something polite. When you tell them that it has already failed, finding the reason becomes the job, and nobody is being negative.
+> That is a premortem. Do it when the plan is nearly firm and can still be changed. Then fix the two or three causes that are both likely and bad.
+? You are about to lend your brother $8,000. Which sentence starts a premortem?
+* "What are the chances that he won't pay it back?"
+* "If he can't pay on time, what should we do then?"
+* "Is there anything about this loan that worries you?"
+* "It is next Christmas and we aren't speaking. Why?" !
+# Start in the bad future and look back. People find more reasons, and more exact ones, when the thing has already gone wrong. This one will probably tell you that the two of you never agreed on a date.
+? Why does it turn up problems that "Any concerns?" does not?
+* It makes finding problems the job, so nobody looks disloyal. !
+* It gives people longer to think before they answer.
+* It frightens people into taking the plan seriously.
+* It proves that the plan was going to fail anyway.
+# Most people at the table already have a doubt, and a good reason to keep it to themselves. The premortem removes the reason. It proves nothing about the plan, but it gets the doubts out while they are still cheap.
+? You are training for your first marathon, in October. Your premortem says: knee injury in August, from adding miles too fast. What do you do with that?
+* Keep it in mind, and stop if the knee starts to hurt
+* Write a mileage limit for this month on the calendar !
+* Pick a later race, so that there is no rush at all
+* Ask other runners whether it ever happened to them
+# A premortem only pays if something changes today. "Keep it in mind" is how most people get to August. A number on the calendar is small, and it is the only one of these that acts before the knee does.
+? You're moving in with your partner on the first. You both write down why it went wrong, a year from now. Your partner writes, "We never talked about money." What now?
+* Feel good that it's out in the open now
+* Agree that you'll be careful with money
+* Move in first, and see if it comes up
+* Sit down with both of your bank accounts before the first !
+# It only pays if something changes today, while it's still cheap to change it. "Be careful" is what you'd both have said without the exercise. One evening with two bank accounts is awkward, and it's a lot better than the year you just wrote down.
+? When is a premortem almost worthless?
+* When it's too late to change the plan !
+* When everybody's really excited about the plan
+* When the plan has worked before
+* When only four or five people take part
+# It finds problems so that you can fix them. The night before the wedding, it just gives you something to lie awake about. When everybody's excited is the best time for it.
+
+== second-order | 2 | judgment | Second-Order Effects
+> A company takes down its office walls so that people will talk to each other. First effect: everyone can see everyone. Second effect: everyone can hear everyone. So they put on headphones, and send messages to the person at the next desk.
+> When researchers put sensors on the staff of two companies that did this, face-to-face conversation fell by about 70 percent after the walls came down.
+> The first effect of a change is what it does. The second is what people do about it. Planners tend to stop at the first, because it arrives on the day of the ribbon, and the second takes a few months.
+> The tool is three words long. After any good idea, ask: and then what? Ask it twice.
+? Your sons fight, and each time you step in and decide who was right. The first effect is quiet. What is the likely second effect?
+* They bring you every fight, each with a prepared case. !
+* They learn what fair looks like and fight less.
+* They stop fighting where you can hear them.
+* They get angry at you and leave each other alone.
+# A judge who is always open gets a full waiting room. The one who keeps losing may start fighting out of earshot, but the one who keeps winning will come and get you. Each of them now has a reason to lose loudly in front of you. You were hoping that they would learn what is fair, and for that they need to do some of the deciding.
+? Your partner loads the dishwasher badly, so you always redo it. And then what?
+* The dishwasher becomes your job for good. !
+* Your partner slowly picks up how you like it done.
+* The dishes get cleaner and nobody minds much.
+* You both agree that one of you is better at it.
+# Redoing it teaches one thing, which is that the work didn't count. A year later you are doing every load and asking why nobody helps. A few badly placed bowls may be the cheaper price.
+? To get more done, a nurse cuts her sleep to five hours for a month. The first effect is two extra hours a day. What should she ask next?
+* Whether she can get used to it after the first hard week
+* Whether two hours a day is enough to be worth the trouble
+* What the other hours will be like after two weeks of it !
+* Which tasks she should put into the two extra hours
+# The extra hours are paid for by all the others. Short sleep makes people slower and more careless, and they are poor at noticing it. Feeling used to it is not the same as being as good as before.
+? The city makes parking downtown free, to help the stores. First effect: everybody's happy. And then what?
+* More people come, so the stores sell more every day.
+* People who work downtown park there all day, and shoppers can't find a spot. !
+* The city has to raise the money somewhere else.
+* Other cities do the same thing, and nothing changes.
+# Free spots go to whoever gets there first, and that's people with jobs. By ten the street's full of cars that won't move till five. The lost money is a real cost, too, but the stores will feel the first one sooner.
+? Your brother runs up debts, and every time you pay them off. First effect: he's okay. What's the likely second effect?
+* He's so thankful that he starts to save.
+* He learns how to do it himself by watching you.
+* He borrows again, since it's never cost him anything. !
+* He stops asking, because he feels bad about it.
+# You took away the part that hurts, and that was the part that might've stopped him. You can still help. Help with the next thing, like going through his bills with him, and not with the last one.
+
+== marginal | 3 | number | Thinking at the Margin
+> The play costs $9,000 a night to put on, and the theater has 200 seats. That is $45 a seat. Ten minutes before the curtain there are thirty empty chairs, and a student offers $10 for one. "Each seat costs us $45," says the manager. "I'd be losing $35."
+> He would be $10 richer. The lights are on, the actors are paid, and the next person through the door costs nothing. $45 is the average. The question in front of him is about one more.
+> Thinking at the margin means asking what the next one adds and what the next one costs. The average of all the others doesn't come into it.
+> He does have one good reason to refuse. If he always says yes, everyone will learn to come ten minutes before the curtain.
+? A doctor has time to talk one patient into an extra hour of exercise a week. Whose next hour is likely to do the most good?
+* The one who does nine hours a week and loves every one
+* The one who does three hours a week and is steady
+* The one who does none and doesn't much want to !
+* All the same, because an hour is an hour
+# The first hour does more than the tenth, because the step from nothing to a little is where much of the benefit is. The athlete would be the easier talk, which is not the same as the more useful one.
+? Your bakery makes 100 loaves a day at an average cost of $4 each, and that includes rent. A cafe offers $3 each for 20 more. You have the oven time. Which number do you need?
+* The average cost of 120 loaves, rent and all
+* What 20 more loaves would add to your costs !
+* The price that you charge your other customers
+* What other bakeries would charge the cafe
+# If flour and labor for another 20 come to $2 a loaf, the order makes money even though $3 is below your average. The rent gets paid either way. Do ask yourself whether your other customers will hear about it.
+? Your daughter has three hours left before two exams that count the same. She has a solid grasp of chemistry and a shaky one of history. Where should the next hour go?
+* To chemistry, because it is much the harder subject
+* To history, because the next hour adds more there !
+* Half and half, because the exams count the same
+* To whichever she would rather be doing
+# The exams weigh the same, but an hour isn't worth the same in both. More time on what she already knows moves the grade a little. Then ask again before the second hour, because the answer can change.
+? You pay $60 a month for the gym. You've been three times this month, so that's $20 a visit. It's the thirtieth, and you're wondering if you should go today. What does today's visit cost you?
+* $20, like the others
+* $15, since it'd be your fourth
+* $60, if you didn't enjoy the rest
+* An hour of your time, and no money !
+# The $60 is paid whether you go or not. "It brings the price down to $15" is fun to work out, and it's about the visits you already made. Go if an hour there is better than an hour somewhere else.
+? Your best friend's party is tomorrow. You've worked on your speech for two hours, and it's pretty good. You haven't called the bakery to check on the cake. You've got half an hour. Where should it go?
+* The call, because five minutes there could save the whole party !
+* The speech, because a great one is better than a good one
+* Both, fifteen minutes each, because both of them matter
+* The speech, because you've already put two hours into it
+# The speech might matter more than the cake. But the next half hour won't change it much, and five minutes on the phone could change everything. Ask what the next bit of time adds, and not what's more important.
+
+== goodhart | 2 | judgment | Goodhart's Law
+> An insurance company offers a discount to anyone who walks 10,000 steps a day. Your brother-in-law signs up, gets the wristband, and puts it on the dog.
+> The discount was meant for people who move more. What it pays for is steps on a wristband, and the two went together so well that nobody noticed the gap. Then somebody put a price on the steps. The dog is in excellent shape.
+> Goodhart's law says that when a measure becomes a target, it stops being a good measure. The number was a shadow of the thing you wanted, and people have found that they can move the shadow without moving the thing.
+> So before you reward a number, ask how you would raise it if you didn't care at all about the point of it.
+? A hospital is told that no emergency patient may wait more than four hours. The clock starts at the front door. What should you expect first?
+* Patients treated faster, with no loss anywhere else
+* Nurses quitting because the rule can't be met
+* Ambulances waiting outside with patients in them !
+* A long argument about what the word "wait" means
+# If the clock starts at the door, the cheapest way to hit the target is to delay the door. Some patients really will be seen sooner. The number will still improve more than the care does.
+? To find a partner, Joon sets himself a target of three dates a week. After two months he has hit it every week. What is the most likely problem?
+* He accepts dates he already knows are pointless. !
+* Three a week is too few to learn much from.
+* He has become too tired to hold a conversation.
+* He is unlucky, since the odds should favor him by now.
+# The target was standing in for meeting someone. Once it became the goal, a dull Tuesday counted the same as a good one, and dull Tuesdays are easier to arrange.
+? Your son earns screen time for every twenty minutes of reading. You find him turning pages without looking at them. What is the best repair?
+* Give the screen time for books he can tell you about !
+* Sit where you can see him while he reads
+* Raise the price to thirty minutes of reading
+* Stop all rewards, and hope that he reads anyway
+# You want reading, so look at something that only reading can produce. A higher price makes faking more tempting, and watching him teaches him to fake better. Dropping rewards may be where you end up, but it leaves you with no idea whether he reads.
+? A police department gets judged by one number: the share of cases it solves. What would you expect to see after a while?
+* The police work harder on the cases that matter most.
+* The police leave the job, because the number's unfair.
+* Hard cases don't get written down as cases anymore. !
+* People report more crimes than they did before.
+# There are two ways to raise that share. You can solve more, or you can count less. The second one's a lot easier, and it's done with a pen.
+? You'd like to be a better friend, so you've been counting the messages you send. The number's way up. Your friends say you've felt far away lately. What's the best repair?
+* Send longer messages, and count the words
+* Look at something a quick text can't fake, like who you had dinner with !
+* Set a higher number for next month
+* Stop thinking about it, because you can't measure a friendship
+# The count was supposed to stand for being close, and forty thumbs-ups made it go up. Pick something that only goes up when you've really been there. And ask them. They noticed before you did.
+
+== chestertons-fence | 1 | judgment | Chesterton's Fence
+> You buy a house. There is a cowbell wired to the back gate. It is ugly, and it wakes you at seven on Saturdays, so in March you take it down.
+> In June a neighbor knocks, out of breath. There is a creek behind your house. That bell was how three families knew that a small child had gone through the gate.
+> The writer G. K. Chesterton told this story about a fence across a road. One man says: I don't see the use of this, let's clear it away. The wiser one says: if you don't see the use of it, I won't let you clear it away. Go and find out. When you can tell me why it is there, I may let you destroy it.
+> The idea does not say that old things are right. It says to find out first what they were for.
+? In your new job you send out a weekly report that nobody seems to read. You want to stop. What does the fence tell you to do?
+* Find out who asked for it, and what had gone wrong !
+* Stop sending it, and see whether anyone complains
+* Keep sending it, because old habits have usually earned their place
+* Ask the team to vote on whether it is still needed
+# You need the reason, and the reason is often an old accident. Stopping to see who shouts is fine for a newsletter. It is a bad way to learn that the report was the only check on the fire pump.
+? You move in with someone who calls his mother every evening at six, right when you'd like to eat. You find it a bit much. What is the best opening?
+* "Could you call her at a different time of day?"
+* "Don't you think every day is rather often?"
+* "How did the six o'clock calls get started?" !
+* "It's fine. I can always eat a little later."
+# It might be a habit, or it might be that his father died at about six. You may still ask him to move the call. You will ask better when you know what you are moving.
+? Which of these is a misuse of the idea?
+* "Before we cut the rule, who remembers why we made it?"
+* "We've always done it this way, so leave it alone." !
+* "It was for paper files. We have none, so let's drop it."
+* "I can't find the reason. Let me ask two more people."
+# The fence asks for a reason, and "always" isn't one. The one with the paper files did it properly: found the purpose, saw that it was gone, and took the fence down.
+? It's your first week in a restaurant kitchen. There's a rule that nobody puts anything on the left end of the counter, ever. It's the perfect spot for your cutting board. What do you do first?
+* Put your board there, and see if anybody says something
+* Follow the rule, because it's been there longer than you have
+* Suggest at the next meeting that they should drop the rule
+* Ask whoever's been there the longest what happened there !
+# There's usually a story. Maybe that end gets hot enough to melt plastic. If you try it out, you'll find out too, and you'll need a new cutting board. Ask first, and then you can still suggest dropping it.
+? You asked. The rule's from 2011, when that end of the counter had a loose leg. It got fixed in 2013. What does the fence tell you now?
+* Drop the rule, because the reason for it is gone !
+* Keep the rule, because it can't hurt anybody
+* Keep it for now, in case the leg gets loose again
+* Ask two more people, because one person could be wrong
+# The idea was never that old rules are right. It was to find out first, and you did. A rule that nobody can explain might be protecting you. A rule that somebody did explain, and that isn't needed anymore, is just in the way.
+
+== reference-class | 2 | judgment | Reference Class Forecasting
+> Every Thanksgiving, Walt says that the drive to his in-laws takes four hours. He can show you. It is 240 miles, and he drives at sixty.
+> The last six trips took between five and a half and seven hours. One year it was snow, one year it was the dog, one year there was a fight about a gas station. Walt remembers each of them as an exception.
+> He is forecasting from the inside: the route, the speed, the plan. The inside view leaves out whatever you can't see yet. The outside view ignores your plan and asks a duller question. How long did it take the last several times, for people in the same position?
+> Start with the outside number. Then adjust it a little, and only for a difference you could prove to someone who doesn't love you.
+? You have started this diet four times, and each time it lasted about three weeks. This time you feel really determined. What is the best forecast?
+* About three weeks, unless something in the setup has changed !
+* Longer than before, because wanting it matters
+* It can't be predicted, because every attempt is different
+* About six weeks, since you have learned something each time
+# You were probably determined the other four times too, so the feeling isn't news. A kitchen with no chips in it would be news.
+? Beatriz wants to open a small cafe, and wonders what her chances are of still being open in five years. Which group should she look at first?
+* Famous cafes that started out as small as hers
+* Cafes run by people who care about coffee as much as she does
+* New businesses of every kind across the whole country
+* Small cafes that opened in her city five to ten years ago !
+# They are close enough to be like hers, old enough to show who made it to year five, and the ones that closed are still in the count. Famous cafes are only the winners, and "every kind of business" mixes in law firms and car washes. Caring a great deal is something that nearly every owner reports.
+? A contractor says that your bathroom will take three weeks. What is the best question to ask him?
+* "Are you sure? What could go wrong?"
+* "Can you put three weeks in the contract?"
+* "How long did your last five bathrooms take?" !
+* "What is the longest that this could possibly take?"
+# He has the outside view in his own calendar and hasn't looked. Asking what could go wrong makes him imagine trouble, which people do badly. The contract is useful too, and it goes better once you both know the real number.
+? Your friend's planning a wedding for $12,000. She's got a list, and it's really careful. What's the most useful thing you could ask her?
+* "Did you remember the flowers and the tips?"
+* "Do you have a little extra, just in case?"
+* "What did your friends plan to spend, and what did they spend?" !
+* "Is there anything on there that you could do without?"
+# Her list has everything she can think of, and that's the trouble with it. Her friends' lists were careful too. If all three of them ended up a third over, that's her best guess about herself.
+? You type fast, you've got a great idea, and you've got your evenings free. You think you'll finish your first novel in three months. Which number should you start from?
+* How many pages you can type in one evening
+* How long it took other people with a job to write their first one !
+* How long your favorite writer takes for a book
+* How many evenings there are in three months
+# Pages times evenings is the inside view, and it leaves out all the evenings when nothing comes. Start with people like you who really did it. Your favorite writer does it for a living, and it isn't her first.
+
+== inversion | 1 | judgment | Inversion
+> Ask how to be a wonderful host and you will get a list of candles. Now turn it over. How would you make sure that no guest ever came back?
+> Be in the shower when they arrive. Have seven chairs for nine people. Serve at ten. Argue with your partner in the kitchen, audibly. Show the video of the wedding, all of it.
+> That list took a minute, and it is more useful than the candles. Do none of those things and the evening is nearly safe.
+> Inversion means working on the problem backward. Ask what would guarantee failure, then stay away from it. It works because failure is often simpler than success. A good marriage has a thousand ingredients, and you could wreck one by Friday with two.
+? You hope that your son, now ten, will still talk to you when he is sixteen. What is the inverted question?
+* What do close families do that we don't do yet?
+* What if he turns out to be someone who doesn't talk much?
+* What would make sure that he stops telling me things? !
+* What did my own parents get right with me at that age?
+# The answers come fast: lecture him every time, tell his aunt what he said, look at your phone. Now check which of those you did this week. The other questions are fine, and slower.
+? Renata, 61, wants to still be hiking at 75. Which plan uses inversion?
+* Find out what the fittest 75-year-olds do, and copy it
+* List what stops people hiking, and work on the top two !
+* Set a goal for each year and write down her progress
+* Hike as much as she can now, while her body still lets her
+# Falls, weak legs and a bad heart end more hiking than a lack of ambition does, so her list tells her where to spend the effort. Copying the fittest is tempting, but some of them are only people with lucky knees.
+? "How do I get rich?" is a hard question. Which is its best inversion?
+* How do I avoid ever needing any money?
+* Why do I want to be rich in the first place?
+* How do I get rich without taking any risk at all?
+* What do people who went broke have in common? !
+# Debt at high rates, one huge bet, a signature on a friend's loan: the list is short, and you can check yourself against it tonight. Why you want it may be the most important question here, but it isn't an inversion.
+? A new person starts on Monday, and you'd like her first week to be great. What's the inverted question?
+* What do the best companies do for new people?
+* What would she like us to do for her?
+* What went well in my own first week here?
+* How would we make sure that she quits by Friday? !
+# No desk, no password, nobody to eat lunch with, and a boss who's away. That list took ten seconds, and now you know what to check on Monday morning. The other questions get you a fruit basket.
+? You want to save more money this year. Which plan is the inverted one?
+* Find the three things that cost you the most last year, and block those !
+* Put away a little bit on the first of every month
+* Read about how rich people take care of their money
+* Set a goal, and hang it up where you'll see it
+# It starts with how you lost it, and stops that. Putting something away every month is a good plan too, and it comes at it from the front. Three delivery apps and a boat might be the whole story.
+
+== order-of-magnitude | 2 | number | Order of Magnitude
+> A town of 50,000 needs $2 million for a swimming pool. Someone at the meeting says, "Let's sell cookies." Is that charming or possible?
+> You don't need a spreadsheet. $2 million divided by 50,000 people is $40 each. If the town clears $1 on a box, every resident has to buy forty boxes, including the babies. It is charming.
+> You didn't know the real profit on a box, and it didn't matter. At $2 a box it is twenty each, and the babies still can't manage it. An order of magnitude is a factor of ten, and many questions are settled once you have the right number of zeros.
+> So when you meet a big number, divide it by something until it fits in a kitchen: per person, per day, per box.
+? An app for shopping lists says that it saved its one million users 500 million hours last year. Is that believable?
+* Yes, because with a million users, small savings add up fast
+* Yes, because 500 hours is less than two hours a week for each user
+* No, because that is more than an hour a day for each user !
+* No, because nobody can measure how much time was saved
+# 500 million hours over a million people is 500 hours each, or about an hour and twenty minutes a day. Nobody spends that long on shopping lists. It can't be measured exactly, but it doesn't have to be.
+? "You can't afford a house because of your five-dollar coffees." A coffee every day is about $1,800 a year. The down payment is $80,000. How long would you have to give up coffee?
+* About 4 years
+* About 14 years
+* About 44 years !
+* About 140 years
+# 80,000 divided by 1,800 is about 44. Give up the coffee if you like. The size of the answer says that the problem is somewhere else: the rent, the pay, or the price of the house.
+? A headline says that your city of two million people wasted $6 million on a failed bus app. Which first step puts it in proportion?
+* Compare it with what you earn in a year
+* Divide by the residents: $3 each !
+* Look for a city that wasted more
+* Write it out in full, with all the zeros
+# Three dollars each is worth a sharp question at the next meeting, and it doesn't explain the potholes. Next to your own pay, almost any city number looks like a scandal.
+? "I've read about ten thousand books," says a man who's just turned forty. Is that believable?
+* Sure, if he reads fast and doesn't have children
+* Sure, because that's only about a hundred a year
+* No, that's nearly one a day since he was ten !
+* No, because nobody could remember how many it was
+# Thirty years is about eleven thousand days. So he'd have to finish a book nearly every day since fourth grade. You can work that out before he's done with the sentence.
+? About how many piano tuners would you guess there are in a city of three million people?
+* About 3
+* About 60 !
+* About 6,000
+* About 60,000
+# Three million people is a bit over a million homes. Say one in twenty has a piano that gets tuned once a year, so that's about 60,000 jobs. A tuner can do about 1,000 a year. Every one of those guesses could be off, and you'd still know it isn't 6,000.
+
+== framing | 2 | judgment | Framing
+> Two monks like to smoke. The first asks the abbot, "May I smoke while I pray?" Certainly not. The second asks, "May I pray while I smoke?" Of course, my son.
+> It is an old joke, and the two monks are doing the same thing with the same cigarette. What changed was which part the abbot was asked to judge.
+> Words always put a frame around a choice. One frame shows what you gain, another shows what you lose, and losses shout louder. Ninety percent lean and ten percent fat come from the same cow.
+> You can't hear a thing without a frame, but you can hear it in two. Before you decide, say the same facts the other way around. If your answer flips, the wording was deciding, and you haven't yet.
+? A surgeon tells your father, "Ninety-five out of a hundred people come through this operation." He is ready to sign. What do you do with the sentence?
+* Ask her how many of those operations she did herself
+* Remind him that ninety-five percent is as good as certain
+* Ask for the exact figure for his age, since ninety-five sounds rounded off
+* Say, "Five in a hundred don't," and see if he still wants it !
+# Both sentences are true, and he should be able to say yes to both. Her own record and his age are good questions, but they are about getting better facts. This one checks whether he has heard the facts he has.
+? Your boss asks, "Would you give up your weekends for this promotion?" Which question is the same choice in the other frame?
+* "Is this promotion fair to the others on the team?"
+* "Would I give up this promotion for my weekends?" !
+* "Would I still take it if the weekends stayed free?"
+* "How much money would each of those weekends bring me?"
+# Same weekends, same job, with the loss on the other side. If you want to say no to both questions, you have caught the wording doing the deciding. Keeping the weekends free changes the deal, not the words.
+? "Do you want to put on your coat?" gets a no from your four-year-old every morning. Which of these is a change of frame?
+* "If you put on your coat, you can have a cookie."
+* "Put on your coat right now, please. We're late."
+* "Do you want the red coat or the blue one?" !
+* "You'll be cold, and then you'll wish you had it."
+# The coat is now the background, and the question is about color. The cookie changes the payoff, which works until the day you run out of cookies. It is fair to do this to a child, and worth noticing when a salesman does it to you.
+? One gas station says, "$2 off if you pay cash." The one across the street has the same prices, and it says, "$2 extra if you pay by card." Which one gets more angry customers?
+* The first one, because it makes people carry cash
+* Neither one, because people can do the math
+* The second one, because it feels like losing $2 !
+* The second one, because it's more expensive with a card
+# It's the same money in both places. "Off" is a present and "extra" is a punishment, and people hate a loss more than they like a gain. When a price makes you mad, turn the sentence around and see if you still are.
+? "We only have two weekends left this summer," says your partner. "We've still got two weekends," you say. What's the difference between you two?
+* What you're each measuring from !
+* How many weekends there are
+* How much you each like the summer
+* Who's planned more for those weekends
+# You agree on the number. One of you is counting down from ten, and the other one's counting up from zero. It's good to be able to do both. "Only" gets things planned, and "still" lets you enjoy them.
+
+== availability | 1 | judgment | Availability
+> Ask the two halves of a couple, separately, what share of the housework they do. She says 70 percent. He says 55. They can't both be right, unless that house gets 125 percent of its housework done.
+> Nobody is lying. She was there every time she scrubbed the pan. She was mostly elsewhere when he cleaned the gutters. Her own work comes to mind easily, so it feels like more. His does the same for him.
+> This is called availability. We judge how common something is, or how large, by how easily examples come to mind. But what comes easily is what happened lately, what frightened us, and what we did ourselves.
+> When you feel sure that something happens all the time, ask whether you have counted it or only remembered it.
+? After a week of news about a plane crash, Yusuf decides to drive 900 miles instead of flying. What should he compare?
+* How often people die per mile in cars and in planes !
+* How bad a plane crash is with how bad a car crash is
+* How safe this airline's record is with the other airlines
+* How nervous he feels driving with how he feels flying
+# Per mile, driving is far more dangerous than a scheduled flight. The plane is the one he can picture. The people who died in cars that week, in ones and twos, didn't make the news.
+? It is December, and you are writing a review of Anneke's whole year. What comes to mind is last week's mistake with the invoices. What is the best protection?
+* Keep in mind that everybody makes mistakes
+* Wait until January, when you will be calmer
+* Ask Anneke how she would rate her own year of work
+* Open your notes and her work from every month !
+# Last week is loud because it is last week, and being nice about it won't correct that. You need the other eleven months in front of you. Asking her is worth doing, but her memory has a loud part too.
+? "You never ask about my day," says your partner. You can easily think of three times that you did. What has happened?
+* One of you is remembering it wrong, and you should work out who.
+* Your three examples show that "never" was unfair.
+* You each remember your own side, and nobody has counted. !
+* Your partner is really upset about something else.
+# You remember asking, and your partner remembers the evenings when nobody did. "Never" is wrong, and you could win that point. You would still not know how the day went.
+? Somebody broke into your friend's house last week. Now you want to spend $3,000 on an alarm. What should you look at first?
+* What kind of alarm your friend is getting now
+* How you'd feel if it happened to you
+* How fast the police get to your street
+* How many homes around you get broken into in a year !
+# Your friend's broken window is very easy to picture, and it's one house. The number for your streets might say to get the alarm, or it might say to get a better lock and go on vacation. You can't tell from the window.
+? Falling down the stairs kills hundreds of times more people than sharks do. Why does the shark feel more dangerous?
+* You can't get away from a shark, and you can hold on to a railing.
+* You can picture it, because every shark attack makes the news. !
+* Most people walk down stairs without thinking about it.
+* People who live near the ocean talk about it a lot.
+# Nobody films a man in socks. What we've seen and heard about comes to mind first, and it feels common. You can hold on to the railing and still enjoy the beach.
+
+== anchoring | 2 | judgment | Anchoring
+> Try this at your next party. Ask half the guests, "Does my cat weigh more or less than forty pounds? What's your guess?" Ask the others, "More or less than four pounds?" and then the same thing.
+> The cat weighs eleven. The first group will usually guess higher than the second, often by several pounds. If you tell them so, they will say that the forty had nothing to do with it, since it was obviously silly.
+> The first number you hear becomes an anchor. You pull away from it, but you stop too soon. It works when the number is a joke, and it works on people who have been warned, which now includes you.
+> The defense is to have a number of your own, written down, before anyone says theirs.
+? Early in an interview they ask what you earn now. You earn $52,000, and the job is worth about $70,000. What is the danger in simply answering?
+* They may think that you are hiding something.
+* They will wonder why you have been paid so little.
+* The talk will start at 52, and 60 will feel generous. !
+* They will want to see proof of it.
+# Once 52 is on the table, everyone measures from there, and that includes you. Answer with a number of your own: "I'm looking for around 70." In more than twenty states they aren't even allowed to ask.
+? You are buying a used car from a private seller. What should you do before he names a price?
+* Mention that you have seen some cheaper ones
+* Get him talking, so that he starts to like you
+* Look bored, so that he will start lower
+* Decide what it is worth to you, and write it down !
+# After you hear his number, your own will move toward it, and you won't feel it move. A written one stays where it is. Looking bored may work on him, but it does nothing about you.
+? A school fundraiser prints suggested gifts on the form: $50, $100, $250. You had meant to give $20, and now $20 looks stingy. What changed?
+* You learned that the school needs more than you thought.
+* You found out what the other parents are giving.
+* You remembered how much the school does for you.
+* Your $20 is now being measured from $50. !
+# Nobody told you what the school needs or what anyone else gave. Three printed numbers moved the place you measure from. Your $20 will buy exactly as many crayons as it would have before you read the form.
+? There's a lamp at the flea market, and the tag says $90. You'd decided before you saw the tag that you'd pay $30 at most. What's the best thing to say first?
+* "Would you take $70 for it?"
+* "What's the lowest you'd go?"
+* "I'd give you $25 for it." !
+* "Ninety's a lot for an old lamp."
+# Put your own number on the table, and now the talk starts there. All the others start at ninety and walk down from it. He might laugh. Then you both know, and you can go look at the other lamps.
+? You think a job will take you a week. Before you can say so, your boss asks, "Could you do it in two days?" What's likely to happen to your answer?
+* You'll say four days, and it'll take you a week. !
+* You'll say a week, because that's what you'd planned.
+* You'll say ten days, to be on the safe side.
+* You'll say two days, because she's your boss.
+# Her two pulled you down, and four feels like you're standing up for yourself. Write your number down before you walk in. Then say it first, or say, "I'd thought about it, and it's a week."
+
+== confirmation | 3 | judgment | Confirmation Bias
+> A psychologist named Peter Wason used to play a game with people. "I have a rule about sets of three numbers. 2, 4, 6 fits it. Offer me more sets and I'll say yes or no. Tell me when you're sure of the rule."
+> People tried 8, 10, 12. Yes. 20, 22, 24. Yes. "It's even numbers, going up by two." No, it isn't. The rule was any three numbers that go up.
+> 1, 2, 3 would have helped. So would 6, 4, 2. Many people never tried anything like that, because they only tested sets that their own idea said would work.
+> That is confirmation bias: looking for the yes. A yes you expected teaches you very little. Go and look in the place where your idea says there will be a no.
+? Five minutes into an interview, you love the candidate. You have time for one more question. Which one tests your impression?
+* "What do you like best about this kind of work?"
+* "What did your last team have to redo after you?" !
+* "Tell me about a project that you're proud of."
+* "Where would you hope to be in about five years?"
+# The other three let her go on being lovely. If your impression is wrong, this is where you would see it. If she answers it well, you have learned something the proud story couldn't have told you.
+? You think that cheese gives you headaches. For a month you write something down every day. What should it be?
+* Every headache, and whether you had cheese before it
+* Cheese or not, headache or not, on all thirty days !
+* Every time you eat cheese, and whether a headache follows
+* How bad each headache is, on a scale from one to ten
+# You need all four kinds of day, including the dull ones with no cheese and no headache. If you get a headache on one cheese day in five, and on one other day in five, the cheese is innocent. A list of only the headaches, or only the cheese, would never show you that.
+? You suspect that Kofi is losing interest, so you have been noticing how short his messages are. How do you test the idea fairly?
+* Count the warm ones too, and what he does in person !
+* Ask a friend whether those messages look cold to her
+* Read back through last month for other short ones
+* Send him a short one and see whether he notices it
+# Right now every short message counts, and the long ones slip past. Count Saturday too, when he drove an hour to fix your shelf, and you have a fair sample. Your friend will only see the messages you picked for her.
+? You think your new neighbor's rude. Which of these could teach you something new?
+* Remembering the other times that he was rude
+* Asking your friend on the third floor what she's heard about him
+* Watching how he acts with the guy who brings the mail
+* Saying good morning to him for two weeks, and counting what comes back !
+# If he answers ten times out of fourteen, you were wrong, and now you know. Watching him is better than nothing, but you'll see what you came to see. And your friend will tell you the best story she's got.
+? You're sure that a certain company is going to do great, and you want to buy a piece of it. You've got one evening to read. What should you read?
+* The company's own report about last year
+* The best case you can find for why it's going to fail !
+* What people are saying about it online
+* An interview with the woman who started it
+# You already know why you like it. What you don't have is the strongest reason not to. If you read that one and still want to buy, you know something. If you can't sleep afterward, that was a cheap evening.
+
+== incentives | 2 | judgment | Incentives
+> Ten daycare centers in Israel had trouble with parents who came late at the end of the day. So some of the centers began to charge a small fine. Late pickups went up, to about double.
+> Before the fine, coming late meant looking a tired teacher in the eye. After it, coming late was a service with a price, and a cheap one. When the centers dropped the fine, the lateness stayed.
+> An incentive is anything that makes a choice more attractive or less, and money is only one kind. Pride counts, and guilt, and what the neighbors will say. Add a new one and you may push out an old one that was working for free.
+> When people do something odd, don't ask first what is wrong with them. Ask what they get for it.
+? Your real estate agent keeps 1.5 percent of the sale price. He urges you to take today's offer and not wait three weeks for maybe $10,000 more. What would waiting earn him?
+* $10,000
+* $1,500
+* $150 !
+* $15
+# 1.5 percent of $10,000 is $150, for three more weeks of showings, and most of the rest would go to you. He may still be right about the market. But his advice and his interest point the same way, so get a second opinion.
+? You pay your daughter $2 for every book she reads. What is the most likely result by the end of the summer?
+* She reads more, and comes to love long novels.
+* She stops reading, because it feels like work.
+* She reads the same books and saves more money.
+* She reads a lot of very short books. !
+# You are paying by the book, so she will find the ones that are quickest to finish. That isn't bad character, it is arithmetic. She may also stop reading, usually after the payments end.
+? A clinic wants its nurses to report their own mistakes, so that it can fix the causes. Almost nobody does. What should it look at first?
+* Whether the nurses know that reporting is required
+* How to reward the ward that has the fewest mistakes
+* Whether the form could be made a good deal shorter
+* What has happened to the nurses who did report !
+# If the last one who spoke up was punished for it, the rest have their answer. The form and the rule matter less than that. Rewarding the ward with the fewest mistakes would buy silence.
+? A town has too many rats, so it pays $2 for every rat's tail that somebody brings in. What should it be ready for?
+* That nobody will want to touch a rat for $2
+* That it'll run out of rats too fast
+* That people will start raising rats !
+* That people will use poison to get them
+# It's paying for tails, and tails can be grown. Something like that happened in Hanoi in 1902. If you want fewer rats, pay for streets without any.
+? Your two boys fight all the time, and you come running every time they do. When they play nicely, you finally get to sit down. What would you change first?
+* Say something nice when they're getting along !
+* Come running faster, so nobody gets hurt
+* Take away something they like after each fight
+* Tell them that you're not going to come anymore
+# Right now a fight gets them your full attention, and playing nicely gets them nothing. Turn it around. Two minutes on the floor with them, while it's quiet, is worth more than a big speech after a fight.
+
+== bayes | 4 | number | Bayes in Plain Counts
+> You walk out of a store and the security gate beeps. You haven't stolen anything. But the gate is good: it catches nine shoplifters out of ten, and it beeps at only one honest customer in fifty. So the guard is fairly sure about you.
+> Count people. Of 1,000 customers that day, say ten steal something. The gate beeps at nine of them. The other 990 are honest, and one in fifty of those is about twenty. So there are twenty-nine beeps, and nine of them are thieves. When the gate beeps, it is wrong about two times in three.
+> To read any alarm you need three numbers: how common the thing is, how often the alarm catches it, and how often it goes off for nothing. Put 1,000 people in a room and count.
+? A disease affects 5 people in 1,000. The test finds all of them, and it also gives a false alarm to 5 percent of healthy people. Your test is positive. How likely is it that you have the disease?
+* About 95 percent
+* About 50 percent
+* About 9 percent !
+* About 0.5 percent
+# In 1,000 people there are 5 real cases and about 50 false alarms, so 5 of 55 positives are real, which is 1 in 11. The 95 percent is how often the test is right about healthy people, and that is a different question. Take the second test before you rewrite your will.
+? $400 has gone missing in an office of 100 people, and one of them took it. A lie detector always catches a liar, and it also fails 5 percent of honest people. Tariq fails it. How likely is it that he is the thief?
+* About 1 in 6 !
+* About 1 in 2
+* About 5 in 6
+* About 19 in 20
+# The thief fails, and about five of the 99 honest people fail too, so Tariq is one of six. The test has done something useful, since it cut a hundred suspects to six. It hasn't found anyone.
+? Same store, same gate. It is the closing-down sale, and now one customer in ten is stealing. The gate is exactly as accurate as before. What has changed?
+* Nothing, because it is the same gate
+* It now beeps at more honest people
+* A beep now means more than it did !
+* It now lets fewer thieves slip past
+# Of 1,000 customers, 100 steal and 90 of them set it off, while only 18 of the 900 honest ones do. Now a beep is right five times in six. The same alarm is worth more in a place where the thing is common.
+? One traveler in 10,000 has something dangerous in his bag. The scanner always catches it, and it also beeps at 1 in 100 people who don't have anything. It just beeped at the man in front of you. How likely is it that he's dangerous?
+* About 99 in 100
+* About 1 in 2
+* About 1 in 10,000
+* About 1 in 100 !
+# Send 10,000 people through. It beeps at the one who's dangerous, and at about a hundred who aren't. So he's one out of about a hundred beeps. That's why they look in the bag, and don't call the police.
+? When somebody's at the door, your dog barks nine times out of ten. He also barks at nothing, about sixteen times a day. You get about one visitor a day. He's barking. Is there somebody at the door?
+* Yes, nine times out of ten
+* Probably not !
+* It's about even
+* You can't tell anything from a dog like that
+# In a normal day you get seventeen barks, and one of them is a visitor. "Nine out of ten" is how often he barks when there's a visitor, and that's a different question. A dog who only barks once a week would be worth getting up for.
+
+== relative-risk | 2 | number | Twice Almost Nothing
+> Buy a second lottery ticket and you have doubled your chance of winning. This is true, and nobody should quit their job over it. You have gone from about one in three hundred million to two in three hundred million.
+> "Doubles" and "cuts in half" are relative numbers. They tell you how the new chance compares with the old one. They don't tell you how big either one is, and headlines love them because they sound large.
+> The absolute number is the one you live with. If a food raises the yearly risk of some illness from 1 in 10,000 to 2 in 10,000, it has doubled the risk. It has also made no difference to 9,999 of every 10,000 people who eat it.
+> So when you hear "twice as likely," ask: twice what?
+? A pill cuts the risk of a stroke over five years by a third, from 3 in 100 to 2 in 100. It gives 5 people in 100 lasting stomach trouble. How do you put it to your mother so that she can decide?
+* "Out of 100, it spares one a stroke and upsets five stomachs." !
+* "It prevents one stroke in three, so it's well worth taking."
+* "The difference is only one percent, so why bother?"
+* "The side effects are five times as likely as the benefit."
+# Same hundred people for both sides, and then it is up to her. A stroke is far worse than a bad stomach, so one against five may be a good trade. The other three have each made up her mind for her.
+? A headline: "Children who walk to school are three times as likely to be hit by a car as children who are driven." What do you need before you decide how your son gets there?
+* How often it happens at all, in each group !
+* Whether the study was done in a town like yours
+* How fast the cars go on the street outside your house
+* Whether children who walk are fitter and sleep better
+# Three times a very small number may still be a very small number, and then the walk and the friends can win. The town and the street are good questions for later. Without that number, you can't tell whether you are discussing a danger or a rounding error.
+? Your brother's honey stand is "up 300 percent since last week." What is the first thing to ask?
+* "How many did you sell last week?" !
+* "What did you do differently this week?"
+* "Do you think it will last all summer?"
+* "Is that 300 percent more, or three times?"
+# If last week was one jar, this week was four. "More, or times?" is a good catch, since 300 percent more means four times as much. It only matters once you know four times what.
+? "New pill cuts the risk of flu in HALF!" Without it, 4 people in 100 get the flu. With it, 2 in 100 do. How many people have to take the pill so that one of them is spared?
+* 50 !
+* 2
+* 25
+* 100
+# Two fewer in a hundred is one fewer in fifty. So 49 of those fifty would take it and get the same winter they'd have had anyway. If it's cheap and safe, that can still be worth it. "Half" would never have told you.
+? Last year Red Air had two accidents and Blue Air had one. "Red Air's twice as dangerous!" says your uncle. Red Air has forty times as many flights. What do you tell him?
+* That one more accident isn't enough to say anything
+* That accidents have more to do with the weather
+* That for each flight, Blue Air had far more accidents !
+* That both of them are safer than driving a car
+# Two in forty flights' worth, against one in one. Counted by the flight, Red Air comes out about twenty times safer. It's true that one or two accidents are too few to be sure about, and that would be a good second thing to tell him.
+
+== averages | 1 | number | Nobody Is Average
+> You are invited to a party where the average age is thirty. You bring wine and a playlist. When you get there, you find ten people who are eighty and twenty who are five.
+> The average is right. Ten times eighty and twenty times five make 900 years, shared by thirty guests. It just doesn't describe anyone in the room.
+> An average is what each would get if everything were shared out evenly, and life mostly isn't. The median is a useful second number. Line everybody up from smallest to largest, and it is the one in the middle. At this party the median is five, which would have told you to bring juice.
+> Whenever you get an average, ask two things. How spread out is it? And is anyone actually there?
+? "The average salary here is $90,000," says the recruiter. There are ten people. Nine earn $50,000 and the owner earns $450,000. Which question would have shown you this?
+* "Is that before or after taxes?"
+* "Has the average gone up since last year?"
+* "What does the middle person earn?" !
+* "Is $90,000 normal for this kind of work?"
+# The middle person earns $50,000, and so does almost everyone else. One huge salary pulls the average up and leaves the median where it was. No lie was told.
+? A doctor says that the median survival with your aunt's illness is eight months. What does that mean?
+* She most likely has about eight months.
+* Half of people live longer, and some much longer. !
+* Nearly everyone lives for between six and ten months.
+* Eight months is about the longest she can hope for.
+# Half of the patients had died by eight months, and half had not. The median says nothing about how far the long side stretches, and it can stretch for years. Ask what the people on that side had in common.
+? Your old route to work always takes 28 to 32 minutes. A new one takes 20, except that one day in three it takes 50. Both average 30. Today you have an interview. Which route?
+* The new one, because it is usually ten minutes faster
+* The old one, because you can count on it !
+* Either one, because they take the same time on average
+* The new one, if you leave five minutes earlier
+# The averages match and the spreads don't. On an ordinary Tuesday the new route is a fair bet, since it usually wins you ten minutes. Today only the bad day matters, and five minutes doesn't cover a loss of twenty.
+? A sign at the river says, "Average depth: 3 feet." You're six feet tall, and you can't swim. What do you want to know before you walk across?
+* How wide it is
+* How cold the water gets
+* When somebody last measured it
+* How deep it is at the deepest spot !
+# Three feet on average can mean one foot for most of the way and twelve feet in the middle. You don't drown in the average. Whenever one bad spot is enough to sink you, ask for the worst number.
+? The average on the math test was 70. But nobody got a 70. Half the class got a 95, and the other half got a 45. What should the teacher do next week?
+* Go over it again a little slower with everybody
+* Plan one lesson for each half !
+* Go on, since 70 is good enough
+* Make the next test a little easier
+# There's no 70 in that room. A lesson for a 70 bores half of them and loses the other half. When you see two humps, you're looking at two groups, so the average is a kid who doesn't exist.
+
+== outcome-bias | 2 | judgment | Judging the Decision
+> A man puts his rent on a horse called Unpaid Bill, at twenty to one. The horse wins. For years he tells this story as proof that he knows horses.
+> His sister had her car checked before a long trip. It cost $120, and the mechanic found nothing. "What a waste," she says.
+> He decided badly and got lucky. She decided well, and nothing happened, which is what she was paying for. We tend to grade a choice by how it turned out, because the result is easy to see and the reasoning isn't. But the person choosing never had the result.
+> So grade it on what could be known at the time. Good choices with bad results are worth repeating. Bad choices with good results are the expensive ones, because people repeat those too.
+? With seconds left, a coach picks the play that has worked 60 percent of the time, over one that has worked 35. It fails, and they lose. What should he do the next time?
+* Use the same play, unless he learned something new !
+* Use the other play, since this one let him down
+* Let the players choose, because they can feel the game
+* Flip a coin, because nobody can know what will happen
+# A 60 percent play fails four times in ten, and this was one of the four. One result is no reason to move to 35. If the other team now sees it coming, that would be new information, and a real reason.
+? You checked references and ran a fair process, and the new hire quit after three weeks. What is the most useful thing to ask?
+* Was there something we could have known and didn't ask? !
+* Which one of us was it who liked him so much?
+* How can we make sure that this never happens again?
+* Should we go back to trusting our first impressions?
+# If there was, fix the process. If there wasn't, this is the price of hiring human beings, and the process stays. A rule that it must never happen again usually leads to nine interviews and the same odds.
+? You texted while driving your children to school, and nothing happened. What did that teach you about texting while driving?
+* That you can manage it on a route you know well
+* Nothing you didn't know before you set out !
+* That the danger has been somewhat exaggerated
+* That you are better at it than most people
+# One safe trip is what you would expect from a bad bet, nearly every time. That is the trap in it. The result keeps praising the choice until the morning when it doesn't.
+? "I had five beers and drove home, and I was fine. I know my limit." What's the best thing to say to your friend?
+* "It was a bad call, and you got lucky." !
+* "I guess you do know your limit."
+* "It was only fine because there was no traffic."
+* "Next time you might not be so lucky."
+# He's grading the choice by how it ended. Five beers and a car is a bad bet that usually pays off, and that's how people keep making it. "Next time" lets this time count as a good one.
+? A year ago you told your sister not to buy a house yet. She was about to change jobs, and she had no savings. She listened to you. Since then prices went up by 20 percent. Was it bad advice?
+* Yes, because it cost her a lot of money
+* Yes, because you should have seen it coming
+* Not if your reasons were good with what you knew then !
+* You can't tell until you see what prices do next year
+# If the prices had fallen by 20 percent, you'd look like a genius, and you'd have said the exact same thing. She had no savings and maybe no job. You'd want to give somebody in her shoes the same advice tomorrow.
+
+== reversible | 1 | judgment | Decisions You Can Undo
+> Femi spent three weeks choosing a gray for the hallway. He has nine sample squares on the wall. Last spring he co-signed a loan for a friend, standing up, in about a minute.
+> If the gray is wrong, it costs him a Saturday and forty dollars. If the loan is wrong, it costs him years. He gave each choice the amount of time that the other one deserved.
+> Some decisions are doors you can walk back through. Make those quickly, because trying it will teach you more than thinking about it. Others lock behind you. Slow down for those, sleep on them, and ask someone who disagrees.
+> There is a third move, and it is often the best. Before a big choice, look for a way to make it smaller. Rent before you buy. Try before you promise.
+? You want to move in with Soledad after five months. You are nearly sure. Which plan makes the best use of this idea?
+* Move in, and keep your lease for three months !
+* Wait a full year, because it is a big decision
+* Move in and give up your place, to show that you mean it
+* Make a list of pros and cons, and go by the total
+# Three months of double rent buys a way back, for both of you. Waiting a year is safe, and it teaches you less than a month of sharing a bathroom. Giving up your place is romantic, and it locks the door.
+? Which of these should get the slowest decision?
+* Whether to email the whole company about your boss !
+* Whether to try a standing desk at work
+* Which gym to join for the next month
+* Whether to tell your sister that you've given up sugar
+# You can leave a gym and lower a desk. You can't take something back from four hundred inboxes. It needs only one click, and that is the problem: how easy a thing is to do tells you nothing about how easy it is to undo.
+? Your team has spent six weeks deciding between two kinds of scheduling software. Both have a free month. What do you suggest?
+* One more meeting, with a list of everything that each can do
+* Picking one today and using it for the free month !
+* Asking a company like yours which one it uses
+* Putting it off until the busy season is over
+# This door swings both ways. A month of using it will show you things that no list will. If it turns out to be the wrong one, you have lost less time than you have already spent talking.
+? Which one of these can you decide in ten minutes and not feel bad about it?
+* Whether to let your brother put your name on his loan
+* Which phone plan to get, if you can quit any month !
+* Whether to tell your whole family what you really think of them
+* Whether to have your dog put to sleep
+# If the plan's bad, you're out of it in four weeks. The other three don't have a back door. People often do it the wrong way around, because phone plans have more boxes to compare.
+? You've got a job offer in a city where you don't know anybody. You're scared of making a huge mistake. What's the smaller version of this decision?
+* Making a list of everything that could go wrong
+* Asking them if they can wait until next year
+* Going there for a day to walk around
+* Renting a room there for three months, and keeping your apartment !
+# Three months there will tell you what a list can't, and you can still go home. A day is nice, but you'd find out where the good coffee is and not what a rainy Tuesday feels like.
+
+== compared-with-what | 2 | judgment | Compared With What?
+> A lotion for baldness was tested on forty men for three months. At the end, fourteen said that their hair looked thicker. "One in three saw results!" says the ad.
+> Here is what the ad leaves out. Another forty men rubbed in plain cream. Thirteen of them said that their hair looked thicker.
+> Hair looks different from day to day, men look harder when they are hoping, and nobody wants to disappoint a researcher. All of that happened in both groups. The lotion gets credit only for the gap between them, which is one man.
+> Every claim that something works is a comparison with half of it missing. Fill in the other half. What would have happened to the same people, over the same time, without it?
+? After customer service training, complaints at the Denver branch fell by 20 percent. What do you most need to see?
+* What customers in Denver said about the training
+* How complaints moved at branches with no training !
+* Whether complaints in Denver stay low next year
+* How much money the branch saved as a result
+# If complaints fell by 20 percent everywhere, perhaps because somebody fixed the website, the training did nothing. Another year in Denver could show that the drop is real. It couldn't show what caused it.
+? For three weeks you used a strict method to teach the baby to sleep through the night. She now does. What is the missing half?
+* How other strict methods would have done
+* Whether it will still work on vacation
+* Whether she was unhappy while you were doing it
+* What three more weeks of growing up would have done !
+# Babies tend to sleep longer as they get older, whatever you do. The method may have helped. One baby can't tell you, because there is no copy of her who was left to herself.
+? "I took the herbal drops, and my cold was gone in a week!" Which reply goes to the missing half?
+* "Colds are caused by viruses, and herbs don't kill those."
+* "Without the drops it might have taken seven days." !
+* "One person isn't enough to prove anything."
+* "Those drops cost more than a week of good soup."
+# Most colds are gone in about that time, so a week is what nothing looks like. The reply about viruses argues over how the drops could work before anybody has shown that they do.
+? The new principal started in 2019. Since then, reading scores at the school have gone up five points. "She turned that place around," says a neighbor. What do you want to see?
+* What the scores were like ten years ago
+* What parents at the school think of her
+* How much more money the school gets now
+* What scores did in the next town over those years !
+# If every school around there went up by five, it was the new books, or an easier test. If the others stayed flat, she's got a good story. One school by itself can't tell you which one it is.
+? "We went to a four-day week in March, and we got more done than ever." In March the company also hired six new people. What's the trouble?
+* Two things changed at once, so you can't tell which one did it. !
+* Four days can't be enough to get everything done.
+* March is usually a busy month for most companies.
+* It doesn't say how the new people like the four-day week.
+# Eleven people might get more done than five, whatever days they come in. To learn something about the four days, change that and nothing else. Or find a company like yours that hired six people and kept its Fridays.
+
+== bottleneck | 3 | number | The Slowest Step
+> Pancakes for twelve. Your brother mixes batter, enough for fifty. Your niece sets the table. Your mother cuts fruit, warms the plates, and offers to mix more batter. There is one pan, and it makes four pancakes every five minutes.
+> Everybody is busy, and breakfast moves at the speed of the pan: forty-eight an hour. A second bowl of batter adds nothing. A second pan doubles it.
+> In any chain of steps one is the slowest, and it sets the pace for the whole. Work on any other step feels productive and changes nothing you can eat. So find the place where things pile up, and fix the step right after it. Then look again, because the slowest step will have moved.
+? A firm takes nine weeks to hire anyone: one for the ads, one for first interviews, and seven while people wait for an hour with the director. What should it do?
+* Free up the director, or leave her out of it !
+* Get the first interviews done in a single day
+* Advertise in more places, to get stronger people
+* Ask everyone involved to be a little quicker
+# Seven of the nine weeks are one person's calendar. More ads would only make the line at her door longer. Asking everyone to speed up a little sounds fair and does almost nothing.
+? Andrzej wants more energy. He sleeps five hours, eats well, runs three times a week, and has a new vitamin. Where is the pan?
+* The vitamin, which may be the wrong one
+* The running, which might be too much
+* The sleep !
+* The food, because there is always room to improve
+# Everything else is waiting on it. A better vitamin is more batter. It is also what he is likely to try next, because it is the only one of the four that comes in a box.
+? Your daughter knows her French words and her French grammar, and she freezes when anyone speaks to her. She asks for another vocabulary app. What do you suggest?
+* Ten minutes a day of talking with someone patient !
+* The app, since every new word helps a little
+* A harder grammar book, to give her confidence
+* A trip to France, as soon as she feels ready
+# Words and rules are piling up in front of the one step she never practices. The trip would work on the right step, but "as soon as she feels ready" puts it off until the problem has solved itself.
+? Everybody in your family's awake by 6:30, and the lunches are packed the night before. You still leave twenty minutes late every day. There are five of you and one bathroom. What do you work on?
+* Getting everybody up at 6:15
+* Making simpler lunches
+* Who's in the bathroom when !
+* Laying out the clothes the night before
+# Four people are standing in the hall, and that's where it piles up. If you all get up earlier, you'll just stand there longer. Brush your teeth in the kitchen, and see what's slow after that.
+? The emergency room's jammed. Most of the people in it have already seen a doctor, and they're waiting for a bed upstairs. The hospital wants to hire three more emergency doctors. What would help more?
+* A bigger waiting room with better chairs
+* Getting people upstairs home earlier in the day !
+* A nurse at the door who sends some people away
+* Paying the emergency doctors for working faster
+# The doctors aren't the slow step. The beds are. Three more doctors would only fill up the hallway faster. If people upstairs go home at ten and not at four, the whole line moves.
+
+== inspection | 5 | number | Who Is Counting?
+> A tiny college has two classes. One has 10 students and the other has 90. "Our average class has 50," says the dean, and he is right.
+> Now ask the students how big their class is. Ten of them say 10. Ninety of them say 90. Their average is 82, and they are right too.
+> The dean counts each class once. The students count the big class ninety times, because ninety people are in there to report it. Big things get met more often than small ones. If you learn about the world by bumping into it, you will think that it is more crowded than it is.
+> This is called the inspection paradox. When your experience doesn't match the official number, nobody has to be lying. Ask who is doing the counting.
+? Buses come every ten minutes on average, but some gaps are two minutes and others are twenty. You turn up at random times and feel that you always wait too long. Why?
+* You are more likely to arrive during a long gap. !
+* You remember the long waits better than the short ones.
+* The bus company is hiding how late its buses are.
+* People tend to arrive just after a bus has left.
+# A twenty-minute gap has ten times as many minutes to walk into as a two-minute one. Memory may add to it, but someone with a stopwatch and no feelings would also find that the average wait is longer than five minutes.
+? Most people have fewer friends than their friends do, on average. What is the best explanation?
+* Popular people mostly choose popular friends.
+* Most people underestimate how popular they are.
+* People exaggerate how many friends they have.
+* People with many friends turn up on many people's lists. !
+# Someone with two hundred friends is on two hundred lists, and someone with three is on three. So everyone's list is full of popular people, and yours is too. It says nothing about you.
+? You visit a hospital ward on a random day, and most of the patients you meet have been there for weeks. The hospital says that a typical stay is three days. How can both be true?
+* Short-stay patients are kept in another part of the building.
+* The hospital leaves its longest cases out of the figures.
+* You came during an unusually bad week on the ward.
+* Long-stay patients fill the same beds day after day. !
+# A three-day patient is there to be met on three days. A two-month patient is there on sixty. Most of the people who pass through stay briefly, and most of the people in the beds on any one day do not.
+? Nearly everybody who calls the help line says it was busy. The company says that most hours of the day are quiet. Who's lying?
+* Nobody, because most of the calls come in during the busy hours !
+* The company, because it doesn't want to hire more people
+* The callers, because people like to complain
+* Nobody, because people have different ideas of what's busy
+# If an hour's quiet, that's because nearly nobody called. So nearly nobody's there to tell you about it. The company counts hours, and the callers count calls.
+? In your town, the average family has two children. A teacher asks the kids in her class how many children there are in their family. The average she gets is nearly three. What happened?
+* The kids counted their cousins, too.
+* Families in that part of town are bigger.
+* The number for the town must be out of date.
+* Families with more kids have more kids in school to answer. !
+# A family with five kids can show up in five classrooms. A family with one shows up in one, and a family with none doesn't show up at all. If you count families by their children, the big ones get counted again and again.
+
+== curse-of-knowledge | 2 | judgment | The Curse of Knowledge
+> Tap out "Happy Birthday" on the table with one finger. You can hear the tune. Ask the person next to you what it is.
+> In 1990 a Stanford student named Elizabeth Newton had people tap well-known songs, 120 times in all. The tappers guessed that listeners would get about half of them. The listeners got three.
+> The tappers weren't being foolish. The music was playing in their heads, and they couldn't hear the knocking without it. Once you know a thing, it is very hard to imagine not knowing it.
+> It happens in instructions, in emails full of initials, and in every hint. Trying harder to imagine won't cure it. Let someone who doesn't know have a go, while you keep quiet and watch where they stop.
+? You have been hinting about your birthday for weeks. Your partner has noticed nothing. What is the most likely explanation?
+* The hints were only clear to you. !
+* They don't care enough to pay attention.
+* They noticed, and they are planning a surprise.
+* They are waiting for you to say it outright.
+# You could hear the tune. Your partner heard some knocking about jewelry stores. Before you decide what it says about them, try one sentence with no hint in it.
+? You have written instructions for the new scanner. How do you find out whether they are any good?
+* Read them again tomorrow with fresh eyes
+* Ask the engineer who installed it to check them
+* Watch someone who has never used it try !
+* Add more detail to every single step
+# You and the engineer both know what the sentences are supposed to mean, so that is what you will read. A new person can only read what they say. Don't help, because the place where they stop is the place to fix.
+? You are teaching your son to drive a stick shift. "Just ease off the clutch," you say for the fifth time, and the car dies again. What is the most useful thing to do?
+* Say it more slowly, and a good deal more calmly
+* Ask him what his left foot does when he eases off !
+* Show him once more how smoothly you do it
+* Remind him that everybody finds this hard
+# "Ease" only means something to a foot that already knows. His answer will show you the missing piece, which is probably the point where the pedal starts to bite. If you show him, he will be watching you do something invisible.
+? "Turn left where the old bank used to be," you tell your friend. She just moved here, and she calls you twice to ask where she is. What went wrong?
+* She wasn't really listening when you told her.
+* You gave her too many directions at once.
+* Only somebody who's from here knows where the bank was. !
+* She should've used the map on her phone.
+# You can see the bank, and it's been gone for nine years. To her it's a corner with a shoe store. Ask yourself what she can see from the car, and use that.
+? You wrote a toast for your brother's wedding. Your sister laughed so hard that she cried. How do you find out if it'll work on a hundred guests?
+* Read it to somebody who's never met your brother !
+* Read it to your parents, because they know him best
+* Read it out loud in front of the mirror, with a clock
+* Ask your sister which parts she liked the most
+# Your sister was there when he got stuck in the cat door. Most of the guests weren't. A stranger will show you every place where you left something out, because that's where the face goes blank.
+
+== situation | 2 | judgment | The Person or the Situation
+> In 1973 two psychologists asked students who were training to be ministers to walk to another building and give a short talk. On the way they passed a man slumped in a doorway, coughing.
+> Some had been told that they were late. Others had time. Of those with time to spare, 63 percent stopped to help. Of those who were late, 10 percent did. For half of the students, the talk was about the Good Samaritan.
+> The hurry made more difference than the sermon. Yet if you saw one of them step around that man, you would say, "What a cold person."
+> With other people we blame character first. With ourselves we blame circumstances. So before you decide who somebody is, ask what kind of day would make you do the same.
+? A driver cuts across three lanes without a signal and nearly takes your mirror. You are sure he is a jerk. What is the fairest next thought?
+* He probably has an emergency, so I should forgive him.
+* Nobody ever means any harm on the road.
+* He'll cause an accident one day, and it will serve him right.
+* I've driven like that once, and I had a reason. !
+# You don't know his reason, and he may be a jerk. The useful thing is to notice that you gave yourself a reason and gave him a personality. Inventing an emergency for him is kinder, and it is still inventing.
+? Four people in two years have failed in the same job. The manager says that she keeps picking the wrong people. What should she look at next?
+* The way she writes her job ads
+* The job itself !
+* Whether to use a personality test
+* What the four had in common
+# One failure may be the person. Four in a row in the same chair say something about the chair. "What did they have in common?" is a good question, and the first answer to it is the job.
+? On a first date, Ines is quiet and checks her phone four times. Which question does this tool put first?
+* Is she always this rude to people?
+* Does she even like going on dates?
+* What did I say that was wrong?
+* Is she waiting to hear about something? !
+# It may be a sick child, or she may be bored. "Always this rude" turns one evening into her character, and "what did I say" turns it into yours. You could also ask her.
+? Your waiter forgot your drink, twice. What does this tool look at first?
+* Whether he's new, or just not very good at it
+* How many tables he's got tonight !
+* What he's thinking about, if it isn't your drink
+* Whether you said it clearly enough
+# Put you in there with fourteen tables, and you'd forget a drink too. It might still be him. But the number of tables is right there where you can see it, and his character isn't.
+? You snapped at your mom this morning, because you'd only slept for four hours. Last week your sister snapped at her, and you thought, "She can be so mean." What does the tool ask you?
+* Whether your mom did something to deserve it
+* Why you both talk to your mom like that
+* Whether you should call your mom and say sorry
+* What kind of night your sister had !
+# You gave yourself a reason, and you gave your sister a personality. She might've slept for three. Call your mom anyway. It's a good idea, it's just a different one.
+
+== up-and-down | 3 | number | Down Fifty, Up Fifty
+> Your investment falls by 50 percent one year and rises by 50 percent the next. Are you back where you started?
+> Start with $100. Down 50 percent, you have $50. Up 50 percent, you gain half of fifty, which is $25. You have $75. To climb from $50 back to $100 you need a rise of 100 percent.
+> A percentage is always a percentage of something, and after the first change the something is different. Going down, the 50 percent was taken from a hundred. Going up, it was worked out on fifty.
+> That is why large losses are so hard to repair. Lose 10 percent and you need about 11 to recover. Lose 90 and you need 900. So when you meet two percentages in a row, don't add them. Pick $100 and walk it through.
+? In a bad year your pay is cut by 20 percent. The next year the boss proudly gives everyone a 20 percent raise. You earned $50,000 before the cut. What do you earn now?
+* $50,000
+* $48,000 !
+* $52,000
+* $40,000
+# Down 20 percent is $40,000. A fifth of that is $8,000, so you are at $48,000. To put things right he owed you 25 percent.
+? A $200 coat is 30 percent off, and at the register they take another 20 percent off the sale price. What do you pay?
+* $100
+* $112 !
+* $120
+* $140
+# 30 percent off $200 leaves $140. Then 20 percent of $140 is $28, which leaves $112. Together the discounts come to 44 percent and not 50, which is one reason stores like to give them one at a time.
+? After an injury, Thabo cuts his running from 40 miles a week to 20. Then he adds 10 percent every week. How long until he is back at 40?
+* 5 weeks
+* 7 to 8 weeks !
+* 10 weeks
+* 20 weeks
+# He lost 50 percent, but he has to gain 100, so five weeks is too few. Each 10 percent is taken on a slightly bigger number, so he needs fewer than ten. Week seven brings him to 39.
+? On Friday a store raises all its prices by 25 percent. On Saturday it puts up a sign: "25% OFF EVERYTHING!" What do you pay on Saturday for a jacket that was $100 on Thursday?
+* $100
+* $106.25
+* $75
+* $93.75 !
+# Up 25 percent makes it $125. A quarter of $125 is $31.25, and that leaves $93.75. So you do save something, about 6 percent. The sign says 25.
+? Your rent goes up by 10 percent this year, and by 10 percent again next year. How much higher is it after both?
+* 20 percent
+* 21 percent !
+* 10 percent
+* 22 percent
+# Say it's $1,000. It goes to $1,100, and then 10 percent of that is $110, so $1,210. The second raise is taken on the first one, too. It's small over two years and big over ten: that would be about 159 percent.
+
+== winners-curse | 4 | judgment | The Winner's Curse
+> A teacher fills a jar with coins and auctions it to the class. Students may look but not touch. Most of them guess too low, and so does the average. And still the winner usually pays more than the coins are worth.
+> How? The jar doesn't go to the average guess. It goes to the highest one. Thirty people are wrong by thirty different amounts, and the auction finds the one who was most wrong in the upward direction and sends her the bill.
+> That is the winner's curse. When many people bid on something and nobody knows its true value, winning is news. The news is that everyone else thought it was worth less.
+> So before you bid, imagine that you have just won. Are you pleased, or do you wonder what the others saw?
+? Eleven families bid on a house. You win, at $40,000 above the next offer. What is the first thing to think about?
+* Whether you could have bid a little less and still won
+* How to make the most of a house that others wanted
+* What ten other families may have seen that you missed !
+* How much the house will be worth in about ten years
+# You may simply love it more than they did, and then the price is fine. But part of that $40,000 may be a mistake about the roof. Whether you could have bid less is about a bargain you missed, and this is about a bill that is coming.
+? Three companies wanted the same engineer. You got him by going far over your range. Which fact should worry you most?
+* He used your offer to get theirs to go up.
+* The other two are bigger companies than yours.
+* The other two had worked with him before. !
+* Your team has never paid anybody that much.
+# If they know him and stopped lower, their number is better informed than yours. The high pay will cause trouble in the office, and it tells you nothing about what he is worth.
+? In which of these is the curse weakest?
+* Bidding on a painting, to sell it again next year
+* Bidding on a storage unit you can only see from the door
+* Bidding on the right to drill for oil in a field
+* Bidding on your late grandfather's watch, to wear it !
+# The watch is worth whatever it is worth to you, so nobody's lower bid can prove you wrong. In the other three there is one true value, nobody knows it, and the highest guess gets to find out.
+? Five roofers look at your roof. Four of them want about $20,000. The fifth says he'll do it for $11,000. You're tempted. What should you ask yourself first?
+* What the other four saw that he missed !
+* If he'd go down to $10,000 for cash
+* How soon he could start on it
+* If the other four are working together
+# It's the same curse from the other side. The job goes to whoever guessed lowest, and that's often whoever overlooked the rotten wood. Halfway through he'll find it too, and then you'll get a phone call. Ask him to walk you through his price.
+? You're bidding online for an old motorcycle that you'd like to fix up and sell. At first there are two other people bidding, and then there are thirty. What should that do to the highest price you'd go to?
+* Push it up, because it must be worth a lot
+* Nothing, because you decided what it's worth to you
+* Bring it down a little !
+* Push it up, because you'd have to beat more people
+# The more people guess, the wilder the wildest guess gets. If you win against thirty, you were probably the one who was the most wrong. You'd stick to your number if you wanted to ride it. You want to sell it, though, so the others' guesses tell you something.
+
+== everyone-stands | 3 | judgment | When Everyone Stands Up
+> It is the school concert. In the second row a father stands up to film. The people behind him can't see, so they stand too, and so on to the back wall. Now four hundred people are on their feet. Nobody sees any better than before, and everyone's legs hurt.
+> Each of them did something sensible. When the row in front is standing, you can stand, or you can look at a jacket. The fault is in the setup, where each person's gain is the next person's loss.
+> So lecturing people rarely works, and sitting down alone works worst of all. What helps is something that moves everybody at once: a rule, a signal, an agreement. "Filming from the side aisle, please."
+> Ask this about any exhausting race. If we all did half as much, who would lose?
+? In one neighborhood every child gets a $600 birthday party, and every parent privately hates it. What is most likely to end it?
+* One family quietly having cake in the kitchen
+* Parents coming to see that children don't need all that
+* A few parents agreeing on a limit, out loud !
+* Waiting until the parties get too expensive
+# They already know that children don't need it. What they lack is a way to stop at the same moment. One family going first may start something, but until others follow, it is their child who has the odd party.
+? At a law office nobody leaves before eight, because nobody wants to be the first to go. The work would fit in the day. What would help most?
+* A talk on the value of rest
+* The partners turning off the lights at six !
+* Hiring people who care less about what others think
+* Paying everyone for the extra hours
+# It moves everyone at once, so leaving no longer says anything about you. Paying for the hours would make the race official. A talk would be well attended, and it would end at nine.
+? In which of these does each person's move force the others to copy it, as at the concert?
+* People talking over the noise in a crowded restaurant !
+* Two drivers racing because they both enjoy it
+* Guests eating more than they meant to at a buffet
+* Everybody leaving town on the same sunny Friday
+# Each table talks louder to be heard, which makes the next table do the same, until everyone is hoarse and nobody hears more. The Friday traffic is a shared misery too, but nobody is on the road because the others are.
+? You and your neighbor keep making your fences higher, because the other one's is higher. Which question gets you both out of it?
+* "Who built the first fence?"
+* "If we both took off two feet, who'd lose?" !
+* "What's the highest fence you're allowed to build?"
+* "Could I just stop caring about his fence?"
+# Nobody would lose, and you'd both get the sun back. If you take yours down alone, you're the one looking at a wall. So it has to be a deal, and somebody has to walk over and say it out loud.
+? Three of these end up like the school concert, with everybody worse off. Which one doesn't?
+* Ads that get louder because the other ads are loud
+* Students who add one more club to their application every year
+* Stores that stay open till midnight because the others do
+* Everybody on the street planting flowers in front of their house !
+# When your neighbor plants flowers, you get to look at them, so it's nicer for both of you. In the other three, one person's gain is the next person's loss. Copying isn't the problem. It depends on what you're copying.
+
+// ---------- Ten more, all of them level 4 or 5 ----------
+
+== worth-finding-out | 4 | judgment | Is It Worth Finding Out?
+> The cat is sixteen, and she has a lump. "There's a test," says the vet. "It's nine hundred dollars, and it'll tell you exactly what it is."
+> Before you ask what the test can tell you, ask what you'd do with the answer. If the lump is bad, you wouldn't put a sixteen-year-old cat through an operation. If it's harmless, you wouldn't do anything either. Both answers lead to the same place, which is home, with tuna. The test would tell you something true, and it would change nothing.
+> Finding out is worth money or time only if some answer would make you do something different. It works the other way around, too. A cheap question that could flip a big decision is the best buy there is. People skip it all the time, because they already feel sure.
+? You've picked an apartment. You'd only change your mind if there was mold. You've got one free hour before you sign. What's it worth spending on?
+* Measuring both bedrooms, so you know what fits
+* Reading what people say about the neighborhood
+* Having somebody who knows about mold look at the walls !
+* Going back to the other place, to be fair to it
+# Only one thing could change what you do, so that's where the hour goes. The bedrooms are good to know, and you'd sign either way. If you find mold, that was the best hour of your year.
+? Your team wants to ask two thousand customers what they think of the new product. It'll take two months. The boss has already said that it goes out on May 1, whatever they say. What's the survey worth?
+* A lot, because it's always better to know
+* Nothing, unless somebody can still change the date or the product !
+* About as much as it costs to do it
+* That depends on how many of them answer
+# No answer can lead to anything, so all of them are worth the same. If the boss would move the date for a really bad result, it's a different story. So ask her that first. It takes a minute, and it's free.
+? You've been together for a year. You want children, and you're nearly sure that your partner doesn't. Asking would take five awkward minutes. How good a buy is that?
+* A bad one, since you pretty much know already
+* A bad one, because it could ruin a nice evening
+* It's only worth it once you're living together
+* The best one you've got, since the answer could change everything !
+# It costs five minutes, and it could change the next forty years. "Nearly sure" is the dangerous part. You might be planning your life around a guess that one question would fix.
+? A mechanic will look over a used car for $100 before you buy it. When are those hundred dollars wasted?
+* When you'd buy the car no matter what he says !
+* When he doesn't find anything wrong with it
+* When the car costs less than two thousand dollars
+* When you know a little about cars yourself
+# If he finds nothing, you didn't waste it. He could've found something, and you'd have walked away. It's only wasted if you've already decided, and then you're not buying advice. You're buying company.
+? You're choosing between two schools for your son. One's a little closer. You're 90 percent sure that he'd like either one. Your sister offers you the names of six parents to call. What does this tool ask?
+* Whether six parents are enough to be fair
+* Whether anything they could tell you would make you pick the other school !
+* Whether your sister knows those parents well
+* Whether your son would like to make the calls himself
+# Try to name the sentence that would change your mind, like "the reading teacher left." If you can, call and ask about that. If you can't think of one, pick the closer school and go to the park.
+
+== how-sure-is-your-range | 4 | number | How Wide Is Your Range?
+> How long is the Nile, in miles? Don't look it up. Write down a low number and a high number, so that you're 90 percent sure the answer is between them.
+> It's about 4,100. If your range missed it, you have a lot of company. When people are asked for ten ranges like that, the truth should fall outside about once. It usually falls outside around five times.
+> The cure isn't knowing more about rivers. It's making the range wide enough to be honest. Take each end and ask, "Would I be shocked if it was a bit past that?" If you wouldn't, move it out.
+> An honest range can feel embarrassingly wide. That feeling is the part you don't know, finally showing up where you can see it.
+? "Your kitchen will cost between 20 and 22 thousand," says the builder. His last five kitchens were supposed to cost about that too. They ended up at 19, 24, 31, 22 and 28. What's a more honest range?
+* 20 to 22 thousand, if he's careful this time
+* 24 to 26 thousand
+* 18 to 33 thousand !
+* 28 to 31 thousand
+# His own kitchens went from 19 to 31, so the range has to hold at least those. It feels silly to say "18 to 33." But now you know that you need 33 in the bank before he knocks down a wall.
+? Your team says how long things will take, with ranges that are supposed to be right nine times out of ten. This year they were right five times out of ten. What should you do with the next ones?
+* Make every range a lot wider !
+* Move every range up by a few days
+* Ask the people who were right to do all of them
+* Stop using ranges, and just give one date
+# Nine in ten should land inside, and half of them didn't. So the ranges were too narrow, and it's that simple. Moving them all up would help if they always missed on the same side.
+? Two people guess how many guests will come to your party. Ada says, "Forty to forty-five." Ben says, "Thirty to sixty." Fifty-two people come. Who gave you the better range?
+* Ada, because hers was more exact
+* Ada, because she was only off by seven
+* Neither one, because nobody can know that
+* Ben, because the answer was in there !
+# Ada's sounds like she knows something, and you'd have run out of plates. A range has one job, which is to hold the truth. Next time you can ask Ben to make his a bit smaller.
+? You tell your partner, "I'll be home at seven." This month you've come home anywhere from ten to seven till quarter to eight. What's an honest thing to say?
+* "Seven, and I mean it this time."
+* "Somewhere between ten to seven and quarter to eight." !
+* "I'll try to be there by seven."
+* "Around a quarter past seven, on average."
+# It sounds worse than "seven," and it's the only one of the four that your partner can plan dinner with. Say it that way for a week, and nobody has to be mad at a clock.
+? You're 90 percent sure that a trip will cost between $900 and $1,100. How could you check if you really mean that?
+* Ask a friend who travels a lot if it sounds right to them
+* Add up the flight, the hotel and the food one more time
+* Ask if you'd be shocked by $1,250 !
+* Ask if you could pay $1,100 without any trouble
+# If $1,250 would only make you say "oh well," then it belongs inside your range. Adding it up again gives you the same middle. The trouble's never in the middle, it's out at the edges.
+
+== who-should-peel | 5 | number | Who Gives Up the Least?
+> Marisol beats her son at everything in the kitchen. In an hour she can peel 60 potatoes or bake 3 pies. He can peel 40 potatoes or bake 1 pie. She's better at both. So should she do both?
+> Look at what each potato costs. When Marisol peels 60 potatoes, she gives up three pies, so every pie costs 20 potatoes. When her son peels 40, he gives up one pie. He's slower, and his potatoes are cheaper. So he should peel and she should bake, even though she'd win any race at peeling.
+> This is called comparative advantage. The question isn't who's best at a job. It's who gives up the least by doing it. That's also why everybody has something to offer, even the one who's worst at everything.
+? In an hour you can fold 4 baskets of laundry or clean 2 bathrooms. Your partner can fold 3 baskets or clean 1 bathroom. Both things have to get done. Who should fold?
+* You, because you're the faster one at it
+* Your partner, because their folding costs less bathroom !
+* Both of you, so that it's fair
+* You, because there's more laundry than bathroom
+# An hour of your folding costs two bathrooms for 4 baskets, so half a bathroom each. Your partner's costs one bathroom for 3 baskets, so a third of one each. You're faster at both, and you're needed more in the bathroom.
+? A lawyer charges $300 an hour. She also types faster than anybody in the office. A typist costs $30 an hour. What does an hour of her own typing really cost?
+* Nothing, since she's there anyway
+* $30, because that's what typing costs
+* Less than $30, because she's so fast
+* $300, because that's the hour of law nobody does !
+# She'd have to type ten times as fast to break even. Being the best typist in the room is exactly the kind of fact that gets people into this trouble.
+? A new person joins your team. You're faster than him at every single thing. What should he work on?
+* Whatever he's the least bad at, compared with you !
+* Whatever you're the slowest at
+* Nothing important, until he catches up with you
+* A little bit of everything, so that he learns it
+# If he's half as fast as you at reports and a tenth as fast at sales, every report he writes frees you for sales. It isn't always the thing you're slowest at. It's the thing where he's closest to you.
+? Two friends share a cabin for a week. Ana can cook dinner in 30 minutes or do the dishes in 30. Ben needs 90 minutes to cook, and 45 for the dishes. If each of them takes one job, how should they split it?
+* Ana does the dishes, because she's quicker at it than Ben
+* They take turns, because that's the only fair way
+* Ana cooks, and Ben does the dishes !
+* Ben cooks, because he needs the practice
+# That way it takes 75 minutes in all. The other way around it's 120. Ana's better at both, but she's three times as fast at cooking and only one and a half times as fast at dishes.
+? A country makes both shoes and cheese with fewer workers than its neighbor needs. It's four times as good at shoes and only a little better at cheese. Why would it still buy the neighbor's cheese?
+* To be friendly, because neighbors need each other
+* Because its workers are worth more making shoes !
+* Because the neighbor's cheese probably tastes better
+* It wouldn't, since it can make better cheese at home
+# Every worker who's making cheese isn't making shoes, and shoes are where that country is really far ahead. So it sells shoes, buys cheese, and ends up with more of both. The neighbor does, too.
+
+== filtered-twice | 5 | number | How Did They Get In?
+> At Ridgeway College the athletes have worse grades than everybody else. "Sports must be bad for studying," says a father.
+> Look at the front door. Ridgeway takes you if you've got great grades, and it also takes you if you're great at a sport. If you've got neither, you're not there. So when you meet a student with bad grades, you already know something: she's probably an athlete. There's no other way she could have gotten in.
+> In the whole country, grades and sports might have nothing to do with each other. Inside Ridgeway, less of one goes with more of the other, because the door kept out everybody who had neither.
+> When a group was picked for having this or that, the two will look like enemies inside the group. Before you explain why, ask how they got in.
+? "Why are the nice ones never good-looking?" asks Dalia. She only goes on a second date with people who are really nice or really good-looking. What's the likeliest reason?
+* Good-looking people don't have to be nice.
+* She's more critical of people who are good-looking.
+* Nice people don't care as much about how they look.
+* The ones who are neither never get a second date. !
+# If somebody isn't good-looking and still got a second date, it's because he was nice. So in her group, the plain ones are nice and the pretty ones are whatever they are. It might not be true of people in general at all.
+? Books get published because they're really well written, or because somebody famous wrote them. In a bookstore, the famous people's books seem to be worse. What's a good explanation?
+* Bad books by unknown people never made it into the store. !
+* Being famous makes people lazy about writing.
+* Famous people don't write their books themselves.
+* Readers are jealous of famous people.
+# An unknown writer had to be good to get onto that shelf. A famous one didn't. You're comparing the best of one group with all of the other one. The third answer is often true too, and you'd see the pattern without it.
+? A company hires people who do great in the interview or who do great on the test. Later the boss notices that the best talkers have the lowest test scores. "Let's stop hiring talkers," she says. What do you tell her?
+* That test scores aren't the only thing that counts
+* That she should make the test easier for talkers
+* That this pattern comes from how you picked them !
+* That good talkers get nervous when they take a test
+# Somebody who's bad at both never got the job, so everybody who's bad at one of them has to be good at the other. It'd look like that even if talking and testing had nothing to do with each other out in the world.
+? On a street full of tourists, the restaurants with the best view have the worst food. Why might that be, if the view does nothing to the cook?
+* Cooks don't like to work where there's a lot of noise.
+* Places with a bad view and bad food close down. !
+* A good view makes people pay less attention to their food.
+* Tourists don't know what the food should taste like.
+# To stay open you need a view or good food. The ones without either are gone, so the ones that are left look like a trade. It's a pretty good rule for dinner, though: pick the place with the ugly view.
+? In which group would you expect to see this effect?
+* Everybody who was born in your town in May
+* A hundred people picked out of the phone book with a pin
+* Everybody who rides the same bus to work
+* Movies that got made because of a great script or a big star !
+# Only the last group was picked for having one thing or the other. In a group that nobody picked, two good things have no reason to push each other away.
+
+== off-or-all-over | 4 | number | Always Off, or All Over the Place
+> You've got two bathroom scales. The first one says you weigh five pounds more than you do, every single morning. The second one is right on average, but on Monday it's three pounds too high, and on Tuesday it's four too low.
+> Both of them are wrong, and not in the same way. The first one has a bias. It misses in the same direction every time, so once you know that, you can take off five pounds and it's perfect. The second one has noise. No single number is any good, but if you take ten of them and find the middle, you're close.
+> The cure for one does nothing for the other. Step on the first scale a hundred times, and you'll only be very sure of a wrong number. So when something keeps missing, ask: does it always miss on the same side?
+? Your friend always says that a trip will take two hours, and it always takes about three. What should you do with what he says?
+* Ask him three times, and use the average
+* Add an hour !
+* Stop asking him, because he's just guessing
+* Ask him how sure he is
+# He's off by the same amount every time, so he's as useful as a scale that's five pounds heavy. You don't need a new friend, you need to add an hour. If you asked him ten times, you'd get "two hours" ten times.
+? Three doctors look at the same X-ray and say three different things. On Friday, the first doctor looks at it again, and she says something else than on Monday. What would help the most?
+* Having several doctors look at it separately, and putting it together !
+* Finding out which one is usually too worried
+* Letting the doctor with the most experience decide
+* Taking the X-ray again with a better machine
+# They're all over the place, and one of them doesn't even agree with herself. That's noise, and more separate looks make it smaller. If they were all too worried in the same way, more looks wouldn't change a thing.
+? A company calls people on their home phones to ask what they think. Hardly anybody under fifty has one. "The numbers look strange," says the boss. "Call ten times as many people." Will that help?
+* Yes, because a bigger number is always more exact
+* Yes, if they call in the evening
+* No, because people don't tell the truth on the phone
+* No, because it'll miss the same people ten times as often !
+# It's off on one side, since it only reaches people with home phones. Ten times as many calls just makes you surer of the wrong answer. What helps is finding a way to reach the ones who are missing.
+? All of an archer's arrows land close together, about two feet to the left of the middle. What does she need?
+* A lot more practice
+* A target that's closer
+* To aim two feet farther to the right !
+* To take more time for every shot
+# She's really steady. She's just steady about the wrong spot. If the arrows were spread out all around the middle, then it'd be time for more practice.
+? Which of these gets better if you take ten readings and use the middle?
+* A thermometer that jumps up and down by three degrees !
+* A clock that's always four minutes fast
+* An empty scale that says two pounds
+* A friend who thinks everything costs half of what it does
+# The jumps go both ways, so they cancel out. The other three miss on the same side every time. You could look at that clock all day, and it'd still be four minutes fast.
+
+== two-ways-to-be-wrong | 4 | judgment | Two Ways to Be Wrong
+> A smoke alarm can fail in two ways. It can scream at your toast, or it can sleep through a fire. You'd like to get rid of both, and with that alarm you can't. Make it more sensitive, and it'll never miss a fire, and you'll hate breakfast. Make it less sensitive, and breakfast is quiet, and one night it's too quiet.
+> Nearly every yes-or-no decision works like that. There's the false alarm and there's the miss, and when you push one down, the other one comes up. Only a better alarm gives you less of both.
+> So don't ask how to avoid mistakes. Ask which of the two would be worse, and lean away from that one. With a fire, lean toward the toast. When you're about to accuse a friend, lean the other way.
+? You've picked a basket of mushrooms, and there's one you're not sure about. It's probably fine. What do you do with it?
+* Eat it, since it's probably fine
+* Throw it out, because one of the two mistakes is a lot worse !
+* Eat a tiny piece of it, and wait an hour
+* Ask somebody who's picked a lot of mushrooms if it looks okay
+# If you throw out a good one, you've lost a mushroom. If you eat a bad one, you could lose a lot more. "Probably" is plenty for a movie, and it isn't enough here. And some of the worst ones take a day before you feel anything.
+? "Better that ten guilty people go free than that one innocent person goes to prison." What's that sentence doing?
+* Saying that most people in court are innocent
+* Saying that courts should make fewer mistakes
+* Picking which mistake a court should lean toward !
+* Saying that prison doesn't help anybody
+# It knows that courts will get some of them wrong. It says which way to be wrong, and it even gives you a price: ten to one. Somebody who'd pick a different number is having the right argument.
+? Your email catches every bit of junk, and last month it also threw out a job offer. So you turn the filter down. What should you expect now?
+* More junk will get through !
+* Nothing will get lost anymore
+* It'll catch the same junk, and leave the rest alone
+* It'll get better by itself after a while
+# It's the same filter with the knob turned. You'll miss fewer good ones and get more bad ones. That's a fair trade if a lost job offer costs you more than ten ads a day.
+? A friend's been giving his things away, and he said something dark last night. He might just be tired. Asking him straight out if he's thinking about suicide would be really awkward. What does this tool say?
+* Wait until you're more sure, so you don't scare him
+* Ask somebody else what they think about it
+* Try to cheer him up, and watch how he does
+* Ask him today, because being wrong about it costs so little !
+# If you're wrong, you've had one awkward minute, and he knows that you care. If you're right and you didn't ask, there's no way to make up for that. Asking doesn't put the idea in anybody's head. If he says yes, stay with him, and call 988 together.
+? A bank's losing money, because some people don't pay back their loans. So it makes it a lot harder to get one. What goes up now, even if nobody at the bank notices?
+* How many people don't pay back their loans
+* How many good customers get turned away !
+* How much money each loan brings in
+* How long it takes people to pay it back
+# The bank can count every loan that went bad. Nobody counts the baker who'd have paid back every cent and never got the money. A miss is easy to overlook, because it doesn't show up anywhere.
+
+== the-wrong-hill | 4 | judgment | The Wrong Hill
+> You're out in thick fog, and you'd like to get to the highest place around. You've got a simple plan: with every step, go up. It works. After a while, every step you could take goes down, so you must be at the top.
+> You are, and it's a small hill. The mountain's across the valley. To get there, you'd have to go down first, and your plan won't let you.
+> Getting a little better every day is a good way to climb the hill that you're on. It can't tell you if it's the right one. A cafe can work on its soup for ten years, and never find out that people would drive an hour for its bread.
+> So once in a while, stop polishing and ask, "If I started over somewhere else, could I get higher?" And expect it to get worse before it gets better.
+? You type with two fingers, and you're pretty fast. With all ten you'd be faster in the end. What will the first two weeks be like?
+* A little faster every day
+* About the same as before
+* Slower than now, and that's the valley !
+* Faster at first, and then slower
+# Two fingers is your hill, and you're standing on top of it. Everybody who switches is slow and annoyed for a while. If you go by how it feels on day three, you'll go back to two fingers and stay there.
+? A shop tests tiny changes on its website: a bigger button, a different blue. It used to help. For a year now nothing's helped anymore. What would this tool try?
+* Much smaller changes, tested on more people
+* A completely different page, for a few months !
+* Going back to how the page was a year ago
+* No more changes, because it's as good as it gets
+# When every small step leads down, you're on top of something. That could be the mountain, and it could be a bump. You can only find out by trying something far away, and by giving it enough time to get through the valley.
+? Which of these is the best sign that you're on top of a small hill?
+* Things get a little better every time you change something
+* Everybody around you is doing it the same way
+* You're tired of it, even though it's still going well
+* Every small change makes it worse, and it's still not what you wanted !
+# If small changes still help, keep climbing. If they've stopped helping and you're happy, you may be done. It's when they've stopped and you're not happy that you should look across the valley.
+? When is it a bad idea to leave your hill, even if there's a higher one?
+* When you can't afford for things to get worse right now !
+* When people have gotten used to how you do it
+* When you don't know exactly how high the other one is
+* When it took you a long time to get up here
+# There's always a valley in between. If you've got two months of savings and it takes six to get across, wait, or pack more food. How long it took you to climb this one is gone either way.
+? Your band's sounded the same for nine years. Every show's a little tighter than the last one, and the same sixty people come. One of you wants to play three shows with completely new songs. What's the best thing to expect?
+* That the new songs will win people over on the first night
+* That the sixty people will like it just as much
+* That it'll be rough, and you won't know much till the third show !
+* That it's a mistake, because the old songs work
+# The first night will be worse than what you do now, because you've played the old ones four hundred times. Judge it on the third night. You can always go back to the hill you know.
+
+== how-much-should-it-move-you | 5 | number | How Much Should This Move You?
+> You left your friend a message two days ago, and she hasn't called back. Is she mad at you?
+> Ask two questions, not one. If she's mad, how likely is it that she wouldn't call? Say 9 in 10. And if she isn't mad? She's busy, she forgets, she's got kids. Say 6 in 10. So no call is only one and a half times as likely if she's mad. It should move you a little. If you thought there was a 1 in 10 chance before, it's now about 1 in 7.
+> What counts isn't how well something fits your idea. It's how much better it fits your idea than it fits the others. Something that would've happened anyway tells you nothing, however well it fits.
+? He smiled at you in the elevator. If he liked you, he'd smile nearly every time. But he smiles at everybody, nearly every time. How much should that move you?
+* A lot, since it's just what you'd expect if he liked you
+* Hardly at all !
+* The other way, since he does it to everybody
+* Somewhere in between, since he might like you
+# It fits "he likes me" really well, and it fits "he's friendly" just as well. So it can't tell those two apart. If he brings you soup when you're sick, and he doesn't do that for everybody, that should move you.
+? Your roommate comes home with wet shoes. On rainy days his shoes are wet 9 times out of 10. On dry days it's 3 times out of 100. How strong is that, as evidence that it rained?
+* Weak, because shoes can get wet in a lot of ways
+* It's 90 percent sure that it rained
+* You can't tell without knowing how often it rains
+* Very strong, since it's thirty times as likely on a rainy day !
+# Ninety against three is thirty to one. That isn't the same as being 90 percent sure, because you'd still have to know how likely rain was to begin with. In a desert you might think of a sprinkler. Anywhere else, take an umbrella.
+? You thought there was a 1 in 5 chance that your friends are planning a party for you. Then you find something that's four times as likely if there's a party as if there isn't. Where are you now?
+* About 50 percent !
+* About 80 percent
+* About 25 percent
+* About 95 percent
+# One in five means one to four. Four times as likely turns that into four to four, so it's even. It feels like more, because the thing fits so well. One more like that, and you're at 80.
+? You think that a coworker's about to quit. Which of these should move you the most?
+* She came in late on Monday, and again on Thursday.
+* She was quiet in the last two meetings.
+* She took home the pictures from her desk. !
+* She wore a really nice jacket yesterday.
+# Lots of people are late or quiet, and they stay for twenty years. Hardly anybody takes their pictures home if they're coming back. Look for the thing that would be strange if you were wrong.
+? "Guilty people sweat when you question them, and he was sweating," says the detective. Suppose that innocent people sweat just as often. What did the sweat tell him?
+* That the man's probably guilty
+* Nothing !
+* That the man's probably innocent
+* That he should ask him again when it's cooler
+# It would've happened either way. The sentence "guilty people sweat" is true, and it's only half of what you need. The other half is what innocent people do, and nobody thought to say it.
+
+== counting-it-twice | 4 | judgment | Counting the Same Thing Twice
+> Your aunt says that the new restaurant is terrible. So does your uncle, and so does your cousin. That's three people. Then you find out that only your aunt has been there. The other two heard it from her. You don't have three opinions. You've got one, with three mouths.
+> Evidence only adds up if it's separate. Five witnesses who talked it over before the police came are worth not much more than one. Ten websites that copied the same page are one website. Two friends who read the same article agree for one reason, not for two.
+> So before you count, follow each one back. "Where did you get that?" Keep going until you're talking to somebody who was there. Then count those.
+? You find four bad reviews of a toaster. All four say that it's "a total piece of garbadge," spelled just like that. How many reviews do you have?
+* Four, because it's four different names
+* Four, and that's enough to skip this toaster
+* Three, because one of them might be a mistake
+* One, and maybe not even that !
+# Four strangers don't misspell a word the same way by luck. It's one person, or one company that sells another toaster. Look for somebody who tells you what it did to their bread.
+? A doctor tells you that you need an operation, and you want a second opinion. When does the second one tell you the most?
+* When the second doctor hasn't seen what the first one wrote !
+* When the second doctor is older than the first one
+* When the two of them know each other well
+* When the second doctor works at a bigger hospital
+# If she reads his answer first, she's partly telling you what he thinks. If she comes to it fresh and says the same thing, now you've really got two. Tell her what hurts, and tell her the rest after she's done.
+? At the meeting, the boss says what she thinks of the plan. Then she goes around the table, and all eight people agree with her. How could she get a real count the next time?
+* Ask them how sure they are
+* Go around the table in the other direction
+* Have everybody write it down before anybody talks !
+* Ask the same eight people again in a week
+# After she's talked, she's hearing herself eight times. On paper, before the first word, she'd get eight people. She might even get a no, and that's the one she needs.
+? You've put your savings into five different companies, to be safe. All five build swimming pools in the same city. What have you really done?
+* Spread the risk over five companies
+* Made the same bet five times !
+* Picked a business that does well in the summer
+* Made sure that at least one of them will do well
+# One dry year, or one new law about water, and all five go down together. Five baskets don't help if they're all hanging on the same hook. You'd be safer with two that have nothing to do with each other.
+? "Everybody says that Dmitri's getting fired," says Paula. What's the best first step, before you believe it?
+* Ask five more people if they've heard it, too
+* Ask Dmitri how he's been doing lately
+* Watch if the boss treats him any differently
+* Ask Paula who told her, and then ask that person !
+# You might get to somebody who saw something. You might also end up at Gus, who was only guessing. If you ask five more people, you'll get five more who heard it from Gus.
+
+== loops | 5 | judgment | Loops
+> Hold a microphone too close to its own speaker. It picks up a tiny hum, and the speaker makes it louder. The microphone hears that, and it gets louder again. Two seconds later everybody's covering their ears. Nobody made a loud noise. The loop did.
+> Some loops feed themselves, so that small things get big. A shy boy gets left out, so he gets shyer, so he gets left out more. Other loops push back. When it gets warm, your heater turns itself off.
+> In a loop, "Who started it?" is a weak question, because each side is answering the other. A better one is, "Where could somebody cut it?" You don't need the one who started it. You just need somebody to move the microphone.
+? "I only nag because you never talk to me." "I only stop talking because you nag." Who's right?
+* Whoever can show that the other one started it
+* The first one, because it's worse not to talk
+* Both of them, so either one could stop it !
+* Neither one, because they're both making it up
+# It goes around and around, and each of them only sees the half that the other one does. You could look for the beginning for years. It's quicker if one of them does the next round differently, and says so.
+? Which of these is a loop that pushes back?
+* You eat until you're full, and then you don't want any more !
+* A rumor gets bigger every time somebody passes it on
+* One person runs for the door, so ten do, so a hundred do
+* A song gets played because it's popular, and that makes it popular
+# The more you've eaten, the less you want, so it settles down by itself. The other three get bigger because they got bigger. It's good to know which kind you're in before you wait for it to calm down.
+? A small shop has a slow month, so it lets one of its two workers go. Now the lines are longer, and some customers stop coming. So it's slower. What does this tool look at?
+* Whether they let the right one of the two go
+* Whether other shops in town are slow, too
+* Whether customers would wait if it was cheaper
+* Whether they could keep the worker through a slow month !
+# Each step makes sense, and together they close the shop. The place to cut it is where a slow month turns into worse service. That costs money right when there isn't much, and that's why hardly anybody does it.
+? You can't sleep. You start to worry that you'll be tired tomorrow, and that keeps you awake, and now you're more worried. What cuts the loop?
+* Trying harder to fall asleep
+* Getting up and doing something dull until you're sleepy !
+* Working out how many hours you'd still get
+* Finding out why you woke up in the first place
+# Trying and counting are both part of the loop. If you get up, you're not lying there watching yourself be awake. It's also what most sleep doctors tell people to do.
+? Your neighbor's grumpy, and he never says hello. So nobody says hello to him. You start to say "Morning!" to him every day, whatever he does. What are you counting on?
+* That he'll feel bad about how he's acted
+* That he'll tell you what's been bothering him
+* That a small good thing can feed itself, too !
+* That the other neighbors will see how nice you are
+# He's grumpy because nobody talks to him, and nobody talks to him because he's grumpy. You're moving the microphone. It might take a month, and it might not work, and it costs you one word a day.

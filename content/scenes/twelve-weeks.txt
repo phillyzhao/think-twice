@@ -1,0 +1,332 @@
+title: Twelve Weeks
+id: twelve-weeks
+region: insula
+role: friend
+level: 3
+minutes: 6
+skills: empathy, notice, candor, calm
+cast: thandi, clerk(Milo: he young apron)
+set: cafe, day
+notes: Miscarriage.
+whatif: In this one, you just got a new job.
+story: Thandi | 3
+logline: You can't wait to tell your friend Thandi your big news. Then she sits down, and she's got news, too.
+before: Thandi's one of your best friends. She's almost twelve weeks pregnant, and you're the only one she's told besides her husband, Marcus. This morning you got a job you've wanted for a really long time, and she's the first person you want to tell.
+goal: You want to be a good friend to her today, even with big news of your own.
+principle: Don't say "at least"
+why: After a miscarriage, people hear a lot of "at least." When you say it, you're kind of asking her to feel better so that you can. "I'm so sorry" is enough. After that she'll pretty much tell you what she needs, and it might not be what you'd think.
+takeaway: You didn't have to hide your news. You just had to let her have hers first.
+mission: Find out one hard date in a friend's life and put it in your calendar. When it comes, text them.
+ifthen: When I'm about to say "at least" | I'll stop and say "I'm so sorry"
+---
+
+== start
+SPARE THANDI
+rude hurt: Okay. Not today, please.
+huh confused: Sorry, what?
+nice tired: I know. Thank you.
+ask numb: I don't know. I really don't know.
+joke amused: Oh my god. You're the worst.
+off confused: What are you talking about?
+quiet neutral: You don't have to say anything. It's okay.
+--
+CLERK happy: So what are we celebrating?
+YOU: I got the job! And my friend Thandi's coming, and she doesn't know yet. She rewrote my cover letter like twice.
+CLERK excited: Oh, we're doing something. Leave it to me.
+[CLERK exit]
+[THANDI enter]
+[THANDI sit]
+[show papers table]
+> Here she comes, with a huge pile of files. She's a public defender, and she's always running late.
+{far_thandi} > You two haven't talked that much lately. You're still the one she told about the baby.
+(close THANDI)
+THANDI neutral: I have court at two, so I'm just gonna say this really fast, okay? I'm not pregnant anymore.
+THANDI neutral: It was gonna be twelve weeks on Friday. And I'm fine, it's fine, it's just, you're the only one I told, so.
+THANDI sad: Don't hug me yet, okay? I have to go see a judge. Can you just sit there?
+? She's lining up the sugar packets, and she's not looking at you. What do you do?
+* "What did the doctor say?" <ask>
+  ~ did they say why | do they know what caused it | how did it happen | what happened
+  = empathy 1, calm 1; thandi -1; +why
+  THANDI tired: They said it just happens. And I'm like, okay, but I had that glass of wine, and I carried that box up the stairs.
+  # It's not her fault, and they told her that. But she's been going over it all week, and now she's doing it again for you.
+* "When did it happen?" <ask>
+  ~ oh no, when | oh my god, when | how long ago | oh no. today?
+  = empathy 2, notice 1, calm 2; thandi +1; +when
+  THANDI numb: Wednesday. I was at work. I had a hearing at three, so I just went to the hearing.
+  # It's a short question, and it let her say how it really went. It also took her right back to Wednesday, and she's got a judge at two.
+* "At least it was early." <comfort>
+  ~ but you're okay, right | at least you know you can get pregnant | it happens to so many people | but you're healthy
+  = calm 1; thandi -3; +at_least
+  THANDI cold: Yeah, the nurse said that too. She said that like three times.
+  # You wanted to make it a little less bad. But when you say "at least," you're kind of telling her she should feel lucky, and she doesn't feel lucky.
+* Go sit on her side of the table. <comfort>
+  ~ I hug her | come here | I hold her hand | I move next to her | I put my arm around her
+  = empathy 3; thandi +0; +side
+  > She moves over to make room for you. Now she's holding a napkin under her eyes so nothing runs.
+  # Any other day, that's exactly what she'd want. But she's got a judge at two, and she's trying really hard not to cry before that.
+* "I'm so sorry, Thandi." <comfort>
+  ~ I'm sorry | oh thandi | oh no, I'm so sorry | that's awful | that's so sad, I'm sorry
+  = empathy 3, notice 2, calm 2; thandi +3; +sorry
+  THANDI tired: Thank you. The nurse kept going, "At least it was early."
+  # It's what people say, and it's still right. And she asked you to just sit there, so you said it from your side of the table.
+--
+{side} > You can see into the kitchen from over here. Milo is putting something on a plate, and he's looking for a lighter.
+{!side} > Behind you, somebody's laughing in the kitchen. You don't turn around.
+{when} THANDI numb: I won it, too.
+{sorry} > She takes a sip of your water.
+{why} THANDI tired: It was a really heavy box.
+{at_least} > She lines up the sugar packets again. They were already lined up.
+
+== lime
+[sound buzz]
+[show phone hand THANDI]
+[THANDI text]
+{side} > Her phone buzzes. You're sitting right next to her, so you both see it. There's a cartoon of a lime, and it says, "Your baby is the size of a lime!"
+{!side} > Her phone buzzes. She looks at it, and then she turns it around so you can see. There's a cartoon of a lime. It says, "Your baby is the size of a lime!"
+THANDI numb: It's this app I got, and every Monday it tells you how big it is. Like what fruit.
+THANDI amused: I tried to delete it, and it was like, are you sure? And I couldn't do it.
+? The lime's still on her screen. What do you do?
+* "You don't have to do it today." <comfort>
+  ~ you don't have to delete it | leave it, it's okay | it's okay to keep it | there's no rush
+  = empathy 2, calm 2; thandi +0; +kept
+  THANDI tired: That's what I said on Thursday.
+  # You were being gentle with her. But she's already tried to get rid of it, and it's going to buzz again next week.
+* "What comes after a lime?" <ask>
+  ~ what's next week | what was it last week | what fruit is it next | how big is that
+  = notice 2, candor 1; thandi -1; +kept
+  THANDI numb: Next Monday it's a peach. I looked.
+  # You were letting her talk about it, and that's usually a good idea. But she's been trying to get away from that lime all week.
+* "Give me your phone." <fix>
+  ~ give it here, I'll do it | let me turn it off | I'll delete it for you | let me do that for you
+  = notice 3, empathy 2, calm 2; thandi +2; +app
+  > It takes you a minute to figure out. Right before it lets you delete it, it asks you to rate the app.
+  THANDI amused: One star.
+  # It came out kind of bossy. But she's been trying to do that all week, and she couldn't. You did it in about a minute.
+* "Somebody should sue them." <joke>
+  ~ that's so messed up | you should complain | they should be ashamed | omg that's so cruel
+  = empathy 2, candor 1, calm 1; thandi +1; +sue
+  THANDI amused: Oh, I already wrote the whole lawsuit. In my head, in the shower. It's really good.
+  # That made her laugh a little, and she needed that. The lime's still on her phone, though.
+* "You guys can try again." <comfort>
+  ~ you're gonna have another one | it'll happen for you | next time | you'll have another one
+  = candor 1; thandi -3; +another
+  [THANDI turnaway]
+  THANDI cold: I wanted this one.
+  # You don't know that. And even if you're right, she's sad about this one.
+--
+{app} [hide phone]
+{app} > She puts her phone back in her bag.
+{kept} [show phone table]
+{kept} > She turns the phone over, so the lime's face down on the table.
+{sue} > She's almost smiling. Then the lime buzzes again.
+{another} > She looks out the window for a long time. You can't think of anything to say.
+{at_least & !another} > It gets quiet. She looks like she's about to tell you something else, and then she doesn't.
+{another} -> cake
+{at_least} -> cake
+[THANDI lean]
+[music tender]
+THANDI thoughtful: So Marcus keeps saying "it." Like, when it happened, since it happened. And I get so mad every time, and I don't even know why.
+? "The nurse asked if we had a name," she says, "and I had to go sit in the stairwell." She's been mad at Marcus all week. What do you say?
+* "What do you wish he'd say?" <ask>
+  ~ what do you want him to say | what should he say instead | what would help
+  = empathy 2, notice 1, calm 1; thandi +0; +wish
+  THANDI thoughtful: I don't know. Not "it." We had like three names.
+  # It's a good question, and she got pretty close to telling you something. But you were still talking about Marcus.
+* "Did you guys have a name?" <ask>
+  ~ was there a name | had you picked a name | what did you call the baby | did you have a name for the baby
+  = empathy 2, courage 1, notice 1; thandi +0; +asked_name
+  > She nods. She doesn't tell you what it was. She's looking up at the ceiling, and she's blinking a lot.
+  # It's a really good question, and some other day she'd probably love it. But she just told you what happened when the nurse asked, and she's got court at two.
+* "That's such a dumb thing for him to say." <validate>
+  ~ what is wrong with him | I'd be so mad | wow, marcus | who says that | ugh, "it"
+  = empathy 3, candor 3, notice 2; thandi +3; +named
+  [THANDI laugh]
+  THANDI amused: Thank you! It had a name!
+  THANDI amused: We just called it Peanut. I know, super original.
+  [THANDI cry]
+  THANDI crying: But if it was a girl it was gonna be Imani. We couldn't agree on a boy one. We were still fighting about it.
+  # It wasn't really fair to Marcus. But she's been mad all by herself, and you got mad with her. Then she told you the rest without you asking.
+* "He probably doesn't know what to say, either." <defend>
+  ~ he's sad too | he doesn't mean it like that | be patient with him | give him some time
+  = empathy 1, calm 1; thandi -1; +defended
+  THANDI annoyed: I know that. I live with him. I'm just telling you it bugs me.
+  # You're probably right about Marcus. But he's not here, and she was trying to tell you about her.
+* "Did you tell him?" <ask>
+  ~ talk to him about it | say that to him | have you told him it bugs you | you should tell marcus
+  = candor 2, empathy 1; thandi -1; +tell_him
+  THANDI tired: I'm telling you.
+  # It would probably help, some other day. Right now she just wanted to say it out loud to somebody.
+--
+{wish} > You're about to ask her what they were.
+{defended} > She goes back to her sugar packets.
+{tell_him} > She looks at the clock. She's got forty minutes.
+{asked_name} > She folds up a napkin until it's really small.
+
+== cake
+THANDI nervous: Is that guy looking at me? I feel like everybody in here's looking at me.
+[CLERK enter]
+[show cake hand CLERK]
+[sound applause]
+{named} > She's wiping her eyes with a napkin. And here comes Milo, out of the kitchen, with a piece of chocolate cake. There's a sparkler in it, and he got two other tables to clap.
+{!named} > Oh, no. Here comes Milo, out of the kitchen, with a piece of chocolate cake. There's a sparkler in it, and he got two other tables to clap.
+?9 Now they really are all looking, and Milo is on his way over with your cake. What do you do?
+{side} * Get up and stop him before he gets to the table. <act>
+  ~ I get up and stop him | I go meet him halfway | I head him off | I go over there and take it from him
+  = calm 2, notice 2, courage 1; thandi +1; +stopped
+  > You get there just in time. "Not now," you tell him. He looks at Thandi, and so do both of the tables. He tries to blow out the sparkler. It doesn't go out.
+  THANDI amused: Okay. Well, that was something.
+  # You could see it coming because you went and sat with her, and you were really fast. But when somebody stops a cake halfway, everybody wants to know why.
+* Put it out in your water. "That's mine. It can wait." <honest>
+  ~ that's for me, it can wait | I put the sparkler out | it's for me, not now, thanks
+  = candor 3, calm 2; thandi +0; +mine
+  CLERK excited: So I heard somebody's got some big news!
+  > It hisses. Everybody stops clapping at the exact same time.
+  THANDI amused: Okay. Well, that was something.
+  # You told the truth about the cake in about two seconds. But now it's really quiet in there, and everybody's looking at your table to see what happened.
+* "Thank you! You can put it right there!" <deflect>
+  ~ aww thanks, put it here | wow, thank you | oh my god, thank you | I smile and take the cake
+  = calm 3, notice 3, empathy 1; thandi +2; +waved
+  > He puts it down. You wave at the two tables, and they all go back to their food.
+  THANDI amused: Oh my god. How long does this thing go for?
+  CLERK embarrassed: Um. I don't actually know how to turn it off.
+  # It felt so wrong to say thank you for that cake. But she didn't want people looking at her, and nobody looks at a table where everything's normal.
+* "That's not ours." <lie>
+  ~ I think you've got the wrong table | it's for someone else | I think you want another table
+  = calm 1; thandi -1
+  CLERK confused: No, but you told me it was for you guys, remember?
+  > It's got "Congrats!!" on it, in icing.
+  # You were trying to protect her. But he knows you, she's a lawyer, and the cake says "congrats."
+*! Don't do anything. Just watch it go. <wait>
+  ~ say nothing | freeze | I just stare at it
+  = calm 2, notice 1; thandi +0
+  CLERK excited: So I heard somebody's got some big news!
+  > It goes for about forty seconds. Nobody says anything the whole time.
+  [THANDI laugh]
+  THANDI amused: Oh my god. How long does this thing go for?
+  # You froze, and anybody would. Forty seconds is a really long time to have a whole restaurant look at you, though.
+--
+[CLERK exit]
+[show cake table]
+{stopped} > You end up carrying the cake back yourself. There's nowhere else to put it.
+{mine} > Milo puts the wet cake down. "Sorry," he says, to both of you, and he goes.
+{waved} > Milo comes back with two forks. Then he gets out of there as fast as he can.
+{!stopped & !mine & !waved} > Milo leaves the cake on the table and gets out of there as fast as he can.
+[THANDI lean]
+THANDI thoughtful: Wait, is this the job? Did you get the job?
+GUT gush about it | play it down | say no | just say yes
+?key "Please say you got it," she says. "I need somebody to have a good day today." What do you tell her?
+* "It's nothing. It can wait." <minimize>
+  ~ forget about my news | it doesn't matter | it's not important | who cares about my thing | don't worry about that
+  = candor 1, empathy 1; thandi -1; +nothing
+  THANDI annoyed: I care! I rewrote that letter twice! Don't tell me it's nothing!
+  # You were trying to be nice. But she worked on that too, and she's allowed to be happy about something this week.
+* "I got it, but later. What was gonna happen Friday?" <ask>
+  ~ yeah but I wanna hear about you | I got it, but tell me about friday | later, you first | what were you gonna do friday
+  = candor 2, empathy 2, notice 1; thandi +1; +later
+  > She stops trying to smile.
+  THANDI sad: I was gonna drive to my mom's and tell her. I got her this mug that says Gogo on it, that's like Grandma. It's just sitting in my desk.
+  # You told her the truth, and you went right back to her. But she asked you for something good, and you asked her about the saddest thing there is.
+* "I got it. That was your letter, you know." <praise-work>
+  ~ yeah, and it's because of you | I got it, thanks to your letter | yes. you wrote that letter | you got me that job
+  = candor 3, empathy 2, notice 1; thandi +2; +yours
+  THANDI amused: I know it was. The one you wrote was so bad.
+  > She's laughing, and then she's crying, and then she's laughing again.
+  # That was really sweet, and it's true. She wanted to hear about your good day, though, and you kind of made it about her.
+* "I got it! They gave me everything I asked for! I start on the ninth!" <disclose>
+  ~ yes I got it! | they gave me everything I wanted | I start next month | oh my god yes!
+  = candor 3, empathy 3, notice 2; thandi +3; +told
+  [THANDI hug]
+  THANDI warm: That's so great. No, it is, it's so great. Come here.
+  > She hugs you for a long time.
+  # It probably felt awful to say it like that. But she asked you for one good thing, so you gave her the whole thing.
+{!mine} * "No. He's just a really nice kid." <lie>
+  ~ no, it's not that | he's just being nice | nah, nothing like that | no, I didn't get it
+  = calm 1; thandi -2; +lied
+  THANDI tired: You're such a bad liar.
+  # She knows. And now she also knows you don't think she can handle it.
+--
+{yours} > She takes some of the icing off the cake with her finger. That was the C in "Congrats."
+{later} > She looks at the cake for a while. She doesn't say anything else about the mug.
+{nothing} > She turns the plate around so the "Congrats!!" is facing you.
+{told} [THANDI sit]
+{told} > When she lets go, her eyes are all wet, and she's eating your icing.
+{lied} > She turns the plate around so you can read it. It says "Congrats!!"
+
+== two
+[hide papers]
+[THANDI stand]
+{at_least} THANDI sarcastic: You know you said "at least"? The nurse said it three times, so you're doing better than her.
+{named} THANDI neutral: Okay, I gotta go. How's my face? Can you tell I've been crying?
+{!named} THANDI neutral: Okay, I gotta go. Do I look normal? Like, can you tell?
+? You can. "And please say no," she says. "I don't have time to fix it." What do you say?
+* "No. You look great." <lie>
+  ~ you look good | you can't even tell | you look beautiful | no, you look fine
+  = empathy 3, calm 2, notice 2; thandi +2; +fine_face
+  THANDI amused: That was so fast. Thank you.
+  # It's not true, and she knows it's not true. But she didn't ask you how she looks. She asked you to help her walk in there.
+* "I can call the court for you." <fix>
+  ~ you can't go in there like this | let me call somebody | cancel it | you're in no shape to do this | don't go in today
+  = empathy 1, candor 1; thandi -1; +dont_go
+  THANDI stern: No, I'm going. I wanna go.
+  # Work's the one thing this week that she knows how to do. Let her go do it.
+* "It's kinda messed up on the left." <honest>
+  ~ your eyes are red | fix your left eye | a little, but you've got time | your mascara's running
+  = candor 3; thandi -1; +left_eye
+  THANDI anxious: Okay. Great. I'm gonna be thinking about that the whole time now.
+  # It's true, and most days she'd want you to tell her. But she said she can't fix it, so all she can do now is worry about it.
+* "I'm leaving soup on your porch Thursday." <act>
+  ~ I'll bring you dinner thursday | I'm dropping off food, you don't have to see me | soup on thursday
+  = notice 2, empathy 2; thandi +2; +soup
+  THANDI amused: What kind of soup?
+  YOU: I don't know yet. A good one.
+  # You picked the day and you picked the thing, and all she has to do is eat it. But she still doesn't know about her face, and she noticed you didn't answer.
+--
+{told & thandi>=12} -> lit
+{yours & thandi>=12} -> lit
+{thandi>=2} -> calendar
+-> coat
+
+== lit
+> She gets as far as the door. Then she comes back and starts eating your cake, standing up.
+{named} THANDI thoughtful: I couldn't even look at chocolate for like two months. Peanut hated it.
+{!named} THANDI thoughtful: This is actually really good. That's so annoying.
+{told} THANDI warm: The ninth. Okay. I'm putting that in my phone.
+{yours} THANDI proud: I'm putting that letter on my resume.
+[hide cake]
+> She eats the whole thing.
+{fine_face} > On her way out she sees herself in the napkin holder. "You said GREAT," she says.
+{left_eye} > She fixes her left eye in the napkin holder. It takes her like four seconds.
+{soup} > "Chicken," she says on her way out. "For the soup."
+{shes_fine:drive} THANDI warm: Okay. You wanna drive me? You can stay in the car.
+END She came back for the cake
+
+== calendar
+> She hugs you with one arm, because she's got her files in the other one.
+{told} THANDI warm: The ninth. No, I really am happy for you. I'm just gonna be a lot happier in like a month.
+{later} THANDI warm: And you owe me the whole job story. Just, like, not today.
+{nothing} THANDI warm: And congratulations, okay? It's not nothing.
+{lied} THANDI warm: And congratulations, by the way. I saw the cake.
+{yours} THANDI warm: And don't mess it up. I worked hard on that letter.
+[THANDI exit]
+{soup} > On Thursday you leave soup on her porch. It's gone by four o'clock.
+{dont_go} > At four she texts you one word. "won"
+{kept} > The next Monday she sends you a picture from the app. It's a peach. That's the whole text.
+{fine_face} [sound buzz]
+{fine_face} > At two-fifteen you get a picture from the bathroom at the courthouse. "you said I looked GREAT," she writes.
+{left_eye} > At four she texts you. "won. nobody even looked at my eye"
+{named} LATER: You figure out when the baby would've been due, and you put the date in your calendar. When it comes, in September, you text her, "Thinking about Peanut today." She writes back in under a minute.
+{!named} LATER: You figure out when the baby would've been due, and you put the date in your calendar. When it comes, in September, you text her, "Thinking about you today." She writes back in under a minute.
+END You remembered in September
+
+== coat
+> She leaves four dollars for a tea she didn't drink.
+THANDI neutral: It was good to see you. No, really, it was.
+{told} THANDI neutral: And good luck on the ninth, okay?
+{lied} THANDI neutral: And congratulations, by the way. I saw the cake.
+[THANDI exit]
+{soup} > On Thursday you leave soup on her porch, like you said. She texts you "thank you," and that's it.
+{dont_go} > At four she texts you one word. "won"
+{fine_face} > At two-fifteen you get a picture from the bathroom at the courthouse. "you said I looked great," she writes.
+{aisle_nine:forgave & !aisle_nine:owned} > She didn't say much after that day at the store, either.
+LATER: That Saturday you text her, "thinking about you." She writes back on Sunday night. "thanks," it says. It's not too late to call her and ask how she's doing.
+END She takes longer to text back

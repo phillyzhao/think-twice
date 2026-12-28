@@ -1,0 +1,274 @@
+title: The Dealership
+id: the-dealership
+region: parietal
+role: citizen
+level: 1
+minutes: 5
+skills: number, judgment, limits, calm
+cast: man(Rick: he suit), thandi
+set: bossoffice, day
+notes: none
+logline: You love this car, and the salesman's really nice. He keeps asking what you can pay a month.
+before: Your own car's eleven years old. One of the back windows won't stay up, so your daughter Dot's hairbrush is jammed in there to hold it. You've got a little money saved up, and you told yourself you were just gonna go look.
+goal: You want this car, and you don't want to pay a lot more for it than it's worth.
+principle: Ask the price, not the payment
+why: The first number somebody says pulls all the other numbers toward it, even when you know that's what's happening. And a monthly payment hides how many months there are. If you've got your own number for the whole thing, that takes care of both.
+takeaway: A monthly payment isn't a price. Ask what the whole thing costs.
+mission: Pick one thing you pay for every month. Multiply it by twelve, say it out loud, and see if you still want it.
+ifthen: When somebody asks what I can pay a month | I'll ask what the whole thing costs, out the door
+---
+
+== start
+SPARE MAN
+rude amused: Ha! Okay. I've heard worse before lunch.
+huh confused: Sorry, say that again?
+nice warm: Hey, I appreciate that. You're good people.
+ask warm: That's a great question. Let's circle back to that.
+joke happy: Ha! See, I like you.
+off confused: Okay, sure. So, about the car.
+quiet warm: Take your time. No pressure.
+--
+[MAN stand]
+[show photo table]
+(wide)
+MAN warm: What'd you think? Drives nice, doesn't it?
+> That's Rick. You just drove the blue one, and it's got heated seats. The sticker said $22,900. He sees you looking at the picture on his desk.
+MAN proud: That's my son, Anthony, he's eleven. He plays the trumpet, and he's terrible, he's so bad. I love that kid.
+MAN warm: Let's make this easy. What are you thinking for a monthly payment? What are you comfortable with?
+GUT say four hundred | ask what it costs | say I'm just looking | go sit in it again
+? He's got his pen out. What do you say?
+* "Four hundred. Not a dollar more." <comply>
+  ~ I don't know, like four hundred | maybe three fifty | I could do four hundred a month | what do people usually pay
+  = number 1, limits 1, judgment 0; man +1; +named
+  MAN happy: Four hundred! Yeah, we can definitely work with four hundred.
+  # You were being firm, and it felt good. But that's a monthly number, and he can get almost any car down to four hundred a month. He just has to add more months.
+* "I'm paying cash." <lie>
+  ~ I know how you guys work | I know all your tricks | I've got the money, so let's skip this | no games
+  = limits 2, judgment 1; man -2; +tough
+  MAN warm: Ha! Great, that saves us both some time.
+  # You've got a little money saved up, not twenty-three thousand dollars. It's a bluff, and he's been hearing it for nineteen years. And you still don't know what the car costs.
+* "It said twenty-two nine on the window." <deflect>
+  ~ how much is it total | I'd rather talk about the price | what does the whole thing cost | what's the price of the car
+  = judgment 3, limits 2, number 1; man +0; +asked_price
+  MAN amused: Oh, we'll get to that! I just wanna make sure we find something that fits your budget first.
+  # You talked about the car, and he talked about you. He was so nice about it that you almost didn't notice he never answered you.
+* "I'm just looking. I've got two more of these to drive today." <deflect>
+  ~ no, I'm just looking today | just browsing | not buying today | I'm only looking around
+  = limits 2, judgment 1; man +0; +looking
+  MAN warm: Yeah, no, of course! No pressure. Everybody's just looking.
+  # That works in a clothing store. He saw your face when you turned on the seat heater, so he's not worried.
+--
+
+== sheet
+[show papers hand MAN]
+{named} > He writes for a while. Then he turns the paper around so you can see it, and he circles something.
+{asked_price} > And then he just starts writing anyway. He turns the paper around, and he circles something, and it's not the price.
+{tough} > "Cash. Sure," he says, and he's still smiling. "I'll just show you what it'd be if you didn't." He writes for a while. Then he turns the paper around.
+{looking} > "While you're looking," he says, and he starts writing. After a while he turns the paper around.
+MAN proud: Three eighty-nine a month. That's it.
+{named} MAN happy: You said four hundred, so that's even less than you wanted to spend!
+{!named} MAN warm: That's like thirteen bucks a day. I mean, you spend that on lunch, right?
+> It's a form they print for everybody, and he filled in the blanks.
+LOOK 3 It looks pretty simple. What's on that paper that you should worry about?
+* "Tax and title, $1,603." @papers
+  # It's the biggest fee on there, so it looks like the bad one. But that's the state. You'd pay it anywhere.
+* "Term: 72." ! @papers
+  = notice 3; +saw_72
+  # That's months. That's six years. Dot's seven, so she's going to be thirteen.
+* "Good until 6 p.m. today." @papers
+  # That's printed on every one of them. It'll still be good on Saturday.
+* The $389, circled twice. ! @papers
+  = notice 3
+  # That's the part he wants you to look at. The price of the car isn't on there anywhere.
+* "Doc fee, $85." @papers
+  # It sounds made up, but it's printed right on the form. Just about every dealership has one.
+* "Environment Package, $1,195." ! @papers
+  = notice 2
+  # He wrote that one in. You don't know what it is, and you didn't ask for it.
+--
+[show papers table]
+CALC It's $389 a month for 72 months. How much is that all together? | 28008 ~50 | dollars
+right:
+  = number 3
+  > It's twenty-eight thousand and eight dollars. The sticker on the car said $22,900.
+wrong:
+  = number 1
+  [show phone hand]
+  > You do it on your phone, under the desk. It's twenty-eight thousand and eight dollars. The sticker on the car said $22,900.
+  [hide phone]
+  # 389 x 72 = 28,008. You can also do it in your head. 400 x 70 is 28,000, and that's close enough to know something's up.
+--
+MAN curious: So what are we thinking?
+? You'd be paying $28,008 for a $22,900 car. What do you say?
+* "Make it three fifty, and I'll think about it." <ask>
+  ~ can you do better | that's a bit high per month | what about 350 | lower the payment
+  = limits 2, number 0; man +1; +longer
+  MAN happy: You know what? Yeah, I think I can do that for you.
+  > He crosses out the 72 and writes 84.
+  # It feels like you won. But that's a whole extra year of payments, and it comes out to $1,392 more.
+* "So that's twenty-eight thousand dollars." <honest>
+  ~ that's 28,000 total | that adds up to five thousand more than the sticker | that's the real price
+  = number 3, judgment 3, limits 1; man +0; +said_total, +sharp
+  > You don't say anything after that. He looks down at the paper.
+  MAN nervous: Well, I mean, over the whole loan, yeah. If you wanna look at it like that.
+  # That number wasn't anywhere on the page. You said it, and then you got quiet, so he's the one who had to explain it.
+* "Throw in the floor mats, and we'll talk." <invite>
+  ~ what else do I get | can you add something | I guess that's normal | I do really like the seats
+  = limits 1, calm 1; man +1; +mats
+  MAN happy: You know what? Yeah, I think I can do that for you.
+  > He writes "floor mats" on the paper, and he puts a zero next to it.
+  # You got something out of him, and that feels like winning. Floor mats are about sixty bucks, though. The paper still says twenty-eight thousand.
+* "What's an Environment Package?" <ask>
+  ~ what is this extra fee | what are all these charges | I don't want the add-ons
+  = judgment 3, limits 2, number 1; man -1; +asked_package, +sharp
+  MAN embarrassed: Oh, that's, uh, it's like a sealant. And they put nitrogen in the tires.
+  YOU: Isn't regular air mostly nitrogen?
+  > He looks at it for a second, and then he crosses it out.
+  # You asked one question and it saved you twelve hundred dollars. Ask about every single line on there.
+--
+{said_total} > It stays quiet for a while. He clicks his pen a couple of times.
+{asked_package} > You read the rest of the paper really slowly. He watches you do it.
+{longer} > He slides the pen across the desk to you.
+{mats} > "They're the good ones," he says. "The mats."
+
+== ficus
+MAN thoughtful: Let me go talk to my manager. Let me see what I can do for you.
+[MAN exit]
+[show keys table]
+{said_total} [hide papers]
+> He leaves the keys to the blue one on the desk, right in front of you. You can see into the manager's office from here. There's nobody in it. Rick's over by the coffee machine, eating a sandwich.
+{said_total} > He took the paper with him, though.
+{asked_package} > You read the paper one more time. You can't find anything else to ask about.
+{longer} > The paper's still there, too. It's got a big 84 on it now, and the pen's right next to it.
+{mats} > The paper's still there, too, and he put the pen right on top of it.
+? He's been gone for twenty-two minutes. What do you do?
+* Take the keys, and see if Dot's booster seat fits in the back. <withdraw>
+  ~ go sit in the car again, just for a minute | I'll look at the car one more time | check out the back seat | take the keys and sit in it
+  = judgment 1, calm 2; +sat_again
+  [show keys hand]
+  > It'd fit. You sit down up front for a minute, too. The seat's still warm.
+  # It's a good thing to check. It's also why he left you the keys. The longer you sit in it, the more it's going to feel like it's already yours.
+* Write what you'd pay on the back of his card. <act>
+  ~ write down my own number | decide what I'll pay | set my limit | put my price on paper
+  = judgment 3, number 3, limits 2; +own_number
+  > "$22,000, out the door." It feels kind of rude. You leave it on the desk anyway.
+  # "Out the door" means everything, the tax and the fees and all of it. Up to now, every number in this room has been his.
+* Go get a coffee, and stand right next to him. <confront>
+  ~ I can see you | go find him at the coffee machine | hey, is he in there with you | tell him I can see the office is empty
+  = courage 2, candor 2; man -1; +caught
+  [MAN enter]
+  MAN embarrassed: Oh! Hey! He's, uh, he stepped out. He's thinking about it, though.
+  # You caught him, and it felt great. But now he's embarrassed, and you still don't have a number.
+* Call your friend Thandi. <invite>
+  ~ phone a friend | text someone | ask my friend what she thinks | talk me out of buying a car
+  = judgment 3, calm 2, limits 1; +called_her
+  {!far_thandi} [THANDI call]
+  {!far_thandi} YOU: Okay, talk me out of buying a car.
+  {!far_thandi} THANDI stern: Okay. Tell me the whole number. Not the month number.
+  {!far_thandi} > You tell her.
+  {!far_thandi} THANDI shocked: I'm sorry. How much?
+  {!far_thandi} [THANDI exit]
+  {far_thandi} [sound calling]
+  {far_thandi} > It rings five times, and then it's her voicemail. You guys haven't really talked in a while. You don't leave a message.
+  # You tried somebody who hasn't sat in it. She doesn't know about the seats. All she'd hear is the number.
+--
+
+== today_only
+[show keys table]
+{!caught} [MAN enter]
+[show papers table]
+{caught} > You both go back and sit down. He's got mustard on his tie.
+{!caught} MAN excited: You're gonna like this. I got him down to twenty-four nine, and he never does that, I'm serious. But it's gotta be today, cause he leaves at five.
+{caught} MAN embarrassed: Okay, so I'll just be straight with you. I can do twenty-four nine. But it's gotta be today, all right? It's the last day of the month.
+> Twenty-four nine is $24,900. That's two thousand dollars more than the sticker said.
+{asked_price} MAN warm: You wanted a price, right? There you go, that's a price.
+{tough} > "And I know, you're paying cash," he says. He says it really nicely.
+{looking} > "And you'd be done," he says. "You wouldn't have to go drive those other two."
+{named} > "And that still keeps you under four hundred a month," he says.
+{longer} > You look at the paper. It still says 84 months. Dot's going to be fourteen.
+{saw_72 & !longer} > You look down in the corner of the paper. It still says 72 months.
+{own_number} > He puts the paper down on top of his card. Then he sees what you wrote on it, and he moves the paper.
+{called_her & !far_thandi} > You get a text from Thandi. It says, "did you leave yet. LEAVE"
+{sat_again} > You can still kind of feel the heated seat.
+MAN warm: So what do I gotta do to get you in that car today? Seriously, just tell me.
+?key There's a whiteboard on the wall with everybody's sales on it, and Rick needs one more by tonight. What do you say?
+* "Twenty-three five, and I'll sign right now." <comply>
+  ~ twenty-three five and I'll sign | make it twenty-three five | I'll sign today for twenty-three five | twenty-three five and it's a deal
+  = number 1, limits 1, judgment 0; man +3; +bought
+  MAN happy: You know what? Yeah, I think I can do that for you.
+  > There's a bell on the wall. He goes over and rings it, and everybody in the place claps.
+  # You got him down fourteen hundred dollars, and you could feel it. But the window said twenty-two nine when you walked in. You paid six hundred dollars more than that, because it had to be today.
+* "I've gotta ask at home first." <deflect>
+  ~ my partner decides these things | I have to talk to my partner | I'll need to check | I can't just come home with a car
+  = limits 2, judgment 1; man +0; +excuse
+  MAN excited: Call them! Put them on speaker, I'll talk to them!
+  # You wanted somebody else to say no for you. He's happy to go to work on them, too.
+* Stand up. "Twenty-two, out the door. Call me." <withdraw>
+  ~ I'm going to go | that's my number, here's my phone number | no thanks, I'm leaving | call me if you can do twenty-two
+  = limits 3, judgment 3, calm 1; man +1; +gave_number
+  > You put the keys back on the desk. It's honestly pretty hard to let go of them.
+  MAN hurt: Whoa, hey, hey. Come on, sit down. I went to bat for you in there.
+  > You both look at the empty office. You tell him to have a good night, and you go.
+  # You gave him a real number, and then you stood up. He made you feel bad about it, and you kept walking anyway. That's when he started to believe you.
+* "I love it. I'm gonna go home and sleep on it." <honest>
+  ~ I really want it, so I'm going to sleep on it | I love it and I'm leaving | not today, but it's a great car
+  = limits 3, judgment 2, calm 1; man +2
+  MAN amused: Huh. Usually people just tell me they have to go let the dog out.
+  # You told him you want it, and you're still going home. You're allowed to do both.
+--
+{bought} -> bell
+{excuse} -> mint
+{sharp & own_number} -> call
+{sharp & gave_number & called_her} -> call
+-> sticker
+
+== call
+[set bossoffice evening]
+[MAN phone]
+[sound phone]
+> It's 4:50. You're sitting in your own car, with the hairbrush holding up the window. Your phone rings, and it's Rick.
+{own_number & !asked_package} MAN amused: I saw what you wrote on my card. I can do twenty-two four, out the door, and I took off the nitrogen thing.
+{own_number & !asked_package} > The nitrogen thing is that "Environment Package." It was $1,195 for air in the tires.
+{own_number & asked_package} MAN amused: I saw what you wrote on my card. Twenty-two four, out the door. That's the best I can do.
+{!own_number} MAN tired: Okay, look. Twenty-two four, out the door. And there's no manager, all right? It's just me.
+> "Out the door" means that's all of it, with the tax and the fees and everything.
+{said_total} MAN thoughtful: You know nobody ever adds it up? You're like the first person this month who actually added it up.
+{asked_package} MAN amused: And I looked it up. You were right about the air.
+LATER: You sleep on it, and he hates that. In the morning you want it a little less. On Thursday you buy it anyway, with a loan from your own bank. By Friday there's juice on the seats.
+END You got it for a lot less
+
+== sticker
+[set bossoffice evening]
+[MAN phone]
+[sound phone]
+> It's 4:50. You're sitting in your own car, with the hairbrush holding up the window. Your phone rings, and it's Rick.
+MAN tired: Okay, look, twenty-two nine, out the door. And there's no manager, all right? It's just me.
+{longer} > You ask him how many months that is. He's quiet for a second. "However many you want," he says.
+{mats} > "And you still get the floor mats," he says.
+{caught} > You ask if he's still got mustard on his tie. He says it was a good sandwich.
+{sat_again} > You already know you're gonna say yes. You knew it when you sat in it the second time.
+LATER: You take it. Twenty-two nine is what it said on the window when you walked in, and it took you four hours to get back there. By Friday there's juice on the seats.
+END You paid what it said on the window
+
+== bell
+[set street golden]
+[THANDI armscrossed]
+[sound bell]
+> You have a really great day and a half. Dot gets her hairbrush back. Then your friend Thandi comes over to see it. She walks all the way around it with her arms crossed.
+{!called_her} THANDI neutral: Well, it's blue.
+{called_her & !far_thandi} THANDI sarcastic: I texted you "leave." In capital letters. So this is great.
+{called_her & far_thandi} THANDI neutral: You called me. I saw it. I should've called you back.
+> "I got him down fourteen hundred dollars," you tell her. She doesn't say anything.
+THANDI curious: Okay, but how many months?
+{!longer} LATER: In the fourth year, the seat heater breaks. You've still got more than two years of payments left. Every month you get a text when the money comes out, and you think about Rick. You still kind of like him.
+{longer} LATER: In the fourth year, the seat heater breaks. You got the payment down to three fifty, so you've still got more than three years left. Every month you get a text when the money comes out, and you think about Rick. You still kind of like him.
+END You're still paying for it
+
+== mint
+[set carpark dusk]
+> He really does want you to call. It takes you another half hour to get out of there. You leave with a folder and a free pen. You told him you'd think about it, and he wrote that down.
+{sat_again} > You walk by the blue one on your way out, and you pat it on the hood. You hope nobody saw that.
+{called_her & !far_thandi} > You've got nine texts from Thandi. The last one's just a picture of a door.
+> You drive home in your old one. The window stays up the whole way.
+LATER: You never actually told him no, so Rick calls you on Tuesday, and on Wednesday, and on Saturday. On Saturday you tell him no. It takes about four seconds. "No problem!" he says. You can hear a trumpet in the background, and it really is terrible.
+END It took you till Saturday to say no

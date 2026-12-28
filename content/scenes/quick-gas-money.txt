@@ -1,0 +1,101 @@
+title: For Gas
+id: quick-gas-money
+region: orbital
+role: child
+level: 1
+minutes: 2
+quick: yes
+skills: notice, empathy, perspective
+cast: dad
+set: porch, golden
+notes: none
+logline: Your dad still gives you gas money. You make more than he ever did.
+before: You go over to your parents' most Sundays. Your dad was an electrician for forty years, and he fixed everything in that house. There's not much left to fix.
+goal: You want to head home, and you want to leave him happy.
+principle: Let him give you something
+why: It's nice to be given things. For a lot of parents it's even nicer to still be needed, and that comes up less and less. Taking the twenty is one way to say they are. Asking him to look at the car is another one.
+takeaway: He wasn't asking about the car.
+mission: Ask one of your parents, or somebody else older than you, to help you with something you could do by yourself.
+ifthen: When my dad asks how the car's running | I'll find something for him to look at
+---
+
+== start
+SPARE DAD
+rude cold: Watch your mouth.
+huh confused: What's that?
+nice embarrassed: Yeah, yeah, okay.
+ask neutral: How should I know?
+joke amused: Very funny.
+off confused: What are you talking about?
+quiet neutral: Well, say something.
+--
+[show money hand DAD]
+DAD neutral: Here. For gas.
+> You're on your way out the door, and he's got a twenty in his hand. It's always a twenty. It was a twenty when you were sixteen, too.
+{far_dad} > You two don't talk that much these days.
+? He's holding it out, and he isn't really looking at you. What do you say to your dad?
+* "I make good money now, Dad." <refuse>
+  ~ I don't need that | dad, come on, I've got money | I'm fine, really | put that away, I'm doing great
+  = notice 0, empathy 1, perspective 1; dad +0; +no
+  DAD neutral: Well, good for you. It's for gas.
+  # That's true, and he's proud of you. But he wasn't asking how much you make. He wanted to give you something.
+* "Take Mom out to lunch with it on Tuesday." <deflect>
+  ~ you keep it | get something nice for you and mom | spend it on yourself | buy mom some flowers
+  = notice 1, empathy 2, perspective 1; dad +0; +no
+  DAD neutral: We've got lunch, we've got a whole freezer full of lunch.
+  # That's a nice idea, and he's going to put that twenty right back in his wallet. He didn't want it to go to him.
+* Take it. "Gas went up, you know." <joke>
+  ~ thanks, dad | okay, thank you | I take the money | only twenty?
+  = notice 2, empathy 3, perspective 1; dad +2
+  DAD amused: Yeah, yeah. Go on, put it in your pocket.
+  # You took it. He's been doing this since you were sixteen, and you let him keep doing it.
+* "Are you two short this month?" <ask>
+  ~ are you guys okay for money | can you afford that | is everything okay with you two | how are your savings
+  = notice 0, empathy 1, perspective 0; dad -2; +no, +money
+  DAD cold: What kind of question is that?
+  # You were checking on them, and that's fair. But he was giving you money, and it came out like you think he can't.
+--
+[hide money]
+{no} > He puts the twenty back in his wallet. It takes him a while.
+> He walks you out to the steps. He already checked your tires this morning, and they were fine. He looked kind of disappointed.
+DAD neutral: So, how's the car running?
+> He asked you that at lunch, too. The car's fine.
+?key He's not going back inside yet. What do you say?
+* "You asked me that at lunch." <reflect>
+  ~ what's up, dad | do you want me to stay a little longer | is something wrong | are you okay, dad
+  = notice 2, empathy 1, perspective 1; dad +0
+  DAD embarrassed: Did I? Well, okay. Drive safe.
+  # You noticed, and you're right. But he'd have to tell you why he's asking, and he's never going to do that.
+* "It's been making this noise." <lie>
+  ~ there's this weird sound | can you listen to it real quick | something's rattling | would you check it before I go
+  = notice 3, empathy 3, perspective 2; dad +3; +noise
+  DAD curious: What kind of noise? Hang on, let me go get my flashlight.
+  # There's no noise. But he's really good at this, and now he's got a reason to be out here with you.
+* "The oil change is on Friday." <inform>
+  ~ I just had it looked at | I've got a guy for that | it's going in next week | the shop said it's good
+  = notice 0, empathy 0, perspective 1; dad -1
+  DAD annoyed: What are you paying them for that? I could've done that.
+  # You're on top of it, like a grown-up. But he was looking for something to do for you, and you told him somebody else has the job.
+* "The battery you put in is still going." <praise-work>
+  ~ it's fine, it's running great | that battery you put in still works | no problems, dad | good, thanks to you
+  = notice 2, empathy 2, perspective 1; dad +1
+  DAD neutral: Good. Okay, well, drive safe.
+  # That's true, and it was nice of you to remember who put it in. But he'd already asked you once. He knows how the car's running.
+--
+{noise & money} -> plenty
+{noise} -> hood
+
+== porch
+> He waves till you get to the corner. In the mirror you can see him checking the porch light. It works.
+END The porch light was fine
+
+== hood
+DAD thoughtful: Okay, so does it do it when you turn, or is it all the time?
+YOU: It kind of comes and goes.
+> It takes him an hour to find nothing. You stay for dinner.
+END It comes and goes
+
+== plenty
+DAD stern: And we've got plenty of money, by the way.
+> Then he goes to get the flashlight.
+END They've got plenty of money

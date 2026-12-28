@@ -1,0 +1,134 @@
+? It's 1:40 in the morning. Val's looking at you, and so is Dr. Amsel. What do you say?
+1 ~ I don't think Mom would want that. | No. She wouldn't want that, Val. | No. I don't think she'd want that. | mom wouldn't want this | let her go | no, don't do it
+2 ~ What happens if her heart does stop? | I just got here, and I don't know enough to say yes or no. Can you walk me through what it'd actually be like for her? Then Val and I can talk. | can u explain what that actually does | What happens to her if you do try? | I just got here and I'm trying to catch up, so before we answer, walk me through it. If her heart stops, what does starting it again look like for somebody this sick? | I don't know yet. Can you tell us what that would actually do to her? | what does that actually mean | what would you do to her | walk me through it
+3 ~ Yes, do everything for now. | Keep full treatment for tonight and we'll decide with the doctor in the morning. | yes | do everything | we want everything, like val said
+4 ~ what would you do | what if it was your mom | what do you think we should do
+DOCTOR calm: For somebody this sick? Honestly, not good. I can go through all of it with you.
+~ What are the odds it'd even work for her? | Val, honey, give us a minute. Doctor, what are her chances? | What are the chances it even works, at her age with pneumonia? | what are her chances | does it even work | is she gonna make it | what are the odds
+VAL afraid: Talk about what? She could die right now!
+~ Can we have a few minutes to talk about it? | idk can we wait | I don't know. I need a minute. | Val, you've been with her nine nights, I know you can't lose her. Let's just hear the doctor out. | Can Val and I have a few minutes and some straight information before we answer? | idk val can we talk first | can we have a minute | i don't know | i need to think | can we talk about it first
+VAL afraid: What's best for Mom is she doesn't die!
+~ We just want whatever's best for Mom. | whatever's best for mom | i just want what's best for her | we want to do the right thing
+DOCTOR calm: I don't think so. We're keeping her pretty comfortable.
+~ Is she in any pain right now? | is she in pain | does it hurt | is she hurting
+* You take your mom's hand. She doesn't wake up. Val and the doctor are still looking at you.
+~ look over at Mom and take her hand | walk over and hold Mom's hand | hold mom's hand | take her hand | squeeze mom's hand
+* You take Val's hand. She holds on really tight, and she doesn't take her eyes off you.
+~ i pull up a chair next to val and take her hand | hold val's hand | take val's hand | grab val's hand
+DOCTOR calm: There's nothing in her chart that she signed herself. That's why I'm asking you two.
+~ Did Mom ever fill out a living will or anything at the nursing home? | does she have a living will | did she ever sign anything | is there any paperwork
+
+? She's got her arms crossed, and she's looking right at you. What do you say?
+1 ~ Go eat something, I'll sit with her, and we decide in twenty minutes. | I offer to sit with Mom so Val can sleep, and we decide together at six. | go home and sleep | i'll stay with her, you go | take a break, val
+2 ~ I know I did. I'm not trying to take over. | You're right. You've been here and I haven't. | ur right im sorry | You're right. You've been here and I haven't. Now let's hear what she said about ribs. | yeah ik. im sorry val | I'm sorry. I should've come sooner. | I know. I wasn't here, and you were. I'm sorry you did this by yourself. | ur right i shoulda come sooner | i'm sorry | i should've been here | you're right, i was late
+3 ~ you decide | whatever you want, val | it's your call
+4 ~ Val, when's the last time you ate something? | Have you eaten anything real today? | did you eat | is that your dinner | do you want my sandwich
+VAL afraid: And you think I do? I don't want them to hurt her! I want her to be okay!
+~ I just don't want her to get hurt. | I did just get here, and I'm sorry you did this alone. I'm not saying let her die. I just don't want her ribs broken for something that probably won't work. | You're right, I got here yesterday and you've been eating pretzels out of a bag for dinner. I'm not trying to take this over, I just don't want her to hurt. | i don't want her to be in pain | i don't want them to break her ribs | i don't want to hurt her
+VAL cold: She'd want to be alive. That's what she'd want.
+~ You're right that I got here late. I still think we should figure out what Mom would want, not what we want. | what would mom want | it's about what mom wants | we should think about what she'd want | You're right, I did. You've been here the whole time. What do you think she'd want?
+VAL angry: You know what's not easy? Nine nights in that chair!
+~ It's not easy, and yelling at me doesn't change her blood pressure. | That's not fair, I had a job to do. | that's not fair | it's not easy for me either | i had to work
+VAL tired: Don't, okay? I can't do nice right now.
+~ You've taken such good care of her. She's lucky you're here. | We both love her, and nobody here is the bad guy. | you've done so much for her | we both love her | thank you for being here | you're a good daughter
+* She lets you, but she keeps her arms crossed.
+~ walk over and hug her | pull up a chair next to her and sit | i take off my jacket and put it around val's shoulders | hug her | sit down next to her | give her my jacket
+VAL tired: Long. Somebody comes in every two hours, and every time I think it's bad news.
+~ What's it been like, these nine nights? | what's it been like | how have the nights been | how are you doing
+VAL cold: I've been sitting for nine days.
+~ Let's both sit down and talk about it. | let's sit down | can we sit and talk | come sit with me
+DOCTOR calm: Yes. We'd do that no matter what you decide.
+~ Doctor, can we make her comfortable even if we don't do the chest stuff? | can you keep her comfortable | can you make sure she's not in pain | will she still get medicine
+
+? He quit talking, but he hasn't hung up. You can hear his TV. What do you say?
+1 ~ If you could do it over, would you still say yes? | Uncle Ray, do you ever wish you'd said no? | would you say yes again | do you regret it | are you sorry you did it
+2 ~ I know you love her too, Uncle Ray. This has to be about what Mom would want, though. Did she ever say anything to you about it? | Ray, I remember those nineteen days, you barely went home. Did Mom ever say anything to you about what she'd want? | Did Mom ever say anything to you about it, back then? | Tell us about the sandwiches. What did she talk about all those days? | did mom ever talk about it | what did mom say when carol was sick | did mom tell you what she wanted
+3 ~ We'll call you back, okay? | hey ray we gotta go | Thanks, Ray, go enjoy your show. | Thanks, Ray. We're gonna talk to the doctor and call you back. | take the phone off speaker and tell him good night | hey ray its late, we got it from here | good night, ray | we'll call you later | go to sleep, uncle ray
+4 ~ You loved Carol so much. You did what you thought was right. | you did all you could | you did the right thing | you took good care of her
+RAY tired: I don't know. She never really woke up. She never got to go home.
+~ Did Carol want it, or did you want it for her? | Uncle Ray, what was it like for her those nineteen days? | Ray, did she get to go home after any of those four times? | what was it like for carol | did carol want that | did she ever wake up
+RAY sad: Thank you. I sleep in the chair now, I don't like the bed.
+~ I'm so sorry about Carol, Uncle Ray. | I'm sorry about Carol, Ray. | I'm so sorry about Carol, I know how much you loved her. | i'm sorry about carol | i miss her too | i'm so sorry, uncle ray
+RAY stern: What's there to figure out? You just say yes!
+~ Uncle Ray, we haven't decided yet. | Thank you for calling. Val and I are still figuring out what Mom would want. | we don't know yet | we're still deciding | we haven't said yes
+RAY hurt: I know she didn't. I was there.
+~ Ray, that's not the same thing, and Carol didn't make it. | but carol died | it didn't work for carol | she didn't make it, ray
+RAY tired: Oh, I'm all right. I don't sleep much anyway.
+~ hey ray. how u holding up | Are you doing okay over there by yourself this late? | how are you doing | are you okay | why are you still up
+RAY tired: Okay. Good. That's good.
+~ You're right, Ray, we'll tell them yes. | we'll say yes | you're right, ray | okay, we'll do it
+* Nobody says anything. There's a commercial on Ray's TV, and you can hear him breathing.
+~ stay quiet and wait for Val to say something | say nothing | wait | just listen
+VAL tired: No, leave him on speaker. I wanna hear him.
+~ i take the phone off speaker and walk into the hall with it | take him off speaker | take the phone out in the hall | can i talk to him alone
+
+? Your mom said that to you, and nobody else heard it. What do you do?
+1 ~ get some sleep, val | go lie down | rest first, we'll talk later
+2 ~ Tell them what she said in the car. | tell val | I just remembered something. The night Carol died, Mom told me to never let them do that to her. I'm sorry, I forgot till right now. | Tell them. She said it, and they need to hear it. | tell val what mom said | Say goodbye to Ray and then tell Val straight out. | I'd say Val, I just remembered something, the night Carol died Mom was in my car and she said don't you ever let them do that to me. I swear I forgot till this second. | Get Val to sit down first, then tell her gently. | I tell them what she said in the car, exactly how she said it. | i take val's hand and say i just remembered something | she told me no. idk why i forgot | mom told me something once | she said don't let them do that to me | tell val about the car
+3 ~ never? not one time | she really never said anything | not even after carol
+4 ~ Ask Val if Mom ever said anything to her about Carol. | did mom ever tell you what she'd want | did she ever talk to you about this | what did mom say to you about it
+5 ~ Tell Dr. Amsel privately first. | Tell the doctor privately first and ask what it means for the form. | doctor, can i talk to you outside | tell just the doctor | talk to dr. amsel alone
+VAL nervous: I'm not going out there. What if something happens?
+~ Ask Val to come out in the hall with me. | take Val's hand and walk her out to the hall | I ask Val to step out in the hall with me so I can tell her something just between us. | come out in the hall with me | val, can we talk outside | can i talk to you alone
+* You don't say anything. Val looks over at you. "What?" she says.
+~ Keep it to myself for now and think. | Say nothing, she'll just think I'm making it up. | Keep it to myself for a minute till Ray hangs up. | I keep it to myself and let Val decide. | I wait until Ray hangs up before I say anything. | keep it to myself | don't tell anybody | say nothing | wait
+VAL tired: She wouldn't talk about it. Like, at all. Why?
+~ Val, do you remember how Mom was after Carol died? | Did Mom say anything to Ray after Carol died? | do you remember when carol died | how was mom after carol | did mom ever talk to ray about it
+VAL nervous: What? Why are you being like that?
+~ sit Val down and hold both her hands | I sit down by Mom and say we'll do right by her. | hold her hands | sit down with her | we'll do right by her
+DOCTOR calm: It can, yeah. If it came from her, that helps.
+~ Dr. Amsel, does something she said once, years ago, count? | does it count if she only said it | what if she told somebody | does it have to be in writing
+
+? She's asking you straight out. What do you tell her?
+1 ~ i don't want to say it wrong | i might be remembering it wrong | i don't want to speak for her
+2 ~ She told me in the car never to let them do that to her. | Yeah. The night Carol died. | ya she did | Yeah. Driving home the night Carol died she said, don't you ever let them do that to me. I swear I didn't remember it till just now. | Yes. The night Carol died, she told me not to let them do that to her. | yeah. in the car after carol | She did. I forgot until just now. | She told me don't you ever let them do that to me. So we don't. | I picked up this card and it came right back, I drove her home that night and she said don't you ever let them do that to me. I'm not making it up to win, Val. | She did say something, and it's not on you that you checked that box. You didn't know. | Yeah. The night Carol died, she told me don't you ever let them do that to me. | She did say something once, in the car. I forgot till just now, and I don't want you to think I'm making it up. | yea. she did. sit down ok | yes | yeah, she did, in the car | she told me not to let them
+3 ~ Not really, I'm not sure. | No, she never said anything. | no | not that i know of | i don't think so, what do you think
+4 ~ sort of, but she was upset | maybe, it was right after carol | she did, but i don't know if she meant it
+VAL nervous: Oh my god, just say it. What did she say?
+~ Sit down first, and I'll tell you. | Do you wanna hear it, even if it's not what you want? | Sit down, I'll tell you, and then we'll call the doctor in together. | Do you want to hear it now, or after you've slept? | sit down first | do you really want to know | you're not gonna like it | are you sure you wanna hear it
+VAL confused: That's Aunt Carol. What about her?
+~ hand her Carol's card | hand her Carol's funeral card and sit beside her | i hand her the funeral card and sit down next to her | give her the card | show her carol's picture | hand her the card from the funeral
+VAL confused: What does that mean? Did she say that?
+~ I think she'd want us both to be at peace with it. | she'd want us to be okay | she'd want us to agree | she wouldn't want us to fight
+VAL confused: Not really. She'd just get quiet. Why?
+~ Did she ever bring up Carol with you? | did she ever talk about carol | what did she say about carol | did she ever tell you about the nineteen days
+VAL ashamed: I didn't even read it! Why are you asking me that?
+~ Before I answer, did you check that box because you wanted it? | why did you check the box | did you want them to do everything | did you mean to check that box
+
+? Val's looking at your mom, and she's not saying anything. What do you say?
+1 ~ look how thin she is | she looks so small | look at her
+2 ~ she'd tell you to go home | she'd yell at you about that chair
+3 ~ what do you want | what are you hoping for | how do you feel about it
+4 ~ we should call nico | what about nico | let's ask our brother
+VAL sad: I'm not saying you made it up. I just don't get why she never told me.
+~ I'm not making it up, Val. I wish I was. | You're right to ask. I honestly forgot till just now. | i didnt make it up | I get why it sounds convenient. I didn't come in here to get it over with. I'd give anything to have her wake up and tell us herself. | Yeah, I invented a whole car ride, sure. | I know how it looks. I wouldn't lie about Mom. | i swear val she said it | I'm not trying to push you. I just remembered it. | You think I'd make that up to get out of here faster? | I get why it sounds convenient, I walk in a day ago and suddenly I've got a quote. But she was crying in my passenger seat when she said it, and I can't unremember it now. | You're not wrong to question it. You just want to be sure for her. | I get why that sounds convenient. I'd be suspicious too, but I swear she said it. | i know how it sounds. she rly said it | she really said it | i'm not lying | i swear | i know how it sounds
+VAL crying: I know. I just don't want her to go.
+~ I don't want to lose her either. | I don't want to stop on her. I want to stop them from hurting her, and those aren't the same thing. | I'm not trying to fight, I just want what Mom would want. | i don't want to lose her | i love her too | i don't want them to hurt her | i don't want to fight
+* She moves over a little so there's room for you. You both look at your mom.
+~ sit down on the floor next to her | stand next to her and look at Mom too | i go stand next to val and look at mom with her | stand next to val | go stand with her | sit down next to val
+VAL hurt: How am I supposed to forget it? You already told me.
+~ Fine, forget I said it. Do whatever you want. | forget it | never mind | do whatever you want
+DOCTOR calm: Take whatever you need. I just can't promise you how much time there is.
+~ Let's ask the doctor to give us ten minutes alone with Mom. | can we have a minute alone | can you give us some time | doctor, can you step out
+VAL sad: No. She always changed the subject.
+~ Did you ever hear her talk about those nineteen days? | did she ever talk about carol | what did she say about the nineteen days | did she tell you about the hospital
+VAL sad: I don't know. She'd probably tell us to stop whispering.
+~ What do you think she'd say if she could? | Val, what would she tell us right now? | What do you think she'd say, if she could? | What do you think she'd say if she could see us right now? | Do your mom voice. What would she tell us? | what would mom say to you right now | what would she say | what do you think she'd want us to do
+
+? There's one line on the form, and the pen's right there. What do you say?
+1 ~ We can both sign it. | Dr. Amsel, can it have both our names, and can we change our minds? | we can both sign it | Then we both sign it, and it's not just you. | Doctor, is there a line for two of us? | we'll both sign | let's sign it together | can it have two names on it
+2 ~ can we wait | can we do this tomorrow | does it have to be tonight
+3 ~ I'll sign it, you don't have to. | ill sign it | I'll sign it, so it's not on you. | Give me the pen, I'll sign it and you don't have to. | i'll do it | give me the pen | let me sign it
+4 ~ nobody's gonna blame you | it's not your fault | nobody will be mad at you
+VAL crying: I know. I know it's what she said. It's still my name on there.
+~ It's not you doing it. It's her. We're just saying what she wanted. | You're not the one doing anything to her. The pneumonia is. We're just telling them what she'd say, and we're saying it together. | You're not doing it. She did, we're just writing it down. | It's not killing her. Sign it, Val. | It's not you by yourself, it's me and you and what Mom said. She still gets the medicine and the oxygen, we're just not letting them break her ribs. | You're not doing anything to her. You're saying what she'd say, and I'm saying it with you. | its not on u ok, its mom sayin it | it's what mom wanted | you're not doing it, she is | we're just writing down what she said | just sign it, val
+VAL crying: Don't say that. I'm gonna start crying again.
+~ You're the best daughter she could've had. This is you taking care of her. | You've taken such good care of her, Val. | you're a good daughter | you've taken such good care of her | mom loves you | i'm proud of you
+VAL tired: I don't think more time's gonna help.
+~ You don't have to do it this second. | It's okay if you need a minute. | Do you want more time with it? | take your time | do you need a minute | there's no rush
+* You put your hand on hers. It's shaking. She doesn't pick the pen back up.
+~ put my hand over Val's on the pen | put my hand over hers on the pen | i put my hand over hers on the pen | hold her hand | put my hand on hers | take her hand
+DOCTOR calm: Yes. Any time. You just have to tell us.
+~ Doctor, can we change our minds later? | can we change our minds | what if we change our mind | can we undo it later
+VAL amused: Stop it. Don't make me laugh right now.
+~ She'd tell you to quit hogging the pen. | Let's ask Mom. Mom, no thank you, right? And did everybody eat? | mom would say hurry up | she'd ask if everybody ate | mom, what do you think

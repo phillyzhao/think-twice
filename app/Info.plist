@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleName</key><string>{{name}}</string>
+  <key>CFBundleDisplayName</key><string>{{name}}</string>
+  <!-- The game used to be called Understudy. The identifier stays, because saved progress is filed under it. -->
+  <key>CFBundleIdentifier</key><string>local.understudy.game</string>
+  <key>CFBundleExecutable</key><string>{{exe}}</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>{{version}}</string>
+  <key>CFBundleVersion</key><string>{{version}}</string>
+  <key>LSMinimumSystemVersion</key><string>13.3</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.role-playing-games</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+  <key>NSMicrophoneUsageDescription</key><string>So you can say your answers out loud. What you say turns into text on this Mac. It isn’t recorded and it isn’t sent anywhere.</string>
+  <key>NSRemovableVolumesUsageDescription</key><string>The part that plays the other person in Practice Your Own is on this drive.</string>
+  <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+  <key>NSHumanReadableCopyright</key><string>Everything runs on this Mac. Licenses are inside the app.</string>
+</dict></plist>

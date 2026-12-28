@@ -1,0 +1,390 @@
+title: The House on Alder Street
+id: the-house-on-alder
+region: orbital
+role: sibling
+level: 1
+minutes: 6
+skills: candor, perspective, number, limits
+cast: val
+set: livingroom, dusk
+notes: An inheritance after a father's death.
+logline: Your dad left your sister everything that's worth anything. You keep telling her that's great.
+before: Your dad died last month, and your mom's been gone a while. Your big sister Val lives ten minutes from him, so she's the one who took care of him for the last four years. You're half an hour away, and you didn't get out there much. Your son Cal starts college in August, and you still don't know how you're paying for it. Nobody in your family knows that.
+goal: You want to be honest with Val, and you don't want to lose her over a house.
+whatif: In this one, it's a few years from now, and both your parents are gone.
+principle: Say what it is before you talk about money
+why: A lot of fights about a will are really about feeling left out. Equal and fair can be two different numbers, and years of taking care of somebody for free should count for something. It's easier to do that math once somebody's said what's really going on.
+takeaway: She couldn't do anything about it until you told her what it was.
+mission: Find out what one person in your family does for somebody else in a normal week. Add up the hours, and tell them the number.
+ifthen: When I feel cheated by my family | I'll say what's really going on before I say what I'm owed
+---
+
+== start
+SPARE VAL
+rude hurt: Wow. Okay. We buried him like four weeks ago.
+huh confused: What?
+nice sad: Don't be nice about it. That makes it worse.
+ask tired: I don't know. He didn't tell me anything, I swear.
+joke amused: Okay, that's a little funny.
+off confused: What does that have to do with the house?
+quiet nervous: Can you say something? You're freaking me out.
+--
+[show letter table]
+[show coffee table]
+[VAL hugself]
+VAL nervous: I didn't know, okay? I swear to god, I didn't know. I found out the same time you did.
+> It's all in the lawyer's letter. Your sister Val gets Dad's house. Your brother Nico gets the truck. You get the lawnmower, and a whole paragraph about how to start it.
+{far_val} VAL nervous: You didn't pick up all week, so I thought you were mad.
+{close_val} VAL sad: You're the only person I wanted to call, and I couldn't call you.
+(close VAL)
+? She made you tea, and you've said "that's great" four times since you got here. What do you say now?
+* "So he never said anything? Not even at Christmas?" <interrogate>
+  ~ did you know | did you talk him into it | did he tell you why | did he ever say anything to you
+  = candor 2, perspective 0; val -1; +grilled
+  [VAL headdown]
+  VAL ashamed: I mean, he said he was gonna take care of me. I thought he meant the truck!
+  # She just swore she didn't know. So now it sounds like you don't believe her, and that's where she stops talking.
+* "I don't know, I'm not really okay with it. I don't even know why." <honest>
+  ~ I'm not okay with it | I'm upset and I don't know what about | it hurts and I can't explain it | I don't feel okay about this
+  = candor 3, perspective 2; val +2; +honest
+  [VAL sit]
+  VAL relieved: Okay. Thank you. Cause you keep saying it's great, and it was kinda freaking me out.
+  # You don't have it figured out, and you told her that. It's a lot easier for her than hearing "that's great" again.
+* "It's yours, Val. You were here." <validate>
+  ~ you deserve it | I'm happy for you | you did everything for him | you earned it
+  = candor 0, perspective 1; val -1; +fine
+  VAL tired: You keep saying that, but then you've got this look on your face.
+  # It's even true. But that's five times now, and she can see your face.
+* "The lawnmower, though." <joke>
+  ~ a lawnmower, val | he left me a lawnmower | with instructions and everything | I got the lawnmower
+  = candor 3, perspective 3; val +3; +mower
+  [VAL laugh]
+  VAL embarrassed: I know. I know! I read it like three times. Half choke, count to five, don't yank it.
+  # You said the thing you've both been thinking since you opened the letter. Now you're allowed to talk about it.
+--
+{mower} -> shed
+{fine} -> shed
+
+== log
+{honest} > You both sit there and look at the letter for a while.
+{grilled} > She doesn't look at you for a minute.
+[show book table]
+> There's a stack of notebooks by the lamp, so you pick one up. The whole time Val was taking care of your dad, she wrote everything down. His blood pressure, his pills, what he ate. Val does payroll for a living, so there's a time on the side of every page, too. In at 6:10, out at 8:15.
+> On one page in October it says, "Asked about Tuesdays." There's nothing after that.
+{!grilled} VAL embarrassed: The doctor wanted me to write everything down, and then I just, I don't know, I kept doing it.
+{grilled} VAL cold: Go ahead, read it. It's all in there, I didn't hide anything.
+VAL tired: You were here, what, like four times last year?
+YOU: Five.
+VAL sarcastic: Oh, sorry. Five.
+CALC She came over every night for four years, for about two hours each time. There are 365 nights in a year. How many hours is that? | 2920 ~40 | hours
+right:
+  = number 3, perspective 2; +did_math
+  > 2,920. You do it again, because that can't be right. It's right.
+wrong:
+  = number 0
+  > She watches you try to do it in your head, and then she just tells you. 2,920.
+  # 365 times 2 is 730 hours a year. Four years of that is 2,920.
+--
+? That's a full-time job for almost a year and a half, and she did it after work. What do you say?
+* "That's more hours than I spent with him since I moved out." <disclose>
+  ~ I barely saw him | I was never here | I feel awful that it was all you
+  = candor 2, perspective 1; val -1; +my_hours
+  VAL tired: Okay, but can it not be about you? Like, for one second?
+  # It's true, and it was hard to say. But she just let you read four years of her life, and the first thing you looked for was yourself.
+* "I would've taken Tuesdays. I wish you'd asked me." <defend>
+  ~ you never asked | why didn't you tell me you needed help | I would have come | I didn't know you needed me
+  = candor 1, perspective 0; val -3; +basket
+  [VAL turnaway]
+  VAL cold: I did ask you! I asked you in October, and you sent a fruit basket!
+  > You did. You sent a fruit basket.
+  # You really believed that until you said it out loud. It's in the notebook. "Asked about Tuesdays." You're who she asked.
+* "At twenty-five an hour, that's seventy-three thousand dollars." <inform>
+  ~ that's like seventy thousand dollars | somebody should've paid you for that | do you know what that's worth | that's a lot of money, val
+  = number 3, perspective 3; val +2; +rate
+  VAL annoyed: Don't. Don't do that, I'm not sending him a bill.
+  [show phone hand]
+  > She looks at the number on your phone anyway.
+  VAL thoughtful: Is that before taxes?
+  # She does payroll, so you said it in her language. Nobody's ever put a number on it for her before.
+* "I didn't know it was every night. I thought it was, like, Sundays." <honest>
+  ~ I had no idea it was that much | I didn't realize | I should have known how often you were here | nobody told me it was every night
+  = candor 3, perspective 2; val +2; +didnt_know
+  VAL tired: I told you it was a lot. I kept telling you it was a lot.
+  YOU: Yeah. You did.
+  # You didn't make an excuse. You just said you didn't know. She's been waiting four years for somebody in this family to notice.
+--
+-> lamp
+
+== shed
+[remember in_shed]
+{mower} > "And the lawyer charged him for that," you say. She's still laughing. "You wanna see it? Come on," she says.
+{fine} > She wipes off a table that's already clean. "Come on," she says. "Come get your lawnmower."
+[set backyard dusk]
+[show tools floor]
+> It's out back, in the shed. He taped the directions to the handle, too, in case somebody lost the letter.
+VAL playful: Okay, go ahead. Half choke.
+> You count to five and you pull the cord, and nothing happens. "You yanked it," she says.
+VAL tired: He could hardly walk out here last summer, and he still wouldn't let anybody touch it. So I'd sit on that bucket and do my payroll stuff, so he'd think I was just out here working.
+YOU: Every time?
+VAL tired: I was here anyway. I was here every night. You were here, what, like five times last year?
+> It was five.
+> Something's hissing in her pocket. She takes it out, and it's half of a baby monitor. The other half's still in there, next to his bed.
+VAL ashamed: I keep putting it in my pocket. I charged it last night and everything.
+? He died four weeks ago, and it's still on. What do you say?
+* "I should've been here, Val." <own>
+  ~ I'm sorry I wasn't here | I should have come more | you shouldn't have had to do this alone | I should've been the one
+  = candor 3, perspective 1; val +1; +should_have
+  VAL tired: Yeah. You should've.
+  # It's true, and you didn't dress it up. She's been waiting a long time to say that back to you. And now you're both looking at you, and that thing's still in her hand.
+* "We should've hired somebody for that." <fix>
+  ~ we could've gotten a nurse | why didn't we get somebody in | they've got people who do that | we should have paid someone
+  = limits 1, candor 1; val -2; +who_we
+  VAL cold: We? Who's we?
+  # You meant it nicely, that it was too much for one person. But there wasn't any "we." There was her, on a bucket.
+* "What could you hear on that thing?" <ask>
+  ~ what did you hear on it | could you hear him | what'd he sound like on there | what was on it all night
+  = perspective 3, candor 2; val +3; +heard_him
+  [VAL laugh]
+  VAL amused: The TV, mostly. And him, yelling at the TV. And then he'd go, Valerie, I know you're listening.
+  # You didn't tell her how you feel about it, and you didn't tell her to turn it off. She had four years of him in her pocket, and nobody's asked her about it.
+* "You were here every night?" <reflect>
+  ~ every single night | wait, every night | I thought it was like sundays | every night for four years
+  = perspective 2, candor 2; val +1; +every_night
+  VAL tired: I told you that. I kept telling you it was a lot, and you were like, wow.
+  # You really didn't know. She did tell you, though. "Wow" is what you said.
+--
+[set livingroom night]
+[show letter table]
+[show coffee table]
+[show book table]
+[VAL sit]
+{should_have} > You go back in. She makes more tea, and neither of you drinks it.
+{who_we} > "We," she says again, on the way back in. She's shaking her head.
+{heard_him} > You go back in, and she puts that thing down on the table. She leaves it on.
+{every_night} > You go back in. She turns that thing off on the way, and then she turns it back on.
+> There are four boxes in the hall, and they've got her name on them. She walks right past them.
+
+== lamp
+[light night]
+[music tender]
+{rate} [show phone table]
+{rate} > Your phone's still sitting there with 73,000 on it. Neither of you turns it off.
+{basket} > It was a big one. It had a pineapple in it. The card said, "Thinking of you."
+{my_hours} > She takes the notebook out of your hands and puts it back on the stack.
+{didnt_know} > She closes the notebook and puts it back on the stack, and she makes sure all the corners line up.
+> It's getting dark, and neither of you gets up to turn on a light. Your dad's chair is still in the corner, with duct tape on one arm.
+> You've got the bill from Cal's school in your coat. It's been in there since Tuesday.
+{honest} VAL sad: So do you know why yet?
+{!honest} VAL sad: So what is it? Cause I don't think it's the house. I don't think you even want the house.
+? She's really asking, and she's got all night. What do you tell her?
+* "I thought I had more time." <honest>
+  ~ I kept meaning to visit more | I thought there'd be another Christmas | I was going to come in the spring | I should've come more
+  = candor 2, courage 2; val +3; +more_time
+  [VAL cry]
+  VAL crying: Me too. I mean, I was here every single night, and I still thought I had more time.
+  # It's true, and she needed to hear it as much as you needed to say it. But it's not what's in your coat pocket.
+* "He could've told me himself. I had to hear it from a lawyer." <disclose>
+  ~ I wish he'd called me | he never said anything to me | I found out from a lawyer | why didn't he tell me himself
+  = candor 3, courage 2; val +3; +receipt
+  VAL thoughtful: I think he was gonna tell you at Christmas. There was this receipt in his coat, and he wrote a note on the back, and I didn't know what it meant till today.
+  VAL sad: And then you called, and you guys talked about your driveway for like an hour.
+  > You remember that phone call. You kept thinking, why is he still talking about the driveway?
+  # That's been bugging you all day, and now you know he tried. You still haven't told her about the other thing.
+* "I really wanted the truck." <joke>
+  ~ I'm just mad about the truck | it's the truck, val | nico can't even drive stick | what's nico gonna do with a truck
+  = calm 2, candor 0; val -1; +truck
+  VAL tired: Okay. You don't wanna tell me. That's fine.
+  # It's what you two always do, and an hour ago it would've worked. This time she put the jokes down and asked you.
+* "It's the money." <own>
+  ~ it's about money | I need the money | it's not the house, it's the money | I feel gross, but it's the money
+  = candor 3, courage 3; val +2; +money
+  > She doesn't look mad. She looks like she's adding something up.
+  VAL relieved: Okay. Okay, good. I can do money.
+  # You thought that was the worst thing you could possibly say. She does payroll. It's the first thing all night that she knows how to fix.
+--
+
+== ask
+{truck} > You drink your tea. It's cold. She's not going to ask you again.
+{money} > She's got a pen in her hand now, and she keeps clicking it.
+{receipt} [show receipt hand VAL]
+{receipt} > She goes and gets the receipt. It says, in his handwriting, "Val, house. Tell them why." He never wrote down why.
+{more_time} > She wipes her face with a dish towel, and then she wipes the table with it.
+{!in_shed} VAL embarrassed: So, um. I gave notice on my apartment. I did it like an hour after the letter came. I should've called you first.
+{in_shed} VAL embarrassed: You saw the boxes, right? In the hall? I know you saw them. I gave notice on my apartment, like, an hour after the letter came.
+> She sold her house after the divorce, and she's been renting ever since. A third of this one is about eighty thousand dollars. Cal's first year is thirty-one.
+{rate} > She turns your phone over, so she can't see the number.
+{basket} [show basket right]
+{basket} > That fruit basket's on the floor by the door. She keeps his mail in it now.
+{my_hours} > You want to say something about the five times. You don't.
+{didnt_know} > "Sundays," she says to herself. She shakes her head.
+{!in_shed} VAL nervous: Look, I can sell it. We can sell the house and split it three ways...
+{!in_shed} YOU: Val.
+{!in_shed} VAL nervous: No, I'm serious, I already looked it up. If that's what you want, just say it.
+{in_shed} VAL nervous: But I called this realtor guy. He could have a sign out front by Friday, and then we just split it three ways.
+{in_shed} YOU: You want to sell it?
+{in_shed} VAL nervous: No! I mean, I would. If that's what you want, just say it.
+{fine} VAL annoyed: And don't say it's great. If you say it's great one more time, I'm gonna scream.
+{grilled} VAL ashamed: I know you think I knew. I didn't know.
+{honest} VAL sad: You said you're not okay with it. So, like, what would make it okay?
+{mower} VAL embarrassed: I mean the whole thing. You can't just get a lawnmower.
+GUT let her keep it | take your third | tell her about Cal | say you're good
+?key She's got a realtor's number written on the back of the letter. What do you tell her?
+* "Keep it. Can I have his chair?" <comply>
+  ~ keep it, just give me the chair | I just want his chair | it's your house, but I want the chair | the chair, I want the chair
+  = candor 2, perspective 2; val +3; +chair
+  VAL shocked: That chair? That chair stinks! It smells exactly like him.
+  YOU: I know it does.
+  {money} VAL suspicious: You just said it was the money.
+  {money} > You tell her it's not that much money.
+  # You gave up eighty thousand dollars, and you asked for the one thing in here you do want. You didn't tell her about Cal. That's going to be your problem.
+* "Cal starts college in August, Val." <disclose>
+  ~ I need money for cal | we can't pay for college | it's cal, he got in and we can't afford it | I'm broke, val
+  = candor 3, courage 3; val +1
+  VAL confused: I know. I already bought him towels.
+  YOU: We can't pay for it.
+  VAL annoyed: Are you serious? Why didn't you say that, like, an hour ago?
+  # It's embarrassing, and you said it. She's not mad that you need it. She's mad that you've been sitting here saying "that's great."
+* "Okay. Sell it, and let a lawyer split it three ways." <boundary>
+  ~ yes, sell it | let's split it three ways | I want my share | we should get a lawyer
+  = limits 1, candor 0; val -4; +lawyer
+  VAL cold: Okay. Wow. Well, his number's on the letter.
+  # She offered, and you're allowed to say yes. But you didn't tell her why you need it, and she just found out you don't trust her to split it.
+* "We're good. We just redid the kitchen." <lie>
+  ~ it's all yours | I don't need anything | don't worry about me | we're fine, keep it
+  = candor 0, perspective 2; val +0; +nothing
+  VAL suspicious: Nothing? You don't want anything? At all?
+  {money} VAL suspicious: You just said it was the money.
+  # It sounds really nice, and it's not true. She asked you straight out, and now you're both pretending.
+--
+{lawyer} -> fees
+{chair} -> sundays
+{nothing} -> fine
+
+== number
+{basket} VAL cold: You know I asked you for help like one time? In four years, I asked you one time.
+{basket} > You know. You sent a fruit basket.
+{who_we} > "You know who paid for his pills?" she says. "Me." She's still mad about that "we."
+{truck} > "So it wasn't the truck," she says.
+{more_time} > She moves the box of tissues over to your side of the table.
+{receipt} [hide receipt]
+{receipt} > She puts the receipt back in the envelope, and she gets a pen.
+VAL tired: Okay. So how much is it?
+? You've never said the number out loud to anybody but your {husband}. What do you tell her?
+* "Ten thousand. I can do the rest." <minimize>
+  ~ ten would help | could you do ten | just ten, we've got the rest | I only need ten thousand
+  = calm 1, candor 1, limits 1; val +1; +ten
+  VAL relieved: Okay. Ten. Okay, that's not that bad. I thought you were gonna say, like, thirty.
+  > You laugh.
+  # You can't do the rest. You looked at her face, and you picked a number she'd be okay with.
+* "Eighty thousand. That's my third." <boundary>
+  ~ my third | eighty thousand | I want what would've been mine | my share, eighty
+  = limits 2, candor 1; val -3; +eighty
+  VAL cold: It's not your third. He didn't leave you a third.
+  # Maybe he should have. But he didn't, and a minute ago you were asking her for help, and now you're telling her what she owes you.
+* "Thirty-one thousand." <honest>
+  ~ thirty-one | the first year is thirty-one thousand | I need thirty-one thousand dollars | it's thirty-one a year
+  = candor 3, number 3; val +2
+  VAL shocked: For one year?
+  [show envelope table]
+  > She turns the lawyer's envelope over and starts writing on the back.
+  VAL thoughtful: Okay. So I could borrow that. Like, against the house.
+  # You told her the real number, and you didn't make it sound better. She does payroll. She knows what to do with a number.
+* "I'll figure it out. I wanted you to know, that's all." <withdraw>
+  ~ never mind | we'll figure it out | forget it | pretend I didn't say that
+  = candor 0, calm 1; val -2; +forget
+  VAL annoyed: No, no, don't do that. You can't tell me and then take it back.
+  > You say you'll figure it out. You say it about three different ways.
+  # You got scared, and that's the worst part of asking anybody for money. Now she knows, and she can't do anything about it.
+--
+{forget} -> fine
+{eighty} -> check
+{ten} -> ten
+{basket} -> check
+{who_we} -> check
+
+== loan
+[music hopeful]
+> She fills up the whole envelope. If she borrows it now, she's done paying it off when she's sixty.
+VAL stern: This isn't like a present, okay? You're mowing the lawn. Every Sunday, I'm serious.
+{in_shed} YOU: Half choke.
+{in_shed} VAL amused: Count to five.
+{!in_shed} VAL thoughtful: Did you read this thing about the mower? It's like, half choke, count to five, don't yank it. And the lawyer charged him for that!
+{rate} VAL playful: And I'm taking the seventy-three out of it.
+{my_hours} > She writes "every Sunday" on the envelope, too, and she does the math on that.
+{my_hours} VAL playful: That's like a hundred hours a year. You'll catch up.
+{did_math} VAL thoughtful: Two thousand nine hundred and twenty. Did you seriously do that in your head?
+{in_shed} > Before you go, she goes in his room and unplugs the other half of that monitor. It takes her a while to come back out.
+{more_time} > Before you go, you both stand there in front of his chair for a minute.
+LATER: On Sunday you let yourself in and you mow her lawn. When you come back in, Val's asleep on the couch. The papers from the bank are on the fridge, under a magnet. You do her dishes and let her sleep.
+END She borrowed it against the house
+
+== ten
+> She writes you a check right there at the table, for ten thousand dollars. It's pretty much everything she's got in the bank, and she doesn't tell you that.
+{in_shed} > She helps you get the lawnmower in the back of your car. "Don't yank it," she says.
+{basket} VAL tired: Don't send me anything, okay? No fruit.
+[VAL exit]
+> The other twenty-one goes on a loan and two credit cards.
+{rate} > You think about the seventy-three thousand, too. You never brought that up again.
+LATER: That Sunday Cal goes over there to get his towels, and he tells her what the school really costs. She does the math on a napkin. Then she drives over to your house, and she doesn't call first.
+END You only asked for ten
+
+== sundays
+[music hopeful]
+> It takes the two of you twenty minutes to get the chair out the front door. You tie it down in the back of your car, and Val checks the rope twice.
+VAL stern: Okay, don't lean all the way back in it, cause it'll flip you over. I'm serious. It got me at Easter.
+{in_shed & !heard_him} > She takes that monitor out of her pocket and looks at it. Then she goes in and unplugs the other half, the one by his bed.
+{heard_him} > She picks that monitor up off the table and looks at it. Then she goes in and unplugs the other half, the one by his bed.
+{did_math} VAL thoughtful: Two thousand nine hundred and twenty. Did you seriously do that in your head?
+{my_hours} > "Now you can catch up on your hours with him," she says. She means the chair. She's sort of kidding.
+[VAL exit]
+> That night you and your {husband}, Remy, fill out Cal's loan papers at the kitchen table. All thirty-one thousand, and that's one year. You've got to move the chair to get to the printer.
+{basket} > That week a fruit basket shows up at your house. The card says, "Just kidding. Love, Val."
+LATER: On Sunday Val comes over and sits in the chair. You put the game on, and she's asleep in ten minutes. Cal's loan papers are still on the printer. You put them in a drawer before she wakes up.
+END You got his chair
+
+== check
+{eighty} > She says she'll see what the bank says, and then she walks you out.
+[VAL exit]
+> It takes a while. The lawyer has to put the house in her name first, and then the bank has to say yes. You text her twice, and she writes back "working on it."
+{in_shed} > You send her a picture of the lawnmower in your garage. She puts a thumbs-up on it.
+[show envelope table]
+{eighty} > Then there's a check in the mail, and it's not for eighty. It's for thirty-one. She must've looked it up, and she made it out to the school.
+{!eighty} > Then there's a check in the mail. She made it out to the school.
+{basket} > There's a card in there with it. "Thinking of you," it says. That's what yours said.
+{who_we} > There's a card in there with it. "From all of us," it says. It's just her.
+[VAL call]
+VAL neutral: Did you get it?
+YOU: Yeah. Val, thank you.
+VAL cold: It's for Cal.
+END She sent the money
+
+== fine
+> She walks you out. You tell her it was great to see her.
+{in_shed & !heard_him} > You can hear that monitor hissing in her pocket the whole way to your car.
+{heard_him} > You can still hear that monitor hissing on the table when you go out the door.
+{more_time} > She hugs you for a really long time. Then she says she's got work in the morning.
+{fine} VAL tired: See, you're doing it again.
+{!fine} VAL tired: Okay, drive safe. Text me when you get home.
+[VAL exit]
+{my_hours} > On the way home you add it up again. Five visits. You were home by dinner every time.
+{forget} > She calls you on Wednesday about Cal. You let it ring. She doesn't leave a message.
+{receipt} > You keep thinking about that receipt. "Tell them why."
+{basket} > That week a fruit basket shows up at your house. There's no card.
+LATER: That Friday you drive by your dad's house after work, and the light's on. You pull over at the corner. You text Val, "that was so nice the other night!!" She puts a heart on it. The light's still on when you leave.
+END You both keep saying it's fine
+
+== fees
+[VAL exit]
+> It takes fourteen months to sell the house and split everything up. All the lawyers are really nice. Cal has to wait a year.
+{receipt} [show receipt table]
+{receipt} > She mails you your dad's papers, and that receipt from his coat is on the bottom. "Val, house. Tell them why."
+{didnt_know} [show book table]
+{didnt_know} > She mails you the notebooks, too, all four years of them. There's no letter.
+{rate} > Her lawyer asks for seventy-three thousand dollars off the top, for taking care of him. You know where she got that number. She doesn't get it.
+[VAL call]
+VAL cold: You'll have your money by Friday.
+YOU: Where are you living now?
+VAL cold: Like, by work. It's fine.
+[VAL exit]
+> You get a check for your third, minus what the lawyers took. It pays for two years of college. The lawnmower's in your garage, and you can't get it to start. Val knows how. You don't call her.
+END You got your third

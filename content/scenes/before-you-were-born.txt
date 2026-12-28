@@ -1,0 +1,370 @@
+title: Before You Were Born
+id: before-you-were-born
+region: auditory
+role: child
+level: 2
+minutes: 5
+skills: empathy, notice, calm, focus
+cast: dad, mom
+set: porch, night
+notes: A child sent away to an institution, who died there many years ago.
+logline: Your dad's fixing his porch light. Then he says a name you've never heard, like you'd know who that is.
+before: Your dad's 72. He was an electrician for forty years, and he still won't pay anybody to fix anything. He'll talk about your car all day, but he's never told you or your sister Val much about when he was a kid. Tonight he called and asked if you could come over and hold the flashlight.
+goal: You want to find out who that is, and your dad's not a talker.
+principle: Ask one small thing, then wait
+why: When somebody's telling a story for the first time, keep the questions small and leave a lot of room in between. If you have a big reaction, they start looking after you, and that's the end of the story.
+takeaway: He could talk about it as long as you kept it small.
+mission: Ask an older relative about one thing in the house they grew up in. After each answer, count to five before you say anything.
+ifthen: When someone starts telling me something they've never told me | I'll ask one small question and then wait, even if it feels too long
+---
+
+== start
+SPARE DAD
+rude stern: Hey. Watch your mouth.
+huh confused: What? Speak up, I can't hear you.
+nice embarrassed: Yeah, okay. All right.
+ask neutral: How should I know?
+joke amused: Ha. Okay, wise guy.
+off confused: What's that got to do with anything?
+quiet neutral: You still there?
+--
+[DAD reach]
+[show tools floor]
+DAD annoyed: No, no, no, you gotta hold it where I'm looking. You're holding it where you're looking.
+{did_nico_drinks & !nico_drinks:told_mom} DAD annoyed: I would've asked your brother, but I guess his battery's dead again.
+{far_dad} DAD neutral: You don't have to stay for the whole thing, I just need somebody to hold the light.
+> You've been holding that flashlight wrong since you were six. He's up on the ladder with a screw in his teeth, and there's a moth.
+DAD amused: Ha, look at this guy go. Oh, man, Dennis would've loved that, he used to laugh at those things till he couldn't breathe.
+?9 You don't know anybody named Dennis. Your dad's still looking at the wires. What do you do?
+* "Dennis who?" <ask>
+  ~ who's Dennis | who is that | I don't know a dennis | who's that
+  = notice 2, empathy 2; dad +1; +asked
+  > He takes the screw out of his mouth and looks down at you for a second.
+  DAD neutral: My brother. Hey, hand me that little screwdriver, would you?
+  # He checked your face before he answered. You looked okay, so he told you. Then he went right back to work.
+* "He laughed at moths?" <reflect>
+  ~ why moths | he thought moths were funny | what's so funny about a moth | he liked moths?
+  = notice 3, empathy 2, calm 1; dad +2; +moths
+  DAD amused: Oh, anything, moths, the vacuum, it didn't matter. That was my brother.
+  > He says it like you already knew that.
+  # You picked the easy part. He got to stay up there with the moth, and he told you the rest by himself.
+* "Dad, you're on the top step." <inform>
+  ~ careful, dad | you're not supposed to stand up there | watch your step dad | let me go up there and do that
+  = empathy 1; dad -2; +fussed
+  DAD annoyed: I'm fine, I was doing this before you were born.
+  > He does two more screws, and he doesn't look at you.
+  DAD neutral: That was my brother. Dennis.
+  # You're right about the step. But he'd just said a name nobody in your family ever says, and you talked about the ladder.
+*! Keep the light on the wires. <wait>
+  ~ say nothing | I just wait | I hold the flashlight still | stay quiet
+  = calm 3, notice 2; dad +2; +waited
+  > He takes the screw out of his mouth and puts it in his shirt pocket.
+  DAD neutral: That was my brother. Dennis.
+  # You didn't jump on it and you didn't stare at him. He got to say it while he was looking at something else.
+--
+{asked} > You hand him the screwdriver. You've known him your whole life, and he's never said he had a brother.
+{moths} > You didn't. In your whole life, he's never said he had a brother.
+{fussed} > You put the light back where he needs it. He's never said he had a brother. For a while it looks like that's all you're getting.
+{waited} > You've known him your whole life. He's never said he had a brother.
+{asked} -> upstairs
+{fussed} -> upstairs
+
+== shoes
+(two DAD)
+DAD neutral: My parents sent him away when we were kids.
+DAD neutral: I was nine and he was six, and they told us it was a school. It wasn't a school, it was one of those state homes. So we all drove up there on a Sunday and dropped him off, and then we just, you know, we went home.
+> A state home was a big hospital where they used to send disabled kids to live.
+DAD neutral: He had the wrong shoes on, though. I remember that.
+?type They dropped his little brother off and drove home without him. What do you say?
+* "The wrong shoes?" <ask>
+  ~ what do you mean, the wrong shoes | whose shoes | what shoes | which shoes were they | how come he had the wrong shoes on
+  = empathy 3, notice 3; dad +3; +shoes
+  DAD thoughtful: They were my shoes. He was always getting in my stuff and putting my shoes on.
+  DAD thoughtful: So I'm in the back seat in my socks and I'm going, where are my shoes, and he's got them on. And my dad goes, just leave it, leave it, so he went in there with my shoes on.
+  # Out of that whole day, that's what he told you. So you asked about it.
+* "And you had to ride all the way home without him?" <comfort>
+  ~ god, dad, you were nine | I'm so sorry dad | that's awful | that must have been a long ride home
+  = empathy 2; dad -1; +brakes
+  [DAD shakehead]
+  DAD embarrassed: No, no, no, it's fine, it was sixty years ago. Hey, did you ever get those brakes looked at?
+  # You felt it, and he heard you feel it. So now he's making sure you're okay, and you're talking about your brakes. He'd told you which part he could talk about.
+* "Up where?" <ask>
+  ~ where was it | where did they take him | what was the place called | how far was it | where'd you guys drive to
+  = notice 2, empathy 2; dad +2; +where
+  DAD neutral: Oh, it was up past Millbrook. It's all condos now, and you know what they want for one of those? Half a million bucks.
+  # That's an easy one, and he can answer it with his back to you. He's still talking.
+* "On a Sunday?" <ask>
+  ~ why a sunday | it was a sunday | you drove up there on a sunday | on a sunday, really
+  = notice 1, empathy 1; dad +0; +sunday
+  DAD neutral: Yeah, after church. My mother made sandwiches for the car.
+  # You asked about a detail, too. But he'd told you which part he remembers, and it wasn't what day it was.
+* "What was he in there for?" <interrogate>
+  ~ what was wrong with him | why did they send him away | was he sick | what was the matter with him | did he have a disability
+  = notice 1; dad -3; +wrong
+  DAD cold: There was nothing wrong with him. He was just slow to talk, that's all.
+  # You were only wondering why. But it came out like Dennis did something, and he's heard it like that his whole life.
+--
+{wrong} -> shut
+{shoes} -> screw
+{sunday} -> screw
+{brakes} > You tell him the brakes are fine. Then nobody talks for a minute.
+{where} > He tells you which exit it was. He hasn't been up there in fifty years, and he still knows the exit.
+-> wires
+
+== upstairs
+[remember mom_asleep]
+[sound door]
+[MOM enter]
+MOM warm: I'm going up. Don't let him fall off that thing, honey.
+[MOM exit]
+> She goes in. He just holds on to that wire till her light goes off upstairs.
+DAD neutral: She doesn't know about him, you know. I never got around to it.
+? They've been married forty-four years. What do you say?
+* "You want to tell her now? I could go get her." <fix>
+  ~ let's go tell her together | you should tell her | I'll go get mom | tell her tonight
+  = empathy 1; dad -2; +go_get_her
+  DAD annoyed: No, no, let her sleep. Hold the light up.
+  # You meant well, and maybe she should know. But he waited for her light to go off before he said it.
+* "Does Val know?" <ask>
+  ~ did you tell val | does nico know | am I the only one who knows | who else knows
+  = notice 2, calm 2; dad +1; +does_val
+  DAD neutral: Nobody knows. I don't know why I said it. It was that moth.
+  # That's an easy one, so he answered it. Now you know you're the first person he's ever told.
+* "I won't say anything." <comply>
+  ~ I won't tell her | it stays out here | okay, I won't mention it | I'll keep it to myself
+  = calm 3, empathy 3; dad +3; +our_secret
+  > "Good," he says. He goes back to the wire. Then he stops again.
+  # He told you something, and then he waited to see what you'd do with it. You didn't do anything with it, so there's more.
+* "Forty-four years, Dad?" <confront>
+  ~ how could you not tell mom | you never told mom? | she'd want to know | forty-four years and you never said a word
+  = notice 1, empathy 1; dad -2; +forty_four
+  DAD stern: Well, what was I gonna say?
+  # Anybody would've said that. But he's never told a single person, and the first thing he heard was that he's in trouble for it.
+--
+{forty_four} > He does two more screws. You figure that's it.
+{go_get_her} > You hold the light up. You figure that's it.
+{does_val} > The moth's still going around and around. He watches it.
+DAD neutral: I was nine and he was six, and they told us it was a school. It wasn't a school, it was one of those state homes. So we all drove up there on a Sunday and dropped him off, and then we just, you know, we went home.
+> A state home was a big hospital where they used to send disabled kids to live.
+{our_secret} -> screw
+{does_val} -> screw
+
+== wires
+DAD thoughtful: There was nothing wrong with him, you know. He was just slow to talk, and the doctor told them to send him there, so they sent him there.
+[DAD reach]
+> He needs both hands for the next part. He's got a wire in each one, and he can't see them without your light.
+HOLD 12 It's too dark to see his face. Can you keep the light on the wires? | You kept the light on the wires. | You moved the light. | Point it at his face
+held:
+  = calm 3, focus 3; dad +2; +steady
+  DAD neutral: So I went up there one time, I was nineteen, and I'd built him a radio, you know, in a cigar box, and it worked and everything. And I wore a tie. I don't know why I wore a tie.
+  # You were both looking at the wires, so he could just say it.
+left:
+  = calm 1, focus 1; dad +0
+  [DAD flinch]
+  > You move the light up to see if he's okay. He squints and turns his head.
+  DAD annoyed: No, the wires, the wires. Keep it on the wires.
+  DAD neutral: Anyway, so I went up there one time, when I was nineteen, because I'd made him a radio, in a cigar box.
+  # You wanted to make sure he was all right. But this is hard enough for him without a flashlight in his face.
+--
+
+== letter
+DAD neutral: And the girl at the desk looks him up in the book, and she goes, didn't anybody call you guys?
+DAD neutral: So he'd been dead for two years already. He got pneumonia, and they sent us a letter, and my mother had it in the kitchen drawer and she never said anything.
+? He puts his hand down for the big screwdriver. What do you do?
+* "It was in the kitchen drawer the whole time?" <reflect>
+  ~ how could she not tell you that | she had the letter for two years? | that's unforgivable | how do you do that to your own kid
+  = empathy 1; dad -3; +mad
+  DAD stern: Hey, she did what the doctor told her to do. They said go home, don't visit, have another one, that's what they told everybody back then.
+  # You only said it back to him. But it's his mother's drawer, so now he's busy sticking up for her.
+* "What'd you do with the radio?" <ask>
+  ~ what happened to the radio | did you keep the radio | where's the radio now | did you bring it home
+  = empathy 3, notice 2; dad +3; +radio
+  DAD thoughtful: Oh, there was this other kid, he was just sitting on the stairs, so I gave it to him. He had it up to his ear and it was backwards. He didn't care. He was so happy with that thing.
+  # He was standing there at nineteen, holding a radio. He can tell you about the radio.
+* Give him the screwdriver. <comply>
+  ~ hand it to him | say nothing | I pass it up to him | I just give it to him
+  = calm 3, empathy 3; dad +2; +gave_it
+  > He takes it, but he doesn't do anything with it.
+  {steady} DAD thoughtful: You know, I had to borrow that tie. I got it from the guy next door, I forgot about that.
+  {!steady} DAD thoughtful: You know I wore a tie up there? I had to borrow one from the guy next door, I forgot about that.
+  # He asked you for a screwdriver, so you gave him a screwdriver. You didn't rush him, and there was a little more.
+* Put your hand on his boot for a second. <comfort>
+  ~ touch his foot | pat him on the leg | hold on to his ankle | I put my hand on his leg
+  = empathy 2; dad -1; +boot
+  DAD annoyed: Hey, hey, I'm on a ladder here.
+  # It's what you'd do if he was sitting next to you. But he's six feet up with a wire in his hand, and he asked you for a screwdriver.
+--
+{mad} > He doesn't say another word until the light's almost done.
+{radio} > He's smiling a little. Then he remembers the light.
+{gave_it} > He looks at the screwdriver like he forgot what it was for.
+{boot} > You get him the screwdriver. He puts the next screw in, and he doesn't look down.
+-> lit
+
+== screw
+[remember dud]
+{shoes} > He's still got one wire in his hand. He hasn't done anything with it for a while. Then he drops a screw.
+{sunday} > He tells you what was on the sandwiches. Then he drops a screw.
+{mom_asleep} > You don't say anything. Then he drops a screw.
+[DAD kneel]
+> He has to come down for it. So now you're both on your knees on the porch, going over the boards with the flashlight.
+DAD neutral: We went up there one time after that, for his birthday. He was seven. They told us not to, but my mother wanted to.
+DAD neutral: And when it's time to go, he gets in the car. He just gets in the back seat, on his side, and he won't get out. So my dad goes, get your brother out of the car.
+DAD thoughtful: So I got him out.
+? He's feeling around under the bench for that screw. What do you do?
+* "Here it is. It was under the mat." <fix>
+  ~ I found it | got it, here's your screw | I hand him the screw | is this it, dad
+  = notice 1, calm 1; dad +0; +found_it
+  > "Oh, good," he says. He takes it, and he gets right back up on the ladder.
+  # You were a big help. But he could only tell you that while he was looking for something, and you found it.
+* "How'd you get him out?" <ask>
+  ~ what'd you tell him | what did you say to him | how did you do it | what did you do
+  = empathy 3, notice 3; dad +3; +race
+  DAD thoughtful: I told him I'd race him to the door. He loved that. So he took off, and I got back in the car.
+  # It's a small question, and it's the one he's been walking around with. He could answer it with his head under a bench.
+* "Your dad made you do that?" <reflect>
+  ~ how could he ask you to do that | what kind of a father does that | why didn't he do it himself | you were ten
+  = empathy 1; dad -3; +mad_at_him
+  DAD stern: Hey, he had to drive. My mother couldn't even talk. Somebody had to do it.
+  # You were on his side. But that's his father, so now he's busy sticking up for him.
+* Keep looking for the screw. <wait>
+  ~ say nothing | I keep looking | stay quiet and look for it | I move the light over a little
+  = calm 3, notice 2; dad +2; +cake
+  DAD thoughtful: And we forgot to give him the cake. It was on the floor in the back, so it was just sitting there the whole way home.
+  # He wasn't done, and he could tell you weren't going to make a thing out of it.
+--
+{race} > "He was winning, too," he says. He's got the screw in his hand. He's had it for a while.
+{cake} > He finds the screw. He wipes it off on his shirt, and he keeps wiping it off.
+{mad_at_him} > He finds the screw himself, and he gets back up on the ladder.
+[DAD stand]
+[DAD reach]
+DAD tired: And then he got pneumonia, when he was fourteen. They sent us a letter, and my mother put it in the kitchen drawer and never said anything. I was nineteen when I found out.
+> You hold the light, and he does the last couple of screws.
+-> lit
+
+== shut
+> Then he quits talking. For a couple of minutes, all you can hear is the screwdriver.
+DAD cold: Anyway, he died. He got pneumonia, he was fourteen. That's it, that's the whole thing.
+? He's got his back to you. What do you do?
+* "Sorry. I said that wrong." <apologize>
+  ~ sorry, I didn't mean it like that | my bad, that came out wrong | sorry dad | I shouldn't have put it like that
+  = empathy 3, calm 1; dad +3
+  DAD tired: No, I know. How would you know? I never told anybody.
+  # You took back the one part you got wrong, and you didn't ask him for anything else. He's not mad anymore.
+* "What was he like?" <ask>
+  ~ tell me about him | did you ever get to see him again | what kind of kid was he
+  = notice 1, empathy 1; dad -1
+  DAD annoyed: I told you what happened. Get the light up here, I can't see.
+  # He'd just said that's the whole thing. You really want to know, but right now it's one more question.
+* "Okay, forget I asked." <withdraw>
+  ~ we don't have to talk about it | you don't have to tell me, dad | it's okay, never mind | sorry, forget it
+  = empathy 2; dad +0
+  DAD neutral: Okay.
+  # You were letting him off the hook, and he took you up on it. He might've gone on if you'd just waited.
+* Keep the light where he needs it. <wait>
+  ~ say nothing | just hold the flashlight | stay quiet | I let him work
+  = calm 3, empathy 2; dad +3; +steady
+  DAD thoughtful: I made him a radio. I was gonna bring it up there and give it to him, and I waited too long.
+  # You stopped asking, and that's when he told you something.
+--
+
+== lit
+{!dud} [light evening]
+{!dud} > He turns the bulb, and the porch light comes on. Now you can see each other.
+{dud} > He turns the bulb, and nothing happens. He turns it some more. "Huh," he says.
+[DAD stand]
+{!dud & !mad & !wrong} DAD embarrassed: Well. There you go. Eleven dollars for that bulb, can you believe that?
+{dud & !mad_at_him} DAD amused: Eleven dollars for that bulb, and it's a dud.
+{mad} > He checks it twice. He still hasn't looked at you.
+{mad_at_him} > He takes it out, and he looks at it, and he doesn't look at you.
+{wrong} > He squints at it. Then he squints at you.
+{fussed} DAD smug: And look at that, I didn't fall off.
+{!dud} > He folds up the ladder. Then he just stands there holding it.
+{dud} > He folds up the ladder. You've got the flashlight pointed at the floor, so you can't really see his face.
+(close DAD)
+DAD thoughtful: I always figured I'd go get him, you know, once I was old enough. You think he knew that?
+GUT say yes | say I don't know | hug him | change the subject
+?key He's asking you if Dennis knew he'd come back for him. What do you say?
+{shoes} * "I don't know. He had your shoes, though." <honest>
+  ~ he had your shoes on | well, he had your shoes | I don't know but he had your shoes with him | he kept your shoes
+  = empathy 3, notice 3, candor 1; dad +3; +his_shoes
+  > He doesn't say anything for a long time.
+  DAD thoughtful: Yeah. He did. They didn't even fit him.
+  {dad>=8} DAD neutral: Hang on, stay right there a second.
+  # You didn't tell him something you can't know. You gave him back something he told you, and he hadn't thought of it like that.
+{!shoes} * "I don't know, Dad. I hope so." <honest>
+  ~ I don't know | I really hope he did | I hope he knew | I have no idea, I hope so
+  = empathy 2, candor 3; dad +2; +hope
+  > He nods.
+  DAD tired: Yeah. Me too.
+  # You could've just said yes. He'd have known you were being nice. This one he believes.
+* "Yeah. I think he knew." <lie>
+  ~ of course he knew | he knew, dad | I'm sure he did | yes, definitely
+  = empathy 3, calm 1; dad +1; +said_yes
+  DAD neutral: You never met him.
+  > But he nods.
+  # You can't know that, and he knows you can't. He could tell why you said it, though.
+* "I mean, you were a kid, Dad, what were you gonna do, steal a car?" <minimize>
+  ~ it wasn't your fault | you were only nine | there's nothing you could've done | that wasn't up to you
+  = empathy 2; dad -1; +a_kid
+  DAD stern: Well, I wasn't a kid the whole time. I mean, I had a car when I was seventeen.
+  # You wanted to take it off him. But he's gone over this for sixty years, and he's already been to that one.
+* "Did you ever tell him you'd come back?" <ask>
+  ~ did you ever say that to him | how do you feel about it
+  = notice 1; dad -2; +threw_it
+  DAD annoyed: I'm asking you.
+  # Usually it's good to ask. But he never asks you anything, and tonight he did, and he got a question back.
+--
+{his_shoes & dad>=8} -> cigar_box
+{our_secret & hope & dad>=8} -> cigar_box
+{dad>=3} -> garage
+-> works
+
+== cigar_box
+[music hopeful]
+[DAD exit]
+> He leaves the ladder right there and goes in the house. You can hear him going through a drawer, really quietly, so he doesn't wake up your mom.
+[DAD enter]
+[DAD sit]
+[show photo hand DAD]
+[remember photo]
+> He comes back out with an old cigar box, and there's a picture in it.
+{radio} DAD neutral: That's not the one with the radio, that kid's got that one.
+> It's two boys sitting on some steps. The little one's laughing so hard he's blurry.
+DAD warm: Look at his feet, those are my shoes. He was always taking my shoes.
+YOU: What's he laughing at?
+[DAD laugh]
+DAD amused: Oh, God. If I burped. That's all I had to do. I'd do it in church, real quiet, and he'd just lose it, and my mother would have to take him outside.
+{moths & !dud} > The moth's back. It keeps hitting the new bulb, and you both sit there and watch it.
+{!moths & !dud} > He holds the picture up to the new bulb, so you can see it better. Then he looks at it himself for a while.
+{dud} > You hold the flashlight on it, and he looks at it for a long time. He doesn't tell you you're holding it wrong.
+END He showed you his brother
+
+== garage
+> You help him carry the ladder back to the garage.
+{a_kid} > He's annoyed with you for about half the driveway, and then he gets over it.
+{mad} DAD stern: And don't go being mad at my mother, okay? She kept that letter till she died.
+{mad_at_him} > "And don't go being mad at my father," he says. "He sat out in that car for an hour when we got home."
+{!mad & steady} DAD warm: You did pretty good with that light tonight.
+{!mad & !mad_at_him & !steady} DAD amused: You never could hold a flashlight.
+{race} > "He was really fast, you know," he says, halfway there. "For a little guy."
+{cake} > "It was chocolate," he says, halfway there. You have to think about it for a second. He means the cake.
+{his_shoes} > Halfway there he stops and looks down at his own shoes for a second.
+{hope} > On the way he puts his hand on your shoulder. He never does that.
+{said_yes} DAD neutral: You don't know that, though, I mean, if he knew.
+{said_yes} YOU: No.
+{where} > There's a road map on the wall in there. He puts his finger on it, up past Millbrook, and then he takes it off again.
+DAD neutral: He'd be sixty-nine.
+> He turns off the garage light, and you two go in and eat something.
+END He told you one more thing
+
+== works
+[DAD exit]
+{!dud} > You put the ladder away. He goes in and flips the porch light off and on a few times to make sure it works.
+{dud} > You put the ladder away. He goes in and flips the switch a few times, and nothing happens.
+[DAD enter]
+{!dud} DAD neutral: Okay, good, that's done. You want something to eat?
+{dud} DAD neutral: I'll get another one tomorrow. You want something to eat?
+{found_it} > He puts the leftover screws back in the jar, and he counts them.
+{threw_it} > He makes you a sandwich. He asked you one thing tonight, and he doesn't ask again.
+{!threw_it} > He makes you a sandwich and tells you what's wrong with your tires. He doesn't say anything else about Dennis.
+END He had a brother named Dennis

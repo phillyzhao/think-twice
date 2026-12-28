@@ -1,0 +1,102 @@
+title: Episode Eight
+id: quick-episode-eight
+region: striatum
+role: partner
+level: 2
+minutes: 2
+quick: yes
+skills: candor, repair, judgment
+cast: remy
+set: livingroom, night
+notes: none
+logline: You watched your show without Remy. The TV just told on you.
+before: You and Remy have one show that's just for you two. There's one rule, and it was your idea: if you watch ahead, you pay for it in foot rubs.
+goal: You want to get out of this without sleeping on the couch.
+principle: Admit it, and then keep the surprise
+why: "One more episode" is about the easiest thing in the world to say yes to, and shows are built that way. So you'll slip. Saying so right away turns it into a joke. Hiding it turns it into a thing.
+takeaway: Telling on yourself was the nice thing to do. Telling the ending wasn't.
+mission: Tell somebody at home one small dumb thing you did this week, before they find out.
+ifthen: When I get caught doing something small | I'll say "yep, that was me" and take the teasing
+---
+
+== start
+SPARE REMY
+rude hurt: Wow, over a TV show?
+huh confused: What?
+nice suspicious: Don't be cute, I'm mad at you.
+ask annoyed: I don't know, you tell me!
+joke annoyed: Not funny.
+off confused: What does that have to do with the show?
+quiet suspicious: Why are you so quiet?
+--
+[show tv wall]
+[REMY sit]
+REMY suspicious: Why's it asking if we wanna start episode eight?
+> You two are on episode six. Last night {he} fell asleep on your shoulder, and you watched two more. The rule is, you owe a foot rub for every episode. It was your rule.
+? {He}'s got the remote. What do you tell Remy?
+* "I should've waited for you." <apologize>
+  ~ I'm sorry, I watched ahead | I feel terrible | that was so selfish of me | I shouldn't have done that
+  = candor 2, repair 2; remy +0
+  REMY suspicious: How many?
+  YOU: Two.
+  # That's a real sorry, and {he} could tell. You left out the part {he} was asking about, though, so {he} had to ask again.
+* "I owe you one foot rub." <lie>
+  ~ I only watched one | one, I swear | okay, I watched a little bit | half of one
+  = candor 1, repair 1; remy -1
+  REMY sarcastic: It says eight, and we're on six.
+  # You were so close. But {he} teaches seventh grade. {He} can count to eight.
+* "Cal had it on last night." <blame>
+  ~ maybe it was cal | it must've been the kids | I don't know, the tv's weird | maybe it auto-played
+  = candor 0, repair 0; remy -2; +cal
+  > {He} texts your son. Cal writes back in two seconds. "what show"
+  # You blamed a kid for something you did, and it took two seconds to fall apart.
+* "I owe you two foot rubs." <own>
+  ~ I watched two | it was two, I couldn't stop | okay, I did it | two. I'm sorry, it's so good
+  = candor 3, repair 3; remy +1
+  REMY hurt: Two? You watched two whole episodes?
+  # You told on yourself, and you're paying for it. {He}'s going to bring this up for a month. That's still a lot better than {him} doing the math.
+--
+{cal} > {He} looks at the text, and then {he} looks at you.
+REMY stern: Okay, sit down, cause you're watching them again, and you're not saying one word.
+> You make it almost to the end of episode six.
+REMY nervous: Wait, is the captain gonna die? No, don't tell me, don't tell me. Is he?
+> He is. It's in about four minutes.
+?key {He}'s holding on to your arm. What do you say?
+* "You'll see." <deflect>
+  ~ just watch | keep watching | I'm not saying anything | wait and see
+  = judgment 2, repair 0, candor 1; remy -1
+  REMY hurt: Oh my god, that means yes!
+  # You were trying so hard not to say anything. But people don't say "you'll see" about a guy who's fine.
+* "I've never seen this before in my life." <joke>
+  ~ no idea, I've never seen it | I'm just as scared as you | who's the captain | I can't look
+  = judgment 3, repair 2, candor 1; remy +2; +acted
+  REMY amused: Shut up, shut up, shut up.
+  # It's a really dumb lie, and you both know it, so it doesn't count. {He} still gets to find out for {himself}.
+* "No, he's fine, he's in all of season two." <lie>
+  ~ nope, he lives | don't worry, he's okay | he makes it | he's totally fine
+  = judgment 1, repair 1, candor 0; remy +0; +fine
+  REMY relieved: Okay, okay, good.
+  # That's going to work for about four minutes.
+* "Do you want me to tell you?" <ask>
+  ~ should I say it | do you really want to know | want a hint | you want me to spoil it
+  = judgment 1, repair 0, candor 1; remy -2
+  REMY angry: I said don't tell me! I literally just said don't tell me!
+  # You asked, so {he} knows there's something to tell. If the captain was fine, you'd have said so.
+--
+{acted & cal} -> cal
+{acted} -> scream
+
+== bed
+{fine} > The captain dies. {He} pauses it, and {he} looks at you for a long time.
+{!fine} > The captain dies. Nobody screams.
+REMY tired: I'm going to bed.
+END Nobody screamed
+
+== scream
+> The captain dies. {He} screams. So you scream, too.
+REMY suspicious: You're really good at that, and I don't like it.
+END You screamed, too
+
+== cal
+> The captain dies, and {he} screams. Then {his} phone buzzes. It's Cal. "omg wait. did {parent} watch it without you"
+END Cal figured it out

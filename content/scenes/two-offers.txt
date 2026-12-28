@@ -1,0 +1,333 @@
+title: Two Offers
+id: two-offers
+region: prefrontal
+role: partner
+level: 2
+minutes: 6
+skills: perspective, notice, candor, number
+cast: remy
+set: kitchen, night
+notes: none
+logline: You just got offered a big job in Denver. Remy has news too, and {he}'s having a hard time getting it out.
+before: Remy is your partner. {He} teaches seventh-grade science, and Joanne, who runs the science department, loves {him}. You've got two kids, and you've moved twice already since you've been together. On Tuesday you had an interview in Denver, and you've been talking about it all week. An hour ago they called.
+goal: You want this job, and you want {him} to be as excited about it as you are.
+principle: Ask whose turn it is
+why: Couples who get really happy about each other's good news tend to be closer (Gable, 2004). And when two people just argue for their own side, somebody wins and somebody loses. What each of you wants out of the job is usually smaller than the job itself, and there's often room for both.
+takeaway: Nobody ever decided your job came first. It just kept happening.
+mission: Think of the last three big things you moved your life around for. Count whose they were.
+ifthen: When I have big news | I will tell it, and then ask what's going on with them
+---
+
+== start
+[sound door]
+[show wine table]
+REMY curious: Ooh, what's the wine for?
+YOU: I got Denver! It's thirty percent more, and they wanna know by Friday!
+[REMY hug]
+REMY happy: Oh my god, thirty percent? Look at you!
+> {He} gets the good glasses down. Then {he} spends a really long time on the cork.
+REMY neutral: So, um. Joanne is retiring.
+SPARE REMY
+rude hurt: Wow. Okay.
+huh confused: Huh?
+nice warm: I know. I'm proud of you, too.
+ask thoughtful: I don't know. I haven't really thought about it yet.
+joke amused: Oh my god, stop.
+off confused: What does that have to do with anything?
+quiet curious: What? What are you thinking?
+--
+? "So, um. Joanne is retiring," {he} says. What do you say?
+* "Good for her. We should get her a bottle of this." <validate>
+  ~ that's nice, tell her congrats | aw, good for her | she's earned it | we should send her something
+  = calm 1, perspective 1; remy +0; +nice_for_her
+  REMY neutral: Yeah. That'd be nice.
+  # That was sweet, and it was all about Joanne. {He} wasn't really telling you about Joanne.
+* "Wait, who's Joanne again?" <ask>
+  ~ remind me who that is | which one is joanne | do i know her | wait, who
+  = candor 2, notice 1; remy +0; +who
+  REMY amused: She's the head of science! You talked to her about gutters for like an hour.
+  YOU: Oh, the gutter lady!
+  # It's a little embarrassing, but it's better than nodding. At least you asked something.
+* "So how early could you get out of there, do you think? March?" <deflect>
+  ~ when could you stop working there | how soon can you get out of there | could you be done by march | when's the earliest you can leave
+  = candor 1; remy -2; +so_denver
+  REMY neutral: Um. I don't know. Spring?
+  # It sounds like you're asking about {his} job. You're asking about Denver. {He} was starting to tell you something, and {he} let it go.
+* "So who are they gonna get?" <ask>
+  ~ who's gonna run the place, you? | wait, do they want you to take over | they asked you to replace her | is that your job now | they offered it to you, didn't they | so who's gonna run the department
+  = notice 3, perspective 3; remy +3; +caught
+  > {He} stops messing with the cork.
+  YOU: Wait. You?
+  REMY embarrassed: Yeah. They asked me on Monday.
+  # You had huge news, and you still asked about somebody else's job. It almost got past both of you.
+--
+
+== monday
+{caught} > Joanne runs the whole science department at {his} school. So now that'd be {him}.
+{so_denver} > You talk about Denver for a while. {He} pours the wine. Then {he} just says it.
+{nice_for_her} > {He} pours the wine. Then {he} just says it.
+{who} > {He} pours the wine. Then {he} just says it.
+{!caught} REMY embarrassed: They want me to take over. Like, be the head of the whole department. They asked me on Monday.
+> It's Wednesday.
+{!so_denver & !nice_for_her} REMY neutral: You had your interview on Tuesday, and I didn't wanna like, get in the way of that.
+{so_denver} REMY neutral: You were so excited about Tuesday, and I didn't wanna be like, hey, me too.
+{nice_for_her} REMY neutral: You were so nervous about Tuesday, and I didn't wanna be like, hey, me too.
+? {He}'s known about this since Monday. What do you say?
+* "How come you didn't tell me on Monday?" <interrogate>
+  ~ you should've just told me | you should have said something | i can't believe you kept that from me | when were you going to tell me | that was two days ago
+  = candor 1, perspective 1; remy -1; +when_monday
+  REMY tired: When on Monday, though?
+  > You think about it. On Monday you talked about Denver from six-thirty until ten.
+  # You'd have wanted to know, and that's fair. {He} just told you why, though, and {he} was pretty nice about it.
+* "That's huge. There's gotta be one of those in Denver, too." <minimize>
+  ~ congratulations, we'll find you one out there | they have schools in denver too | great, you can do that anywhere
+  = perspective 1; remy -3; +just_like_that
+  REMY cold: Yeah. I'm sure there is.
+  # You were happy for {him} for about one second, and then you were packing.
+* "Okay, wait, start over! I wasn't even listening!" <invite>
+  ~ start over, tell me again | wait, go back, i want to hear this | tell me the whole thing | say that one more time
+  = notice 3, candor 3; remy +3; +toasted
+  [REMY stand]
+  REMY proud: They want me to run the whole department! Like, the whole science department!
+  > You make {him} say it one more time so you can clink your glasses.
+  # So far the whole night's been about you. You admitted it, and then you gave {him} a do-over.
+* "So what'd you tell them?" <ask>
+  ~ did you say yes | how did you leave it | what did you say to them | are you gonna do it
+  = perspective 3, notice 2; remy +1; +have_to_check
+  REMY neutral: I said I'd have to check.
+  > {He} means check with you.
+  # You asked about {his} job and not yours. And you found out {he} couldn't even say yes, because {he} was waiting on you.
+--
+
+== envelope
+[show envelope table]
+{toasted} > {He}'s kind of glowing. Then {he} grabs an envelope and a pencil, because {he} always wants to see the real numbers.
+{when_monday} > {He} grabs an envelope and a pencil. When it gets weird, {he} does math.
+{just_like_that} > {He} grabs an envelope and a pencil. "Okay," {he} says. "Let's see how great it is."
+{have_to_check} > {He} grabs an envelope and a pencil, so you can both check.
+CALC Denver pays 30% more than the $95,000 you make now, with your bonus. But it costs 24% more to live there. What's the new salary really worth, compared to living here? Round to the nearest hundred. | 99600 ~400 | dollars
+right:
+  = number 3, judgment 1
+  > You both look at it. It's $99,600.
+  REMY thoughtful: It's not really thirty percent, then.
+  YOU: No. It's like five.
+wrong:
+  = number 0
+  > That's not quite it. {He} does it again underneath. {He} teaches this to twelve-year-olds, so {he}'s nice about it.
+  REMY thoughtful: It's really only like five percent more, then. It's like ninety-nine six.
+  # Here's the math: 95,000 x 1.30 = 123,500. Then 123,500 / 1.24 = about 99,600. That's only $4,600 more than you make now, and that's before you pay for the move.
+--
+
+== boxes
+[show boxes floor]
+> You go to the hall closet for the folder with the house stuff in it. You already looked for it on Sunday. Your old moving boxes are right at the front, from the last two times you got a job.
+LOOK 2 They fall out all over the floor. What do you notice?
+* One of them says "yard sale" on the side. @boxes
+  # It looks like {he}'s ready to get rid of stuff. You just never had the yard sale.
+* One of them is still taped shut. ! @boxes
+  = notice 3; +taped
+  # It says "Remy, classroom." {He} loved {his} classroom in Dayton. You figured {he} just hadn't gotten around to unpacking it.
+* They were right at the front of the closet. @boxes
+  # It looks like {he} already got them out. That was you, on Sunday.
+* DAYTON's crossed out on all the flat ones. ! @boxes
+  = notice 3; +counted
+  # You moved to Dayton for your promotion. Then you moved here, and that was for your job, too.
+* Your son Cal drew a truck on one when he was six. @boxes
+  # He's fifteen, so that's a whole other conversation. It's not the one you're having tonight, though.
+--
+{counted} > Two moves. Both of them were yours.
+
+== practice
+[hide boxes]
+> When you come back, {he}'s already washed both of the glasses.
+REMY calm: It's fine, we'll go. I'm sure they have middle schools in Denver.
+GUT say thanks | say no | hug {him} | "are you sure?"
+?key "It's fine, we'll go," {he} says. That's what you wanted. What do you say?
+* "Are you sure? What about the department?" <ask>
+  ~ you can say no, you know | you're sure | are you okay with that | only if you're sure | you don't mind
+  = candor 1, perspective 1; remy -1; +are_you_sure, +packing
+  REMY neutral: Yeah. I'm sure.
+  > {He} dries a glass that's already dry.
+  # It sounds like you're giving {him} a way out. But then it's {him} who has to say no to Denver, and {he}'s never once done that.
+* "Thank you. I know that's a lot to ask." <validate>
+  ~ thank you, you're the best | you're so supportive | i'm so lucky to have you | oh my god, thank you | you're amazing | okay, great
+  = calm 1; remy -3; +thanked, +packing
+  REMY numb: I mean, I've done it twice.
+  [show phone hand REMY]
+  > {He} gets {his} phone out and types something. It takes about ten seconds.
+  REMY calm: Okay. I told them no. They really needed somebody by Friday.
+  [hide phone]
+  # You meant that, and you didn't pretend it was small. But you did take it. {He} was waiting to see if you'd stop {him}.
+* "When did we decide it's always me?" <own>
+  ~ we moved to dayton for me and then we moved here for me | we've moved twice for my job | when did we decide mine was the one we move for | it's never been your turn | why is it always my job
+  = perspective 3, candor 3; remy +3; +named
+  > {He} puts the glasses down.
+  REMY thoughtful: I don't think we ever even talked about it. It just like, kept being your turn.
+  # You had a yes, and you didn't take it. {He}'s known about this for a long time. {He} just didn't know you knew.
+* "Okay, then we're staying here. I'll call them in the morning." <fix>
+  ~ forget denver | i'll turn it down | we stay here, end of discussion | okay, no denver
+  = perspective 2, candor 1; remy +0; +i_decided
+  REMY annoyed: Oh, great. So you just decided that too.
+  # That was really generous. But you still decided it by yourself, and {he}'s still standing there finding out.
+--
+
+== under
+{named} > Neither of you says anything for a minute. It's not a bad quiet.
+{i_decided} > Neither of you says anything for a minute.
+{are_you_sure} > You got what you wanted. You're not sure why it doesn't feel like it.
+{thanked} > So that's it. {He} doesn't have a decision to make anymore.
+[show envelope hand REMY]
+> {He} picks the envelope back up and looks at the number again.
+{!packing} REMY curious: What is it about Denver, though? Cause it's not the money, it's like forty-six hundred dollars.
+{packing} REMY tired: What is it about Denver, though? Like, if I'm packing again, I kinda wanna know.
+?type "What is it about Denver, though?" {he} says. What do you tell {him}?
+* "What would you do first, if you got the department?" <ask>
+  ~ forget mine, why do you want the department thing | what do you want about yours | tell me what you'd do with it | why do you want to be head | what would you do if you got it
+  = perspective 3, notice 1; remy +2; +asked_his
+  REMY excited: Okay, so there's this worksheet on the water cycle. Joanne has used it for like twenty years, and it's wrong! It's just wrong!
+  REMY proud: And I'd finally get to throw it out.
+  # That's a good thing to know, and you should've asked it an hour ago. But {he} asked you something, and you got out of it.
+* "I don't know, the mountains?" <joke>
+  ~ i like the snow | fresh air | i've always wanted to live in the mountains | the skiing, obviously
+  = candor 1, calm 1; remy +1; +mountains
+  REMY amused: You? You get out of breath at the dump.
+  # That was funny, and {he}'s still waiting. You both know it's not the mountains.
+* "They called me. I didn't even apply." <honest>
+  ~ i just like that they asked for me | they came and found me | i feel stuck and they wanted me | i want to be wanted | someone finally noticed me | it just felt good to get picked
+  = candor 3, courage 3; remy +2; +under_it
+  REMY surprised: Wait, that's mine too. That's like, exactly mine.
+  > That's why {he} wants the department job. {He} didn't apply, either. Somebody finally came and asked {him}.
+  # It sounds kind of like bragging. But that's all it is: somebody came looking for you. {He} wants the same thing, and you can work on that without moving to Denver.
+* "I'd have twelve people. They wanna be at forty by summer." <deflect>
+  ~ it's a real step up and they're growing like crazy | it's a great career move | it's a growing city | there's so much potential there | it's a good company | it's a really good opportunity
+  = calm 1; remy -1; +website
+  REMY tired: You sound like the website.
+  # That's all true, and it's what you told your mom. {He} asked what it is for you.
+--
+{thanked} -> already_no
+
+== friday
+{under_it} > You two write it all down, what you want and what {he} wants. Neither list has "Denver" at the top.
+{asked_his} > {He} draws the water cycle on the envelope for you, the right way. {He} never does find out what you want.
+{mountains} > {He} draws a mountain on the envelope. {He} draws you at the bottom of it, lying down.
+{website} > {He} writes "twelve people" on the envelope, and {he} looks at it for a while.
+? It's Wednesday night. You've both got till Friday, and you can't do both. What do you say?
+* "What if I go out first, and you and the kids come out in the summer?" <fix>
+  ~ i'll start and you join me | we do it in stages | let me get set up out there and then you come
+  = perspective 1; remy -3; +went_first
+  REMY cold: So we'd just follow you. Again.
+  # It does make sense on paper. But you'd be the one going, and {he}'d be the one following, and {he} heard that.
+* "I think it's your turn." <honest>
+  ~ it's your turn | you take the department, we stay | we've done mine twice | let's do yours this time
+  = candor 3, perspective 3; remy +3; +yours
+  > {He} doesn't say thank you. {He} looks at you to see if you really mean it.
+  {remy<5} REMY suspicious: Are you just saying that?
+  {remy<5} YOU: No. I should've said it like an hour ago.
+  REMY hopeful: You'd be so bummed, though.
+  YOU: Yeah, I'd be bummed. It's still your turn.
+  # You didn't act like it's nothing. If you had, {he}'d be waiting for you to bring it up in a fight someday.
+* "Heads, Denver. Tails, you get the department." <joke>
+  ~ flip a coin | heads or tails | coin toss | i get a quarter out | flip for it
+  = notice 3, calm 1; remy +1; +quarter
+  > You flip a quarter. It's heads. You both look at it for a little too long.
+  REMY thoughtful: Best of three?
+  # The quarter doesn't matter. But you both saw each other's face when it landed, and that told you a lot.
+* "What if we both just call and ask for another week?" <act>
+  ~ we need more time | we call them both and stall | friday is their deadline, it's not ours | let's ask for an extension
+  = judgment 3, perspective 3, courage 1; remy +2; +week
+  REMY surprised: Can you do that?
+  YOU: I mean, they want us. What are they gonna say, no?
+  # Friday was their idea, not yours. A lot of the time you can just ask for more time, and they say yes.
+--
+{yours & under_it} -> window
+{yours} -> window_quiet
+{went_first} -> taped_box
+{under_it} -> fridge
+{i_decided} -> fridge
+-> taped_box
+
+== already_no
+[show envelope table]
+{under_it} [show phone hand REMY]
+{under_it} > {He} looks at {his} phone. You both do.
+{!under_it} [show phone counter]
+{!under_it} > {He} puts {his} phone face down on the counter.
+? {He} already told the school no. You've got till Friday to tell Denver yes. What do you say?
+* "I know what that cost you. I'm not gonna forget it." <validate>
+  ~ okay then, denver | i guess that's settled | thank you | i know that was hard | i won't forget this
+  = candor 1, perspective 1; remy -2; +wont_forget
+  REMY numb: Do you, though?
+  # That's a really nice thing to say to somebody who gave something up. {He} did it four minutes ago, though. You could still give it back.
+* "The next one's yours. I'll put it in writing." <appease>
+  ~ i owe you one | next time it's your turn | i promise i'll make it up to you | i'll make it up to you
+  = candor 1, calm 1; remy -1; +next_time
+  REMY tired: You don't have to make it up to me.
+  # You mean it. That's what you said about Dayton, too.
+* "Why'd you do that? We were still talking about it." <blame>
+  ~ we weren't done | you could have waited | why would you tell them that | i didn't ask you to do that
+  = candor 2; remy -2; +were_we
+  REMY hurt: Were we?
+  # You'd kind of like that to be true. But {he} said "we'll go," and you said thank you.
+* "Wait, no! Call them back!" <fix>
+  ~ tell them you changed your mind | take it back | write them again | tell them you want it | un-tell them | call them right now
+  = courage 3, perspective 3; remy +3; +call_back
+  REMY afraid: I can't just call them back!
+  YOU: People do it all the time. I'll dial.
+  # It's bossy, and {he}'s mortified. But somebody had to say it, and it should've been you, ten minutes ago.
+--
+{call_back} -> late
+-> taped_box
+
+== window
+[light morning]
+[music hopeful]
+{taped} [show boxes floor]
+{taped} > On Saturday {he} gets the classroom box out of the closet and finally opens it. There's a lamp in there, and some posters, and a mug that says "world's okayest teacher."
+{!taped} > On Saturday {he} goes to see the new office. It has a window, and it looks out at the dumpsters. {He} sends you seven pictures of it.
+{toasted} REMY proud: Say it one more time. Head of science.
+LATER: You told Denver no on Friday, and it bugs you all weekend. On Sunday night {he} sits down next to you on the couch. "Okay, tell me," {he} says. So you tell {him}.
+END It was {his} turn
+
+== window_quiet
+[light morning]
+> On Saturday {he} goes to see the new office. It has a window, and it looks out at the dumpsters. {He} sends you seven pictures of it.
+REMY happy: You're okay, though, right? About Denver?
+YOU: Yeah. Totally.
+LATER: That night it snows. "I bet it's really coming down in Denver," you say. {He} looks at you. You say you meant the roads.
+END It was {his} turn, and you never said why you minded
+
+== fridge
+[light morning]
+{week} > Denver gives you till Wednesday. The school tells {him} to take as long as {he} needs.
+{quarter} > It was heads, and nobody packed anything. In the morning you both call and ask for more time, and they both say sure.
+[show envelope wall]
+{named} > {He} puts the envelope up on the fridge. At the top {he}'s written, "whose turn is it?"
+{!named} > {He} puts the envelope up on the fridge, and all week you both keep adding stuff to it.
+LATER: You figure it out in the car. {He} gets the department for two years, and you're telling Denver no. After that it's your turn, for real. {He} writes the date on the envelope. {He}'s already not looking forward to it.
+END You're taking turns on purpose now
+
+== late
+[light morning]
+[show phone hand REMY]
+> {He} calls first thing. You can hear the principal through the phone. They already asked the gym teacher. His name's Craig, and he said yes.
+REMY embarrassed: Well. I tried.
+YOU: I'm still telling Denver no.
+> {He} waits for you to say something else. You don't.
+{asked_his} LATER: On Monday {he} sends you a picture from the copy room. It's Craig, and he's making about a hundred copies of that worksheet.
+{!asked_his} LATER: On Monday Craig stops by Remy's classroom. He wants to know what the head of science does all day. Remy makes him a list.
+END The gym teacher got it
+
+== taped_box
+[light day]
+{went_first} > You go out to Denver first. {He} packs up the whole house by {himself}, and {he} and the kids come out in June. {He} says it'll be an adventure.
+{week} > You both get another week, and you spend it talking about Denver. You take the job. {He} says it'll be an adventure.
+{quarter} > It was heads, so you take the job in Denver. {He} says it'll be an adventure.
+{thanked} > You take the job. {He} does all the labels. {He} says it'll be an adventure.
+{next_time} > "Next one's yours," you say, somewhere in Kansas. {He} says, "Sure."
+{were_we} > Neither of you brings up that night again.
+{wont_forget} > You said you wouldn't forget it. You think about it in Kansas, and then you find a good radio station.
+{named} > You said it yourself that night in the kitchen, that it's always you. This makes three.
+{counted & !named} > You count it up on the drive out there. That's three moves, and they were all for you.
+[show boxes floor]
+LATER: Denver's really nice. In October you find a box in the new garage. It says "Remy, classroom," and nobody's opened it since Dayton.
+END {He} still hasn't unpacked {his} box

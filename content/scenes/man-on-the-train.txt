@@ -1,0 +1,424 @@
+title: The Man on the Train
+id: man-on-the-train
+region: occipital
+role: citizen
+level: 1
+minutes: 6
+skills: notice, calm, perspective, courage
+cast: man(Curtis: he beard coat), woman(Nurse off shift: she scrubs), teen(Boy with a phone: he hoodie)
+set: train, night
+notes: A man in distress on a train. Nobody is hurt.
+logline: Somebody on your train is yelling at a person who isn't there. Everybody's backing away from him, and he's walking toward you.
+before: You're on your way home after a really long day. You live at the very end of the line, and it's freezing out. He got on a few minutes ago, and he's been like this ever since.
+goal: You want to get home safe, and you don't want anybody to get hurt, including him.
+principle: He's probably scared, not dangerous
+why: Somebody in a crisis like this is a lot more likely to be scared than dangerous. It helps to give him space, talk quietly, and not turn it into a show. Each person is less likely to help when there are others around who could do it (Fischer, 2011), so don't wait for somebody else to go first.
+takeaway: He wasn't yelling at nothing. Something really did happen to him tonight.
+mission: Next time you're on a train or a bus, find the emergency button and read what it says. It takes ten seconds, and then you know where it is.
+ifthen: When a stranger's yelling at somebody who isn't there | I'll check his hands, give him space, and find somebody who works there
+help: 988
+---
+
+== start
+SPARE MAN
+rude hurt: That's not nice. That's not nice, man.
+huh confused: What? What'd you say?
+nice nervous: Okay. Okay, yeah. Thank you.
+ask anxious: I don't know! They didn't tell me! Nobody tells me!
+joke suspicious: Is that funny? Are you laughing at me?
+off confused: That's not it. That's not what I'm talking about.
+quiet suspicious: Why aren't you saying anything? Can you hear me?
+--
+[MAN pace]
+[WOMAN sit]
+[TEEN text]
+[show crowd right]
+(wide)
+[sound train]
+MAN angry: I was on the list! I'm telling you I was on the list, I was number nine!
+> It's 11:52, and this is the last train out of the city tonight. He's going up and down the car, around everybody's feet, and he's got a plastic band on his wrist with a name on it. He yells something, and he waits, and then he yells again. There's nobody there.
+LOOK 2 There's nothing in his hands, and that's the first thing to check. What else tells you he's not after anybody in here?
+* The band on his wrist says CURTIS. @hands
+  = +bracelet
+  # That's from a hospital, so it's probably his name. Hang on to that one. It just doesn't tell you who he's mad at.
+* He hasn't bumped into anybody. ! @body
+  = notice 3
+  # He's that upset, and he's still going around everybody's feet. He knows you're all here, and he's being careful.
+* Almost everybody moved down to the other end. @room
+  # That tells you they're scared. It doesn't tell you if they're right.
+* He waits a second before he yells back. ! @said
+  = notice 3
+  # He's listening to somebody you can't hear. That's who he's mad at, and it's nobody on this train.
+* He's standing right in front of the doors. @body
+  # It feels like he's blocking the way out. He's just walking up and down. In a minute he'll be at the other end.
+* He looks furious. @face
+  # He is. It's about a list, and nobody in here has it. But you can't tell that from his face.
+--
+GUT switch cars | stare at your phone | go help him | call the police
+? He turns around at the far doors, and now he's coming back toward you, still yelling. What do you do?
+* Put a hand on his arm when he gets to you. <comfort>
+  ~ hey, man, it's okay | I pat his shoulder | I try to hug him | I take his arm gently and tell him it's alright
+  = empathy 2, calm 1, perspective 0; man -3; +grabbed
+  [MAN flinch]
+  MAN afraid: Don't touch me! Don't touch me, don't touch me!
+  # That might help a friend. But he doesn't know you, he's scared, and you just grabbed him.
+* Stay in your seat, and look at the floor. <stay>
+  ~ I sit still and look at the floor | I give him space but I stay | I keep my distance and stay calm | I don't stare at him
+  = calm 3, notice 2, perspective 2; man +2; +sat
+  > He walks right past you. The next time he comes by, he gives you some room.
+  # You didn't stare at him and you didn't get in his way, so he doesn't have to worry about you. You're also still right next to the door, and that part's for you.
+* "We're all trying to get home, man." <boundary>
+  ~ could you keep it down | calm down | be quiet please | stop shouting | you're scaring people
+  = courage 2, calm 1; man -2; +shushed
+  MAN furious: I'm trying to get home! I'm trying to get home!
+  # You said it pretty nicely. But what he heard is that he's in everybody's way, and he's trying to get home, too.
+* Get up and go to the next car. <withdraw>
+  ~ I move away | I leave the car | I get out of there | I change cars
+  = calm 2, limits 3, judgment 2; man +0; +moved
+  > You go through the door at the end of the car. A woman in scrubs gets up and comes too. You look at her, because she's probably a nurse.
+  WOMAN tired: Don't look at me, I just got off work.
+  # That's a good answer, and you don't owe anybody an excuse for it. You don't have to stay near somebody who scares you. It still matters what you do from there.
+--
+{moved} -> glass
+{sat} > There's only one other person still sitting at this end, a woman in scrubs. She opens one eye. "Good," she says, and she closes it again.
+{grabbed} > He goes all the way to the other end and back. Now he's looking at you the whole time.
+{shushed} > He's louder now, and he's talking faster.
+{!sat} > The only other person still sitting at this end is a woman in scrubs. You look over at her, because she's probably a nurse. She's got her eyes closed.
+{!sat} WOMAN tired: Don't look at me, I just got off work.
+-> filming
+
+== glass
+[set train night]
+[WOMAN stand]
+> It's quieter in here. You can still see him through the window in the door. There's a kid following him around now with his phone out, filming him and laughing.
+WOMAN tired: He's not drunk, you know. I'm just saying.
+? He's in there, and you're both safe in here. What do you do?
+* Sit down across from her. She's the nurse. <withdraw>
+  ~ I sit down and look at my phone | it's not my problem anymore | someone else will call | the people who work here are probably on it
+  = calm 1, perspective 1; man -2
+  > She sits down, too. She looks at you, and you look at her, and nobody says anything.
+  # She'd know what to do, so that makes sense. But she already told you she's off work. You're both waiting for the other one to go first.
+* "Is he sick? You'd know better than me." <ask>
+  ~ what do you think is wrong with him | you're a nurse, what should we do | what would you do | do you think he's sick
+  = perspective 2, judgment 2, notice 2; woman +2; -moved
+  WOMAN tired: Yeah, I would. That's why I had my eyes closed.
+  > She goes back in there, so you go with her.
+  # You asked one person, and she was the right one. It's a lot harder to sit there when somebody asks you to your face.
+* Look for a button, so you can call the driver from here. <act>
+  ~ I look for the intercom | I find the emergency button | how do I call somebody | look for a way to call for help
+  = judgment 3, calm 3; woman +1; +looked
+  > There's a yellow box right by the door. You've been riding this train for years, and you never noticed it.
+  # You're away from him, and you're still doing something about it. You can do both.
+* Go back in. Sit where he can see you. <stay>
+  ~ I go back | I return to the car and sit down quietly | I change my mind and stay near him
+  = courage 3, calm 1; man +2; -moved
+  WOMAN annoyed: Oh, come on. Okay, fine, hold on, let me get my shoes.
+  # You took a minute, and then you decided. You're allowed to take a minute. You don't have to go back in there to help him, though. You can call somebody from out here.
+--
+{moved} -> intercom
+
+== back_in
+[set train night]
+[MAN pace]
+[TEEN text]
+[WOMAN sit]
+[sound train]
+> He's still going up and down the car. He sees you both come back in, and he slows down a little.
+
+== filming
+(two MAN)
+TEEN amused: Yo, wait, he's doing it again. Look at this guy.
+MAN afraid: What is that? What's he got? What's he doing?
+? The kid's maybe fourteen, and he's getting closer so he can get a better video. What do you do?
+* Get your phone out, and film him back. <confront>
+  ~ stop filming him | put that away | how would you like it if somebody did that to you | have some respect
+  = courage 2, perspective 1; man +0; +told_kid, +at_kid
+  TEEN amused: It's a free country.
+  [show phone hand TEEN]
+  > He turns the phone around and starts filming you.
+  # You wanted him to see how that feels. But he's fourteen, and he loves it, and now he's got two people to film.
+* "Do you know if this train goes to Harmon?" <deflect>
+  ~ hey, what stop are you getting off at | is this the right train | can you look something up for me | hey, can you help me find my stop
+  = calm 3, perspective 1; man +0; +asked_kid
+  TEEN confused: Huh? Um, yeah. It's the last one. Hang on.
+  > He looks up at the map over the door to make sure. He never even stops filming.
+  # You were trying to give him something else to do, and sometimes that works. This kid can do two things at once.
+* Let him film. Somebody might need it later. <wait>
+  ~ it could be evidence | it's not my business | I ignore the kid
+  = judgment 1, calm 1; man -1; +at_kid
+  MAN angry: I can see you! I can see you!
+  # A video matters if somebody's getting hurt. This kid's laughing at him, and he can tell.
+* Stand in the kid's way. <act>
+  ~ I get up and block the camera | I step in front of the phone | I stand between them
+  = courage 3, perspective 3, calm 2; man +3; +blocked, +no_video
+  > You get up and stand in front of the kid, a few seats away from the man. The kid leans left, so you move left. After a minute he gives up and puts it away.
+  # You didn't yell at him or anything. You stood there till there was nothing to film.
+--
+{at_kid} -> at_the_kid
+
+== list
+{blocked} > The man saw you do that. He comes over and grabs the pole right in front of you.
+{asked_kid} > The man heard you ask about the stop. He comes over and grabs the pole right in front of you, like you're the one with the answers.
+MAN pleading: You got the list? Have you got the list?
+?type He's talking to you, and he's waiting for an answer. What do you say?
+* "There's no list here, man. This is the last train." <honest>
+  ~ you're imagining it | there isn't any list | nobody has a list | none of that is real | what list
+  = candor 2, perspective 0; man -2
+  MAN angry: That's what she said! That's exactly what she said!
+  # There's no list on this train. But there was one somewhere tonight, and somebody already told him he wasn't on it.
+* "Yeah. You're number one now." <lie>
+  ~ sure, I've got it here | you're on the list, don't worry | I pretend to check the list
+  = empathy 2, candor 0, perspective 1; man -1
+  MAN hopeful: I am? Okay. Okay, so where do I go?
+  > You have no idea where he goes. You say, "Um," and he looks at your empty hands, and he gets it.
+  # You were trying to give him something, and it worked for about four seconds. Then he was counting on you for something you don't have.
+* "I don't work here. I just live in Harmon." <disclose>
+  ~ I'm just going home | I can't help you with that | you gotta ask somebody who works here | I'm nobody, man
+  = candor 2, calm 2; man +0
+  > "Harmon," he says. He looks at you for a while. Then he goes back to the doors.
+  # That's true, and he could tell you weren't messing with him. But he asked you for help, and you told him it's not your job.
+* "No, I don't have it. Who's got it?" <ask>
+  ~ no, but tell me about it | what happened with the list | what list, were you on it | I haven't got it, what happened
+  = perspective 3, candor 2, calm 1; man +3; +story
+  MAN tired: They tell you come at seven, so I came at seven, and then they go, we only got eight beds and you're number nine!
+  # You didn't argue with him, and you didn't lie. There really was a list. He tried to get into a shelter tonight, and they were full.
+* Shake your head, and look at your shoes. <wait>
+  ~ I don't answer | I stay quiet | I avoid his eyes | I don't say anything
+  = calm 2, limits 1; man +0
+  > He waits. Then he nods and walks away.
+  # It's safe, and nobody could blame you for it. But that's what he's been getting from people all day.
+{bracelet} * "Hey. Are you Curtis?" <reflect>
+  ~ is your name curtis | curtis, right | curtis? is that you | hi curtis
+  = notice 3, perspective 3, calm 1; man +4; +story, +knew_name
+  MAN shocked: Yeah. Yeah! Curtis! With a C! That's what I told her!
+  MAN tired: They tell you come at seven, so I came at seven, and then they go, we only got eight beds and you're number nine!
+  # You read his bracelet. All day people have been calling him sir, or nothing, or the wrong name. You called him the right one.
+--
+{knew_name} > He lets go of the pole. He's still loud, but now he's talking to you.
+-> sit
+
+== at_the_kid
+[music uneasy]
+{told_kid} > The man isn't looking at you. He's looking at that phone, and he walks right up to the kid.
+{!told_kid} > He's not yelling at the door anymore. He walks right up to the kid.
+> The kid backs up till he hits the doors. He's not laughing now.
+[show phone hand TEEN]
+MAN pleading: Is it on there? Is the list on there? Am I on there?
+TEEN nervous: What? No, dude, it's just a video.
+?type He's pointing at the kid's phone, and the kid's got nowhere to go. What do you do?
+* Go stand in between them. <act>
+  ~ I get between them | I step in front of the kid | I hold the man back | I push him away from the kid
+  = courage 2, perspective 1, judgment 0; man -3; +between
+  [MAN flinch]
+  > He backs up so fast that he hits the pole. He's got his arms up over his head, like you're about to hit him.
+  # You were looking out for the kid. But that's the tightest spot on the whole train, and now there are three of you in it, and he thinks it's a fight. Get the kid out of there. Don't go in.
+* "Hey, bud. Come sit over here by me." <invite>
+  ~ tell the kid to come over here | kid, come sit with me | come over here, get away from the door | call the kid over to you
+  = judgment 3, calm 3, courage 1; man +1; +kid_safe, +no_video
+  > The kid slides along the doors, and he comes and sits down next to you. His knee's going up and down.
+  TEEN embarrassed: I wasn't gonna post it.
+  # You didn't get up, and you didn't yell at anybody. The kid's out of there, and the man's got nobody pointing a phone at him.
+* "Show him your phone. There's no list on there." <honest>
+  ~ let him see it | show him the phone | turn it around so he can look at it | prove to him it's not on there
+  = candor 2, perspective 1; man -2; +showed
+  > The kid holds it out. It's a video of a man yelling at a door. He watches the whole thing.
+  MAN afraid: That's not me. Turn it off! That's not me!
+  # You figured if he looked, he'd see there's no list. But what he saw was himself.
+{!bracelet} * "Nine, right? You were number nine?" <reflect>
+  ~ you were number nine | hey, what happened with the list | number nine, tell me about it | you said you were number nine
+  = notice 3, perspective 3, calm 2; man +3; +story
+  > He turns all the way around.
+  MAN tired: They tell you come at seven, so I came at seven, and then they go, we only got eight beds and you're number nine!
+  # He's been yelling that number since he got on, and nobody said it back to him. You didn't even get up. He turned around, and the kid got out of there.
+{bracelet} * "Curtis. You were number nine, right?" <reflect>
+  ~ curtis, tell me about the list | is your name curtis | you were number nine | hey curtis, what happened
+  = notice 3, perspective 3, calm 2; man +4; +story, +knew_name
+  MAN shocked: Yeah. Yeah! Curtis! With a C! That's what I told her!
+  MAN tired: They tell you come at seven, so I came at seven, and then they go, we only got eight beds and you're number nine!
+  # You read his bracelet, and you listened to what he was yelling. You didn't even get up. He turned around, and the kid got out of there.
+--
+{!kid_safe} > The kid slips out past him and goes and sits down by the woman in scrubs.
+[TEEN sit]
+{showed} [hide phone]
+{showed} > The phone's in his pocket now. He keeps his hand on it.
+{between} > You back up, too, all the way to your seat. You keep your hands where he can see them.
+
+== sit
+[music tender]
+(close MAN)
+{story} [MAN sit]
+{sat & story} > The man sits down right across from you.
+{grabbed & story} > The man sits down, and he leaves an empty seat in between you.
+{shushed & story} > The man sits down. He looks over at everybody else, and he tries to say the rest of it quieter.
+{story} MAN tired: And they had me down as Kurt! And I said, I'm not Kurt, I'm Curtis, and she goes, well, there's no Curtis on here.
+{story} MAN amused: I bet Kurt got a bed, though.
+{!story & !at_kid} > He goes back to talking to himself, and this time you listen. It's something about a shelter, and eight beds, and he was number nine.
+{!story & at_kid} > The man goes back to the doors. "Eight beds," he's telling them. "Eight beds, and I'm number nine." So that's what it is. He tried to get into a shelter tonight, and they were full.
+{!at_kid} > There are two stops left before the end of the line, and the woman in scrubs is watching him now.
+{!at_kid} WOMAN tired: Somebody should call ahead, so there's somebody there when we pull in. I'm just saying.
+{at_kid} > You've got two stops left till Harmon. That's the end of the line.
+{at_kid} TEEN nervous: Should we, like, call somebody?
+{at_kid} > "Yep," says the woman in scrubs. She points at a yellow box by the door. The button on it calls the train staff, and the red cord above it is for emergencies.
+
+== intercom
+{looked} > The button on the yellow box calls the train staff. There's a red emergency cord above it.
+{!looked & !at_kid} > There's a yellow box by the door with a button that calls the train staff. There's a red emergency cord above it.
+? You've got maybe six minutes till the last stop. What do you do?
+* Call 911. "There's a guy yelling at everybody on the train. I don't think he's okay." <inform>
+  ~ I call the police on him | there's a guy scaring people on the train | send the cops | call 911
+  = judgment 2, courage 2, calm 1; man -2; +cops, +called
+  > "Does he have a weapon? Is he attacking anybody?" You say you don't think so, you don't know. "Okay, we're sending officers."
+  # If you're scared, calling is a good answer. They decide who to send from what you tell them, though, and what they heard was "yelling." So say the rest of it, too. He's alone, he seems sick, there's nothing in his hands, and nobody's hurt.
+* Push the button. "Hi, um, car four. Somebody's sick." <inform>
+  ~ I use the intercom and explain calmly | I tell the driver someone is sick in car four | I call staff and describe what I see
+  = judgment 3, courage 2, perspective 3; man +1; +staff, +called
+  > "Okay, car four," somebody says. "We'll have people waiting at Harmon." That's the last stop.
+  # You said where, and you said "sick," so they're sending somebody for a sick person. It took eight seconds, and everybody else was still thinking about it.
+* Pull the red cord. <escalate>
+  ~ emergency brake | I stop the train | I pull the emergency handle | stop the train before he hurts himself
+  = courage 1, judgment 0; man -2; +cord
+  [sound brakes]
+  > The train stops hard, in the middle of the tunnel, and half the lights go off.
+  {moved} [MAN unseen]
+  {moved} > You can hear him through the door.
+  MAN afraid: What'd you do? What'd you do? What'd you do?
+  # The cord stops the train right where it is, and right now that's a tunnel. Nobody can get in to help him. If somebody's sick, you want to get to the next station.
+* Leave him be. It's only six more minutes. <withdraw>
+  ~ I don't call anyone | it's calmed down, leave it | no need to make a fuss | not my problem | I stay out of it
+  = calm 2, judgment 0; +let_be
+  WOMAN tired: Okay. But in twenty minutes this train turns around, and he's still gonna be on it.
+  # He probably won't do anything in six minutes. He also doesn't have anywhere to go when you get there, and it's freezing out.
+--
+
+== platform
+[sound brakes]
+{cord} > You sit in the tunnel for nineteen minutes. A guy with a flashlight comes through and asks who pulled the cord, and everybody says it was the man who's been yelling.
+{cord} > The train finally gets to Harmon, and everybody's getting off.
+{!cord} > Harmon. It's the last stop, and everybody's getting off.
+{asked_kid} > "This is Harmon," the kid tells you, on his way out.
+{blocked} > The kid goes past you with his hands in his pockets. He doesn't look at you.
+{kid_safe} > "Okay, bye," the kid says, mostly to the floor. He runs up the stairs.
+{at_kid & !kid_safe} > The kid's the first one off. He's already typing something.
+[TEEN exit]
+{cops} > There are four cops waiting on the platform.
+{staff} > There's a station worker waiting on the platform, and she's got a paramedic with her.
+{!called} > There's nobody on the platform. The doors open, and it's freezing. At the top of the stairs there's a light on at the help desk.
+{moved} [MAN enter]
+{moved} > You have to walk right past his car. He's standing in the doorway, and he looks right at you.
+{cops} MAN suspicious: Did you call the cops? Did you call the cops on me?
+{staff} MAN suspicious: Did you call somebody? Did you call somebody on me?
+{!called} MAN suspicious: Who's out there? Did somebody call somebody on me?
+?key He's holding on to the door with both hands, and he won't get off. What do you do?
+{called} * "Nah, man. They do this every night." <lie>
+  ~ don't worry about it, everything's fine | no, no, it's fine | I don't know what's going on | it wasn't me
+  = calm 1, candor 0; man -2; +lied
+  > He looks at them, and he looks at you. Then he goes right between them and up the stairs, fast.
+  # You didn't want to set him off. But he asked you a straight question, and he's been getting answers like that all day.
+{!called} * "No, man. It's just us. Good luck tonight." <comfort>
+  ~ you'll be okay, take care | good luck, man | everything will work out, good night | nobody called anybody
+  = empathy 2, candor 1; man +1
+  MAN tired: Yeah. Okay. Good luck.
+  # You were kind to him, and it was true. But you're also saying goodbye, and he still doesn't know where he's going.
+* "Come on, man. It's warm upstairs." <comfort>
+  ~ they'll take care of you | it's gonna be okay | trust me, you're safe | you need some help, that's all this is
+  = empathy 2, calm 1; man -2; +told_him
+  MAN cold: Yeah. That's what everybody says.
+  # You were being nice, and it's even true. But he asked you a question, and you talked about the heat. He's been getting answers like that all day.
+{called} * "Yeah. I did. I'll go over there with you." <own>
+  ~ yes, and I'm not leaving yet | I wanted someone to help you, I'll wait with you | yeah, and I'll stay with you while you talk to them | that was me
+  = candor 3, courage 3, empathy 2; man +3; +stayed
+  MAN hurt: Why would you do that? I didn't do anything!
+  > You don't have a good answer, so you stand there with him. He thinks about it for so long that the doors try to close on both of you.
+  MAN tired: Okay, but you gotta tell them it's Curtis, with a C.
+  # You told him the truth, and he didn't like it, and then you stuck around anyway. Everybody else he talked to today sent him someplace else.
+{!called} * "Nobody did. There's a help desk upstairs. I'll go with you." <invite>
+  ~ no, nobody did | I'll walk up with you | I'll wait with you | let's go find somebody who can help
+  = candor 2, courage 3, empathy 3; man +3; +stayed
+  > He thinks about it for so long that the doors try to close on both of you.
+  MAN tired: Okay, but you gotta tell them it's Curtis, with a C.
+  # It's after midnight, and you live two blocks away, and you went up there with him. The lights are on, somebody's working, and the nurse came, too. Everybody else he talked to today sent him someplace else.
+* Say "excuse me," and go home. It's midnight. <withdraw>
+  ~ I just leave | this is somebody else's job now | I let them handle it | I go home
+  = calm 1, limits 2; man -1; +went_home
+  > He moves over to let you by. He's really polite about it.
+  # You're allowed to go home. But you're the one he's asking, and nobody else out here knows anything about him.
+--
+{lied} -> gone
+{stayed & story & !cord & !cops} -> with_a_c
+{stayed} -> bench
+{cops} -> police
+{staff} -> bench
+-> gone
+
+== with_a_c
+[set platform night]
+[MAN sit]
+[music hopeful]
+{staff} > You tell the paramedic his name's Curtis, with a C. She checks him out, and she says he's okay, he's just really cold and really tired.
+{!called} > You walk him up to the help desk. The guy there says every shelter in the city is full.
+> The woman in scrubs came with you. She's a nurse, and she knows Denny, the guy who runs the desk at that shelter. You tell her about the list, and Kurt. She gets a funny look on her face, and she calls him.
+[show phone hand WOMAN]
+WOMAN stern: Denny, hey, it's me. Did you guys turn away a Curtis tonight? No, look under Kurt. Okay, so who's in Kurt's bed, then?
+> Nobody is. They've been saving a bed all night for a guy named Kurt, and he's Kurt. It was his the whole time.
+[hide phone]
+MAN amused: So I'm number eight?
+LATER: You get home at ten to two, and you have to be up at six. A week later you see him on the same train, reading a newspaper. He nods, and you nod back.
+END He got a bed
+
+== bench
+[set platform night]
+[MAN sit]
+{stayed & !called} > You walk him up to the help desk. The guy there calls around, and every shelter in the city is full. So you both come back down, and he sits on a bench with his hood up.
+{called} > He sits down on a bench on the platform with his hood up.
+{moved & stayed} > He tells you what he's been yelling about. He tried to get into a shelter tonight. They've got eight beds, and he was number nine.
+{stayed & cops} > You tell the cops his name's Curtis, and that he's not fighting anybody, he just wants a bed. Three of them go back upstairs. The other one makes some calls. It takes an hour.
+{stayed & cord & story} > The woman in scrubs knows the guy who runs the desk at that shelter. It's almost one by now, though, and nobody's picking up.
+{stayed & !cops & !story} [show phone hand WOMAN]
+{stayed & !cops & !story} WOMAN tired: Denny, hey, it's me. You got anything left for a guy tonight? No? Okay. Yeah, I figured.
+{stayed & !cops & !story} > She's a nurse, and that's a guy she knows who runs the desk at the shelter. They're full.
+{staff & !stayed} [show coffee hand MAN]
+{staff & !stayed} > The station worker sits down next to him. She's got a thermos, and she pours him some coffee. You can see it from the top of the stairs.
+{staff & !stayed} WOMAN tired: Go home, I got him. There's a help desk upstairs that's open all night, so I'll just walk him up there. It's not even on my way.
+{stayed} > You sit there with him till they find him a chair in the station office. It's warm in there.
+> So he's not by himself. But nobody can find him a bed tonight.
+LATER: You look it up when you get home. That shelter's got eight beds, and it's had eight beds since 1994. You write an email to the city about it.
+END There were only eight beds
+
+== police
+[set platform night]
+[MAN stand]
+{told_him} > He lets go of the door when they tell him to. He keeps looking at you.
+{went_home} > You're halfway up the stairs when you hear it start.
+> It takes all four of them to get him upstairs. He's not fighting them. He just keeps trying to tell them about the list.
+[MAN exit]
+WOMAN tired: Great. Now I'm awake.
+> She goes up after them, to tell them he's sick and he's not dangerous.
+[WOMAN exit]
+{no_video} LATER: They take him back to the hospital that let him out that same day. They let him out again at six in the morning, and he still doesn't have a bed.
+{!no_video} LATER: They take him back to the hospital that let him out that same day, and at six in the morning they let him out again. By Friday the kid's video has ninety thousand views. It ends with four cops taking him up the stairs.
+END The police took him away
+
+== gone
+[set platform night]
+{!lied} [MAN stand]
+{lied} > He's gone before anybody can get up there after him. You can hear somebody calling "Sir? Sir?" up on the street.
+{!lied} > He goes up the stairs by himself, still talking about the list.
+{!lied} [MAN exit]
+{let_be} WOMAN tired: Well. There he goes.
+{!let_be} WOMAN tired: Great. Now I'm awake.
+> She goes up the stairs after him. You go home.
+[WOMAN exit]
+{!no_video} -> views
+LATER: It goes down to eleven degrees that night. You keep thinking about that band on his wrist. The next night you walk through every car on that train, and he's not on it.
+END You don't know where he slept
+
+== views
+{moved & !called} LATER: By Friday the kid's video has ninety thousand views. You're in it for a second, through the window. You're in the next car, looking at your phone.
+{moved & called} LATER: By Friday the kid's video has ninety thousand views. You're in it for a second, through the window. You're in the next car, calling somebody. Nobody mentions it in the comments.
+{between} LATER: By Friday the kid's video has ninety thousand views. You're in it too, with your hands up. Half the comments say you're a hero, and the other half say you hit him.
+{showed} LATER: By Friday the kid's video has ninety thousand views. You can hear yourself in it, right at the end. "Show him your phone."
+{!moved & told_kid & !between & !showed} LATER: By Friday the kid's video has ninety thousand views. You're in it too, filming him back. You can hear people laughing.
+{!moved & !told_kid & story} LATER: By Friday the kid's video has ninety thousand views. You're in it too, talking to him. In the comments everybody thinks you two know each other.
+{!moved & asked_kid & !story} LATER: By Friday the kid's video has ninety thousand views. You can hear people laughing in it. You can hear yourself, too, asking him if this train goes to Harmon.
+{!moved & !told_kid & !asked_kid & !story & !between & !showed} LATER: By Friday the kid's video has ninety thousand views. You can hear people laughing in it. You can see yourself, too, in the corner, looking at your shoes.
+END You're in the video

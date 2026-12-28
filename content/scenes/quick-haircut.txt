@@ -1,0 +1,105 @@
+title: How Bad Is It?
+id: quick-haircut
+region: broca
+role: friend
+level: 2
+minutes: 2
+quick: yes
+skills: judgment, empathy, candor
+cast: dev
+set: car, day
+notes: none
+logline: Dev let his cousin cut his hair this morning. Now he wants you to be honest about it.
+before: Dev's been your best friend since eighth grade. He's been looking for work for months, and he's running out of money. You're his ride.
+goal: You want Dev to walk in there feeling good, and you want him to still believe you tomorrow.
+principle: Tell the truth when they can use it
+why: "Be honest" can mean two things. If there's still time to fix it, people want the truth. If there isn't, they mostly want to walk in there feeling okay. Same question, same friend, and a different answer an hour later.
+takeaway: He had four minutes, so you lied. Then he had all afternoon, so you didn't.
+mission: Next time somebody asks "how do I look?", check if there's still time to change it before you answer.
+ifthen: When somebody asks me to be honest | I'll think about what they can still do about it
+---
+
+== start
+SPARE DEV
+rude shocked: Dude!
+huh confused: What?
+nice nervous: Okay, but you're scaring me, man.
+ask nervous: I don't know, dude, I can't see back there!
+joke annoyed: Okay, this isn't funny, though.
+off confused: Dude, focus, the hair!
+quiet afraid: Why aren't you saying anything? Oh my god, it's bad.
+--
+[car park]
+DEV nervous: Okay, be honest, how bad is it in the back?
+{far_dev} DEV nervous: And don't be nice about it, cause you kind of owe me one.
+> There's a bald spot back there the size of a cookie. You're parked outside his job interview, the first one he's gotten since spring, and it starts in four minutes. It took you the whole drive to get him to calm down.
+? Dev's your best friend, and he can't see it. What do you tell him?
+* "It's bad. Don't turn around in there." <honest>
+  ~ it's really bad | you've got a bald spot | keep facing them | don't let them see the back
+  = candor 3, judgment 1, empathy 0; dev -1; +told
+  DEV afraid: Why, what's back there? What's it look like?
+  # It's true, and it's good advice, and he did ask. But there's no time to do anything about it, and now it's all he's going to think about.
+* "It's fine, don't worry, go." <lie>
+  ~ you look great, go | nobody's gonna notice | I can't even tell | it looks good, man
+  = judgment 3, empathy 3, candor 0; dev +1; +lied
+  DEV relieved: Okay, okay, good, I'm going.
+  # They're going to be looking at his face. You can tell him the rest in an hour.
+* "Can you move it to three?" <ask>
+  ~ can you reschedule | tell them you're sick | ask if you can come tomorrow | you could do it over video
+  = candor 2, judgment 0, empathy 1; dev -1; +told
+  DEV afraid: Oh my god, it's that bad?
+  # It sounds reasonable. But this is the first place that's called him since the spring, and they're expecting him in four minutes.
+* "It's bad. I've got a marker." <fix>
+  ~ let me color it in | I can fix that | hold still, I've got a sharpie | here, I'll fill it in
+  = candor 2, judgment 0, empathy 0; dev +0
+  DEV hopeful: Is it the right brown, though?
+  # It seemed like a good idea in the car.
+--
+[DEV exit]
+> He's back in an hour.
+[DEV enter]
+{lied} DEV happy: That went so good, I think they actually liked me!
+{told} DEV tired: I walked out of there backwards, and then I said goodbye to a plant.
+{!lied & !told} DEV tired: It's so hot in there, the marker ran all the way down my neck.
+DEV nervous: It's my mom's birthday tonight, and there's gonna be pictures, so how bad is it really?
+> It's noon, and the party's not till six. There's a barber right across the street.
+?key He's bent down in front of your side mirror. What do you tell Dev?
+* "Just wear a hat tonight." <fix>
+  ~ put a hat on | wear a beanie | keep your hood up | stand in the back row
+  = candor 2, judgment 1, empathy 0; dev +0
+  DEV suspicious: In my mom's birthday pictures? She'd kill me.
+  # It works for a barbecue. It's not going to work with his mom and a camera.
+* "I'll take a picture, and you can see it." <honest>
+  ~ let me show you | look at this picture | I'll send it to you | do you wanna see it
+  = candor 3, judgment 1, empathy 0; dev -1
+  DEV shocked: Oh my god, I'm not going, I'm calling my mom.
+  # That's as honest as it gets. But now he's staring at it, and you still haven't told him there's something he can do.
+* "It'll grow back in six weeks." <comfort>
+  ~ it's not that bad | hair grows | give it a couple weeks | honestly, you can't even see it
+  = candor 2, judgment 1, empathy 1; dev +0
+  DEV suspicious: The pictures are tonight, though.
+  # That's true, and it's a nice way to say it. But he told you about the pictures about five seconds ago.
+* "You gotta shave it." <honest>
+  ~ shave it off | it's bad, shave it off, man | just shave your head | you have to shave it all off
+  = candor 3, judgment 3, empathy 1; dev +1; +shaved
+  DEV shocked: Shave it? Like, shave all of it?
+  # This time he can do something about it. So this time you told him.
+--
+{shaved & lied} -> fair
+{shaved} -> next
+
+== fridge
+[DEV exit]
+[sound buzz]
+> It's his mom, so he goes. That night he sends you a picture. It's already up on her fridge, and it's the one from behind. He wrote, "DUDE."
+END It's on his mom's fridge
+
+== fair
+DEV suspicious: Wait, so you could totally see it this morning.
+YOU: You had four minutes.
+DEV thoughtful: Okay, no, that's fair.
+END That's fair
+
+== next
+DEV annoyed: Next time just lie to me till I come back out.
+END Next time, lie to him first

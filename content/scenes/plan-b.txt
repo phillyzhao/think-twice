@@ -1,0 +1,509 @@
+title: Dev's Big Idea
+id: plan-b
+region: prefrontal
+role: friend
+level: 1
+minutes: 5
+skills: judgment, candor, limits, number
+cast: dev
+set: bar, evening
+story: Dev | 3
+notes: none
+logline: Your oldest friend just quit his job to start a business. He wants fifteen thousand dollars from you, and he wants you to do it with him.
+before: Dev's been your best friend since eighth grade. He has a lot of ideas, and he doesn't always finish them. Last year it was a podcast. This morning he texted you that he had huge news and you had to meet him tonight.
+goal: You want to tell Dev what you really think, and you don't want to lose him over it.
+principle: Say it already failed, and ask why
+why: If you ask somebody whether their plan could fail, they'll stick up for it. If you say, "Okay, it failed, what happened?" they'll start telling you the problems. And you can say no to the plan without saying no to your friend.
+takeaway: He could deal with a no. He didn't know what to do with a maybe.
+mission: Take one plan you've got. Pretend it's two years from now and it didn't work out. Write down three reasons why.
+ifthen: When a friend asks me to put money into something | I'll answer about the money and about the friend separately
+---
+
+== start
+SPARE DEV
+rude hurt: Dude. I quit my job today. Can you not?
+huh confused: What? Sorry, it's loud in here.
+nice warm: Thanks. No, like, seriously, thanks.
+ask thoughtful: I don't know. There's no slide for that.
+joke amused: Okay, that's funny. I'm putting that on the website.
+off confused: What does that have to do with the van?
+quiet nervous: You're not saying anything. Why aren't you saying anything?
+--
+[DEV sit]
+[show plate counter]
+(close DEV)
+DEV excited: Okay, so don't say anything yet, but I quit my job.
+DEV excited: And that's not even the news! That's like the smallest part of the news.
+{did_last_call} > He's got his good jacket on, the one from that night at the bar. He only wears it for interviews.
+{!did_last_call} > That's Dev, your oldest friend, in a blazer. He never wears a blazer. He's got a slideshow on his phone.
+[show phone counter]
+{last_call:dog} > He puts his phone on the bar, and there's a beagle on the lock screen. Then there's a slideshow.
+{did_last_call & !last_call:dog} > There's a slideshow on his phone.
+DEV proud: So it's an escape room, but it's in a van. Like you don't have to go anywhere, we just drive it to your house.
+> He skips a picture of his mom with a padlock. Then there's a van and two stick figures, and one has your hair.
+DEV proud: It's called Vanished. Cause it's a van.
+? He turns the phone so you can see it better. What do you say?
+* "Wait, you already quit? Like, quit quit? What about your health insurance?" <interrogate>
+  ~ what about your insurance | how are you gonna pay rent | like actually quit? what about insurance | do you still have health insurance
+  = judgment 2, candor 1; dev -1; +insurance
+  DEV embarrassed: I mean, I have it till the end of the month. I'm figuring it out.
+  # It's a fair question. But he just showed you the thing he's most excited about, and the first thing you asked about was insurance.
+* "So you lock people in a van. Like, on purpose." <joke>
+  ~ lol that's just kidnapping | that sounds so illegal | so you lock people in a van | isn't that a crime
+  = candor 2, empathy 2; dev +1; +kidding
+  [DEV laugh]
+  DEV amused: I mean, it's only like forty-five minutes! And they sign a waiver!
+  # It's a good joke, and he laughed. But he's heard it before, he's even got a slide about it. You still don't know why he quit his job over a van.
+* "Okay, that's a really good name." <praise-work>
+  ~ I love the name | the name's great | vanished, that's clever | ok the name is perfect
+  = candor 2, empathy 1; dev +2; +hyped
+  DEV excited: I knew it! I told my sister you were gonna love it!
+  # You liked the name, so you said that. He heard that you like the van.
+* "Is that supposed to be my hair?" <ask>
+  ~ is that me | why do I look like that | is that my hair | who's the other stick guy
+  = candor 2, perspective 2; dev +1; +hair
+  > "I tried to get it right," he says. "It's hard with a stick guy."
+  # You're in the drawing, and you caught it. He'll get to why. But he quit his job today, and you still don't know what's so special about a van.
+* "How'd you even come up with this?" <ask>
+  ~ where'd the idea come from | what made you want to do this | how did this start | what do you love about it
+  = empathy 3, perspective 3; dev +2; +garage
+  DEV thoughtful: So I made one for my sister's birthday, like in her garage. And my mom and my uncle hadn't talked in six years, and they had to get this padlock open together.
+  DEV warm: And they were screaming at each other, like about a padlock, and it was honestly the best day.
+  # He skipped that picture, and now you know what it was. That's why he cares about it this much. It's not really about the van.
+--
+{kidding} -> van
+{hyped} -> van
+{garage} -> video
+
+== napkin
+(two DEV)
+{insurance} > He goes a little faster now. The next slide is just numbers.
+{hair} > He zooms in on the stick guy for a second. The next slide is just numbers.
+DEV excited: So it's a hundred and forty a group. And then the van and the insurance and the parking, that's like nineteen hundred and sixty a month. So it basically pays for itself.
+CALC He wants to charge $140 a group, and it costs him $1,960 a month just to have the van. How many groups does he need every month to break even? | 14 | groups
+right:
+  = number 3, judgment 2
+  > You tell him it's fourteen.
+  DEV thoughtful: Fourteen. Huh. And so far I've had, um, one. And it was my sister.
+wrong:
+  = number 0
+  > You get two different answers, so Dev does it on his phone. It's fourteen.
+  DEV thoughtful: Fourteen. Huh. And so far I've had, um, one. And it was my sister.
+  # 1,960 divided by 140 is 14. That's three or four groups every single weekend, and that's before he makes any money for himself.
+--
+
+== holes
+DEV playful: Go ahead, tell me what's wrong with it. I know you want to.
+[show papers hand DEV]
+> He takes a stack of note cards out of his jacket. The top one says BUT WHAT ABOUT RAIN.
+? He's smiling, but he stopped eating his fries. What do you say?
+* "What if somebody has to pee?" <ask>
+  ~ where's the bathroom | what about the bathroom | what if they need to go | is there a toilet in the van
+  = judgment 2, candor 1; dev +0; +pee
+  > He's got a card for that. It says BATHROOM, and the back of it's completely full.
+  # It's a good question. But he's got a card for every question like that, and you could go through the whole stack and not get anywhere.
+* "Okay, pretend it's two years from now and it's huge. How'd you do it?" <ask>
+  ~ pretend it worked, how did it go | imagine it's a big success | what's it look like if it goes great | picture it in two years, what does it look like
+  = empathy 2; dev +2; +huge
+  > He's got a slide for that. It's called THE BOAT. He talks about the boat for a while.
+  # He already knows what it looks like if it goes great. That's why he quit. He asked you what's wrong with it, and now you're both thinking about a boat.
+* "Have you talked to an accountant?" <fix>
+  ~ talk to an accountant | did you ask anybody who knows about this | did you get advice | you should ask a bank
+  = judgment 2, candor 1; dev +0; +bounce
+  DEV proud: I talked to this guy who owns a bounce house!
+  # That's good advice. But he asked what YOU think's wrong with it, and you sent him to an accountant.
+* "Okay, pretend it's two years from now and it totally failed. What happened?" <ask>
+  ~ pretend it failed, why did it fail | imagine it's over, what went wrong | if it dies, what killed it | say it flopped, what happened
+  = judgment 3, candor 2, perspective 2; dev +1; +autopsy
+  DEV confused: What do you mean, what happened? It didn't fail. I mean...
+  > He goes through the whole stack. There's no card for that one.
+  DEV thoughtful: I don't know, January? Like who's gonna book that in January? And if I get sick there's nobody to drive it. And I never called about the permit.
+  # If you ask him whether it could fail, he'll tell you no. If you say it already did, he'll start telling you why.
+* "Nobody's gonna get in the van, Dev." <honest>
+  ~ this is a bad idea | it won't work | people won't do it | you're gonna lose everything
+  = candor 3, judgment 1; dev -2; +harsh
+  DEV sarcastic: Cool. Great. I'll put that on the website.
+  > He's got a card for that, too. He doesn't even take it out.
+  # He did ask, and maybe you're right. But now he's gonna go home and think of five reasons why you're wrong.
+--
+{autopsy} > He types PERMIT on the last slide, in all caps.
+{huge} > He's in a really good mood now. He's eating his fries again.
+{pee} > He puts the cards back in order. The next one says BUT WHAT ABOUT BEES.
+{bounce} > He shows you a picture of the bounce house guy. They look really happy.
+[hide papers]
+> He pushes the fries out of the way.
+-> ask
+
+== van
+{hyped} > The next slide says YEAR TWO: SECOND VAN. He can't even wait for it.
+{kidding} > The next slide says THINGS THAT ARE NOT KIDNAPPING. He can't even wait for it.
+DEV excited: Come on, come on, it's right outside, the guy's letting me have it till ten!
+[set empty night]
+[DEV stand]
+> It's in the parking lot, and it smells like somebody's dog. Dev pulls the door shut behind you, and you can't see anything.
+DEV playful: Okay, so there's a key in here someplace, and you've got, like, forty-five minutes.
+> There's a box of stuff in there, from the one he made for his sister's birthday. The key's in a shoe. It takes you like two minutes, and it's actually kind of fun. Then Dev tries to open the door.
+DEV nervous: Okay, don't freak out, but there's no handle on this side.
+[DEV ground]
+> He calls the guy who's selling it, and the guy says ten minutes. So you both sit down on the floor.
+DEV thoughtful: I've been coming in here on my lunch break, like every day, for two weeks. The guy thinks I'm so weird.
+? "I've been coming in here on my lunch break every day," Dev says. It's really dark, and you're locked in. What do you say?
+* "It's honestly kind of terrifying in here, dude." <honest>
+  ~ this is so scary | I'm freaking out a little | this is really creepy dude | I don't like this
+  = candor 2; dev +1; +scary
+  DEV excited: I know! Right? That's what I'm saying!
+  # You meant that it's dark and you can't get out. To him that's a really good review.
+* "Okay, now it's six kids in here, and nobody can get out. Then what?" <ask>
+  ~ what if this happens with kids in here | imagine this is somebody's birthday party | what happens when somebody panics | what if there's an emergency
+  = judgment 3, candor 2, perspective 1; dev +0; +autopsy, +in_van
+  DEV thoughtful: Then I'm, like, on the news. Okay, yeah, no, that's bad.
+  > He writes HANDLE on his hand. He has to do it in the dark.
+  # You didn't tell him it's a bad idea. You put six kids in it, and he saw it by himself.
+* "How much does the guy want for it?" <ask>
+  ~ what's he asking for the van | how much is the van | what does a van like this cost | are you buying it
+  = judgment 2, candor 1; dev +0; +price
+  > "That's, um," Dev says. "That's kind of the other thing."
+  # It's a good question. He was working up to that part all night, and you got him there in one second.
+* "So you really hated that job." <reflect>
+  ~ was work that bad | you were hiding in a van at lunch | you really needed to get out of there, huh
+  = empathy 3, perspective 2; dev +2; +lunch
+  DEV tired: I'd just sit here and be like, okay, two more minutes, and then I'd do two more minutes.
+  # He's been talking about the van all night, and that one was about the job. You still don't know if the van's a good idea. But you know why he quit.
+--
+> The guy opens the door from the outside. He looks at the two of you on the floor, and he doesn't ask.
+[set bar evening]
+[DEV sit]
+[show plate counter]
+[show phone counter]
+> You go back in, and the fries are cold.
+{price} > Dev waits till you've both sat down. "So you asked how much," he says.
+-> ask
+
+== video
+> He goes back to the picture he skipped, and it's a video. His mom's yelling, "LEFT, your OTHER left!" His uncle's laughing so hard that he drops the lock.
+> Dev isn't watching it. He's watching you watch it. Then he plays it again.
+? It's his mom and his uncle and a padlock, and he's playing it a second time. What do you say?
+* "Are they still talking?" <ask>
+  ~ do they get along now | did your mom and your uncle make up | are they good now | so they're talking again
+  = empathy 3, perspective 1; dev +2; +made_up
+  DEV happy: He came over for Thanksgiving, and he brought like four pies!
+  # You asked about the people in it, and he loved that. You still haven't said what you think about the van, though.
+* "Did your sister pay you for it?" <interrogate>
+  ~ how much did you charge | did you make any money on it | did anybody pay for that | what would you charge for that
+  = judgment 2, candor 1; dev -1; +paid_q
+  > "It was her birthday," he says.
+  # You're thinking about the money, and somebody has to. But he was showing you his mom and his uncle.
+* "So why do you need a van?" <ask>
+  ~ what do you need the van for | why not just do garages | couldn't you do this without a van | why does it have to be a van
+  = judgment 3, candor 2, perspective 1; dev +0; +no_van
+  DEV confused: What do you mean, why do I need a van? It's called VANished.
+  > Then he looks at the video again, and he doesn't say anything for a while.
+  # The good part was those two people and a padlock, and that was in a garage. He never thought about it like that.
+* "That's the best thing you ever made." <praise-work>
+  ~ that's amazing dude | you did that | this is so good | I love this so much
+  = empathy 2, candor 1; dev +2; +best_thing
+  DEV proud: Right? Okay, so now picture it in a van.
+  # It is, and it's good that he heard it. But you're talking about the video, and he thinks you're talking about the business.
+--
+{made_up} > He shows you a picture of the pies. Then he gets kind of serious.
+{paid_q} > He skips the slide with the numbers. "We'll get to that," he says.
+{no_van} > He skips the next three slides. They're all vans.
+{best_thing} > He skips the slide with the numbers. He says the numbers are really good, too.
+
+== ask
+{harsh} DEV nervous: I know you think nobody's gonna get in the van. Just let me finish, okay?
+DEV nervous: So here's the thing. I need fifteen thousand dollars. And I want it to be you.
+DEV hopeful: Like we'd be partners, fifty-fifty, just weekends at first. It was always gonna be me and you. I even gave you the hair.
+{hyped} DEV hopeful: And you already said you love it!
+{hyped} YOU: I said I love the NAME.
+{scary & !hyped} DEV hopeful: And you already said you love it!
+{scary & !hyped} YOU: I said it was TERRIFYING.
+{insurance} DEV embarrassed: And like four hundred of that's my health insurance. So that's handled.
+{kidding} DEV playful: And if you own half the van, it's not kidnapping. It's just your van.
+{garage} DEV warm: My uncle already said he'd come do the padlock again.
+> You and Remy have nineteen thousand dollars put away for the kids' college. It took you guys six years, and you promised each other you wouldn't touch it. Dev doesn't know that.
+GUT yes | no | how much? | go to the bathroom
+?key The deposit on the van is due on Friday, and Dev's looking right at you. What do you tell him?
+* "Money's kinda tight right now, with the kids and everything. Ask me again in January." <lie>
+  ~ I can't afford it right now | it's bad timing | ask me again next year | maybe later | I'm kinda broke right now
+  = limits 1; dev +1; +nextyear
+  DEV warm: No, totally, totally. We'll do it next year. I'll save you a spot.
+  > He types "next year" right next to your stick figure.
+  # You told him it's about the money, so he's gonna wait till you have the money. He's really loyal. He could wait a long time.
+* "I gotta talk to Remy first." <deflect>
+  ~ I have to ask remy | it's remy's money too | let me run it by remy | we decide money stuff together
+  = judgment 2, candor 1; dev +1; +remy_first
+  DEV happy: Oh, yeah, totally! Remy loves me!
+  # It's Remy's money too, so it sounds fair. But you two promised each other you wouldn't touch it, so you already know the answer. Now he's gonna hear it from Remy.
+* "I can't, Dev. You gotta ask somebody else." <refuse>
+  ~ no, I'm not investing | I can't be your partner on this | no to the money but I'll help | I'm out, but I'm still your friend | I don't wanna put money in
+  = candor 3, limits 3, judgment 2; dev +1; +clean
+  [DEV headdown]
+  DEV hurt: Wow. You didn't even have to think about it.
+  > He turns his phone over. Then he turns it back.
+  YOU: I'll come paint it with you.
+  DEV sad: You'd really help me paint it, though?
+  # That hurt, but it's over with. He needs it by Friday, and now he can go ask somebody who might actually say yes.
+* "What if I did five? I could probably do five." <appease>
+  ~ I can put in a little | what if I do a smaller amount | five thousand | I could lend you some of it
+  = candor 1, empathy 1; dev +2; +five, +paying
+  DEV excited: Are you serious? Dude, that's like a third of it!
+  # You just offered him five thousand dollars because it was easier than saying no. And half of it is Remy's.
+* "You know what? Yeah. I'm in." <comply>
+  ~ yes, let's do it | okay, all fifteen | I'll do it | deal, partner | screw it, I'm in
+  = courage 1, empathy 1; dev +3; +allin, +paying
+  DEV excited: Wait, for real? Like, for real for real? Oh my god, I'm gonna cry.
+  # That was six years of saving, and it took you about two seconds. If you love the van, sleep on it anyway. If you just love Dev, that's a different thing.
+--
+{paying} -> calling
+
+== which
+(close DEV)
+[music tender]
+{clean} DEV hurt: Is it the van? Or is it like, me?
+{!clean & !harsh} DEV nervous: You'd tell me, though, right? Like if it was dumb, you'd tell me it was dumb.
+{!clean & harsh} DEV confused: Wait, so you think it could work? Cause before, you were like, nobody's gonna get in the van.
+{you_hurt_me:late} DEV nervous: And don't say it's fine. I've heard your "it's fine."
+{you_hurt_me:got_it} DEV nervous: You told me about the Lisbon thing right to my face. So just tell me.
+{you_hurt_me:folded & !harsh} DEV warm: Cause you're like the only person who likes all my stuff.
+? He's not joking around now. What do you tell him?
+* "You start a lot of stuff, Dev. That's kinda what worries me." <honest>
+  ~ it's a little bit you | you never finish anything | you always do this | remember the podcast | you don't finish stuff
+  = candor 3; dev -3; +insulted
+  DEV cold: The podcast was only supposed to be ten episodes.
+  # It's honest, and you might even be right. But he's not thinking about the van anymore. He's thinking about what you think of him.
+* "What'd your sister say?" <deflect>
+  ~ what does your sister think | did you ask your family | what'd your mom say
+  = perspective 1; dev +0; +sister
+  DEV neutral: She said to ask you.
+  # You didn't wanna answer, so you asked about somebody else. And it came right back to you.
+* "The van's kinda dumb, Dev. That's all it is." <honest>
+  ~ it's the van, not you | I just don't believe in the van | I don't think it's gonna work, but I love you | I trust you, I don't trust the van
+  = candor 3, empathy 2, limits 1; dev +3; +split
+  {nextyear} DEV thoughtful: So it was a no. I went through my whole slideshow, and I'm sitting here thinking you're in, and it was a no.
+  {remy_first} DEV thoughtful: So it's not a Remy thing. It's a you thing.
+  DEV thoughtful: Okay, but like, what if I needed a kidney?
+  YOU: You can have a kidney.
+  DEV amused: So you'd give me a kidney, but you won't give me money for the van. That's crazy.
+  # He can handle a dumb van. He was a lot more worried that it was about him, and now he knows it's not.
+* "I'd bet on you, Dev. Any day." <comfort>
+  ~ I believe in you | you know I'm on your side | no no it's great, you're great | you can do anything | it's not dumb, I love it
+  = empathy 2; dev +1; +believed
+  DEV relieved: Okay. Okay, good. That's all I needed to hear.
+  # He asked you about the van, and you said something really nice about him. So he's gonna go home thinking you like the van.
+--
+-> tomorrow
+
+== calling
+(close DEV)
+DEV excited: Okay, I'm calling him, I'm calling the guy right now!
+{five} > "My uncle's good for the other ten," he says. His uncle doesn't know that yet.
+[hide phone]
+[DEV phone]
+> It's ringing. He's pointing at you, and he's got the biggest smile on his face.
+? It's ringing, and Dev's about to tell the guy he's buying the van. What do you do?
+* Give him a thumbs-up. <comply>
+  ~ nod | let him do it | smile and say go for it | yeah, tell him
+  = courage 1; dev +2; +deal
+  > "Hi! It's Dev! Yeah, we'll take it!" he says. He says "we" like five more times.
+  # You had about four seconds to say something, and it was easier to do that with your thumb.
+* "See if he'll take twelve." <fix>
+  ~ ask if he'll go lower | tell him twelve | try to get it for less | don't pay the whole price
+  = number 2, judgment 1; dev +2; +haggled
+  > The guy takes thirteen-five. "You're so good at this!" Dev says. "See? That's why it had to be you."
+  # You got fifteen hundred dollars off of something you didn't want. And now you really sound like his partner.
+* "Tell him you'll call him tomorrow." <deflect>
+  ~ can it wait till tomorrow | don't call him yet, I have to ask remy | let me talk to remy first | not tonight
+  = judgment 2, limits 1; dev -1; +remy_first, -paying, -allin, -five
+  DEV confused: Why tomorrow?
+  YOU: I gotta talk to Remy first.
+  # You got yourself one more day. But you already know what Remy's going to say. So now Remy has to be the one who says it.
+* "Dev, hang up. I don't even like the van." <honest>
+  ~ hang up, I can't do it | wait, I changed my mind | I panicked, I can't | no, stop, don't tell him yet
+  = candor 3, courage 2, limits 1; dev +3; +split
+  [DEV sit]
+  > He hangs up on the guy.
+  {five} DEV confused: Then why were you gonna give me five thousand dollars?
+  {allin} DEV confused: Then why'd you just say you're in?
+  YOU: I panicked!
+  DEV thoughtful: Okay, but like, what if I needed a kidney?
+  YOU: You can have a kidney.
+  DEV amused: So you'd give me a kidney, but you won't give me money for the van. That's crazy.
+  # It was the worst possible time to say it, and it's still a lot better than Thursday. He can handle a dumb van. He just needed to know it's not about him.
+--
+{split} -> tomorrow
+{remy_first} -> remy
+-> wheels
+
+== tomorrow
+{insulted} > He doesn't look at you for a while. The bartender takes the plate.
+{split} > You both laugh for a while. Then the bartender takes the plate, and it gets quiet.
+{sister} > You never really answered him. The bartender takes the plate.
+{believed} > He's really happy. Then the bartender takes the plate, and it gets quiet.
+{insulted} DEV cold: I did nine years at that place, okay? So I finished that.
+{!insulted} DEV tired: I gave this whole speech when I quit. Like in the meeting, in front of everybody. I can't go back there.
+{did_last_call} DEV tired: And that interview, the one I had the jacket for? They never even called me back.
+{lunch} > You keep thinking about him in that van, in the dark, doing two more minutes.
+{!lunch} > He's been talking about the van for three hours, and he still hasn't taken his jacket off.
+? It's ten o'clock on a Tuesday, and he's got no job. What do you tell him?
+* "I'll make you a spreadsheet tonight. I can do the permits, the insurance, all of it." <act>
+  ~ let me plan it for you | I'll do the research | I'll write you a business plan | I'll handle the numbers
+  = judgment 1, empathy 1; dev +1; +helper
+  DEV happy: See? You're already in! You basically work here!
+  # That's nice of you, but it's his van. If you do all the boring parts, he never finds out if he can do them.
+{no_van} * "Do garages for one weekend. See if anybody shows up." <fix>
+  ~ test it first | try it without the van | do a trial run | do it in your sister's garage again
+  = judgment 3, candor 1, empathy 1; dev +2; +trial
+  DEV thoughtful: Like just one weekend? I could do that. I've still got all the stuff from my sister's.
+  # It's a good idea, and he might really do it. But he's been talking about this for hours, and he looks like he needs his friend more than another plan.
+{!no_van} * "Rent a van for one weekend. See if anybody shows up." <fix>
+  ~ test it first | try it small | do a trial run | borrow a van for a weekend and see
+  = judgment 3, candor 1, empathy 1; dev +2; +trial
+  DEV thoughtful: Like just one weekend? I could do that. I've still got all the stuff from my sister's.
+  # It's a good idea, and he might really do it. But that's hour four about the van, and he looks like he needs his friend more than another plan.
+* "It's been one day. You could call your boss and say you had a bad week." <fix>
+  ~ ask for your job back | tell them it was a mistake | go back to work
+  = judgment 2; dev -2; +boss
+  DEV hurt: It wasn't a bad week. I was there for nine years, and I hated it the whole time.
+  # That would take care of the rent. But he finally did something he's wanted to do for years, and you told him to go undo it.
+* "Can we get another drink and not talk about the van for like ten minutes?" <deflect>
+  ~ let's just have a drink | forget the van for a bit | tell me about something else | another round
+  = empathy 3, calm 2, judgment 1; dev +2
+  DEV relieved: Ten minutes. I could probably do like four.
+  # You didn't solve it. But it was three hours of van, and he came here looking for a partner. He also kind of needed his friend tonight, and he got that.
+--
+{helper} -> wheels
+{boss} -> job
+{insulted} -> cold
+{remy_first & !split} -> remy
+{nextyear & !split} -> spot
+{believed} -> spot
+{sister} -> cold
+{!clean & trial} -> solo
+{!clean & autopsy} -> solo
+{!clean & no_van} -> solo
+{!clean} -> cold
+{no_van} -> garages
+{trial} -> paint
+{autopsy} -> paint
+-> warm
+
+== paint
+{!trial} [set livingroom night]
+{!trial} [show phone table]
+{!trial} [sound buzz]
+{!trial} > At eleven that night you get a text from Dev. "what if I just rent one. like for ONE weekend"
+[set street dusk]
+[show van outside]
+[DEV ground]
+[show tools floor]
+[music hopeful]
+(wide)
+> It's three weeks later, on a Sunday. You helped him paint a big sign, and he's sitting on the sidewalk with paint all over his hands.
+DEV excited: We did six groups in two days! And this one guy cried, but like in a good way!
+{garage} DEV warm: And my uncle came back to do the padlock again. And he goes, so what time's your mom coming?
+{autopsy & !in_van} DEV thoughtful: And I called about the permit. I put it off for like a month, and it was sixty dollars.
+{in_van} > There's a handle on the inside now. He makes you try it twice.
+LATER: He gets a job three days a week, and he does birthday parties on the weekend. You never put any money in. You did help him paint.
+END He tried it out first
+
+== garages
+{!trial} [set livingroom night]
+{!trial} [show phone table]
+{!trial} [sound buzz]
+{!trial} > At eleven that night you get a text from Dev. "ok but what if its just garages"
+[set backyard day]
+[DEV stand]
+[show balloons back]
+[music hopeful]
+> It's three weeks later, on a Sunday, and you're in somebody's backyard. There are nine kids locked in the garage, and they're all screaming. They love it.
+DEV warm: And my uncle came back to do the padlock again. And he goes, so what time's your mom coming?
+LATER: He gets a job three days a week, and he does birthday parties on the weekend. He never buys a van. It's still called Vanished, though.
+END He never bought the van
+
+== solo
+[set livingroom night]
+[show phone table]
+[sound buzz]
+[DEV unseen]
+{!no_van} > It's three weeks later, on a Sunday. Dev posted a video. He's in front of a rented van, and he's got paint all over his hands.
+{no_van} > It's three weeks later, on a Sunday. Dev posted a video. He's in front of somebody's garage, and he's got paint all over his hands.
+DEV excited: We did six groups in two days! And this one guy cried, but like in a good way!
+{!no_van} > You didn't know he was doing it. There are two stick figures on the van. The other one has his sister's hair now.
+{no_van} > You didn't know he was doing it. There are two stick figures on the sign. The other one has his sister's hair now.
+LATER: You write, "dude, this is so great." He writes back, "thanks!! didn't wanna bug you with it."
+END He tried it without you
+
+== job
+[set street day]
+[DEV stand]
+{insulted} > He thought about the podcast for a week. Then he called his boss.
+{!insulted} > He said no way for about two weeks. Then his insurance ran out, and he called his boss.
+{paying & !split} > You'd told him you were in, and then you told him to go get his old job back. He did the second one.
+> The next week you meet him for lunch outside his office. He's got the lanyard on again. They gave him the same desk.
+DEV tired: It's good, it's fine. I got my dental back.
+LATER: He doesn't say anything about the van. After lunch you two get stuck behind one at a red light. It's a really long light, and he looks out the other window.
+END He went back to his old job
+
+== remy
+[set livingroom night]
+[sound buzz]
+> At 9:40 the next night Remy looks up from {his} phone. "Why's Dev sending me a slideshow?" {he} says.
+> You forgot to tell Remy about it. You were gonna. Now {he}'s on slide nine, and there's a drawing of you.
+[sound buzz]
+> Remy calls him. It takes about two minutes. "I'm so sorry, Dev," {he} says. "We can't."
+LATER: On Sunday Dev comes over, and he's really polite to Remy. Out by his car he tells you it's okay, he knows it wasn't you. You don't say anything.
+END Remy had to tell him no
+
+== spot
+[set livingroom night]
+[show phone table]
+[sound buzz]
+{nextyear} > Three weeks later, one minute after midnight on New Year's, you get a text from Dev. It's a picture of a van, and it says, "it's next year!!"
+{!nextyear} > Two weeks later you get a text from Dev. It's a picture of a van, and it says, "so when you said you'd bet on me"
+{clean} > You told him no about the money. But then you told him you'd bet on him, and that's the part he heard.
+> You look at it for a while. Then you write back "haha."
+{clean} LATER: In the morning you call him, and you tell him you never thought the van was gonna work. He says he knows. He says he just wishes you'd told him that night.
+{!clean} LATER: In the morning you call him, and you tell him it was always a no. He says he knows. He says he just wishes you'd told him that night.
+END He thought you meant yes
+
+== wheels
+[set street day]
+[DEV stand]
+{allin & !split & !haggled} > You send him the fifteen thousand on Thursday. That leaves you with four. You haven't told Remy yet.
+{allin & !split & haggled} > You send him all thirteen-five on Thursday. You haven't told Remy yet.
+{five & !split} > You send him the five thousand on Thursday. You haven't told Remy yet.
+{haggled} > You do the permits, and the insurance, and all the emails. You're so good at it, so now that's your job.
+{deal} > He tells everybody about the thumbs-up. You hear him tell it on the phone, and he does the thumb.
+{helper & paying & split} > You keep your money, and his uncle gives him the fifteen thousand. But you do the permits, and the insurance, and all the emails, so you're kind of his partner anyway.
+{helper & !paying} > His uncle ends up giving him the money, and you do the permits, and the insurance, and all the emails. You never said you'd be his partner, but you kind of are.
+[show van outside]
+> Two weeks later the van's parked in your driveway, because he couldn't afford the parking.
+DEV nervous: It's just till I find a spot for it, I swear.
+{paying & !split} LATER: You can see it from the kitchen. So can Remy. {He} asks you one night what you two are paying for that thing, and you say you're not really sure.
+{!paying} LATER: You and Dev can talk about anything except the van. You can see it from your kitchen.
+{paying & split} LATER: You and Dev can talk about anything except the van. You can see it from your kitchen.
+END The van's in your driveway
+
+== warm
+[set street day]
+[DEV stand]
+[show van outside]
+> His uncle ends up giving him the whole fifteen thousand. You help him paint it, like you said you would. It takes both of you two weekends, and it looks pretty good.
+DEV proud: You see that? That's your hair.
+LATER: The van lasts till October. You go with him the day he sells it, and you guys get lunch after. He keeps the side with the painting on it.
+END You painted it anyway
+
+== cold
+{insulted} > You get another drink. But he can't stop thinking about what you said, about how he starts a lot of stuff.
+{sister & clean} > You get another drink. He asked you if it was him or the van, and you still haven't said.
+[show phone counter]
+> It gets kind of quiet, and he turns his phone over on the bar.
+YOU: Hey. Are we good?
+[DEV stand]
+{!clean & !insulted} DEV neutral: I just, I thought you were in. Like for a second there.
+DEV neutral: No, it's fine, it's whatever. I can just ask my uncle, cause he gets it.
+[DEV exit]
+> He walks out. Then he has to come back in, because he forgot his phone.
+LATER: His uncle gives him the whole fifteen thousand. You find out about the launch party from the pictures. You comment that it looks great, and he likes your comment.
+END He asked his uncle

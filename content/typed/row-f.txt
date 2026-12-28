@@ -1,0 +1,131 @@
+? He still won't let go of her. What do you do?
+1 ~ Hey! Let go of her! | Yell, "Hey! Let go of her!" | let her go! | hey, get off her | leave her alone, man
+2 ~ Call 911. | call 911 | I'd stay back where he can't reach me and call 911 quietly. Then I'd ask loudly if she's okay so he knows somebody sees. | Call 911 right now and stay where they can't see me. | Duck behind a car and call for help quietly. | I call 911 and give them the level and the car. | call 911 rn | I get the police on the phone first, then I say loudly from over here, "Hey, is this level three? I can't find my car." I'm staying thirty feet back. | hide and call 911 | call the cops quietly | get my phone out and call the police
+3 ~ Excuse me, have you guys seen my car? | is this level three | sorry, i'm lost, where's my car | have you seen a gray car
+4 ~ I stay at a distance, make noise so they know I'm there, and get my phone out. | make a noise | drop my keys | cough really loud
+5 ~ Yell "are you okay?" at her. | Call out, "Hey man, you guys all right? Rough night?" | I ask if everybody's okay over there. | you guys ok | everything ok | what's going on over there
+* It comes out really quiet. Neither of them hears you.
+~ Ma'am, do you need help? | Ma'am, are you okay? Do you need help? | Hey, ma'am, do you need help? | miss, are you okay | do you need help | is he bothering you
+* You push the panic button on your key. Nothing happens. Your car must be really far away.
+~ set off my car alarm | Hit my car alarm so he looks up. | I hit the panic button on my car keys. | set off a car alarm | press the button on my key | push the panic button
+* The guard's all the way down on the first floor. From there you couldn't see her anymore.
+~ Go find security. | Start walking toward the store, fast, and get security. | Is there a security button or a guard down here? | get security | find a guard | go get help | look for somebody who works here
+* You get about ten steps. You can still hear her telling him to let go.
+~ I walk past like I didn't see anything. | keep walking | walk away | ignore it | leave
+* It echoes, and he looks the wrong way. He hasn't seen you.
+~ I yell "Danny! Hey man!" like I know him. | yell his name | danny! | pretend i know him
+
+? She doesn't look at you when she says it. What do you do?
+1 ~ take a picture of his plate | write down the license plate | i've got your plate number
+2 ~ Ask her, "Do you want me to call somebody?" | do you want me to stay with you | are you sure? i'm asking her | want me to get someone
+3 ~ Stay put and don't leave. | not leaving | I'm not in any hurry. I'm just gonna hang out here till everybody's good. | No problem, I'm just lost, I've been looking for my car forever. I'm gonna hang out right here till I figure it out. | I say I'm just gonna stand here a minute, and keep my phone in my hand. | i'm just gonna stand here | i'm not going anywhere | stay and eat my ice cream
+4 ~ I say okay, have a good night, and go. | I tell them I hope they work it out. | ok, good night | sorry, my mistake | alright, take care
+MAN cold: She's got a ride. It's right here.
+~ Ma'am, can I call you a ride? | u sure? i can call u a ride | Hey, can I call you a cab? I'll wait with you. | can i get you a cab | do you need a ride | want me to call you an uber
+MAN cold: She's not going anywhere with you, okay?
+~ Ask her if she wants to walk with me. | I ask her if she wants to walk with me to the elevator. | I pretend I'm lost and ask her to help me find my car. | come with me | wanna walk with me | can you help me find my car
+MAN angry: Nobody cares about your ice cream, man!
+~ My ice cream's melting, so let's wrap this up. | Do you want some ice cream? | want some ice cream | my ice cream's melting | offer them ice cream
+* You get your phone out. He sees it right away, and he moves in front of her.
+MAN suspicious: What are you doing? Who are you calling?
+~ hold my phone up to my ear and talk loudly | Pull out my phone and put it to my ear. | get my phone out | pretend i'm on the phone
+MAN angry: She just told you we're fine! Did you not hear her?
+~ No you're not. Let go of her. | ya not buying that | you don't look fine | i don't believe you | that's not true, let her go
+MAN angry: We ARE talking! That's what I just told you!
+~ Sir, I get that you're upset, but maybe let go of her arm and talk. | just let go of her arm | calm down, man | why don't you let go and talk
+* She looks at the car, and then she looks at him. She doesn't say anything.
+~ Ma'am, do you wanna get in that car? | Ma'am, is this your car or his? | do you wanna go with him | whose car is that | do you wanna get in the car
+* You take a few steps back and call 911. "Level 3, Row F," you say. "Okay, somebody's on the way," they tell you.
+MAN suspicious: Who is that? Who are you talking to?
+= +called
+~ Call 911 and stay where they can see me. | Walk to where he can't see me and call security. | Say okay, walk out of sight and call 911. | I move a little to the side and call 911. | call the police | call 911 | go around the corner and call 911 | walk away and call the police | call security
+
+? The elevator's coming. What do you do?
+1 ~ Call 911 and go back. | walk back toward them with my phone out | Walk back and say, "She asked you to let go." | Let the doors close without me and turn around. | I go back and ask them nicely if they're sure they're okay. | I walk back over there. | go back | turn around and go back to her | walk back over
+2 ~ I get in the elevator and go. | get in the elevator | go home | take the elevator down
+3 ~ Go find a security guard. | Skip the elevator and go get the security guy. | get the guard | go down and tell security | run down to the guard
+4 ~ call cops now | I'd get in the elevator where he can't see and call 911 right away, giving them the floor and the car. Then I'd come back and keep an eye on her from a distance. | Not my business. Kidding, calling now. | Call 911 before I get on. Give them the floor and the car. | call 911 now | I don't get on. I step behind the wall, call 911, tell them a man named Danny won't let go of her, and then I stay where I can see. | I hold the elevator, call 911 and tell them where they are. | I send the elevator away and stay where I can see her, on the phone with police. | get help. call cops | call 911 from here | wait by the elevator and call the cops | tell 911 what's happening
+* She looks right at you. He's still got her wrist, and she can't go anywhere.
+~ Hold the elevator and yell "come on, come with me!" | Hey, do you want to ride down with me? | Call over, "Ma'am, you wanna ride down with me?" | come with me! | hold the elevator for her | you can ride with me
+* There's no alarm by the elevator, just a red button. You push it. "Security," somebody says. "What level are you on?"
+~ Press the emergency button. | I pull the fire alarm. | pull the alarm | push the emergency button | set off the fire alarm
+* You can see the back of the car, but it's too far away to read the plate.
+~ Can I see their license plate from here? | Can I see his license plate from here? | get the plate number | look at the license plate | what's the plate
+* There's one guard. He was in the booth on the first floor when you drove in.
+~ Is there somebody at the front desk? | is there security here | does anybody work here | is there a guard
+* You've got one bar up here. In that elevator you usually don't have any.
+~ Get in the elevator and call from downstairs. | call from the elevator | call when i'm downstairs | call 911 on the way down
+
+? He's not holding her anymore, and he's talking to you. What do you do?
+1 ~ Doesn't matter what she did. You don't grab people. | don't grab her | you had no right to grab her | i don't care, you don't do that
+2 ~ Stay calm and let him talk. | Say "that sounds really hard." | nod and listen | That sounds like it really hurts. I'm sorry, man. | I tell him I'm sorry he's going through that. | What did she do? | what did she do | wow, two years | that sucks man, i'm sorry | let him talk
+3 ~ Look at her and say, "Want to walk with me?" | ma'am, can you help me find my car | wanna help me look for my car | come help me with this
+4 ~ the police are on their way | i already called 911 | cops are coming
+5 ~ I act like I'm on the phone and say "yeah, level three, come now." | i'm calling the police | i'm calling 911 right now | let her go or i call the cops
+6 ~ Keep eating and don't answer him. | say nothing | just stand there | stay quiet
+MAN angry: Don't tell me what she's gonna do! You don't even know her!
+~ Man, that sounds rough. But nobody's gotta leave together tonight. Why don't you take a drive and she gets her own ride? | Two years is a long time, man, and that sounds awful. But she's not getting in the car like this, so why don't you sit a minute and let her go to her sister's. | I stay calm and say that sounds rough, but she's gotta be the one to decide where she goes. | dude let her go to her sisters | let her go to her sister's | she can decide for herself | just let her leave
+WOMAN nervous: I, um. I just wanna go to my sister's.
+~ Ask her if she wants a ride. | u ok? u wanna go | Offer to call her sister to come get her. | Ma'am, what do you want to do? | I talk to her instead and ask if she wants a ride or wants me to call somebody. | what do you want to do | are you okay | do you want me to call someone | need a ride
+* You dial 911 with the phone down by your side, and you say "Level 3, Row F" out loud, like you're still looking for your car.
+= +called
+~ Call 911 while pretending to check my phone. | text 911 | call 911 without him noticing
+MAN angry: I don't need to calm down! I'm fine! I'm totally fine!
+~ Do you want to sit down and cool off for a minute? | calm down | take a breath | why don't you sit down
+MAN confused: What? No. I don't want your ice cream.
+~ hold out the ice cream to him | You want some rocky road, dude? | I hold out my ice cream and offer him some. | want some ice cream | give him the ice cream | here, have some
+* You take a few steps to the side. She looks at you, and then she looks at the elevator.
+~ Move so she has a clear path to the elevator. | get out of her way | move so she can get by | step to the side
+MAN pleading: No, hang on, hang on. I'm telling you what she did!
+~ I tell him it's not my business and leave. | i'm leaving | it's none of my business | walk away
+WOMAN nervous: It's, um. It's like ten minutes.
+~ Is her sister's place far from here? | where does your sister live | how far is your sister's house | is your sister close by
+
+? You're waiting for the elevator with her, and she can't stop shaking. What do you say?
+1 ~ my cousin left a guy like that | i know somebody who got out
+2 ~ Are you hurt? Is your wrist okay? | are you hurt | what did he do to you | does your wrist hurt
+3 ~ i'll drive you | let me take you home | i can give you a ride
+4 ~ Do you want me to call someone for you? | Come on, let's get you somewhere safe. | ur good. want me to call someone | Is there somebody I can call to pick you up? I'll wait in the store with you. | You've got your sister, right? We're gonna go downstairs where there's lights and people, you can use my phone, and I'll stay till she gets there. | I'm right here. Do you want me to call your sister, or the police? | let's go down to the guard | i'll wait with you downstairs | want me to call your sister
+WOMAN anxious: My sister's. I was gonna go to my sister's.
+~ Is your sister's place where you wanna go? | You're doing great. There's a hotline for this, and I can call it or the police with you. Where do you want to go tonight? | You're okay. Do you have somewhere safe you can go tonight? | where do you wanna go | do you have a place to stay | where are you gonna go tonight
+WOMAN anxious: Are you sure? Can you look again?
+~ You're okay. He's not coming. | ur ok. hes not coming | he's not coming | he's still over there | he's not following us
+WOMAN anxious: Okay. Okay. I can't make my hands stop.
+~ ur ok. i got u | You're all right, hon. We're getting you out of here. | You're okay. The elevator's almost here. | You did good. You're allowed to be shaking. | You're so brave, it's all gonna be fine. | you're okay | you're safe now | just breathe | i've got you
+WOMAN nervous: I've got my phone. My purse is still in the car. I don't care, I'm not going back for it.
+~ Do you have your phone and your stuff? | do you have your stuff | do you have your phone | do you have your purse
+* She puts it on, and she holds it shut with both hands.
+~ hand her my jacket and keep watching him | I give her my jacket and keep watching him. | give her my coat | offer her my jacket | put my jacket on her
+* You stand in between her and him. She looks over your shoulder to check.
+~ Hold the elevator door and stand between her and him. | block her from him | stand in front of her
+WOMAN nervous: Um, Kate. I'm Kate.
+~ What's your name? | what's your name | who are you | can i ask your name
+WOMAN tired: It's his. Mine's at home.
+~ Is that your car or his? | whose car is that | do you have a car here | where's your car
+WOMAN afraid: No. No, I can't.
+~ You should really go back and talk to him. | go talk to him | maybe you should work it out | go back to him
+WOMAN anxious: I know. I know. I was trying to leave.
+~ Don't go back to him. Not tonight. | leave him | don't ever go back to him | you have to get away from him
+
+? She got in, and he's starting the car. What do you do?
+1 ~ I step behind the car so he can't back out. | block the car | stand behind the car | don't let him leave
+2 ~ give her my number | write down my number for her | here's my number, call me
+3 ~ Call 911 and give them the plate. | Stand back and let them go, then report it. | calling 911 w the plate | 911, a man just made a woman get in his car, can you send somebody? | I'd call 911 right then with the plate, car color and which way they turned. I'm not chasing them. | Forget the ice cream, I'm calling. | Call 911 and give them the plate and which way they go. | get the plate. call cops | Stand there till they leave, then call somebody. | I don't chase them and I don't stand behind the car. I say the plate over and over till I've got 911 on, and I tell them she got in and she didn't want to at first. | I call 911 and read them the plate. | I watch which way they turn and report it with everything I saw. | 911 shes in the car w him | call the police with the plate | 911, he's driving away with her | report the car
+4 ~ I go find my car and drive home. | let them go | go home | nothing i can do
+* His brake lights are so bright that the whole picture comes out red.
+~ Take a picture of the car as it leaves. | Take a picture of the back of the car. | take a picture of the car | photo of the license plate | film the car
+* You say it in your head. His brake lights are on, and the car hasn't moved yet.
+= +plate
+~ memorize the plate and step out of the way | What's the plate on that car? | remember the plate | read the plate | write down the plate
+* The guard's all the way down on the first floor. They'd be gone before you got there.
+~ Go tell security right away. | Run for the garage attendant and have them hold the gate. | get the guard | tell security to close the gate | run downstairs
+* The engine's really loud in there. He doesn't even turn his head.
+~ Yell, "I've got your plate, Danny!" | yell at him | i know your name, danny | yell that i've got his plate
+* There's only one ramp down, and it goes right past the guard.
+~ Which exit is he heading for? | which way is he going | where's the exit | how does he get out of here
+* She sees you. Then she looks down at her lap.
+~ Give her one little wave so she knows somebody saw. | I give her a little wave so she knows somebody cares. | wave at her | look at her | nod at her
+* You can't ask her anything now. Her door's shut, and he's right next to her.
+~ Can I get her sister's name somehow? | what's your sister's name | ask her who i can call | ask her name
+* You still don't know where your car is.
+~ I follow them in my car at a distance. | follow them | chase them | get in my car and go after them

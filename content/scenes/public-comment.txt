@@ -1,0 +1,446 @@
+title: Public Comment
+id: public-comment
+region: motor
+role: citizen
+level: 1
+minutes: 6
+skills: courage, language, calm, judgment
+cast: woman(Chairwoman Pell: gray suit), dot
+set: stage, evening
+notes: none
+logline: The town wants to close your library. You get two minutes at the microphone to talk them out of it, and you hate talking in front of people.
+before: Your town is short on money, and tonight the council votes on whether to close the library on Alder Street. You take your daughter there every Saturday. You signed up to speak, and now you kind of wish you hadn't.
+goal: You want to get through two minutes without freezing up, and you want them to keep the library open.
+principle: Talk about one person, ask for one thing
+why: Shaky hands are just your body getting ready, and telling yourself "you can do this" steadies you more than "I can do this" (Kross, 2014). People can picture one kid sitting on some steps. Nobody can picture 53,000 visits.
+takeaway: You were shaking the whole time, and you said it anyway.
+mission: Find out when your town's next public meeting is, and read the agenda. It's usually one page, and hardly anybody does.
+ifthen: When my hands start shaking before I talk | I'll breathe out slowly twice and say my first sentence anyway
+---
+== start
+SPARE WOMAN
+rude stern: Okay, that's not how we talk in here.
+huh confused: I'm sorry, could you say that again?
+nice warm: Well, thank you. That's nice of you.
+ask tired: I don't have an answer for you on that tonight.
+joke tired: Okay. Let's keep it moving, please.
+off confused: I'm sorry, is this about the library?
+quiet calm: It's okay, take your time.
+--
+(wide)
+[show podium]
+[show microphone]
+[show crowd back]
+[show papers hand DOT]
+DOT curious: Why's your leg doing that?
+> They're voting on closing the library tonight, and you're number fourteen on the list to talk. Dot's your daughter. She's seven, and her sign says I'M NOT DONE READING.
+DOT thoughtful: I'm on S, you know. In the animal books. I did A and B and C and all the way to S.
+{the_nightmare:slow} DOT calm: You should do the slow breathing. Like when the horse came.
+> Number thirteen's a guy who's mad about the noise from the pickleball courts. You're right after him.
+DOT nervous: I have to go pee. Like, right now.
+? You're up next, and Dot's got her legs crossed. What do you do?
+* "Can you hold it? I'm next." <ask>
+  ~ can you wait five minutes | not now, honey | hold it till I'm done | you should've gone before
+  = calm 1, judgment 1; dot -1; +hall, +late
+  DOT anxious: No.
+  > So now you're running.
+  # You had a good reason. But when a seven-year-old says "right now," it's been a while already.
+* "Second door on the left. I can see it from here." <invite>
+  ~ go ahead, I'll watch you | you can go by yourself, it's right there | it's right there, I'll keep an eye on the door | go on, I can see you
+  = judgment 3, calm 2; dot +1; +solo
+  DOT surprised: By myself?
+  > She's back in about a minute, with wet hands.
+  # You kept your spot, and you could see the door the whole time. She got to do it by herself, and she's gonna tell everybody.
+* "Okay, come on. Run." <act>
+  ~ let's go, quick | take her | I'll go with you | hurry up, let's go
+  = empathy 3, judgment 2; dot +1; +hall
+  > You both run. She thinks it's the best part of the whole night.
+  # They'll wait for you, or they'll skip you. It's really hard to give a speech to a kid with her legs crossed.
+* Ask the librarian to take her. She's sitting right behind you. <fix>
+  ~ could you take her for me, I'm next | ask the lady from the library | can somebody Dot knows go with her | ask the librarian
+  = judgment 2, empathy 2; dot +0; +librarian
+  > Dot knows her, so she just goes. When they come back, the librarian says, "Thank you for doing this." Her hands are shaking, too. It's her job they're voting on.
+  # You got to keep your spot, and Dot was fine. And now you know who else is gonna be listening.
+--
+{hall} -> hall
+WOMAN tired: Okay, thank you, sir. We know it's loud. Um, number fourteen, you're up next.
+HOLD 8 You're next, and your leg won't stop shaking. Can you breathe out really slowly, two times?
+held:
+  = calm 3, focus 2; +steady
+  > Your heart's still going really fast. But your leg stopped.
+  # You're still nervous, and that's fine. Breathing out slow just takes the edge off a little.
+left:
+  = calm 1
+  > You go over your first line again, and now you can't remember it.
+  DOT neutral: Now it's both your legs.
+  # Going over it one more time feels smart, but it just winds you up. The breathing would've helped more.
+--
+> You and Dot walked past the library on your way here. It was closed, and Andre from your street was out on the front steps with his laptop. He's eleven. You can still get the wifi out there.
+> They gave everybody one sheet of paper. There's one line on it: library, open six days a week, $212,000 a year. You looked up the other number yourself. People went there 53,000 times last year.
+CALC How much does the town pay each time somebody goes to the library? That's 212,000 divided by 53,000. | 4 ~0.05 | dollars
+right:
+  = number 3; +four
+  > Four dollars. You write a big 4 on your hand.
+wrong:
+  = number 0
+  > The number you got doesn't look right, so you cross your math out. You'll be okay without it.
+  # 212,000 / 53,000 = 4. Take off the thousands and it's 212 divided by 53, and 53 four times is 212. So it's four dollars a visit.
+--
+-> mic
+
+== hall
+[set hallway evening]
+[DOT exit]
+> She goes in the bathroom, and you wait outside with her sign and your notes. The window out here looks right at the library. It's closed, but Andre from your street's out on the front steps with his laptop. He's eleven. You can still get the wifi out there.
+> There's a guy from the council filling up his water bottle. He's got the same sheet of paper they gave everybody, and there's one line on it: library, open six days a week, $212,000 a year.
+> "Is that kid out there every night?" he says.
+? He's one of the seven people who are about to vote, and it's just you two out here. What do you say?
+* "How are you gonna vote?" <confront>
+  ~ are you gonna close it | which way are you leaning | you're voting to keep it open, right | are you on our side
+  = courage 2; +pushed
+  > He screws the top back on his bottle. "I'll let you know in about an hour," he says.
+  # You had him all to yourself, and that's what everybody wants to know. But he can't really answer that in a hallway, and he'd just asked you something.
+* "I'm next, and I'm really nervous." <disclose>
+  ~ any tips? I'm number fourteen | I hate talking in front of people | I'm up next and I'm shaking | what should I say in there
+  = candor 2, courage 1, calm 1; +tip
+  > "Just tell us what you want us to do," he says. "Thirteen people, and nobody's told us that yet."
+  # You told him the truth, and he told you something back. That's worth a lot more than your notes.
+* "Every night. He does his homework out there." <inform>
+  ~ yes, for the wifi | every night, even when it's cold | he's doing homework, he needs the internet | yeah, he lives on my street
+  = notice 3, language 2, judgment 1; +guy_saw
+  > He looks at him for a while. "It's like forty degrees out," he says. He writes something on the back of his sheet.
+  # He asked, and you answered him. You didn't need the microphone for that one. And now one of the seven can see him.
+* "What would it take to keep it open?" <ask>
+  ~ how many votes do you need | what do we have to do | is there any way to save it | what would get you to keep it open
+  = judgment 3, courage 2; +votes
+  > "Four votes," he says. "The chairwoman hasn't got four for the whole thing. She might have four for like a third of it."
+  # Nobody in that room knows that yet. Now you know what you can ask for before you even get up there.
+--
+[DOT enter]
+DOT proud: I washed my hands and everything.
+[set stage evening]
+[show podium]
+[show microphone]
+[show crowd back]
+[DOT stand]
+[show papers hand DOT]
+{late} > They're all waiting for you when you get back. The chairwoman's looking at the clock.
+{!late} > The pickleball guy's still talking when you get back. He brought a chart.
+
+== mic
+[sound bell]
+WOMAN neutral: Okay, number fourteen? Go ahead, you've got two minutes.
+{hall} > The guy from the hallway's at the end of the table. He nods at you.
+{steady & !hall} > The microphone's way too high. You pull it down, and it squeaks really loud.
+{!steady & !hall} > The microphone's way too high. You bump it with your chin, and everybody hears it.
+{!tip} > Everybody before you started with a story or a number. Two of them grew up in that library, and three of them had the same number you've got, 53,000 visits. The chairwoman's rubbing her eyes. She had to ask almost every one of them, "So what do you want us to do?"
+{tip} > Your notes start with a story, and then there's a number, 53,000 visits last year. The chairwoman's rubbing her eyes.
+? A little light on the table turns green, and all seven people on the council look at you. What do you say first?
+* "Please don't close it." <ask>
+  ~ don't close the library | I'm asking you not to close it | I want you to keep it open | keep it open, please | I'm here to ask you to keep the library open
+  = courage 3, language 3; woman +1
+  > You had a whole beginning written down, and you didn't use any of it.
+  WOMAN stern: Okay. Why not?
+  # Everybody else warmed up first, and she had to ask them what they wanted. She didn't have to ask you. So now she's asking you why, and nobody else got that far tonight.
+* "I did my homework in there every day till I was sixteen." <disclose>
+  ~ I basically grew up in that library | the library saved me when I was young | I have my own library story | I didn't have anywhere else to go
+  = candor 2, courage 1; woman +1; +grew
+  > Your voice cracks a little. An older guy in the second row nods at you.
+  # That's real, and people could tell. But it's the third one like that tonight, and they're voting on next year.
+* "I'm really nervous, so I'm gonna say this fast." <honest>
+  ~ I'm nervous but this matters | you can see I'm shaking | I'm scared of this, so here goes | sorry I'm shaking, I'll be quick
+  = courage 2, candor 2; woman +2; +nervous
+  > Some people laugh, in a nice way. Your hands are still shaking, but you quit trying to hide it.
+  # Once you said it, you didn't have to work so hard on hiding it. They still don't know what you're here about, though.
+* "Fifty-three thousand visits last year. That's more than the pool." <inform>
+  ~ 53,000 people went last year | look at how many people use it | the numbers speak for themselves | it's the busiest building in town
+  = language 1, judgment 1; woman +0; +numbers
+  WOMAN tired: We have that number, thank you.
+  # It's a big number, and it's true. But they've been hearing numbers all night, and nobody can picture 53,000 of anything.
+* "Raise your hand if you've been in there this year." <confront>
+  ~ how many of you have even been there | when's the last time you went to the library | show of hands, who's been in there | have any of you ever been inside it
+  = courage 2, language 1; woman -1; +shamed
+  > Two hands go up. Five don't. The people behind you love it.
+  # That took guts, and the crowd was right there with you. But the crowd doesn't get a vote, and you just embarrassed five of the people who do.
+--
+{shamed} > The five who didn't raise their hands are all looking down at their papers.
+{grew} > The chairwoman nods, and she keeps nodding, and she looks at the clock.
+{numbers} > Somebody in the back row yawns.
+{nervous} WOMAN calm: It's okay. So what do you want us to know?
+{shamed} -> cut
+{grew} -> cut
+{numbers} -> cut
+
+== why_not
+{steady & !hall} > You were scared your voice wouldn't come out. It's coming out fine.
+{!steady & !hall} > Your voice is shaking so much that you have to stop and swallow.
+{hall & !nervous} > You're still out of breath from the hallway. At least nobody can tell it's nerves.
+{hall & nervous} > You're still out of breath from the hallway, too.
+> She's got her pen out. There's a camera in the back, and this whole thing goes up on the town's website. Number nine already told them about the English class on Mondays.
+? The chairwoman asked you a question, and she's waiting with her pen. Why shouldn't they close it?
+* "There's a kid on the library steps right now. He's using the wifi." <inform>
+  ~ I tell them about the kid | there's a boy who sits outside for the internet | one kid does his homework on the steps every night | after it closes a kid sits on the steps for the wifi
+  = language 3, notice 3; woman +3; +kid
+  WOMAN thoughtful: Which steps? Like, the front steps?
+  YOU: Yeah, right by the front door. Even when it's cold out.
+  > She writes that down.
+  # Now she can see him. It's one kid and one set of steps, and she probably drives past them on her way home.
+* "Andre Miller's on the library steps right now. He's eleven." <inform>
+  ~ I tell them about Andre | there's a boy named Andre | Andre from my street | his name's Andre and he's eleven
+  = language 3, notice 1; woman +3; +kid, +named
+  WOMAN thoughtful: Which steps? Like, the front steps?
+  YOU: Yeah, right by the front door. Even when it's cold out.
+  > All seven of them write it down.
+  # They can see him now, and so can everybody else who watches this on the website. He's eleven, and nobody asked him if that's okay.
+* "My daughter's read every animal book in there up to S." <inform>
+  ~ I tell them about dot | my kid's on S | my daughter loves the animal books | she's reading her way through the alphabet
+  = language 2, courage 1; woman +2, dot -2; +used_s
+  DOT angry: That's MY thing! I was gonna say that!
+  > Everybody laughs, even the chairwoman.
+  # It's a great line, and it got a laugh. It's Dot's, though. She made a sign and everything.
+* "There's a lady who teaches English in there on Mondays." <inform>
+  ~ I tell them about the English class | people learn English there | there's a class on mondays | I list the people who use it
+  = language 1, notice 1; woman +0
+  > The chairwoman looks at her notes, and then she looks at you again.
+  # She'd be a really good reason, and that's why number nine used her.
+--
+{used_s} > Dot sits back down, and she turns her sign around so you can't read it.
+{kid & !named & !hall} > A guy at the end of the table is writing something down, too.
+{kid & !named & hall} > The guy from the hallway is writing something down, too.
+
+== cut
+{four} YOU: Oh, and I did the math. It costs you guys four dollars every time somebody walks in there. I paid six just to park here tonight.
+{four} > Everybody laughs, even a couple people on the council.
+{!hall} WOMAN stern: Wait, hang on a second. We're two hundred and twelve thousand dollars short, so what would you cut?
+{shamed & !hall} > She's one of the five who didn't raise their hand.
+{hall} > The guy from the hallway leans into his microphone. "We're two hundred and twelve thousand dollars short, though," he says. "So what would you cut?"
+{shamed & hall} > He's one of the two who raised their hand.
+?20 Nobody told you there'd be a question, and the whole room's waiting. What do you say?
+* "What else is in the budget?" <ask>
+  ~ I don't know, what else is on the list | I don't know, I'd want to see the list first | I can't say without seeing the numbers | I have no idea, can we see the options | show us the rest first
+  = candor 2, judgment 3, courage 1; woman +1; +list
+  WOMAN annoyed: It's all in the packet.
+  {!hall} > "It's not, actually," says a guy at the end of the table. He's on the council, and his microphone's on. "The packet's just the library."
+  {hall} > "It's not, actually," says the guy from the hallway. He's holding up that sheet with the one line on it. "The packet's just the library."
+  # You didn't fake it. All they gave anybody was one sheet with one line on it, and now the whole room knows that.
+* "Raise my taxes. I'd pay it." <disclose>
+  ~ I'd pay more taxes for this | raise taxes a little | take it out of my property tax | charge us five dollars a month
+  = courage 2, candor 2; woman +0; +taxes
+  > Half the room claps. The other half really doesn't.
+  WOMAN tired: We can't do that one tonight. That has to go on the ballot.
+  # You meant it, and it took some nerve to say in this room. But they can't vote on that tonight, so you're back where you started.
+* "How about that ugly new fountain out front?" <joke>
+  ~ cut the fountain | how about that new fountain | get rid of the fountain | the fountain
+  = courage 3, judgment 1; woman +1; +fountain
+  > The whole room cracks up. Everybody hates that fountain.
+  WOMAN amused: Okay, somebody donated the fountain. Believe me, I checked.
+  # Everybody was thinking it, and you got her to laugh. It's not really an answer, but she likes you a little better now.
+* "That's your job. That's why we voted for you." <deflect>
+  ~ that's what we elected you for | that's not for me to say | you figure it out | you're the ones in charge | I'm not the politician
+  = courage 1; woman -3; +snapped
+  > People clap. The chairwoman waits for them to be done.
+  # You're not wrong. But that was a real question, and now the conversation's over.
+*! Just stand there. <wait>
+  ~ I don't say anything | I freeze | I just look at her | my mind goes blank
+  = calm 2; woman +0
+  WOMAN calm: It's okay. I don't know either.
+  # You froze, and nothing bad happened. And she just told a whole room full of people that she doesn't know what to do.
+--
+{list} > He turns it over, looking for the rest of it.
+{snapped} > She writes something down, and she underlines it.
+{taxes} > Two people behind you start arguing about their water bill.
+
+== the_ask
+[music tense]
+{votes} > Four votes for a third of it. That's what the guy told you in the hallway, and he's looking right at you.
+{!snapped & !votes} WOMAN tired: Look, I'm gonna be honest with you. I don't have four votes up here for the whole thing. I might have four for like a third of it.
+{snapped & !votes & !hall} > A guy at the end of the table leans into his microphone. "She doesn't have four votes for the whole thing," he says. "She might have four for a third of it." She doesn't look at either one of you.
+{snapped & !votes & hall} > The guy from the hallway leans into his microphone again. "She doesn't have four votes for the whole thing," he says. "She might have four for a third of it." She doesn't look at either one of you.
+GUT all of it | some of it | more time | November
+?key The library's open six days a week now, and the light just turned yellow. That's thirty seconds. What do you ask them for?
+* "Two days a week till June, and then count who came." <ask>
+  ~ keep it open tuesdays and thursdays till june | two days a week until summer, then decide | give it a trial and count the visitors | keep it open part time until June
+  = language 3, judgment 3, courage 2; woman +2; +plan
+  > The chairwoman writes that down.
+  # It's open six days, and you just heard what she could maybe get. So you asked for a third of it. Somebody up there could say yes to that tonight.
+* "Six days a week till June, and then count who came." <boundary>
+  ~ all or nothing | no compromise | keep it fully open | leave it exactly how it is | don't cut it at all
+  = courage 3; woman -1; +whole
+  > The whole back row stands up and claps. The chairwoman puts her pen down.
+  # You can ask for that, and it's what you want. But you just heard that there aren't four votes for the whole thing. So all she can say back is no.
+* "Saturdays. That's when we all go." <ask>
+  ~ keep it open on saturdays | just the weekend | one day a week, saturday | saturdays till june
+  = language 2, judgment 2, courage 1; woman +1; +saturdays
+  > "Saturdays," she says, and she writes it down.
+  # That's small enough, so she could get the votes for it, and it's the day you and Dot go. Andre's out there on school nights, though.
+* "Two more weeks, so people can read the whole budget." <ask>
+  ~ please wait | don't vote tonight | put it off till people can read it | give us more time | don't decide this tonight
+  = judgment 3, courage 1; woman +0; +wait_ask
+  WOMAN tired: We've been talking about this since August, though.
+  # That's something they could actually say yes to. It just isn't an answer. In two weeks you'd be standing right here again.
+* "We all vote in November. I want you guys to think about that." <escalate>
+  ~ we'll vote you out | you'll lose your seats | we won't forget this | see you at the next election
+  = courage 1; woman -2; +threat
+  > Somebody in the back goes "ooh."
+  # Maybe they will lose. But now if anybody up there changes their mind, it looks like you scared them into it.
+--
+{whole} > People are still clapping when the bell rings.
+{threat} > Nobody up there is looking at you when the bell rings.
+{grew} -> asleep
+{numbers} -> asleep
+
+== dot
+[sound bell]
+[DOT closer]
+{!used_s} > You're done. But Dot came all the way up to the front by herself, and she's pulling on your sleeve.
+{used_s} > You're done. Dot came all the way up to the front by herself. She's still mad about the S thing.
+DOT hopeful: Is it my turn now?
+{!snapped} WOMAN neutral: Um, is she on the list?
+{snapped} WOMAN cold: Is she on the list?
+> She means the sign-up sheet, and Dot's not on it. Number fifteen's already standing behind you. He's an old man with a cane.
+? Your time's up, somebody's waiting, and Dot's holding her sign as high as she can. What do you do?
+* "The sheet's by the door, bug. Go put your name on it." <boundary>
+  ~ you have to sign up first, go do it | go sign up, and then you get a turn | let's put you on the list | write your name on the sheet
+  = judgment 3, courage 1, empathy 2; dot +1; +spoke, +signed
+  DOT hurt: But it says public. I'm public!
+  YOU: You are. So go sign up.
+  {solo} > She looks back at you one time, to make sure you can see her.
+  > She's number twenty-two. They call her at ten after nine. She's half asleep, and she walks right up there.
+  DOT stern: Um, hi. I'm not done reading yet, cause I'm only on S.
+  # You didn't tell her no, and you didn't let her cut in front of anybody. She got her own turn, with her own number.
+* Pick her up so she can reach the microphone. <act>
+  ~ I pick her up so she can talk | I give her the mic | I hold her up to it | I lift her up to the mic
+  = courage 2, empathy 2; dot +2; +spoke
+  DOT stern: Um, hi. I'm not done reading yet, cause I'm only on S.
+  > Everybody goes "aww." The old man shifts his cane to the other hand and waits.
+  # She knew exactly what she wanted to say, and she was great. It was also his turn.
+* Ask the old man if she can go first. <ask>
+  ~ sir, would you mind if she goes first | ask number fifteen to switch with her | could she go ahead of you | would you let her go
+  = empathy 2, judgment 1; dot +2; +spoke
+  > "Sure, go ahead," he says. He leans on the cane with both hands.
+  DOT stern: Um, hi. I'm not done reading yet, cause I'm only on S.
+  # That was polite, and she got her turn. But nobody's going to say no to a seven-year-old with a sign, and he's the one who had to keep standing.
+* "Go ahead, tell them how sad you're gonna be if it closes." <invite>
+  ~ tell them about the sharks | show them how upset you are | tell them you'd cry | say it like we practiced | tell them how much you love it
+  = courage 1, empathy 1; dot -1
+  DOT confused: But I'm not sad. I'm just not done.
+  # You let her talk, but you told her what to say, and that's not what she came up here to say.
+* "Not tonight, honey. This part's for grown-ups." <refuse>
+  ~ not now | no, sit down | you can't, you're not on the list | maybe when you're older | sorry sweetie, not this time
+  = judgment 1; dot -2
+  DOT hurt: But it says public. I'm public!
+  # It's not really just for grown-ups. It's for people who signed up. And she made a sign, and she sat there for an hour.
+--
+-> the_vote
+
+== asleep
+[DOT lie]
+[sound bell]
+{grew} > You're done. You turn around, and Dot's asleep on two chairs with her sign on top of her. She's heard the homework story about a hundred times.
+{numbers} > You're done. You turn around, and Dot's asleep on two chairs with her sign on top of her. She made it through about half of the numbers.
+> She's been practicing her part since breakfast. There's a sign-up sheet by the door, and she isn't on it, because she thought she could just go up with you.
+? They vote at the end of the night, and Dot's asleep with her sign. What do you do?
+* Wake her up. <act>
+  ~ wake her up and walk her over to the sign-up sheet | hey bug, it's your turn | get her up and sign her up | go put your name on it, bug
+  = judgment 3, courage 1, empathy 2; dot +1; +spoke, +signed
+  [DOT stand]
+  > You walk her over to the sheet, and she writes her name on it. She's number twenty-two. They call her at ten after nine. She's got a line on her face from the sign, and she walks right up there.
+  DOT stern: Um, hi. I'm not done reading yet, cause I'm only on S.
+  # She was so tired, and it would've been nicer to let her sleep. But it's her sign, and she would've asked you about it at breakfast.
+* Hold her sign up so everybody can read it. <act>
+  ~ I hold up her sign for her | show them her sign | I read them her sign | say it for her
+  = courage 2, empathy 1; dot -1; +spoke, +held_sign
+  > You hold it over your head. I'M NOT DONE READING. A guy on the council smiles at it for a long time.
+  # It worked, and they all saw it. She just wasn't the one holding it.
+* Let her sleep. <wait>
+  ~ don't wake her up | she's tired, let her sleep | put your coat over her | leave her alone
+  = empathy 1, calm 1; dot -1; +slept
+  > You put your coat over her. She sleeps through the whole thing.
+  # She's seven, and it's really late, so that was sweet. But she practiced all day, and nobody asked her.
+* "Can my daughter say something real quick? She made a sign." <ask>
+  ~ could my daughter talk too | she's seven, can she say one thing | can she have my last few seconds | is it okay if she talks
+  = courage 1, judgment 1; woman +0, dot +0; +slept
+  WOMAN neutral: Um, is she on the list?
+  > You look at the sheet by the door, and you look at Dot. She's asleep with her mouth open. They go on to number fifteen.
+  # It was worth a try. But there's a list, and she's not on it, and she's not even awake.
+--
+-> the_vote
+
+== the_vote
+{threat} -> wifi
+{snapped} -> wifi
+{plan & spoke} -> tuesdays
+{plan & guy_saw & !slept} -> tuesdays
+{saturdays & spoke} -> saturday
+{plan} -> two_weeks
+{saturdays} -> two_weeks
+{list} -> two_weeks
+{wait_ask} -> two_weeks
+-> wifi
+
+== tuesdays
+[music hopeful]
+WOMAN neutral: Okay. So the motion is, we keep Alder Street open two days a week until June, and we count how many people come. All in favor?
+> That's your idea. She's reading it off her notes.
+{!guy_saw & held_sign} > Four hands go up, out of seven. One of them is hers. The last one's the guy who was smiling at Dot's sign.
+{!guy_saw & !held_sign} > Four hands go up, out of seven. One of them is hers. The last one's a guy who hasn't stopped smiling since Dot's turn.
+{guy_saw} > Four hands go up, out of seven. One of them is hers. The last one's the guy from the hallway, and he's looking out the window.
+{held_sign} [DOT sit]
+{held_sign} > Dot wakes up right in the middle of it, and she counts the hands.
+DOT curious: Is that a yes? Is four a yes?
+{held_sign} DOT sad: Did you do my part?
+{librarian} > The librarian picks Dot up, and she doesn't put her down for a while.
+{fountain} > On your way out a guy you've never met shakes your hand and says, "The fountain. Oh my god."
+{signed} > An old man with a cane asks Dot what number she was. She says twenty-two. He says that's a good number.
+{named} LATER: In the morning Andre's at the bus stop on your corner. Dot tells him it's staying open, two days a week. He's looking at his phone. "Some kid sent me the video," he tells you. "You said my whole name."
+{kid & !named} LATER: In the morning Andre's at the bus stop on your corner. Dot yells out the car window that it's staying open, two days a week. "Which two?" he yells. You forgot to ask.
+{!kid} LATER: Dot does the math in the car. She's got seven letters left, and it's only two days a week now. "I'm gonna have to read faster," she says.
+END They kept it open two days a week
+
+== saturday
+[music hopeful]
+WOMAN neutral: Okay. So the motion is, we keep Alder Street open on Saturdays until June. All in favor?
+> Four hands go up, out of seven. One of them is hers.
+{held_sign} [DOT sit]
+{held_sign} > Dot wakes up right in the middle of it, and she counts the hands.
+DOT curious: Is that a yes? Is four a yes?
+{fountain} > On your way out a guy you've never met shakes your hand and says, "The fountain. Oh my god."
+{held_sign} DOT sad: Did you do my part?
+{!named} LATER: In the morning Andre's at the bus stop on your corner. Dot yells out the car window that it's staying open on Saturdays. "What about school nights?" he yells.
+{named} LATER: In the morning Andre's at the bus stop on your corner. Dot tells him it's staying open on Saturdays. He's looking at his phone. "Some kid sent me the video," he tells you. "You said my whole name."
+END They kept it open on Saturdays
+
+== two_weeks
+{list & !hall} > The guy at the end of the table says he's not voting till he sees what else they could cut. So they don't vote. They're going to wait two weeks, so everybody can look at the whole thing first.
+{list & hall} > The guy from the hallway says he's not voting till he sees what else they could cut. So they don't vote. They're going to wait two weeks, so everybody can look at the whole thing first.
+{!list & plan} > They can't agree. Three of them like your idea, so you're one vote short. They decide to wait two weeks and look at the budget again.
+{!list & saturdays} > They can't agree. Three of them like the Saturday idea, so you're one vote short. They decide to wait two weeks and look at the budget again.
+{!list & wait_ask} > One of them says you were right, people should get to look at it first. So they don't vote. They're going to wait two weeks.
+{list} WOMAN tired: It'll be online by Friday. And you asked for it, so I hope you're gonna read it.
+{spoke & !held_sign} > On the way out, somebody from the council asks Dot what comes after S. She tells him it's T, and T is mostly tigers.
+{held_sign} [DOT sit]
+{held_sign} > Dot wakes up while you're putting her coat on her. The sign's under your arm.
+{held_sign} DOT sad: Did you do my part?
+{slept} > You carry her out to the car. In the morning she asks you when it's her turn.
+LATER: So in two weeks you're back, and your leg's doing the same thing. Eleven more people signed up to talk this time.
+END They put it off for two weeks
+
+== wifi
+{whole} > There aren't four votes for all six days. So they vote on closing it.
+{threat} > Nobody's given them anything else they could vote on tonight. So they vote on closing it.
+{plan} > The chairwoman looks at her notes. Your two days are right there on the page, and she doesn't read them out loud. So they vote on closing it.
+{saturdays} > The chairwoman looks at her notes. It says "Saturdays" right there on the page, and she doesn't read it out loud. So they vote on closing it.
+{wait_ask} > Nobody says anything about waiting two weeks. So they vote on closing it.
+WOMAN neutral: All in favor of closing Alder Street? That's five. Opposed? Two. Okay, thank you, everybody. Next up is the pickleball courts.
+{pushed} > The guy from the hallway's one of the five. He told you he'd let you know.
+{!slept & !held_sign} [DOT headdown]
+{!slept & !held_sign} DOT sad: But I'm not done. I'm only on S.
+{slept} > Dot sleeps through the whole vote. You carry her out to the car, and you tell her at breakfast.
+{held_sign} > Dot sleeps through the whole vote. You tell her at breakfast, and she asks you if you did her part.
+{librarian & !slept & !held_sign} > The librarian's putting her coat on. She tells Dot to keep the S book. "Nobody's gonna come looking for it," she says.
+{threat} > One of the five stops you on the way out. "See you in November," she says.
+{named} LATER: In the morning Andre's at the bus stop on your corner, looking at his phone. You tell him you're sorry about the library. "Some kid sent me the video," he says. "You said my whole name."
+{kid & !named} LATER: In the morning Andre's at the bus stop on your corner, and you tell him. "Are they gonna turn off the wifi?" he says. You don't know. Nobody asked.
+{!kid & !guy_saw} LATER: In the morning Andre's at the bus stop on your corner, and you tell him. "Are they gonna turn off the wifi?" he says. You don't know. You never told them about him.
+{!kid & guy_saw} LATER: The next night you drive past the library, and Andre's on the steps with his laptop. The guy from the hallway's out there with him, holding a flashlight. He was one of the two.
+END They closed the library

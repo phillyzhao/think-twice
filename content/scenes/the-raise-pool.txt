@@ -1,0 +1,309 @@
+title: The Raise Pool
+id: the-raise-pool
+region: parietal
+role: boss
+level: 2
+minutes: 6
+skills: number, judgment, courage, candor
+cast: gwen, emiko, hollis
+set: bossoffice, day
+notes: none
+logline: You've got twelve thousand dollars in raises for four people. Then you see what they all make, and two of them do the same job for very different money.
+before: There are four people on your team: Luis, Farah, Emiko, and Colin, who's been helping out Bram's team most of the year. They all worked hard, and they've all been waiting to hear about this. Once a year you sit down with Gwen, your boss, and split up the money. Whatever you two decide today is what they get paid until next year.
+goal: You want to split it in a way that's fair, and that you could explain to any one of them.
+principle: Look at everybody's pay first
+why: Most pay gaps don't have a bad guy. Somebody starts a little lower, everybody gets the same percent every year, and the gap just keeps growing. So once a year, put the salaries next to each other. If you can't explain a gap, you owe that person the money. It's not a bonus.
+takeaway: Nobody did it on purpose. But now you've seen it, so if you leave it alone, that's on you.
+mission: Pick something nobody ever compares, at work or at home, like pay or chores or days off. Put two people side by side and look.
+ifthen: When I'm splitting something up | I'll check what everybody already has first
+---
+
+== start
+[GWEN sit]
+[show laptop table]
+GWEN neutral: I got us twelve thousand for raises, and that's for all four of your people. I know. I asked for more. Split it however you want, I just have to be able to explain it to Hollis.
+SPARE GWEN
+rude cold: Okay. I'm gonna pretend I didn't hear that.
+huh confused: Sorry, what?
+nice warm: Thanks. I'm fine. I'm just tired.
+ask neutral: I don't know. I'd have to look it up.
+joke amused: Ha. Don't say that in front of Hollis.
+off confused: Wait, what does that have to do with the raises?
+quiet neutral: I've got, like, twenty minutes.
+--
+{!did_ask_for_the_money} GWEN neutral: Yours is separate. He hasn't signed it yet.
+{did_ask_for_the_money} GWEN amused: And before you ask, yours is separate. He hasn't signed it yet.
+> Hollis signs off on all of it. She's got the names typed in already, with nothing beside them.
+? It's twelve thousand dollars and four people. How do you want to split it?
+* "Three thousand each." <appease>
+  ~ split it evenly | divide it by four | everybody gets the same | three grand each | let's do three thousand each, nobody can be mad about that
+  = number 1; +even
+  GWEN relieved: Great. That's the easiest one I've done all day.
+  # It sounds fair, and it took four seconds. You don't know what any of them make right now, though.
+* "Three percent, like last year." <comply>
+  ~ give them all three percent | same percent across the board | everybody gets the same percentage | whatever we did last time | same percent for everybody
+  = number 1, judgment 1; gwen +0; +percent
+  GWEN neutral: I mean, we can. That's what we did last year. And the year before that.
+  # Three percent of a big salary is more money than three percent of a small one. So if somebody's behind, they get a little more behind.
+* "Can I see what everybody makes?" <ask>
+  ~ can I see their salaries first | what are they at now | pull up what they make | who makes what | what do they all make right now
+  = judgment 3, number 2; gwen +1; +looked
+  > She stops typing.
+  GWEN thoughtful: Huh. You know nobody ever asks me that first? Hold on, let me pull it up.
+  # You can't tell what's fair to add until you know what they've already got.
+* "Who's gonna quit if they don't get one?" <ask>
+  ~ who's most likely to leave | who's looking for another job | who can't we lose | give it to the best person | farah should get the most | who are we gonna lose if they don't get one
+  = judgment 2, reasoning 1; gwen +0; +farah_first
+  GWEN neutral: Farah. It's always Farah. Everybody wants Farah.
+  # That's how a lot of places do it, and it's not dumb. It pays the person who's loudest about leaving, though, and Emiko's not loud.
+--
+
+== column
+{!looked} > She's about to type it in, and then she stops.
+{!looked} GWEN neutral: Hang on, before I put that in, take a look at this. This is what they all make now.
+{looked} > She turns the screen around. You've never seen all four of them next to each other.
+{even} > She turns the screen around. It's all four salaries, right next to where the four 3,000s were going to go.
+{percent} > She turns the screen around. It's got this year on it, and last year, and the year before that.
+{farah_first} > She turns the screen around. Farah's at the top, so that's where everybody always looks. Gwen puts her finger on the two names under hers.
+> Emiko and Colin are your two programmers, and they both make more than you do. That part's normal. They started the same week, fourteen months ago.
+CALC Emiko makes $82,000. Colin makes $94,000 for the same job. What percent less than him is she making? | 12.8 ~0.3 | percent
+right:
+  = number 3; gwen +1; +got_it
+  GWEN thoughtful: Yeah, twelve point eight. That's... yeah. That's a lot.
+wrong:
+  = number 0
+  GWEN thoughtful: I'm getting twelve point eight. That's a lot. That's more than I thought.
+  # 94,000 minus 82,000 is 12,000. Then divide that by his pay. 12,000 / 94,000 = 0.128, so about 12.8 percent.
+--
+{even} > If you'd given everybody three thousand, she'd still be twelve thousand behind him.
+{percent} > And if you'd given everybody the same percent, she'd be even further behind.
+{farah_first} > And you were about to give most of it to Farah, so she doesn't leave.
+{got_it} GWEN neutral: I don't think anybody did that on purpose. I really don't.
+{!got_it} GWEN tired: Hold on, let me do it again, cause I keep hoping I have it wrong.
+> There are four signatures under each of those numbers. One of them's yours.
+? You signed both of those, and so did Gwen. What do you say to her?
+* "Doesn't Colin have more experience, though?" <defend>
+  ~ there must be a reason | maybe he's better | he's been doing this longer | isn't he more senior
+  = reasoning 1, judgment 1; gwen -1; +experience
+  GWEN thoughtful: More experience at what, though? Seriously, look.
+  > You look. They do the same work, and hers breaks a little less than his.
+  # You saw the number, and then you went looking for a reason it's okay. Pretty much everybody does that.
+* "Oh, god. I signed that, and I didn't even look." <own>
+  ~ that's on me | I approved that | I should've caught that | how did I sign that | oh no, I signed that
+  = candor 3, courage 1; gwen +1; +owned
+  GWEN tired: Yeah. Me, neither.
+  # You could've acted surprised. You said it first, so she said it, too.
+* "How'd they end up so far apart?" <ask>
+  ~ how did this happen | where did that come from | why were they different to begin with | how did it even get like that
+  = judgment 3, reasoning 2; gwen +1; +how
+  GWEN thoughtful: I looked it up, actually. When we hired them, we asked her what she was making at her last job, and we gave her five percent more. And him, we just asked him what he wanted.
+  # They got asked two different questions on their first day. Everything since then has been on top of that.
+* "I mean, she could've negotiated." <blame>
+  ~ she never asked for more | that's kind of on her | he asked and she didn't | she never said anything
+  = candor 1; gwen -2; +negotiated
+  GWEN cold: She was twenty-four. What was she gonna say, no? She said thank you.
+  # Maybe she could have. It was one conversation, fourteen months ago, and it's still coming out of her paycheck.
+--
+{!how} GWEN tired: I looked it up, you know. When we hired them, we asked her what she was making at her last job, and we gave her a little more than that. And him, we just asked him what he wanted.
+
+== pool
+{experience} GWEN tired: So there's no reason. We looked, and there's no reason. What do you wanna do?
+{owned} GWEN neutral: Okay, so we both signed it, and we've got twelve thousand dollars, so what do you wanna do?
+{!experience & !owned} GWEN neutral: We've still got this twelve thousand, so what do you wanna do?
+? Twelve thousand would catch Emiko up to Colin. Then nobody else gets anything. What do you say?
+* "Give all twelve thousand to Emiko." <fix>
+  ~ give emiko the whole thing | all of it to emiko | use it to close the gap | just give all of it to emiko, and then it's fixed
+  = courage 2, judgment 1; gwen +0; +all
+  GWEN thoughtful: And what do I tell Luis and Farah? Great year, you guys, you get nothing?
+  # It'd be fixed by three o'clock. The other three would be the ones paying for it, though.
+* "If she asks about it, we'll fix it that day." <withdraw>
+  ~ wait and see if she asks | let's not open that up | it's not a problem unless somebody complains | let's leave it for now
+  = calm 1; gwen -2; +leave
+  GWEN cold: She's not gonna bring it up. She doesn't know about it.
+  # It keeps today simple. She's the only one in this who hasn't seen the numbers.
+* "Three thousand extra a year, and in four years she's caught up." <appease>
+  ~ do it gradually | a little more every year | spread it out | phase it in
+  = number 2, judgment 1; gwen +0; +slow
+  GWEN neutral: So in four years she's making what he makes today.
+  # It's a plan, and everybody gets something. She'd be underpaid for four more years, though, and you'd be doing it on purpose now.
+* "Not out of this money. This is for raises." <boundary>
+  ~ that's separate from raises | find other money for that | that's not a raise, that's what we owe her | that shouldn't come out of raises | that's a different thing, we just owe her that | hers shouldn't come out of this
+  = judgment 3, courage 2; gwen +2; +debt
+  GWEN thoughtful: I mean, I agree with you, but there isn't any other money.
+  YOU: Hollis has other money.
+  > She doesn't say no to that.
+  # A raise is for a good year. Hers is just what the company should've been paying her the whole time.
+--
+{negotiated} -> alone
+
+== printer
+{debt} > She looks up at the ceiling. Hollis's office is right above hers.
+{all} > She types "12,000" next to Emiko's name. Then she stops.
+{slow} > She types "4 yrs" next to Emiko's name. Then she stops.
+{leave} > She doesn't type anything. She just looks at the screen for a while.
+> She gets up and shuts the door, and she doesn't sit back down.
+[GWEN stand]
+(close GWEN)
+GWEN neutral: Can I tell you something? This was back in two thousand nine. Somebody left a sheet on the printer with everybody's salary on it. And there was this guy, Norm, who I trained, okay? I trained him. And he was making way more than me.
+GWEN embarrassed: I put it back. I made sure it was straight and everything, so nobody would know I looked.
+? She's never told you that before. What do you say to Gwen?
+* "Did they ever fix it?" <ask>
+  ~ what happened | did it get sorted out | did you ever get the money | did they pay you back
+  = perspective 2, candor 1; gwen +1; +asked_her
+  GWEN amused: No. Ha. No, they did not. You're the first person who's ever asked me that.
+  # She's been carrying that around since 2009, and you asked. Then you both look at the screen again.
+* "That was a long time ago, though." <minimize>
+  ~ things were different back then | that wouldn't happen now | at least it's better these days | that was a different time
+  = empathy 1; gwen -2; +other_time
+  GWEN neutral: Was it, though?
+  > Emiko's and Colin's salaries are still up on the screen.
+  # You wanted it to be over. It's on her screen. That's why she told you.
+* "Did you ever say anything to anybody?" <ask>
+  ~ who did you tell | why didn't you say something | did you complain | did you tell your boss
+  = notice 1, perspective 1; gwen +0; +asked_why
+  GWEN neutral: No. I said good morning to that guy every day for six more years, and I never said anything about it.
+  # She already told you she put it back. So that kind of sounded like, well, why didn't you?
+* "Okay, let's go up there right now, both of us." <invite>
+  ~ we'll go to hollis together | come on, let's go upstairs | I'll back you up, let's go now | let's go talk to hollis
+  = courage 3, judgment 2; gwen +3; +together
+  GWEN thoughtful: Both of us? Oh, he's gonna hate that. Yeah, let's go.
+  # He hasn't signed your raise yet, and you know that. In 2009 she would've had to go up there by herself.
+--
+{!together} -> alone
+
+== upstairs
+[set hallway day]
+[HOLLIS stand]
+HOLLIS warm: Look at this, two of you! Who died?
+> Gwen tells him about Emiko and Colin. It takes her about a minute.
+HOLLIS neutral: Okay. But has anybody complained?
+GWEN neutral: No. They haven't.
+HOLLIS warm: So it can wait till next year, then.
+> Gwen doesn't say anything. She just stands there. So you stand there, too.
+HOLLIS cold: Fine. Twelve more, just for her. And you, we'll circle back on yours.
+> He means your raise.
+[set bossoffice day]
+-> tell
+
+== alone
+{negotiated} > Gwen looks like she's going to tell you something, and then she doesn't.
+{asked_her} > She sits back down. She's kind of smiling.
+{other_time} > She sits back down, and she turns the screen so only she can see it.
+{asked_why} > She sits back down. She doesn't say anything else about 2009.
+{debt} [GWEN exit]
+{debt} > She goes up to see Hollis by herself. She's gone for an hour.
+{debt} [GWEN enter]
+{debt} > She got half of the money. She doesn't want to talk about it.
+{all} > She types it in. Emiko, twelve thousand. Everybody else, zero.
+{slow} > She types it in. Three thousand extra for Emiko, and all four of them split the rest.
+{leave} > So you split it four ways. She types in three thousand, four times.
+
+== tell
+{together} GWEN amused: Like twenty-one years, and that's the first time he's ever said fine to me. Okay, so what do we tell her?
+{!together} GWEN neutral: So what do we tell her?
+{debt} GWEN thoughtful: You know she's gonna ask for the back pay.
+[sound knock]
+[EMIKO enter]
+EMIKO nervous: Um, sorry. I can come back. I was just wondering if there's any news about the raises?
+{!negotiated} > Nobody told Gwen anything in 2009. She had to find it on a printer.
+{negotiated} > Fourteen months ago Emiko said thank you, because nobody told her what Colin got.
+> Gwen looks at you.
+GUT tell her everything | just the good part | keep it vague | ask for more time
+?key Emiko has no idea she's been making less than Colin. She's standing right there. What do you tell her?
+{together} * "You're getting twelve thousand more, starting Friday." <inform>
+  ~ good news, you got a raise | tell her she did a great job | it's for all your hard work | congratulations, you're getting more money | yes, you're getting more money | there is, and you really earned it
+  = empathy 1; emiko +1, gwen -1; +fib
+  EMIKO warm: Oh, wow. Thank you. That's really generous.
+  > Gwen looks at the floor.
+  # Every word of that's true. She also said thank you for something you owed her, and you let her.
+{!together} * "You're getting a raise, and it starts Friday." <inform>
+  ~ good news, you got a raise | tell her she did a great job | it's for all your hard work | congratulations, you're getting more money | yes, you're getting more money | there is, and you really earned it
+  = empathy 1; emiko +1, gwen -1; +fib
+  EMIKO warm: Oh, wow. Thank you. That's really generous.
+  > Gwen looks at the floor.
+  # That's true, and it's all she heard. She said thank you for something you owed her, and you let her.
+* "So, Colin makes more than you do. He has since you both started." <honest>
+  ~ you make less than colin, you always have | we've been paying you less than colin since the day you started | tell her the truth | show her the numbers | explain the gap | you've been underpaid | you make twelve thousand less than him | you make less than colin and we're fixing it | we owe you money | you've been underpaid since you started | you should be making what colin makes | you've been paid unfairly
+  = candor 3, courage 3; emiko +2, gwen +2; +truth
+  EMIKO surprised: Oh. Um, how much less?
+  YOU: Twelve thousand a year.
+  > She writes that down.
+  # It came out pretty blunt. It's also everything she needs, and she got it from you.
+* "Give me till Friday. I want it in writing." <wait>
+  ~ I'll tell you friday | not yet, give me a few days | let me get back to you | I need a couple days | can you give me till friday, I want to do this right
+  = judgment 2, calm 1; emiko -1; +friday
+  EMIKO nervous: Um, okay. Is it bad?
+  > You say no, it's not bad. She nods, and she closes the door really quietly.
+  # You want to have the numbers in writing, and that makes sense. But now she's got till Friday to wonder about it.
+* "We found a problem with your pay, and we're fixing it." <inform>
+  ~ there was a mistake with your salary | something was off and we fixed it | we're correcting your pay | there's an issue but it's handled | there's an issue with your salary and we're taking care of it
+  = candor 2, empathy 1; emiko +0; +problem
+  EMIKO nervous: Um, okay. What kind of problem?
+  > You're thinking about Colin, so you say it's kind of complicated, and that it's handled. She nods. She's still standing there.
+  # That's true, and it sounds like you've got it under control. She asked you what it was, though, and you didn't tell her.
+--
+{!truth} -> edges
+{together} -> years
+{debt} -> half
+{all} -> books
+-> offer
+
+== years
+[music hopeful]
+[show papers hand EMIKO]
+> You give her a piece of paper with all of it on there. She reads it twice, standing up.
+EMIKO calm: Um, so what does it come out to? Like, for all fourteen months?
+YOU: Fourteen thousand.
+GWEN neutral: Before interest.
+> Emiko writes down "before interest."
+{owned} > It says who signed off on it, too. You put your own name first.
+> Everybody on your team gets their raise on Friday. You don't. Hollis is still circling back.
+END She knows, and she's asking for the rest
+
+== half
+[show papers hand EMIKO]
+> You tell her Hollis only signed off on half of it.
+EMIKO neutral: Um. So I'm still six thousand under.
+GWEN tired: Yeah. You are.
+> She thanks you for telling her. On her way out she stops at Colin's desk, and then she keeps walking.
+> Nobody went up there with Gwen. Hollis told her nobody had complained.
+END She got half of it
+
+== books
+EMIKO thoughtful: Um, can I ask whose raise this came out of?
+> She gets the whole twelve thousand. Then you have to tell the other three that there's no raise this year. Luis says no worries. Colin asks if he did something wrong.
+> Farah doesn't say anything. She books fifteen minutes with you, and she shuts the door behind her. She had the best year on the team.
+END Now Farah wants to talk
+
+== offer
+{slow} > You tell her the plan. A little extra every year, until she catches up to Colin.
+{slow} EMIKO neutral: So, four years. Okay. No, that's really clear. Thank you.
+{leave} > You tell her the raise is three thousand, the same as everybody else's.
+{leave} EMIKO neutral: So it stays like that. Okay. No, that's really clear. Thank you.
+> She doesn't ask you anything else. She closes the door really quietly.
+GWEN tired: She's gonna be gone by summer.
+> At lunch you see her on the phone in her car. She's taking notes.
+END She's not going to wait
+
+== edges
+[set hallway evening]
+[show printer left]
+[music dark]
+{fib} > On Thursday, somebody leaves a sheet on the printer with everybody's salary on it. Emiko's the one who finds it.
+{problem} > Emiko asks Gwen one more time what kind of problem it was. On Thursday, somebody leaves a sheet on the printer with everybody's salary on it. Emiko's the one who finds it.
+{friday} > It's Thursday. You were going to tell her tomorrow. Somebody left a sheet on the printer with everybody's salary on it, and Emiko's the one who finds it.
+[EMIKO stand]
+[show papers hand EMIKO]
+{fib} > She finds her name, and then she finds Colin's. She told everybody how generous you were.
+{problem} > She finds her name, and then she finds Colin's. So that's what kind of problem it was.
+{friday} > She finds her name, and then she finds Colin's. Now she's got it in writing.
+{leave & !together} > He makes twelve thousand more than she does.
+{slow & !together} > Even with the raise, he makes nine thousand more than she does. It says "4 yrs" next to her name.
+{debt & !together} > Even with the raise, he makes six thousand more than she does.
+{all & !together} > Now she knows what that raise was. So does everybody whose raise it came out of.
+{together} > Now she knows what that raise was for. You and Gwen went all the way upstairs for her, and you never told her.
+[hide papers]
+> Then she puts it back, exactly the way it was. She makes sure it's straight.
+[GWEN enter]
+> Gwen's at the end of the hall. She saw the whole thing.
+END She put it back

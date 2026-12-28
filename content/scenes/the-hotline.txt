@@ -1,0 +1,360 @@
+title: The Hotline
+id: the-hotline
+region: orbital
+role: colleague
+level: 3
+minutes: 6
+skills: courage, judgment, calm, notice
+cast: tunde, hollis
+set: office, night
+notes: Fraud at work, and the fear of being punished for finding it.
+whatif: In this one, they laid off eleven people in March.
+logline: You were looking for one missing invoice. You found nineteen that look fake, and your boss's boss signed every one of them.
+before: You run a small team, and you're working late, going through the bills for Harlow, your biggest customer. Hollis is your boss's boss. He's been here forever, and nobody ever says no to him. In March the company laid off eleven people. You got to keep your job.
+goal: You want to do the right thing about this, and you want to still have a job afterward.
+principle: Make a plan before you do anything
+why: You're not going to feel brave the whole time, so make a plan while you do. People who decide ahead of time what they'll do, and when, are a lot more likely to do it (Gollwitzer and Sheeran, 2006). Here that means dates, a lawyer who works for you, and a second person.
+takeaway: He's going to be really nice to you. Don't sign anything while somebody's being really nice to you.
+mission: Find out who actually reads the complaints where you work. It takes about four minutes.
+ifthen: When somebody I don't trust hands me something to sign | I'll say I need to read it at home, and I'll say it twice
+---
+
+== start
+[show laptop table]
+[show dish hand TUNDE]
+TUNDE amused: I'm eating cereal for dinner at my desk, and I'm like thirty-five years old.
+SPARE TUNDE
+rude hurt: Whoa. I'm on your side!
+huh confused: What?
+nice nervous: Thanks. You, too. I think.
+ask nervous: I don't know! I'm in sales!
+joke nervous: Ha. Don't. I'm serious, I'm gonna throw up.
+off confused: Okay, are you freaking out? You're kind of freaking out.
+quiet anxious: Say something.
+--
+> That's Tunde. He's your friend, from sales. It's 9:20 p.m., and you've been trying to find one invoice for two hours. Harlow's are all starting to look alike. There's a blurry logo, a P.O. box, and it just says "Services."
+> You open the wrong folder, and there are nineteen of them in there from a company called Lakeside. You've never heard of Lakeside.
+LOOK 3 It's probably nothing. What's different about these?
+* All they say is "Consulting." @laptop
+  # It sounds fake. Half of Harlow's just say "Services."
+* Every one of them is for $9,800. ! @laptop
+  = notice 2; +saw_amount
+  # Anything over ten thousand needs a second person to sign it. Whoever did this knows that.
+* The logo's kind of blurry. @laptop
+  # That's the scanner. It does that to Harlow's, too.
+* They're numbered 1 to 19. ! @laptop
+  = notice 3
+  # There aren't any gaps. So Lakeside has never billed anybody else. You guys are their only customer.
+* There's no address, only a P.O. box. @laptop
+  # Harlow's is a P.O. box, too.
+* They all got approved at night. ! @laptop
+  = notice 2; +saw_hollis
+  # After six, all nineteen times, and it was Hollis who did it. He runs the whole department. He's got people who do that stuff for him.
+--
+{saw_amount} > Nineteen times $9,800 is $186,200. You do the math twice, because you really want it to be wrong.
+{!saw_amount} > You add them up, and it's $186,200. They're all for $9,800. Anything over ten thousand needs a second person to sign it.
+{saw_hollis} > It looks like there is no Lakeside, and Hollis has been paying himself. He's your boss's boss, and his light's still on upstairs.
+{!saw_hollis} > Then you check who approved them. It's Hollis, all nineteen times. It looks like there is no Lakeside, and he's been paying himself. He's your boss's boss, and his light's still on upstairs.
+> He could delete that whole folder from up there, and you're the only person who's seen it.
+TUNDE curious: You okay? You look like you're gonna be sick.
+? "You okay?" Tunde says. What do you do?
+* "It's probably nothing. Go home." <withdraw>
+  ~ go home, I'll tell you tomorrow | it's nothing | never mind | don't worry about it | I'm just tired | I'm fine, go home
+  = calm 1, judgment 2; tunde -1; +sent_home
+  > He goes back to his cereal, but he keeps looking over at you.
+  # You're keeping him out of it. That also means the only two people who know about this are you and Hollis.
+* "I don't know. Come look at this." <invite>
+  ~ does this look weird to you | can you come look at this and tell me I'm crazy | tunde can you check something for me | I need somebody else to look at this | come here a second | what does this look like to you
+  = courage 2, judgment 3; tunde +2; +ally
+  [TUNDE closer]
+  > He reads all nineteen of them. He puts his cereal down.
+  [show dish table]
+  TUNDE shocked: Oh, shit. Is he paying himself?
+  # You weren't sure, so you got somebody else to look. Now two people saw it on the same night.
+* Email all nineteen of them to yourself. <act>
+  ~ send copies to myself | save them to my personal account | email them home | take pictures of all of them
+  = courage 2, judgment 1; +forwarded
+  [show phone table]
+  > Your phone buzzes nineteen times.
+  # He can't delete those. But company files in your private email can get you in real trouble, and there's a record that you sent them.
+* Go upstairs and ask Hollis what Lakeside is. <confront>
+  ~ go to hollis's office | I'm going to confront hollis | go ask hollis | walk up there
+  = courage 1; hollis -1; +stairs
+  > You get as far as the stairs, and he's already coming down. You turn right around and go back to your desk.
+  # You wanted to give him a chance to explain it. But he signed all nineteen, so he'd be the first person to find out what you know.
+--
+
+== walks_in
+[HOLLIS enter]
+[music tense]
+{!stairs} HOLLIS happy: Look at you two, still here! I love it. What are we working on?
+{stairs} HOLLIS amused: Hey! Were you coming up to see me? What are we working on?
+{stairs} > He's a little out of breath. He saw you on the stairs.
+{!stairs} [show keys hand HOLLIS]
+{!stairs} > He's got his keys in his hand, and he's coming over to say good night.
+?9 The invoices are open on your screen. What do you do?
+* "Hey, Hollis, who's Lakeside?" <ask>
+  ~ I found some invoices from lakeside | what is lakeside | can you explain these invoices | do you know a company called lakeside
+  = courage 2; hollis -3; +knows, +asked_him
+  > He doesn't stop smiling.
+  HOLLIS warm: Oh, Lakeside! Great people. You know what, leave that with me, I'll take care of it.
+  # It's a normal question, and you asked it like a normal person. Now he knows exactly what you found.
+* "A Harlow invoice. It's like two hundred bucks." <deflect>
+  ~ just looking for a missing receipt | harlow paperwork | one invoice that's missing | boring harlow stuff
+  = calm 3, judgment 2; hollis +0
+  HOLLIS amused: Two hundred bucks? Go home! I'll give you two hundred bucks.
+  # That's even true. He doesn't get to know the rest of it tonight.
+* "How's the boat?" <deflect>
+  ~ how was the boat this weekend | did you take the boat out | how's that boat of yours | hey, how's the boat
+  = judgment 1; hollis -1; +shaky, +boat
+  HOLLIS curious: You all right? You seem a little jumpy.
+  # He loves talking about the boat, so it almost worked. But he asked you what you're working on, and you didn't say.
+*! Close the laptop. <withdraw>
+  ~ close the screen | say nothing and close it | hide the folder | shut it
+  = calm 1; hollis -1; +shaky, +closed
+  > It's so quiet in here that everybody hears it shut.
+  HOLLIS amused: Whoa, don't stop on my account.
+  # He didn't see the screen. He did see you close it.
+--
+{ally & shaky} TUNDE playful: It's my expense report. I had this twenty-two dollar sandwich at the airport, and I can't find the receipt.
+{ally & shaky} > Hollis laughs. You could seriously hug Tunde right now.
+{ally & asked_him} > Tunde's just staring at you. He can't believe you said that out loud.
+{boat} > He tells you about the boat for a while.
+{closed} > He looks at the laptop, and then he looks at you.
+[HOLLIS closer]
+{shaky} > Hollis puts his hand on your shoulder, and you jump a little.
+{asked_him} > Hollis puts his hand on your shoulder, and he leaves it there.
+{!shaky & !asked_him} > Hollis puts his hand on your shoulder.
+{!asked_him} HOLLIS warm: You know, I went to bat for you in March. Nobody ever tells people that stuff. We're all family here, right? Go home, get some sleep.
+{asked_him} HOLLIS warm: See, you're curious, I like that about you, and I told them that in March when your name came up. Okay? Go home.
+{!asked_him} > That's when they laid off eleven people. So he's the reason you still have a job. Or that's what he's telling you.
+{asked_him} > They laid off eleven people in March. He just told you he got to say who.
+[HOLLIS exit]
+
+== after
+(close TUNDE)
+[music none]
+{sent_home} TUNDE suspicious: Okay, that wasn't nothing. What's going on?
+{!ally & !sent_home} TUNDE suspicious: What was that? What's going on?
+{!ally} > So you show him. He reads all nineteen of them, and he puts his cereal down.
+{!ally} [show dish table]
+{!boat} TUNDE nervous: I went to his daughter's wedding! Like, I gave a toast!
+{boat} TUNDE nervous: I've been on that boat, like, he let me drive it!
+[TUNDE pace]
+{!asked_him} TUNDE anxious: So what do we do? Do we do something right now? I feel like we should be doing something right now.
+{asked_him} TUNDE anxious: You just asked him, like, to his face! Okay, so what do we do? What do we do now?
+?type "So what do we do?" Tunde says. He can't sit down. What do you tell him?
+* "Sit down. Get a pen." <act>
+  ~ do you have a pen | we're writing down everything we saw | let's write it down with dates | take notes, by hand | write down the numbers and what time it is | get a pen, we each write our own page
+  = judgment 3, calm 2; tunde +2; +log
+  TUNDE confused: Like, a pen pen?
+  [show papers table]
+  > You each write down everything you just saw: the numbers, the dates, who signed them. It's 9:41, so you write that down, too.
+  # It feels like homework. But nobody can go in tomorrow and delete it.
+* "You weren't here. I'm the one who found it." <withdraw>
+  ~ finish your cereal, we didn't see anything | forget it | let's pretend we never saw this | it's not our business | let's just go home | we just go home, and we didn't see anything
+  = calm 1, empathy 1; tunde -1; +forget
+  TUNDE sad: But I did see it, though.
+  # You're trying to keep him out of trouble, and that's what a friend does. But he did see it, and he's a really bad liar. And two people who saw it are a lot harder to ignore than one.
+* "Send it to everybody. Tonight, before he can delete it." <escalate>
+  ~ email it to the whole company | send it to all staff | let's expose him | post it so everyone can see | everybody should know
+  = courage 3; hollis -1; +almost_sent
+  > He opens a new email and types "Hi all." Then he just looks at it.
+  TUNDE thoughtful: No. No, no, no. We can't send this.
+  # You're right to be mad. If there's one mistake in that email, though, everybody's going to be talking about you.
+* "Let's meet here at seven, before anybody's in." <wait>
+  ~ let's think about it tomorrow | we should wait until morning | don't rush this | we need to calm down first | let's sleep on it and figure it out tomorrow
+  = calm 2, judgment 1; tunde +0; +slept
+  TUNDE nervous: Yeah, but what if he's not going home?
+  # It's a plan, and you'll both be calmer. But his light's still on tonight, and by seven you're going to remember a lot less of this.
+--
+
+== poster
+[set breakroom night]
+[show letter wall]
+{log} > You fold your page up and put it at the bottom of your bag.
+{almost_sent} > He deletes the "Hi all." Then he checks three times that it didn't send.
+{forget} > Neither of you says anything for a while. He turns off his computer, and then he turns it back on to check that he turned it off.
+{slept} > You both get your coats.
+> Tunde has to wash his bowl before you go. Over the sink there's a poster with a hotline number on it. SEE SOMETHING? SAY SOMETHING! At the bottom, in really small print, it says who answers.
+[TUNDE lean]
+TUNDE thoughtful: It says, "Office of the Executive Vice President."
+> That's Hollis. His assistant, Marjorie, picks up, and then she tells him.
+> Tunde's cousin reported her own boss a couple of years ago. It took forever, and she got to keep her job.
+? The official hotline goes to the guy who did it. Who do you tell?
+* "We call it anyway. Then at least there's a record that we called." <comply>
+  ~ call the hotline | follow the procedure | that's what it's there for | it's still the official number
+  = courage 2; hollis -3; +knows, +called
+  > Marjorie picks up at home. She's really nice. She asks you how to spell your name.
+  # Now there's a record, and Hollis has it. A lot of these lines go to an outside company and work fine. You read where this one goes.
+* "Gwen. She's my boss, and she's never lied to me." <invite>
+  ~ let's tell gwen | go to our manager | gwen is fair, talk to her | my manager
+  = courage 2, judgment 2; +gwen_knows
+  TUNDE thoughtful: Yeah, but doesn't she work for him?
+  # You can trust her. He's her boss, too, though, so it's going to cost her something.
+* "Nobody yet. Let's wait and see if there's a number twenty." <wait>
+  ~ wait and see | we need more proof first | let's be sure before we do anything | let's just wait a couple weeks
+  = calm 1, judgment 1; +waiting
+  TUNDE nervous: Okay, and then what?
+  # It sounds careful. You've already got nineteen of them, though.
+* "Doesn't your cousin have, like, her own lawyer?" <ask>
+  ~ we need a lawyer | get legal advice first | talk to an employment lawyer | someone outside the company | your cousin's lawyer, not the company's
+  = judgment 3, courage 2; tunde +1; +lawyer
+  TUNDE relieved: Yeah. Okay, yeah. My cousin has one, and she's really good.
+  # That's a lawyer who doesn't work for Hollis. The first call's often free, and they can tell you what he's not allowed to do to you.
+--
+
+== morning
+[set office morning]
+[show laptop table]
+[music dark]
+{called} > It's 8:05 the next morning. You go to open the Lakeside folder, and there's nothing in it. You gave Marjorie your name.
+{asked_him & !called} > It's 8:05 the next morning. You go to open the Lakeside folder, and there's nothing in it. Last night you asked him who Lakeside was.
+{!knows & shaky} > It's 8:05 the next morning. The Lakeside folder's still there. Somebody opened it at 11:52 last night, though, and it wasn't you.
+{!knows & !shaky} > It's 8:05 the next morning. The Lakeside folder's still there. There's nothing new in it.
+{forwarded} > There's an email from IT. "We noticed some unusual forwarding on your account."
+{slept} > You were both here at seven, like you said. So were two guys from accounting, so you didn't really get to talk.
+[sound phone]
+{!called} > It's Marjorie. "Hollis would love to see you at ten," she says. "It's nothing bad!"
+{called} > It's Marjorie. "He'd love to talk about your call," she says. "Ten o'clock! It's nothing bad!"
+
+== his_office
+[set bossoffice day]
+[HOLLIS sit]
+SPARE HOLLIS
+rude cold: Excuse me?
+huh amused: Sorry, what was that?
+nice warm: See, that's why I like you.
+ask warm: Don't worry about that. It's all boring stuff.
+joke amused: Ha! You're a riot.
+off amused: You lost me. Anyway, it's just the one signature.
+quiet warm: Take your time. It's just a signature.
+--
+{!knows} HOLLIS warm: So I was thinking, how would you like to run the whole Harlow account? There's a little raise that comes with it.
+{knows} HOLLIS warm: You know, you ask good questions, and I want somebody like that running Harlow for me. And there's a little raise that comes with it.
+{credit:told_him} HOLLIS warm: And I know we had that whole thing with the trophy. I'm over it. Are you over it?
+{credit:took_it} HOLLIS warm: You were so great about the trophy thing. I remember stuff like that.
+{!knows} > It's nine thousand dollars a year.
+{knows} > It's nine thousand dollars a year. He writes it on a sticky note and turns it around, so he doesn't have to say it.
+{!called} HOLLIS warm: And I just need one little thing. They want a second signature on these now.
+{called} HOLLIS warm: And since you're so interested in how we do things around here, I need one little thing from you.
+[show papers table]
+> He slides a piece of paper across the desk. It's from Lakeside. It's number twenty. He's holding out a pen.
+{log} > The page you wrote last night is in your bag, under your chair.
+GUT sign it | say no | buy some time | ask about Lakeside
+?key He's smiling, and he's holding out the pen. What do you do?
+* "I'm not signing that, Hollis. I know what Lakeside is." <confront>
+  ~ confront him | tell him I saw the invoices | tell him I'm reporting him | no, this is fake | no | I'm not comfortable signing that | I won't sign that | I know you're stealing | absolutely not | no way, I'm not signing that
+  = courage 3; hollis -3; +boxed
+  HOLLIS cold: I don't know what you think you saw. But I'd be really careful who you say that to.
+  > Your badge stops working at lunch.
+  # He needed to hear that from somebody. Now he knows what you've got, and he's got till lunch to do something about it.
+* Sign it, and take a picture of it after. <comply>
+  ~ sign the paper | take the pen | just sign it | okay, sure | sign it for now | sign it, you can still tell somebody later
+  = calm 1; hollis +3; +signed
+  HOLLIS happy: There you go! See? Family.
+  > He takes the pen back. You say thank you.
+  # You've got a great picture of it now. There are two names on number twenty, and one of them's yours.
+* "Can you email that to me?" <deflect>
+  ~ send it to me in writing | can I get that by email | I'd like that in an email | can you send me a copy | put it in an email
+  = calm 1, judgment 3; hollis -2; +trail
+  HOLLIS cold: No, no, let's keep this one on paper.
+  [show phone hand HOLLIS]
+  > He puts the pen down and picks up the phone. "We're done here, Marjorie," he says.
+  # You didn't sign it, and you got him to say that out loud. But there's only one reason people ask for an email, and he knows it.
+* "Can I take it home? I'm really slow with this stuff." <wait>
+  ~ can I read it first | let me look it over tonight | I need some time to read it | can I get back to you | I like to read stuff before I sign it | I'll get back to you | I'll look at it tonight
+  = judgment 3, calm 3; hollis -1; +stalled
+  HOLLIS annoyed: It's one signature.
+  YOU: I know. I'm just really slow.
+  > He looks at you for a long time. You look like somebody who's really slow.
+  HOLLIS cold: Leave it here, then.
+  # You said the same dumb thing twice, and it worked. He's mad, and he still doesn't know what you know.
+* "I think Gwen has to sign those, not me." <deflect>
+  ~ I'm not allowed to sign those | shouldn't gwen do that | I don't have the authority | I'd have to ask my manager | gwen usually signs these
+  = calm 2, judgment 2; hollis -1; +pointed
+  HOLLIS cold: Let's not bother Gwen with this.
+  > You say you're really not sure you're allowed. He puts the pen down.
+  # You didn't sign it, and you had an okay excuse. He's going to go find somebody who doesn't have one, though. It might be her.
+--
+{signed} -> signed
+{boxed} -> box
+{called} -> box
+{waiting} -> waiting
+{!log & !forwarded} -> word
+-> dates
+
+== dates
+[set waitingroom day]
+[TUNDE sit]
+[music hopeful]
+> It's a week later, and you're in a lawyer's waiting room.
+{gwen_knows} > Gwen gave you the number. She already had it in her phone, and you didn't ask her why.
+{pointed} > Hollis did get Gwen to sign number twenty. She told you that herself, and then she shut her door.
+{ally} TUNDE nervous: Should I have worn a tie? I feel like I should've worn a tie.
+{!ally} TUNDE nervous: Do I have to say I was eating cereal? Is that, like, important?
+> The lawyer calls you in, and you tell her the whole thing.
+{asked_him} > The folder's empty now. She says that's okay. The company has backups, and now he's also the guy who tried to delete it.
+{forwarded} > She asks if you sent any files to yourself. You sent yourself all nineteen. She writes that down, and it takes her a while.
+{log} > She asks about dates. You give her the page you wrote that night, and she goes, "Oh, this is great. This is really going to help."
+{stalled} > You tell her about the pen, and how you said you're really slow. She laughs so hard that she has to stop writing.
+{trail} > You tell her what he said about keeping it on paper. "He said that?" she says, and she writes it down word for word.
+> She asks if you signed anything. You say no. "Good," she says. Then she asks you again.
+LATER: She walks you both out. "It's going to be months," she says. "They'll ask you the same questions over and over, and some people at work are going to stop talking to you." Tunde looks at you. "I'm still gonna talk to you," he says.
+END You didn't sign it
+
+== word
+[set waitingroom day]
+[TUNDE sit]
+> It's a week later, and you're in a lawyer's waiting room. She's got a lot of questions about dates. Neither of you wrote anything down.
+{gwen_knows} > Gwen gave you the number. She said, "Tell me you wrote it down."
+TUNDE anxious: So I said they started in June, and you said April. And she just wrote down both.
+{asked_him} > The folder's empty. There might be a backup somewhere. It could take months to get it.
+{!asked_him} > You went back to look for the folder on Tuesday. There's nothing in it now.
+{almost_sent} > She's glad you didn't send that email.
+{trail} > You tell her he wanted to keep it on paper. She likes that. Then she asks if anybody else heard him say it.
+{stalled} > You tell her about the pen, and how you said you're really slow. She laughs. Then she asks what day that was, and you both look at the calendar.
+{forget} > She asks what you two did that night, after you found it. You tell her you went home.
+END It's your word against his
+
+== box
+[set street day]
+[music dark]
+[show boxes hand TUNDE]
+> By one o'clock you're standing outside the building. Tunde carried your stuff down for you.
+{called & !boxed} > Marjorie told him you called. He was really nice about it all the way through ten o'clock.
+{ally} TUNDE angry: This is so messed up. I'm still in, okay? I'm still in.
+{!ally} TUNDE nervous: I gotta go back up. Someone's gonna see me. I'm sorry. Call me, okay?
+{log} > They didn't check your bag. You've still got the page you wrote, with all the numbers and the time on it.
+{!log & forwarded} > You've still got all nineteen in your own email. You're pretty sure you're not supposed to.
+{!log & !forwarded} > You don't have anything on paper. It's just what you remember.
+{log} LATER: You call a lawyer from the bus. It takes a lot longer when you don't work there anymore. But you read her that page, and she says, "Don't lose this."
+{!log & forwarded} LATER: You call a lawyer from the bus. She says it's not too late. Then she asks how those invoices got in your email, and that takes up most of the call.
+{!log & !forwarded} LATER: You call a lawyer from the bus. She says it's not too late, but it's going to be slow. She asks if you wrote anything down.
+END Hollis got there first
+
+== signed
+[set office day]
+[show papers table]
+> So now you run Harlow, and you make nine thousand dollars more a year. On the first of the month there's a piece of paper on your desk with a sticky note on it. It says, "One more! Thx!"
+{!lawyer} > The picture's still on your phone. You look at it sometimes. It's a really clear picture of your name.
+{lawyer} > You did send that lawyer the picture. She wrote back, "Is that your signature?"
+{gwen_knows} > You never did tell Gwen. You'd have to tell her about number twenty.
+[TUNDE stand]
+TUNDE hurt: Please tell me that's not your name on there.
+[HOLLIS enter]
+HOLLIS happy: There they are! My two favorite people!
+END Your name's on number twenty
+
+== waiting
+[set office day]
+[show papers table]
+> It's the first of the month, and there's a new one from Lakeside. It's for $9,800.
+{pointed} > Gwen signed it. Hollis told her it was routine.
+[HOLLIS enter]
+HOLLIS happy: There they are! My two favorite people!
+[HOLLIS exit]
+> Tunde won't even look at him. He's been eating lunch in his car so he doesn't have to run into him.
+TUNDE nervous: Okay, so you said wait and see if there's another one. And there's another one.
+> He's waiting for you to say something.
+END There's always another one

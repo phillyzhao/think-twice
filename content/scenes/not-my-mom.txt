@@ -1,0 +1,304 @@
+title: You're Not My Parent
+id: not-my-mom
+region: cerebellum
+role: parent
+level: 2
+minutes: 6
+skills: calm, limits, empathy, judgment
+cast: kid(Ivy: she long brown), date(Jamie)
+set: kitchen, evening
+notes: A kid waits for a phone call that isn't coming.
+whatif: In this one, you just moved in with Jamie, and Jamie's got a nine-year-old.
+logline: It's your first night alone with your partner's kid, and dinner's not going well.
+before: You and Jamie moved in together twelve days ago, and Jamie's got a daughter. Ivy's nine, and she's been polite to you so far. Tonight's Thursday, and Jamie's at work till eleven.
+goal: You want her to be okay tonight, and you want her to still talk to you tomorrow.
+caution: Taking her stuff or punishing her usually isn't the best way, and it's even harder with a kid who just met you. She doesn't know you well enough to be in trouble with you. What works better is keeping the one or two rules she already had, staying calm, and not taking it personally. You can still be strict in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll want her to know who's in charge tonight. She's not ready for that yet. Stick to Jamie's rule, say that it's Jamie's, and leave it there.
+easy: You lean easygoing, so you'll want her to like you, and it'll be hard to say no. She can tell. You can be nice to her and still not promise her things you don't know.
+away: You lean hands-off, so you'll want to stay out of it and let Jamie deal with her later. You don't have to fix anything tonight. Just don't go far.
+steady: You're usually warm, and you mean what you say. That works on kids who trust you. She's known you for twelve days, so go slower than you normally would.
+principle: Let her own parent do the big stuff
+why: It usually takes a kid a couple of years to get used to somebody new in the house. Until then it goes better if the parent she already has makes the rules and gives her the bad news. Your part's smaller, and it matters. Be nice, be a little boring, and keep showing up.
+takeaway: She didn't need you to be her parent. She needed you to stick around.
+mission: Ask a kid you know to show you how they make something. Then do it their way, even if it's weird.
+ifthen: When a kid tells me I'm not their parent | I will say, "No, I'm not," and stay nice about it
+---
+
+== start
+[KID sit]
+[show plate table]
+[show phone table]
+KID annoyed: That's not how {Parent} makes it.
+SPARE KID
+rude hurt: You're not allowed to say that to me.
+huh confused: What?
+nice annoyed: Okay? You don't have to be so nice.
+ask annoyed: I don't know. Why do you keep asking me stuff?
+joke annoyed: That's not even funny.
+off confused: What does that have to do with anything?
+quiet suspicious: Why are you just standing there?
+--
+> That's Ivy, and she means the macaroni. Her {parent} lives in Arizona, and on Thursdays at seven they eat dinner together, over the phone. She's got Jamie's old one right next to her plate. It's twenty after, and it hasn't rung.
+{style_strict} > You put a list of house rules on the fridge last week. She drew a mustache on it.
+{style_easy} > Last night you let her stay up till ten. She still didn't say good night to you.
+{style_away} > You've mostly stayed out of her way for twelve days. Tonight there's nobody else here.
+{style_steady} > You've made dinner four times since you moved in, and she's told you what was wrong with it four times.
+? "That's not how {Parent} makes it," Ivy says. She hasn't touched it. She's looking at the phone. What do you say?
+* "Okay, come show me how your {parent} does it." <ask>
+  ~ how does your {parent} make it | what did I do wrong | show me how you like it | come help me fix it
+  = empathy 2, calm 1; kid +0; ^steady
+  KID annoyed: I can't. What if it rings?
+  # Any other night, that's a really good idea. But she's not getting up from that phone.
+* "Two bites, while it's hot." <boundary>
+  ~ try it first | two bites, that's the deal | you have to at least taste it | eat a little bit, please
+  = limits 1; kid -1; +porch, ^strict
+  KID stern: We don't do bites here.
+  # That's a normal rule in a lot of houses. In this one it's brand-new, and so are you.
+* "I'll stick it in the oven for now." <act>
+  ~ I'll keep it warm for you | we can eat later | let's save it till your {parent} calls | I'll put it back, no rush
+  = calm 3, empathy 2; kid +2; +oven, ^steady
+  [hide plate]
+  KID surprised: That's how {Parent} does it. It gets all crunchy on top.
+  # She wasn't going to eat till that phone rang, so it was never about the macaroni. You got the crunchy part right by accident.
+* "You want cereal instead?" <appease>
+  ~ you don't have to eat it | I can make you something else | how about a sandwich | let's have cereal
+  = calm 2, empathy 1; kid +0; +porch, ^easy
+  KID neutral: I'm not hungry.
+  # That was nice of you, and nobody's fighting. But she eats with her {parent} on Thursdays, and nobody's called yet.
+--
+{porch} -> porch
+
+== table
+> She leans the phone up against her milk, so it's ready.
+KID neutral: We eat the same thing. Like, if I have pizza, {Parent} has pizza.
+YOU: So is your {parent} eating macaroni right now?
+KID stern: No. You have to wait for the other person.
+> It's eight now, and it still hasn't rung. Jamie's got one rule for tonight, no phone after eight, so you tell Ivy it's time.
+[show phone hand KID]
+{oven} KID nervous: No, wait, I can't yet.
+{!oven} KID angry: No! I'm not giving it to you!
+-> rule
+
+== porch
+[KID exit]
+> She takes the phone out on the porch. After a while you go out there, too.
+[set porch night]
+[KID stand]
+[show phone hand KID]
+[KID raisehand]
+KID stern: There's no bars in there. That's why it didn't ring.
+> She holds it up as high as she can. Then she tries calling, and it goes to voicemail.
+KID neutral: Hi. It's me again. It's Thursday. Okay. Bye.
+> It's eight now. Jamie's got one rule for tonight, no phone after eight, so you tell Ivy it's time.
+KID angry: No! I just got two bars!
+
+== rule
+{style_strict} KID sarcastic: Is that one on your list?
+{style_easy} KID pleading: But you let me stay up last night!
+KID angry: You're not my {parent}! You're not even my parent, so you can't tell me what to do!
+? "You're not my {parent}!" Ivy yells, and she's holding on to the phone. What do you say?
+* "No, but I'm here." <honest>
+  ~ your {parent}'s not here, I am | I'm the adult here right now | well, I'm the one taking care of you | as long as I'm here, you listen to me
+  = calm 0, empathy 1; kid -2; +here, ^strict
+  KID furious: I don't want you here! I want {Parent}!
+  # You meant that she can count on you. But she's been looking at that phone for an hour, and you're not who she's waiting for.
+* "It's Jamie's rule, not mine." <deflect>
+  ~ I didn't make the rule | jamie said no phone after eight | you can be mad at jamie | jamie asked me to
+  = limits 2, calm 2; kid +0; ^steady
+  KID angry: Then Jamie can come and get it!
+  # That's a good thing to say, and it's true. You just skipped right over the part she was yelling about.
+* "No, I'm not." <validate>
+  ~ you're right, I'm not | nope, I'm not your parent | that's true | yeah, I know I'm not
+  = calm 3, candor 3; kid +1; ^steady
+  KID suspicious: So then I don't have to give it to you.
+  YOU: It's Jamie's rule. It's not mine.
+  # She was all ready for you to argue, and there wasn't anything to argue about. It's still Jamie's rule, and you still said it.
+* "Okay, keep it till your {parent} calls." <comply>
+  ~ fine, keep it for now | five more minutes | okay, you can have it a little longer | keep it, I won't tell jamie
+  = empathy 2, calm 1; kid +1; +kept, ^easy
+  KID relieved: Okay. It's gonna be any minute.
+  # That was kind, and you can see how bad she wants it. But it's an hour late, and now you told her it's coming.
+--
+{here} > She's crying now, the mad kind.
+{porch} [KID sit]
+{kept & !porch} [show phone table]
+{kept & !porch} > She leans it back up against her milk and wipes off the screen.
+{kept & porch} > She sits down on the top step and wipes off the screen.
+[sound buzz]
+{!porch} > That's your phone. It's Jamie. "her {parent} canceled AGAIN. dont say anything ok? ill tell her when i get home at 11"
+{!porch} KID nervous: It's not even late, cause it's only like six o'clock in Arizona.
+{porch} > She checks hers first. But it's yours, and it's Jamie. "her {parent} canceled AGAIN. dont say anything ok? ill tell her when i get home at 11"
+{porch} KID hopeful: Who is it? Is it {Parent}?
+GUT tell her | let her wait | call Jamie | take the phone
+?key Ivy's waiting for a call that isn't coming, and Jamie asked you not to tell her. What do you do?
+* Sit down, and wait with her. <stay>
+  ~ let's wait together | we'll leave it on, and I'll sit here with you | you can keep it on till your {parent} calls | we'll give it a little longer
+  = empathy 2, calm 1; kid +1; ^easy
+  [KID headdown]
+  {!porch} > So you wait. By 9:40 her head's down on the table. Then she sits up and checks the screen.
+  {porch} > So you wait. By 9:40 her head's down on her knees. Then she sits up and checks the screen.
+  KID sad: {Parent} didn't call.
+  # It was really nice of you to sit there. But you knew the whole time, and she was watching a phone for two hours.
+* "Your {parent}'s not calling tonight, Ivy." <honest>
+  ~ your {parent} canceled | I found out your {parent} can't call, I'm sorry | I have to tell you something, there's no call tonight | it's not happening tonight, honey
+  = candor 3, empathy 1; kid -2; +told, ^steady
+  KID furious: You're lying! You just don't want {Parent} to call me!
+  # Somebody had to tell her, and you did it nicely. But she's known you for twelve days. It's a lot easier to think you're lying.
+* "Maybe your {parent} had to work late." <lie>
+  ~ I bet your {parent} fell asleep | the wifi's been bad all day | I'm sure your {parent} forgot what time it is | maybe the phone's being weird
+  = calm 1, candor 0; kid +1; +fib, ^away
+  KID hopeful: Yeah. There's a lot of meetings.
+  # It worked, and nobody cried. But she's going to ask about it, and then she'll know that you knew.
+* "It's after eight. Phone, please." <boundary>
+  ~ give me the phone | hand it over or you're grounded | a rule's a rule, give it here | I'm taking it
+  = limits 1, empathy 0; kid -3; +took, ^strict
+  {!porch} [show phone counter]
+  {porch} [hide phone]
+  {kept} KID crying: No! You just said I could keep it!
+  {!kept} KID crying: No! What if {Parent} calls? You don't even know anything!
+  # You kept Jamie's rule, and you even said please. But you know why she needs it, and she doesn't know that you know. She's going to find out at eleven.
+* Call Jamie at work. <act>
+  ~ get jamie on the phone | I call jamie and hand it to ivy | tell jamie to tell her now | have jamie tell her | step out and call jamie
+  = judgment 3, empathy 3, courage 2; kid +0; ^steady
+  [DATE call]
+  YOU: She's still sitting here waiting. You've gotta tell her now.
+  DATE nervous: I can't, I'm in the middle of... okay. Okay, yeah. Put her on.
+  DATE sad: Hey, bug. So, um, there's not gonna be a call tonight. I know, I know, I'm so sorry.
+  [DATE exit]
+  {!porch} [show phone table]
+  > Ivy hands you your phone back. She turns the old one over so the screen's down.
+  # Jamie didn't want to do it right then, and you didn't let that go. It's bad news, so it came from her own parent, and she didn't have to sit there till eleven.
+--
+{fib} -> fib
+{took} -> door
+
+== cry
+{told & !porch} > She calls Jamie at work, and Jamie tells her you weren't lying. She hangs up without saying bye.
+{told & porch} > She calls one more time. It goes straight to voicemail, and this time she doesn't leave a message.
+{!told & !porch} > She's really quiet. Then you hear her sniff.
+{!told & porch} [KID turnaway]
+{!told & porch} > She turns around on the step, so all you can see is her back.
+{!porch} [show phone table]
+{!porch} [KID coverface]
+{!porch} KID crying: Don't look at me.
+{porch} KID crying: Go away. No, don't. Just don't look at me.
+{porch} -> steps
+
+== chair
+? She's crying at the kitchen table. "Don't look at me," Ivy says. What do you do?
+* Put a box of tissues next to her, and go in the other room. <withdraw>
+  ~ I give her some space | leave her alone for a minute | I go wait in the living room | let her cry in private
+  = empathy 2, calm 1; kid -1; +left_room, ^away
+  KID crying: Where are you going?
+  # You gave her some privacy, and that was thoughtful. But she said don't look. She didn't say go, and enough people weren't there tonight.
+* "Your {parent} should've called." <validate>
+  ~ your {parent} shouldn't do that to you | that's not okay, what your {parent} did | that was really mean of your {parent} | your {parent} should be ashamed
+  = candor 1, empathy 0; kid -3; +badmouth, ^strict
+  KID furious: Don't talk about {Parent} like that!
+  # You were on her side, and you're right. But it's her {parent}, and she's the only one who gets to say it.
+* Go do the dishes. <act>
+  ~ I turn around and wash the dishes | I stay in the kitchen but turn my back | I start cleaning up and don't say anything | wash the pot
+  = empathy 3, calm 3; kid +2; ^steady
+  [show dishes counter]
+  > You turn your back and wash the same pot for about four minutes. Behind you it gets a little quieter.
+  KID sad: You're doing that wrong, too.
+  # She asked you for one thing, and you did it. And you didn't leave.
+* Sit down on the floor next to her chair. <stay>
+  ~ I sit with her | I sit down next to her and stay quiet | I get down by her chair | I stay close and don't talk
+  = empathy 2; kid -1; +floor, ^easy
+  KID angry: I can still see you!
+  # You got down there with her, and you kept quiet, and a lot of kids would love that. But she's known you for twelve days, and that's really close.
+--
+-> later
+
+== steps
+? She's crying on the porch steps. "Just don't look at me," Ivy says. What do you do?
+* Go in the house, and leave the door open for her. <withdraw>
+  ~ I give her some space | leave her alone for a minute | I go wait in the kitchen | let her cry in private
+  = empathy 2, calm 1; kid -1; +left_room, ^away
+  KID crying: Where are you going?
+  # You gave her some privacy, and that was thoughtful. But she took "go away" back about one second after she said it, and enough people weren't there tonight.
+* "Your {parent} should've called." <validate>
+  ~ your {parent} shouldn't do that to you | that's not okay, what your {parent} did | that was really mean of your {parent} | your {parent} should be ashamed
+  = candor 1, empathy 0; kid -3; +badmouth, ^strict
+  KID furious: Don't talk about {Parent} like that!
+  # You were on her side, and you're right. But it's her {parent}, and she's the only one who gets to say it.
+* Drag the trash cans down to the curb. <act>
+  ~ I take the trash out | I turn around and do the trash cans | I stay out there but turn my back | I water the plants and don't say anything
+  = empathy 3, calm 3; kid +2; +cans, ^steady
+  > You go really slowly, one can at a time, and you don't turn around. After a while it gets a little quieter back there.
+  KID sad: It's not even recycling week.
+  # She asked you for one thing, and you did it. And you didn't leave.
+* Sit down on the step next to her. <stay>
+  ~ I sit with her | I sit down next to her and stay quiet | I put my arm around her | I stay close and don't talk
+  = empathy 2; kid -1; +floor, ^easy
+  KID angry: I can still see you!
+  # You sat down with her, and you kept quiet, and a lot of kids would love that. But she's known you for twelve days, and that's really close.
+--
+
+== later
+{badmouth} -> fine
+{here} -> fine
+
+== bed
+[set kidroom night]
+[KID lie]
+> She brushes her teeth without you asking. She left the old phone on the kitchen counter, and you didn't ask for that, either.
+KID tired: You can stay till I fall asleep, but you can't talk, like, at all.
+{floor} KID stern: And you have to sit over there.
+{left_room} KID tired: And you can't go in the other room.
+HOLD 10 She said you can stay if you don't talk. Can you just sit there?
+held:
+  = calm 3, empathy 2; kid +2
+  KID sad: That's like three times now that {Parent} didn't call.
+  > You don't say anything. She keeps going for a while, and then she's asleep.
+  # You wanted to say something nice. She said more in the dark, to nobody, than she's said to you in twelve days.
+left:
+  = calm 1; kid -1
+  KID annoyed: I said no talking.
+  # You were only trying to help. It's her room, though, and it was one rule.
+--
+[set kitchen morning]
+[DATE stand]
+[KID sit]
+DATE nervous: So, how was it?
+{!cans} KID neutral: It was fine. The noodles were kind of too long.
+{cans} KID neutral: It was fine. But now all our recycling's out there, and it's not even the right week.
+[show plate table]
+{oven} > She's eating the macaroni for breakfast. It's cold, and it's really crunchy.
+{!oven} > She's eating the macaroni for breakfast. It's cold, and she put crackers on it.
+END She ate it for breakfast
+
+== fine
+[set kidroom night]
+[KID lie]
+KID cold: You don't have to come in here.
+[set kitchen morning]
+[DATE stand]
+[KID sit]
+DATE nervous: So, how was it?
+KID neutral: It was fine.
+> She doesn't look at you when she says it. Then she says "excuse me" to get past you to the sink. She's very polite about it.
+END "It was fine"
+
+== fib
+{!porch} [show phone counter]
+{porch} [hide phone]
+[KID exit]
+> She goes to bed kind of happy. She leaves the phone on the counter for you, all by herself.
+[set kitchen evening]
+> The next Thursday, her {parent} calls at 7:02. Ivy takes it out on the porch. Then she goes and asks Jamie something, and then she comes and finds you.
+[KID enter]
+KID cold: I asked, and it wasn't work. You knew the whole time.
+YOU: Yeah. I did.
+KID cold: Okay.
+END She asked, and it wasn't work
+
+== door
+[KID exit slam]
+[set hallway night]
+> She's in her room with the door shut. At eleven Jamie comes home and tells her through the door.
+[KID unseen]
+KID crying: So everybody knew? You guys both knew, and nobody told me?
+> You're standing right there in the hallway. You've still got her phone.
+END She won't come out

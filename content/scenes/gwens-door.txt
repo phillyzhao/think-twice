@@ -1,0 +1,329 @@
+title: Behind Gwen's Door
+id: gwens-door
+region: prefrontal
+role: boss
+level: 2
+minutes: 6
+skills: candor, limits, courage, judgment
+cast: hollis, tunde
+playing: gwen
+set: bossoffice, evening
+notes: Layoffs.
+story: The layoffs | 1
+whatif: In this one, your company's running out of money.
+logline: You're Gwen, the manager everybody thinks is cold. You just got a list of people who are losing their jobs, and one of them is at your door.
+before: You're Gwen. You're 52, you've been here for twenty-one years, and you run an office of sixty people. They all think you're kind of cold. It's Tuesday evening. Everybody's been whispering all week that something's about to happen, and your boss, Hollis, asked you to stay late.
+goal: You want to get through this week without hurting anybody more than you have to, and you want to keep your own job.
+principle: Say what you can, and say you can't say the rest
+why: In one study, living it in first person in a VR headset stuck with people longer than imagining it. A regular screen did less (Herrera, 2018). A boss who seems cold might be trying to be careful about something they're not allowed to say. There's almost always something true you can tell people.
+takeaway: You couldn't tell him everything. You could make sure he didn't walk out with something that wasn't true.
+mission: When there's something you can't tell someone this week, say that you can't, and tell them when they'll know.
+ifthen: When I know something I'm not allowed to say | I'll say that, and tell them what day they'll find out
+---
+
+== start
+[HOLLIS enter]
+HOLLIS warm: Gwennie! There she is. You got a minute?
+[show papers table]
+> He puts a folder on your desk. The label says SUMMER PICNIC.
+HOLLIS amused: That's so nobody opens it. Pretty good, right?
+> There's one page in it, with nine names. All nine are getting laid off. Number six is Tunde, from sales. You hired him.
+HOLLIS warm: So it's Thursday at ten, and you can't say anything to anybody before that, the lawyers are really strict about it. That's why I'm giving it to you. You don't get emotional.
+HOLLIS neutral: And if it gets out early, nobody on there gets their severance. Like, none of them.
+> That's the money you get when they let you go.
+? It's Tuesday, and he's already looking at his phone. What do you say to Hollis?
+* "Thursday at ten. Okay." <comply>
+  ~ okay | understood | I'll take care of it | consider it done | fine | got it
+  = calm 2; +complied
+  HOLLIS happy: That's my girl. You're the best.
+  # He wasn't really asking you. He just wanted it to be your problem and not his.
+* "Who picked these nine people?" <ask>
+  ~ how were they chosen | where does this list come from | why these people | who made this list
+  = judgment 3, courage 1; +salary
+  HOLLIS neutral: Nobody, really. Finance ran the numbers, and it's mostly just by salary.
+  > He says it like that makes it better.
+  # So nobody thought about who these people are. You're the first one to see that list who's ever met them.
+* "Tunde made like a third of our sales last year." <defend>
+  ~ tunde shouldn't be on this list | you're cutting one of our best people | did anybody look at what he brings in | not tunde
+  = candor 2, courage 3; +number
+  HOLLIS surprised: Did he really? Huh. Well, good for him. Put it in an email.
+  # It's a number, so he heard it. But when Hollis says "put it in an email," he's hoping you won't.
+* "This says 'picnic' on it." <confront>
+  ~ that's a terrible label | this isn't a joke | are you serious with this folder | you put it in a picnic folder?
+  = candor 2, courage 1; +picnic
+  [HOLLIS laugh]
+  HOLLIS amused: Ha! See, you're funny. People don't know that about you.
+  # You were really mad, and he couldn't tell. That happens to you a lot.
+--
+[HOLLIS exit]
+{complied} > You put the folder in your drawer. Then you take it out again.
+{salary} > You read the names again. You know what every one of them makes, and you know what every one of them does.
+{number} > You open an email to Hollis and type "Tunde." You don't get any further than that.
+{picnic} > You peel the label off. Then you stick it back on, because now it just looks like a list.
+
+== doorway
+[sound knock]
+[TUNDE enter]
+TUNDE happy: Hey, you're still here, too? What are we doing with our lives?
+SPARE TUNDE
+rude hurt: Whoa. Okay, Gwen.
+huh confused: Huh?
+nice warm: Aw, thanks. You, too.
+ask nervous: I don't know. That's kind of why I'm asking you.
+joke nervous: Ha. Okay, no, but for real, though.
+off confused: What? What does that have to do with it?
+quiet nervous: Okay, you're kind of scaring me.
+--
+{complied} > You push the drawer shut with your knee, but he already saw the label.
+{salary} > You turn the page over really fast. He's not looking at the page. He's looking at the label on the folder.
+{number} > You close your laptop really fast. The folder's still sitting there, though, and he can read the label from the door.
+{picnic} > You close the folder really fast. The label's on crooked now, but he can read it.
+TUNDE excited: Wait, are we doing a picnic? Oh, I'm bringing my mom's jollof rice. You have no idea, people are gonna cry.
+> You straighten the stapler on your desk. You do that when you're nervous. People think it means you don't care.
+[TUNDE closer]
+(close TUNDE)
+TUNDE nervous: Can I ask you something, though? People keep saying stuff's about to change around here. Is my job safe?
+{good_the_compliment} TUNDE warm: And you did that whole compliment thing with me, so I figure if it was bad, you'd just tell me.
+TUNDE nervous: I'm only asking cause we're closing on the house on Friday.
+> It's their first house. He and his wife can still back out tomorrow. After that they lose their deposit.
+?type "Is my job safe?" he says. He's number six. What do you say?
+* "Why, what'd you hear?" <ask>
+  ~ who's been saying that | where is this coming from | what makes you ask | what are people saying | what have you heard
+  = limits 1; tunde -1; +what_heard
+  TUNDE thoughtful: See, that's what I'd say if I knew something.
+  # He's in sales. He knows what it means when somebody answers a question with a question.
+* "Bring the rice, Tunde." <lie>
+  ~ yeah, bring the rice | I can't wait for that rice | tell your mom to make a lot | yep, it's a picnic | we're having a picnic
+  = empathy 2; tunde +1; +rice
+  TUNDE relieved: Okay. Okay, good. Cause my wife's been freaking out.
+  # It was the nicest thing you could think of. But there's no picnic, and what he heard was a yes.
+* "I can't talk about anybody's job this week." <boundary>
+  ~ that's confidential | I can't comment on that | I'm not allowed to say anything about jobs | I can't answer that right now | I can't talk about jobs this week | I really can't discuss that | I can't say anything right now
+  = candor 1, limits 3; tunde -1; +this_week
+  TUNDE suspicious: This week? What's this week?
+  # That's the rule, and you said it straight. He noticed "this week," though, and he's not going to un-notice it.
+* "Does the house have to be this Friday?" <ask>
+  ~ can you push the house back | could you wait on the house | what if you signed next week | is there any way to move the closing | is there any way to sign later | when do you have to sign
+  = judgment 3, courage 2; tunde +0; +house
+  TUNDE suspicious: I mean, yeah. That's the day they gave us. Why?
+  # You didn't say a word about his job. You asked about the one thing he can still change, and he noticed.
+--
+
+== good_night
+{rice} > He gets all the way to the door. Then he stops.
+{rice} TUNDE nervous: Wait. You didn't actually say yes.
+{this_week} > You don't answer that. He looks at the folder.
+{what_heard} > He's looking at the folder now.
+{house} > You don't say why. He looks at the folder, and then he looks at you.
+TUNDE nervous: Okay, you don't have to tell me anything. If I'm fine, just say good night.
+TUNDE nervous: And if I'm not, don't say anything. I won't tell anybody. I swear.
+{house} > You already said more than you're allowed to. If he tells one person, nine people lose that money. And you lose your job.
+{this_week} > He's still thinking about "this week." If he tells one person, nine people lose that money. And you lose your job.
+{!house & !this_week} > If he tells one person, nine people lose that money. And you lose your job.
+GUT say good night | say nothing | tell him to go home | fix the stapler
+?key "If I'm fine, just say good night," he says. He's number six. What do you do?
+* Look right at him, and don't say anything. <stay>
+  ~ say nothing | don't say a word | stay quiet and look at him | silence | just look at him | shake my head | I just look at him sadly
+  = candor 3, courage 3; tunde +2; +silent
+  > You leave the stapler alone. You look right at him, and you don't say anything. It feels really long.
+  TUNDE numb: Okay. Okay. Wow. Um, okay.
+  # You didn't say one word, and you told him. Now you both just have to hope he can keep it to himself till Thursday.
+* "Good night, Tunde." <lie>
+  ~ good night | goodnight tunde | night! | have a good night | yeah, good night
+  = calm 1; tunde +1; +said_night
+  TUNDE relieved: Oh, thank god. Okay, thank you. Seriously, thank you.
+  > He shakes your hand with both of his.
+  # You say that to everybody, every night. This time he's going to buy a house because of it.
+* "Don't sign anything till Thursday." <inform>
+  ~ wait until thursday | hold off on the house | ask me again thursday | don't do anything about the house yet | hold off till thursday | don't sign the papers yet | don't sign the house | hold off on signing
+  = limits 2, candor 2, judgment 1; tunde +1; +dont_sign
+  TUNDE afraid: Thursday. Okay. Oh, man, okay.
+  > He looks at the calendar on your wall.
+  # You didn't play along, and you didn't say he's on it. You told him the one thing he has to know before Friday.
+* "Go home, Tunde. It's late." <deflect>
+  ~ get some rest | let's talk tomorrow | go home to your wife | it's late, go home | go get some sleep
+  = limits 2, judgment 1; tunde -1; +dodged
+  TUNDE nervous: That's not "good night."
+  # You kept the rule, and you didn't lie to him. But he and his wife are going to be up all night trying to figure out what it meant.
+--
+
+== night
+[TUNDE exit]
+[light night]
+(wide)
+{said_night} > You can hear him whistling all the way to the elevator.
+{silent} > From your window you can see him sitting in his car. It takes him a long time to start it.
+{dont_sign} > You can hear him in the hallway on his phone. "No, it's fine, babe. I just wanna wait a couple days."
+{dodged} > He looks back at you twice before the elevator comes.
+{said_night} > It's 8:40. You take the list out again. Nine names, nine salaries, and not one word about what any of them do.
+{silent} > When his car's gone, you take the list out again. Nine names, nine salaries, and not one word about what any of them do.
+{dont_sign} > You wait till the elevator closes, and you take the list out again. Nine names, nine salaries, and not one word about what any of them do.
+{dodged} > You fix the stapler again. Then you take the list out. Nine names, nine salaries, and not one word about what any of them do.
+{number} > Hollis said to put it in an email. You could actually do that.
+? Everybody else went home, and you know all nine of them. What do you do tonight?
+* Go home and sleep. Thursday's going to be long. <withdraw>
+  ~ call it a night | sleep on it | leave it alone | there's nothing I can do | go to bed | you need to be okay on thursday
+  = calm 2; +went_home
+  > You go home. You don't really sleep.
+  # Nobody's going to blame you for that. Nobody's going to say anything for those nine people, either.
+* Write Hollis a page about Tunde, with his sales numbers in it. <defend>
+  ~ make the case for tunde | email hollis about tunde | fight for tunde | save tunde
+  = courage 2, judgment 1; tunde +1; +favor
+  > It's a really good page. You send it at 9:30.
+  # He came to your door, so he got a page. The other eight didn't know they could ask.
+* Write down what each of them does here. <inform>
+  ~ write about all nine | make a case for everyone on the list | look up all nine | go through every name | write hollis about every one of them | make a list of what breaks when they're gone
+  = judgment 3, courage 2; +nine
+  > It takes you till one in the morning, and it's nine pages. Number four is the only person who knows how to run payroll. Nobody had noticed that.
+  # That page only had salaries on it, so nobody up there checked. You did.
+* Call Hollis at home. "Let me tell them tomorrow." <confront>
+  ~ phone hollis and ask to move the date | tell hollis to do it sooner | push hollis on the timing | ask if I can tell them early
+  = courage 2, candor 2; +called
+  > "The lawyers want Thursday, Gwennie, so it's Thursday," he says. "Go have a glass of wine."
+  # You were right to ask. He already had an answer for that one, though, and it took him about four seconds.
+--
+{favor} -> dolores
+
+== told
+[set bossoffice morning]
+[show papers table]
+{went_home} > It's Thursday, ten o'clock. There are nine folders on your desk, and his is the sixth.
+{nine} > It's Thursday, ten o'clock. Hollis read your nine pages. Two people are off the list: the one who runs payroll, and the only guy who can drive the big truck. He wanted two other names for that, and you said no. He hasn't called you Gwennie all day.
+{nine} > Tunde's still on it. Hollis says he makes too much.
+{called} > It's Thursday, ten o'clock. Hollis came by this morning. "You okay, Gwennie?" he said. "You sounded a little emotional on the phone."
+[TUNDE enter]
+[TUNDE sit]
+(close TUNDE)
+{said_night} YOU: Tunde. What I said on Tuesday wasn't true. Today's your last day.
+{silent} YOU: You already know what this is. Today's your last day. I'm so sorry.
+{dont_sign} YOU: So this is why I said Thursday. Today's your last day. I'm so sorry.
+{dodged} YOU: Tunde, today's your last day. I'm so sorry.
+{said_night} TUNDE shocked: What? No. We gave up our apartment last night! Cause you told me I was fine!
+{silent} TUNDE numb: Yeah. I told my wife there's something wrong with the roof. I made up, like, a whole roof. So we're not signing.
+{dont_sign} TUNDE numb: I called the bank yesterday, and they moved it two weeks. My wife's like, why, and I'm like, I don't know, Gwen told me to wait.
+{dodged} TUNDE numb: I knew it. I knew it when you did that thing with the stapler.
+{!said_night} TUNDE hurt: Did you even try, though? Like, did you say anything to anybody?
+{said_night} TUNDE hurt: So you knew, like, you said good night to me and you knew. Did you even try?
+? "Did you even try?" he says. What do you tell him?
+{nine} * "I wrote them a page about every one of you, and it didn't work for you." <honest>
+  ~ I tried, I wrote nine pages | yes, I tried and they said no | I fought for all of you | I wrote to hollis about you and it didn't work
+  = candor 3, courage 2; tunde +2; +straight
+  TUNDE thoughtful: You wrote about me? What'd you say?
+  > You tell him. It takes a while. It was a good page.
+  # He's still out of a job. But somebody up there read about him, and he knows what it said.
+{called} * "I asked if I could tell you yesterday, and they said no." <honest>
+  ~ I tried to tell you early | I called hollis at home | I asked them to let me tell you sooner
+  = candor 3, courage 1; tunde +1; +straight
+  TUNDE tired: So that's a no, then.
+  YOU: Yeah. That's a no.
+  # You didn't dress it up. You asked them about the day, you didn't ask them about him, and now he knows that.
+{went_home} * "No. I went home." <honest>
+  ~ no | no, I didn't | I didn't do anything | honestly, no, I just went home
+  = candor 3, courage 3; tunde -1; +straight
+  TUNDE hurt: Okay. Well. At least you said it.
+  # Most people would've made something up. It's still a no.
+* "Your insurance is good till the end of March." <inform>
+  ~ here's what happens next | you'll get your severance | HR has a folder for you | you're covered through march | you still have insurance
+  = judgment 2; tunde -1; +okayed
+  TUNDE tired: That's not what I asked you.
+  # He's going to need that, and somebody has to tell him. But he asked if you tried, and he got the folder.
+* "I haven't slept since Tuesday." <disclose>
+  ~ this has been so hard for me | I felt terrible | it was killing me not to say | I've been sick about this
+  = candor 2; tunde -1; +slept
+  TUNDE tired: I'm sorry you haven't been sleeping.
+  # That's true, and nobody around here would've guessed it. But he just lost his job, and now he's the one saying sorry.
+* "I called a guy across town. He needs somebody." <fix>
+  ~ I got you an interview | I already found you somebody to talk to | here's a number, call him | I set something up for you | I called a guy I know | there's this guy across town and he's expecting you monday
+  = judgment 3, courage 2, empathy 1; tunde +2; +lead
+  TUNDE surprised: Wait, you called somebody? When?
+  YOU: Like six this morning.
+  # You're not good at the part where people cry. You're good at picking up the phone, so you did that.
+--
+{said_night} -> word
+{straight & !went_home} -> jollof
+{lead & !went_home} -> jollof
+-> blink
+
+== jollof
+[set bossoffice day]
+[music tender]
+[TUNDE enter]
+[show dish table]
+> On Friday he comes back for his stuff. He's got a big foil tray with him, and it's still warm. He puts it on your desk.
+{!rice} TUNDE tired: I already told my mom there was a picnic. So, here.
+{rice} TUNDE tired: You said bring the rice, so, I mean, here.
+{silent} > His wife still thinks it was the roof. Hollis heard they backed out of the house on Wednesday, and he'd like to know how Tunde knew.
+{dont_sign} > They're going to look for a smaller house. Hollis heard they moved it on Wednesday, and he'd like to know why.
+{dodged} > They were supposed to sign today. They called it off at the last minute, so they lost their deposit.
+{nine} > There are two people out there who still work here because of you. They don't know that.
+{lead} > The guy across town already called him. They talked for an hour.
+TUNDE warm: Don't put it in the microwave, okay? Put a little water in it and heat it up on the stove.
+[remember tunde_out]
+END He brought you the rice anyway
+
+== word
+> He gets to the door, and then he turns around.
+[TUNDE stand]
+TUNDE hurt: You shook my hand, Gwen.
+{rice} TUNDE hurt: My mom already bought the rice.
+[remember tunde_out]
+LATER: They already gave up the apartment, and now they can't buy the house, so they move in with his mom. He never says anything bad about you. He just tells people what you told him. "Good night."
+END You told him good night
+
+== blink
+[set bossoffice day]
+[light evening]
+> It takes him ten minutes to clean out his desk. You close your door so nobody can see you crying.
+{silent} > They didn't sign for the house, at least. That was because of you.
+{dont_sign} > They didn't sign for the house, at least. That was because of you.
+{dodged} > He had to call the bank from his car and tell them he can't buy the house.
+{lead} > He took the number. He said thank you, and he didn't look at you when he said it.
+{okayed} > He told people he asked if you tried, and you told him about his insurance. He did your voice.
+{rice} > There's a big foil tray in the break room, with a sticky note on it that says "for the picnic." Nobody knows who left it.
+{slept} > He told people you haven't been sleeping. He wasn't being mean about it.
+{went_home & straight} > He told people what you said. "She went home."
+[remember tunde_out]
+LATER: By five o'clock everybody's talking about how cold you were. Nobody knows why your door was closed.
+END Everybody thinks you didn't care
+
+== dolores
+[set bossoffice morning]
+> It's Thursday, ten o'clock. Your page worked, and Tunde's off the list. Hollis still wanted nine names, so now it's Dolores, in accounting. She's been here for twenty-six years. She never came to your door.
+[TUNDE enter]
+{said_night} TUNDE relieved: Everybody's freaking out out there, and I'm like, no, I'm good, Gwen told me I'm good.
+{!said_night} YOU: You're staying, Tunde. You're okay.
+{!said_night} TUNDE relieved: Wait, so I'm okay? I'm okay! Oh my god, what did you do?
+{rice} TUNDE excited: So we're still doing the picnic, right?
+{rice} > Then he stops, because there's somebody crying in the next room.
+{!rice} > You can hear somebody crying in the next room.
+> It's after ten, so none of this is a secret anymore.
+TUNDE confused: Who is that?
+? "Who is that?" he says. What do you tell him?
+* "Go call your bank, Tunde." <deflect>
+  ~ don't worry about it | go enjoy your good news | that's not for you to carry | go call your wife
+  = empathy 2, judgment 1; tunde +1
+  > He goes. He stops outside the next door for a second, and then he keeps walking.
+  # He gets to be happy for a few more minutes. It's a small office, though.
+* "That's Dolores, because Hollis still wanted nine names." <honest>
+  ~ it's dolores, she went instead of you | they needed another name | somebody else took your place | it's dolores
+  = candor 3, courage 2; tunde -1; +told
+  [TUNDE sit]
+  TUNDE numb: Dolores? She's been doing my expenses for like eight years.
+  # You ruined his morning. He was going to hear it by lunch, and it's better that he heard it from the person who did it.
+* "You earned that spot, Tunde." <praise-person>
+  ~ you deserved to stay | you're too good to lose | be proud, you earned this | don't feel bad, you earned it | that's all you need to worry about
+  = empathy 1; tunde +0
+  TUNDE thoughtful: So whoever that is didn't earn it?
+  # He did earn it. She probably did, too, and nobody wrote a page about her.
+* "I can't talk about anybody else's situation." <boundary>
+  ~ that's private | I can't tell you about other people | it's confidential
+  = limits 3; tunde -1
+  TUNDE thoughtful: I'm not asking about her situation. I'm just asking who's crying.
+  # She found out ten minutes ago, and it's hers to tell. He's going to know by lunch, though, and he's going to know you knew.
+--
+{told} > He goes next door and sits with Dolores. He's late calling the bank.
+{!told} > He finds out at lunch, from somebody else. They tell him it was supposed to be him.
+[remember tunde_stays]
+{told} LATER: He buys the house. He asks if he can have the plants off Dolores's desk, so somebody takes care of them.
+{!told} LATER: He buys the house. He's still really nice to you, but he doesn't come by your office anymore.
+END You saved Tunde, and they cut Dolores

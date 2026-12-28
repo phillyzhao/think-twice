@@ -1,0 +1,394 @@
+title: Visiting Hours
+id: visiting-hours
+region: hippocampus
+role: child
+level: 3
+minutes: 6
+skills: perspective, empathy, language, calm
+cast: val, nurse(Joy: scrubs curly)
+playing: mom
+set: nursing, evening
+notes: Dementia, from the inside.
+logline: You're Mom, and you have dementia. You know exactly what you want to say. It comes out wrong.
+before: You're Mom. You raised three kids, and Val's your oldest. You kept leaving the stove on, so you've been in a nursing home for a couple of years. Your house is still there, all locked up. Val drives over after work. Some days you know who she is. Today isn't one of those days.
+goal: You want to be nice to whoever comes in, and you want people to understand what you're trying to say.
+whatif: In this one, it's a few years from now, and your husband's gone.
+story: Mom's memory | 4
+principle: What it's like to get quizzed all day
+why: In one study, living it in first person in a VR headset stuck with people longer than imagining it. A regular screen did less (Herrera, 2018). Nothing you picked here was a mistake. The score just shows what each one protected and what it cost.
+takeaway: You weren't being difficult. You knew what you meant, and the words came out wrong.
+mission: Get through one whole visit or phone call without correcting anybody about something that doesn't matter.
+ifthen: When somebody can't find a word | I'll wait, or I'll take a nice guess, and I won't make them try again
+help: alz
+---
+
+== start
+SPARE VAL
+rude hurt: Mom! Okay. I know you don't mean that.
+huh confused: What'd you say, Mom?
+nice warm: Aw. Thanks, Mom.
+ask sad: We talked about this already, Mom.
+joke amused: That's a good one, Mom.
+off confused: What do you mean, Mom?
+quiet nervous: Mom? You okay?
+--
+[VAL enter]
+VAL happy: Hey, Mom! It's me, it's Val.
+[show coat hand VAL]
+> You're in a chair by the window. A woman came in, and her coat's soaking wet. She looks a lot like your mother.
+> Your Val's nine. She's got a library book that was due on Thursday. So this can't be her.
+{moving_mom:fenwick} > Somebody's playing that piano down the hall. It needs tuning.
+{moving_mom:maple_court} > You're not sure whose room this is. It's very clean.
+(close VAL)
+? She's dripping all over the floor, and she's smiling at you. What comes out?
+* "Oh, you're raining. Come in, come in, you're all raining." <validate>
+  ~ you're wet | you're soaked | it's raining on you | come in out of the rain | sit down you're all wet
+  = empathy 3, language 2; val +2; +outside
+  [VAL laugh]
+  VAL amused: I am! I'm totally raining, it's pouring out there.
+  # It came out a little wrong, but she knew what you meant. And you made her laugh.
+* "My daughter has a coat like that. Did she come with you?" <ask>
+  ~ where's Val | my Val has one of those | did you bring my daughter | is my daughter here
+  = perspective 1, language 2; val -1; +asked_her
+  VAL sad: Mom, it's me, I'm Val, I'm your daughter.
+  # It made sense to you. There's the coat, and your little girl isn't in it. But now this lady looks sad, and you don't know what you said.
+* "Are you here for the, uh, the... for my feet?" <ask>
+  ~ are you here for my toes | are you the foot doctor | is it the feet today | are you the feet lady
+  = calm 1, language 1; val -1; +feet
+  VAL tired: No, Mom, the foot guy comes on Fridays. It's just me, it's Val.
+  # Somebody does come to do your feet. It's just not today, and it's not her.
+* Smile and nod. <withdraw>
+  ~ I just smile | nod politely | I smile and say nothing | I don't say anything
+  = calm 3, language 0; val +0; +smiled
+  VAL relieved: You look good, Mom! You look, like, really good today.
+  # That works on pretty much everybody. But now she thinks you're having a good day, and she doesn't know you're lost.
+--
+{feet} -> nails
+{asked_her} -> nails
+
+== lunch
+[VAL sit]
+[show coat bed]
+{outside} > She throws her coat on your bed, and she sits down across from you. She's still kind of laughing.
+{smiled} > She throws her coat on your bed, and she sits down across from you. She thinks you know who she is now.
+VAL happy: So! What'd you have for lunch today? And do you know what day it is? And do you remember who came to see you on Sunday?
+> That's three questions. You're still working on the first one.
+?9 Lunch was hot, and it was in a bowl, and you can't find the word for it. What do you say?
+* "It was the, uh... the hot one. With the letters in it." <inform>
+  ~ soup | alphabet soup | the one with letters | it was hot and you need a spoon
+  = language 3, courage 3; val +2; +letters
+  VAL surprised: Alphabet soup? Wait, they gave you alphabet soup?
+  > You say yes. It might've been today, or it might've been when you were little.
+  # You couldn't find the word "soup," so you told her everything else you knew about it. That's really hard to do. She has no idea how hard you just worked.
+* "Nothing. They never feed you in here." <blame>
+  ~ I haven't eaten | they never give me anything | nobody brought it | I didn't get any lunch
+  = language 2, calm 0; val -1; +hungry
+  VAL anxious: What do you mean, nothing? Hang on. Joy? Hey, Joy, did she eat?
+  [NURSE enter]
+  > Joy's your nurse. She sticks her head in the door.
+  NURSE amused: Oh yeah, she ate. She had like two bowls of soup.
+  [NURSE exit]
+  # You weren't lying. You tried to remember lunch and there was nothing there, so that's what you told her.
+* "Oh, you know what I had. You tell me." <deflect>
+  ~ why are you asking me that | what a silly question | you tell me | you know what I had
+  = limits 3, language 2; val +0; +caught
+  VAL embarrassed: I mean, yeah. It's on the board right there.
+  [show whiteboard wall]
+  > There's a whiteboard on the wall. It says LUNCH: SOUP.
+  # You got out of it without having to say you don't know. And you were right, she already knew. She was testing you.
+*! You almost have it. Give it a second. <wait>
+  ~ I can't find it | I look for the word | nothing comes | I'm thinking
+  = calm 1; val -1
+  > You had it. You had it a second ago.
+  VAL sad: It was soup, Mom. You had the soup.
+  # She was trying to help. But you almost had it, and you would've liked to get there on your own.
+--
+
+== table
+{letters} [show phone hand VAL]
+{letters} > She writes that down on her phone. She's really happy about the soup.
+{hungry} [show phone hand VAL]
+{hungry} > The woman's on her phone now. She's asking somebody how much you weigh.
+{caught} > She doesn't ask you the other two.
+{!letters & !hungry & !caught} > She pats your hand. She doesn't ask you the other two.
+[hide phone]
+[show note wall]
+[show coffee table]
+[show pills table]
+[show photo table]
+[show tv right]
+(wide)
+LOOK 2 This is your room, they told you. You look around. Which two are about somebody you love?
+* Val's library book. It's late. @room
+  # It's a big-print mystery from the shelf down the hall. Val's library book was a long time ago.
+* Some man in a picture, squinting at you. ! @photo
+  = notice 3; +man
+  # That's your husband. You can't think of his name. But you know how he takes his coffee. Two sugars, no milk.
+* Your candies, in a little paper cup. @pills
+  # They're not candy, they're pills. You found that out already.
+* A note that says somebody's coming at six. ! @note
+  = notice 3
+  # VAL IS COMING AT SIX. You've read it about ten times today, and you were happy every time.
+* Your coffee, in a blue mug. @coffee
+  # It's tea. The tea's fine.
+* The box with the weather on it. @tv
+  # That's the TV. You know the weather. You don't know the box.
+--
+> The woman gets up to go hang up her wet coat. Well, it was nice of her to stop by.
+[hide coat]
+[VAL exit]
+> She's gone for about two minutes. By the time she comes back, you've forgotten she was ever here.
+-> again
+
+== nails
+[remember pink]
+[VAL sit]
+[show coat bed]
+[show bag floor]
+{asked_her} > She looks at you for a while. Then she looks in her bag, and she gets out a little bottle.
+{feet} > She looks in her bag, and she gets out a little bottle.
+VAL warm: You want me to do your nails, Mom? I brought that pink you like.
+> She pulls her chair up, and she takes your hand. That little bottle smells terrible. You know that smell. Somebody's getting married.
+VAL tired: So Kayla's moving in with that guy, Mom. The one with the snake.
+> You don't know any Kayla. But this lady's not asking you what day it is. She's just talking, and doing your thumb.
+VAL anxious: She's twenty-two! And I'm lying there every night like, do I say something? What do I even say?
+? She stops, and she looks up at you. What comes out?
+* "Who's Kayla?" <ask>
+  ~ I don't know any Kayla | who is that | do I know her | is that your friend
+  = perspective 1, language 2; val -1; +who_kayla
+  VAL sad: She's my daughter, Mom. She's your granddaughter.
+  # You only wanted to know who she was talking about. She was talking to you like she always used to, and for a minute she forgot you wouldn't know.
+* "Is he nice to her?" <ask>
+  ~ is he good to her | does he treat her right | is he a nice boy | what's he like
+  = empathy 3, language 3; val +3; +nice_to_her
+  > She stops with the little brush in the air.
+  VAL thoughtful: Yeah. He is, actually. He's really nice to her.
+  # You don't know who any of these people are. But you raised three kids, and you know what to ask about a boy.
+* "My daughter's only nine." <inform>
+  ~ mine's nine | I've got a little girl too | my Val's still in school | my daughter's too young for that
+  = language 2, empathy 1; val -1; +mine_nine
+  > "Yeah," she says. "I remember."
+  # She told you about her girl, so you told her about yours. That's how people talk. It's just that yours is her.
+* "A snake? In the house?" <joke>
+  ~ a snake, no | I don't like snakes | what kind of snake | he's got a snake
+  = language 3, empathy 2; val +2; +snake
+  [VAL laugh]
+  VAL amused: In the bathtub! Thank you! That's what I said!
+  # You lost most of what she said, but you got "snake," so you went with that. She's been waiting all week for somebody to say it.
+--
+{nice_to_her} > She does your whole other hand, and she doesn't say much. She keeps nodding.
+{snake} > She tells you all about the snake while she does your other hand. You don't get most of it. You laugh when she laughs.
+{who_kayla} > She doesn't tell you anything else about her. She does your other hand.
+{mine_nine} > She does your other hand. She holds on to it a little longer than she needs to.
+[show coat hand VAL]
+> Then she gets up. "Don't touch anything till they're dry," she says, and she goes to hang up her wet coat.
+[VAL exit]
+[show note wall]
+> She's gone for about two minutes. By the time she comes back, you've forgotten she was ever here.
+
+== again
+[VAL enter]
+{pink} > You're in a chair by the window. Your nails are pink, and they're still wet, and you don't know who did that. A woman comes in, and her hair's still wet. She looks a lot like your mother.
+{!pink} > You're in a chair by the window. A woman comes in, and her hair's soaking wet. She looks a lot like your mother.
+> The note on the wall says Val's coming at six. You hope this lady doesn't stay too long, because your daughter's coming.
+VAL tired: Okay, I'm back, I just had to go hang up my coat.
+? As far as you know, you've never seen this lady before, and her hair's all wet. What comes out?
+* "Oh, you're raining. Come in, come in, you're all raining." <validate>
+  ~ you're wet | you're soaked | it's raining on you | come in out of the rain | sit down you're all wet
+  = empathy 2, language 1; val +0
+  {!outside} VAL warm: Yeah, I am. It's pouring out there.
+  {outside} VAL sad: Yeah, Mom, you said that already, when I came in.
+  {outside} > She's not mad. She says it really nicely. But you can tell you did something wrong.
+  # For you, this is the first time she's walked in. You didn't do anything wrong, and it was a nice thing to say.
+* "My daughter's got hair like that. Did she come with you?" <ask>
+  ~ where's Val | my daughter looks like you | did you bring my daughter | is my daughter here
+  = perspective 1, language 2; val -2; +looking
+  VAL hurt: Mom, I'm Val. I'm forty-six and I'm standing right here and I'm Val.
+  # You were just asking. But she's told you that a lot of times, and it hurts her every time.
+* "Did you have to come far?" <ask>
+  ~ did you have a long trip | where have you come from | is it far, where you live | how was the drive
+  = language 3, empathy 2; val +2
+  VAL amused: It was like forty minutes, because there's a tree down on Alder Street and the traffic's crazy.
+  YOU: Oh, well, then you should sit down.
+  # You've been asking people that for fifty years, so you don't even have to look for the words. And she could tell you wanted her to stay.
+* "I can't really talk, honey. My daughter's coming." <honest>
+  ~ I'm waiting for someone | my daughter is coming | I have a visitor coming | you have to go, my daughter's coming
+  = language 3, candor 3; val +2; +daughter
+  VAL pained: Oh, yeah? Is she nice?
+  YOU: Oh, she's wonderful. She does too much, though.
+  # You were trying to get rid of her, nicely. But she got to hear what you say about her when you don't think she's listening.
+--
+{looking} -> library
+{daughter} -> library
+
+== blue
+[light night]
+> She stays for a while. It gets dark out.
+{mom_asks_who_you_are:wrapped} > There's half a doughnut in your pocket, in a napkin. You're saving it for somebody.
+> All of a sudden you remember. You left the stove on, at your house. You can see that little blue flame, and nobody's there watching it. You get up.
+[VAL stand]
+VAL anxious: Whoa, wait, where are you going? Mom, no, come on, sit down. You live here now, remember?
+? The stove's on, and this lady's standing in front of the door. What comes out?
+* "Who's watching the blue? The blue's still on." <ask>
+  ~ the blue is still going | who's watching it | I left the blue on | somebody has to watch the blue
+  = language 2, courage 2; val +1
+  VAL confused: The blue what, Mom?
+  [NURSE enter]
+  > Joy, your nurse, comes in to see what's going on.
+  NURSE calm: Oh, I turned that off, hon, I checked it twice.
+  # Joy doesn't know what the blue is either. But she could tell you were scared, so she took care of that.
+* "Who put me in here? I never said I'd live here." <confront>
+  ~ who put me here | I don't live here | I never agreed to this | you can't keep me here
+  = language 2, candor 3; val -3; +told
+  VAL crying: Mom, that was two years ago, and you were there. You signed all the papers, you were right there.
+  # You just found out you don't live at home anymore. For you, it happened right now. And she's had to tell you about it over and over.
+* "I want my mom." <invite>
+  ~ where's my mother | I want to go home to my mother | get my mother please | I want my mother
+  = candor 3, language 3; val +1; +mother
+  > The woman opens her mouth, and then she doesn't say anything.
+  [NURSE enter]
+  > Joy, your nurse, comes in to see what's going on.
+  NURSE warm: Aw, hon. What was she like, your mom?
+  YOU: Short. She was short, and she could whistle really loud.
+  # Val was about to tell you that your mom died a long time ago. Joy just asked you about her. So you got to talk about your mom, and you didn't have to lose her all over again.
+* Look for your coat. "Well, thank you for having me. Everything was very clean." <withdraw>
+  ~ I'm leaving now | thank you, I have to go home | I'll get my coat | I should get going
+  = calm 3, language 1; val +1; +walked
+  VAL amused: Everything was very clean. Okay, Mom.
+  [NURSE enter]
+  > Joy, your nurse, comes in and takes your arm.
+  NURSE playful: Come on, hon, I'll walk you out, and we can go the long way.
+  # You can't always find people's names, but you still know how to say thank you and get your coat. A lot of people keep their manners longer than they keep names.
+--
+[NURSE exit]
+{walked} > You and Joy walk all the way around the building. By the time you're back in your room, you've forgotten about the stove.
+{told} > A minute later you can't remember what she told you. You just know it was something bad.
+{!walked & !told} > A minute later you can't remember what you were so worried about.
+-> crying
+
+== library
+[light night]
+{daughter} > She stays anyway. It gets dark out. You keep looking at the door, because your daughter's late.
+{looking} > She stays for a while. You keep looking at the door. It gets dark out, and nobody's told you where your daughter is.
+> All of a sudden you remember. Val had to take that book back to the library. She's nine, and it's pitch dark out there, and nobody went to get her. You get up.
+[VAL stand]
+VAL anxious: Mom, hey, hey. Where are you going? It's pouring out there.
+? Your little girl's out there by herself, and this lady's standing in front of the door. What comes out?
+* "I need to use your phone." <ask>
+  ~ can I make a call | let me use the phone | I have to call the library | where's the phone
+  = language 2, calm 1; val -1; +called_home
+  [show phone hand]
+  > She gives it to you. You know the number by heart, and it rings and rings.
+  VAL sad: That's the house, Mom. There's nobody there.
+  # That's what anybody would do, and you got the number right. It's your own house. Nobody's lived there since you moved in here.
+* "Excuse me, honey. I'm late." <withdraw>
+  ~ I have to go | let me by, please | excuse me, I'm in a hurry | I'm going out
+  = calm 3, language 1; val +0; +walked
+  VAL confused: Late for what, Mom?
+  [NURSE enter]
+  > Joy, your nurse, comes in and takes your arm.
+  NURSE playful: Come on, hon, I'll walk you out, and we can go the long way.
+  # You were polite about it, and you didn't scare anybody. But nobody in that room knows you've got a kid out there in the rain.
+* "Val's at the library. Nobody got her." <inform>
+  ~ my daughter's at the library | nobody got my daughter | somebody has to go get Val | she's out there by herself
+  = language 3, courage 3; val +2; +picked_up
+  > The woman doesn't say anything for a second.
+  VAL sad: No, Dad got her, Mom. She got home okay.
+  YOU: Did she eat?
+  VAL crying: Yeah. She ate.
+  # You told her what was wrong, all of it, so she could fix it. And you didn't know it, but you were asking the one person who was there.
+* "What kind of a mother forgets her own kid?" <disclose>
+  ~ I forgot her | I'm a terrible mother | how could I forget her | I left my little girl there
+  = candor 3, language 1; val +1; +forgot_her
+  VAL crying: No, no, you didn't forget her. You never did that. Not one time.
+  # You said the worst thing about yourself you could think of. She was there for all of it, and she told you no.
+--
+[hide phone]
+[NURSE exit]
+{picked_up} > So you sit back down. She's home, and she ate. Okay.
+{walked} > You and Joy walk all the way around the building. By the time you're back in your room, you've forgotten what you were late for.
+{called_home} > A minute later you can't remember who you were calling. You just know nobody picked up.
+{forgot_her} > A minute later you can't remember what you forgot. You just know it was something bad.
+
+== crying
+[music tender]
+[VAL sit]
+[VAL cry]
+(close VAL)
+> The woman's sitting on your bed, and she's crying. She told you her name when she came in, and you still don't know who she is.
+GUT give her money | fix her collar | get the nurse | ask who did it
+?key You raised three kids, though, and somebody's crying. What do you do?
+* "Who did it? Was it that Heather? You tell me who it was." <ask>
+  ~ who was mean to you | who made you cry | was it that girl again | tell me who did it
+  = empathy 3, language 3; val +3; +heather
+  [VAL laugh]
+  VAL crying: Yeah, Mom. It was Heather.
+  YOU: I'm calling her mother. I mean it.
+  # Heather was mean to her in fourth grade. That was more than thirty years ago. But you got the right kid.
+* Her collar's all bunched up. Fix it for her. <comfort>
+  ~ I fix her collar | I do up her button | I straighten her shirt | I smooth her collar down
+  = empathy 3, calm 3; val +3; +collar
+  > You don't even think about it. You pull it out and flatten it down, and you give it a pat.
+  > She holds really still for you. She used to do that every morning before school.
+  # You didn't need any words for that one. You've fixed about a thousand collars, and your hands still know how.
+* "There's money in my purse, honey. You take a cab, don't walk home in this." <act>
+  ~ take some money for the bus | do you need money | let me pay for your cab | how are you getting home
+  = empathy 2, language 2; val +1; +cab
+  VAL warm: No, no, I've got my car, Mom. But thank you.
+  # You don't have a purse anymore. But somebody was crying, and you wanted to make sure she got home okay.
+* "Excuse me, nurse? There's a lady in here and she's crying." <inform>
+  ~ Joy, someone's crying | can somebody help this woman | nurse, come quickly | she's upset, get somebody
+  = empathy 1, calm 1, language 2; val -1
+  [NURSE enter]
+  > Joy, your nurse, sticks her head in the door.
+  VAL embarrassed: No, no, it's fine, Joy, I'm fine, we're fine.
+  [NURSE exit]
+  # You saw that somebody was upset, and you got help. That's a good thing to do. It's just hard on Val, because you don't know it's her.
+--
+{heather} -> visiting
+{collar} -> visiting
+{cab} -> whiteboard
+-> missed
+
+== visiting
+[VAL stand]
+[music hopeful]
+> A little later you're back in your chair by the window. There's a woman standing there, looking out at the rain with you. She's not asking you what day it is, or what you had for lunch.
+VAL warm: Hi, I'm Val, I'm just visiting. Is it okay if I hang out here with you for a little while?
+YOU: Sure, go ahead.
+{pink} YOU: Look at that. Somebody did my nails.
+{pink} VAL warm: Ooh. I like that pink.
+{daughter & !picked_up} YOU: My daughter's coming at six, so you can meet her. You'd like her.
+{daughter & !picked_up} VAL warm: Yeah? I bet I would.
+{picked_up} YOU: My daughter's home already. She got picked up.
+{picked_up} VAL warm: Oh, good. That's a long walk in the rain.
+{mother} VAL thoughtful: You know, I never knew Grandma could whistle.
+{heather} YOU: And I'm still calling that girl's mother.
+{collar} > Her collar's still the way you fixed it.
+{mom_asks_who_you_are:forgiven} > You tell her about the person who came to fix the piano. Their mother was forty minutes late one time, and it was traffic. She laughs, and you don't know why.
+> You tell her there's a library book that was due on Thursday. She doesn't tell you how long ago that was. She says not to worry, she'll take it back.
+{!pink} LATER: You wake up at four in the morning, and you feel great. You try to remember why, and you can't. Something good must've happened.
+{pink} LATER: You wake up at four in the morning, and you feel great. You try to remember why, and you can't. But your nails are pink. Somebody must've been here.
+END You woke up happy
+
+== whiteboard
+[show whiteboard wall]
+[VAL write]
+{hungry} > She writes on your whiteboard before she goes, and she reads it out loud to you. TWO BOWLS OF SOUP. VAL WAS HERE.
+{!hungry & !pink} > She writes on your whiteboard before she goes, and she reads it out loud to you. SOUP. VAL WAS HERE.
+{pink} > She writes on your whiteboard before she goes, and she reads it out loud to you. DID YOUR NAILS. VAL WAS HERE.
+VAL tired: So it's right there, okay, Mom? So you'll know I came.
+{man} > The man in the picture is still squinting at you. You almost have his name.
+LATER: You see it in the morning. VAL WAS HERE. Oh, no, you think. You must've just missed her.
+END You think you just missed her
+
+== missed
+> The woman gives you a quick kiss on the head and leaves. You didn't get her name. She seemed upset about something.
+[VAL exit]
+{told} > You keep thinking about some papers. You don't know what you signed.
+[NURSE enter]
+NURSE warm: That was Val, hon. That was your daughter.
+{pink} > "She did your nails," Joy says. You look at them. They're very nice.
+YOU: Oh, no. I would've loved to see her.
+LATER: Val sits in her car in the parking lot for a long time. Joy goes out on her break and sits with her. On Thursday Val comes back with a cake, and she doesn't ask you any questions.
+END You didn't know it was her

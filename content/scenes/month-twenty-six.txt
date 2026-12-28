@@ -1,0 +1,296 @@
+title: Month Twenty-Six
+id: month-twenty-six
+region: precuneus
+role: partner
+level: 3
+minutes: 6
+skills: notice, empathy, calm, candor
+cast: remy, woman(Jess: she long dress)
+set: car, day
+notes: Infertility, and getting bad news at somebody else's baby shower.
+whatif: In this one, you and Remy don't have kids, and you've been trying for a baby.
+logline: It's your friend's baby shower today. It's also the day the clinic calls.
+before: Sometime this afternoon a nurse is going to call with the result, and it's your number they've got. Jess has been Remy's best friend since college. It took her about a month, and she keeps joking about how easy it was. She doesn't know about you two.
+goal: You want to get {him} through today.
+principle: Do it the way they asked
+why: Nobody gets to pick their bad news. They can still pick a few things about it, like where they are and who's looking at them. If somebody told you how they want to hear it, that might be the only thing you can give them.
+takeaway: You couldn't change what the nurse said. You could change the room.
+mission: On a normal day, ask somebody you love how they'd want to get bad news. Remember what they say.
+ifthen: When I've got bad news for somebody | I'll think about where they'd want to be before I open my mouth
+help: resolve
+---
+
+== start
+[car park]
+[REMY sit]
+[show gift hand REMY]
+[show balloons outside]
+REMY nervous: Okay, so it's two hours. We eat the cake, we do the dumb games, and then we go home.
+> You're parked in front of Jess's house for her baby shower, and nobody's getting out. You two have been trying to have a baby for twenty-six months.
+{close_remy} REMY warm: At least you'll be in there with me.
+{far_remy} REMY cold: And don't do the thing where you hover. I can tell when you're hovering.
+REMY sad: I almost told her on Tuesday, and then she sent me a picture of the crib.
+REMY nervous: And if the clinic calls while we're in there, just don't tell me, okay? I don't wanna find out in Jess's living room.
+SPARE REMY
+rude hurt: Wow. Okay.
+huh confused: What?
+nice sad: I know. Me too.
+ask tired: I don't know. I really don't.
+joke tired: I can't do funny right now.
+off confused: What does that have to do with anything?
+quiet nervous: Can you say something, please?
+--
+? {He}'s got one hand on the door. What do you say?
+* "Okay. Two hours, and then we're out." <comply>
+  ~ cake, games, home, got it | we can go home anytime | tell me when you want to leave
+  = empathy 1, calm 2; remy +0; +offered
+  REMY nervous: Yeah. But did you hear the phone part?
+  # That's the plan, and you're on it. But {he} asked you for one thing, and that wasn't it.
+* "Okay. I'll turn my phone off till we're home." <fix>
+  ~ I won't even look at it | I'll leave it in the car | let's not find out today
+  = calm 3, notice 1; remy +0; +phone_off
+  REMY nervous: No, don't turn it off. What if they need something?
+  # You found a way where nobody has to know, and that was smart. But {he} didn't say {he} doesn't want to know. {He} said not in there.
+* "Okay. I won't." <comply>
+  ~ I won't tell you in there | I promise | okay, not in the living room | got it, not in front of everybody
+  = notice 3, calm 3; remy +2; +promised
+  REMY relieved: Okay. Thank you. Okay.
+  # {He} asked for one thing, and you said yes. You didn't have to add anything to it.
+* "Okay. What if it's good news?" <ask>
+  ~ it could be a yes | maybe it worked this time | I've got a good feeling about this one | what if this is the one
+  = candor 2, empathy 1; remy -1; +hope
+  REMY pained: No, don't. Please don't make me think about that.
+  # You were hoping out loud. {He}'s hoping too. {He}'s been trying to keep it small all day.
+--
+{promised} > {He} gets out first.
+{offered} > It's another five minutes before {he} opens the door.
+{phone_off} > So you leave it on, and you turn the ringer down.
+{hope} > {He} crosses {his} fingers. Then {he} uncrosses them.
+
+== shower
+[set livingroom day]
+[show cake table]
+[show crowd back]
+> That's Jess. She's due in four weeks. She hugs you both at the same time, kind of sideways.
+WOMAN happy: Oh my god, you guys came! So when are you two gonna do this? You'd be so good at it!
+?9 It got quiet, and fifteen people are looking at you two. What do you say to Jess?
+* "We've been trying for a while, actually." <honest>
+  ~ it's not that easy | we've been trying for two years | we're trying, it's not working | that's kind of a hard question for us
+  = candor 2; remy -3; +outed
+  WOMAN shocked: Oh my god. Wait, what? Like for how long?
+  > Remy goes to get some water. It takes {him} a really long time.
+  # It's true, and nobody should have to hide it. But {he} hadn't told Jess yet, and now the whole room knows, and {he} has to stand in it.
+* "Look at you, though. How big's the baby now?" <ask>
+  ~ how are you feeling | when are you due again | is it a girl | tell us about you
+  = calm 2, notice 2; remy -2; +belly
+  WOMAN excited: Like a pineapple! Here, feel!
+  > She takes Remy's hand and puts it on her stomach. It stays there for a really long time.
+  # You turned it back to Jess, and she loved it. But it's still babies, and it's all {he}'s been trying not to think about since this morning.
+* "Wait, is that lemon cake?" <deflect>
+  ~ ooh, what kind of cake is that | who made the cake | where's the food, I'm starving | is that cake for everybody
+  = notice 3, empathy 3, calm 1; remy +3
+  WOMAN excited: It is! You have to go get some before my uncle does!
+  > Remy squeezes your hand really hard, and then you both go get cake.
+  # You didn't answer her, and she didn't even notice. Remy did.
+* "As soon as you guys stop hogging them all." <joke>
+  ~ have you seen our apartment | we're leaving it to the professionals | after we catch up on sleep
+  = calm 2, notice 2, empathy 1; remy +1
+  > Everybody laughs. Remy laughs too, about a second late.
+  # It got you both out of it, and nobody felt weird. {He} just had to laugh at it.
+*! Look over at Remy. <wait>
+  ~ let {him} answer | I don't say anything | I wait for remy to say something | I look at my partner
+  = notice 2, candor 1; remy -1
+  REMY nervous: Um. I mean, we'll see, right?
+  # You weren't sure if it was okay to talk. So {he} had to come up with something, with fifteen people looking at {him}.
+--
+{outed} > Somebody's aunt keeps rubbing {his} arm. She tells {him} about a tea.
+{belly} > After that {he} goes and washes {his} hands. {He} takes a while.
+[sound buzz]
+[set hallway day]
+> It's the clinic. You take it in the hall, in with all the coats. "I'm so sorry," the nurse says. "It's negative this time."
+HOLD 8 You have to walk back in there with a normal face. Can you stay out here till you've got one? | You stayed till you could breathe. | You went right back in. | Go back in
+held:
+  = calm 3; +face
+  > You look at somebody's scarf for a while. It's got foxes on it. Then you go back in.
+  # You got the news, and there wasn't anybody to tell. You gave yourself a minute, and nobody else was going to.
+left:
+  = calm 1
+  > You're back in there in ten seconds. Jess's uncle asks if you're okay, and you tell him it's allergies.
+  # You couldn't stand being out there with it. That makes sense. But it's all over your face.
+--
+
+== ask
+[set livingroom day]
+[show crowd back]
+[show gift table]
+[show plate hand REMY]
+{!outed} > Everybody's in a big circle, and Jess is opening presents. Remy comes and stands right up against you.
+{outed} > Everybody's in a big circle, and Jess is opening presents. There's an empty chair for Remy, right next to the tissues. {He} comes and stands with you.
+[show gift hand WOMAN]
+{face} REMY nervous: Was that them?
+{!face} REMY afraid: What's wrong with your face? Was that them?
+GUT tell {him} | say no | say later | get out of here
+?key {He}'s whispering. Jess is holding up your present, so everybody can see it. What do you say?
+* "Come see the nursery with me for a second." <deflect>
+  ~ let's go in the other room | come down the hall with me | let's find somewhere quiet | come with me for a minute
+  = notice 1, calm 2; remy -1; +told, +nursery
+  > It's really quiet in there. There's the crib, the one from the picture.
+  REMY numb: So it's a no.
+  # You got {him} out of the living room, and that's what {he} asked for. But that's the crib that made {him} not tell Jess on Tuesday, and now {he} found out next to it.
+* "Yeah. It's a no." <honest>
+  ~ it's negative | it didn't work | it was them, I'm so sorry | they called, it's no
+  = candor 3, empathy 1; remy -2; +told
+  WOMAN excited: Remy! Did you pick this out? It's so tiny!
+  REMY numb: Yeah, no, that was me.
+  # You couldn't lie to {him}, and you didn't. But {he} asked you for one thing in the car, and it was this.
+* "Can you help me with something in the car?" <deflect>
+  ~ come outside with me for a second | I need you for a minute, outside | let's go get something out of the car | can we step out for a sec
+  = notice 3, empathy 3, calm 2; remy +3; +out
+  [show plate table]
+  > {He} looks at you for a second. Then {he} puts {his} plate down, really carefully.
+  REMY numb: Yeah. Okay.
+  # You didn't say it, and {he} knew. {He} didn't want to find out in that house, so you got {him} out of that house.
+* "No. That was work." <lie>
+  ~ not yet | they haven't called | it was nothing, spam | nope, still waiting
+  = calm 1; remy -1; +lied
+  REMY hopeful: Okay. But that could be good, right? Like if they're taking this long?
+  # You wanted {him} to have one more hour. But {he}'s going to spend it hoping, and you'll be standing right there.
+--
+{!out} -> stuck
+
+== outside
+[set car day]
+[car park]
+[REMY sit]
+[show candle hand REMY]
+REMY crying: I won. I won the stupid baby food game, I got all nine of them.
+> You shut the doors. {He}'s holding the prize. It's a candle.
+?type {He}'s crying, and {he} won't put the candle down. What do you say?
+* "Do you wanna go home?" <ask>
+  ~ you don't have to say anything | let's get out of here
+  = empathy 3, calm 2; remy +1
+  REMY sad: And I had to do a little speech, too. Like, for the candle.
+  # That's kind, and it's a good question. But {he} wasn't done. {He} was telling you about the candle, so that's where {he} needed you.
+* "We could skip a month, you know." <invite>
+  ~ maybe we should take a break from all this | maybe we need some time off | we don't have to keep doing this | what if we stop
+  = candor 2, empathy 1; remy -1; +break
+  REMY afraid: Like stop? Are you saying stop?
+  # Maybe you should, and you're allowed to want that. But in this car, right now, {he} just heard you give up.
+* "What's it smell like?" <ask>
+  ~ is it at least a good candle | can I smell it | well, you got a candle out of it | is it a nice one
+  = empathy 2, notice 2, calm 1; remy +1; +candle
+  REMY crying: Baby powder! It smells like baby powder!
+  # You went where {he} was, and {he} kind of laughed. {He} was going to tell you about the game, though, and now you're both smelling it.
+* "Wait, you got all nine?" <reflect>
+  ~ nobody gets all nine | even the peas? | how'd you get all nine | you won the whole thing?
+  = notice 3, empathy 3, calm 1; remy +3; +nine
+  REMY crying: I know! I got peas! And everybody was so happy for me!
+  # {He} told you about the part that was too much, and it wasn't the phone call. It was winning. You let {him} tell you that one first.
+--
+{nine} > {He}'s still laughing a little bit. {He}'s still crying, too.
+{candle} > You both roll down your windows.
+[sound knock]
+[WOMAN enter]
+[show plate hand WOMAN]
+> Jess is at your window with two pieces of cake.
+{!outed} WOMAN nervous: Hey, are you guys okay? You kinda just left.
+{outed} WOMAN ashamed: Is it cause of what I said in there? It is, isn't it?
+? Remy's wiping {his} face, and Jess is looking right at {him}. What do you say?
+* "Can you give us five minutes?" <boundary>
+  ~ we need a second | can we have a minute, jess | we'll be right back in | not right now, okay
+  = calm 2, candor 1; remy +0; +waited
+  > "Yeah, of course. Sorry," she says. She stands by the mailbox with the cake. Then somebody calls her back in.
+  # It was polite, and a lot of people would want you to say it for them. But {he} was looking right at Jess, and {he}'s been trying to tell her since Tuesday.
+* "{He}'s got a really bad headache. We're gonna head home." <lie>
+  ~ we're tired | one of us isn't feeling great | something came up, we have to go | we've gotta get home, sorry
+  = empathy 3, calm 2; remy +2
+  > "Aw, okay," she says, and she hands you the cake. "Text me?"
+  # It's not true, and she's going to believe it, and {he} gets to go home. That's a pretty good use of a headache.
+* Don't say anything. Look at Remy. <wait>
+  ~ let {him} decide | I wait for remy | see what {he} wants to do | it's {his} friend, I let {him} talk
+  = notice 3, empathy 3; remy +2; +jess
+  REMY crying: So we've been trying for two years, and it didn't work, and they just called.
+  # In there, with fifteen people looking, that would've been hard on {him}. Out here it's just Jess, and {he}'s been trying to tell her since Tuesday.
+* "The clinic called. It didn't work." <honest>
+  ~ we've been trying for a baby | we got bad news | we've been trying for two years | it's not you, we've been trying too
+  = candor 3, calm 1; remy -1; +jess, +you_told
+  WOMAN shocked: Wait, what clinic? Oh my god. Remy.
+  # It's all true, and Jess is a good person to tell. But it was {hisp} to tell, and {he}'d been working up to it.
+--
+{jess} -> window
+
+== candle
+> You two drive home.
+{waited} REMY sad: I was gonna tell her. I was like one second away.
+{break} REMY sad: I don't wanna stop. I'm just so tired of it.
+{!break} REMY tired: Do you wanna do twenty-seven?
+{!break} YOU: I don't know. Do you?
+{!break} REMY tired: I don't know. Ask me on Tuesday.
+LATER: {He} lights the candle that night. It smells like baby powder. You both hate it, and you let it burn all the way down.
+END You went home, just you two
+
+== window
+WOMAN crying: I asked you in front of everybody! Like in front of my uncle!
+{you_told} REMY tired: I was gonna tell you.
+{!you_told} REMY amused: You did. You've asked me like nine times.
+> Jess leans in through the window and holds on to {him} for a while. Then you all eat the cake with your hands.
+{outed} -> everybody
+LATER: She goes back in forty minutes late with her makeup all over the place, and she tells everybody it's hormones. You and Remy don't call the clinic that week. Jess calls every day.
+END Now Jess knows
+
+== everybody
+LATER: By dinnertime {he}'s got eleven texts from people who were in that room. Two of them are about the tea. "I only wanted to tell Jess," {he} says.
+END Everybody knows now
+
+== stuck
+{told & nursery} > So you both go back in there, and {he} claps for every single present.
+{told & !nursery} > So {he} stays, and {he} claps for every single present.
+{lied} > {He} has another piece of cake. {He} tells Jess to call {him} tomorrow, cause there might be some news.
+[set car day]
+[car drive]
+[REMY drive]
+{told} REMY numb: I asked you for one thing. Like, one thing.
+{lied} [show phone front]
+{lied} > You're on the highway when your phone lights up on the dashboard. It's a text from the clinic. "We're so sorry about the news. If you have any questions after our 2:15 call, we're here till six."
+{lied} REMY numb: They called at two-fifteen?
+? {He}'s looking straight ahead at the road. What do you say?
+{lied} * "Yeah. I should've told you right then." <own>
+  ~ I should have told you right away | I'm sorry I waited | I shouldn't have kept it from you | I should've come straight to you
+  = candor 2, empathy 1; remy -1
+  REMY hurt: No. I said not in there. That's all I said.
+  # You said sorry, and you meant all of it. But "right then" was Jess's living room, and that's the one place {he} asked you not to do it.
+{told} * "Yeah. I couldn't lie to you." <defend>
+  ~ I didn't want to lie | you asked me, so I told you | I can't lie to your face | I had to tell you the truth
+  = candor 2, empathy 1; remy -1
+  REMY hurt: No. I said not in there. That's all I said.
+  # It's true, and it's a good thing about you. But {he} never asked you to lie. {He} asked you not to do it in there.
+* "Yeah. I froze." <disclose>
+  ~ I didn't know what to do | I panicked | I didn't know how to tell you | I didn't want to ruin the day for you
+  = candor 2, empathy 1; remy +0
+  REMY crying: I told you what to do, though!
+  # That's honest, and it was a horrible thing to be standing there with. {He}'d thought about it, though, and {he} told you ahead of time.
+* "Yeah. I should've gotten you out of that house." <own>
+  ~ I should've gotten you out of there | you said not in there, and I didn't listen | I should've taken you outside first | you told me what to do and I didn't do it | you asked me for one thing and I didn't do it
+  = empathy 3, candor 3; remy +2; +owned
+  REMY sad: Yeah. I did tell you.
+  # Not in there. That's all {he} asked for, and you didn't try to explain it. {He} was going to be sad today no matter what. At least now {he}'s not alone with that part.
+* "Yeah. I should've let it ring." <own>
+  ~ I shouldn't have picked up | I should have let it go to voicemail | I should've turned my phone off | I shouldn't have answered it
+  = candor 1; remy -1
+  > "They would've just called back," {he} says.
+  # You're looking for the spot where it went wrong. It wasn't the phone, though. Somebody was going to have to know first, and it was you.
+--
+{lied} -> two_fifteen
+
+== sweater
+REMY numb: I clapped for our own present.
+{owned} > You both sit in the driveway for a while. {He} lets you hold {his} hand.
+{!owned} > When you get home, {he} goes in first.
+END {He} found out in there
+
+== two_fifteen
+> {He} does the math. You can see it. That's three hours.
+REMY sad: I had such a good time, like, that's what's so stupid. I had a really good time.
+{owned} > You both sit in the driveway for a while. {He} lets you hold {his} hand.
+{!owned} > When you get home, {he} texts Jess not to call tomorrow.
+END {He} saw the text from the clinic

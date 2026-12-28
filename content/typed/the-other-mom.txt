@@ -1,0 +1,118 @@
+? That's Ainsley's mom, and she just asked you for a playdate. What do you say?
+1 ~ Can we talk about something that's going on at recess first? | I don't think so. Ask Ainsley how she treats Dot at recess. | what goes on at recess | does she tell you what they do at recess | how's recess going
+2 ~ Sure, sometime! Let's figure it out. | sure, when | sounds good, let's do it | saturday works | yeah let's do a playdate
+3 ~ What does Ainsley say about her? | Oh, she talks about her? I bet she does. | Oh yeah? What's Ainsley say about her? | what does she say about dot | oh really what does she talk about | constantly? like what
+4 ~ dot never mentions her | dot's always with nora | dot talks about nora more
+WOMAN happy: Oh, no rush! We're so busy too, it doesn't have to be this week.
+~ Oh, hi! Yeah, things are kinda busy, let me get back to you. | uh maybe ill text u | We've got a pretty full schedule right now. | oh hey. uh maybe | Oh, sure. Maybe sometime. | Hi, yeah, I'm Dot's mom. We've got a lot going on with Mondays and all, so let me check and get back to you. | Oh, that's nice. Let me check with Dot and get back to you. | That's so sweet of you, we'll figure something out. | haha yea maybe, things r crazy rn | maybe | let me check our schedule | i'll have to ask dot | we're pretty busy
+WOMAN confused: Oh. Really? But they play together all the time, at least that's what Ainsley says.
+~ I don't think that's a good idea right now. | Honestly, I don't think Dot wants to play with Ainsley right now. | no thanks | i don't think so | dot doesn't want to | i don't think they get along
+WOMAN confused: Oh! Just us? Why, is something up with the girls?
+~ Let's get coffee first, just us, this week. | Things have been a little rocky with the kids, can we get coffee first, just us? | can we get coffee first | can the two of us talk | can i talk to you alone
+WOMAN surprised: Oh no, really? Ainsley's the same way, I can't get her out of bed on Mondays!
+~ Nice to meet you. I wanna check with Dot first, she's been having kind of a rough time on Mondays. | dot's been having a hard time | mondays are rough for her | she hasn't wanted to go to school
+WOMAN warm: Oh, you can totally stay the whole time if you want! A lot of parents do that.
+~ That's nice of you. Dot's pretty shy, so let's take it slow. | I ask if she'd want to come to the park instead, where I can watch them. | i'd want to be there too | dot's kind of shy | could we do it at the park
+* You try to go, but the kids aren't out yet, and she walks right along with you.
+WOMAN happy: Wait, what about next weekend? Are you guys free?
+~ smile, say I gotta run, and go get Dot | smile, wave, and head toward the school gate | i smile, say i gotta grab milk, and go inside | i gotta go | walk away | just smile and leave | sorry i'm in a hurry
+WOMAN happy: Yeah, they're in the same class! They both have Ms. Okafor.
+~ Is she in Dot's class, or just at recess together? | are they in the same class | how do they know each other | is ainsley in second grade too
+
+? She's laughing. What do you do?
+1 ~ It's not a game to Dot. | its not funny to her | It's not funny to the kid it's happening to. | its not rly funny tho | I'm sure you didn't know. It sounds harmless till you're the one. | I'm sure nobody means any harm, but it might not feel like a game to every kid. | dot doesn't like it | i don't think it's funny | it's not fun for dot
+2 ~ who else gets the germs | is it only dot | does anybody else have them
+3 ~ who made that up | who started it | was that ainsley's idea
+4 ~ I laugh along and say kids are so weird. | laugh too | just smile | haha kids
+WOMAN surprised: Wait, what? No, Ainsley says they both love it!
+~ It's not funny. She doesn't wanna go to school. | I get that it looks like a game. But my kid's asking to stay home, so it's not fun for her. Can we talk on the phone tonight? | Your daughter's bullying mine and you're laughing. | It doesn't sound funny to me. Dot's been really upset about it. | dot's really upset about it | dot doesn't want to go to school | your daughter's being mean to mine | that's bullying | It's not funny to her. She's been asking to stay home.
+WOMAN confused: Um, I don't know. Ainsley just tells me about it at dinner.
+~ Have you ever seen them play it? Is Dot ever the one laughing? | Hilarious. Does Ainsley take turns having germs? | I'd keep my voice down and say I don't think it's a game if only one kid's always the germs. I can't say more than that, but maybe ask Ainsley about it tonight. | Has Ainsley ever had a turn being the germs? | idk if its a game if only one kid is it | have you ever seen them play it | does ainsley ever get the germs | it's not a game if it's always the same kid | do they take turns
+WOMAN amused: I think if Dot touches you, you've got the germs, and then you have to wipe them off on somebody!
+~ How does the game work? Who's the germs? | What do you think the game is, exactly? | how do you play | what's the germs game | what are dot germs
+WOMAN confused: Talk about what? It's just a game, they do it all the time.
+~ Can we talk about this somewhere else, not right here? | Can we talk about this somewhere private, and then maybe go to the teacher together? | I don't want to talk about it out here. Can I call you tonight? | can we talk somewhere else | can i call you tonight | we should talk to the teacher
+WOMAN happy: No, it's cute! You should hear her do it.
+~ Forget I said anything. | Oh, okay. I was just asking. | never mind | forget it | i was just asking
+* She's still laughing, and she looks at you like you're about to laugh too.
+~ step closer and lower my voice | just look at her without laughing | don't laugh | just stare at her | i don't smile
+* You start walking, and she comes right along with you. She's still laughing.
+~ i say i have to go and walk across the street to wait by the school | walk away | i have to go | leave | haha yeah kids. anyway gotta run
+WOMAN amused: Oh my god, don't tell her that. She'd want some!
+~ I ask her how Ainsley would like Ainsley germs. | what if they were ainsley germs | how would ainsley like it | what if it was ainsley
+
+? Brooke's laughing at the video, and she's looking at you. What do you do?
+1 ~ That's not a game. Look at her face. | Tell her Dot isn't having fun in that. | thats not funny | Brooke, look at the end. She's just standing there by herself. That's my kid, and I'm not okay with it. | That's not a game, Brooke. Look at her face. | She runs after them and then she just stops, did you see that part? That's my kid standing there by herself, and I don't find it funny. | I don't think that's funny. Look at Dot's face at the end. | thats not a game, she looks so sad | dot looks sad | she's not having fun | look at her, she's just standing there
+2 ~ I don't think you saw what I'm seeing. Watch the end again with me. | play it one more time | let me see that again | watch the end again
+3 ~ Can you send me that video? | Ask her to send it to me, so I've got it for the teacher. | I ask her to send me the video, and I say I want to talk about it later when we're not on the street. | text me that | can i get a copy of that | send me the video
+4 ~ I laugh a little so she doesn't figure out I know. | laugh a little | haha cute | smile and hand it back
+WOMAN confused: What? No! They're all friends, they're just playing!
+~ Delete that. Why are you filming kids making fun of my daughter? | I think the girls might need some help playing nicer together. | delete that | they're making fun of her | why are you filming this | they need to be nicer to her
+WOMAN happy: Me! We were all sitting right there on the blankets.
+~ Who took this, and did any grown-up stop it? | Who took this video? | Did any grown-up at the picnic say anything? | who took this | who filmed that | were there any grown-ups there | didn't anybody stop them
+WOMAN happy: Um, I don't know, a couple people? It's so cute!
+~ Who else has seen this video? | who else has seen this | did you send this to anybody | did you post this
+* You don't laugh.
+WOMAN confused: Is the sound on? You have to hear it with the sound on.
+~ stare at the phone and don't laugh | hand her the phone without smiling | i give her the phone back without smiling | just stare at the video | don't smile | give it back without laughing
+WOMAN happy: Wait, they're not even out yet! Stay a second!
+~ Don't laugh. Give her the phone back and walk away. | Hand the phone back and say we have to go. | walk away | we have to go | i gotta go
+WOMAN confused: Wait, what? Why, what happened with Saturday?
+~ Wow, great picnic. Remind me to skip next Saturday. | I say actually next Saturday doesn't work anymore. | saturday doesn't work anymore | i'm canceling the playdate | we can't do saturday
+
+? You promised Dot you wouldn't tell anybody. What do you say to Brooke?
+1 ~ Yeah. It really bothers her. | yeah, she did | yes, she hates it | yeah, last night
+2 ~ I can't say, but that video bothers me. | I'm not gonna speak for Dot. But I watched that, and she didn't look like she was playing. Would you watch it again with me later? | I promised I wouldn't say. | I'm not gonna speak for Dot. But watch those last couple seconds and tell me if that looks like a kid having fun. | I can't speak for Dot, but that video didn't look like fun for her. | I'd rather not get into what she told me, but anybody watching that would see she's not having fun. | i can't talk about it | i promised i wouldn't say | that's for dot to tell you
+3 ~ No, she's never said a word about it. | I tell her the video told me way more than Dot needed to. | no, you just told me | no, dot didn't say anything | i heard it from you
+4 ~ her teacher told me | ms. okafor said something | the school told me
+WOMAN nervous: I don't know! I thought they were just playing!
+~ I don't like it. Look how she's just standing there. | i just didnt love the video | You saw the video. Would you like it? | idk does it look like she likes it | What do you think, watching it? | I know you thought it was a game. Watch it one more time. | How does it look to you, when you watch it again? | idk watch the end again tho | Yeah. No kid would like that. | did it look like fun to you | would you like it | what do you think | i just don't like it
+WOMAN nervous: Okay, but is she upset? You're kind of freaking me out.
+~ Let's talk about it later, not out here. | I'd just love it if nobody had germs on Saturday. | Let's talk to both girls and the teacher, calmly. | I think maybe we should both keep an eye on it. | can we talk about it later | not out here | we should talk to the girls | let's go to the teacher together
+WOMAN nervous: No! I mean, she just says it's a game. She thinks it's so funny.
+~ Has Ainsley ever said anything about it at home? | what does ainsley say about it | did ainsley say anything | have you talked to ainsley about it
+* She looks over at the school, too, and then she looks back at you. She's still waiting.
+~ shake my head and look over at the school | shrug and look away toward the school | i shrug and look over at the school doors | shrug | don't say anything | look away
+WOMAN confused: The video? Why, what do you want it for?
+~ Can you send that to me? | can i have that video | send me the video | text me that
+
+? Dot looked at Ainsley before she said it. She's still looking at her. What do you say?
+1 ~ dot, do you really like it | do you like it, honey | is that true, dot
+2 ~ Dot, why are your hands in your sleeves? | why are her hands in her sleeves | look at her sleeves | look what she's doing with her hands
+3 ~ look at her smile | does that look happy to you | look at dot's face
+4 ~ Did you see her look at Ainsley first? | she's looking at ainsley | she looked at ainsley first
+5 ~ Can we talk about this on the phone tonight, just us? | i'll call you tonight
+DOT embarrassed: {Parent}, stop. I'm fine!
+~ It's okay, Dot. You're not in trouble. | It's okay, sweetie. We can talk about it at home. | dot its ok u dont gotta answer | Come here, honey. It's okay, we can talk about it later. | Dot, you're not in trouble and you don't have to answer anything out here. | You did fine, sweetie, I love you. | you're not in trouble | it's okay, honey | you don't have to answer | i love you, sweetie
+WOMAN confused: What? I was just asking!
+~ Brooke, please stop. Not here. | Brooke, don't put her on the spot in front of Ainsley. I'll call you tonight. Come on, sweetie. | Thanks for checking, but let's not put them on the spot. | Brooke, can we do this somewhere without the whole second grade? | Wow, super fair question with Ainsley standing right there. | Don't ask her in front of Ainsley, what's she gonna say? | Honey, you're not in trouble, nobody's in trouble. Brooke, she's not gonna give you a real answer with Ainsley right there. | don't put her on the spot | not here, brooke | not in front of everybody | leave her alone | she can't say it in front of ainsley
+* You kneel down next to her. She keeps her hands up in her sleeves, and she's still smiling.
+~ kneel down and hold Dot's hand | kneel down and stand between Dot and Ainsley | hold her hand | kneel down | get down next to her
+DOT confused: Wait, like right now?
+~ Dot, do you wanna go home? | I ask Dot if she wants to get a slushie, just us. | you wanna go home | wanna get a slushie | should we go get ice cream
+WOMAN confused: The teacher? But she just said it's fine!
+~ Brooke, let's set up a meeting with the teacher instead. | let's talk to the teacher | we should go see ms. okafor | i'm going to the school about this
+WOMAN happy: Right? They're so funny.
+~ Okay, great, you heard her, it's just a game. | okay, it's just a game | i guess she likes it | never mind then
+* You take Dot's hand. Brooke's still standing right in front of you.
+WOMAN nervous: Wait, hang on. Are we okay?
+~ Take her hand and get her in the car. | we gotta go bye | Take Dot's hand and say we need to go. | i take dot's hand and start walking to the car | cmon kiddo lets go home | we have to go, bye | come on, dot, we're leaving | take dot and go
+
+? You're at a red light, and she's looking at you in the mirror. What do you say?
+1 ~ I know I promised. I'm sorry, honey. | You're right, I promised, and I messed that up. My job's to keep you safe, so sometimes I need a grown-up to help. I'll tell you first before I do anything. | I'm sorry, baby. I know I did. | i'm sorry i told | i broke my promise, i'm sorry | you're right, i promised
+2 ~ don't play with ainsley | stay away from her | just play with nora
+3 ~ What if we tell Ms. somebody together, and you pick what we say? | Is there a teacher you like who you'd want to tell with me? | should i talk to ms. okafor | want me to tell your teacher | can i talk to your teacher
+4 ~ i'll take care of it | you don't have to do anything | leave it to me
+5 ~ We'll practice what you can say to Ainsley, and I'll be the germ. | what are you gonna say to her | tell her to stop | let's practice what to say
+DOT sad: But how'd she know to ask me, then?
+~ I didn't tell her, she guessed. But I should've been more careful. | You're right, I promised. I didn't tell her, but she guessed, and I'm sorry it happened like that. | i didn't tell her | she guessed | i didn't say anything to her
+DOT nervous: But then everybody's gonna know I told!
+~ No, I'm not gonna yell. But I might have to talk to your teacher. | I did promise. I won't do anything sneaky, but I can't let it keep happening. | You're right, but grown-ups have to help when kids are being mean. | No yelling, I swear. But somebody at school needs to know so you can like Mondays again, and I won't do it without you knowing first. | No, I never promised that. I have to tell the principal. | I want to keep my promise, and I also need the germs thing to stop. Can we figure out together who to tell? | i have to tell the school | i might have to tell your teacher | grown-ups have to help | i can't let it keep happening
+DOT suspicious: You yell when I can't find my shoes.
+~ no yelling i promise | I only yell at traffic. | im not gonna yell lol | i won't yell | no yelling | i never yell
+DOT nervous: I'm gonna have to go to the principal, and then everybody's gonna say I'm a tattletale!
+~ What do you want to happen with the principal? | What are you scared'll happen if I talk to the school? | What are you scared will happen if a grown-up knows? | what are you scared of | what do you think will happen | what if i talk to the principal
+DOT sad: Okay. But is she gonna be mad at me on Monday?
+~ No principal. You and me are gonna figure it out together. | You were so brave telling me. I want you to keep telling me stuff. | I love you so much, and I'm always on your side. | i remember bug, i didnt forget | i love you | you were so brave | i'm on your side | we'll figure it out together
+* She looks at you for a second, and then she looks down at her shoes.
+~ reach back and hold her foot till the light changes | pull over and turn around to face her | i pull over and turn around in my seat to look at her | turn around and look at her | pull over | hold her hand

@@ -1,0 +1,334 @@
+title: Fidget
+id: fidget
+region: occipital
+role: parent
+level: 2
+minutes: 6
+skills: notice, perspective, courage, candor
+cast: teacher(Ms. Okafor: dark bun glasses), dot
+set: classroom, day
+notes: A school meeting about a kid with ADHD.
+whatif: In this one, Dot gets in trouble at school all the time.
+logline: Dot can't sit still, and the school wants to do something about it. Her teacher asked you to stop by.
+before: Dot's in second grade. Her class has a color chart. If your name ends up on red, you don't get recess, and hers has been on red seven times this month. Lately she's been saying she doesn't like school.
+goal: You want to find out what's really going on with her, and you want her to like school again.
+caution: When a kid can't sit still, it's really tempting to take something away until she does. It usually isn't the best way to go, and it works the worst on a kid who's already trying as hard as she can. What helps more is finding out why it's so hard. You can still do it your way in here, and you'll see where it goes.
+strict: You lean strict, so you'll probably want to promise her teacher it's going to stop. Look at Dot for a second first. See how hard she's already working at it.
+easy: You lean easygoing, so you might say that's just how she is. It is how she is. She might still need some help with it.
+away: You lean hands-off, so you might want to sign whatever they give you and get going. Read it first. It's got her recess in it.
+steady: You like to talk about things right in front of her, and that's usually great. Today, check how she's doing back there first.
+principle: See how hard she's trying
+why: From the outside, a kid who won't sit still and a kid who can't look exactly the same. Taking away recess doesn't tell you which one you've got. A teacher can't tell you it's ADHD, and neither can this game. Her doctor can find out, and you're the one who has to call.
+takeaway: She wasn't bad at trying. She was trying harder than anybody in that room.
+mission: Think of a kid or a grownup who keeps doing something that bugs you. Watch them for five minutes like you've never met them.
+ifthen: When I'm about to tell a kid to try harder | I'll look at how hard she's trying right now
+---
+
+== start
+[DOT sit]
+[TEACHER sit]
+[show fishtank back]
+[show chart wall]
+[show puzzle near DOT]
+DOT excited: I'm sitting! Look, I'm sitting!
+TEACHER to DOT warm: I see you, Dot. Thank you.
+> School's out. Your daughter's over by the fish tank with a puzzle, and she's humming, and you're in a tiny chair. There's a chart on the wall, and Dot's row is mostly red.
+{good_dot_hit_someone} TEACHER warm: You were so good about that thing with Owen, so I figured I could just tell you.
+TEACHER nervous: So thanks for coming in, I didn't wanna put this in writing. On Tuesday I counted, and she got up twenty-two times before lunch. And I keep thinking, is it me? Cause I only ever see her in here.
+SPARE TEACHER
+rude stern: Okay. I'm on your side here, I promise.
+huh confused: Sorry, what was that?
+nice warm: Thank you. That helps, honestly.
+ask nervous: I don't know. I really wish I did.
+joke amused: Ha. Yeah. It's been a long week.
+off confused: Sorry, are we still talking about Dot?
+quiet warm: You can take your time.
+--
+{style_strict} > Last month you told Dot she'd lose her tablet if she ended up on red again. She lost it for eleven days.
+{style_easy} > You told Dot not to worry about the colors. She worries about them every night.
+{style_away} > The school's called you twice about this. You were going to call them back.
+{style_steady} > You've asked Dot about it a few times. She always says, "I forgot to sit."
+? Twenty-two times, and she just asked you if it's her. What do you say?
+* "What's she doing when she gets up?" <ask>
+  ~ what is she doing when it happens | where does she go | does she bother the other kids | is there a pattern to it
+  = notice 3, perspective 1; teacher +1, ^steady
+  TEACHER amused: She sharpens a pencil. She looks out the window. She fixes stuff.
+  # That's a good thing to know. She's not up there bugging people. But Ms. Okafor asked you something, and she still doesn't know.
+* "It's not you. She drew you with a cape on." <comfort>
+  ~ she loves you | you're her favorite teacher | it's definitely not you | she talks about you all through dinner
+  = perspective 3, candor 1; teacher +2; +sweet, ^easy
+  TEACHER warm: Oh my god. Okay, don't make me cry.
+  # That was really sweet, and it's true. But she only ever sees Dot in that room, and you know what happens at home. She still doesn't.
+* "It's not you. You should see her at dinner." <disclose>
+  ~ she eats dinner standing up | she does it at home, too | she can't sit through a meal either | no, it's everywhere, not just here
+  = candor 3, perspective 3; teacher +3; +dinner, ^steady
+  TEACHER surprised: Wait, really? At home, too?
+  > You tell her Dot eats dinner standing up.
+  # She only ever sees Dot in that room, so she thought it was the room. Now you both know it isn't, and nobody else could've told her that.
+* "It's not you. She did it last year, too." <inform>
+  ~ her last teacher said the same thing | she was like this in first grade | it was the same last year | she's always been like this
+  = candor 2, perspective 1; teacher +1; +last_year, ^away
+  TEACHER nervous: Yeah, I saw that in her file. That was still in here, though.
+  # It helps a little, and it means it isn't her. But she told you she only ever sees Dot at school, and last year was at school, too.
+--
+{dinner} > She lets out this really long breath. She thought it was just in here.
+{sweet} > She has to look out the window for a second.
+{last_year} > In the back, Dot sits up really straight. She heard "last year."
+[show papers table]
+[DOT holdseat]
+[DOT lookdown]
+LOOK 3 Dot's over there with her puzzle, and Ms. Okafor's trying to find the right words. What tells you something new?
+* Dot's row on the chart is mostly red. @chart
+  # You knew that. It tells you how many times she got in trouble. It doesn't tell you why.
+* Dot hasn't gotten up once since you came in. ! @body
+  = notice 3
+  # That's the kid who got up twenty-two times before lunch. She's holding on to her chair with both hands, so she won't.
+* Ms. Okafor counted every time she got up. @said
+  # It sounds like she's building a case. But she told you why. She's scared that it's her.
+* The first thing Dot said was, "I'm sitting!" ! @said
+  = notice 2
+  # Nobody asked her. Sitting's the hardest thing she does all day, and she wants somebody to see it.
+* Ms. Okafor's squeezing her hands together. @hands
+  # She's nervous. She told you that, too.
+* Ms. Okafor didn't want to put this in writing. ! @said
+  = notice 3; +saw_stop
+  # Getting up twenty-two times isn't a secret. So that's not all of it, and she hasn't told you the rest.
+--
+TEACHER nervous: And then there's this other thing, and I don't really know how to, um.
+> She looks over at Dot.
+{saw_stop} > So that's the part she didn't want to put in writing.
+? She stopped in the middle of the sentence. What do you do?
+* "You can say it. We don't really do secrets." <honest>
+  ~ go ahead, she can hear it | you can say it in front of her | we're honest with her | just say it, it's fine
+  = candor 3, courage 1; dot -2; +heard, ^steady
+  TEACHER nervous: Okay. So I've had a lot of kids, and I think with Dot there might be something, um, going on.
+  > The humming stops.
+  # That's how you do things at home, and it's a good way. But she can't say it right yet, and Dot just heard her not say it.
+* "Hey, Dot? Can you get me a pen from the office?" <deflect>
+  ~ dot, can you run an errand for me | send dot to the office | dot, go ask the office for a pencil | give dot a job to do in the hall
+  = notice 3, perspective 3; dot +2; +errand, ^steady
+  [DOT sit]
+  DOT excited: By myself?
+  [DOT exit]
+  > You can hear her running the whole way.
+  # She got to run, and it's a real job. And now Ms. Okafor can finish the sentence.
+* "Hey, Dot? Can you feed the fish for me?" <deflect>
+  ~ dot, go check on the fish | cover your ears, honey | dot, go watch something on my phone | go play over there, sweetie
+  = notice 2, perspective 1; dot +1; +filter, ^easy
+  [DOT sit]
+  DOT excited: Again? Okay!
+  > She gives them like three flakes. Then she puts her ear on the tank.
+  # You saw what the problem was, and you gave her something nice to do. But the fish are right there in the room, so Ms. Okafor still can't really say it.
+* "You can write it down, if that's easier." <invite>
+  ~ just email me about it | put it in a note | text it to me | write it on a piece of paper
+  = perspective 1, notice 1; teacher -1; +filter, ^away
+  TEACHER nervous: Um, I'd kind of rather not write it down.
+  > In the back, Dot's up. She's got her ear on the fish tank.
+  # You were trying to make it easy on her. But that's why she asked you to come in. She told you she doesn't want this in writing.
+--
+{filter} -> filter
+
+== form
+{errand} TEACHER sad: So I've done this for nineteen years, and I've had plenty of kids who don't wanna sit still. She wants to. She tries so hard, and she can't.
+{!errand} > She looks at Dot again. Then she leans in, really close to you.
+{!errand} TEACHER sad: I don't think she's being bad. I think she can't do it.
+TEACHER sad: And she's so smart. On Monday she got up in the middle of math and fixed my stapler. Everybody asks her why she gets up, and she just says sorry.
+-> paper
+
+== filter
+[DOT stand]
+[DOT turnaway]
+[sound water]
+TEACHER tired: That filter's been making that noise since October.
+> Dot takes the lid off. She's got both arms in there, up to the elbows. Ten minutes go by, and she doesn't move her feet once.
+TEACHER sad: See, that's what I mean. That's the same kid.
+
+== paper
+TEACHER nervous: And I'm not allowed to say what I think it is.
+> She slides you a form from the principal. If Dot stays in her seat till lunch, she gets recess. If she gets up, she doesn't. It just needs your name.
+GUT sign it | say no | get mad | ask her something
+?key Ms. Okafor's looking at the form, and not at you. What do you say?
+* "Okay. Can we cross out the recess part?" <boundary>
+  ~ I'm not signing that | you're not taking her recess away | she needs her recess | she needs recess more than anybody
+  = courage 3, candor 2; teacher +1; +recess, ^steady
+  TEACHER relieved: Oh, good. Honestly, I told them that too.
+  # You stuck up for her, and she really does need to run around. But the other thing's still sitting there, and nobody's said it.
+* "Okay. So what do you think it is?" <ask>
+  ~ what would you do if she was yours | off the record, what do you think | what do you think I should do | you can tell me
+  = perspective 2, courage 2; teacher +1; +asked_her, ^steady
+  TEACHER sad: I can't say that, I'm so sorry.
+  > "They need it back by Friday," she says, and she starts putting her things in her bag.
+  # Most of the time that's exactly what you'd ask. But she'd just told you she's not allowed to say what she thinks it is.
+* "Okay. Is there somebody I could call?" <ask>
+  ~ so who is allowed to say it | so who do I ask | who can tell me then | then who should I be talking to
+  = perspective 3, courage 3, notice 2; teacher +2, ^steady
+  TEACHER stern: I really can't. Like, I could get in trouble.
+  {errand} > She looks at the door. Then she turns the form over and writes on the back of it. "Call her doctor. Today."
+  {!errand} > She looks at Dot, and she shakes her head. "What's your phone number?" she says.
+  # She couldn't say it, so you asked her something she could answer. That took both of you.
+* "Okay. Can we try it for two weeks?" <comply>
+  ~ okay, where do I sign | let's try it and see | I'll make her practice every night | no tablet till she can sit for ten minutes
+  = courage 1, perspective 0; teacher -1; dot -1; +signed, ^strict
+  TEACHER sad: Sure. It says ten minutes of practice at home, too. Like every night.
+  > You sign it, and she puts it in a folder. She doesn't say anything else about it.
+  # It sounds fair, and two weeks isn't that long. But practice helps with things you can almost do. That's two weeks without recess for something she can't do.
+--
+
+SPARE DOT
+rude hurt: Hey! That's mean.
+huh confused: Huh?
+nice happy: Thanks!
+ask confused: Um, I don't know.
+joke annoyed: I'm not joking!
+off confused: What? That's not even what I said.
+quiet confused: {Parent}? Are you listening?
+--
+{filter} -> snail
+
+== foot
+{errand} [DOT enter]
+{errand} DOT proud: I got two, in case one's bad. And there's a bird in there! Like a real bird!
+{!errand} > You didn't hear Dot get up. She's standing right next to you.
+{errand} > She's holding up the pens. There's a red line across both her hands, from the chair.
+{!errand} > There's a red line across both her hands, from the chair.
+{signed} > Ms. Okafor shuts the folder really fast.
+{style_strict} DOT nervous: Do I lose my tablet?
+{style_strict} > You tell her this isn't about the tablet.
+{style_away} DOT surprised: You stayed for the whole thing.
+{heard} DOT nervous: You were talking about me. What's going on?
+{!heard} DOT nervous: Were you guys talking about me?
+? She's looking at you, and she's standing on one foot. What do you tell her?
+* "Yeah. Did you really fix her stapler?" <deflect>
+  ~ she told me you fixed her stapler | ms. okafor was saying nice things | she says you're one of her best readers
+  = perspective 2, candor 1, notice 1; dot +1, ^easy
+  DOT suspicious: Yeah, cause it was jammed. Is that all she said?
+  # That's the nicest part of it, so you started there. But she knows that's not all of it. She's been on red seven times.
+* "Yeah. How come it's so hard to sit still?" <ask>
+  ~ yes, we're trying to figure out why sitting's hard | why do you get up so much | tell me about sitting | what happens when you have to sit
+  = candor 3, perspective 1; dot +0, ^steady
+  DOT tired: I don't know. Everybody always asks me that.
+  # You were honest with her, and it's a real question. But Ms. Okafor said it, everybody asks her that. She doesn't have an answer.
+* "Yeah. And I saw you with that chair." <reflect>
+  ~ I saw how hard you were trying | you were holding on to that chair | I noticed you holding the chair | you were working really hard back there
+  = notice 3, candor 2, perspective 2; dot +3, ^steady
+  DOT nervous: What'd I do?
+  > "You were holding on to that chair so hard," you say. "Like the whole time."
+  DOT surprised: You saw that? I was doing it so good!
+  # You didn't ask her to explain it. You told her what you saw, and it's the first time all month somebody saw that part.
+* "Yeah. You sat still for like twenty minutes." <praise-work>
+  ~ you sat so still, good job | I'm so proud of you for sitting | see, you can do it when you try | that was some really good sitting
+  = perspective 1, candor 1; dot +1; +harder, ^strict
+  DOT proud: I know! And I can do it even longer, like way longer!
+  # She lit up, and it's true. But she's got marks on her hands from that chair, and now she wants to do it for longer.
+--
+{harder} [DOT sit]
+{harder} > She climbs up on the chair next to you and grabs the seat with both hands.
+DOT stern: It's really, really hard. You try it. Don't move anything. Not even your foot.
+HOLD 10 Dot's going to tell you a story, and you can't move the whole time. Can you do it? | You didn't move. | You moved. | Scratch your nose
+held:
+  = perspective 3, notice 1; dot +1
+  > You don't move. She talks and talks, and you're so busy with your foot that you don't hear any of it.
+  DOT proud: Okay. So what did I just say?
+  {errand} YOU: Um. Something about a bird?
+  {!errand} YOU: Um. Something about a fish?
+  # You weren't being bad, and you weren't bored. You were busy sitting still, so you missed it.
+left:
+  = perspective 2; dot +1
+  > Your nose itches, and you scratch it.
+  DOT excited: You moved! You moved! I saw you!
+  # You're a grown-up, and you were trying, and you still moved. She's supposed to do it all morning.
+--
+DOT neutral: See? And I have to do it till lunch.
+{signed} -> still
+{recess} -> remy
+{asked_her} -> remy
+{!errand} -> home
+{harder} -> curb
+-> call
+
+== snail
+[DOT turnback]
+[DOT closer]
+[show spill floor]
+DOT proud: It was a SNAIL! There was a snail stuck in it!
+> The noise is gone. She's soaked, and she's holding the snail out so you can see it. There's water all over the floor.
+{signed} > Ms. Okafor shuts the folder really fast.
+{style_away} DOT surprised: You stayed for the whole thing.
+> Then Dot looks up at the color chart. If your name's on red, you don't get recess.
+DOT nervous: Am I on red?
+{style_strict} DOT nervous: Do I lose my tablet?
+? She got up, she fixed the filter, and she got water everywhere. "Am I on red?" she says. What do you say?
+* "You just stood there for ten whole minutes." <reflect>
+  ~ you didn't move for ten minutes | I was watching you, you never moved your feet | you know you stayed there the whole time, right | I saw you do that
+  = notice 3, candor 2, perspective 2; dot +3, ^steady
+  DOT surprised: I did?
+  > She looks down at her feet.
+  # She had no idea. All month people have been telling her about the times she got up, and you told her about this one.
+* "No, bug. School's over." <comfort>
+  ~ no, you're not on red | you're not in trouble | there's no red after school | no, of course not
+  = perspective 2, candor 1; dot +1, ^easy
+  DOT suspicious: It's still on the wall, though.
+  # You answered her question, and she needed that. But she just did the best thing she did all day, and now you're both looking at the chart.
+* "See? You can do ten minutes when you want to." <praise-work>
+  ~ how come you can't do that in math | so you can do it | see, that wasn't so hard | if you can do that, you can sit in a chair
+  = candor 1; dot -2, ^strict
+  DOT confused: But I wasn't doing ten minutes, I was just fixing it.
+  # It really does look like that. But she wasn't trying to stay put, she was busy with her hands. And now it sounds like she gets up on purpose the rest of the time.
+* "Let's go get some paper towels." <fix>
+  ~ look at this floor | go grab some paper towels | help me clean this up | we've gotta wipe this up
+  = notice 1, candor 1; dot -1, ^away
+  DOT sad: Okay. Sorry.
+  # Somebody's got to wipe it up, and you weren't even mad. But she'd just fixed something all by herself, and she ended up saying sorry for it.
+--
+{signed} -> still
+{recess} -> remy
+{asked_her} -> remy
+-> home
+
+== call
+[set carpark day]
+> You call her doctor from the parking lot. Dot's walking on the white lines, one foot right in front of the other.
+{dinner} > You read them the back of the form, and then you tell them about dinner.
+DOT curious: What are they gonna do to me?
+YOU: Ask us a whole bunch of questions.
+DOT relieved: Oh. I'm good at questions.
+LATER: The first appointment they've got is five weeks away. In the morning Ms. Okafor gives Dot a job. At ten and at one she walks the attendance down to the office, and she says hi to the bird. She's on red by lunch. She gets her recess anyway.
+END You called from the parking lot
+
+== curb
+[set carpark day]
+[DOT ground]
+> You call her doctor from the parking lot, and they put you on hold. Dot's sitting on the curb with her hands under her legs.
+YOU: What are you doing?
+DOT proud: I'm gonna do thirty minutes.
+LATER: The first appointment they've got is five weeks away. You tell her she doesn't have to practice. "I know," she says. She doesn't move.
+END She's still practicing
+
+== home
+[set kitchen night]
+[sound phone]
+[TEACHER call]
+TEACHER nervous: Hi, it's Ms. Okafor. I'm at home, so this is just me, okay? I'm not at work.
+TEACHER calm: If she was mine, I'd call her doctor. I'd do it first thing tomorrow.
+LATER: You call at eight. The first appointment they've got is five weeks away. "What's going on with me?" Dot says at bedtime. You tell her you don't know yet, and you're finding out.
+END She called you from home
+
+== remy
+[set kitchen night]
+{recess} > So she's got her recess back. She's on red again by nine-thirty the next morning.
+{asked_her} > You put the form on the kitchen table, and you look at it all through dinner.
+{filter} > You tell Remy about the filter, and the ten minutes. Remy's your partner, and {he} teaches seventh grade. "I've had like six Dots," {he} says. "I didn't know how to bring it up."
+{!filter} > You tell Remy about it. Remy's your partner, and {he} teaches seventh grade. "I've had like six Dots," {he} says. "I didn't know how to bring it up."
+LATER: You'd both been thinking it since kindergarten, and you never said it to each other. You call her doctor on Monday.
+END Remy had been thinking it too
+
+== still
+[set classroom day]
+[DOT sit]
+> It's the next Friday, and you're picking her up. She's in her chair, and she isn't moving at all.
+{filter} > The fish tank's making that noise again. She doesn't even look at it.
+DOT numb: I got green.
+> She did her ten minutes every night. She cried through most of them, and she never got up.
+TEACHER sad: Yeah, she got it every day. But she hasn't raised her hand since Tuesday.
+LATER: On the way home you ask her what they did in science. She doesn't know. "I was sitting," she says.
+END She's sitting still now

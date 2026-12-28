@@ -1,0 +1,262 @@
+title: Someone Who Speaks English
+id: someone-who-speaks-english
+region: tpj
+role: boss
+level: 2
+minutes: 6
+skills: courage, perspective, limits, judgment
+cast: tunde, customer(Mr. Halloran: old suit)
+set: store, day
+notes: A customer is racist to someone who works for you. No slurs.
+logline: Tunde's been helping a big customer for half an hour. Then the customer waves you over and asks for somebody who speaks English.
+before: You run a store that sells cash registers and safes. Tunde works for you, and he's also your friend. He gets a cut of whatever he sells. Today he's got a customer who needs registers for sixteen hardware stores, and that would be about four thousand dollars for Tunde.
+goal: You want Tunde to get this sale, and you want him to know you've got his back.
+whatif: In this one, you run a store that sells cash registers, and Tunde works for you.
+principle: Back him up, and let him decide the rest
+why: When a few people see something happen, everybody tends to wait for somebody else to do something (Fischer, 2011), so say the short thing early. Then ask the person it happened to what they want. In 25 experiments, trying to imagine somebody's view didn't help. In the last one, some people got to ask, and that did (Eyal, 2018).
+takeaway: He didn't need you to save him. He needed you to stand there with him.
+mission: Figure out now what you'd say if a customer was nasty to somebody you work with. One sentence. Say it out loud once.
+ifthen: When somebody wants one of my people switched out | I'll say who's helping them, and I won't take over
+---
+
+== start
+(wide)
+SPARE TUNDE
+rude hurt: Whoa, hey. What did I do?
+huh confused: Sorry, what?
+nice warm: I'm good, man. I appreciate it.
+ask thoughtful: I don't know. That's kind of a big question.
+joke amused: Okay, can we do jokes later?
+off confused: Wait, what does that have to do with this?
+quiet neutral: You gonna say something?
+--
+[show papers counter]
+TUNDE warm: ...and then the returns print out in red, so nobody's gonna miss them.
+CUSTOMER warm: Hi, sorry, excuse me, is there anybody here who speaks English?
+(close TUNDE)
+[show letter hand CUSTOMER]
+> That's Mr. Halloran, and he's looking at you, because you're the manager. He's got a really friendly smile, and he's holding his price sheet. He's checked off every line.
+GUT take over | throw the guy out | back Tunde up | see what Tunde does
+?9 He just asked for somebody who speaks English, and Tunde's standing right there. What do you do?
+* "Hi, I'm the manager. What can I help you with?" <comply>
+  ~ hello, I'm in charge here | I can help you | let me take over | right this way, sir | sure, what do you need
+  = calm 1, courage 0, perspective 0; tunde -3; +swapped
+  > Tunde takes a step back. He doesn't look at you.
+  # You were being polite, and it's how you'd say hi to anybody. But he asked for somebody who isn't Tunde, and in about two seconds he got one.
+* "He's been speaking English with you for half an hour." <confront>
+  ~ he speaks english, sir | you already have someone who speaks english | that's tunde, he's been speaking english to you | what do you think he's been speaking
+  = courage 3, candor 2; tunde +2; +backed
+  CUSTOMER embarrassed: No, I know, I didn't mean... you know what I mean.
+  # You said what happened, in a normal voice, and Tunde heard you say it. It did give the guy something to talk his way out of.
+* "Which part didn't you understand?" <ask>
+  ~ what didn't you understand | show me which part he got wrong | what do you want him to explain again | which part was confusing
+  = candor 3, calm 3, notice 1; tunde +2; +which_part
+  CUSTOMER confused: Well, it was the, um... what was it, it was the thing about...
+  > He looks down at the price sheet. Every line's checked off. He turns it over, and there's nothing on the back, either.
+  # He was holding the answer the whole time. You just had him look at it.
+* "He's from Baltimore." <inform>
+  ~ he grew up in baltimore | he was born here | he's american, sir | he's from here
+  = candor 2, courage 1; tunde -1; +baltimore
+  CUSTOMER warm: Oh, sure, sure. But I mean, originally.
+  > "Baltimore," Tunde says.
+  # It's true, and you said it for him. But now three people are standing around talking about where he's from, and he was in the middle of selling something.
+*! Look at Tunde, and wait to see what he does. <wait>
+  ~ wait for tunde to handle it | say nothing | let him answer | see what he does
+  = perspective 2, courage 0; tunde -2; +waited
+  TUNDE warm: Is there something I can clear up for you, sir?
+  > His voice goes up a little when he says it.
+  # You didn't want to jump in over him, and that makes sense. But he handled it by himself, because he always does, and he saw you standing there.
+--
+
+== comfortable
+{swapped} CUSTOMER relieved: Thank you. And no offense to him, he's a very nice guy.
+{baltimore} > Tunde's still smiling. It's a really good smile, and it hasn't moved.
+{backed} > Mr. Halloran leans in closer to you, and he talks a little quieter.
+{which_part} > He folds the price sheet in half, so nobody has to look at it.
+{which_part} [hide letter]
+{waited} > Mr. Halloran smiles at Tunde, and then he keeps on talking to you.
+CUSTOMER warm: It's just, I've been on the phone with your guy Tony all week, and I understood every single word he said. Is Tony around?
+> You've got three other people working here, and none of them is named Tony. Tunde's the one who answers the phone, and right now he's looking at the counter.
+? Mr. Halloran's waiting for Tony, and Tunde still hasn't said a word. What do you say?
+* "You're talking to him. That's Tony." <honest>
+  ~ that's him right there | tony is tunde | you've been on the phone with tunde all week | he's the guy on the phone
+  = candor 2, courage 1; tunde -2; +outed
+  CUSTOMER amused: No! Him? Well, you sound completely different on the phone! Do it. Say something!
+  TUNDE calm: Thanks for calling, this is Tony.
+  > He does the voice, and it's a really good voice. Mr. Halloran claps.
+  # You got him, and it felt great for about two seconds. But Tunde was looking at the counter. It was his to tell, or not to, and now he's doing a voice for this guy.
+* "Tony's on the road today. Can I have him call you?" <deflect>
+  ~ he's out today, he'll call you back | tony will get back to you | let me take your number for tony | he's traveling, I'll have him call
+  = calm 2, perspective 0; tunde -2; +callback
+  CUSTOMER neutral: Oh. Well, I was kinda hoping to get this done today.
+  > Tunde looks at the order sheet. That's sixty registers, and it isn't signed.
+  # Nobody got embarrassed, and you kept it to yourself that Tony's standing right here. You also just told a guy with sixty registers to go home and wait for a phone call.
+* "Tony's not in today. Tunde's the one who trained him, though." <lie>
+  ~ tony's off today | he's out sick, but tunde knows everything he knows | tony isn't here, you've got tunde | tony called in
+  = perspective 3, courage 1, calm 2; tunde +2; +covered
+  CUSTOMER neutral: Oh. Well, all right.
+  TUNDE warm: Great guy, Tony. Talks a lot.
+  # It's a lie, and it's a small one. Tunde hadn't said anything, so you didn't, either. And the guy's still standing in front of the right person.
+* "Let me go check. You wanna look at the safes for a minute?" <act>
+  ~ give me a minute | let me see if he's in | I'll go find out, look around for a bit | one second, I'll check on that
+  = perspective 2, calm 2, judgment 1; tunde +1
+  CUSTOMER warm: Oh, sure. Take your time.
+  # You didn't give him up, and you got yourself a minute alone with Tunde. Mr. Halloran does think you're out back looking for Tony, though.
+--
+
+== aside
+[hide letter]
+{!callback} > Mr. Halloran goes over to look at the safes, so now it's just you and Tunde.
+{callback} [show keys hand CUSTOMER]
+{callback} > Mr. Halloran says he'll think about it, and he goes over to look at the safes. He's got his car keys in his hand.
+[CUSTOMER turnaway]
+(two TUNDE)
+{outed} TUNDE cold: You didn't have to tell him that.
+{!outed} TUNDE embarrassed: Okay, so, yeah. I'm Tony.
+TUNDE neutral: It's just for the phone. If I say Tunde, they go, who? And then they hang up. So I'm Tony.
+{!outed} > You've heard him say it. You always figured Tony was a customer.
+{outed} > You'd only just figured it out yourself, and you said it out loud before you asked him why.
+> He's got the folder open to the page where you sign. He keeps looking over at the safes.
+?key He's Tony, and Mr. Halloran's going to turn around any second. What do you say to Tunde?
+* "Let me finish it. You still get the four thousand." <fix>
+  ~ you go take a break | let me finish with him | I'll handle it, you get the commission | I'll close it for you
+  = empathy 1; tunde -3; +takeover
+  TUNDE cold: So he asked for somebody else, and he's getting somebody else. Okay.
+  # You made sure he gets his money, and you got him away from that guy. But he's good at this, he had the page open, and you just gave the guy what he asked for.
+* "Do you want the sale, or do you want him gone?" <ask>
+  ~ what do you want to do | it's your call, tunde | do you still want the sale | want me to kick him out or no
+  = perspective 2, limits 1, courage 1; tunde +2; +asked
+  TUNDE annoyed: What do I want? I want this to not be my whole day.
+  > He looks over at the safes for a second.
+  TUNDE thoughtful: Nah, I want my commission, I've been with that man since like ten o'clock.
+  # You didn't decide it for him, and that's good. He was standing there with the page open, though. He'd kind of told you already.
+* "Go finish it. I'll come stand there." <stay>
+  ~ I'll stand next to you | go get your sale, I'm right behind you | you've got this, I'll be there | go close it, I'll just stand with you
+  = perspective 3, limits 2, notice 2; tunde +3; +with_him
+  TUNDE suspicious: And you're not gonna say anything?
+  YOU: Not one word.
+  # He had the page open, so he'd already decided. You didn't make him talk about it. He just needed somebody standing there.
+* "You can be Tunde in here. On the phone, too." <boundary>
+  ~ use your real name | no more tony | you don't have to be tony here | stop doing the tony thing
+  = empathy 1, limits 1, candor 1; tunde -1; +no_more_tony
+  TUNDE annoyed: Okay, and when they hang up, are you gonna pay me for that?
+  # He could tell you meant it. But he told you why he does it, and it wasn't because of you. He found something that works, and now his boss wants him to stop.
+--
+{takeover} -> takeover
+
+== finish
+[hide keys]
+[CUSTOMER turnback]
+[show papers hand TUNDE]
+{asked} > Tunde picks up his folder. "Just come stand there," he says.
+{with_him} > Tunde picks up his folder. "Not one word," he says, and he points at you with it.
+{no_more_tony} > Tunde picks up his folder and goes back over to finish it by himself. You go with him.
+HOLD 8 You're standing next to Tunde. He knows what he's doing. Can you stay there and not say anything?
+held:
+  = calm 3, limits 1; tunde +2; +stood
+  TUNDE warm: So delivery's gonna be on the twelfth, and I just need you to sign here, and then right here.
+  CUSTOMER neutral: The twelfth, okay, that works.
+  # You didn't say one word, and Mr. Halloran still got the message. Tunde's running this, and you're standing with Tunde.
+left:
+  = calm 1; tunde -1; +jumped_in
+  > Tunde's explaining the delivery, and you jump in. "And it's free!"
+  TUNDE neutral: And... yeah. Delivery's free.
+  # You were trying to help him out. But it made him look like he needed help, and free delivery comes out of his commission.
+--
+[show papers counter]
+{stood} > Mr. Halloran signs for all sixty. He shakes your hand. Then he looks at Tunde for a second, and he shakes his, too.
+{jumped_in} > Mr. Halloran signs for all sixty. He shakes your hand, and then he shakes Tunde's.
+{!outed} CUSTOMER warm: And tell Tony I said thank you. He was wonderful.
+{!outed} TUNDE calm: I'll tell him.
+{outed} CUSTOMER amused: Tony! I still can't believe it. Such a nice voice.
+-> nexttime
+
+== takeover
+[hide keys]
+> He gives you his folder, and he goes and stands over by the laminators.
+[TUNDE turnaway]
+[CUSTOMER turnback]
+> So you finish it. Mr. Halloran asks you how long the warranty is, and you don't know, so you have to go look it up. Tunde knows it by heart.
+CUSTOMER warm: See, this is so much easier. Thank you.
+> He signs for all sixty, and he shakes your hand and leaves. He doesn't say anything to Tunde.
+
+== nexttime
+[CUSTOMER exit]
+[sound shopbell]
+{takeover} [TUNDE turnback]
+{takeover} > Tunde comes back over once the door closes. He's got a hand out for his folder.
+{stood} TUNDE amused: Sixty registers! Oh my god, my mom's gonna lose her mind.
+{jumped_in} TUNDE amused: Free delivery, huh? Did you just make that up?
+TUNDE thoughtful: It's gonna happen again, you know. It's like every three weeks.
+TUNDE neutral: And you're at lunch for half of them.
+? It's every three weeks, and you're at lunch for half of them. What do you tell him?
+* "What do you want me to do when it happens?" <ask>
+  ~ how can I back you up next time | what would help | tell me what you'd want from me
+  = perspective 3, courage 1, limits 1; tunde +1; +plan
+  TUNDE thoughtful: Honestly? Just come over and stand there. And look at me, not at him. And don't, like, run over.
+  # You never would've guessed that last part. It only works on the days you're here, though, and he just told you that's half of them.
+* "Then I'm eating at my desk from now on." <appease>
+  ~ I'll skip lunch | I'll stay in the store | I won't go out for lunch anymore | I'll just be here all day
+  = empathy 2, courage 1; tunde +0; +desk
+  TUNDE amused: Please don't. You eat tuna.
+  # You'd do it, too, for about two weeks. But then it all still depends on you being there, and on you having a brave day.
+* "Then come get me. I don't care if I'm eating." <invite>
+  ~ my door's always open | just call me over | let me know when it happens | come find me next time
+  = empathy 1, courage 1, limits 0; tunde +0; +getme
+  TUNDE neutral: Sure. Okay.
+  # You mean it. But now there's one more thing he has to do, right when somebody's being awful to him.
+* "Okay, new rule. Nobody gets switched because a customer asked." <act>
+  ~ from now on we never switch people out | let's make it policy | I'll put it in writing for everybody | that's a store rule now, it's going on the wall
+  = judgment 3, limits 3, courage 1; tunde +2; +rule
+  YOU: I'm putting it on the wall.
+  TUNDE amused: Put it over by the laminators.
+  # Now it doesn't matter if you're at lunch, or if you're feeling brave that day. It's just how the store works.
+--
+{takeover} -> senses
+{with_him & rule & !swapped & !callback & !outed} -> tony
+{with_him & plan & !swapped & !callback & !outed} -> tony
+{asked & rule & !swapped & !callback & !outed} -> tony
+{asked & plan & !swapped & !callback & !outed} -> tony
+-> scott
+
+== tony
+[music hopeful]
+> It's a week later. The phone rings, and Tunde picks it up.
+[sound phone]
+[TUNDE phone]
+TUNDE warm: Thanks for calling, this is Tony.
+> It's Mr. Halloran. He wants to know if his delivery's still on for the twelfth. Tunde looks over at you while he listens.
+TUNDE calm: Yes, sir. No, this is Tunde. From the store. Yeah. Yeah, no, it's always been me.
+[show phone hand TUNDE]
+> He holds the phone out so you can hear. There's nothing on it for a really long time. Then Mr. Halloran goes, "Oh."
+{covered} TUNDE amused: He goes, so did you really train him?
+[hide phone]
+{rule} > That Thursday a lady asks for somebody else. The new kid just points at your rule on the wall, and Tunde makes the sale. You were at lunch.
+{plan} > That Thursday a lady asks for somebody else. You walk over, not too fast, and you look at Tunde and not at her. He makes the sale.
+LATER: On Friday you hear him pick up. "Thanks for calling, this is Tunde." They hang up. He looks at the phone for a second. The next time it rings he's Tony, and you don't say anything about it.
+END He told him he was Tony
+
+== scott
+{getme} > It keeps happening, about every three weeks. You told him to come get you, and he never does.
+{desk} > You do eat at your desk for two weeks. The next time it happens, you're at the dentist.
+{rule} > Your rule goes up on the wall, and it helps. But people still ask for somebody else, and he still has to stand there and hear it.
+{plan} > The next time it happens, you go stand there, like he asked, and it helps. But people still ask for somebody else, and he still has to hear it.
+{outed} > Mr. Halloran told his brother-in-law about it. Now people call up and ask Tunde to do the voice.
+{no_more_tony} > He answers the phone as Tunde now, because you told him to. He sells about half of what he used to on the phone.
+{callback} > Mr. Halloran calls about once a week now and asks for Tony. Tony's always on the road.
+> After a couple of months he asks if he can switch to deliveries. It pays less. He says he's not mad at you, he's just tired of it.
+{backed} > He still does an impression of you telling Mr. Halloran, "He's been speaking English with you for half an hour." It's pretty good.
+TUNDE warm: I like it, man, it's quiet, it's just me and the radio.
+LATER: The new guy in the store is named Scott. He's white, and he's not as good at it as Tunde was. So far nobody's asked Scott if there's somebody else they can talk to.
+END Nobody asks Scott for somebody else
+
+== senses
+> Three weeks later another customer waves you over and asks for somebody else. Before you can say anything, Tunde's already walking over to the laminators.
+[TUNDE turnaway]
+{swapped} > Last time you took over in about two seconds, and then you did it again. So he doesn't wait for you anymore.
+{!swapped} > Last time you finished it for him. So now he doesn't even start.
+{backed} > You had something ready to say, like last time. He didn't stay to hear it.
+{rule} > Your rule's up on the wall. He walked right past it.
+{plan} > You were going to go stand with him, like he asked. He didn't wait to find out if you would.
+LATER: That Friday the owner comes by, and she tells you Tunde's great with difficult customers. She says he always knows when to step away.
+END He steps away on his own now

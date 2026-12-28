@@ -1,0 +1,526 @@
+title: Witness
+id: witness
+region: occipital
+role: citizen
+level: 2
+minutes: 6
+skills: memory, judgment, candor, courage
+cast: officer(Officer Reyes: he uniform), man(Man with a lunch bag: he young dark coat), woman(Woman from the car: she blond), customer(Man from the phone store: he vest)
+set: street, dusk
+prop: pharmacy
+notes: Somebody is a little hurt in a car crash, and the wrong person may be blamed.
+logline: Something happens right next to you, and it's over in about four seconds. Now a cop wants to know exactly what you saw.
+before: You're on your way home, and you stopped for a second to look at your phone. It's almost dark, and there are a lot of people out. You don't know any of them.
+goal: You want to help whoever got hurt, and you want to get it right.
+principle: Say what you saw, and nothing else
+why: Every time you remember something, your brain puts it back together, and other people's questions and stories get mixed in. People can be totally sure and still be wrong, and that has sent innocent people to prison. Saying "I'm not sure" keeps the record clean.
+takeaway: "I don't know" can be the most helpful thing you say.
+mission: Think of somebody who served you today and describe them. For every detail, decide if you really saw it or you're guessing. Count the guesses.
+ifthen: When somebody asks me about something I only kind of saw | I'll tell them which part I saw
+---
+
+== start
+SPARE OFFICER
+rude stern: Okay. Let's keep it civil, all right?
+huh neutral: Sorry, say that one more time?
+nice warm: I appreciate that. Let's just stick to what you saw.
+ask neutral: I can't really get into that. I just need what you saw.
+joke amused: Ha. Okay. What did you actually see, though?
+off neutral: Let's stay on the guy, okay?
+quiet thoughtful: Take your time.
+--
+(wide)
+[sound buzz]
+> You're outside a pharmacy, reading a text about milk.
+[show runner right]
+> A man runs past on your right and bumps your arm. White sneakers, something dark, his left shoelace slapping the sidewalk.
+[sound brakes]
+[sound glass]
+[show crash back]
+[hide runner]
+> Then brakes, and a crash. When you look up, he's gone.
+LOOK 3 That was maybe four seconds. What could you swear to?
+* He bumped into you before the crash. ! @runner
+  = memory 3
+  # Hang on to that one. He was already past you when it happened.
+* He had a dark jacket on. @clothes
+  # He had something dark on. It could've been a jacket, or a sweater, or a bag. "Jacket" is the part you filled in.
+* You never saw his face. ! @runner
+  = memory 2, notice 1
+  # When you looked up, he was gone. That's good to know before somebody asks you what he looked like.
+* He was running away from the car. @crash
+  # That's how it looks now, because there's a crash and there's a guy who ran. But you never saw him anywhere near that car.
+* One of his shoelaces was untied. ! @sound
+  = memory 3
+  # You could hear it hitting the sidewalk. White sneakers, left one untied. You're sure about that.
+* He didn't even slow down. @body
+  # You felt one bump, and you were looking at your phone. If you can see him running off, your brain just made that up. Everybody's does it.
+--
+
+== shop
+[WOMAN enter]
+[WOMAN ground]
+> People come out to see what happened. The woman from the car sits down on the curb, holding her elbow. Her car door's hanging open.
+WOMAN afraid: My purse is gone. It was right there on the seat, and it's gone.
+[CUSTOMER enter]
+CUSTOMER excited: It was that guy! Black guy, red hat, he took it right out of her car! You saw the red hat, right?
+? He runs the phone store next door, and he was inside when it happened. He's asking you. What do you do?
+* "I had my phone out. What'd you see?" <ask>
+  ~ maybe, what else did you see | right, a red cap | yes that sounds right | he did, yeah | yeah I think so
+  = candor 2, memory 0; +listened, +video
+  CUSTOMER excited: Red hat, like twenty, twenty-five, and he had the purse under his arm!
+  > As he says it, you can kind of see the hat.
+  # A minute ago you didn't remember any hat. Now you do. That's how fast it happens.
+* "Don't tell me. I'll mix it up." <boundary>
+  ~ let's each tell the police separately | I don't want to discuss it before I talk to them | don't tell me what you saw | I wanna tell the cops what I saw first
+  = judgment 3, memory 2, courage 2; +told_off
+  CUSTOMER annoyed: Okay, jeez. I'm just trying to help.
+  # That was a little awkward, and it's exactly what you should do. Once you've heard his version, it's hard to tell which parts are yours.
+* "He didn't have a hat on." <confront>
+  ~ there was no cap | that's wrong, he had no hat | you're making that up
+  = courage 2, memory 1, judgment 1; +no_hat, +video
+  CUSTOMER annoyed: Yeah he did.
+  > Now you're both sure.
+  # You didn't see a hat. That's not the same as knowing he didn't have one. "I didn't see a hat" is the part you can swear to.
+* Leave him talking, and go look in her car. <act>
+  ~ I look for the purse | maybe it's still in there | I check the back seat | I look around the car
+  = judgment 2, courage 2; +looked_in, +curb
+  > There's nothing on the seat but glass. Somebody yells at you to get away from the car, so you do.
+  # Somebody had to check, and you're the only one who did. But you looked right where she said it was, and that's where everybody looks.
+* Go sit on the curb with her. <comfort>
+  ~ I check on her | I ask her if she's okay | I look for her glasses | I help her | go sit down next to the woman
+  = empathy 3, judgment 3, courage 2; +checked, +curb
+  WOMAN hurt: I'm okay. I just can't see anything. My glasses were on the dashboard.
+  # Somebody should've done that, and everybody else was busy talking about it. You also got away from the guy with the red hat story.
+--
+{video} -> video
+{curb} -> curb
+> He finds somebody else to tell, a guy with a dog. He holds out his arms to show him how big the purse was.
+-> top
+
+== video
+[show phone hand CUSTOMER]
+CUSTOMER excited: Look, I got it on camera. Look!
+> He's got his store's camera on his phone. It's black and white, and it points at the register. You can see the counter, and the door, and about a foot of sidewalk.
+> Somebody's legs go by, really fast. A few seconds later the whole picture shakes.
+CUSTOMER excited: See? That's him! That's the guy!
+? It's a pair of legs. What do you say?
+* "Play it again." <ask>
+  ~ one more time | can you go back | let me see it again | rewind it
+  = candor 1, memory 0; +cap, +mixed
+  > He plays it five more times, and every time he says "red hat." By the last one you can kind of see it.
+  # There's no hat in there. It's legs, and it's in black and white. But you kept looking, and he kept talking.
+* "What time does it say in the corner?" <ask>
+  ~ when does it shake | look at the clock on it | what time is that | go back to where it shakes
+  = notice 3, judgment 2, memory 1; +clock
+  > "I don't know, like six forty-one?" he says. He holds it closer. The legs go by at 6:41:07. The picture shakes at 6:41:11.
+  # He wanted you to look at the guy, and you looked at the time. The legs go by first. That's what you remember, too.
+* "Those are just legs, man." <honest>
+  ~ that's somebody's legs | you can't see anything | that could be anybody | there's no hat in that
+  = candor 3, judgment 2
+  CUSTOMER annoyed: Yeah, and they're his legs!
+  # You're right, and he's not gonna hear it tonight. At least you didn't start seeing a hat.
+* "The cops are gonna want that." <inform>
+  ~ save that for the police | don't delete it | give that to the cops | show that to the police
+  = judgment 2, candor 1; +posted
+  > "I already posted it," he says.
+  # They will, so that was a good thing to say. But he didn't wait for them. Now there's a video of some legs online, and it says "purse thief" on it.
+--
+[sound cardoor]
+[show policecar left]
+[OFFICER enter]
+[CUSTOMER back]
+(close OFFICER)
+[show book hand OFFICER]
+> The cop's got a notebook, and his name tag says Reyes. He looks at the phone, and he looks at you.
+OFFICER tired: He showed you the video? I wish people wouldn't do that.
+OFFICER neutral: So he's saying it was a red hat. Did you see a red hat?
+{listened} > The guy from the phone store's standing right behind you, and he's already nodding.
+{no_hat} > The guy from the phone store's standing right behind you with his arms crossed.
+?type "Did you see a red hat?" Reyes says. What do you tell him?
+* "Yeah. It was red." <comply>
+  ~ yes, he had a red hat | a red cap, yeah | I saw it | red, yeah
+  = memory 0, candor 0; +cap, +mixed
+  OFFICER relieved: That's great. That helps a lot.
+  # You're not lying. You really can see it now. But the first time you saw that hat was when he told you about it.
+* "He told me about the hat. I didn't see one." <honest>
+  ~ I only know about the hat from him | he's the one who said that | I heard about it, I didn't see it | that's his hat, not mine
+  = candor 3, judgment 3, courage 2; -cap, -mixed
+  CUSTOMER annoyed: I know what I saw!
+  OFFICER thoughtful: That's fine. Let's just do the parts you're sure about.
+  # That's really hard to do. By now you can almost see that hat. You went back and checked where it came from, and it came from him.
+* "I saw his shoes. White, and one was untied." <inform>
+  ~ white sneakers, left one untied | I can tell you about his shoes | he had white sneakers on | his shoelace was undone
+  = memory 3, candor 2; +white, -cap, -mixed
+  > Reyes stops writing and looks at you.
+  OFFICER surprised: You're sure it was untied?
+  YOU: Yeah, I could hear it hitting the ground.
+  # That's the best thing anybody's told him tonight. You didn't answer the part about the hat, though, so it's still in his notebook.
+{listened} * "I think so? It was really fast." <minimize>
+  ~ maybe | probably, yeah | it could've been | I think it was red
+  = candor 1, memory 0; +cap, +mixed
+  > He writes down "red hat."
+  # You meant "I don't know." He's got a notebook, though, and "I think so" looks just like "yes" in there.
+{no_hat} * "No hat. I'm positive." <confront>
+  ~ he had no hat on | definitely no hat | I'm sure he didn't have one | there was no hat, I'd swear to it
+  = courage 1, candor 1, memory 1; -cap, -mixed
+  CUSTOMER annoyed: I know what I saw!
+  > "Okay," Reyes says. "One hat, and one no hat."
+  # You never saw his head. You can swear that you didn't see a hat. You can't swear that he didn't have one.
+--
+-> radio
+
+== curb
+{looked_in} > The guy from the phone store is telling a guy with a dog about it now. In that version there's a logo on the hat. You go sit down on the curb.
+{looked_in} WOMAN hurt: I'm okay. I just can't see anything. My glasses were on the dashboard.
+> You're looking right at each other, and she can't tell. She's still holding her elbow.
+WOMAN anxious: I don't even know what happened. Something ran out, and I hit the brakes.
+WOMAN confused: Did you see somebody take it? Cause I didn't see anybody.
+? "Did you see somebody take it?" she says. What do you tell her?
+* "He says it was a guy in a red hat." <inform>
+  ~ the phone store guy saw somebody | some guy with a red hat took it | he thinks it was a black guy in a hat | that guy over there saw it
+  = candor 1; +cap, +mixed
+  > "A red hat," she says. She says it again, like she's trying to remember it.
+  # You told her who said it, and that's fair. But now it's in her head, too, and it's in yours again.
+* "No. I didn't see anybody take it." <honest>
+  ~ I didn't see that | no, I didn't | I never saw anybody by your car | nobody, I didn't see anyone
+  = candor 3, memory 2, judgment 1
+  > "Huh," she says. She thinks about that for a while.
+  # You didn't, and she didn't, either. That's two people who were actually out here.
+* "What was it that ran out?" <ask>
+  ~ was it a person | did you see a guy | a dog or a person | who ran out
+  = notice 2, judgment 1
+  WOMAN nervous: I don't know. A guy? Now I'm thinking it was a guy.
+  # That's a good question, and somebody should ask her. But she really didn't see it. You asked, so she started filling it in.
+* "Let's find your glasses first." <act>
+  ~ I look for her glasses | hang on, I'll look for them | where did they go, let me look | I'll check under the car
+  = empathy 3, judgment 2
+  > You look around for her glasses. It's too dark to see under the cars.
+  # She couldn't even see who she was talking to, so that came first. You didn't find them, but remember where you looked.
+--
+[sound siren]
+[show policecar left]
+[OFFICER enter]
+(close OFFICER)
+[show book hand OFFICER]
+> "Ambulance is on its way, ma'am," the cop says. He's got a notebook, and his name tag says Reyes. Then he looks at you.
+{cap} OFFICER neutral: The guy from the phone store says you saw a red hat, too.
+{cap} > You try to remember if you said that, or if he did.
+OFFICER tired: Everybody's telling me about a hat. What about his feet? Did you see what he had on his feet?
+-> feet
+
+== top
+[sound siren]
+[show policecar left]
+[OFFICER enter]
+[CUSTOMER back]
+(close OFFICER)
+[show book hand OFFICER]
+OFFICER warm: Somebody told me you saw the whole thing, so just tell me what he looked like while it's still fresh.
+?type His name tag says Reyes, and he's got a notebook out. What do you say?
+* "Six feet, maybe. Dark jacket. I only saw him from the back." <inform>
+  ~ he was tall and he took her bag | I give a full description | he robbed her and ran | twenties, I think, and he went toward the station
+  = memory 1, candor 1; +story, +mixed
+  OFFICER relieved: That's great. That helps a lot.
+  # You did say "maybe." But he was gone when you looked up. You never saw his back, and you don't know how tall he was. Your brain filled that in.
+* "He ran into me. That's about all I've got." <honest>
+  ~ it was really fast | I only saw something dark | dark clothes, that's all I'm certain of | I can tell you a couple of things but not his face
+  = candor 3, judgment 3, courage 2
+  > He waits. "And he had something dark on," you say.
+  OFFICER thoughtful: That's fine. Let's just do the parts you're sure about.
+  # It's not a lot, and it feels like you're letting him down. But it's true, so he can actually use it.
+* "The guy from the phone store saw him better than I did." <deflect>
+  ~ what'd everybody else say | what do you have so far | did anyone else see his face | ask the phone store guy
+  = candor 1, judgment 1, memory 0; +cap, +mixed
+  OFFICER neutral: I've got a Black male, twenties, red hat. Does that sound right to you?
+  > It kind of does, now that you've heard it.
+  # You were being modest. But he was inside when it happened, so you saw more than he did. And now you can't tell what you saw from what you just heard.
+* "Can I call you tomorrow? I wanna get it right." <wait>
+  ~ I need some time | can we do this later | let me go home and think about it | I don't want to get involved
+  = judgment 2, candor 1
+  OFFICER neutral: It's not gonna get better by tomorrow. Let's just do what you've got.
+  # It sounds like the careful thing to do. But he's right. By tomorrow you'd have the red hat in there, and everything you saw on the news.
+--
+
+== feet
+{story} OFFICER curious: You said six feet, but could he have been more like five eight?
+{story} > He could've been. You don't really know.
+{cap & !curb} OFFICER neutral: The guy from the phone store says you saw a red hat, too.
+{cap & !curb} > You try to remember if you said that, or if he did.
+{!curb} OFFICER neutral: Did you see what he had on his feet?
+? It was four seconds, and you were looking at your phone. What do you tell him?
+* "I think he was limping. One foot sounded different." <inform>
+  ~ he had a limp | something was wrong with his leg | he ran kind of funny | one of his feet sounded weird
+  = memory 1, candor 1; +limp
+  > He writes down "limp," and he puts a box around it.
+  # One foot did sound different, and that part's real. But what you heard was a shoelace, and you turned it into a limp.
+* "White. The expensive kind, with a red stripe." <inform>
+  ~ those fancy white ones | the type those guys wear | expensive sneakers | nice new white sneakers
+  = memory 2, candor 0; +white, +fancy
+  OFFICER curious: Expensive how?
+  > You don't know. You've got no idea why you said that.
+  # You saw white sneakers. You didn't see a stripe, or a price tag. You already had somebody in your head, and you dressed him.
+* "White sneakers. The left one was untied." <inform>
+  ~ white shoes with a loose lace | his lace was undone | white sneakers, left lace undone
+  = memory 3, candor 3, courage 1; +white
+  > Reyes stops writing and looks at you.
+  OFFICER surprised: You're sure it was untied?
+  YOU: Yeah, I could hear it hitting the ground.
+  # That's what it sounds like when you really saw something. It's a weird little detail, and nobody else has it.
+* "Sneakers. I'm not gonna guess the color." <withdraw>
+  ~ I'm not sure | sneakers, maybe | I couldn't say | sorry, I'm not much help
+  = candor 2, judgment 1, memory 0
+  OFFICER neutral: Okay, I'll just put that you're not sure.
+  # You were being careful, and he needs that. But you were sure about this one. You have to say what you do know, too.
+--
+
+== radio
+{story & !cap} > He reads it into his radio. "Male, six feet, dark jacket."
+{cap} > He reads it into his radio. "Black male, twenties, red hat, dark jacket. Two people saw him."
+{limp} > "And he might have a limp," he says into the radio.
+{white & !story & !cap} > He writes that down, and he underlines it.
+{!white & !limp & !story & !cap} > He closes the notebook on his finger and looks down the street.
+
+== purse
+[music tense]
+{curb} OFFICER neutral: And which way'd he go with the purse?
+{curb} HOLD 9 Reyes is waiting for you to point. Can you take a second and not guess? | You took a second, and you didn't point. | You pointed. | Point
+held:
+  = judgment 3, courage 2; +purse_ok
+  > You try to see a guy going down the street with a purse. You can't. And she just told you she didn't see anybody take it.
+  YOU: I never saw a purse.
+  OFFICER surprised: Wait, say that again?
+  # He asked which way, so it sounded like somebody had already seen the rest. You took a second, and you noticed that nobody did.
+left:
+  = judgment 0, memory 0; +pointed
+  YOU: Um, that way, I think?
+  > "Toward the station, got it," he says. He says it into his radio, and a police car goes that way.
+  # When you looked up, he was gone. You don't know which way he went, and you never saw a purse. But he asked, so it felt like you had to pick one.
+--
+{!curb} OFFICER neutral: And which hand did he have the purse in?
+{!curb} HOLD 9 Reyes is waiting for you to say left or right. Can you take a second and not guess? | You took a second, and you didn't guess. | You guessed. | Take a guess
+held:
+  = judgment 3, courage 2; +purse_ok
+  > You try to see his hands. You can't. And you try to see a purse, and you can't do that either.
+  YOU: I never saw a purse.
+  OFFICER surprised: Wait, say that again?
+  # The question made it sound like there was definitely a purse. You took a second, and you noticed that you never saw one.
+left:
+  = judgment 0, memory 0; +right_hand
+  YOU: Um, the right one, I think?
+  OFFICER neutral: Right hand, got it.
+  > It's in the report now.
+  # You never saw a purse. But Reyes asked which hand, so it felt like you had to pick one.
+--
+
+== lineup
+{curb & purse_ok & !cap} -> walks_up
+{purse_ok} > Before you can, his radio goes off.
+{pointed & looked_in} > You think about that seat, with nothing on it but glass. Then his radio goes off.
+{mixed} [sound cardoor]
+{mixed} OFFICER hopeful: Okay, they got a guy two blocks from here, and he matches what you gave me. Just tell me if that's him.
+{!mixed} OFFICER hopeful: We stopped a guy a couple blocks from here, so I'm gonna have him stand over there in the light and you just tell me if that's him.
+[MAN enter]
+[show bag hand MAN]
+(close MAN)
+{mixed} > Two cops walk him over with his hands behind his back. He's young, and he's Black, and he's got a dark jacket on. Somebody's carrying his lunch bag.
+{mixed} MAN afraid: I didn't take anything! I don't even know what you guys are talking about! I was just going to work!
+{!mixed} > He's young, and he's Black, and he's got a dark jacket on. He's holding a lunch bag, and he's keeping his hands where everybody can see them.
+{!mixed} MAN calm: I'm just trying to go to work, Officer. I start at seven, I already told the other guy that.
+-> that_him
+
+== walks_up
+[MAN enter]
+[show bag hand MAN]
+(close MAN)
+> Before you can, somebody walks up. He's young, and he's Black, and he's got a dark jacket on, and he's carrying a lunch bag. He's looking at the woman on the curb.
+MAN nervous: Is she okay?
+> "That's him!" the guy from the phone store yells. "That's the guy!"
+> "Sir, can you stay right there for me?" Reyes says. The young man stops. He puts his hands where everybody can see them, and he does it really fast.
+MAN calm: I just wanted to see if she was okay, I'm on my way to work.
+-> that_him
+
+== that_him
+{cap} > He doesn't have a hat. You catch yourself looking around for one.
+{pointed} > They found him two blocks down, right where you pointed.
+{curb} WOMAN afraid: Is that him? I can't see his face.
+{posted} > Somebody across the street looks at their phone, and then at him, and then at their phone.
+{listened} > "That's him," the guy from the phone store says, right behind you. "That's the guy."
+{no_hat} > "That's him! He must've ditched the hat," the guy from the phone store says.
+{told_off} [show phone hand CUSTOMER]
+{told_off} > The guy from the phone store's holding up his phone, filming all of it.
+{looked_in} > The guy from the phone store nods at you, like you two are on the same team.
+{white} > You told Reyes white sneakers. This guy's got black shoes on.
+{!white} > The young man's shoes are black.
+{limp} > He isn't limping.
+GUT say yes | say no | say you don't know | look at your shoes
+?key12 Reyes asks if that's the guy. Everybody's looking at you, and so is he. What do you say?
+* "Can he turn around? I only saw the guy from the back." <ask>
+  ~ let me see him from behind | can you have him walk | I need to see his back | ask him to turn
+  = judgment 1, candor 1; +picked
+  > The man turns around, with his hands up. From the back, he looks like a guy in a dark jacket. You look for a second too long. "Got it," Reyes says, and he writes something down.
+  # You were trying to be careful. But from the back, half this street looks like that. You didn't say no, so what got written down was "yes."
+* "I can't tell you that. I never saw his face." <honest>
+  ~ I don't know, I never saw his face | I'm not sure, and I won't guess | I can't identify anyone
+  = candor 3, judgment 3, courage 2
+  > Somebody behind you sighs.
+  OFFICER tired: Well, if you didn't see it, you didn't see it.
+  # Everybody there wanted you to say yes, and they were all staring at you. You told them what you actually had.
+* "I mean, I think so? It's the same kind of jacket." <comply>
+  ~ maybe | it might be him | that's him | yes, that's the guy | he looks similar
+  = candor 1, judgment 0; +picked
+  OFFICER relieved: That's good, that's really helpful.
+  # You meant "I don't know." But "I think so" gets written down as pretty much a yes.
+* "I don't know. The guy I saw ran past me before the crash, though." <inform>
+  ~ he ran by before the brakes | it was before the crash, not after | he couldn't have taken it, he was already gone | the order's wrong, he ran first
+  = candor 3, judgment 3, memory 3; +order
+  {purse_ok & !story & !cap} OFFICER suspicious: Before? You're sure it was before?
+  {purse_ok & !story & !cap & !clock} YOU: Yeah. He bumped into me, and then I heard the brakes.
+  {right_hand} OFFICER suspicious: Okay, but you just told me he had her purse in his right hand.
+  {pointed} > "Okay, but you just pointed," Reyes says. "You said he went that way with it."
+  {!right_hand & story} OFFICER suspicious: Okay, but you just gave me his height. Now you don't know?
+  {!right_hand & !pointed & !story & cap} OFFICER suspicious: Okay, but you told people you saw the red hat.
+  {limp & !clock} > "And you told me he had a limp," Reyes says. The young man walked over here just fine.
+  {fancy & !clock} > "And you told me there's a red stripe on his shoes," Reyes says. You both look down at the black ones.
+  {clock} YOU: It's on his video. The legs go by, and four seconds later it shakes. Look at the clock.
+  # That's the most important thing you've got, and nobody asked you about it. If he was already past you, he couldn't have taken anything out of her car.
+*! Nod a little, because everybody's waiting. <appease>
+  ~ I nod | I don't say anything | I guess so | I shrug
+  = judgment 0, courage 0; +picked
+  > It's a really small nod. Reyes writes down "yes."
+  # You weren't even saying it was him. You just wanted everybody to stop staring at you.
+--
+{picked} -> witness_two
+{order & purse_ok & !story & !cap & !limp & !fancy} -> bus
+{order & clock} -> bus
+-> car
+
+== bus
+[music hopeful]
+{clock} [hide book]
+{clock} [hide phone]
+{clock} [show phone hand OFFICER]
+{clock} > Reyes holds out his hand for the phone. He watches it twice, and this time he's not looking at the legs. "Huh," says the guy from the phone store.
+{!clock} > Reyes starts to write that down, and then he stops.
+{clock} [hide phone]
+> If the guy was already around the corner, how'd he take anything out of her car? Reyes gets down on the street with a flashlight and looks under her car.
+OFFICER amused: There's her glasses. And look at that, there's her purse.
+{right_hand} > "So there was no right hand," he says. "No," you say.
+{looked_in} > You were standing right on top of it.
+{checked} > You hand her the glasses. One side's cracked. She puts them on, and she looks at you. "Oh," she says. "Hi."
+{white} [show book hand OFFICER]
+{white} > "White sneakers," he reads from his notebook. Then he looks at the young man's black shoes for a while.
+[MAN exit]
+> They tell the young man he can go. He doesn't say thank you. You wouldn't either.
+OFFICER tired: I'd rather you tell me you didn't see it than make something up.
+LATER: The pharmacy's camera shows a guy with headphones on and no hat, running for the 14 bus. He ran right out in front of her car, and he never even knew it.
+END Nobody took her purse
+
+== car
+{took_back} [MAN turnback]
+{took_back} > They get him back out of the car.
+{white & !fancy} > Reyes looks at the young man's shoes, and then at his notebook. "White sneakers," he reads. "Huh."
+{fancy & !order} > Reyes looks at the young man's shoes. They're old, and they're black. He crosses something out.
+{fancy & order} > Reyes crosses something out.
+{limp & !order} > "Walk over there for me," Reyes says. The young man walks over there. He walks fine.
+{posted} > Two people take his picture while he's standing there.
+[MAN exit]
+> They keep the young man there for forty minutes, and then they let him go. He looks at the time and starts to run. Then he looks back at the police car, and he walks.
+{story & right_hand} > Reyes reads it all back to you. Six feet, dark jacket, and he had the purse in his right hand. The jacket's the only part you ever saw.
+{!story & right_hand & white} > Reyes reads it all back to you. White sneakers, and he had the purse in his right hand. You made up that last part.
+{!story & right_hand & !white} > Reyes reads it all back to you. It ends with the purse in his right hand. You made up that part.
+{pointed & white} > Reyes reads it all back to you. White sneakers, and he went toward the station with her purse. You made up that last part.
+{pointed & !white} > Reyes reads it all back to you. It ends with him going toward the station with her purse. You made up that part.
+{order & !right_hand & !pointed} > You tell Reyes again about the brakes. He says he'll put it in there. You can see him not putting it in there.
+> "If you think of anything else, call me," says Reyes, and he gives you his card.
+[WOMAN exit]
+[CUSTOMER exit]
+[OFFICER exit]
+{order} -> tow_truck
+
+== almost_home
+[set porch night]
+> You're home, taking out the trash, when it hits you. He ran into you, and then you heard the brakes. He was already gone when she crashed.
+{looked_in} > You looked right at that empty seat. You didn't look anywhere else.
+> You can still hear a siren. They're driving around looking for a guy with a purse.
+? It's twenty to ten, and Reyes's card is in your pocket. What do you do?
+* Write it all down, and call him in the morning. <wait>
+  ~ I'll do it tomorrow | I make a list of what I remember | I text myself about the brakes | I sleep on it
+  = judgment 2, memory 1
+  > You write down the brakes, and the bump, and the shoelace. You even put a time next to each one.
+  # Writing it down is a good idea. But they're out there looking for somebody right now, and whoever they stop next is gonna need it tonight.
+* Go back, and tell him in person. <act>
+  ~ I turn around | I walk back there | I go find Reyes | I go back to the pharmacy
+  = courage 2, judgment 2
+  > There's nobody there anymore, only her car. You look in the window. You don't look under it.
+  # You walked all the way back, and most people wouldn't. But he's been gone for a while, and he gave you a card with his number on it.
+* Call the number on his card. It's late, but call. <inform>
+  ~ I call Reyes | I tell him about the brakes | he ran past me before the crash | I call him right there on the steps
+  = memory 3, candor 3, judgment 1; +called_him
+  [OFFICER call]
+  YOU: Hey. Sorry, it's late. The guy ran past me before the crash.
+  OFFICER suspicious: Before? You're sure it was before?
+  YOU: Yeah. He bumped into me, and then I heard the brakes.
+  > It's quiet for a while. Then you hear him turn the car around.
+  # You were embarrassed, and it was late, and you called anyway. That's the most important thing you had, and now he's got it.
+* Call the phone store. He can walk over and tell them. <inform>
+  ~ I call the guy from the phone store | somebody there can tell the cops | they'll figure it out | I ask him to pass it on
+  = judgment 1, candor 1
+  > It rings and rings. They closed at nine.
+  # He's right next door, so that made sense. But they're closed, and he's the one who started with the red hat.
+--
+{called_him} -> called_back
+
+== tow_truck
+LATER: They look for a guy with a purse all night. The next morning a tow truck moves the car. Her glasses are under it, and so is her purse, and there's nothing missing.
+END It was under the car the whole time
+
+== called_back
+> "Stay on," he says. You can hear him walking, and then a flashlight clicks.
+OFFICER amused: There's her glasses. And look at that, there's her purse.
+{right_hand} > "So there was no right hand," he says. "No," you say.
+{pointed} > "So which way did he go?" he says. "I don't know," you say. "I never saw."
+{fancy} > "And no stripe," he says. "No stripe," you say.
+{limp} > "And no limp," he says. "No limp," you say.
+LATER: He tells you the young man was an hour late for work. It says "nobody took anything" in the report now, and it's got your name under it.
+END You called him back
+
+== witness_two
+[MAN turnaway]
+> They put him in the back of the police car. He says something to you through the window, and you can't hear it. He says it again.
+? Reyes is writing it up on the hood of the car. What do you do?
+* Go up to the window, and try to read his lips. <stay>
+  ~ I go over to him | I try to hear what he's saying | what's he trying to tell me | I look at him
+  = courage 2, judgment 1
+  > "Seven," he's saying. "I start at seven."
+  # You wanted to know what he was trying to tell you, and everybody else looked away. But Reyes is still writing, and what he's writing is "yes."
+* "It's not him. I'm sure." <confront>
+  ~ that's not the guy | let him go, it's not him | you've got the wrong person | I changed my mind, it isn't him
+  = courage 2, candor 1
+  > Reyes looks at you over his notebook. "Two minutes ago you thought it was," he says, and he keeps writing.
+  # You were trying to fix it, and that took guts. But you don't know that either, and now he's got two different answers from you.
+* Give Reyes your number, in case he's got more questions. <inform>
+  ~ here's my card | call me if you need anything | I leave my number | I tell him I can come in tomorrow
+  = candor 1, judgment 1
+  > He writes it down right next to the word "yes."
+  # You wanted to be helpful, and he said thank you. But the young man's sitting in that car because of something you already said.
+* "Cross out my yes." <own>
+  ~ I take it back, I'm not sure | I said yes, and I don't know | I made that up, I never saw his face | I was wrong, I don't know who it was
+  = candor 3, courage 3, judgment 1; +took_back
+  YOU: I don't know if it's him. I shouldn't have said that.
+  OFFICER tired: Well, if you didn't see it, you didn't see it.
+  > He crosses it out. It takes him a second to find the right line.
+  # That's a really embarrassing thing to say out loud, and it took about five seconds. Now nobody's holding him because of you.
+--
+{took_back} -> car
+[MAN exit]
+[OFFICER exit]
+{white} > You did tell Reyes "white sneakers." You keep thinking about those black shoes.
+{limp} > You did tell Reyes "limp." He wasn't limping when he walked over.
+{!white & !limp & video} > You never told Reyes about the sneakers. You think about that on the way home.
+{!white & !limp & !video} > You never told Reyes the sneakers were white. You think about that on the way home.
+{posted} > The video of the legs has eleven hundred likes by midnight. Somebody put the young man's picture next to it.
+{!video} LATER: They hold him for nineteen hours, until the pharmacy finds its video. It was some other guy with no hat on, running for a bus. Nobody took her purse. It was under the car. In the report, the phone store guy's Witness 1, and you're Witness 2.
+{video & !clock} LATER: They hold him for nineteen hours, until somebody looks at the clock on the phone store's video. The legs go by four seconds before the crash. Nobody took her purse. It was under the car. In the report, the phone store guy's Witness 1, and you're Witness 2.
+{video & clock} LATER: They hold him for nineteen hours, until somebody looks at the clock on the phone store's video. You already had. Nobody took her purse. It was under the car. In the report, the phone store guy's Witness 1, and you're Witness 2.
+END They had the wrong guy

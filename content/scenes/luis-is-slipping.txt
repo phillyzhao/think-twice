@@ -1,0 +1,293 @@
+title: Luis Is Slipping
+id: luis-is-slipping
+region: broca
+role: boss
+level: 2
+minutes: 5
+skills: candor, empathy, limits
+cast: luis
+set: office, evening
+notes: none
+story: Luis | 1
+logline: Luis works for you, and you like him. He just missed his third deadline in a row, and you're the one who has to say something.
+before: You run a small team, and Luis has been on it for six years. He takes care of Harlow, and they buy more from you than anybody else does. They build warehouses, and they can't put in the wiring until Luis sends them a plan of where all your machines go. Three in a row were late. Your boss, Gwen, keeps asking about it.
+goal: You want him to start getting things in on time, and you don't want him to quit or get fired.
+principle: Say what happened and what it caused
+why: Feedback helps when it's about the work, and it hurts when it's about the person. Say what happened, say what it caused, and then ask a real question. That gives somebody something they can actually fix.
+takeaway: You can tell your boss what's broken without telling her what's going on at somebody's house.
+mission: Think of one thing you've been hinting at. Say it to that person in one sentence, with a date or a number in it.
+ifthen: When my boss asks what's wrong with somebody on my team | I'll say what's wrong with the work, and start with my part
+---
+
+== start
+[show papers table]
+[show photo table]
+[show pills table]
+[show coffee table]
+[LUIS sit]
+[LUIS write]
+LUIS nervous: Hey, so before you say anything, they're getting it Thursday. Like a hundred percent, for sure, Thursday.
+SPARE LUIS
+rude hurt: Okay. Wow.
+huh confused: Sorry, what?
+nice relieved: Thanks. No, I'm good, I'm good.
+ask nervous: Um, I don't know. I'd have to check.
+joke nervous: Ha. Yeah. No, but seriously.
+off confused: Wait, are we still talking about the plan?
+quiet nervous: You're not saying anything. Is that bad?
+--
+> He means the plan for Harlow, your biggest customer. It was due Friday. He said Thursday the other two times, too.
+> It's 6:15 on Tuesday, and it's just you two. He's been sneezing all day, and he just made himself another coffee. He's filling out an invoice with a pen, and he doesn't stop to talk to you.
+LOOK 2 You're standing at his desk, and he's talking really fast. Why's that plan so late? What are the clues?
+* He's filling out an invoice with a pen. ! @papers
+  = notice 2, reasoning 1; +saw_invoices
+  # That's weird. The computer's supposed to do those now.
+* There's a bottle of pills next to his keyboard. @pills
+  # It's for his allergies. That's why he's been sneezing.
+* He just got a fresh coffee, and it's after six. ! @coffee
+  = notice 3
+  # You don't get one of those if you're about to go home to bed. He's got a long night ahead of him, and it isn't the plan he's working on.
+* He keeps writing the whole time he's talking. @hands
+  # He's in the middle of one. He'd have to start it over if he messed it up.
+* There's a family picture right by his screen. @photo
+  # That's him and his wife with Elias, who's six. He's got three kids, his daughter, his son Diego, and Elias. It's always been there.
+--
+? Harlow called you at four, and not him. Their guys have been sitting around for two days, because they can't start without that plan. It's the third late one in a row. What do you say to him?
+* "Luis, this is like the third one, and their guys just sat around for two days." <honest>
+  ~ you've missed three deadlines | that's three in a row and it cost them two days | harlow couldn't work for two days | luis this is like the third time | they were just sitting there waiting for us
+  = candor 3, limits 2; luis +0; +clear
+  [LUIS headdown]
+  LUIS embarrassed: Wait, two days? I didn't... nobody told me they were just sitting there.
+  # He can't argue with a number, and you didn't call him anything. He also didn't know about the two days.
+* "Okay, Thursday. So what do you need from me to make that happen?" <ask>
+  ~ ok thursday, how can I help | what can I do to help you get it done | is there anything you need | sounds good, let me know what you need | how can I make it easier
+  = empathy 2; luis +1; +okayed
+  LUIS relieved: Nothing! No, I'm good. I got it.
+  # He's said Thursday three times now, and this time you said okay. He still thinks it's just a little late.
+* "Did something happen? Cause this isn't like you at all." <ask>
+  ~ what's going on with you | are you okay | is everything alright | is something wrong | hey is everything ok at home
+  = empathy 3, candor 1; luis +0; +asked
+  LUIS suspicious: Why, did somebody say something?
+  # You like him, and he can hear that. But you didn't say what it's about, so now he's trying to guess who complained.
+* "You said Thursday last time, and you said it the time before that, too." <confront>
+  ~ that's what you said last time | you always say thursday | I've heard that before | you've told me that twice already
+  = candor 2; luis -1
+  LUIS embarrassed: I know. I know. But like, for real this time.
+  # So now he's promising even harder. You told him he keeps saying it. You didn't tell him what it did to Harlow.
+--
+
+== specs
+{asked} YOU: No. The Harlow plan's late again.
+{okayed} > He goes back to his screen. Then he looks up, because you're still standing there.
+{!asked} LUIS annoyed: And they keep changing it on me. Every time I'm almost done they go and change something else.
+{asked} LUIS annoyed: Oh. That. No, that's them, they keep changing it on me. I'll be almost done, and then they change something.
+> You looked that up before you came over here. They changed it one time. It was a door.
+? He just blamed Harlow, and that's not it. What do you say?
+{saw_invoices} * "What's with all the invoices?" <ask>
+  ~ why are you doing invoices | what are all those papers | why are you filling those out by hand | what's that stack | isn't the computer supposed to do those
+  = perspective 3, empathy 2; luis +2; +reason
+  LUIS thoughtful: Honestly, it's the invoices, because the new system doesn't send them, so I've been doing every single one by hand and it's like four hours a night.
+  # You could've argued about Harlow for ten minutes. The real answer was sitting on his desk.
+{!saw_invoices} * "What's taking so long, though?" <ask>
+  ~ what's been taking the most time | what are you working on at night | where's the time going | what's slowing you down | so what's the holdup
+  = perspective 3, empathy 1; luis +1; +reason
+  LUIS thoughtful: Honestly, it's the invoices, because the new system doesn't send them, so I've been doing every single one by hand and it's like four hours a night.
+  # It came out kind of annoyed. But it's a real question, and nobody had asked him that yet.
+* "They changed it one time, though, cause I looked it up." <confront>
+  ~ that's not true | they only changed it once | no they changed it one time | I checked and it was just the one change
+  = candor 2; luis -1; +dates
+  LUIS embarrassed: Really? Because it felt like way more than that.
+  # Well, now you both know who's right. You still don't know why the plan's late.
+* "Next time they change something, send them to me, and I'll deal with it." <fix>
+  ~ I'll talk to harlow for you | tell them to call me | let me handle harlow | just forward it to me next time | I'll tell them to stop changing stuff
+  = limits 2, empathy 1; luis +1; +send_me
+  LUIS relieved: Really? Okay. Yeah, no, that'd be great.
+  # That's generous, and he's happy. It only happened once, though, so you just fixed something that isn't broken.
+* "Was it the door again?" <ask>
+  ~ yeah they're the worst | fair enough | yeah that's on them | ugh, harlow | that's so annoying | yeah, they can be a lot | is this about the door
+  = empathy 1; luis +1; +agreed
+  LUIS relieved: Right? It was such a mess, and I kept telling them that.
+  # It was one door, and that was a while ago. Now you're both mad at Harlow, which feels kind of nice, and the plan's still late.
+--
+
+== four
+(close LUIS)
+[LUIS sit]
+[music tender]
+{reason} > He puts the pen down. Then he looks around to make sure the cleaning people can't hear him.
+{dates} > He looks it up on his screen. It was one time. After a while he looks around to make sure the cleaning people can't hear him.
+{send_me} > You're both quiet for a second, and you don't leave. Then he looks around to make sure the cleaning people can't hear him.
+{agreed} > He tells you the whole story about the door. You don't leave. After a while he looks around to make sure the cleaning people can't hear him.
+LUIS tired: So, um, my mother-in-law moved in with us in March and she's got dementia. And she gets up in the middle of the night and tries to go home, like to a house they sold years ago, so I'm up with her at four.
+{!reason} LUIS tired: And then we got this new invoice system and it doesn't send them, so I'm doing all of those by hand too, and it's just been a lot.
+LUIS nervous: I wasn't gonna say anything, because the last guy who asked for different hours, they let him go like a month later.
+LUIS embarrassed: And you're the one who picked the invoice thing, so I was like, okay, I'll just do them myself.
+?type He's up with her at four, and he does invoices half the night. What do you say?
+* "Okay, give me the invoices." <fix>
+  ~ I'll do the invoices | hand me the stack | let me take those | I'll take the invoices off you | you're not doing invoices anymore | you shouldn't have to do those, I'll take them | I'll get the system fixed and do them till then | give me that whole pile
+  = limits 3, empathy 2; luis +2; +took
+  [hide papers]
+  LUIS surprised: What? No. There's like eighty of them.
+  > You take the whole stack. It's really heavy.
+  # You can't do anything about four in the morning. You can do something about the invoices.
+* "Does anybody else here know about this?" <ask>
+  ~ who else knows about this | did you tell anybody else | does anybody here know | have you told anyone at work
+  = empathy 2, perspective 2; luis +2; +trusted
+  LUIS relieved: Can it just be you for now?
+  YOU: Yeah. Of course.
+  # He's scared of what happens when people find out, and now he knows it stops with you. He's still doing eighty invoices tonight.
+* "What if you came in at ten for a while?" <fix>
+  ~ you could start later | come in later for a while | let's change your hours | take some time off | take a few weeks off | take all the time you need | take as long as you need
+  = empathy 2; luis -1; +ten
+  LUIS nervous: No, no. That's what the last guy asked for.
+  # It's a really nice offer, and on another day it'd be the right one. But he'd just told you what happened to the last guy who got different hours.
+* "How come you didn't tell me in March?" <blame>
+  ~ why didn't you say something | you should have told me | I could have helped | why didn't you just tell me | you should've said something | I wish you'd told me sooner | why am I only hearing about this now
+  = candor 1; luis -1; +sooner
+  LUIS embarrassed: Yeah, no, I know. I know. Sorry.
+  # You really wanted to know. But he'd just told you why he didn't, so all he heard was that he should've.
+--
+
+== trouble
+(two LUIS)
+{took} > You've got all eighty invoices under your arm now. He keeps looking at them.
+{ten} > He looks over at the door again. Then he pulls the next invoice off the stack.
+{sooner} > He starts straightening up his desk. He says sorry one more time.
+{trusted} LUIS thoughtful: And what about the work stuff, am I in trouble?
+{sooner} LUIS embarrassed: I should've told you, though. So am I in trouble, or...?
+{!trusted & !sooner & far_luis} LUIS cold: You can just say it. Am I in trouble?
+{!trusted & !sooner & !far_luis} LUIS nervous: So am I in trouble, or...?
+> There's an old Harlow hat hanging on his lamp. They gave it to him his first year with them.
+? Your boss, Gwen, asked you about him twice this week. She said one more late one, and it goes to her boss. "Am I in trouble?" he says. What do you tell him?
+* "Not with me, no." <comfort>
+  ~ no, of course not | you're fine | not at all | no, don't worry about it | nah we're good | not with me, you're doing the best you can
+  = empathy 2; luis +1; +fine
+  LUIS relieved: Good. Good, because I was worried about that.
+  # Every word of that is true. But he asked if he's in trouble, and what he heard was no.
+* "I don't know yet. I'll tell you as soon as I do." <comfort>
+  ~ I'm not sure | I don't know | not sure yet | I'll let you know | I honestly don't know | hard to say right now
+  = empathy 1; luis +1; +fine, +tonight
+  LUIS relieved: Yeah. Okay. Yeah, thank you.
+  # It sounds honest, and he thanked you for it. But you do know. Gwen told you twice this week.
+* "Yeah. One more late one, and I can't help you." <honest>
+  ~ yeah, a little | I mean, kind of | not yet, but it's close | if the next one's late I can't help you | yes, it's serious | gwen's asking about you, so kind of | if the next one's late, it's not up to me anymore
+  = candor 3, limits 2; luis -1; +straight
+  LUIS hurt: Okay. Wow. So I probably shouldn't have said anything.
+  YOU: No, I'm glad you did. What can you really get done by Friday?
+  LUIS thoughtful: Like, definitely definitely? I guess the first half.
+  # He's hurt, and he's not going to like you much tonight. But he knows how close it is, and nobody else was going to tell him.
+* "What if somebody else took Harlow for a month?" <fix>
+  ~ I'll give it to someone else for now | let me move harlow to somebody else | what if I take harlow off your plate | bram could cover harlow for a while
+  = empathy 2, limits 1; luis -2; +offered
+  LUIS hurt: I've had Harlow for like six years.
+  YOU: Okay. Okay, you keep it.
+  # You wanted to give him a break. But he's got their hat on his lamp, so it felt like you were taking them away from him.
+--
+
+== gwen
+{fine & !tonight} > He starts packing up his bag. He looks better than he has all week.
+{tonight} > He starts packing up his bag, and he keeps looking at your face.
+{straight} > He writes "first half, Friday" on his hand.
+{offered} > He turns his chair a little, so he's between you and his screen.
+[sound buzz]
+[show phone table]
+> Your phone lights up on his desk, and you both see it. It's Gwen. "Did you talk to Luis? What's going on with him? Hollis is in my office, and he wants to give Harlow to Bram."
+> Hollis is her boss. Bram runs the team next to yours.
+GUT cover for him | cover for me | tell her everything | don't answer
+?key Luis is watching you pick up the phone. What do you write back to Gwen?
+* "he's got a lot going on at home, can he get two weeks before anybody does anything" <defend>
+  ~ it's family stuff | his mother-in-law's sick and he's up all night | he's having a hard time at home | he's dealing with a sick relative | tell her about his mother in law | he's going through something personal | family stuff, give him a break | he's fine, just needs some time, stuff at home
+  = empathy 1; luis -3; +leaked
+  LUIS shocked: Wait, did you just tell her?
+  {trusted} > Five minutes ago he asked if it could just be you, and you said of course.
+  # You wanted her to go easy on him. But that half of it was his. The half that was yours, the invoice thing, you left out.
+* "it's the invoice system, it doesn't send anything, so he's doing them all by hand" <inform>
+  ~ the new system's broken | we have a system problem, he's been doing invoices by hand | the invoice thing doesn't work | it's the system I picked, it doesn't work | tell her the invoice system is broken | the system I bought is broken and he's stuck doing it manually
+  = candor 3, limits 3; luis +3; +owned
+  > She writes back right away. "Isn't that the one you picked?"
+  > You type, "Yep."
+  LUIS surprised: You didn't have to tell her that.
+  {!straight} YOU: It's true. What can you really get done by Friday?
+  {!straight} LUIS thoughtful: Like, definitely definitely? I guess the first half.
+  # That one cost you something. But now it can get fixed, and nobody at work is talking about his mother-in-law.
+* "honestly that's on me, I should've checked in with him back in april" <own>
+  ~ it's my fault | I dropped the ball | I should have caught it sooner | blame me, not him | I'll do better with him | it's my fault, not his | I should've been checking in with him more | I didn't manage this well
+  = limits 2, candor 1; luis +1; +noble
+  > She writes back, "OK. But what's wrong?" You don't really answer that.
+  LUIS confused: Checking in about what?
+  # You took the blame, and it sounds really good. Nobody knows what's broken, though, so nobody's going to fix it.
+* "harlow keeps changing stuff on him, that's why it's late" <lie>
+  ~ it's harlow's fault | harlow keeps changing it | the customer keeps changing things | harlow won't stop changing stuff | blame harlow
+  = calm 1; luis +0; +blamed_harlow
+  > "I asked Harlow," she writes. "They said they changed one door."
+  LUIS embarrassed: I mean, yeah, it was one time.
+  # You were sticking up for him, and you both know it isn't true. Now Gwen knows it, too, and she's wondering what else isn't.
+* "yeah we talked, and harlow gets the first half of it on friday" <inform>
+  ~ he's sending half on friday | it's handled, half by friday | half by friday, the rest next week | we've got a plan, first half friday | harlow gets half on friday
+  = limits 2, candor 1; luis +0; +promised
+  {straight} LUIS neutral: Yeah. Half. I can do half.
+  {!straight} LUIS nervous: Half by Friday? Yeah, I can do that.
+  # You kept his family out of it, and you kept yourself out of it, too. She's going to think the whole thing was Luis.
+--
+{leaked} -> closed
+{owned & !fine & !sooner} -> told
+{owned} -> half
+{took} -> half
+-> fourth
+
+== told
+[set office day]
+[music hopeful]
+[LUIS wave]
+> It's Friday, 3:40 p.m. The first half goes out to Harlow, right when he said it would.
+LUIS amused: So the computer guy came by about the invoices and it was one checkbox! I've been doing that by hand since April and it was literally one checkbox.
+> It was your system, so yesterday you had to go upstairs and tell Hollis about the checkbox. He laughed for a really long time. Harlow stays with Luis.
+{clear} > Luis called Harlow himself and said sorry about those two days. You didn't ask him to do that.
+{!clear} > Harlow told Luis their guys sat around for two days. He asks you why you didn't say so.
+{send_me} > Harlow changed one more thing on Thursday. He sent it straight to you, like you said, and it took you all afternoon.
+{agreed} > He also told Harlow you both think they change stuff too much. You had to call them about that.
+LUIS nervous: So the second half's gonna be like a day late. I figured I should just tell you now.
+> He's never done that before.
+END He told you before you had to ask
+
+== half
+[set office day]
+[LUIS sit]
+> It's Wednesday. He got the first half out to Harlow on Friday, right on time.
+{owned} LUIS amused: So the computer guy came by about the invoices and it was one checkbox! I've been doing that by hand since April and it was literally one checkbox.
+{owned} > It was your system, so you're the one who had to tell Hollis about the checkbox.
+{!owned} > You've been doing the invoices all week. You were here till eleven last night. Gwen still doesn't know the system's broken.
+{noble} > She asks you every morning if you're checking in with him.
+{promised} > You told her it was handled, so now she's asking you where the rest of it is.
+{blamed_harlow} > Gwen doesn't ask you about it anymore. She calls Harlow and asks them.
+> The second half was due yesterday, and nobody's said anything. So you ask him about it.
+{sooner} LUIS embarrassed: Oh. Yeah, no, I know. I should've told you sooner. I know.
+{fine & !sooner} LUIS confused: Wait, was that a big deal? I thought we were good.
+{!fine & !sooner} LUIS nervous: It's almost done. I was just about to come tell you.
+{fine & !sooner & !tonight} > You did kind of tell him that.
+{fine & !sooner & tonight} > You said you'd tell him as soon as you knew. You already knew.
+END You still have to ask him
+
+== fourth
+[set office day]
+[LUIS headdown]
+> Thursday comes, and Harlow doesn't get anything. Friday comes, and they still don't. This time they call Hollis.
+{fine} LUIS hurt: You didn't say it was this bad. Like if I knew it was this bad I would've done something.
+{!fine} LUIS hurt: I know. I know. I was trying, I just didn't know how to tell you I wasn't gonna make it.
+{!clear} > He still doesn't know that Harlow's guys sat around for two days last week. You never told him.
+{promised} > He was up till two doing invoices again. You told Gwen there was a plan. You didn't tell her the system's broken.
+{noble} > He was up till two doing invoices again. You told Gwen it was your fault. You didn't tell her what was.
+{blamed_harlow} > He was up till two doing invoices again. You told Gwen it was Harlow's fault. Harlow told her it was one door.
+> On Monday, Harlow's folder is on Bram's desk. You go over to say something about it.
+[remember lost_harlow]
+LUIS numb: No, it's fine. He'll be good at it.
+END He missed the fourth one too
+
+== closed
+[set office morning]
+[LUIS turnaway]
+> Gwen's nice about it. The next morning she stops at his desk and says, "I'm so sorry about everything at home." There are five people standing there.
+> By lunch, three of them have asked him what's going on. You go over to see how the plan's coming.
+LUIS cold: You'll have it Friday, you don't have to check on me.
+LATER: He gets it in on Friday, and the one after that, too. When you ask him how things are at home, he says, "Good. Everybody's good."
+END He doesn't tell you anything anymore

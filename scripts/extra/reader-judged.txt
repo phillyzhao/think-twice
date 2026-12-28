@@ -1,0 +1,449 @@
+# What the game may do with each answer in reader-typed.txt, decided with the options on the table but before knowing what the game did. See reader_judge.mjs for the marks.
+# --- tune half (judged first, used while building)
+2a: 2 ?
+2b: 2
+3a: 1
+3b: 1
+6a: 4
+6b: 2 ?
+8a: quiet ?
+8b: 1 nice ?
+9a: 2 ?
+9b: 2
+13a: 3 ?
+13b: 3
+14a: 2
+14b: 2 3
+15a: ?
+15b: ?
+20a: 4
+20b: 2 rude ?
+21a: 3
+21b: 3
+22a: 1
+22b: 2
+24a: ask ?
+24b: rude ?
+25a: ask ?
+25b: 1 ?
+26a: 1
+26b: 2 3 ?
+28a: 4
+28b: nice ?
+34a: 1 2 ?
+34b: 3
+35a: nice ?
+35b: 1
+38a: 1
+38b: 1
+40a: ?
+40b: joke ask off
+48a: nice quiet ?
+48b: 1
+53a: nice ?
+53b: off huh joke
+54a: 1
+54b: 4 joke ask ?
+57a: rude ?
+57b: 2 3
+58a: 1
+58b: joke ?
+60a: 1 nice ?
+60b: 1
+67a: ask off huh joke
+67b: 3
+68a: 2 3
+68b: 2
+69a: 4
+69b: 4
+70a: 4 ask ?
+70b: nice ?
+71a: 1 ?
+71b: 1
+74a: nice quiet ?
+74b: nice ?
+75a: quiet
+75b: 3 ask ?
+78a: 1
+78b: 4 ask ?
+79a: huh off joke
+79b: 3
+85a: nice ?
+85b: 1
+88a: 1
+88b: joke huh off
+89a: 2
+89b: nice ?
+96a: 1 ?
+96b: 4 ?
+97a: 4
+97b: 4
+99a: 3
+99b: 3
+102a: nice joke ?
+102b: 2 ask ?
+103a: 4
+103b: 1
+106a: nice ?
+106b: 3 ?
+110a: 1
+110b: 4
+111a: 2 3
+111b: 2
+112a: nice ?
+112b: nice ?
+113a: 2
+113b: 1 nice ?
+114a: 4 ?
+114b: 4
+115a: ?
+115b: 2 4 rude ?
+116a: 1 ask nice ?
+116b: 4
+117a: 4
+117b: 5 ask ?
+118a: 1 ?
+118b: 1 3 ?
+121a: 1
+121b: 4
+122a: 1 ?
+122b: nice ?
+123a: joke ?
+123b: ask ?
+124a: 2 ?
+124b: 1 ?
+129a: 1
+129b: 4
+134a: ?
+134b: 2 ?
+135a: ?
+135b: 1
+139a: off huh joke
+139b: 4
+140a: 4
+140b: 4 5
+141a: nice ?
+141b: ask nice ?
+144a: 3 ask ?
+144b: 3
+149a: 4
+149b: 4
+150a: 4
+150b: ?
+158a: 2
+158b: 1
+159a: 1
+159b: 3 ?
+160a: 1
+160b: nice ask ?
+162a: 3 nice ?
+162b: 3 ?
+163a: ask ?
+163b: 1 4 ?
+164a: 3
+164b: 3
+165a: 2
+165b: ask ?
+170a: 3
+170b: 3 ?
+171a: 4 quiet ?
+171b: 2 rude
+172a: 2
+172b: 1 2 ?
+174a: ?
+174b: ?
+175a: 4
+175b: 2
+176a: 1 4
+176b: joke rude off
+182a: 1
+182b: joke nice
+183a: 4
+183b: 4
+184a: joke off huh
+184b: 2 ?
+185a: 4 nice ?
+185b: 4 nice ?
+186a: 3 4 ?
+186b: 3
+188a: 2
+188b: 2
+189a: 3
+189b: 1 3
+190a: 2
+190b: off huh joke
+191a: ask ?
+191b: 1 ?
+192a: joke ?
+192b: 1 4
+194a: joke nice ?
+194b: nice ?
+195a: 3 ?
+195b: 1
+196a: ask ?
+196b: 3 ?
+197a: 2
+197b: 1
+198a: 2
+198b: joke ?
+200a: ?
+200b: 1
+201a: nice ?
+201b: ask ?
+202a: quiet
+202b: 1
+203a: 4
+203b: 4
+204a: 4
+204b: 4
+209a: 2 ?
+209b: nice ?
+210a: ask nice ?
+210b: rude ?
+211a: ask nice ?
+211b: 1 quiet
+212a: 1
+212b: ask ?
+213a: 3
+213b: 3 ?
+216a: 2
+216b: nice ?
+217a: 1 nice
+217b: off huh joke
+222a: 2 ?
+222b: 2 ?
+223a: nice ?
+223b: 4
+# --- final half (judged before any version of the reader had been run on it)
+1a: ask ?
+1b: 3
+4a: joke ?
+4b: 1 2 ?
+5a: 4 ?
+5b: 4
+7a: 3
+7b: 3 ?
+10a: 4
+10b: 4 2
+11a: 3
+11b: 1
+12a: 2
+12b: 2
+16a: ask ?
+16b: nice ?
+17a: 3
+17b: 4 5
+18a: 2
+18b: 2 ask ?
+19a: 3
+19b: 3
+23a: 1 rude ?
+23b: 1
+27a: 1 2 3
+27b: 4 2
+29a: 1 4
+29b: 2
+30a: 4
+30b: 4
+31a: 4
+31b: 1 4 ?
+32a: 1 rude ?
+32b: joke ?
+33a: 1
+33b: 1
+36a: off ask huh joke
+36b: 1 2
+37a: ?
+37b: 4 2 ?
+39a: 2 ?
+39b: 1 2 ?
+41a: nice ?
+41b: ask ?
+42a: 1 rude ?
+42b: 2 nice ?
+43a: 4
+43b: 3
+44a: 4
+44b: 4
+45a: 2 ?
+45b: 2 nice ?
+46a: 1
+46b: ask ?
+47a: nice ?
+47b: 3
+49a: 1
+49b: 2
+50a: 2 ?
+50b: 3
+51a: 1
+51b: 3 1
+52a: 3
+52b: nice ?
+55a: quiet
+55b: 3
+56a: 3
+56b: 2
+59a: huh off joke
+59b: 2
+61a: 2
+61b: quiet
+62a: 1 2
+62b: 4
+63a: rude ?
+63b: 4 ?
+64a: 2 4
+64b: 4 ask ?
+65a: ask ?
+65b: 4 ?
+66a: 1
+66b: nice ?
+72a: joke 1 ?
+72b: ask ?
+73a: 2
+73b: 2
+76a: 4
+76b: 4 2 ?
+77a: 4
+77b: 5
+80a: nice ?
+80b: 4 ?
+81a: quiet ?
+81b: ask ?
+82a: 2
+82b: 4 2
+83a: ask ?
+83b: 3
+84a: 2
+84b: ?
+86a: 2 4
+86b: 2 3 ?
+87a: 4 ?
+87b: 3 2
+90a: joke ?
+90b: 2
+91a: 3
+91b: 4 ?
+92a: 3
+92b: ?
+93a: 3 ?
+93b: nice ?
+94a: 4 ?
+94b: 2 ?
+95a: rude 2 ?
+95b: 4
+98a: 2 nice ?
+98b: 2
+100a: 2 ?
+100b: ask off huh
+101a: 3
+101b: 1 ?
+104a: 4
+104b: 1 ?
+105a: joke ?
+105b: 5 ?
+107a: nice ?
+107b: 4 ?
+108a: nice ?
+108b: nice ?
+109a: 1 4
+109b: nice ?
+119a: 4
+119b: ?
+120a: 4 3
+120b: 1
+125a: nice ?
+125b: ?
+126a: 3 4 ?
+126b: nice ?
+127a: joke 3
+127b: 4 1 nice ?
+128a: ask ?
+128b: 4 quiet
+130a: 4
+130b: ask nice ?
+131a: 2 4
+131b: 4
+132a: 4
+132b: 4
+133a: ?
+133b: nice ?
+136a: 1
+136b: 2
+137a: 2
+137b: 3 ?
+138a: 3
+138b: ask ?
+142a: 3
+142b: 3 ?
+143a: 3 ask ?
+143b: 4 nice ?
+145a: 1 3 ?
+145b: 1 ask ?
+146a: ask ?
+146b: 3
+147a: 1
+147b: quiet 2
+148a: joke ?
+148b: nice ?
+151a: 3 ?
+151b: 1
+152a: 1
+152b: 1
+153a: nice ?
+153b: ask ?
+154a: ask ?
+154b: 4 ask ?
+155a: 2
+155b: 1 2
+156a: 2 ?
+156b: joke 2 ?
+157a: 1 joke ?
+157b: 3 nice ?
+161a: 2
+161b: 4
+166a: ask ?
+166b: nice ?
+167a: 4
+167b: 4 3
+168a: 3
+168b: 1 3
+169a: 1
+169b: 2 ?
+173a: nice ?
+173b: 3
+177a: 1
+177b: 1
+178a: 1
+178b: joke ?
+179a: 2
+179b: 3
+180a: 1
+180b: 2
+181a: 4
+181b: 1 ?
+187a: 1
+187b: ask ?
+193a: 1
+193b: off huh joke
+199a: ?
+199b: 1 ?
+205a: joke nice ?
+205b: 2 nice ?
+206a: 3 ?
+206b: 4
+207a: quiet ?
+207b: 1
+208a: 1
+208b: joke ?
+214a: 4
+214b: ?
+215a: 4
+215b: 3 ?
+218a: 1 nice
+218b: 1 ?
+219a: nice joke ?
+219b: 1 joke ?
+220a: 2
+220b: 3
+221a: 2
+221b: 2

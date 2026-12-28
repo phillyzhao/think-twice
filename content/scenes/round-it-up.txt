@@ -1,0 +1,395 @@
+title: Round It Up
+id: round-it-up
+region: orbital
+role: colleague
+level: 3
+minutes: 6
+skills: candor, courage, number, judgment
+cast: gwen
+set: bossoffice, evening
+notes: Pressure to falsify a safety number.
+whatif: In this one, you test emergency buttons for older people.
+logline: A few too many of the buttons failed, and they ship on Friday. Your boss wants you to write down a number that passes.
+before: Somebody falls, they press the button, and help comes. That's all it has to do. You check a few hundred out of every batch, and you put your name on the report. Eighty-four thousand of them are supposed to go out on Friday. You've worked for Gwen for four years, and you like her.
+goal: You want the people who are buying these to get the real number, and you'd like to still have a job on Monday.
+principle: Say who's behind the number
+why: A tiny number is easy to let go, because nobody can see the people in it. So say who doesn't know yet, bring another way to make the deadline, and write it down. A tired boss can say yes to that. The real number also lets the people on the other end do something about it.
+takeaway: Point one percent was eighty-four people.
+mission: Pick one percentage you pass along at work. Find out who or what it's actually counting.
+ifthen: When somebody asks me to change a number | I'll say who it's about and offer another way to make the deadline
+---
+
+== start
+[GWEN stand]
+SPARE GWEN
+rude cold: Okay. It's late. Let's not do that.
+huh confused: What?
+nice tired: Thanks. I'm fine. I just want to go home.
+ask tired: I don't know. Nobody's told me.
+joke tired: Ha. I can't tonight. I really can't.
+off confused: What does that have to do with Friday?
+quiet nervous: What? Don't look at me like that.
+--
+GWEN neutral: Hey, last thing and then I'm out of here. What'd we end up with on the fail rate?
+YOU: Two point six.
+> You test the emergency buttons older people wear around their necks. 2.6 percent of these don't work, and the contract says 2.5, tops.
+GWEN tired: That's fine, just round it. Like, just put two point five.
+[sound buzz]
+[show phone table]
+> She's got one arm in her coat when her phone lights up on the desk. It says HOLLIS. That's her boss. She turns it over.
+? Gwen just asked you to write down a number that isn't true. What do you say?
+* "I already put two point six." <inform>
+  ~ it's in the report already | I wrote it down this morning | the real number's in there | it already says two point six
+  = candor 2, courage 1; gwen +0; +already_put, +phone
+  GWEN neutral: So take it out and put two point five.
+  # You were hoping that'd be the end of it. It's true, and it's a pretty quiet way to say no, so she didn't hear a no.
+* "This is a safety report, Gwen. People go to jail for that." <confront>
+  ~ that's fraud | are you asking me to lie | this is illegal | we can't change a safety number
+  = candor 2, courage 2; gwen -2; +jail
+  GWEN cold: Can you keep your voice down? It's like one decimal, I'm not asking you to rob a bank.
+  # You might be right. But now she's defending herself, and you need her to be thinking about the buttons.
+* "This is Hollis, isn't it?" <ask>
+  ~ is that him again | did hollis tell you to ask me that | is this coming from hollis | who wants it rounded | is that you or is that upstairs
+  = candor 2, courage 2, judgment 2; gwen +0; +hollis_calls, +phone
+  > His office is right upstairs, and she looks up at the ceiling for a second.
+  GWEN tired: He didn't tell me to do anything, he's just called me like three times today to make sure we're good for Friday.
+  # You didn't argue with her about the number. You asked about the phone. Now you both know who wants it to be two point five.
+* "If you round it, it's three." <joke>
+  ~ rounding gets you three | two point six rounds to three | technically that's three
+  = candor 3, calm 2; gwen +1; +three
+  GWEN amused: Ha ha, very funny. I've been here since like seven this morning.
+  > But she takes her arm back out of the coat.
+  # That was a no, and nobody had to raise their voice. You still don't know why she's asking, though.
+--
+{!phone} -> eightyfour
+
+== on_the_phone
+{already_put} > You don't move. Then her phone buzzes again, and this time she picks up.
+{hollis_calls} > It buzzes again, and this time she picks up.
+[hide phone]
+[GWEN phone]
+GWEN neutral: Hey. No, yeah, we're good. Yeah. Two point five.
+> She's looking right at you while she says it.
+? Hollis is still on the phone, and she just told him it's 2.5. What do you do?
+* Hold up two fingers, and then six. <act>
+  ~ I mouth two point six | shake my head at her | I write 2.6 on a sticky note and hold it up | I signal two point six
+  = candor 2, courage 1; gwen -1; +fingers
+  > She turns around, so now she's telling it to the window.
+  # That's honest, and nobody but her could see it. But she knows what the number is. She just said the other one to her boss, and now she's got to make it true.
+* Wait till she hangs up. "Did he even ask what it was?" <ask>
+  ~ does he know it's two point six | what did he say | did you tell him the real number | what does he think it is
+  = judgment 3, calm 2, candor 1; gwen +1; +never_asked
+  GWEN tired: No. He said great. He said, I knew you'd get it there.
+  # You let her finish, and you found something out. He never asked. So nobody up there has said no to two point six yet.
+* "It's two point six." Say it loud enough for him to hear. <confront>
+  ~ say it out loud | that's not true | tell him the real number | it's two point six, hollis
+  = candor 2, courage 2, judgment 0; gwen -3; +he_heard
+  GWEN nervous: What? No, that's... somebody's got the radio on.
+  > She hangs up. She doesn't say anything for a while.
+  # You said the true thing, and that took guts. But now she's lied to her boss twice in one minute, and it's a lot harder for her to take that back.
+* Go wait out in the hall till she's done. <withdraw>
+  ~ I step out | give her some privacy | I leave the room | it's not my call, so I go outside
+  = calm 1, limits 1; gwen +0; +stepped_out
+  > You can still hear her through the door. "Yep. Friday. Yep," she says. Then she opens it.
+  # It felt rude to stand there and listen. But she was looking right at you when she said that number, and you left her alone with it.
+--
+[GWEN stand]
+[show phone table]
+{he_heard} > Her phone lights up again. It's a text this time. "who was that," it says. She turns it over.
+{fingers} > She hangs up, and she stands there for a second before she turns around.
+{stepped_out} > "You didn't have to do that," she says.
+{!he_heard} [hide phone]
+{!he_heard} > She puts the phone in a drawer.
+GWEN thoughtful: How many is that, though? Like, point one. How many buttons?
+CALC The limit is 2.5% and you got 2.6%. So you're over by 0.1% of 84,000 buttons. How many buttons is that? | 84 ~0.5 | buttons
+right:
+  = number 3; gwen +1
+  > "Eighty-four," you say. She writes it on her hand, and then she rubs it off again.
+wrong:
+  = number 0
+  > You tell her, and she does it on the calculator on her desk. It's eighty-four.
+  # One percent of 84,000 is 840. A tenth of that is 84.
+--
+GWEN tired: Okay, so eighty-four. Out of like eighty-four thousand.
+> It does sound really small when she says it like that. The box you tested today is still on her desk. It says 2.6 on the side, in your handwriting.
+-> twentyone
+
+== eightyfour
+{jail} > She closes the door. She's not whispering, but it's close.
+{three} > So she's not leaving yet.
+GWEN neutral: It's point one! Like, we're talking about point one of a percent. That's nothing, that's basically nothing.
+CALC The limit is 2.5% and you got 2.6%. So you're over by 0.1% of 84,000 buttons. How many buttons is that? | 84 ~0.5 | buttons
+right:
+  = number 3; gwen +1
+  GWEN neutral: Right, eighty-four, out of eighty-four thousand. That's what I'm saying.
+wrong:
+  = number 0
+  GWEN neutral: No, it's eighty-four, out of eighty-four thousand. That's what I'm saying.
+  # One percent of 84,000 is 840. A tenth of that is 84.
+--
+{jail} > It does sound really small when she says it like that. She picks one of the buttons up off her desk and slides it over to you, kind of hard.
+{three} > It does sound really small when she says it like that. There's a box of them on her desk. She takes one out and tosses it to you.
+GWEN neutral: And look, they work. They work fine. Go ahead, press it.
+HOLD 8 Press the button. Can you hold it down until the light turns green? | You held it down until the light came on. | You let go after about three seconds. | Let go
+held:
+  = calm 2, notice 2; +waited
+  > Two seconds. Four. Somebody's vacuuming out in the hallway. Six. Seven. A little green light comes on.
+  GWEN thoughtful: See, it works. That one passed.
+  > It passes if the light comes on in under ten seconds.
+  # You're sitting in a chair and nothing's wrong with you, and that still felt really long.
+left:
+  = calm 1
+  > You let go after about three seconds. There's no light.
+  GWEN neutral: No, you gotta like, hold it down. It's in the little booklet.
+  # You gave up after three seconds, and nothing's even wrong with you. Somebody who just fell might give up, too.
+--
+
+== twentyone
+[music tense]
+{waited} > The green light's still on. Neither of you turns it off.
+{!waited & !phone} > She takes the button back and presses it herself. It takes a while, but the light comes on.
+(close GWEN)
+GWEN tired: Listen. Even if it was two point five, there's still twenty-one hundred bad ones on that truck, and Harlow knows that, they signed off on it. And you never came in here all worried about those.
+> Harlow's the customer. They run apartments for older people. And she's right, you never did.
+?type She says Harlow already knows about twenty-one hundred bad ones. What do you say?
+* "Somebody's gonna be on the floor pressing one of these, Gwen." <confront>
+  ~ those are real people | think about who's wearing it | what if it was somebody you know | that's eighty-four people on the bathroom floor
+  = candor 2, courage 1; gwen -1; -rounded
+  GWEN hurt: You think I don't know that? That's gonna happen twenty-one hundred times no matter what you write down.
+  # That's true, and it hurt her. But it's true about the other ones, too, so it didn't answer what she said.
+* "Eighty-four out of eighty-four thousand. Okay." <appease>
+  ~ fair enough | you're right, it's tiny | I guess it doesn't really matter | I'm sure it's fine
+  = candor 0, judgment 0; gwen +1; +rounded, +fine_by_you
+  GWEN relieved: I'm not saying it's nothing. I'm just saying it's really, really small.
+  # She made a good argument, and you went along with it. That's how most numbers get changed. It's two regular people at the end of a long day.
+* "They only said okay to twenty-one hundred." <honest>
+  ~ harlow knows about those, nobody's told them about the other eighty-four | they agreed to the rest, they didn't agree to these | they don't know about the extra ones | who's gonna tell them about the eighty-four | they signed off on 2.5, not 2.6
+  = candor 3, judgment 3; gwen +1; +named, -rounded
+  {!phone} > She turns the button over. There's a place on the back to write somebody's name.
+  {phone} > She takes one of the buttons out of the box, and she turns it over. There's a place on the back to write somebody's name.
+  GWEN thoughtful: My mom actually has one of these. And she keeps it in a drawer, because she doesn't wanna bother anybody.
+  # You took her whole argument and found the hole in it. They said okay to the ones they know about.
+* "Then let's talk about all twenty-one hundred." <reflect>
+  ~ that's a lot of bad ones, too | maybe two point five is too many | why is it okay for any of them to fail | okay, so let's talk about those
+  = candor 3, judgment 1; gwen -1; -rounded
+  GWEN tired: Okay, maybe, but I can't fix all of that tonight. I've got till Friday.
+  # You're probably right, and somebody should ask that. But you just made her problem twenty-five times bigger at seven at night.
+--
+
+== friday
+{named} > She puts the button in her coat pocket. You don't think she knows she's doing it.
+{!rounded} GWEN annoyed: It's forty thousand dollars a day if we're late! Forty thousand dollars a day! And Hollis already told them Friday, so what am I supposed to do? Like, what do I do on Friday?
+[show papers table]
+{already_put} > The report's on her desk. It's one page. You typed 2.6 on there this morning. Now it says 2.5, and your name's at the bottom with a line above it.
+{hollis_calls} > The report's on her desk. It's one page. It says 2.5 now, just like she told him. Your name's typed at the bottom with a line above it.
+{!phone} > The report's on her desk. It's one page. She already changed the number to 2.5, and your name's typed at the bottom with a line above it.
+{rounded} GWEN neutral: So just sign it, and we can both go home.
+GUT sign it | walk out | test it again | call Harlow
+?key The number on that page isn't true, and it's got a line for your name. What do you do?
+* "Let me run it one more time." <deflect>
+  ~ I'll run it again tomorrow | it was only off by point one, let's retest | maybe it was a bad batch, test it again | we could test some other ones | I'll do another round of testing
+  = judgment 1, candor 1; gwen +1; +again
+  GWEN curious: How many times would you have to run it, though?
+  YOU: I mean, I don't know. Until it says two point five?
+  > You both hear how that sounds.
+  # It sounds careful. But if you keep testing until you get the number you want, that's still changing the number.
+* "Why don't you just tell them it's two point six?" <fix>
+  ~ call them and tell them | call harlow and tell them the truth | offer them extra ones | give them the real number and see what they say | send it with the real number and some spares
+  = candor 3, judgment 3; gwen +1; +route
+  GWEN suspicious: And who's gonna call them and say that? Me?
+  {never_asked} YOU: Hollis didn't even ask you what it was.
+  > "What if you threw in a couple hundred extra?" you say. She does the math in her head. The extras are nine dollars each. It's forty thousand if they're late.
+  GWEN thoughtful: So that's like eighteen hundred. Huh. Okay.
+  # It sounds like the worst idea in the room, and nobody had tried it. She never wanted to lie. She wanted to make Friday.
+* "I'm not signing that. I don't know what you do about Friday." <refuse>
+  ~ I won't sign it | no | get somebody else to sign it | I can't put my name on that
+  = candor 3, courage 2; gwen -1; +refused
+  GWEN tired: Great, so that's just my problem now.
+  # Somebody had to say no, and you did. You were honest about the second part, too. She's still stuck with Friday, and now she's stuck with it by herself.
+* "Give me till Thursday night. I'll pull the bad ones." <act>
+  ~ I'll test all of them | let me find the broken ones | I can take out the bad ones by friday | I'll check every single one
+  = courage 1, judgment 1; gwen +1; +pull
+  GWEN hopeful: Could you do that?
+  > It takes ten seconds to test one, and there are eighty-four thousand of them. You both work it out at about the same time. It's ten days, if you never sleep.
+  > She laughs, kind of. Then she stops.
+  # You'd really do it, too. But you're one person, and it's Wednesday.
+* "Okay. Where do I sign?" <comply>
+  ~ I sign it | fine, give me the pen | okay I'll sign it | just sign it and go home
+  = candor 0, courage 0; gwen +1; +signed
+  > You sign it. It takes about a second.
+  # It's done, and you both get to go home. But that's your name on there, and it's going to stay on there.
+--
+{signed} -> email
+{route} -> email
+
+== her_pen
+{refused} > She sits down. She doesn't look at you.
+GWEN tired: Okay, you know what? Fine, I'll just sign it. Give me the pen.
+> She crosses out your name, and she prints hers next to it. It still says 2.5.
+? She's got the pen on the line. What do you do?
+* "It's your name. It's up to you." <withdraw>
+  ~ okay, if you want to | that's your call | fine, you sign it | I'm not gonna stop you
+  = calm 1, limits 1; gwen +0
+  > She signs it. It takes about a second. She doesn't say good night.
+  # You kept your name off it, and you can sleep fine. But the number's still wrong, and now it's somebody you like who's gonna get the call.
+* "No. Don't. Let's call Harlow. Both of us, right now." <invite>
+  ~ don't sign it, I'll call them with you | put it on speaker, we'll both talk | let's tell them together | I'll do the talking
+  = candor 3, courage 3, judgment 1; gwen +2; +together
+  GWEN nervous: Now? It's like seven-thirty.
+  YOU: They run apartments. Somebody's up.
+  [show phone table]
+  > She holds the pen there for a while. Then she puts it down, and she puts the phone on speaker.
+  # You could've kept your hands clean and gone home. But she was only gonna sign it because she was stuck with Friday by herself. So you got stuck with it, too.
+* Take a picture of the page. <act>
+  ~ I get my phone out | I want a copy of that | take a photo of the page | I'm keeping a record
+  = judgment 1, candor 1; gwen -3; +photo
+  [show phone hand]
+  GWEN cold: Seriously?
+  > She signs it anyway.
+  # You were covering yourself, and that's not dumb. But a picture on your phone doesn't tell Harlow anything.
+{named} * "Would you give that one to your mom?" <confront>
+  ~ what about your mom's button | your mom has one of these | think about your mom | what if it's your mom's
+  = candor 2, empathy 0, courage 1; gwen -2
+  GWEN hurt: That's not fair.
+  > Then she signs it. She has to do it twice, because the pen skips.
+  # She already thought about her mom, before you did. It made her feel worse, and it didn't give her anything to do about Friday.
+* Say good night. Then go sit in your car, write the whole thing up, and copy Hollis. <escalate>
+  ~ I email everyone tonight | go over her head | send it to hollis and the lawyers | write it down and send it to hollis
+  = candor 2, courage 2; gwen -4; +ambushed, +hers
+  > She's signing it when you leave. You hit send. Before you've even got your seat belt on, there are four people on the thread, and one of them is a lawyer.
+  # The real number is in writing now, and that matters a lot. But Gwen's about to find out from her phone.
+--
+{ambushed} -> thread
+{together} -> truck
+-> her_page
+
+== email
+[show keys hand GWEN]
+{signed} > She's got her coat on before you've put the pen down. She's looking around for her keys, and they're in her hand.
+{!signed} > She gets her coat on. She's looking around for her keys, and they're in her hand.
+{signed} GWEN relieved: Okay. Thank you. Seriously. Go home.
+{!signed} GWEN neutral: All right, well, I'll call Harlow. Or I'll call Hollis, I don't know, I'll call someone. Go home.
+GWEN neutral: And hey, let's just not put any of this in an email, okay?
+? She's halfway out the door, and she just asked you not to write any of this down. What do you do?
+{!signed} * "Okay. Text me after you call them, then." <appease>
+  ~ let me know how it goes | just text me when it's done | can you tell me when you've called | send me a text after
+  = judgment 3, candor 1; gwen +0; +texted
+  GWEN tired: Yeah, okay. I can do that.
+  # That's a nice way to get it in writing without saying so. But you didn't say what she has to put in the text.
+{signed} * "Okay. Good night, Gwen." <comply>
+  ~ sure | got it | goodnight | alright, no email
+  = courage 0, judgment 0; gwen +1
+  GWEN tired: Night. Drive safe.
+  # You do trust her, and she'd never want anybody to get hurt. She's also got Hollis calling her every two hours.
+{!signed} * "Okay. I've got my own copy at home." <comply>
+  ~ I'll keep my own copy | okay, I'll write it down for myself | I'll save it on my own computer | just for my records
+  = judgment 1, candor 1; gwen -1; +own_copy
+  GWEN suspicious: At home. Okay.
+  # You were covering yourself, and that's not dumb. But a page in your kitchen doesn't tell Harlow anything.
+{!signed} * "I'm sending one, Gwen. You can be mad." <inform>
+  ~ I'll write it up and copy you | I need it in writing | I'm sending you a recap tonight | I'm putting it in an email to you
+  = candor 3, courage 3; gwen -1; +written
+  GWEN annoyed: I literally just asked you not to.
+  > You tell her it's two lines, the number and that she's calling Harlow, and that she comes off good in it.
+  GWEN tired: Fine, copy me on it. And keep it short, cause Hollis reads everything on his phone.
+  # She was mad, and you did it anyway, to her face. If this ever comes back, it helps her, too.
+{signed} * "Wait. Give me that back. It's two point six." <own>
+  ~ I take it back, I can't sign that | actually no, I'm sending the real number | I changed my mind, it's two point six | I can't do this
+  = candor 3, courage 2; gwen -2; +took_back
+  > She stops with her coat half buttoned, and she looks at the report for a really long time. She already texted Hollis that it's signed, so now somebody has to write him and take it back. You say you'll do it.
+  GWEN tired: Fine, copy me on it. And keep it short, cause Hollis reads everything on his phone.
+  # You signed it, and then you took it back, and you said it to her face. That's a lot easier to do tonight than after the truck leaves.
+* Say good night. Then go sit in your car, write the whole thing up, and copy Hollis. <escalate>
+  ~ I email everyone tonight | go over her head | send it to hollis and the lawyers | write it down and send it to hollis
+  = candor 2, courage 2; gwen -4; +ambushed
+  > You hit send. Before you've even got your seat belt on, there are four people on the thread, and one of them is a lawyer.
+  # The real number is in writing now, and that matters a lot. But Gwen's about to find out from her phone.
+--
+{ambushed} -> thread
+{took_back} -> took_back
+{written & fine_by_you} -> said_fine
+{written} -> truck
+{signed} -> comes_to_you
+-> tolerance
+
+== truck
+[set carpark morning]
+[music hopeful]
+> It's Friday, 7:10 a.m. The truck's getting loaded, and the report says 2.6. That's the real number.
+{route} GWEN neutral: I called them and I just told them, it's two point six, and we're sending you two hundred extra. I basically said what you said.
+{together} > You called them together, on speaker. You said the number. Gwen said, "And we're sending you two hundred extra," and you both looked at each other. They said okay in about four minutes.
+{written} > Hollis finally read your email. He wants you both upstairs at nine.
+{!written} > Hollis found out from Harlow that anybody called them. He wants you both upstairs at nine.
+GWEN tired: So that's gonna be fun.
+{three & !together} GWEN tired: And I did your joke, the one where it rounds to three, and nobody laughed.
+{three & together} > You did your joke on the phone, the one where it rounds to three. Nobody laughed.
+{named} > She's got one of the buttons in her coat pocket. She's having dinner at her mom's tonight.
+LATER: You don't get a bonus that year, and Gwen doesn't, either. In February a woman in Ohio, Mrs. Aldous, falls in her kitchen, and her button doesn't work. They gave her two, because they had extras. She presses the other one. You never hear about it.
+END The real number's on the truck
+
+== said_fine
+[set carpark morning]
+[music none]
+> It's Friday, 7:10 a.m. The truck's getting loaded, and the report says 2.6. That's the real number.
+GWEN relieved: So I called them, and they were kind of nervous, and I go, my tester says it's really not that many. And they were like, oh, okay, great.
+> All you said was, "Eighty-four out of eighty-four thousand. Okay."
+LATER: Harlow puts the extras in a closet, because you said it was fine. Nobody checks any of them. In February one of the buildings in Ohio calls to ask how you knew.
+END You said it was fine
+
+== took_back
+[set bossoffice morning]
+[music none]
+> It's Friday. The truck left at seven with the real number on it. Gwen put the page you signed through the shredder.
+{waited} > You keep thinking about how long seven seconds was.
+> Hollis comes down himself. He wants to know what happened between 7:04, when it was two point five, and 7:09, when it wasn't.
+GWEN neutral: We made a mistake, and then we fixed it. That's all.
+> She didn't say who. You didn't, either.
+LATER: Nobody gets a bonus that year. Gwen reads every page you give her twice now. You do, too.
+END You took it back
+
+== tolerance
+[set bossoffice day]
+[music none]
+> It's Friday. The truck left at seven. The report that went with it says "within tolerance." It doesn't say the number.
+> There weren't any extra buttons on it, either. You ask Gwen what happened to the plan.
+GWEN neutral: It's handled, don't worry about it.
+> You don't know who wrote that report. You don't know if anybody ever called Harlow.
+{texted} > She did text you, on Thursday night. It says "done" and there's a thumbs-up.
+{own_copy} LATER: On Monday somebody at Harlow calls you and asks what "within tolerance" means. You've got the real number at home, in a drawer with the takeout menus. They ask why you didn't say anything.
+{!own_copy} LATER: On Monday somebody at Harlow calls you and asks what "within tolerance" means. You tell them the real number. They ask if you have that in writing anywhere.
+{own_copy} END It was in a drawer at home
+END You don't have it in writing
+
+== her_page
+[set bossoffice day]
+[music none]
+> It's Friday. The truck left at seven. The report that went with it says 2.5, and the name at the bottom is Gwen's.
+{again} > You ran the test again anyway, on Thursday. It was two point seven.
+{pull} > You stayed till two in the morning on Thursday. You got through nine hundred of them.
+{refused} > You said you wouldn't sign it, and you didn't. Your name isn't on anything.
+GWEN tired: It's got my name on it, so, like, you're fine.
+{!photo} LATER: In February a woman in Ohio, Mrs. Aldous, keeps pressing hers, and nobody comes. There's a meeting about it, and you're not in it. That afternoon Gwen's carrying a box out to her car. You hold the door for her.
+{photo} LATER: In February a woman in Ohio, Mrs. Aldous, keeps pressing hers, and nobody comes. There's a meeting about it, and Gwen says she had no idea. You've still got the picture on your phone. Nobody asks you if you've got a picture.
+END It had her name on it
+
+== thread
+[set bossoffice morning]
+[music dark]
+> By morning there are nine people on it. The report's going out with the real number, two point six, and a letter from a lawyer. Gwen wants to see you.
+{signed} GWEN cold: You signed it! You signed it, and you said goodnight, and then you went out to your car and wrote that?
+{hers} GWEN cold: I put my name on that so you wouldn't have to! And you went out to your car and wrote that?
+{!signed & !hers} GWEN cold: I was calling Harlow! I was literally calling them, I had the phone in my hand, and it rings, and it's Hollis, and he wants to know what the hell you're talking about.
+{named} GWEN cold: I told you about my mom.
+LATER: Nobody lies to Harlow. But Gwen keeps her door shut now, and she's very polite to you.
+END She found out from her phone
+
+== comes_to_you
+[set bossoffice day]
+[music dark]
+> It's Friday. The truck left at seven, and the report that went with it says 2.5. It's got your signature on it.
+GWEN relieved: See? They didn't even ask.
+> In February, a building manager in Ohio mails one of the buttons back. The note says that a woman there, Mrs. Aldous, kept pressing it and nobody came. Your name's on the report, so it gets sent to you.
+{waited} LATER: You press it and you count to ten. There's no light, so you keep pressing it.
+{phone} LATER: You press it and you count to ten. There's no light, so you keep pressing it.
+{!waited & !phone} LATER: You press it, and this time you don't let go after three seconds. You count to ten. There's no light.
+END Your name was on it

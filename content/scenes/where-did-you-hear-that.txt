@@ -1,0 +1,283 @@
+title: Where Did You Hear That
+id: where-did-you-hear-that
+region: tpj
+role: parent
+level: 2
+minutes: 6
+skills: candor, perspective, calm, limits
+cast: cal
+set: car, day
+notes: A teenager repeats a racist joke. It is never printed. An adult online is picking out teenagers.
+logline: Your 15-year-old just told a racist joke in the car, and he's looking at you to see if you think it's funny.
+before: Cal is your son. He's 15. Since the fall he's been online almost every night, playing a game with a team of people you've never met. You don't see him much. But today he came to the store with you, and it's been a really nice afternoon.
+goal: You want him to get what's wrong with that joke, and you want him to keep telling you what he hears online.
+caution: Taking the game away or grounding him usually isn't the best way to handle this. Mostly he'll learn not to tell you what people say in there, and you really want to know what people say in there. What works better is asking where he heard it, staying calm, and telling him clearly what you think. You can still take it away in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so your first move might be to take the game away. Then he learns not to tell you stuff. Say it's racist, say it calmly, and find out who's in that chat before you decide anything.
+easy: You lean easygoing, so you might want to laugh it off and keep the good mood going. He's checking to see what you think. If you don't tell him, he'll figure you're okay with it.
+away: You lean hands-off, so you might not know much about who he talks to online. This is a good time to ask. You don't have to know anything about the game.
+steady: You'll probably ask him good questions. Don't forget to say what you think, too. And if a grown man's telling kids to keep secrets, that one's not a question.
+principle: Say what you think, and then ask
+why: He looked over to see if you were laughing, so first he needs to know where you stand. After that, asking works better than guessing what's in his head (Eyal, 2018), and that includes your own kid. If you ask, he keeps talking, and he starts to hear himself. And he needs you to be the grown-up about the grown-up in that chat.
+takeaway: He pretty much knew already. What he didn't know was what to do about it.
+mission: Next time somebody repeats something that makes you cringe, say "I don't think that's funny," ask where they heard it, and count to five.
+ifthen: When someone I love repeats something ugly | I will tell them what I think in one sentence, and then ask where they heard it
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice confused: Okay? Why are you being nice about it?
+ask annoyed: I don't know. Why does it matter?
+joke confused: Wait, so you do think it's funny?
+off confused: What does that have to do with it?
+quiet nervous: Are you mad? You look mad.
+--
+[car park]
+(wide)
+CAL amused: Okay, wait, wait, I've got a really good one.
+> It's about Black people and jobs. It takes him ten seconds, and he does a voice. You're at a red light, and you're half smiling before you catch what he said.
+[CAL laugh]
+(close CAL)
+{far_cal} > It's the first time in weeks he's tried to make you laugh.
+?type He just told you a racist joke, and now he's looking at you. What do you say?
+* "Where'd you hear that?" <ask>
+  ~ where did you hear that | who told you that one | where's that from | where'd you get that
+  = calm 3, perspective 2; cal +1; +told, ^steady
+  CAL neutral: It's from the group chat, for the game. People post stuff in there all the time.
+  # You didn't freak out, so he just told you, and that's really good to know. But he looked over to find out if you thought it was funny, and he still doesn't know.
+* "Say that one again?" <ask>
+  ~ wait, what was it | I didn't get it, tell it again | sorry, what? | repeat that for me
+  = calm 2, perspective 2; cal +0; +again
+  > He says it again. No voice this time, and about half as loud.
+  CAL embarrassed: It's better the first time.
+  # That's a pretty good trick. He had to listen to himself. He also can't tell if you're mad, so now he's a little careful with you.
+* "Ha. Don't tell that one at school." <minimize>
+  ~ ha, okay, just don't tell that one at school | just be careful who hears you | that's a little much | haha, not in public | lol don't say that at school
+  = calm 2; cal +1; +soft, ^easy
+  CAL happy: Obviously. I'm not stupid.
+  # What he heard is that it's fine, as long as the wrong person isn't around.
+* "That's racist, bud, it's not funny." <honest>
+  ~ that's not funny | not for me | I didn't like that one | that's a racist joke
+  = candor 3, limits 2, calm 1; cal -1; +told, +said_it, ^strict
+  > He stops laughing.
+  [CAL headdown]
+  CAL embarrassed: I mean, I didn't make it up. It's just from the chat.
+  > He means the group chat for his game.
+  # He looked over to see what you thought, so you told him. It killed the good mood, and that's okay. You said it about the joke, not about him, and he's still talking to you.
+* "I'm really surprised at you, bud." <blame>
+  ~ what is wrong with you | I'm ashamed of you | we did not raise you like that | how dare you | is that how we raised you
+  = candor 1; cal -2; +surprised, ^strict
+  [CAL turnaway]
+  CAL cold: Wow. Okay, it's just a joke. Forget I said anything.
+  # You said it quietly, and it was still about him and not about the joke. So he's thinking about whether you're mad.
+--
+
+== chat
+[car drive]
+{surprised} > The light turns green. He's looking out his window. After a while you ask him where he even got that.
+{soft} > The light turns green. He's still laughing. You ask him where he even got that.
+{again} > The light turns green. It's not as funny in here as it was a minute ago. You ask him where he got that one.
+{told} > The light turns green, and you start driving.
+{surprised} CAL cold: It's from the group chat for the game, everybody posts them.
+{soft} CAL neutral: It's from the group chat, for the game. People post stuff in there all the time.
+{again} CAL neutral: It's from the group chat, for the game. People post stuff in there all the time.
+{style_strict} > Last year you took that game away for a month because of his grades. He played it at a friend's house the whole time.
+{style_easy} > You've never had any rules about that game. You told him you trust him, and you do.
+{style_away} > You've never actually asked him who he plays with.
+{style_steady} > You've asked him about the game before. He said it was just some guys.
+CAL annoyed: It's not like it's serious. There's this guy in the chat, Rook, and he posts like ten of them a day. It's funny cause you're not supposed to say it.
+? A guy named Rook posts ten of those a day, and Cal just told you it's funny. What do you say?
+* "Who's Rook?" <ask>
+  ~ who is he | how old is he | tell me about the people in the chat | who's in there
+  = perspective 3, calm 2; cal +2; +rook, ^steady
+  CAL thoughtful: He's so funny. He's like twenty-six, he has a job and everything, and if he likes you he moves you up to the main group.
+  > So he's a grown man, and he's online every night with a bunch of fifteen-year-olds. You keep your voice normal.
+  # You asked about the guy and not the joke, and now you know what's really going on in there. You'll have to come back to the joke.
+* "Okay, well, you're done with that chat." <escalate>
+  ~ you're not playing that anymore | I'm deleting it | I'm calling the other parents | that's it, no more game
+  = limits 2; cal -2; +ban, ^strict
+  [CAL armscrossed]
+  CAL angry: Are you serious? I didn't even have to tell you about it!
+  # You might end up doing that. But he's the one who told you about the chat, and he lost it for telling you.
+* "Would you tell that one to Tunde?" <confront>
+  ~ what if tunde heard that | would you say it in front of tunde | tell it to tunde then | what would tunde say
+  = perspective 3, candor 2, limits 1; cal -1; +tunde, ^steady
+  > Tunde's a good friend of yours, and he's Black. Last summer he let Cal drive his car around a parking lot.
+  [CAL headdown]
+  CAL ashamed: No.
+  CAL ashamed: Cause he'd be really nice about it, and that'd be so much worse.
+  # He didn't like that question. But he answered it, and it was his own answer, so he can't really argue with it.
+* "So what's the funny part?" <ask>
+  ~ walk me through it | explain it to me | why is that funny | I don't get it
+  = candor 2, perspective 2; cal -1; +explain
+  CAL nervous: It's cause they're all supposed to be... I don't know. It's funnier when he tells it.
+  # He started to explain it, and then he heard how it sounded. He gets it. He also feels kind of stupid now.
+--
+
+== healer
+[music tender]
+{ban} > He puts his headphones on, and nobody talks for five minutes. Then he takes one side off.
+{rook} > He tells you more about Rook for a while. Then he runs out of stuff to say, and he looks out the window.
+{tunde} > He's holding a fry and not eating it.
+{explain} > It's quiet for a couple of blocks.
+CAL neutral: There was this kid on our team, Isaiah. He was our healer. He was like, really good.
+(close CAL)
+[CAL turnaway]
+CAL neutral: He doesn't get on anymore.
+? In the game, the healer's the one who keeps everybody else alive. What do you say about Isaiah?
+* "Was it the jokes?" <ask>
+  ~ was it rook | is he black | did they make jokes about him | because of those jokes?
+  = perspective 3, candor 2; cal +1; +asked_it, ^steady
+  CAL ashamed: I mean, nobody said it was. But he's Black, and I put a laughing face on like every single one.
+  # You said the thing he was trying not to say. After that, he could tell you his part.
+* "Did anybody stick up for him?" <confront>
+  ~ and nobody in there said anything | so you guys all just let that happen | why didn't you stop it | how could you let them do that
+  = candor 2, limits 1; cal -2; +blamed, ^strict
+  CAL ashamed: I didn't, either. I put a laughing face on them. Like, every single one.
+  # It's a fair question, and the answer's no. But he was about to tell you his part himself. Now it's something you got out of him.
+* "Did you guys find a new one?" <deflect>
+  ~ oh, did you find a new healer | that's too bad | so who's your healer now | well, people quit games | maybe he got busy
+  = calm 2; cal -1; +missed, ^away
+  CAL cold: Yeah. He's not as good.
+  > You drive for about three blocks.
+  CAL ashamed: Isaiah's Black, though. And I put a laughing face on like every single one of those.
+  # You weren't trying to miss it. He told you one more time, and he had to say all of it by himself.
+* "How come?" <ask>
+  ~ why did he stop | what happened to him | do you know why | oh why not
+  = calm 3, perspective 3; cal +2; +howcome, ^steady
+  CAL neutral: I don't know.
+  > You drive for a whole block.
+  CAL ashamed: I mean, I know. He's Black, and it was like ten of those a day, and I just kept putting a laughing face on them.
+  # You asked like you didn't know, so he got to say it himself.
+--
+{asked_it} CAL ashamed: He could see them. Everybody can see who does the faces.
+{blamed} CAL cold: So, yeah. You can be mad at me now.
+{missed} > You turn the radio off.
+{howcome} CAL ashamed: I don't know why I did that.
+GUT "it's okay" | "why?" | "text him" | say nothing
+?key Isaiah saw Cal's laughing face on every one of those jokes. What do you say?
+* "I mean, it's not like you wrote them." <comfort>
+  ~ it's not your fault | you weren't the one telling them | that's on rook, not you | you didn't start it
+  = calm 2, perspective 1; cal +1; +offhook, ^easy
+  CAL sad: Yeah. I guess.
+  > He looks a little better, and he picks up his phone.
+  # You wanted him to feel better, and it worked. But he felt bad for a good reason, and you kind of talked him out of it.
+* "So why'd you do it?" <interrogate>
+  ~ why would you do that | what were you thinking | how could you do that | but why, though
+  = candor 1; cal -2; +whydid, ^strict
+  CAL annoyed: I don't know! I literally don't know!
+  # It's a fair question. He just doesn't have an answer, so all it did was make him wish he'd stopped at "he doesn't get on anymore."
+* "So leave the chat." <act>
+  ~ get out of there, then | quit the group | then don't be in there anymore | delete it, then
+  = limits 2, candor 2; cal +0; +leavechat, ^strict
+  CAL cold: He already quit, though. That doesn't do anything.
+  # He probably should, and you'll get to that. But he wasn't talking about the chat. He was talking about Isaiah.
+* "So text him." <fix>
+  ~ you should text him | say something to him | you could still say sorry | reach out to him | ask him if he wants to play
+  = perspective 3, candor 3, calm 2; cal +1; +texthim, ^steady
+  CAL annoyed: And say what? It's been like two months.
+  YOU: I don't know. "Hey"?
+  CAL annoyed: That's so bad.
+  # He's been carrying that around with nowhere to put it. You gave him something he can actually do, even if it's a bad text.
+* "I laughed at one of those once, and I still think about it." <disclose>
+  ~ I did the same thing at your age | I've laughed at one of those | I'm not proud of this | that happened to me too
+  = candor 3, perspective 3; cal +2; +desmond, ^steady
+  CAL curious: Wait, really?
+  YOU: Yeah. My friend Terrence was right there, and he's Black. He didn't even get mad, he just went home.
+  > Cal looks out the window for a while.
+  # You didn't tell him what to do. You told him what it's like if you don't do anything.
+--
+
+== line
+[CAL turnback]
+{texthim} > He types "hey." He looks at it for a while, and he doesn't send it.
+{desmond} > "Did you ever talk to him again?" he says. You didn't.
+{offhook} > He's scrolling now. He laughs at something and turns the screen a little, so you can't see it.
+{whydid} > He puts his hood up. You're almost home.
+{leavechat} > He looks at his phone for a while, and then he puts it in his pocket.
+{rook} CAL nervous: So now you're gonna say something about Rook, right? Cause he just put me in the main group.
+{ban} CAL cold: And Rook already put me in the main group, so. He's like twenty-six, he can put whoever he wants.
+{!rook & !ban} CAL nervous: Rook just put me in the main group, too. He's twenty-six, he like, picks people.
+CAL nervous: He did say not to tell our parents about that one, though. So am I in trouble, or what?
+{style_strict} CAL nervous: Are you gonna take the game away again?
+{style_easy} CAL nervous: You never said I couldn't be in there.
+{style_away} CAL nervous: You've never even asked me about the game before.
+{style_steady} CAL nervous: I know you think it's bad. I can tell.
+?type A 26-year-old man told him to keep something from his parents. What do you say?
+* "What do you think?" <ask>
+  ~ what do you think you should do about it | what do you think | you tell me | what do you want to do | how do you feel about it
+  = perspective 2, calm 1; cal +1; +askedhim, ^away
+  CAL nervous: I don't know. Just like, not laugh at that stuff anymore?
+  # That's a great question about a lot of things. This one isn't his to figure out. A grown man's telling kids to keep secrets, and somebody has to be the parent.
+* "No. Be careful in there, though." <minimize>
+  ~ you're a good kid, just be careful | of course not | don't worry about it | I know you're not like that | be smart about it
+  = calm 2; cal +1; +careful, ^easy
+  CAL relieved: Yeah, no, I will.
+  # You trust him, and that's nice. But he told you about a grown man with a secret group for fifteen-year-olds, and you told him to be careful.
+* "No. But you're out of that group today." <boundary>
+  ~ no, but you're out of there, he's twenty-six | you're not in trouble, but you're leaving that group | I don't like this rook guy | why is a 26 year old talking to kids | no, but you're done with rook | I'm not okay with that guy
+  = limits 3, candor 3, calm 2; cal +0; +done, ^steady
+  YOU: He's twenty-six, Cal.
+  CAL annoyed: He's not weird, he's just funny.
+  > He thinks about it for a second.
+  CAL nervous: Okay, it's a little weird.
+  {!said_it} YOU: And that joke was racist. I should've said that at the light.
+  {!said_it} CAL ashamed: Yeah. I know.
+  # You didn't take the game, and you didn't punish him for telling you. You said no to one guy, and you said why. That's what he needed you for.
+* "You're not in trouble, but we're gonna look at it tonight, you and me." <invite>
+  ~ let's go through it together | show me the chat tonight | we'll look at it and decide together | can you show me the group
+  = limits 2, perspective 3, calm 1; cal +1; +together, ^steady
+  CAL embarrassed: Okay. Some of it's really bad, though.
+  YOU: Okay.
+  # You told him what's going to happen, and he gets to be there for it. It takes a little longer than just pulling the plug.
+* "I'm gonna need your phone tonight, cause I want to read all of it." <interrogate>
+  ~ give me your phone | I want to see everything | you're grounded | I'm going to read all of it
+  = limits 2; cal -2; +readall, ^strict
+  CAL cold: Wow. Okay. Great.
+  {did_cal_fifteen} CAL cold: Like last time.
+  # You do need to see some of that. But he might've shown you himself, and now he's got all afternoon to delete it.
+--
+{careful} -> main
+{askedhim} -> main
+{offhook} -> main
+{readall} -> dinner
+{ban} -> dinner
+{whydid} -> dinner
+
+== back
+[set bedroom night]
+[CAL sit]
+[music hopeful]
+> It's Tuesday night. You walk by his room, and he's typing something, and then deleting it, and then typing it again.
+CAL nervous: If somebody hasn't been on in like two months, is it weird to just text them?
+{texthim} YOU: Yeah. "Hey" is still pretty good, though.
+{desmond} YOU: Kind of. Do it anyway.
+{leavechat} YOU: Kind of. Do it anyway.
+{surprised} CAL neutral: You can be surprised at me again if he doesn't text back.
+{done} LATER: He sends it. It takes Isaiah four days to text back, and all he says is "maybe." Cal's out of that group, and he really misses it. You report Rook to the people who run the game.
+{together} LATER: He sends it. It takes Isaiah four days to text back, and all he says is "maybe." The two of you went through that whole group at the kitchen table. He hit "leave" himself, and you reported Rook to the people who run the game.
+END He texted Isaiah
+
+== main
+[set bedroom night]
+[CAL sit]
+> It's two weeks later. He's in his room with his headset on, and you can hear him from the hallway. He's doing that voice again.
+{done} > You told him he was out of that group. He made a new account the same night. You'd already told him it wasn't his fault.
+{together} > You went through that group with him, and he left it. Then somebody added him to a new one.
+[CAL laugh]
+CAL proud: Rook made me a mod, so now I'm like, in charge of stuff.
+{careful} LATER: You ask him what's so funny. "You wouldn't get it," he says. He waits for you to close the door.
+{askedhim} LATER: He did stop laughing at those jokes, just like he said. Now it's his job to delete the ones that go too far. He tells you that like it's a good thing.
+{!careful & !askedhim} LATER: You ask him what's so funny. "You wouldn't get it," he says. He waits for you to close the door.
+END Rook put him in charge
+
+== dinner
+[set kitchen evening]
+> Tunde comes over for dinner on Sunday. Cal's being so polite that Tunde asks you if he's okay.
+CAL neutral: I'm fine. I just have a lot of homework.
+{readall} > You read every message in that chat. There was nothing bad in there. He'd deleted it all before he gave you his phone.
+{whydid & !readall} > He hasn't said one more word to you about Isaiah.
+{ban & !whydid & !readall} > He's out of that chat. He showed you on his phone, and he hasn't told you one thing about anybody since.
+LATER: On Monday his phone buzzes in the car, and he looks at it, and he almost laughs. "What?" you say. "Nothing," he says. He turns it over on his leg.
+END He's careful around you

@@ -1,0 +1,99 @@
+title: Can We Talk Tomorrow?
+id: quick-can-we-talk
+region: brainstem
+role: boss
+level: 2
+minutes: 2
+quick: yes
+skills: perspective, notice, repair
+cast: emiko
+set: office, morning
+notes: none
+logline: You need somebody to pick up a cake. Emiko's pretty sure she's getting fired.
+before: Emiko's the newest person on your team, and she's careful about everything. She's twenty-five, and this is only her second job.
+goal: You want to ask Emiko one quick thing and get on with your day.
+principle: Say what it's about
+why: When a message from your boss doesn't say why, your body gets ready for the worst thing it can think of, and it doesn't sleep much. The boss usually has no idea. It takes about four more words to fix.
+takeaway: You forgot about that text in ten seconds. She had it all night.
+mission: Look at the last "got a minute?" you sent somebody. Next time, type what it's about.
+ifthen: When I ask somebody if we can talk | I'll say what it's about in the same message
+---
+
+== start
+SPARE EMIKO
+rude hurt: Oh. Okay, um, wow.
+huh confused: Sorry, what was that?
+nice embarrassed: Um, thank you?
+ask nervous: I don't know, you're the one who texted me.
+joke nervous: Ha. Um, is that a joke?
+off confused: Sorry, is that what this is about?
+quiet anxious: Um, so, should I sit down?
+--
+[show boxes floor]
+EMIKO nervous: Hi, um, you wanted to talk to me?
+> You're her boss. Last night at six you texted her, "can we talk tomorrow?" All you need is somebody to get a cake. Gwen, your manager, turns fifty-three on Friday. Emiko brought a box, with her mug and her plant in it.
+{far_emiko} EMIKO nervous: I know things have been weird with us, so I figured.
+? She hasn't sat down. What's the first thing you say?
+* "What's with the box?" <ask>
+  ~ why do you have a box | are you moving desks | what's in there | is that your plant
+  = notice 2, perspective 1; emiko +0
+  EMIKO nervous: Oh, um, I just figured I'd pack first.
+  # You noticed, and that's good. But now she has to say it out loud, and she still doesn't know what this is about.
+* "You're here early today." <deflect>
+  ~ hey, good morning | how was your night | did you sleep okay | hi, how are you
+  = perspective 1, notice 1; emiko -1
+  EMIKO anxious: I just wanted to get it over with.
+  # You were being friendly. But she's been waiting since six last night to hear what this is, and she's still waiting.
+* "Chocolate or lemon?" <inform>
+  ~ it's about gwen's birthday cake | can you order a cake for friday | what kind of cake does gwen like | I need a cake for gwen
+  = perspective 3, notice 2; emiko +2; +fast
+  EMIKO shocked: Wait, so this is about a cake?
+  # It's a weird way to say good morning. It's also the only thing she needed to hear.
+* "Grab a chair. Two minutes." <invite>
+  ~ have a seat | sit down for a sec | come in, close the door | it'll be quick
+  = perspective 0, notice 0; emiko -2; +chair
+  EMIKO numb: That's okay, I can stand.
+  # You meant that it's a small thing. But that's exactly how a boss sounds right before somebody gets fired.
+--
+{!fast} > So you tell her. You need somebody to get a cake.
+{!fast} EMIKO shocked: Wait, so this is about a cake?
+EMIKO embarrassed: I thought you were firing me, I've been up since three.
+?key The box is still on the floor between you. What do you say?
+* "Go home. I'll cover your calls till Friday." <fix>
+  ~ take the day off | go get some rest | you should go home | go home and sleep
+  = perspective 1, repair 0; emiko -1; +home
+  EMIKO nervous: Um, like, for today? Or for good?
+  # You were looking out for her. But she's got a packed box, and you just told her to go home.
+* "I won't text you after five again." <fix>
+  ~ no more texts at night | I shouldn't text you that late | I'll only text you at work | from now on I won't text you at night
+  = perspective 1, repair 1; emiko +0
+  EMIKO nervous: So, like, you'd send it at four?
+  # That sounds like a good rule. But a text at four would've kept her up, too. It wasn't the time. It didn't say what it was about.
+* "Next time I'll say what it's about." <fix>
+  ~ from now on I'll type the reason | I'll put it in the text | I'm never sending that text again | new rule, I say what it's about
+  = perspective 3, repair 3; emiko +3; +rule
+  EMIKO relieved: That would help me a lot.
+  # It's four more words in a text. That's all it takes for her to sleep.
+* "What did you think you did?" <ask>
+  ~ why would I fire you | you're the best one on this team | what made you think that | did something happen
+  = perspective 1, repair 2; emiko +0
+  EMIKO embarrassed: There was a typo on slide nine? And I was four minutes late on Tuesday.
+  # You really wanted to know. But now she's standing there telling her boss everything she's done wrong since March.
+--
+{home} -> home
+{rule & !chair} -> unpack
+
+== mug
+> Her plant's back on her desk by lunch. Her mug's still in the box.
+END The mug's still in the box
+
+== unpack
+[hide boxes]
+> At four you text her, "can we talk? it's about candles, nobody's in trouble." She sends back a cake emoji.
+END She unpacked the box
+
+== home
+[EMIKO exit]
+[hide boxes]
+> She goes home. She takes the box with her.
+END She took the box home

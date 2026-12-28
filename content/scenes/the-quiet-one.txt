@@ -1,0 +1,295 @@
+title: The Quiet One
+id: the-quiet-one
+region: prefrontal
+role: boss
+level: 1
+minutes: 5
+skills: notice, limits, judgment, calm
+cast: emiko, bram, tunde
+set: meeting, day
+notes: none
+story: Emiko | 2
+logline: Emiko knows what's wrong with the printers. She's tried to say it twice in this meeting, and Bram keeps talking.
+before: Your company sells label printers, the little machines that print stickers for boxes. People keep sending one of them back, and your boss, Gwen, wants to know why by five o'clock. Emiko's the newest person on your team, and she stayed late all last week, opening up the ones that came back.
+goal: You want to find out what's wrong with the printer, and you want Emiko to get to say what she found.
+principle: Go back to what they were saying
+why: When somebody's quiet in a meeting, it's not always because they're shy. A lot of the time they got cut off and didn't feel like starting over. Going back to the exact thing they said is easier to answer than "what do you think?", and it shows everybody else how you run things.
+takeaway: She wasn't shy. She just didn't want to start over every time.
+mission: Next time you're talking in a group, go back to one thing somebody didn't get to finish.
+ifthen: When somebody gets cut off | I'll go back to the exact thing they were saying
+---
+
+== start
+SPARE EMIKO
+rude hurt: Um. Okay.
+huh confused: Sorry, what?
+nice warm: Oh. Thank you.
+ask thoughtful: Um, I'd have to check. I have it in my notes.
+joke amused: Ha. Um, okay.
+off confused: Sorry, is this about the printer?
+quiet nervous: Um... should I keep going?
+--
+[EMIKO sit]
+[TUNDE sit]
+[BRAM stand]
+[show boxes table]
+EMIKO nervous: Um, so I looked at the...
+BRAM excited: I think it's an image problem, right? So we relaunch the whole thing with a new color and a new name, like, "the Titan."
+> Bram's got the same job as you. Tunde's here from sales.
+TUNDE amused: Bram, my guy, it prints labels.
+EMIKO nervous: I looked at the ones people sent back, and the arrow...
+BRAM excited: And I already ran it by Hollis, and he loves it. He wants to see some colors by Friday.
+(close EMIKO)
+> Hollis is your boss's boss. Emiko's only been here a few months, and she looks down at her notebook.
+{where_are_you_from:bowling_night} > She texted you a picture last night, of a box with an arrow on it. You were at dinner, and you forgot to ask her about it.
+{where_are_you_from:avoids} > She sat down as far away from you as she could get. She does that now.
+GUT ask Emiko | let Bram talk | stop Bram | go around the room
+?type That's twice now that Emiko got to "I looked at," and Bram kept going. What do you do?
+* "Emiko, go ahead." <invite>
+  ~ emiko, you opened all of them, what's wrong with them | emiko, any thoughts | let's hear from emiko | what's your opinion, emiko | emiko what do you think | tell us what you found, emiko
+  = notice 2; emiko -1; +spotlight
+  > Everybody turns around and looks at her.
+  EMIKO embarrassed: Um. Like, all of it? I have nine pages.
+  > She starts at page one. Bram lasts about a minute.
+  # You gave her the floor, and that's more than anybody else did. But she'd already gotten to the important part, and "go ahead" sent her back to the beginning.
+* Slide her a note. "Say the arrow thing." <invite>
+  ~ write her a note | text her that she should say it | whisper to her to say it | nod at her to go on
+  = notice 2; emiko +0; +note
+  > She reads it, and she nods. She opens her mouth.
+  BRAM excited: We should do a video! Like there's a guy on top of a mountain and he's got the printer with him!
+  # She'll probably keep that note. But she was already saying it, twice. The problem isn't that she needs a push.
+* "Wait, hang on, Bram. What arrow?" <ask>
+  ~ wait, what about the arrow | emiko, you said something about an arrow | what did you find on the ones that came back | go back, what arrow | hold on what arrow
+  = notice 3, judgment 2; emiko +3; +arrow
+  BRAM embarrassed: My bad. Go ahead.
+  EMIKO relieved: The one on the box? It shows you how to put the paper in, and I think it might be upside down.
+  # She'd gotten as far as the word "arrow." You picked it up right there, so she didn't have to start over.
+* Write down "arrow," and ask her about it after. <wait>
+  ~ talk to her after the meeting | don't put her on the spot | say nothing | I'll ask her later | leave her alone for now
+  = notice 1; emiko -1; +later
+  BRAM excited: I feel like it should be red. Like, really red.
+  # You didn't want to embarrass her. But she doesn't know that you noticed, and they're already picking a color.
+--
+{later} -> hallway
+{arrow} > Tunde picks up one of the boxes and turns it over.
+{note} > Tunde's reading your note over her shoulder.
+{!arrow} TUNDE thoughtful: Emiko, you said something about an arrow, right? Is it this arrow?
+{!arrow} EMIKO nervous: Yeah. I think it might be upside down?
+
+== said
+[show printer table]
+EMIKO thoughtful: People put the paper in the way it shows you, and then it jams, and they think it's broken. But it's not broken, it's just...
+BRAM annoyed: Okay, but come on. I've loaded, like, a hundred of these. I've never had one jam.
+> He probably has. He's never looked at the box, either. There's one on the table, next to a printer and a roll of labels.
+? Bram's never had one jam, and he's not buying it. What do you do?
+* "She was here till like nine every night, opening these." <defend>
+  ~ she's the one who did the work | did you open any of them | she stayed late all week | listen to her, she looked at all of them
+  = limits 2; emiko +0, bram -2
+  BRAM annoyed: I'm just asking a question!
+  # You stuck up for her, and you're right. But now it's you against Bram, and nobody's looking at the arrow.
+* "Emiko, show him." <invite>
+  ~ let emiko do it | emiko, can you do it for us | go ahead, emiko, show us how it jams | emiko, load one
+  = notice 2, judgment 1; emiko +1; +got_there, +shown
+  > Her hands are shaking, and it takes her three tries to get the plastic off the roll. Then she puts it in, and it jams.
+  EMIKO relieved: So, yeah, it's not broken. The paper's just in backwards.
+  # It worked, and she's the one who got to show it. She didn't love having everybody watch her hands, though.
+* Slide him the printer. "Do it like it says on the box." <act>
+  ~ make bram load it | you do it, bram, look at the box | let him try it | hand bram the paper | go ahead, put it in the way it shows you
+  = judgment 3, notice 2; emiko +2; +got_there, +jam
+  > He does it like it says on the box. It jams. He does it again, slower. It jams again.
+  BRAM thoughtful: Huh. So it's just... the box?
+  # You didn't argue with him. He's loaded a hundred of these and never looked at the arrow, and now he's looked at it.
+* "Tunde, can you call one of the stores that sent it back?" <ask>
+  ~ let's ask a customer | call somebody who returned one | let's check with a store first | we should ask the people who sent them back
+  = judgment 1; emiko -1
+  TUNDE thoughtful: I mean, I can try. They usually take, like, a day to call me back.
+  # That's a good idea, for a week when you've got a week. Gwen wants this by five, and there's a printer right in front of you.
+--
+{!got_there} > Tunde puts a roll in like it says on the box, just to see. It jams.
+{!got_there} TUNDE amused: Um, guys?
+{shown} BRAM happy: We're totally saying the same thing!
+{shown} TUNDE thoughtful: Are you, though?
+
+== count
+TUNDE curious: How many of the ones that came back were just loaded wrong?
+> Emiko looks up at the ceiling and doesn't say anything.
+HOLD 8 It's quiet, and everybody's waiting. Can you give her a second?
+held:
+  = calm 3, focus 1; emiko +2
+  EMIKO calm: Two hundred and twelve. Out of, um, two hundred and forty.
+  EMIKO thoughtful: The other twenty-eight had stuff spilled on them. Like, mostly coffee.
+  # She wasn't stuck, she was counting. You waited, and you got the exact number.
+left:
+  = calm 1; emiko -1
+  > You tell her it's fine, just take a guess.
+  EMIKO neutral: Like, most of them?
+  # She was about to give you the exact number. She needed maybe two more seconds.
+--
+[TUNDE laugh]
+{spotlight} > Emiko closes her notebook. She's on page two.
+{note} TUNDE amused: Okay, so we don't need a guy on a mountain, we need a sticker.
+{!note} TUNDE amused: Okay, so we don't need the Titan, we need a sticker.
+{!jam & !shown} BRAM excited: Right, exactly, so it's about perception! That's what I've been saying!
+> A sticker with an arrow that points the right way. That's the whole fix. Bram's already typing the email to Gwen, your boss. She gets three hundred a day, and she reads the first line.
+BRAM proud: I'm just gonna put, "We identified an opportunity with the packaging," and then I can take it from here.
+{jam} BRAM nervous: I just don't wanna be the guy who tells Hollis it was a sticker.
+-> credit
+
+== hallway
+[set hallway day]
+> They spend the rest of the meeting on what kind of red. You catch up with Emiko by the water cooler.
+{where_are_you_from:bowling_night} EMIKO neutral: Um, did you get my picture?
+{!where_are_you_from:bowling_night} EMIKO nervous: It's fine. It's probably nothing.
+EMIKO thoughtful: So there's an arrow on the box, right? And it's upside down. So everybody puts the paper in backwards, and it jams.
+YOU: How many of them?
+> She looks up at the ceiling and doesn't say anything.
+HOLD 8 You've got to catch Bram before he writes to Gwen, your boss. Can you give her a second?
+held:
+  = calm 3, focus 1; emiko +2
+  EMIKO calm: Two hundred and twelve. Out of, um, two hundred and forty.
+  # She wasn't stuck, she was counting. You waited, and you got the exact number.
+left:
+  = calm 1; emiko -1
+  > You tell her it's fine, just take a guess.
+  EMIKO neutral: Like, most of them?
+  # She was about to give you the exact number. She needed maybe two more seconds.
+--
+[set office day]
+[BRAM sit]
+[EMIKO stand]
+> So it's a sticker. That's the whole fix. When you two get to Bram's desk, he's already typing the email to Gwen. She gets three hundred a day, and she reads the first line.
+BRAM proud: I'm just telling her we've got a plan. New name, new color, and Hollis already loves it.
+
+== credit
+?key Bram's about to send Gwen the email about the printers. Emiko's standing right there. What do you say?
+* "Can you start with, like, 'Emiko found the arrow'?" <praise-person>
+  ~ make sure emiko gets the credit | thank emiko in there | say it was emiko | put emiko's name first | give credit to emiko
+  = candor 2; emiko -1; +name_only
+  BRAM warm: For sure!
+  > He hits send.
+  # You made sure she got the credit, in the first line and everything. But Gwen's never heard about an arrow, so it doesn't tell her what's wrong.
+* "Can you start with, like, 'The arrow's upside down'?" <act>
+  ~ put the arrow first | the first line should be the arrow | write that the arrow's upside down | say what it is in the first line | just say it's a sticker
+  = judgment 3, candor 2; emiko +3; +named
+  {later} BRAM confused: What arrow?
+  {!later} BRAM annoyed: I mean, I was getting to that.
+  {later} YOU: On the box. Emiko found it.
+  {!later} YOU: And say who found it.
+  BRAM neutral: Emiko found it. Yep. Got it.
+  # Gwen's probably only going to read one line. Now it's the one that fixes the printer.
+* "Can Emiko read it before you send it?" <invite>
+  ~ emiko, does that look right | show it to emiko first | can emiko check it | emiko, take a look at this
+  = perspective 1; emiko -1; +read_first
+  > She reads it. Bram looks at her the whole time.
+  EMIKO nervous: Um. Yeah. No, it's good.
+  # You wanted her to have the last word. But she's been here a few months, and he's sitting right there, so she's not going to tell him his first line's wrong.
+* "Emiko, can you send it? You've got till five." <invite>
+  ~ let emiko write the email | emiko, will you send it | she should write it up | emiko do you wanna write it | let her write it
+  = judgment 2, candor 3; emiko +1; +named, +wrote
+  EMIKO nervous: Um, like, right now?
+  > She has an hour. She stays at her desk the whole time, checking it, and it goes out at 4:59.
+  # She found it, so she's the one who got to say it. She did have to sit there and worry about it for an hour, though.
+--
+{name_only} > Gwen writes back to Emiko in two minutes. "An arrow! Love it. Is that the new logo?"
+{name_only} EMIKO confused: Um. She thinks it's the logo.
+{read_first & !later} > Gwen writes back in two minutes. "An opportunity! Love it!"
+{read_first & later} > Gwen writes back in two minutes. "The Titan! Love it!"
+{named & !wrote} > Gwen writes back in two minutes. It's one word, "Great," and she sent it to Emiko.
+{wrote} > It's three sentences and a picture of the arrow. Gwen writes back one word, "Great," and she sent it to Emiko.
+
+== after
+{!wrote} [set meeting day]
+{wrote} [set office dusk]
+[EMIKO stand]
+{!wrote} > You go back for your coffee, and Emiko's in there, pushing the chairs in.
+{wrote} > It's ten after five. Emiko's still at her desk, reading the email she already sent.
+{spotlight} EMIKO embarrassed: Sorry about before. I should've just said the arrow part.
+{note} EMIKO warm: Um, I kept your note.
+{later} EMIKO neutral: You could've just asked me in here, you know. Before the red thing.
+{!later} YOU: Are you okay with talking in there?
+{later} YOU: I didn't wanna put you on the spot.
+EMIKO thoughtful: I don't mind talking. I just don't like having to start over every time.
+? She doesn't like having to start over, and there's another meeting next week. What do you say to her?
+* "Send me your notes before, and I'll bring it up for you." <fix>
+  ~ email me your points first | give me a heads-up before the meeting | tell me in advance | send me your notes before next time | I can say it for you
+  = judgment 2; emiko +0; +notes
+  EMIKO neutral: I did, though. Like, two times.
+  > She did. One of them's called "arrow."
+  # It's a nice offer, and she was way ahead of you. She also just told you she doesn't mind talking.
+* "So next week you go first." <act>
+  ~ you're up first next time | you can start the meeting | I'll put you at the top | we'll start with you
+  = judgment 2, limits 1; emiko +0; +first
+  EMIKO nervous: Like, first first?
+  # Then nobody can cut her off, for about four minutes. After that it's the same meeting, though.
+* "Okay, so pick up your pen, and I'll stop whoever it is." <fix>
+  ~ give me a signal and I'll stop them | just look at me and I'll jump in | raise your hand and I'll stop bram | if you need the floor, tap the table | what do you want me to do when that happens
+  = perspective 3, limits 2; emiko +2; +signal
+  EMIKO amused: Like a referee?
+  # She told you what the problem is, and it isn't that she's shy. She doesn't have to get any louder. You just have to watch her hands.
+* "I'm gonna talk to Bram." <confront>
+  ~ I'm gonna talk to bram, that was the last time | I'll talk to him about it | that's not gonna happen again | I'll tell bram to stop | I'm gonna say something to him | sorry about bram
+  = limits 2; emiko -1; +talk_bram
+  {arrow} EMIKO neutral: I mean, you told him to stop, and he did, so...
+  {!arrow} EMIKO neutral: I mean, it's your meeting, though.
+  # You'd really do it, and she can tell. But then she's the reason Bram got talked to, and she sits about ten feet away from him.
+--
+{!named} -> titan
+{signal & got_there} -> pen
+-> file
+
+== pen
+[set meeting day]
+[music hopeful]
+[EMIKO sit]
+[BRAM stand]
+> It's the next week, same meeting. Emiko's telling everybody about shipping.
+BRAM excited: Right, so the thing with shipping is...
+> She doesn't say anything. She picks up her pen.
+[EMIKO write]
+YOU: Hang on, Bram.
+BRAM embarrassed: No, I know, I know. She's got the pen.
+EMIKO neutral: So, um, it's the tape.
+{where_are_you_from:bowling_night} > Afterward she tells you they do this at bowling, too. If somebody's up, nobody talks.
+{wrote} > The sticker's on every box now. It costs four cents.
+{!wrote} > She gets all the way to the end. It takes her forty seconds, and she's right about the tape, too.
+{!wrote} BRAM thoughtful: You know what, she's actually really smart. You just gotta let her finish.
+[remember pen]
+LATER: She never does get loud. She just picks up her pen, and everybody in there knows what it means.
+END She doesn't have to start over
+
+== file
+[set office day]
+[EMIKO sit]
+> The sticker's on every box by Friday. It costs four cents, and people stop sending the printers back.
+{first} > In the next meeting she goes first. It takes her four minutes, and it's really clear. Then Bram talks over her once, about something else, and after that she just writes stuff down.
+{talk_bram} > Bram's really careful around her now. He says, "Sorry, Emiko, go ahead," even when she isn't talking. So she's stopped coming in with anything.
+{notes} > In the next meeting Bram talks over her once. But you opened her file this time, so you bring it up yourself.
+{signal} > In the next meeting she picks up her pen. It takes you a while to notice.
+{!notes} > At 4:10 you get an email from her. It's three sentences long, and it's what she was going to say.
+{notes} > At 4:10 you get another one from her. It's three sentences long, and it's for next week.
+EMIKO neutral: Um, did you get my thing?
+[remember emails]
+{!notes} LATER: You go back and look. There's one from before every meeting since she started. You'd never opened any of them.
+{notes} LATER: You go back and look. There's one from before every meeting since she started. Until last week, you'd never opened any of them.
+END You started reading her emails
+
+== titan
+[set meeting day]
+[music dark]
+[EMIKO sit]
+[BRAM stand]
+{!later & !name_only} > It's a week later. Gwen read "an opportunity," she figured it meant a whole new look, and she put Bram in charge of it.
+{!later & name_only} > It's a week later. Gwen read "arrow," she figured it meant a whole new look, and she put Bram in charge of it.
+{later} > It's a week later. Gwen loved the plan, and she put Bram in charge of it.
+BRAM proud: So this is the Titan!
+> There's a picture of the box up on the screen. It's really red. The arrow on it is still upside down.
+{name_only} BRAM proud: And that's the new logo! It's an arrow. That was Emiko.
+{!jam & !name_only & !later} > Nobody told Gwen about the arrow. You figured Bram did.
+{read_first & later} > Nobody told Gwen about the arrow. You figured Emiko would say something when she read it.
+{!jam & name_only} > Nobody told Gwen it's upside down. You figured that was obvious.
+{jam} > Bram saw it jam, twice, with his own hands. He doesn't bring it up. You figured he told Gwen.
+EMIKO nervous: Um, so the arrow...
+BRAM excited: And Hollis wants it in stores by June!
+[remember arrow_lost]
+LATER: You look over at Emiko. She's got her notebook closed.
+END The arrow's still upside down

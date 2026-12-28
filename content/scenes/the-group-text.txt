@@ -1,0 +1,255 @@
+title: Left Off the Group Text
+id: the-group-text
+region: amygdala
+role: friend
+level: 1
+minutes: 5
+skills: reasoning, candor, courage, calm
+cast: thandi, oscar
+set: bedroom, evening
+notes: none
+logline: You're in bed with your coat still on. Then your phone shows you what all your friends did last night.
+before: Your friend Oscar owns a restaurant, and every few weeks he cooks for everybody. Work's been really bad for months, and you're tired all the time. Your partner, Remy, took the kids to see their grandma, so it's just you at home this weekend.
+goal: You want to find out why nobody told you, and you still want to be friends with them after.
+principle: What you know, and what you're guessing
+why: In 25 experiments, trying to imagine what somebody else is thinking didn't help. In the last one, some people got to ask, and that did (Eyal, 2018). And being left out hurts, so whatever you guess is gonna feel true.
+takeaway: The photos told you what happened. They couldn't tell you why, so you had to ask somebody.
+mission: Pick one thing you're sure somebody thinks about you. Write down what you actually know, and then what you're guessing. Then go ask them, one time.
+ifthen: When I'm sure I know why somebody did something | I'll sort out what I know and what I'm guessing, and ask one person
+---
+
+== start
+SPARE THANDI
+rude annoyed: Hey. I came all the way over here.
+huh confused: What?
+nice warm: Okay. Thank you.
+ask neutral: I don't know. You'd have to ask Oscar.
+joke amused: Oh my god.
+off confused: What are you talking about?
+quiet neutral: You can just say it. It's fine.
+--
+[show phone bed]
+[sound buzz]
+> Dev just put eleven photos in the group chat. It's him and Tunde and Thandi, at the big table in the back of Oscar's place. It's from yesterday. Yesterday you were right here, eating crackers.
+LOOK 3 You keep going through the photos. Which of these do you actually know? | That's what I know
+* It was somebody's birthday. @phone
+  # There's a candle in the cheesecake, so it looks like one. You're guessing. Maybe Oscar just had a candle.
+* There was an empty chair. ! @phone
+  = notice 3
+  # There it is, and nobody touched that plate. You just don't know who it was for.
+* They all had a great time. @phone
+  # They're laughing in all three. That's three seconds out of a whole night.
+* Somebody else was there, too. ! @phone
+  = notice 3
+  # Look at the edge of the second one. That's an arm, and it's not one of theirs.
+* They decided not to tell you. @phone
+  # That's a guess. You don't know what anybody decided, or if anybody brought you up.
+* Nobody told you about it. ! @phone
+  = notice 2
+  # That one's true. You checked your texts, and then you checked your email.
+--
+? Dev makes jokes. Oscar's at work till midnight. Thandi's the one who told you the truth about your haircut. Who do you ask?
+* Text Oscar. "hey, did I do something?" <ask>
+  ~ ask oscar | text oscar why I wasn't invited | are you mad at me, to oscar | ask the guy who made the food
+  = candor 2, courage 2; thandi +0; +oscar_text
+  > It says "Read." Then it just keeps saying "Read."
+  # That's an honest question, and he's the one who'd know. He's also got a kitchen full of people right now, so all you did was ask it.
+* Text Thandi. "did I miss something last night?" <ask>
+  ~ ask thandi | I text thandi | hey why wasn't I invited, to thandi | message one person | text one friend
+  = candor 3, courage 3, calm 1; thandi +2; +asked
+  > It says she's typing. Then it stops. A few minutes later you hear a car outside.
+  # You asked one person, and you picked the one who's going to tell you.
+* Text Dev. "eleven photos? how was it" <ask>
+  ~ ask dev | text dev about it | looks like you guys had fun, to dev | write in the group chat
+  = calm 2, candor 1; thandi +0; +dev_text
+  > "so good dude," he writes back. "feel better!!" You're not sick.
+  # He answered what you asked him. You didn't ask him what you want to know.
+* Put a heart on the photos, and try to sleep. <withdraw>
+  ~ like the photos | heart it and go to sleep | I put a heart on it | heart the photos and put the phone away
+  = calm 2; thandi -2; +heart
+  > Dev puts a heart on your heart. You don't sleep.
+  # It's polite, and it's quick. But now all they know is that you liked the photos.
+--
+
+== dish
+[sound door]
+[THANDI enter]
+[show dish hand THANDI]
+> Then somebody's in your hallway. It's Thandi. She's got a key to your place, and she's holding a dish you let her borrow.
+{asked} THANDI stern: I was like four blocks away, and I'm not doing this over text.
+{!asked} THANDI neutral: I'm bringing your dish back. Why are you in bed? It's like eight o'clock.
+{dev_text} THANDI confused: And Dev says you're sick. Are you sick?
+{oscar_text} THANDI thoughtful: And Oscar called me, like, what do I even write back?
+{heart} THANDI suspicious: And since when do you put hearts on stuff?
+[THANDI sit]
+{asked} > She sits down on the end of the bed and holds out her hand. You give her your phone. She goes through all eleven photos.
+{!asked} > She sits down on the end of the bed, and she sees your phone. The photos are still up. She looks at them, and then she looks at you.
+THANDI tired: Just say it, okay? People have been not saying stuff to me all week.
+? "Just say it," she says. What do you say?
+* "I was home last night." <honest>
+  ~ I was right here | I didn't have any plans yesterday | nobody told me | I wasn't doing anything last night
+  = candor 2, courage 1; thandi -1; +hint
+  THANDI stern: Nope. Try again.
+  # It's true, and it's sad, and she got it. But she just told you she's sick of guessing, and you gave her one more thing to guess.
+* "Did I do something?" <ask>
+  ~ are you guys mad at me | what did I do | was it something I said | is it me
+  = candor 2, courage 3, reasoning 1; thandi +2; +did_i
+  THANDI embarrassed: I mean. Kind of. Yeah.
+  # You asked, and she told you the truth. She still doesn't know that it hurt, though, cause you skipped that part.
+* "Why didn't anybody tell me?" <ask>
+  ~ how come I wasn't invited | why wasn't I invited | you all went without me, why | why did nobody call me
+  = candor 3, courage 3, reasoning 2; thandi +3
+  > She puts the dish down.
+  THANDI warm: Yeah. Okay. I'd be upset too.
+  # She told you to say it, so you said it. It kind of came out like you're mad, and that's okay. Now she knows exactly what she's answering.
+* "You guys are sick of me." <blame>
+  ~ you're all sick of me | nobody likes me anymore | I know what's going on | you did it on purpose | you guys hate me
+  = candor 2, courage 1; thandi -1; +verdict
+  THANDI surprised: Whoa, okay, back up. You got all that from a photo?
+  # You did say it. But you told her why they did it, and you don't know why they did it. Now she's gotta argue with that first.
+--
+{hint} > You don't say anything. She doesn't either. She's really good at waiting.
+{verdict} > You show her the photos, all eleven of them, like that proves it.
+{did_i} > She looks up at the ceiling. It looks like she's counting something.
+
+== five
+(close THANDI)
+{!asked} > So she didn't really come over about the dish.
+{!did_i} THANDI neutral: I'm gonna tell you what happened, okay? And you're not gonna like it.
+THANDI neutral: So Oscar's like, who should I call? And I said you. And he goes, I've already saved that chair five times.
+THANDI neutral: Cause you always say yes, and then it's six o'clock and you cancel. And he already bought the steak.
+? "And don't tell me you've been busy," she says. "Everybody's busy." What do you say?
+* "It's not that I'm busy. It gets to be six, and I can't get off the couch." <disclose>
+  ~ I want to come and then I just can't | I mean it when I say yes | I get so tired I can't move | by six I've got nothing left | work's been crazy
+  = candor 3, courage 2, reasoning 1; thandi +2; +explained
+  THANDI thoughtful: Like, every time?
+  YOU: Pretty much every time.
+  THANDI sad: Okay. I didn't know that. I thought you just got busy.
+  # That's true, and it's good that somebody knows it now. But she was telling you what it's like for Oscar, and you told her what it's like for you.
+* "Five?" <ask>
+  ~ really, five times | was it that many | I didn't know it was that much | wow, five
+  = reasoning 3, calm 3, candor 1; thandi +3; +five
+  THANDI embarrassed: I counted on the way over here. I'm sorry, I'm that friend.
+  # You didn't explain it, and you didn't say sorry to the wrong person. You let it be five. That's harder than it sounds.
+* "Is he mad?" <ask>
+  ~ is oscar mad at me | does he hate me now | is he really upset | how mad is he
+  = candor 2, courage 2; thandi +1
+  > She has to think about that one.
+  # Anybody would ask that. But she was telling you what you've been doing to him, and you went right to how much trouble you're in.
+* "How much were the steaks?" <fix>
+  ~ I'll pay him back | I'll venmo him | how much does he want for them | I'll make it up to him | let me pay for it
+  = candor 1, courage 1; thandi -1; +steaks
+  THANDI tired: It's not about the steaks.
+  # You went for the part you can fix. But he didn't quit buying steak. He quit saving you a chair.
+* "Why didn't you tell me that?" <confront>
+  ~ why didn't anybody say something | you could've mentioned it | I wish you'd said so | nobody told me that
+  = candor 3, courage 2; thandi +1; +both
+  THANDI thoughtful: Yeah, I noticed it back in June, and I didn't say anything, so that's on me.
+  # You did cancel a lot. And they should've said something. Both of those are true.
+--
+{explained} > She gets up and gets you a glass of water. She waits until you drink some.
+{five} > You would've said two. You start counting, and when you get to four you stop.
+{both} THANDI thoughtful: Dev thought you knew.
+{steaks} > You think about that chair, with nobody in it.
+THANDI thoughtful: He's not even mad. He just doesn't believe you when you say yes.
+THANDI curious: So what do you wanna do?
+GUT go over there | call him | text him | wait
+?key "He just doesn't believe you when you say yes," she said. What do you do?
+* Text him the truth. All of it. <disclose>
+  ~ send him a long message | text oscar and explain everything | tell him about work and not sleeping | send him an apology
+  = candor 2, courage 1; thandi -1
+  > You start typing. She reads it over your shoulder.
+  THANDI anxious: Oh my god, that's so long. No. Put the phone down.
+  # It's honest, and he'd probably like to know some of it. But he's got a stack of nice texts from you already.
+* "If I can't come, I'll tell him by noon. Every time." <invite>
+  ~ keep inviting me, I'll do better | I'll stop canceling last minute | I'll tell you earlier if I can't make it | tell him I'll be there next time
+  = candor 3, reasoning 2; thandi +1; +noon
+  THANDI thoughtful: By noon. Okay. You know I'm gonna hold you to that.
+  # You said exactly what you're gonna do different, and that's good. It's still something you're saying, though, and he's heard you say stuff.
+* Put your shoes on. <act>
+  ~ get up and go over there | let's go right now | I go to the restaurant | I'll tell him in person | drive me over there
+  = courage 3, candor 2, reasoning 3; thandi +3; +went
+  THANDI suspicious: You're gonna go. Like, right now. You're not gonna get to the car and turn around.
+  YOU: I've already got my coat on.
+  THANDI amused: You've been in bed with your coat on this whole time?
+  # He's heard you say yes five times. What he hasn't seen is you walking in. She didn't believe you either, and you got up anyway.
+* Call him. "I think I owe you like five steaks." <own>
+  ~ I call him and apologize | I tell oscar I'm sorry about the chair | call him right now | phone oscar
+  = courage 3, candor 3; thandi +2; +called
+  [sound calling]
+  > It's really loud, and then it gets quiet. He went into the walk-in fridge so he could hear you.
+  [OSCAR call]
+  OSCAR neutral: Six. You forgot about Easter.
+  # You called him yourself, and you didn't make a big speech. He even went and stood in a fridge. He'll believe it when he sees it, though.
+--
+{went & thandi>=8} -> kitchen
+{went} -> we_ll_see
+{called} -> chair
+{noon} -> ten_minutes
+-> lid
+
+== kitchen
+[set restaurant night]
+[OSCAR carry]
+[THANDI stand]
+> It's packed. Oscar's got three drinks in his hands. He sees you, and he stops walking.
+OSCAR suspicious: What happened? What's wrong?
+YOU: Nothing. I just, I owe you like five steaks.
+OSCAR neutral: Six. You forgot about Easter.
+> He looks at you, and he looks at the big table in the back. It's full.
+OSCAR warm: Okay, listen. Listen. Go sit in the kitchen, you're in everybody's way.
+{good_the_loan} OSCAR warm: And don't you try and pay for it. I still owe you.
+> So you eat soup on a milk crate next to the dishwasher. Thandi steals your bread.
+{explained} > She tells Oscar about six o'clock. It takes her about one sentence. He looks at you, and he puts more soup in your bowl.
+{verdict} THANDI amused: So do you still think we're all sick of you?
+> Around ten one of the cooks takes a picture. You're in it, on the crate, with your mouth full.
+END You're in the photos this time
+
+== we_ll_see
+THANDI tired: Okay. You go, I'm gonna go home. Tell me what he says.
+[set restaurant night]
+[OSCAR stand]
+> It's packed. You stand by the door for forty minutes before he's got a second to come over.
+OSCAR tired: Hey. You're here.
+YOU: I'm here. I'm really sorry about all the steaks.
+OSCAR neutral: No, listen, it's fine. Thursday, okay? Six o'clock. We'll see.
+> On the way out you see the big table in the back. You count the chairs.
+END He said "we'll see"
+
+== chair
+OSCAR neutral: Thursday. And I'm not buying you a steak till I see you sitting there.
+[OSCAR exit]
+[THANDI exit]
+[set restaurant night]
+[OSCAR stand]
+[THANDI sit]
+[music hopeful]
+> So now it's Thursday, and you're at the big table in the back. There was a jacket on your chair, so nobody would take it.
+{both} THANDI warm: So I'm just gonna tell you stuff from now on. You had something in your teeth for all of Christmas dinner.
+{verdict} THANDI amused: So do you still think we're all sick of you?
+> Everybody's got a steak except you. Oscar comes out, and he looks at you sitting there. Then he goes back in the kitchen.
+OSCAR warm: Medium, right?
+END They saved you a seat
+
+== ten_minutes
+{thandi<=0} > She's still kind of annoyed with you when she leaves.
+[THANDI exit]
+> The next dinner's on Saturday. Thandi invites you in the group chat, in front of everybody. Oscar doesn't put a heart on it.
+[sound buzz]
+> On Saturday, at ten minutes to noon, you get a text from her. It just says "10 min." You really wanna cancel. You don't.
+[set restaurant night]
+[THANDI sit]
+[OSCAR stand]
+THANDI amused: Oh my god, look who it is! You actually came!
+OSCAR surprised: Oh. Wow. Okay, hang on, let me find you a chair.
+END You didn't cancel
+
+== lid
+> She gives you a hug and picks up her keys. On her way out, she puts the dish in your fridge.
+{verdict & both} THANDI tired: Eat something, okay? And call me when you're not mad at me.
+{verdict & !both} THANDI tired: Eat something, okay? And I don't mean crackers.
+{!verdict} THANDI tired: Eat something, okay? And I don't mean crackers.
+[THANDI exit]
+> You send him the long text anyway, at like midnight. In the morning he's put a thumbs up on it.
+LATER: A week later you finally take that dish out of the fridge, and there's soup in it. It's from the dinner. There's a note on the lid from Oscar that says, "saved you some." You still haven't called him.
+END Oscar saved you some

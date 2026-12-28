@@ -1,0 +1,425 @@
+// Places
+T | 2 | Africa is larger than the United States, China and India put together. | Africa covers about 11.7 million square miles, and the other three together cover about 8.8 million.
+T | 4 | The top of Chimborazo, in Ecuador, is farther from Earth's center than the top of Mount Everest. | Earth bulges at the equator, which puts Chimborazo's summit about 1.3 miles farther out.
+T | 3 | Reno, Nevada, is farther west than Los Angeles, California. | The coast slants east as it goes south, so Reno is about a degree and a half of longitude farther west.
+T | 3 | London is farther north than every point in the lower 48 states. | London is at about 51.5 degrees north, and the lower 48 stop at about 49.4, in Minnesota.
+T | 2 | The shore of the Dead Sea is the lowest dry land on Earth. | It lies more than 1,400 feet below sea level.
+T | 4 | Lake Baikal, in Siberia, holds more water than all five Great Lakes put together. | Baikal is about a mile deep at its deepest, and holds around a fifth of the world's unfrozen fresh surface water.
+T | 1 | Alaska is more than twice as big as Texas. | Alaska covers about 665,000 square miles, and Texas about 269,000.
+T | 5 | A ship that goes through the Panama Canal from the Atlantic to the Pacific comes out farther east than it went in. | The land bends there, and the canal runs from northwest to southeast.
+T | 1 | The city of Istanbul lies on two continents. | The Bosporus strait runs through it, with Europe on one side and Asia on the other.
+T | 4 | Australia is wider than the Moon. | Australia is about 2,500 miles from east to west, and the Moon is about 2,160 miles across.
+T | 2 | The smallest country in the world is smaller than Central Park in New York. | Vatican City covers less than a fifth of a square mile, and Central Park covers about 1.3.
+T | 5 | The whole mainland of South America lies east of Atlanta, Georgia. | The mainland's westernmost point, in Peru, is at about 81 degrees west, and Atlanta is at about 84.
+T | 2 | The Pacific Ocean covers more of Earth than all of the land does. | The Pacific covers about 63 million square miles, and all of the land about 57 million.
+T | 1 | The deepest point in the ocean is farther below sea level than the top of Mount Everest is above it. | The Challenger Deep is nearly 36,000 feet down, and Everest is about 29,000 feet up.
+T | 3 | Maine is the only US state that borders exactly one other state. | It touches New Hampshire and no other, while Alaska and Hawaii touch none.
+T | 3 | Kazakhstan is the largest country in the world without an ocean coast. | It covers about a million square miles, and the Caspian Sea, which it touches, is closed in by land.
+T | 2 | Two separate countries lie entirely inside Italy. | San Marino and Vatican City are both completely surrounded by it.
+T | 2 | The national animal of Scotland is the unicorn. | It has stood on Scottish royal coats of arms since the Middle Ages.
+T | 3 | Antarctica is classed as a desert. | Its interior gets only about two inches of precipitation a year.
+T | 1 | Part of Death Valley, in California, lies below sea level. | Its lowest point, Badwater Basin, is 282 feet below.
+T | 2 | Snow has fallen on the sand dunes of the Sahara. | It has been photographed several times near Ain Sefra, in Algeria.
+T | 2 | There is no land under the ice at the North Pole. | The ice floats on the Arctic Ocean, which is more than two miles deep there.
+T | 4 | Dust from the Sahara blows across the Atlantic and lands in the Amazon rainforest. | It carries phosphorus, which helps to feed the trees.
+F | 1 | Sydney is the capital of Australia. | The capital is Canberra, which was built because Sydney and Melbourne both wanted the title.
+F | 2 | Rio de Janeiro is the capital of Brazil. | The government moved to Brasilia, a new city inland, in 1960.
+F | 2 | Istanbul is the capital of Turkey. | The capital has been Ankara since 1923.
+F | 1 | The Great Wall of China can be seen from the Moon with the naked eye. | It is only about 20 feet wide, and from the Moon no wall or building can be made out.
+F | 3 | New York City is farther north than Rome. | Rome is at about 41.9 degrees north, and New York at about 40.7.
+F | 2 | The Nile flows from north to south. | It flows north, from East Africa to the Mediterranean.
+F | 2 | Greenland is about as big as Africa. | Africa is about 14 times as big, and many flat maps stretch the land near the poles.
+F | 2 | Most of Iceland is covered by ice. | Glaciers cover only about a tenth of it.
+F | 3 | The equator runs through India. | All of India lies north of it, by more than 400 miles.
+F | 3 | Most of Africa lies south of the equator. | About two thirds of its land is to the north, including the whole of the Sahara.
+F | 4 | No one has ever been born in Antarctica. | A boy was born at an Argentine base there in 1978, and others have followed.
+F | 4 | Ships in the Suez Canal are raised and lowered by locks. | The canal has no locks, because the seas at its two ends are at nearly the same level.
+F | 2 | The southernmost point of the fifty states is in Florida. | It is on the Big Island of Hawaii, hundreds of miles farther south.
+F | 3 | Bolivia has a coast on the Pacific Ocean. | It lost its coast to Chile in a war that began in 1879.
+F | 3 | The Canary Islands are named after the bird. | It is the other way around, and the bird is named after the islands.
+F | 3 | The highest air temperatures on Earth have been measured at the equator. | The records come from deserts far from it, such as Death Valley.
+F | 1 | The coldest place on Earth is the North Pole. | The coldest is in Antarctica, where about minus 128 degrees Fahrenheit has been measured.
+F | 5 | The largest pyramid in the world, by volume, is in Egypt. | It is the Great Pyramid of Cholula, in Mexico, which looks like a hill with a church on top.
+F | 3 | Ships are lost in the Bermuda Triangle far more often than in other busy waters. | The US Coast Guard and insurers have found no unusual number of losses there.
+
+// Sky and matter
+T | 3 | Earth is closest to the Sun in early January. | It is about three million miles closer then than in early July, because the orbit is slightly oval.
+T | 3 | Where space stations orbit, gravity is still about 90 percent as strong as it is on the ground. | Astronauts float because they and the station are falling around Earth together.
+T | 3 | Venus takes longer to spin once than to go once around the Sun. | One spin takes about 243 Earth days, and one orbit takes about 225.
+T | 1 | Sunlight takes about eight minutes to reach Earth. | It covers some 93 million miles at about 186,000 miles a second.
+T | 2 | Jupiter has more mass than all of the other planets in the solar system put together. | It has about two and a half times as much as the rest combined.
+T | 2 | The planet Saturn is less dense than water. | It is mostly hydrogen and helium, and averages about 0.7 grams per cubic centimeter.
+T | 2 | The Sun holds more than 99 percent of the mass in the solar system. | It holds about 99.8 percent, and Jupiter has most of the rest.
+T | 1 | On the Moon, a hammer and a feather dropped together land at the same moment. | There is no air to slow the feather, and an astronaut showed it on camera in 1971.
+T | 2 | Water can boil at room temperature if the air pressure is low enough. | The boiling point falls with the pressure, so in a strong vacuum cool water boils.
+T | 1 | Water takes up more room when it freezes. | It expands by about 9 percent, which is why ice floats and pipes burst.
+T | 2 | Gold is much heavier than lead, size for size. | Gold weighs about 19.3 grams per cubic centimeter, and lead about 11.3.
+T | 4 | Helium was discovered in the Sun before it was found on Earth. | Its line in sunlight was seen in 1868, and it was first isolated on Earth in 1895.
+T | 2 | The Eiffel Tower is a little taller on a hot day than on a cold one. | Iron expands as it warms, so the tower grows and shrinks a little with the weather.
+T | 3 | Twelve people walked on the Moon between 1969 and 1972. | Six Apollo landings each put two people on the surface.
+T | 4 | Astronomers found Neptune by first calculating where it had to be. | Its pull on Uranus gave it away, and in 1846 it was seen within one degree of the predicted spot.
+T | 3 | The planet Uranus is tipped over so far that it spins on its side. | Its axis is tilted by about 98 degrees, against 23 for Earth.
+T | 2 | The year 2000 was a leap year. | Century years are skipped unless they can be divided by 400, and 2000 can.
+T | 3 | Seen from a plane, a rainbow can be a complete circle. | From the ground, the horizon cuts off the lower part.
+T | 2 | Bananas are slightly radioactive. | They are rich in potassium, and a tiny share of all potassium is radioactive.
+T | 2 | A bolt of lightning is hotter than the surface of the Sun. | It heats the air to about 50,000 degrees Fahrenheit, and the Sun's surface is about 10,000.
+T | 2 | Forty below zero is the same temperature in Celsius and in Fahrenheit. | The two scales cross at exactly that point.
+T | 3 | Nothing can be colder than about minus 273 degrees Celsius. | That is absolute zero, where there is no more heat to take out.
+T | 4 | In the age of the dinosaurs, a day was shorter than 24 hours. | The Moon slows Earth's spin, and 70 million years ago a day was about 23 and a half hours.
+F | 1 | It is hot in summer because Earth is closer to the Sun then. | Summer comes from the tilt of Earth's axis, and in the northern summer Earth is at its farthest.
+F | 2 | One side of the Moon is always dark. | One side always faces away from us, but it gets as much sunlight as the other.
+F | 2 | Mercury is the hottest planet, because it is closest to the Sun. | Venus is hotter, since its thick carbon dioxide air traps the heat.
+F | 2 | Saturn is the only planet with rings. | Jupiter, Uranus and Neptune have them too, much fainter.
+F | 2 | The North Star is the brightest star in the night sky. | Sirius is the brightest, and the North Star comes in at around 50th.
+F | 2 | If thunder comes five seconds after the flash, the lightning was about five miles away. | It was about one mile away, because sound takes around five seconds to travel a mile.
+F | 2 | A penny dropped from a skyscraper could kill someone on the sidewalk. | Air holds it to a speed of 30 to 50 miles an hour, which would only sting.
+F | 1 | Lightning never strikes the same place twice. | Tall buildings are hit again and again, some of them about 20 times a year.
+F | 4 | Old window glass is thicker at the bottom because glass slowly flows. | Glass doesn't flow at room temperature, and the old panes were uneven when they were made.
+F | 1 | The lead in a pencil is made of lead. | It is graphite, a form of carbon, mixed with clay.
+F | 4 | Most natural diamonds formed from coal. | They formed far deeper, in Earth's mantle, and most are older than the plants that became coal.
+F | 4 | Mercury is the only element that is liquid at room temperature. | Bromine is a liquid too.
+F | 1 | The air we breathe is mostly oxygen. | It is about 78 percent nitrogen and 21 percent oxygen.
+F | 3 | On our calendar, every fourth year is a leap year, without exception. | 1900 was not one, and 2100 will not be.
+F | 1 | The sky is blue because it reflects the sea. | Air scatters blue light more than it scatters red.
+F | 2 | A microwave oven cooks food from the inside out. | The waves reach only about an inch deep, and the middle is warmed by the hot layer around it.
+F | 1 | Water boils at the same temperature on a mountaintop as at the beach. | The lower air pressure lets it boil at a lower temperature, so pasta takes longer.
+F | 1 | A light-year is a measure of time. | It is the distance light travels in a year, nearly six trillion miles.
+F | 2 | Quicksand will suck a person completely under. | People are less dense than quicksand, so they stop sinking at about the waist.
+
+// The body
+T | 2 | Babies are born with more bones than adults have. | A newborn has at least 270, and many of them fuse, which leaves an adult with about 206.
+T | 1 | The smallest bones in the human body are in the ear. | The smallest of all, the stirrup, is only about a tenth of an inch long.
+T | 4 | The cornea, the clear front of a healthy eye, contains no blood vessels. | Blood would cloud the view, so it takes most of its oxygen from the air.
+T | 2 | A human liver can grow back to about full size after part of it is removed. | This is why a living person can donate part of a liver.
+T | 1 | Identical twins have different fingerprints. | The ridges are shaped partly by chance conditions in the womb.
+T | 2 | The pupil of your eye is a hole. | It looks black because hardly any light comes back out of it.
+T | 2 | Each of your eyes has a spot that can't see anything. | There are no light-sensing cells where the optic nerve leaves the eye, and your brain fills in the gap.
+T | 2 | The brain itself can't feel pain. | It has no pain receptors, so some brain surgery is done while the patient is awake.
+T | 2 | Many people alive today carry some Neanderthal DNA. | People with ancestors from outside Africa usually have about 1 to 2 percent.
+T | 2 | Your small intestine is longer than your large intestine. | The small one is about 20 feet long and the large one about 5, but the large one is wider.
+F | 1 | People use only about 10 percent of their brains. | Scans show activity in all of it over a day, even during sleep.
+F | 1 | The blood in your veins is blue. | It is dark red, and veins look blue because of how light passes through skin.
+F | 1 | Cracking your knuckles gives you arthritis. | Studies have found no link, and the sound comes from gas in the joint fluid.
+F | 2 | Each part of the tongue picks up one taste, with sweet at the tip and bitter at the back. | Every part that has taste buds can pick up all of the tastes.
+F | 2 | Hair and fingernails keep growing after death. | The skin dries and shrinks back, which makes them look longer.
+F | 1 | Shaved hair grows back thicker. | Shaving leaves a blunt tip that feels coarse, and it doesn't change the root.
+F | 2 | The human heart sits entirely on the left side of the chest. | It is near the middle, and tips to the left.
+F | 1 | Antibiotics kill the virus that causes flu. | Antibiotics work on bacteria and do nothing to viruses.
+F | 2 | Eating extra carrots gives a healthy person better night vision. | Carrots help only people who are short of vitamin A.
+F | 3 | A strong drink raises the temperature deep inside your body. | It sends blood to the skin, so you feel warm while your core gets colder.
+F | 1 | Swallowed chewing gum stays in your stomach for seven years. | It passes through in a few days, like other things that you can't digest.
+F | 3 | Most of the nutrients in your food are absorbed in the stomach. | Nearly all of that happens in the small intestine.
+F | 2 | People are either left-brained or right-brained, and this shapes their personality. | Scans of more than a thousand people found no such types.
+F | 2 | You lose most of your body heat through your head. | The head is about a tenth of your skin, and loses about a tenth of the heat.
+F | 2 | Humans evolved from chimpanzees. | Humans and chimpanzees share an ancestor that lived millions of years ago and was neither.
+
+// Living things and food
+T | 1 | An octopus has three hearts. | Two pump blood through the gills, and one pumps it around the body.
+T | 3 | The blood of an octopus turns blue when it carries oxygen. | It carries oxygen with copper, where ours uses iron.
+T | 2 | Wombats leave droppings shaped like cubes. | The walls of their intestines stretch unevenly, which shapes the corners.
+T | 3 | Sharks were on Earth before trees were. | Sharks appeared more than 400 million years ago, and the oldest known forest is about 390 million years old.
+T | 4 | Crocodiles are more closely related to birds than to lizards. | Crocodiles and birds share an ancestor that lived after the lizard line had split off.
+T | 4 | Mushrooms are more closely related to animals than to plants. | Fungi and animals share an ancestor that lived after the plant line had split off.
+T | 3 | To a botanist, a banana is a berry and a strawberry is not. | A true berry grows from a single ovary, and a strawberry grows from a flower that has many.
+T | 1 | Among seahorses, the male carries the young and gives birth. | The female lays the eggs in a pouch on his belly.
+T | 3 | Tyrannosaurus rex lived closer in time to us than to Stegosaurus. | Stegosaurus lived about 150 million years ago, and T. rex about 67 million years ago.
+T | 1 | Birds are descended from dinosaurs. | They come from small feathered members of the group that also includes T. rex.
+T | 3 | Koalas have fingerprints. | Theirs look so much like ours that the two are hard to tell apart, even under a microscope.
+T | 2 | Under its fur, a grown polar bear has black skin. | The hairs have no color, and they look white because they scatter light.
+T | 1 | Only female mosquitoes bite. | They need the blood to make eggs, and the males live on nectar.
+T | 3 | A male honeybee cannot sting. | A stinger is a changed egg-laying organ, so only females have one.
+T | 2 | A giraffe has the same number of neck bones as a human being. | Both have seven, and each of the giraffe's can be about ten inches long.
+T | 2 | An elephant's pregnancy lasts more than twice as long as a human's. | It takes about 22 months.
+T | 2 | Bamboo is a kind of grass. | It belongs to the same plant family as wheat and lawn grass.
+T | 4 | Most of the dry weight of a tree comes from the air and not from the soil. | Wood is mostly carbon and oxygen, which the leaves take in as carbon dioxide.
+T | 5 | Mangoes, cashews and poison ivy belong to the same plant family. | All three are in the sumac family, and mango skin gives some people a similar rash.
+T | 3 | Broccoli, cabbage and cauliflower are all the same species of plant. | Farmers bred all of them from one wild cabbage.
+T | 2 | Green tea and black tea come from the same kind of plant. | The difference is in how the leaves are treated after picking.
+T | 1 | A coffee bean is the seed of a fruit. | The fruit is called a coffee cherry, and most of them hold two seeds.
+T | 1 | Decaf coffee still has some caffeine in it. | A cup usually has a few milligrams, against roughly 95 in a regular cup.
+T | 4 | Venus flytraps are native only to a small region of North and South Carolina. | They come from boggy ground within about 100 miles of Wilmington, North Carolina.
+T | 1 | Flamingos get their pink color from what they eat. | Pigments in algae and shrimp turn the feathers pink, and the chicks hatch gray.
+T | 1 | Hummingbirds can fly backward. | Their wings turn at the shoulder, so they can push in either direction.
+T | 3 | Dolphins sleep with one half of the brain at a time. | The other half stays awake so that they can come up to breathe.
+T | 3 | Butterflies can taste with their feet. | It tells a female whether she has landed on the right plant for her eggs.
+T | 2 | Apple seeds contain a substance that can release cyanide. | The amount is tiny, and whole seeds mostly pass through you unopened.
+F | 1 | A goldfish forgets everything after a few seconds. | Goldfish can be trained, and they remember what they learned for months.
+F | 1 | Bats are blind. | Every kind of bat can see, and most also find their way by sound.
+F | 2 | The color red makes bulls angry. | Bulls can't see red the way we do, and what they charge is the movement of the cape.
+F | 1 | Frightened ostriches bury their heads in the sand. | They run, or lie flat with the neck along the ground.
+F | 1 | Camels store water in their humps. | The humps are fat, which the camel lives on when food is short.
+F | 2 | To a botanist, a peanut is a nut. | It is a legume, like beans and peas, and it ripens underground.
+F | 2 | Lemmings jump off cliffs together to kill themselves. | They sometimes drown while migrating in crowds, and a 1958 film staged the famous scene.
+F | 1 | You can get warts from touching a toad. | Warts come from a human virus, and the bumps on a toad are glands.
+F | 3 | An owl can turn its head all the way around in a full circle. | It can turn about 270 degrees, which is three quarters of a circle.
+F | 1 | In the wild, polar bears hunt penguins. | They live at opposite ends of the world, with the polar bears in the Arctic.
+F | 3 | Every kind of bee dies after it stings. | Honeybee workers usually do, but a bumblebee can sting again and again.
+F | 2 | Dogs see only in black and white. | They see blues and yellows, and have trouble telling red from green.
+F | 3 | Every shark has to keep swimming to stay alive. | Nurse sharks rest on the sea floor and pump water over their gills.
+F | 2 | If you cut a common earthworm in half, both halves grow into new worms. | At best, the end with the head survives.
+F | 2 | Moss grows only on the north side of trees. | It grows wherever it is damp and shady enough.
+F | 3 | Green olives and black olives come from different kinds of tree. | The same tree gives both, because olives are green before they ripen and dark after.
+F | 3 | Searing a steak seals in the juices. | Seared meat loses at least as much liquid, and what searing adds is flavor.
+F | 3 | After 15 minutes of simmering, all of the alcohol in a wine sauce is gone. | Tests found that about 40 percent of it is still there.
+F | 1 | Brown eggs are healthier than white eggs. | The color depends on the breed of hen, and the insides are about the same.
+F | 5 | No penguin lives in the wild north of the equator. | Some Galapagos penguins do, on an island that the equator crosses.
+F | 3 | Chameleons change color mainly to match their background. | They do it mostly to signal to other chameleons and to control their temperature.
+F | 1 | Porcupines can shoot their quills. | The quills come off easily when something touches them.
+F | 4 | A full-grown sunflower in bloom turns to follow the sun across the sky. | Young plants do that, and the open flowers stay facing east.
+F | 4 | The Amazon rainforest supplies about a fifth of the oxygen that we breathe. | The forest uses up about as much oxygen as it makes.
+F | 3 | Plants give off oxygen and never take any in. | They breathe too, and in the dark they only take it in.
+F | 1 | An elephant's heart beats faster than a mouse's. | An elephant's beats about 30 times a minute, and a mouse's about 500 times or more.
+F | 1 | If you touch a baby bird, its mother will smell you and abandon it. | Birds don't give up a chick over a smell, and a fallen one can go back in the nest.
+
+// Numbers
+T | 3 | The average number of arms per person in the world is slightly less than two. | Some people have one arm or none, and almost nobody has three, so the average falls just under two.
+T | 3 | In a random group of 23 people, it is more likely than not that two share a birthday. | There are 253 possible pairs, and the chance comes to about 51 percent.
+T | 2 | A billion seconds is more than 30 years. | It comes to about 31.7 years.
+T | 5 | The number 0.999..., with the nines going on forever, is exactly equal to 1. | One third is 0.333..., and three times that is both 0.999... and 1.
+T | 3 | One 18-inch pizza is more pizza than two 12-inch pizzas. | Area grows with the square of the width, so it is about 254 square inches against 226.
+T | 4 | If you could fold a sheet of paper in half 45 times, it would be thick enough to reach the Moon. | The thickness doubles every time, and 45 doublings turn a tenth of a millimeter into over two million miles.
+T | 4 | There are more ways to order a deck of 52 cards than there are atoms in the Earth. | The orders number about 8 followed by 67 zeros, and the atoms about 1 followed by 50.
+T | 2 | Zero is an even number. | It can be divided by two with nothing left over.
+T | 1 | When you roll two dice, seven is the most likely total. | Six of the 36 possible rolls add up to seven, more than for any other total.
+T | 3 | The whole numbers from 1 to 100 add up to 5,050. | Pair them off, 1 with 100 and 2 with 99, and you have 50 pairs that each make 101.
+T | 2 | A nautical mile is longer than an ordinary mile. | It is about 1.15 ordinary miles.
+T | 4 | A British gallon is bigger than an American one. | The British gallon holds about 20 percent more.
+F | 1 | If a fair coin has landed heads five times in a row, tails is more likely next. | The coin has no memory, so it is still 50 to 50.
+F | 2 | A million seconds is about four months. | It is less than 12 days.
+F | 5 | You pick one of three doors. The host, who knows where the prize is, always opens another door with no prize and lets you switch. Switching makes no difference. | Switching wins two times in three, because your first pick is right only one time in three.
+F | 2 | A price that rises 100 percent and then falls 50 percent ends up higher than it began. | $10 becomes $20, and then $10 again.
+F | 3 | The number 91 is prime. | It is 7 times 13.
+F | 3 | The number 1 is prime. | A prime has exactly two divisors, 1 and itself, and the number 1 has only one.
+F | 3 | The chance of rolling a double six with two dice is one in twelve. | It is one in 36, since each die has one chance in six.
+F | 4 | Money that grows by 5 percent a year takes 20 years to double. | It takes a little over 14, because each year's growth also grows.
+F | 2 | Pi is exactly 22 divided by 7. | That is only close, and no fraction equals pi exactly.
+F | 3 | A fathom is ten feet. | It is six feet, about the reach of a man's outstretched arms.
+F | 2 | "Four score and seven years" is 47 years. | A score is 20, so it is 87.
+F | 2 | In Roman numerals, D stands for 50. | D is 500, and 50 is L.
+
+// Words
+T | 1 | The sandwich is named after an English earl. | The fourth Earl of Sandwich liked his meat between slices of bread in the 1760s.
+T | 2 | The word "salary" is related to the Latin word for salt. | It comes from "salarium," which was built on "sal," meaning salt.
+T | 3 | More people speak Portuguese as their first language than French. | Brazil alone has over 200 million people.
+T | 2 | "Goodbye" began as "God be with you." | It was squeezed together over several hundred years.
+T | 4 | The word "disaster" has a star hidden in it. | The "aster" part comes from the word for star, because bad luck was blamed on the stars.
+T | 4 | The word "muscle" comes from the Latin for "little mouse." | A moving muscle was thought to look like a mouse under the skin.
+T | 3 | Hungarian is more closely related to Finnish than to German. | Hungarian and Finnish are both Uralic languages, and German is Indo-European.
+T | 4 | The Korean alphabet was deliberately invented in the 1400s. | King Sejong introduced it in the 1440s so that ordinary people could learn to read.
+T | 3 | The dot over a small "i" is called a tittle. | The word is related to "title" and once meant any small mark in writing.
+T | 2 | In "Wherefore art thou Romeo?" the word "wherefore" means "why." | Juliet is asking why he has to be a Montague, not where he is standing.
+F | 2 | The word "news" stands for north, east, west and south. | It is simply an old plural of "new."
+F | 4 | People who wrote "ye" for "the" in old books pronounced it with a Y sound. | The Y stood in for an old letter that was said "th," so it was always "the."
+F | 2 | The distress signal SOS stands for "Save Our Ship." | It was chosen because three dots, three dashes and three dots are easy to send and to recognize.
+F | 4 | The "mail" in "blackmail" is the kind you get in the mailbox. | It is an old Scottish word for rent or tribute.
+F | 2 | Deaf people all over the world use the same sign language. | There are at least 150 of them, and American and British signers can't easily follow each other.
+F | 3 | Basque, spoken in Spain and France, is a dialect of Spanish. | It is unrelated to Spanish, and no living relative of it has been found.
+F | 3 | English is descended from Latin. | It is a Germanic language that took in a great many Latin and French words.
+F | 3 | Shakespeare wrote in Old English. | He wrote early modern English, and Old English had died out about 400 years before him.
+F | 1 | In Mary Shelley's novel, Frankenstein is the name of the monster. | Frankenstein is the scientist who makes him, and the creature has no name.
+F | 4 | Sherlock Holmes says "Elementary, my dear Watson" in the original stories. | He says "elementary" and he says "my dear Watson," but never in one phrase.
+
+// The past
+T | 3 | Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. | The pyramid went up about 2,500 years before her, and the Moon landing came about 2,000 years after.
+T | 4 | Woolly mammoths were still alive when the Great Pyramid was built. | A small population lasted on an Arctic island until about 4,000 years ago, centuries after the pyramid.
+T | 3 | There was teaching at Oxford before the Aztecs founded their capital. | Teaching at Oxford goes back to about 1096, and Tenochtitlan was founded around 1325.
+T | 1 | The Hundred Years' War lasted more than a hundred years. | It ran, with pauses, from 1337 to 1453, which is 116 years.
+T | 3 | The Titanic went under less than three hours after it hit the iceberg. | It struck at 11:40 p.m. and sank at about 2:20 a.m.
+T | 2 | The gold medals given at today's Olympic Games are mostly silver. | They are at least 92.5 percent silver, with a thin layer of gold on the outside.
+T | 5 | The first patent for a fax machine is older than the telephone. | Alexander Bain patented his in 1843, and the telephone came in 1876.
+T | 5 | A telegram crossed the Atlantic by cable before the American Civil War. | The first cable carried messages in 1858, though it failed within weeks.
+T | 2 | New Zealand had a national law giving women the vote before the United States did. | New Zealand passed its law in 1893, and the US amendment came in 1920.
+T | 4 | Swiss women could not vote in national elections until 1971. | Swiss men turned the idea down in a vote in 1959 and accepted it in 1971.
+T | 2 | The flu of 1918 and 1919 killed more people than died in battle in the First World War. | The flu killed at least 17 million people and perhaps 50 million, and around 10 million soldiers died in the war.
+T | 3 | The shortest war on record was over in less than an hour. | Britain and Zanzibar fought it in 1896, and it lasted about 40 minutes.
+T | 2 | Paper money was first used in China. | It was in use there about a thousand years ago, centuries before Europe tried it.
+T | 3 | The first ketchups had no tomatoes in them. | They were made from things like fish and mushrooms, and tomatoes came in during the early 1800s.
+T | 2 | No ancient Roman ever tasted a tomato. | Tomatoes come from the Americas and reached Europe in the 1500s.
+T | 2 | The Tower of Pisa began to lean while it was still being built. | The soft ground gave way when only a few floors were up.
+T | 2 | When it was new, the Statue of Liberty was the color of a copper coin. | The green is a crust that formed in the damp air over its first few decades.
+T | 2 | The Eiffel Tower was supposed to be taken down after 20 years. | It was saved partly because it was useful as a radio tower.
+T | 3 | Van Gogh painted "The Starry Night" while he was a patient in an asylum. | He had entered the one at Saint-Remy, in the south of France, in 1889.
+T | 1 | Beethoven was almost completely deaf when he wrote his Ninth Symphony. | At its first performance in 1824, someone had to turn him around to see the applause.
+T | 4 | Harvard University was founded before calculus was invented. | Harvard dates from 1636, and Newton and Leibniz worked out calculus later in that century.
+T | 4 | France last used the guillotine in the 1970s. | The last execution was in 1977.
+T | 5 | The last known widow of an American Civil War soldier died in the twenty-first century. | Some very old veterans married very young women in the 1900s, and the last known of these widows died in 2020.
+T | 1 | The first animal to orbit Earth was a dog. | The Soviet Union sent up Laika in November 1957.
+T | 1 | Vikings reached North America centuries before Columbus. | The remains of a settlement of theirs, about a thousand years old, were found in Newfoundland.
+T | 2 | Smallpox was the first human disease to be wiped out everywhere in the world. | It was declared gone in 1980 after a vaccination campaign.
+T | 2 | Marie Curie won Nobel Prizes in two different sciences. | She won in physics in 1903 and in chemistry in 1911.
+T | 3 | The Great Pyramid was the tallest building in the world for more than 3,000 years. | It kept the record until an English cathedral spire passed it in about 1311.
+F | 1 | Viking warriors wore helmets with horns. | No such Viking helmet has ever been found, and the picture comes from art and opera of the 1800s.
+F | 2 | In the time of Columbus, educated Europeans believed that Earth was flat. | Scholars had known since ancient Greece that it was round, and the argument was about its size.
+F | 1 | Albert Einstein failed math at school. | He was very good at it, and had learned calculus by the age of 15.
+F | 4 | Thomas Edison made the first electric light. | Electric lights were shown decades before he was born, and his achievement was a bulb that lasted.
+F | 2 | Every gladiator fight ended with a death. | Gladiators were costly to train, and in most fights both men lived.
+F | 2 | Winners at the ancient Olympic Games were given gold medals. | They were given a wreath of olive leaves.
+F | 2 | The Spanish flu got its name because it started in Spain. | Spain was neutral in the war, and its newspapers reported the disease freely, so it seemed to come from there.
+F | 2 | Fortune cookies were invented in China. | The kind we know was first sold in California, and it goes back to a cracker from Japan.
+F | 2 | People in Ireland were already eating potatoes when Columbus sailed. | Potatoes come from South America, and reached Ireland only in the late 1500s.
+F | 3 | Chili peppers were first grown in India. | They come from the Americas, and reached India only in the 1500s.
+F | 4 | Mozart wrote the tune of "Twinkle, Twinkle, Little Star." | It is an older French song, and he wrote a set of variations on it.
+F | 2 | Nero played the fiddle while Rome burned. | The fiddle hadn't been invented, and he was out of the city when the fire began.
+F | 2 | Cinco de Mayo is Mexico's Independence Day. | It marks a battle won against the French in 1862, and independence is celebrated on September 16.
+F | 4 | Everyone who signed the Declaration of Independence signed it on July 4, 1776. | Most of them signed on August 2, and a few signed later still.
+F | 3 | Columbus landed on the coast of what is now Florida. | He reached the Caribbean, Central America and South America, but never the mainland of what is now the United States.
+F | 2 | Magellan lived to finish the first voyage around the world. | He was killed in the Philippines in 1521, and one of his ships got home without him.
+F | 3 | The Black Death was caused by a virus. | It was caused by a bacterium, which still exists and can be treated with antibiotics.
+F | 3 | Marie Curie discovered X-rays. | Wilhelm Roentgen discovered them in 1895, and she studied radioactivity.
+F | 3 | The ancient Greeks left their marble statues plain white. | They painted them in bright colors, which have since worn away.
+
+// Comparisons that are false
+F | 2 | The telephone is older than the telegraph. | Telegraph lines were running by the 1840s, and the telephone came in 1876.
+F | 2 | Men have fewer ribs than women. | Almost everybody has 24, men and women alike.
+F | 3 | The border between Russia and China is longer than the one between the United States and Canada. | The American one is about 5,500 miles long, and the Russian one about 2,600.
+F | 3 | Sound travels faster through air than through water. | It goes more than four times as fast through water.
+F | 3 | Your left lung is bigger than your right one. | The left one is smaller, because it makes room for the heart.
+F | 3 | Salt water freezes at a higher temperature than fresh water. | It freezes at a lower one, about 28 degrees Fahrenheit for sea water.
+F | 4 | Toronto is farther north than Paris. | Paris is at about 48.9 degrees north, and Toronto at about 43.7.
+F | 4 | Light travels faster through water than through air. | Water slows it by about a quarter, which is why a straw in a glass looks bent.
+F | 4 | Pluto is bigger than our Moon. | Pluto is about 1,480 miles across, and the Moon about 2,160.
+F | 4 | A day on Mars is shorter than a day on Earth. | It is about 40 minutes longer.
+F | 4 | With its pedestal, the Statue of Liberty is taller than the Great Pyramid. | It is about 305 feet tall, and the pyramid still stands at about 455.
+F | 4 | Cambridge University is older than Oxford. | Scholars who left Oxford started it in about 1209, and there had been teaching at Oxford for a century by then.
+F | 4 | Shakespeare died before the English settled at Jamestown. | The settlers landed in 1607, and he died in 1616.
+F | 4 | The can opener was invented before the tin can. | Cans were patented in 1810, and the first can openers in the 1850s.
+F | 4 | Mount Everest rises higher from its base than any other mountain. | Mauna Kea, in Hawaii, rises more than 30,000 feet from the sea floor, though most of that is under water.
+F | 5 | There are more stars in the Milky Way than trees on Earth. | A count in 2015 put the trees at about three trillion, and the galaxy has a few hundred billion stars.
+F | 5 | The bicycle is older than the steam locomotive. | A steam engine pulled a train in Wales in 1804, and the first two-wheeler, which had no pedals, came in 1817.
+F | 5 | For the size of the mother, an ostrich egg is bigger than any other bird's egg. | It is the biggest egg there is, but one of the smallest for the size of the bird, at about 2 percent of her weight.
+
+// More facts people are honestly unsure about. The "source" line above each one says where it was checked, in December 2026.
+// source: nationalgeographic.com/history/article/sudan-archaeology-pyramdis-kush-nubia
+T | 4 | Sudan has more pyramids than Egypt. | The kingdom of Kush built more than 200 of them there. Egypt has about 120.
+// source: timeanddate.com/time/country-with-the-most-time-zones.html
+T | 5 | France has more time zones than Russia. | Counting its islands all over the world, France has 12. Russia has 11.
+// source: pmc.ncbi.nlm.nih.gov/articles/PMC3378239
+T | 5 | A tomato has more genes than a person. | A tomato plant has about 35,000, and you have about 20,000.
+// source: weather.gov/media/safety/Analysis06-19.pdf
+T | 4 | In the United States, lightning kills more men than women. | About four in five of the people it kills are men. More of them were out fishing than doing anything else.
+// source: mathworld.wolfram.com/ShannonNumber.html
+T | 4 | There are more possible games of chess than atoms in the universe we can see. | The usual estimate for the games is a 1 with 120 zeros. For the atoms it's a 1 with about 80.
+// source: en.wikipedia.org/wiki/List_of_extreme_points_of_the_United_States
+T | 5 | Alaska is the northernmost, the westernmost and the easternmost state. | A few of its islands lie past the 180th meridian, so by longitude they are in the east.
+// source: space.com/the-moon-is-getting-slightly-farther-away-from-the-earth-every-year-a-physicist-explains-why
+T | 3 | The Moon is slowly moving away from Earth. | It drifts about an inch and a half farther out each year.
+// source: guinnessworldrecords.com/world-records/63191-shortest-domestic-scheduled-flight
+T | 3 | The shortest airline flight in the world takes about two minutes. | It links two small islands in Orkney, Scotland, that are less than two miles apart.
+// source: edis.ifas.ufl.edu/publication/MG055
+T | 3 | A pineapple plant needs well over a year to grow one pineapple. | From planting to picking it takes about a year and a half to two years.
+// source: bionumbers.hms.harvard.edu (108621) and humanorigins.si.edu
+T | 3 | While you sit still, your brain uses about a fifth of your body's energy. | It does that with only about 2 percent of your weight.
+// source: archives.gov/milestone-documents/check-for-the-purchase-of-alaska
+T | 3 | The United States bought Alaska for about two cents an acre. | Russia sold it in 1867 for 7.2 million dollars.
+// source: usgs.gov/water-science-school/science/ice-snow-and-glaciers-and-water-cycle
+T | 3 | Most of the fresh water on Earth is frozen. | More than two thirds of it is locked up in glaciers and ice sheets, most of it in Antarctica.
+// source: smithsonianmag.com/innovation/history-of-bar-code-180956704
+T | 4 | The first thing ever sold with a barcode was a pack of chewing gum. | It was scanned at a supermarket in Ohio in 1974.
+// source: pmc.ncbi.nlm.nih.gov/articles/PMC6911174
+T | 4 | On a deep dive, a blue whale's heart can slow to two beats a minute. | Researchers measured it with a sensor held on by suction cups. Back at the surface, the same heart beats about 25 to 37 times a minute.
+// source: pubmed.ncbi.nlm.nih.gov/27516602
+T | 4 | Some sharks live for over 200 years. | Greenland sharks do. The oldest one in the study was thought to be somewhere between 270 and 510.
+// source: pubs.usgs.gov/gip/dynamic/understanding.html
+T | 3 | The Atlantic Ocean is getting wider. | Its floor spreads by about an inch a year, roughly as fast as fingernails grow.
+// source: newscenter.lbl.gov/2017/07/03/roman-concrete-stronger-than-modern
+T | 3 | The ancient Romans made concrete that set under sea water. | They mixed lime with volcanic ash, and some of their harbor walls are still there.
+// source: nationalgeographic.com/history/article/australian-emu-war-history
+T | 4 | The Australian army once fought emus and gave up. | In 1932 soldiers with machine guns went after thousands of the birds, which were eating crops. Most of the birds got away.
+// source: science.nasa.gov/mercury/facts
+T | 5 | On Mercury, one sunrise to the next lasts two of its years. | A year there is 88 Earth days, and from one sunrise to the next takes 176.
+// source: npr.org/sections/thesalt/2019/06/13/732160949
+T | 4 | Wild almonds are poisonous. | They're bitter and release cyanide. The almonds in stores come from trees in which one small change turned that off.
+// source: smithsonianmag.com/innovation/brief-history-rubiks-cube-180975911
+T | 4 | The inventor of the twisting color cube needed about a month to solve it. | That was in 1974, in Budapest, and nobody had worked out a method yet.
+// source: geology.utah.gov/map-pub/survey-notes/glad-you-asked/navajo-erg-vs-sahara-erg
+T | 4 | The Sahara is bigger than the lower 48 states put together. | It covers about 3.5 million square miles, and the lower 48 about 3.1 million.
+// source: amny.com/news/nyc-zip-codes-1-28558957
+T | 3 | The Empire State Building has its own ZIP code. | It's 10118. Some other big buildings in New York have one too.
+// source: auntminnieeurope.com/clinical-news/article/15650292
+T | 4 | Newborn babies have no bone in their kneecaps. | They start out as cartilage. The bone comes in when a child is about 2 to 6 years old.
+// source: birdfact.com/articles/do-penguins-have-knees
+T | 3 | Penguins have knees. | They're tucked up under the feathers, so you only see the bottom part of the leg.
+// source: uq.edu.au/news/node/75368
+T | 4 | Some turtles can breathe through their rear ends. | The Fitzroy River turtle, in Australia, can get most of its oxygen from the water that way.
+// source: kew.org/plants/vanilla
+T | 3 | Vanilla comes from an orchid. | It's the dried, cured pod of a climbing orchid from Mexico and Central America.
+// source: livescience.com/health/anatomy/what-are-the-heaviest-organs-in-the-human-body
+T | 3 | The heaviest organ inside your body is your liver. | It weighs about three pounds, a little more than your brain. Only your skin weighs more.
+// source: rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean
+T | 3 | More people have been to space than to the deepest spot in the ocean. | More than 600 people have been to space. Only a few dozen have been to the bottom of the Challenger Deep.
+// source: eos.org/articles/a-pirate-river-may-be-giving-mount-everest-a-boost
+T | 3 | Mount Everest is still getting taller. | It gains less than a tenth of an inch a year, as India keeps pushing into Asia.
+// source: pmc.ncbi.nlm.nih.gov/articles/PMC1479866
+F | 5 | Bats are more closely related to mice than to horses. | Their genes put them much nearer to horses, dogs and whales. Mice are closer to us.
+// source: en.wikipedia.org/wiki/Amatignak_Island
+F | 4 | Hawaii reaches farther west than any part of Alaska. | Alaska's islands run all the way out to the 180th meridian, and a little past it. Hawaii stops at about 178 degrees west.
+// source: usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh
+F | 3 | An ordinary puffy white cloud weighs less than a car. | The water in one weighs about a million pounds. It stays up because it's spread out in tiny drops.
+// source: sciencedaily.com/releases/2009/10/091028114023.htm
+F | 4 | Most of the dust in a home is dead skin from the people who live there. | More than half of it comes from outside, as soil and other bits that blow in or get walked in.
+// source: museumoflondon.org.uk/discover/three-myths-you-believe-about-great-fire-london
+F | 4 | The official records of the Great Fire of London in 1666 list more than a thousand dead. | They list fewer than ten, though the fire burned about 13,000 houses. The real number was probably higher.
+// source: earthobservatory.nasa.gov/IOTD/view.php?id=3542
+F | 4 | The highest mountain south of the equator is Kilimanjaro, in Africa. | It's Aconcagua, in Argentina, at about 22,800 feet. Kilimanjaro is about 19,300.
+// source: cia.gov/the-world-factbook/about/archives/2022/field/coastline
+F | 3 | Russia has the longest coastline of any country in the world. | Canada does, by a long way, because it has so many islands.
+// source: livescience.com/27433-ostriches.html
+F | 3 | An ostrich has a brain that is bigger than its eye. | It's the other way around. Each eye is about two inches across, the biggest of any animal on land.
+// source: my.clevelandclinic.org/health/body/12254-musculoskeletal-system-normal-structure--function
+F | 3 | A grown person has about as many muscles as bones. | There are about 206 bones and more than 600 muscles.
+// source: hrc.utexas.edu/niepce-heliograph
+F | 4 | The oldest photograph that still exists was taken during the American Civil War. | It was taken in France in the 1820s, and shows the view from an upstairs window.
+// source: worldhistory.org/Cleopatra_VII
+F | 3 | Cleopatra came from an old Egyptian family that went back to the time of the pyramids. | Her family was Greek. One of Alexander the Great's generals started it, about 250 years before she ruled.
+// source: ich.unesco.org/en/RL/toquilla-straw-hat-00729
+F | 3 | Panama hats were first made in Panama. | They come from Ecuador. Travelers bought them in Panama, and the name stuck.
+// source: en.wikipedia.org/wiki/October_Revolution
+F | 4 | Russia's October Revolution took place in October, going by the calendar we use today. | It was November 7. Russia's old calendar ran 13 days behind.
+// source: blog.oup.com/2007/08/butterfly
+F | 3 | The butterfly was first called a "flutterby," and over the years people swapped the two halves. | It has been a butterfly since Old English. Nobody knows for sure what the butter was about.
+// source: nps.gov/brca/learn/nature/bristleconepine.htm
+F | 4 | The oldest living tree whose rings have been counted is a redwood in California. | It's a bristlecone pine, also in California, and it's more than 4,800 years old.
+// source: guinnessworldrecords.com/world-records/tallest-tree-living
+F | 4 | The tallest kind of tree in the world is the giant sequoia. | Coast redwoods grow taller, up to about 380 feet. Giant sequoias win on total wood.
+// source: guinnessworldrecords.com/news/2015/8/60/1971-first-ever-email-392973 and time.com/5042691/heart-transplant-anniversary
+F | 4 | The first email between two computers was sent before the first human heart transplant. | The transplant was in 1967. The email came in 1971.
+// source: esa.int, "First woman in space: Valentina"
+F | 4 | The first woman went to space after people had already walked on the Moon. | Valentina Tereshkova flew in 1963, six years before the first Moon walk.
+// source: nasa.gov/history/wright-brothers-make-history-at-kitty-hawk
+F | 3 | The first airplane flight by the Wright brothers lasted just over a minute. | It lasted 12 seconds and covered 120 feet. Even the longest flight that day was only 59 seconds.
+// source: nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11i_Timeline.htm
+F | 3 | The first astronauts to walk on the Moon needed more than a week to get there. | They reached the Moon in about three days, and landed a day later.
+// source: nasa.gov/international-space-station/space-station-facts-and-figures
+F | 3 | The International Space Station circles Earth about 2,000 miles up. | It's only about 250 miles up. You could drive that far in an afternoon.
+// source: michiganmedicine.org/heart-health/anatomy-of-a-human-heart
+F | 4 | Your heart pumps about 100 gallons of blood in a day. | It's about 2,000 gallons. The same blood goes around again and again.
+// source: livescience.com/20840-great-wall-china-long-thought.html
+F | 4 | With all of its branches, the Great Wall of China would reach around the equator. | All of the sections together come to about 13,000 miles. The equator is about 24,900.
+// source: dairy-cattle.extension.org (8.6 pounds a gallon for milk, 8.3 for water)
+F | 3 | A gallon of milk weighs less than a gallon of water. | Milk is a little heavier, about 8.6 pounds against 8.3, because of the protein and sugar in it.
+// source: pubmed.ncbi.nlm.nih.gov/24694282 and healthline.com/health/digestive-health/how-long-are-your-intestines
+F | 3 | Stretched out, your intestines would be longer than a tennis court. | They come to about 25 feet at the most. A tennis court is 78 feet long.
+// source: science.nasa.gov/asset/hubble/proxima-centauri
+F | 3 | Light from the nearest star after the Sun takes about four months to reach us. | It takes more than four years. Light from the Sun takes about eight minutes.
+// source: smithsonianmag.com/smithsonian-institution/ask-smithsonian-can-elephants-jump-180957921
+F | 4 | Elephants are the only mammals that can't jump. | Sloths, hippos and rhinos can't either.
+// source: boutique.louvre.fr/en/product/52027-the-mona-lisa-framed-art-prints.html
+F | 3 | The painting of the Mona Lisa is about as tall as a grown person. | It's only about 30 inches high and 21 inches wide, smaller than a movie poster.
+// source: science.nasa.gov/venus/facts
+F | 4 | Venus is a little bigger than Earth. | It's a little smaller, at about 7,500 miles across. Earth is about 7,900.
+// source: science.nasa.gov/mars/olympus-mons
+F | 4 | The biggest volcano in the solar system is on Venus. | It's Olympus Mons, on Mars. It's about 15 miles high and about as wide as Arizona.
+// source: akureyri.is/grimsey-en/arctic-circle and nordnorge.com
+F | 3 | Iceland reaches farther north than Norway. | Iceland only just touches the Arctic Circle. Norway goes on for about 300 miles past it.
+// source: education.nationalgeographic.org/resource/Continent
+F | 3 | South America is bigger than North America. | North America covers about 9.5 million square miles, and South America about 6.9 million.
+// source: irishtimes.com/news/world/europe/injustice-in-concrete-form-the-berlin-wall-is-gone-for-as-long-as-it-stood-1.3379710
+F | 3 | The Berlin Wall stood for longer than it has been gone. | It stood for 28 years and came down in 1989. Since 2018 it has been gone for longer.
+// source: pmc.ncbi.nlm.nih.gov/articles/PMC4991899
+F | 5 | The bacteria in your body outnumber your own cells by about ten to one. | People repeated that for decades. Newer counts put it at about one to one.
+// source: pbl.nl/en/correction-wording-flood-risks-for-the-netherlands-in-ipcc-report
+F | 4 | More than half of the Netherlands lies below sea level. | It's about a quarter. A big climate report once said 55 percent and had to be corrected.
+// source: arxiv.org/abs/1507.06270
+F | 4 | On a clear, dark night, you could see a single candle flame from ten miles away. | Two astronomers worked it out. The limit is about a mile and a half.
+// source: ucdavis.edu/research/labs-to-lives/blog/childrens-community-health/bone-basics
+F | 3 | Your bones make up about 40 percent of your weight. | It's closer to 15 percent. Muscle weighs a lot more.

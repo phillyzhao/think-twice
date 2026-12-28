@@ -1,0 +1,392 @@
+title: Reply All
+id: reply-all
+region: amygdala
+role: colleague
+level: 1
+minutes: 5
+skills: calm, language, judgment, candor
+cast: tunde
+set: office, night
+notes: none
+story: Bram | 1
+logline: Bram just told fourteen people that a late order was your fault. It's almost midnight, and you're writing back.
+before: Your company makes card readers, label printers and scales. Harlow is the biggest customer you've got, and their printers just shipped a week late. You and Bram have the same job, and you both worked on that order. You're pretty sure he's the one who held it up.
+goal: You want people to know it wasn't you, and you don't want to make it worse.
+principle: Write it now, send it tomorrow
+why: At midnight you're answering the email that made you mad. By morning people usually need something else from you, and you can only give it to them if the first one hasn't gone out. In a brain-scan study, finding the word for the feeling on a photo of a face calmed the brain's alarm a little (Lieberman, 2007). So write it all down. Just don't send it yet.
+takeaway: You needed to write it. You didn't need to send it tonight.
+mission: Before you write your next angry email, take the names out of the "To" box. Put them back tomorrow if you still want to.
+ifthen: When I'm writing an email and I'm mad | I'll save it, go to bed, and read it again before I decide
+---
+
+== start
+[TUNDE sit]
+[sound buzz]
+SPARE TUNDE
+rude surprised: Whoa. Okay. It's just me, remember?
+huh confused: What?
+nice happy: Aw, okay. Thank you.
+ask thoughtful: I don't know. I'm in sales, nobody tells me anything.
+joke amused: Ha! Okay, but for real, though.
+off confused: Wait, what are you talking about?
+quiet curious: Hello? You still with me?
+--
+TUNDE curious: You good? I can hear you breathing from over here.
+> It's 11:48. You came in for your charger, and your friend Tunde's waiting to get on a call with Singapore. You show him the email.
+TUNDE confused: "Flagging that the Harlow delay was on their side. Happy to help them get more organized going forward!" Wait, whose side? Yours?
+TUNDE nervous: Oh, shit, Hollis is on here. And he only reads like the first line of stuff.
+[TUNDE closer]
+TUNDE excited: Oh, we're writing back? Hold on, hold on, let me get my chair.
+? You hit Reply All. It's going to fourteen people, and one of them is Hollis, who runs the department. What's your first line?
+* I don't think that's what happened here. <honest>
+  ~ I was pretty surprised to see this | that isn't what happened | this isn't how I remember it | I see this differently | hi all, this surprised me
+  = language 2, calm 1; +o_surprised
+  > Tunde tries to read it out loud in a mean voice, and he can't do it.
+  TUNDE thoughtful: See, that one's fine. You can keep that one.
+  # It's calm, and you'd still be okay with it tomorrow. But if that's the only line Hollis reads, all he knows is that you don't agree.
+* Setting the record straight on Harlow. <defend>
+  ~ let me clear this up | I need to correct something | for the record | I want to be clear about this
+  = language 1, calm 1; +o_record
+  TUNDE thoughtful: I don't know, that kinda makes it sound like you did it.
+  # You used the whole line to say that you're about to say something. That's the one Hollis was going to read.
+* This one wasn't us, and I've got the dates. <defend>
+  ~ it wasn't me | this wasn't on our side | that's not what happened, I have the dates | it wasn't us and I can show you
+  = language 3, candor 2, judgment 1; +o_dates
+  TUNDE warm: Okay, yeah. So even if he quits reading right there, he got it.
+  # You're usually better off not defending yourself in an email. But Hollis reads one line, so that one had to say it.
+* Bram, what the fuck is this? <escalate>
+  ~ are you serious right now | are you kidding me | this is a lie bram | what the hell is this
+  = candor 3, calm 2; +o_fuck
+  [TUNDE laugh]
+  TUNDE happy: Ha! Yeah, leave that in for now. We're definitely taking it out, but leave it in for now.
+  > He reaches over and takes all fourteen names out of the box.
+  # You can write whatever you want in a draft. That's what it's for. And he made sure it can't go anywhere yet.
+--
+{o_fuck} -> green_light
+{o_surprised} -> green_light
+
+== facts
+> All fourteen names are sitting up there in the box.
+TUNDE curious: So what actually happened, though? Like, was it you?
+> You go back and look. You sent Bram the file on the 3rd, and all he had to do was okay it. He sent it back on the 9th. So no, it wasn't you.
+> Then you see one from him on the 5th that you never opened. "Hey, is this the final one?"
+TUNDE pained: Oh, no. Did you ever answer that?
+YOU: No.
+-> what_goes_in
+
+== green_light
+[sound bell]
+> Something pops up in the corner of your screen, and it's from Bram.
+{o_fuck} TUNDE shocked: Is that Bram? How is that Bram? I took all the names out!
+{o_surprised} TUNDE shocked: Is that Bram? Did you send it? Tell me you didn't send it.
+> You didn't send it. He's just up, too. "Hey, night owl! Did you ever see this one?" And there's a picture of an email. It's from him, it's from the 5th, and you never opened it. "Hey, is this the final one?"
+> So you go back and look. You sent him the file on the 3rd, and all he had to do was okay it. He sent it back on the 9th. So no, it wasn't you. But he asked you something, and you never answered.
+TUNDE nervous: Don't write back. Don't type anything, he can see when you're typing.
+
+== what_goes_in
+? Bram sat on it for six days. He also asked you something, and you missed it. What do you put in the email?
+* I sent Bram the file on the 3rd, and I got it back on the 9th. <inform>
+  ~ I sent it on the third and got it back six days later | here are the dates | bram had it for six days | 3rd to the 9th
+  = language 2, candor 1; +f_dates
+  TUNDE suspicious: So we're just not gonna mention the other one.
+  # Every word of that is true. But Bram has the one from the 5th too, and now it looks like you're hiding it.
+* I'm sorry, I missed Bram's question on the 5th, and we lost four days. <apologize>
+  ~ sorry, I missed one of Bram's emails | that's on me, I didn't answer him | I missed an email and it slowed us down | my mistake, I didn't see his question
+  = candor 2, language 1; +f_sorry, +chips
+  TUNDE confused: Wait, why are you sorry? You didn't do anything.
+  > You did miss it. But that's the only thing you put in there, and now it's the only thing they're going to read.
+  # You said your part, and that's the hardest one to say. But he had it for six days, and now it sounds like all of that was you.
+* Bram had it from the 3rd to the 9th. He had a question on the 5th, and I missed it. <own>
+  ~ he had it for six days, and I missed a question from him | I missed one email, he had it for six days | put all of it in, even the one I missed | here's everything, including my part
+  = candor 3, judgment 2, courage 1; +f_all
+  TUNDE surprised: You're putting that in there? Huh. Okay. I mean, now he can't.
+  # That one hurt to type. It's also the only thing he had on you, and now they're hearing it from you.
+* This isn't the first time, and I'm not the only one who's noticed. <blame>
+  ~ frankly this is a pattern | he always does this | other people feel the same way | he does this to everyone
+  = candor 1, language 0; +f_pattern, +chips
+  TUNDE nervous: Who's the other one? Is it me? Please don't say it's me.
+  # It probably isn't the first time. But nobody on that email can check that, so it just sounds like you don't like him.
+--
+{chips} -> chips
+{f_all} > You read that last part again. You really don't want Hollis to see it. Your hand's on the mouse, right on top of the Send button.
+{f_dates} > You close the one from the 5th. It's still there, though, and Bram knows it is. Your hand's on the mouse, right on top of the Send button.
+[TUNDE reach]
+TUNDE neutral: Hey, take your hand off the mouse for a second. No, for real, just take it off.
+HOLD 8 You really want to hit Send. Can you take your hand off the mouse and just sit there for a minute? | You took your hand off the mouse and just sat there. | You went right back in to fix a comma. | Fix one more thing
+held:
+  = calm 3; tunde +1; +hands_off
+  > You put your hands in your lap. It's really quiet in here at night. After a minute your shoulders come down a little.
+  # Nothing happened. You didn't send it, and nobody wrote back. You just got one minute where you weren't typing.
+left:
+  = calm 1
+  > You last about four seconds, and then you're back in there fixing a comma.
+  # It's really hard to stop when you're this wound up. That's a pretty good sign that it's not a great time to send anything.
+--
+
+== under
+(two TUNDE)
+{!hands_off} TUNDE thoughtful: I sent one of these one time, and that was like six years ago, and people still bring it up.
+{hands_off} > Tunde takes his headset off.
+TUNDE warm: So what is it, though? Like, for real, just between us. What's actually bugging you?
+?type This one's not for the email. Tunde just asked what's really bugging you. What do you tell him?
+* "I'm embarrassed, honestly. I checked that file like three times." <disclose>
+  ~ I feel stupid | humiliated, in front of hollis | I feel so small | I worked really hard on it
+  = calm 2, candor 3; tunde +2; +named
+  TUNDE warm: No, that makes sense. I'd be embarrassed, too.
+  # That's the first thing you've said tonight that wasn't for fourteen people.
+* "I'm so pissed off. Like, I know where he lives. I could drive over there right now." <honest>
+  ~ I'm so angry | furious | I want to scream | I'm so mad at him
+  = calm 3, candor 3; tunde +1; +named, +drive
+  TUNDE amused: Please don't drive to Bram's house.
+  > You both start laughing, and it takes a while to stop.
+  # You've been trying to sound calm for half an hour. You're not calm, and it was a lot better to say that to him than to Hollis.
+* "I just don't get it. Like, what did I ever do to him? I covered for him all of August." <interrogate>
+  ~ why would he do that | why me | what's his problem with me | I thought we were fine
+  = candor 1, calm 1; tunde +0
+  TUNDE thoughtful: I don't think he was even thinking about you, I think he was just covering his own ass.
+  # That's a real question. But nobody can answer it at midnight, and now you're thinking about Bram even more.
+* "I just don't want Harlow to think we're a mess. They're a big deal." <deflect>
+  ~ it's about the customer | I'm worried about harlow | we could lose the account | it makes the whole company look bad
+  = judgment 1, candor 0; tunde +0
+  TUNDE thoughtful: I mean, sure, but I was asking about you.
+  # You might even believe that. But nobody comes back from getting a charger and writes for half an hour because of a customer.
+--
+{named} TUNDE warm: Okay. So just text me before you send anything. I'm serious.
+{!named} > He looks at the clock and puts his headset on.
+-> button
+
+== chips
+{f_sorry} > You read it again. It's really polite. You go back in and put another "sorry" in the middle.
+{f_pattern} > You read it again, and it feels great. You put "the only one" in bold.
+[TUNDE stand]
+TUNDE neutral: Nope. Get up. I'm serious, get up, we're getting chips.
+[set breakroom night]
+[TUNDE stand]
+> The lights are off in the kitchen. It's just the vending machine, and he's got the quarters ready, like he does this every night.
+TUNDE thoughtful: I sent one of these one time, and that was like six years ago, and people still bring it up.
+TUNDE ashamed: It went to this guy's whole team. And I'm like, why aren't you answering me? And it turns out he was at his dad's funeral.
+YOU: Oh, no.
+TUNDE curious: So who's yours for? Like, if only one person ever gets to read it, who is it?
+?type He's holding on to your chips till you answer him. "Who's it for?" What do you say?
+* "Hollis. He's gotta know it wasn't me." <defend>
+  ~ hollis, he's the boss | hollis, he runs the whole department | I just need hollis to know what happened | the guy who decides everything
+  = judgment 2, calm 1; tunde +0
+  {!f_sorry} TUNDE thoughtful: Okay, so how come it says "Bram" in there like nine times?
+  {f_sorry} > "Okay, so how come it says 'sorry' in there twice?" he says.
+  # That makes sense, he's the one who decides stuff. But you've been writing to Bram for half an hour.
+* "Bram. I want him to feel like shit." <honest>
+  ~ bram, I want him to feel bad | him, so he knows what he did | bram, obviously | I want bram to read it and feel awful
+  = candor 3, calm 2; tunde +1; +named
+  TUNDE amused: See, okay, that one I believe.
+  # That's not a nice reason, and it's the real one. Now that you've said it out loud, it doesn't have to be in the email.
+* "Everybody. They all got his." <defend>
+  ~ all fourteen of them | everyone who read his | the whole list | they need to hear both sides
+  = candor 1, judgment 1; tunde +0
+  TUNDE thoughtful: Yeah, no, mine went to everybody, too.
+  # It's only fair, they all read his. But Tunde's went to everybody six years ago, and nobody remembers what it was about. They remember him.
+* "Me, I guess. I checked that file like three times." <disclose>
+  ~ it's for me | I think I just had to write it down | me, honestly | I needed to see it in writing
+  = calm 3, candor 3; tunde +2; +named
+  TUNDE warm: Okay, so then you're done. You read it.
+  # You wrote the whole thing so you'd know it wasn't you. You already know that now, and nobody had to get an email.
+--
+{named} TUNDE warm: Okay. So just text me before you send anything. I'm serious.
+{named} > He gives you the chips.
+{!named} > He gives you the chips. He eats most of them on the way back.
+[set office night]
+
+== button
+[music tense]
+TUNDE thoughtful: You know Hollis has Harlow on the phone at eight, right? Like, eight in the morning.
+> So in less than eight hours, Hollis is going to tell them what went wrong, and all he's got is Bram's email. First he'll write to everybody at seven, though. He does that every single morning.
+{named} TUNDE nervous: I gotta go get on this call. You're not gonna send that, right?
+{!named} TUNDE neutral: Okay, I gotta go get on this. Just don't do anything dumb.
+[TUNDE phone]
+GUT send it | delete it | sleep on it | call Bram
+?key It's 12:19 a.m. Hollis talks to Harlow at eight, and all he's got is Bram's email. What do you do with yours?
+* Read it one more time, and hit Send. <act>
+  ~ send it | I send it now | reply all | they need to know | hit send
+  = courage 1, calm 0; +sent
+  [sound buzz]
+  > And it's gone. You can't get it back.
+  # It might all be true. But the only thing it answers is Bram, and you don't know what anybody's going to need from you in the morning.
+* Set it to go out at 7:30, before his call. <fix>
+  ~ schedule it for the morning | schedule send | send it later automatically | have it go out before eight
+  = judgment 2, calm 1; +sent, +timer
+  > You pick 7:30, and you shut the laptop. Nobody has to know you were up.
+  # It beats 12:19. But Hollis is going to write to everybody at seven, and this goes out at 7:30 no matter what he says.
+* Send it to Hollis, and leave everybody else off. <inform>
+  ~ just send it to hollis | only hollis needs to see it | tell hollis the dates | email hollis directly
+  = judgment 2, candor 1; +sent, +hollis_only
+  [sound buzz]
+  > One name in the box, and then it's gone. That feels a lot more grown-up.
+  # He's the one who needs to know, and you kept it small. But it's 12:19 in the morning, and it's still an email about whose fault it was.
+* Go home. It's fine till seven. <wait>
+  ~ leave it till seven | do nothing | save it as a draft | sleep on it | close the laptop and go home | don't send it tonight
+  = calm 3, judgment 3; tunde +1; +waited
+  > It saves itself as a draft. You shut the laptop and drive home. You forget your charger.
+  # It's a risk, because there's only an hour between seven and eight. But at seven you'll know what he's asking, and you'll actually be able to read what you wrote.
+* Send it to Bram first, and see what he says. <invite>
+  ~ just send it to bram | only bram | send it privately to bram | give him a chance to fix it
+  = candor 2, calm 1; +bram_only
+  > He writes back in four minutes. "Whoa, didn't mean it like that at all! Let's maybe not do this over email?" There's a smiley face.
+  # That was nice of you, and it's what you'd want him to do. But now he knows everything you've got, and he's got all night to think about it.
+--
+{sent} -> breakfast
+{bram_only} -> scooped
+
+== morning
+[set office morning]
+[music none]
+[sound buzz]
+> It's 7:05. Hollis just wrote to all of you. "Team! I don't care whose fault it was. I've got Harlow at 8. What do I tell them?"
+{o_surprised} > You open the one you wrote last night. "I don't think that's what happened here." It's a whole email about whose fault it was.
+{o_record} > You open the one you wrote last night. "Setting the record straight on Harlow." It's a whole email about whose fault it was.
+{o_dates} > You open the one you wrote last night. "This one wasn't us, and I've got the dates." It's a whole email about whose fault it was.
+{o_fuck} > You open the one you wrote last night. It starts with "Bram, what the fuck is this?" and then it's a whole email about whose fault it was.
+{f_pattern} > You forgot about the part where you said you weren't the only one.
+[TUNDE enter]
+TUNDE tired: Morning. I slept like three hours. What are we doing about this?
+? Hollis is on the phone with Harlow in fifty-five minutes, and he just asked what to tell them. What do you send him?
+* "Tell them it was one late okay, and it was on us. It's fixed." <own>
+  ~ tell them it was our fault | we messed up and we're sorry | that was on me, it won't happen again | I'll take the blame
+  = candor 1, courage 2; +said_us
+  > He writes back right away. "Thanks for owning this."
+  # That was big of you. It also wasn't you, and now it's in writing. And nothing's fixed yet. You just said it was.
+* Send him what you wrote last night. <inform>
+  ~ send the draft | send the one from last night | hit send on it now | it's still good, send it
+  = candor 2, calm 0; +old_one
+  {o_fuck} > You take out the first line. It goes out at 7:11, right under the one where he said he doesn't care whose fault it was.
+  {!o_fuck} > It goes out at 7:11, right under the one where he said he doesn't care whose fault it was.
+  # It was a pretty good answer to Bram. Hollis asked you something else.
+* "Tell them an okay takes one day now, not six." <fix>
+  ~ it sat for six days, from now on it's one day | files can't wait more than a day anymore | here's what happened and here's the new rule | tell them nothing waits longer than a day | one day to okay it from now on
+  = judgment 3, language 2, candor 1; +plan
+  {f_all} > You put both dates under that, and you put in the question you missed.
+  {f_sorry} > You put both dates under that this time, and you leave in the question you missed.
+  {!f_all & !f_sorry} > You put both dates under that. You still don't say anything about the 5th.
+  TUNDE curious: So you're not even gonna say it was him?
+  # You don't have to. Everybody on there knows who okays the files, and Hollis got a sentence he can read out loud.
+* Give Bram ten minutes to answer first. <wait>
+  ~ wait for bram to answer | let bram go first | hold off and see | don't answer yet
+  = calm 1, judgment 0; +let_bram
+  TUNDE thoughtful: Huh. I mean, if you're sure.
+  > Bram answers at 7:09. "Tell them I'm helping the team get a system in place!"
+  # Waiting was right at midnight. Now there's a clock on it, and he's the one who got there first.
+--
+{plan & f_all} -> two_lines
+{plan & f_sorry} -> two_lines
+{plan} -> both
+{old_one} -> tone
+-> organized
+
+== breakfast
+[set office morning]
+[music dark]
+{timer} > It went out at 7:30, just like you told it to. But at 7:05 Hollis had already written, "I don't care whose fault it was. What do I tell Harlow at 8?" So this landed right under that:
+{hollis_only} > Hollis opened it at 6:50, and he forwarded it to all fourteen of you. "Let's get on the same page here, people." So this is what everybody read with their coffee:
+{!timer & !hollis_only} > You sent it at 12:19 in the morning. This is what fourteen people read with their coffee:
+{o_surprised} > "I don't think that's what happened here."
+{o_record} > "Setting the record straight on Harlow."
+{o_dates} > "This one wasn't us, and I've got the dates."
+{o_fuck & timer} > "Bram, what the fuck is this?" You put all the names back in, and you never took that out.
+{o_fuck & !timer & !hollis_only} > "Bram, what the fuck is this?" You put all the names back in, you read it one more time, and you still left that in there.
+{o_fuck & hollis_only} > "Bram, what the fuck is this?" You never took that out. Hollis didn't, either.
+{f_dates} > "I sent Bram the file on the 3rd, and I got it back on the 9th."
+{f_sorry} > "I'm sorry, I missed Bram's question on the 5th, and we lost four days."
+{f_all} > "Bram had it from the 3rd to the 9th. He had a question on the 5th, and I missed it."
+{f_pattern} > "This isn't the first time, and I'm not the only one who's noticed."
+[TUNDE enter]
+TUNDE pained: Hey. So, I read it. I think everybody read it. Marketing read it, and they weren't even on it.
+{!timer} > Hollis wrote back to all of you. "Folks. It was midnight. I don't care whose fault it was. What do I tell Harlow at 8?"
+? It's 7:40, and Hollis still needs something he can say to Harlow. What do you send?
+* "We're adding a second person to every order on Monday." <fix>
+  ~ we'll have two people check everything | we're putting somebody else on it starting monday | we're bringing in more help | tell them we're adding a check
+  = judgment 1, language 1; +made_up
+  > "Who?" Hollis writes back. You don't have a who.
+  # He wanted a plan, and that sounds like one. But you made it up just now, and he's going to say it out loud in twenty minutes.
+* "From now on, nothing waits more than a day." <inform>
+  ~ new rule, one day for an okay, not six | files can't wait more than a day anymore | here's what happened and here's the new rule | tell them nothing waits longer than a day | one day to okay it from now on
+  = judgment 3, language 2, candor 1; +plan
+  > Hollis writes back, "That works. Thanks."
+  # That's the one he needed. It would've looked a lot better if it was the first thing he got from you.
+* "It was the 3rd to the 9th. All of that was Bram." <blame>
+  ~ my point is it wasn't me | it's all in what I sent | just look at the dates | it was on bram's desk for six days
+  = candor 1, language 0; +again
+  > Now there are two emails from you about whose fault it was.
+  # You've got the dates right. Hollis already told you he doesn't care whose fault it was, and he's told you twice now.
+* "That was on me. It won't happen again." <own>
+  ~ sorry about the late email | I'll take the blame for this one | my fault, tell them that | I shouldn't have sent that
+  = calm 1, candor 1; +took_blame
+  > You get three hearts. Then Hollis writes, "Thanks for owning this."
+  # You just wanted it to stop, and that's a normal way to make it stop. But now it's your late order, and it wasn't.
+--
+{plan} -> both
+-> tone
+
+== scooped
+[set office morning]
+[music dark]
+[sound buzz]
+> It's 7:05. Hollis wrote to all of you at seven, like he always does. "I don't care whose fault it was. I've got Harlow at 8. What do I tell them?"
+> And Bram already answered him. "Tell them nothing sits for more than a day anymore! We had one that sat for six. Already on it."
+{f_dates} > The six days part came from you. He didn't say who it was sitting with.
+{f_all} > The six days part came from you. He didn't say who it was sitting with.
+{!f_dates & !f_all} > That was your file, and he's the one it was sitting with. He left that part out.
+[TUNDE enter]
+TUNDE tired: Morning. I slept like three hours. What are we doing about this?
+> You show him.
+-> organized
+
+== two_lines
+[music hopeful]
+> Bram writes to everybody at 7:31. "Oh shoot, was that me? My bad! Love the new rule. We've been saying this forever."
+[TUNDE clap]
+TUNDE happy: He said "my bad"! To everybody! I have to print that out and put it on my wall.
+> At eight, Hollis reads Harlow your two lines. He also tells them, "And then one of my people missed an email." That's you. He says it like it's no big deal.
+{o_fuck} > You go back and read your first line one more time. "Bram, what the fuck is this?" It still makes you laugh.
+{drive} TUNDE amused: And you didn't even have to drive to his house.
+{named & !chips} LATER: The next week you're getting mad in a meeting, and Tunde leans over and goes, "Hand off the mouse." You both crack up.
+{!named & !chips} LATER: The next week Tunde calls you at midnight. He's writing an email, and he's really mad. You tell him to take his hand off the mouse.
+{named & chips} LATER: The next week you're getting mad in a meeting, and Tunde slides a bag of chips across the table. You both crack up.
+{!named & chips} LATER: The next week Tunde calls you at midnight. He's writing an email, and he's really mad. "Get up," you tell him. "Go get some chips."
+END It took you two lines
+
+== both
+[music none]
+{waited} > Bram writes to everybody at 7:31. "Oh shoot, was that me? My bad! I did ask about it on the 5th and never heard back, but no worries!" He put a picture of it in there.
+{waited} TUNDE pained: Oh, man. We should've put that in there.
+{waited} > Hollis writes back, "So it was both of you. Got it."
+{!waited} > He uses it at eight, and Harlow's fine. Then he writes to you and Bram. Just the two of you. "Whatever this is, work it out."
+{!waited} TUNDE neutral: I mean, he used it, though. He used your thing.
+LATER: The new rule works. Nobody remembers it was your idea. They remember you and Bram going at it before breakfast.
+END Hollis thinks it was both of you
+
+== tone
+[music dark]
+{!sent} > Around nine, Tunde comes back over to your desk.
+{!sent} TUNDE pained: Hey. So, I read it. I think everybody read it. Marketing read it, and they weren't even on it.
+{!hands_off} TUNDE warm: Mine was way longer, if that helps.
+{again} > Somebody in marketing answers your second one by accident. It just says "oh my god."
+{made_up} > At eight, Hollis tells Harlow about the second person. They want to know who it is, too.
+{took_blame} > At eight, Hollis tells Harlow somebody dropped the ball, and they owned it.
+{f_dates & o_fuck} LATER: By lunch there are forty replies, and they're all about how you said it. Nobody ever brings up the dates.
+{f_dates & !o_fuck} LATER: By lunch there are forty replies. Half of them think you sounded mad, and the other half think you sounded fine. Nobody ever brings up the dates.
+{f_all & o_fuck} LATER: By lunch there are forty replies, and they're all about how you said it. The only date anybody brings up is the 5th.
+{f_all & !o_fuck} LATER: By lunch there are forty replies. Half of them think you sounded mad, and the other half think you sounded fine. The only date anybody brings up is the 5th.
+{f_sorry & !o_fuck} LATER: By lunch there are forty replies, and most of them say you sound really stressed. Nobody ever asks what really happened with Harlow.
+{f_sorry & o_fuck} LATER: By lunch there are forty replies, and they're all about how you said it. Nobody ever asks what really happened with Harlow.
+{f_pattern} LATER: By lunch there are forty replies, and they're all about how you said it. Nobody ever asks what really happened with Harlow.
+END Now it's all about your tone
+
+== organized
+[TUNDE shrug]
+TUNDE neutral: You're a bigger person than me, cause I'd be so mad.
+[TUNDE exit]
+[light day]
+{said_us} > At eight, Hollis tells Harlow, "We had one person who dropped the ball, and they owned it." He tells you about it later like he did you a favor.
+{let_bram} > At eight, Hollis tells Harlow that Bram's helping your team get organized. He says it like it's good news.
+{bram_only} > At eight, Hollis tells Harlow that Bram already found the problem and fixed it. Harlow's really impressed.
+{!bram_only} LATER: On Thursday Bram sends you a link to an app for making lists. He's really trying to help.
+{bram_only} LATER: On Thursday Bram gets a thank-you card from Harlow. He puts it up where you can both see it.
+END They still think it was you

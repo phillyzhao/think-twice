@@ -1,0 +1,344 @@
+title: Two Weeks
+id: two-weeks
+region: motor
+role: colleague
+level: 1
+minutes: 5
+skills: courage, limits, calm, candor
+cast: woman(Denise: she gray glasses vest), clerk(Luz: she young curly apron)
+set: store, evening
+notes: none
+whatif: In this one, you work at a food pantry.
+logline: You're quitting tonight. You tried once before, and your boss talked you out of it.
+before: You've been at the pantry for six years. You love it, and it's eating you. You haven't had a whole weekend off since August, and your stomach hurts every Sunday night. You were supposed to be gone by fall. It's December, and you're still there.
+goal: You want to say it, and this time you want to not take it back.
+principle: Say the date, and keep saying it
+why: Every reason you give is something they can try to fix, and then you're arguing about it. You can't argue with a date as easily. And the guilt isn't always a trick. She can really need you, and she can really have been good to you, and you can still go.
+takeaway: She didn't have to like it. She just had to know the date.
+mission: Think of one thing you want to get out of. Pick the date, and say it out loud to somebody today.
+ifthen: When they ask me to stay just a little longer | I will say the date again
+---
+
+== start
+[show boxes floor]
+[show clipboard hand WOMAN]
+WOMAN happy: Oh, good, you're still here! How's your dad? Okay, don't kill me, but can you do Saturday? And maybe the Saturday after that?
+SPARE WOMAN
+rude hurt: Okay. I don't deserve that.
+huh confused: Sorry, what?
+nice warm: Aw. Thank you, honey.
+ask tired: Oh, I don't know. Ask me tomorrow.
+joke amused: Ha. You're funny.
+off confused: What's that got to do with anything?
+quiet nervous: What? You're making me nervous.
+--
+> That's Denise. She runs this place, and she's been here since six, stacking cans of soup.
+> In March she talked right over you. "Just get me through the summer," she said, and you did. This time you wrote it down. It's in your pocket.
+? Denise just asked you for two more Saturdays, and you came in here to quit. What do you say?
+* "He's good. I can't do Saturday, though." <deflect>
+  ~ I can't do saturday | sorry, I'm busy this weekend | saturday doesn't work | he's fine, but not saturday
+  = candor 1, courage 1; +sunday
+  WOMAN hopeful: Okay, how about Sunday?
+  YOU: No, I'm... I'm quitting, Denise. The nineteenth's my last day.
+  # You told her no, and that's hard to do with her. But it was only a no about Saturday, so she went and got you a Sunday.
+* "I'll do Saturday, and then I'm done." <comply>
+  ~ yeah, I'll do saturday, but then I'm leaving | okay, one more saturday, and then I quit | I'll do one, but that's my last one | sure, this saturday, but I'm giving notice
+  = candor 1, courage 1; woman +1; +saturday
+  > She already wrote you down for both.
+  WOMAN confused: Wait, and then what?
+  YOU: Then I'm quitting. The nineteenth's my last day.
+  # You told her, and you were fair about it. But you gave her a Saturday first, and that's the part she wrote down. It's sort of how you ended up here.
+* Give her the letter. <act>
+  ~ I hand her the letter | here, I wrote this for you | give her my resignation letter | I put the letter on the shelf
+  = courage 3, candor 3; woman -1; +letter, +turkeys
+  [hide clipboard]
+  [show letter hand WOMAN]
+  > She reads it standing up. The last line says your last day's the nineteenth. She reads that part again.
+  WOMAN hurt: You wrote me a letter? I see you every single day.
+  # She couldn't talk over it. She had to read the whole thing, and the date's right there on the paper. It hurt her feelings, too, and that's probably fair.
+* "I can't, I'm quitting." <honest>
+  ~ I quit | I'm giving you my two weeks | no, I'm leaving on the nineteenth | this is my two weeks' notice | I'm done, denise
+  = courage 2, candor 2; woman -1; +said, +turkeys
+  WOMAN amused: Ha, okay. No, but really, can you do Saturday?
+  YOU: I'm really quitting. The nineteenth's my last day.
+  # It was clear, and it was brave. And she did what she did in March. She kept right on talking, so you had to say it again.
+--
+{turkeys} -> turkeys
+
+== why
+{sunday} > She was already writing your name down for Sunday.
+{saturday} > She doesn't cross either one of them out.
+WOMAN confused: Wait, why though? Is it the Saturdays? Cause I can fix the Saturdays.
+? "Why, though?" Denise says. "I can fix the Saturdays." What do you tell her?
+* "My stomach hurts, like, every single Sunday night." <disclose>
+  ~ this job's making me sick | I get sick every sunday thinking about monday | I can't sleep on sundays | it's literally making me ill
+  = candor 2; +stomach
+  WOMAN warm: Oh, honey, you know what that is? That's gluten. My sister had the exact same thing.
+  # That took guts to say, and it's the realest reason you've got. She heard a problem, so she fixed it.
+* "I haven't had a whole weekend off since, like, August." <honest>
+  ~ it's the hours | I'm burned out, I work every weekend | I need my weekends back | it's too much, I never get a day off
+  = candor 3; +hours
+  {sunday} > She crosses out the Sunday, and both of the Saturdays.
+  {saturday} > She crosses you off of both Saturdays.
+  WOMAN hopeful: There, you're off. So what else?
+  # It's true, and she fixed it in four seconds. So now you need another reason, and she's still got the pen.
+* "It's a lot of stuff, Denise. I'm just done." <deflect>
+  ~ it's a bunch of things | I don't really wanna get into it | nobody did anything, I'm ready | it's time for me to leave | I can't do it anymore
+  = limits 3, calm 2; woman -1
+  WOMAN annoyed: That's not a reason.
+  YOU: I know.
+  # She's right, it isn't one. You've got plenty of them, and you didn't hand her any. So there's nothing for her to fix, and nothing to argue about.
+* "I got another job, and they want me in January." <lie>
+  ~ I got an offer somewhere else | I found something new | another place hired me | I start a new job next month
+  = calm 1; +fake
+  WOMAN curious: Oh yeah? Where? Cause I know pretty much everybody.
+  YOU: It's, um. It's at a school.
+  # There's no school. You wanted an easy way out, and now you've got to keep a story straight for two weeks.
+--
+{!hours} WOMAN sad: You know it's like four hundred families right now, right? And I'm not saying that to make you feel bad, I'm just telling you.
+{hours} YOU: No, I'm still quitting.
+{hours} WOMAN annoyed: I just gave you your weekends back, so I don't really know what you want.
+{stomach} [hide clipboard]
+{stomach} [show phone hand WOMAN]
+{stomach} > She's already looking up a doctor for you on her phone.
+-> soup
+
+== turkeys
+{said} > She goes back to the soup. Then she stops.
+{letter} > She folds it up really small and puts it in her vest.
+{letter} [hide letter]
+WOMAN neutral: Okay. I gotta go count the turkeys.
+[WOMAN exit]
+> She goes in the back, and you hear the big freezer open.
+[CLERK enter]
+CLERK confused: Is Denise okay? She's in there counting the turkeys, and we literally just counted the turkeys.
+> That's Luz. She started in the summer.
+YOU: I quit.
+CLERK shocked: Wait, what? Okay, um. Should somebody go in there?
+> The big freezer's making its noise again, and you're the one who always goes in and fixes it. In March you went in there after Denise, too, and by the time you came out, you'd said yes to the summer.
+? "Should somebody go in there?" Luz says. The noise is getting louder. What do you do?
+* Go in there and hit the freezer till it stops. <fix>
+  ~ go fix the noise | go in there after her | I'll go take a look at it | go check on denise
+  = empathy 1; woman +1; +fixed_it
+  > You hit it on the left side, twice, and it stops. Denise comes out right behind you.
+  [WOMAN enter]
+  WOMAN relieved: See? Nobody else can do that.
+  # You quit like four minutes ago, and you're already fixing the freezer. You wanted to be nice, and what she saw is that they can't do it without you.
+* Stay out here and stack her cans. <wait>
+  ~ wait for her | give her a minute | let her count the turkeys | finish the soup
+  = calm 3, limits 2; +stacked
+  > It takes her eleven minutes. She comes out blowing on her hands.
+  [WOMAN enter]
+  WOMAN tired: Forty-two. It's still forty-two.
+  # She needed to go be upset someplace, and you let her. Going in there is how you ended up staying the last time.
+* "Can you go tell her I'm sorry?" <apologize>
+  ~ go tell her I'm sorry | tell her I feel bad | luz, can you talk to her | you go check on her
+  = empathy 1, calm 1; +sorry
+  > Luz goes in. She comes right back out.
+  CLERK nervous: She said, "Sorry enough to stay?"
+  # Of course you feel bad. But now Denise knows how bad, and that's the first thing she went for.
+* Get your coat and go home. <withdraw>
+  ~ leave | just go | I'm gonna head out | say good night to luz and go
+  = limits 2, courage 1; woman -1; +coat
+  > You've got one arm in it when Denise comes out. "So you're just gonna go?" she says.
+  [WOMAN enter]
+  # You told her, so you could've left it there. But she hasn't said anything back yet, and you've got two more weeks with her.
+--
+{sorry} > It gets quiet in there. Then Denise comes out.
+{sorry} [WOMAN enter]
+{stacked} > She goes down the row of cans you stacked, and she turns every single one so the label faces out.
+{coat} > You take your arm back out.
+WOMAN hurt: You could've told me, like, a month ago.
+YOU: I told you in March.
+WOMAN sad: Okay, well, I'm retiring in June. And I already told the board that you're taking over.
+> You didn't know that. It doesn't look like Luz did, either.
+? "I already told the board that you're taking over," Denise says. What do you say?
+* "You gotta tell them no, Denise." <boundary>
+  ~ tell them it's not me | I don't want it | thank you, but it's not gonna be me | you have to tell them I'm leaving | I can't do it
+  = limits 3, candor 3; woman -1; +not_me
+  WOMAN hurt: Well, that's gonna be embarrassing.
+  # It sounds a little harsh. But it's a real no, so she can quit planning on you and find somebody who wants it.
+* "Wow. Can I think about it?" <deflect>
+  ~ let me think about it | I don't know what to say | can I get back to you | I didn't know that, let me think
+  = empathy 1, calm 1; woman +2; +thinking
+  WOMAN hopeful: Yeah! Yeah, of course, take all the time you want.
+  # You don't have to think about it, you already know. You were being polite, and now it's not a no anymore.
+* "That's like the nicest thing you've ever said to me." <validate>
+  ~ that's so nice | I'm really honored | I can't believe you picked me | wow, thank you
+  = empathy 3; woman +1; +sweet
+  WOMAN warm: Well, don't let it go to your head.
+  # It is nice, and she should know you think so. But the board still thinks you're taking over, because you didn't say you're not.
+* "You never even asked me." <blame>
+  ~ why didn't you ask me first | you had no right to tell them that | nobody asked me | you should've asked me
+  = candor 1, calm 0; woman -3; +even
+  WOMAN angry: Okay, so I'm asking you now!
+  # You're right, she should've asked you. But now the two of you are fighting about the board, and nobody's talking about the nineteenth.
+--
+{not_me} > Luz is looking at the floor really hard.
+{thinking} > She's happy for about a second. Then she remembers the nineteenth.
+{sweet} > Luz goes "aww," and then she looks like she wishes she hadn't.
+{even} > Denise looks over at Luz, like, can you believe this?
+-> march
+
+== soup
+[hide clipboard]
+[hide phone]
+WOMAN hurt: And when your dad had his surgery, I covered for you for three weeks, and I never said one word about it.
+> She did do that. She brought him soup, too.
+? "Three weeks," Denise says, "and I never said one word about it." What do you say?
+* "He still talks about that soup." <validate>
+  ~ my dad loved that soup | he always asks about you | that soup was really good | dad still brings up your soup
+  = empathy 3; woman +2
+  WOMAN warm: Aw, does he? See, that's what I'm saying. We're like family here.
+  # That was a sweet thing to say, and it's true. But she wanted to know if you're staying, and you sounded a lot like somebody who is.
+* "You did, and I'm still going." <boundary>
+  ~ I know you did, and I'm still leaving | you really helped me, and I'm still going | thank you for that, but I'm not staying | I didn't forget that, and I'm still quitting
+  = limits 3, empathy 3
+  WOMAN hurt: Wow. Okay.
+  YOU: And thank you. I mean that.
+  # She did you a real favor, and you said so, and you didn't change your answer. You can thank her for it. You don't have to pay it back with another year.
+* "I still owe you for that." <appease>
+  ~ I know, I owe you | I'll make it up to you | I still need to pay you back for that | I never really thanked you for that
+  = empathy 1; woman +1
+  WOMAN hopeful: Well, you can pay me back right now.
+  # It's nice, and it's probably even true. But now there's something you haven't paid back yet, and she's already got an idea how you could.
+* "Yeah, and I've worked every single Saturday since." <defend>
+  ~ I've paid you back | I gave you six years | I've done plenty for you too | I think we're even
+  = candor 0, calm 0; woman -3; +even
+  WOMAN angry: We're counting now? Okay.
+  # You're right about the Saturdays. But now you're both adding it up, and she's got six years of stuff, too.
+--
+[CLERK enter]
+CLERK curious: Hey, the big freezer's making that noise again, like, again again, so can you... wait, what's going on?
+> That's Luz. She started in the summer. You're the one who always fixes the freezer.
+WOMAN to CLERK cold: Luz, honey, guess who's leaving us right before Christmas.
+CLERK surprised: Wait, for real?
+{even} > Denise is still counting something on her fingers.
+{!even} > Denise puts the last can on the shelf and turns it so the label faces out.
+
+== march
+[WOMAN slump]
+WOMAN pleading: Okay, listen, just give me till the end of March, and I'll find somebody and I'll train them, and then you're free. That's all I'm asking.
+GUT say yes | say no | say maybe | say sorry
+?key "Just till the end of March," Denise says. "That's all I'm asking." What do you say?
+* "I'll do Saturdays till you find somebody." <boundary>
+  ~ I'll help out on weekends | I can come in once a week | I'm leaving, but I'll cover saturdays | no, but call me when you're short
+  = limits 1; woman +2; +saturdays
+  WOMAN relieved: Oh, thank god. Okay. Saturdays. I can work with Saturdays.
+  # You didn't give her March, so it feels like a no. But Saturdays are the thing you came in here to get rid of.
+* "January. Not March." <boundary>
+  ~ how about january | I'll stay one more month | I can give you a few extra weeks | january, and not a day longer | let's meet in the middle
+  = limits 1, empathy 1; woman +1; +january
+  WOMAN relieved: January. See, we can work with that.
+  # It sounds so firm, and it's got a date in it. But so did "just get me through the summer," and that was in March.
+* "It's the nineteenth, Denise." <refuse>
+  ~ no, my last day's the nineteenth | I can't, denise, it's two weeks | sorry, no | I'm not staying till march | no, I'm leaving on the nineteenth
+  = limits 3, courage 3; woman -2; +held
+  > She looks at you for a really long time. Then she goes and gets her pen.
+  WOMAN cold: Fine. The nineteenth.
+  # She's mad, and you let her be mad. She also just said the date out loud, and she didn't do that in March.
+* "Okay, March, but I want it in writing." <comply>
+  ~ fine, till march | okay, but only till march, and I want it on paper | yes, but promise me | I'll stay, but you have to start looking tomorrow
+  = empathy 0, limits 0; woman +2; +march
+  [show letter hand WOMAN]
+  WOMAN happy: Done. Look, I'm signing it. There.
+  # You got it in writing, so it feels like you won something. She'd sign anything right now, and she means it. She meant it last time, too.
+--
+{saturdays} -> saturdays
+{!held} -> spring
+
+== held
+[WOMAN exit]
+> She goes in the back. You can hear her moving boxes around, kind of hard.
+CLERK excited: Oh my god, you actually did it. Can I have your job?
+> She says it like a joke. But last Thursday she fixed the big freezer all by herself, and Denise has no idea.
+{fake} > In the back, Denise goes, "What school?" She says it really loud, to nobody.
+{fake} CLERK curious: So what's the school?
+{fake} YOU: There's no school.
+{fake} CLERK amused: Oh no, she's totally gonna call them.
+[WOMAN enter]
+[show keys hand WOMAN]
+> Denise comes back out for her keys. She doesn't look at you.
+WOMAN neutral: If something comes up, though, like after you're gone, can I still call you?
+? "If something comes up, can I still call you?" Denise says. What do you say?
+* "You can call me for dinner, but not about the freezer." <joke>
+  ~ only if it's not about work | call me to hang out, not to work | as a friend, yes, for work, no | call me for a drink, not for a shift
+  = limits 3, empathy 1; woman +2; +dinner
+  WOMAN annoyed: There's nothing wrong with the freezer.
+  {!even} > She gets all the way to the door before she turns around.
+  {!even} WOMAN tired: What about Tuesday?
+  {even} WOMAN cold: I'm pretty busy this month.
+  # You told her which part's over, and which part doesn't have to be. She still doesn't know what she's going to do about that freezer, though.
+* "I'll write it all down for you before I go." <fix>
+  ~ I'll leave you a list | I'll make a binder with everything in it | you'll have all my notes | I'll train whoever's next
+  = judgment 1, candor 1
+  WOMAN tired: That's not what I asked.
+  # It's a good thing to do. But she asked if she can call you, and you kind of walked around it.
+* "You can call Luz. She can do the freezer." <deflect>
+  ~ ask luz, she knows how | luz can handle it | luz should do my job | you've got luz, call her
+  = judgment 3, limits 2; woman +1; +luz
+  WOMAN confused: Luz can?
+  CLERK nervous: Um, yeah. I kind of already did.
+  # She was scared there'd be nobody, and there's been somebody the whole time. And Luz just told you what she wants.
+* "Sure, you can call, but I'm not coming in." <boundary>
+  ~ you can call me if it's an emergency | yeah, sure, whenever | only by phone, though | call me if something breaks
+  = empathy 1, limits 0; woman +1; +anytime
+  WOMAN relieved: Good. You're the best.
+  # It sounds like a limit. But you can't fix that freezer over the phone, and you both know it.
+--
+{even} -> cold
+{anytime} -> calls
+
+== sunday
+[set bedroom night]
+> It's Sunday night, two days after your last day. You're lying in bed, waiting for your stomach to start hurting.
+> It doesn't.
+{dinner} [sound buzz]
+{dinner} > It's Denise. "Tuesday. 6. dont bring anything."
+{luz} [sound buzz]
+{luz} > It's Luz. She sent you a picture of the freezer. "FIXED IT AGAIN!!! also denise gave me your keys"
+{!dinner & !luz} > Denise didn't come out to say bye on Friday. Luz hugged you twice. You keep thinking about that. Your stomach still doesn't hurt.
+END Sunday night, and nothing hurts
+
+== calls
+[set livingroom night]
+[sound phone]
+> It's the twenty-third. You don't work there anymore.
+[WOMAN call]
+WOMAN nervous: Okay, don't kill me, but it's making the noise.
+{fixed_it} > You tell her to hit it on the left side, twice. She says it only works when you do it.
+> You go over there. You go over there on the twenty-sixth, too, and on New Year's Day.
+END You quit, and you're still there
+
+== cold
+[WOMAN exit]
+[light dusk]
+> It's the nineteenth. Denise hasn't talked to you for two weeks, except about the freezer.
+CLERK nervous: Um, she had to go to the bank, but she said to tell you bye.
+> She didn't, and you can both hear her in the back.
+{!turkeys} > You're out. You just wish the last real thing you two talked about wasn't who owes who.
+{turkeys} > You're out. You just wish the last real thing you two talked about wasn't the board.
+END You got out, and you two don't talk
+
+== saturdays
+[CLERK exit]
+[WOMAN exit]
+[set store day]
+> It's the tenth of January. You don't work there anymore, except every single Saturday. Denise isn't really looking for anybody, because she's got you.
+[WOMAN enter]
+WOMAN proud: And this is our Saturday person! Every single week, I don't even have to ask!
+> She's showing some new volunteers around. She got you a name tag and everything.
+> Your stomach doesn't hurt on Sunday nights anymore. Now it hurts on Fridays.
+END You quit, except for Saturdays
+
+== spring
+[CLERK exit]
+[WOMAN exit]
+
+{january} > In January everybody gets the flu. Then the new guy quits after four days. You tell her you can do March.
+{march} > She still has the paper. The first guy quit after four days, and the second one never showed up.
+{thinking} > The board sent you a card. It says CONGRATULATIONS.
+> It's the last week of March now. Your stomach still hurts on Sundays.
+[WOMAN enter]
+WOMAN happy: Oh, good, you're still here! How's your dad? Okay, don't kill me, but can you do Saturday? And maybe the Saturday after that?
+END Just through the summer

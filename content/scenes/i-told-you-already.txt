@@ -1,0 +1,376 @@
+title: I Told You Already
+id: i-told-you-already
+region: auditory
+role: parent
+level: 1
+minutes: 6
+skills: repair, notice, candor, empathy
+cast: cal, woman(Theo's mom: coat)
+set: store, evening
+notes: none
+logline: Your son made the state finals. You're hearing about it at the grocery store, from somebody else's mom.
+before: Cal is your son, and he's 15. He runs cross-country. Work's been crazy for months, and he's pretty independent, so you two mostly say hi in the kitchen. You figured if something big came up, he'd tell you.
+goal: You want to be there for him, and you want him to believe you when you say that.
+strict: You lean strict, so you might want to know why he didn't tell you. He did, though. Start with that.
+easy: You lean easygoing, so you might want to buy him something to make up for it. He doesn't need shoes. He needs you to put the phone down.
+away: You lean hands-off, and this one's about exactly that. Nobody's mad at you for working. He just stopped expecting you to hear him.
+steady: You'd probably say sorry and mean it. Then watch what you do the next time he says something small and you're busy.
+principle: Look up when they're talking
+why: Teenagers mostly decide by themselves what to tell their parents, and that's how parents know most of what they know (Stattin and Kerr, 2000). When he tells you something and you don't look up, he doesn't make a big thing out of it. He just tells you less.
+takeaway: He told you. He was waiting to see if you'd look up.
+mission: The next time somebody starts telling you something while you're busy, tell them how many minutes. Then stop when you said you would.
+ifthen: When my kid starts talking and I'm looking at a screen | I'll say how many minutes, and then I'll put it down
+---
+
+== start
+SPARE WOMAN
+rude shocked: Oh. Okay! Long week?
+huh confused: Sorry, what?
+nice warm: Aw, thanks! You too!
+ask confused: I mean, Cal would know, right?
+joke amused: Ha! Right?
+off confused: Oh. Um. Okay. But state, though!
+quiet confused: Hello? You okay?
+--
+(wide)
+[WOMAN stand]
+WOMAN excited: Oh my god, hi! You must be so excited! State!
+[show phone hand WOMAN]
+> That's Theo's mom. Theo's on the same team as your kid. She tells everybody everything, and she's already got her phone out. You have no idea what she's talking about.
+WOMAN confused: The state finals? Cal made it! It's tomorrow morning!
+{style_strict} > You check his grades every Sunday. You haven't asked him about running since September.
+{style_easy} > You tell everybody how great he's doing. You just realized you don't know how he's doing.
+{style_away} > The last real talk you two had was about whose turn it was to buy milk.
+{style_steady} > You two usually talk in the car. But he's been getting rides with Theo since you started working late.
+? Whatever you say to her, Theo's going to hear about it in five minutes, and then Cal will. What do you say?
+* "Wait, what? I had no idea." <honest>
+  ~ he didn't tell me, when is it | I didn't know, what time | wait, what? where is it | I had no idea, tell me everything
+  = candor 3, notice 2, courage 1; +noidea, ^steady
+  WOMAN warm: Oh. Okay, well, it's at eight, it's like two hours away. There's a bus for the parents at five-thirty.
+  # It's honest, and now you know where to be and when. She's already typing, though. By the time you get home, Cal's going to know that you didn't, and that's not how you'd want him to find out.
+* "He's so quiet about that stuff. He never tells me anything." <blame>
+  ~ teenagers, right? | he didn't say a word to me | typical, he never says anything | I'm always the last to know
+  = candor 1, empathy 1; +blamedhim, ^strict
+  WOMAN nervous: Oh. Yeah. Well, there's a bus for the parents, if you wanna come. It's at five-thirty.
+  # Everybody says that about teenagers, and you said it nicely. But it's going to get back to him, and he did tell you.
+* "Tomorrow, right, yeah. What time was that again?" <lie>
+  ~ remind me where it is | which one is this again | oh right, that's tomorrow | what time does it start again
+  = notice 3, empathy 3; +covered
+  WOMAN happy: Eight! And there's a parents' bus at five-thirty, if you wanna sit with us.
+  # It was a little bit of a lie. She's got nothing to tell Theo, and you know where to be. Cal gets to hear the truth from you, if you tell him.
+* "Oh, yeah, state. We can't wait." <lie>
+  ~ we're so proud | of course, we're so excited | yeah, he told me all about it | oh yeah, big day | yep, we're really proud
+  = notice 1, empathy 1; +fakedit, ^away
+  WOMAN happy: Yay! So I'll see you on the parents' bus? Five-thirty!
+  # It's a warm thing to say, and you even found out about the bus. But she's telling Theo how excited you are right now, and Cal knows you don't know.
+--
+
+== home
+[set kitchen evening]
+SPARE CAL
+rude hurt: Okay. Good talk.
+huh confused: What?
+nice embarrassed: Okay. Thanks, I guess.
+ask neutral: I don't know. It's just running.
+joke neutral: Ha. Okay.
+off confused: What are you talking about?
+quiet neutral: What? Why are you looking at me?
+--
+[CAL sit]
+[show bowl near CAL]
+[show note counter]
+[show shoes floor]
+[show openbag left]
+{fakedit} CAL suspicious: Theo says you're so excited about state.
+{blamedhim} CAL cold: Theo says I never tell you anything.
+{noidea} CAL cold: Theo says you didn't even know.
+{covered} CAL neutral: Hey.
+[CAL lookdown]
+LOOK 2 He goes back to his dinner. What in here isn't like every other night?
+* His running shoes are out in the middle of the floor. @shoes
+  # They're always in the middle of the floor. It doesn't mean anything.
+* There's a paper on the counter with a big 214 on it. ! @note
+  = notice 3
+  # That's his race number. It's been there since Wednesday, and you put your coffee on it this morning.
+* He hardly looked up when you came in. @face
+  # That's just how he says hi. You didn't look up on Wednesday, either.
+* There's a banana in his backpack. ! @openbag
+  = notice 2
+  # One banana, and one water. He packed for tomorrow, and he packed for one. He figured he's going by himself.
+* He's eating plain pasta, with nothing on it. @bowl
+  # He does that on Mondays, too. He's fifteen, and he runs.
+--
+?type The biggest race of his life is in the morning, and he packed for one. What do you say?
+* "Okay, I had no idea about state. Theo's mom had to tell me." <honest>
+  ~ I heard about state, I should have known | I'm sorry I didn't know about tomorrow | I just found out | I can't believe I missed that | theo's mom told me about state
+  = repair 2, candor 3; cal +1; +cameclean, ^steady
+  CAL neutral: It's fine. I did tell you, though.
+  # You didn't hide how you found out, and he respects that. Now he has to tell you it's fine, though, and it isn't really.
+* "How come you didn't tell me about state?" <ask>
+  ~ why didn't you say something | why didn't you tell me | when were you going to tell me | why do I have to hear it from Theo's mom | you should've told me
+  = candor 1, empathy 1; cal -2; +howcome, ^strict
+  CAL annoyed: I did tell you.
+  # You really wanted to know. But he did say something. He said it three weeks ago, and nobody was excited then.
+{covered} * "So, big day tomorrow, huh?" <lie>
+  ~ ready for state? | are you excited for tomorrow | tomorrow's the big one | how are you feeling about the race
+  = notice 1, empathy 1; cal -1; +bigday, ^away
+  CAL suspicious: Who told you?
+  YOU: You did.
+  CAL amused: Okay, but like, when?
+  > You don't have an answer for that.
+  # That worked on Theo's mom. He could tell in about two seconds. He would've been fine with "I forgot."
+{fakedit} * "I am excited. Big day, huh?" <lie>
+  ~ of course I am | ready for state? | tomorrow's the big one | yeah, I can't wait
+  = notice 1, empathy 1; cal -1; +bigday, ^away
+  CAL amused: Okay, so how far do I have to run?
+  > You don't have an answer for that.
+  # That worked on Theo's mom. He could tell in about two seconds. He would've been fine with "I forgot."
+* "What time do we have to leave tomorrow?" <act>
+  ~ when are we going | what time's the bus | so what time do I set my alarm for | when do we leave
+  = notice 3, empathy 2, repair 2; cal +2; +wetime
+  CAL surprised: We? I mean, I gotta be there at five.
+  CAL suspicious: I did tell you about it, though.
+  # You skipped the part about how you found out, and that can wait a minute. He packed one banana. The first thing he heard was "we."
+* "You only packed one banana." <reflect>
+  ~ is that all you're bringing | you want me to make you some food | let me pack you a lunch | is one banana enough
+  = notice 3, empathy 1; cal +0; +banana, ^easy
+  CAL confused: Yeah? It's for me.
+  > You tell him you know about state. Theo's mom told you.
+  CAL neutral: Oh. Yeah. I did tell you.
+  # You noticed the right thing. But he thinks you're talking about bananas. He figured he's going by himself, and you didn't say anything about that.
+--
+
+== told
+{cameclean} > He puts his fork down.
+{wetime} > He looks at the bag by the door, and then he looks at you.
+{howcome} > He says it like he's already had this conversation in his head.
+{bigday} > He's kind of smiling now, but he's not letting it go.
+{banana} > You put another banana in the bag. He watches you do it.
+{far_cal} CAL neutral: I figured you were busy.
+CAL neutral: It was like three weeks ago. You were on your laptop. And you go, that's great, bud.
+{style_strict} CAL neutral: And then you asked me about my chem grade.
+{style_easy} CAL neutral: You say that about everything, though.
+{style_away} CAL neutral: And then you asked me if we had milk.
+{style_steady} CAL neutral: I was gonna tell you again in the car, but you haven't been driving me.
+? You remember saying "that's great, bud." You don't remember what it was about. What do you say?
+* "Yeah, I wasn't listening, and that's on me." <own>
+  ~ I'm sorry, I wasn't paying attention | that's my fault | you told me and I didn't hear you | I messed up | you're right, I wasn't listening
+  = repair 3, candor 2; cal +2; +owned, ^steady
+  CAL surprised: Oh. Okay. It's whatever.
+  > He looks at you for a second, like he's checking if you mean it.
+  # You said it straight and you didn't explain it. "It's whatever" is about as good as it gets at 15.
+* "Next time, shut my laptop." <fix>
+  ~ next time make me close the laptop, okay? | you have to make sure I hear you | you gotta tell me stuff twice | just wave at me | you know I forget things | you should've told me again
+  = candor 1, notice 1; cal -1; +makeme, ^easy
+  CAL annoyed: That's like, your job.
+  # It's a nice idea, and you meant it. But you just gave him one more thing to do so you'll listen to him.
+* "Okay, so tell me again, like right now." <invite>
+  ~ tell me again, I'm listening | start over, I want to hear it | pretend I don't know | do it over
+  = repair 3, notice 2, empathy 2; cal +3; +again, ^easy
+  CAL annoyed: What? No, you already know.
+  YOU: Come on, I'm not even on my laptop.
+  CAL embarrassed: Okay, um, so I made state.
+  YOU: You made STATE?
+  CAL amused: Oh my god, you're so loud.
+  # It felt kind of dumb, and he said no first. But he had some news and nobody got excited about it, and you can still do that part.
+* "Let me make it up to you. You want new running shoes?" <appease>
+  ~ I'll buy you something | anything you want | let's go get you new shoes | I'll take you out for a big dinner
+  = repair 1, empathy 1; cal -1; +shoes, ^easy
+  CAL confused: I can't race in new shoes. You get blisters.
+  # You want to fix it, and buying something is quick. But he's missing you, and he's got shoes.
+* "Work's been crazy, bud." <defend>
+  ~ I'm doing it for you guys | I've been really busy | I've had a lot going on | you know how my job is right now | work's been crazy, you know that
+  = candor 1; cal -2; +workcrazy, ^away
+  CAL cold: I know. That's why I didn't tell you again.
+  # It's true, and he knows it. It also just told him that he was right not to bother you.
+--
+{owned} > He goes back to his pasta.
+{again} > He's trying not to smile, and he's really bad at it.
+{workcrazy} > He gets up and rinses his bowl out.
+{shoes} > He points at the ones on the floor with his fork. There's nothing wrong with them.
+{makeme} [show phone hand CAL]
+{makeme} > He shrugs and looks at his phone.
+{makeme} [hide phone]
+
+== ask
+CAL neutral: You don't have to come, by the way. It's super early, and it's like two hours away.
+GUT "I'm coming" | "okay" | check my calendar | hug him
+?key You've got a work call at nine tomorrow. What do you say?
+* "Do you want me there?" <ask>
+  ~ would you like it if I came | do you want me to come | is it okay if I'm there | tell me the truth, do you want me to come
+  = empathy 3, notice 3; cal +2; +askedhim, ^steady
+  CAL embarrassed: I mean. If you want.
+  YOU: That's not what I asked.
+  CAL embarrassed: Yeah. Okay? Yeah.
+  # He had to say it out loud, and that was hard for him. But now you both know he wants you there.
+* "What if I drove you? Just the two of us." <invite>
+  ~ I'll drive you myself | let me take you | we could go together and get breakfast | skip the bus, I'll take you
+  = empathy 3, notice 1; cal +0; +coming, +drove, ^easy
+  CAL confused: I have to go on the team bus. Everybody does.
+  YOU: Okay. Then I'll see you there.
+  # That's what you'd want, and it's really nice. He wants to be on the bus with his team. You're still coming, though, and that's the part that counts.
+* "I'm coming." <act>
+  ~ I'll be there | of course I'm coming | I wouldn't miss it | I'm not missing this | see you there
+  = empathy 3, notice 3, repair 2; cal +3; +coming, ^strict
+  CAL annoyed: You really don't have to.
+  YOU: I know.
+  CAL embarrassed: Okay. Just don't make a sign.
+  # He gave you a way out twice, and you didn't take it either time. You didn't even ask him. He's going to act like it doesn't matter.
+* "Let me see if I can move my call." <honest>
+  ~ I'll see what I can do | let me check my calendar | I'll try to make it | if I can move some things around
+  = candor 2, notice 1; cal -1; +trying, ^away
+  CAL neutral: You don't have to try.
+  # You were being honest about the call. But he knows what "let me see" means. It means he shouldn't look for you.
+* "Okay. Text me how it goes." <comply>
+  ~ okay, if you're sure, just text me how it goes | good luck, let me know how it goes | alright, have fun | I'll hear about it tomorrow night | okay, send me a picture
+  = empathy 1; cal -3; +home, ^away
+  CAL neutral: Yeah. Okay.
+  # You did exactly what he said, and it even sounds respectful. But he packed for one before you ever walked in. He was kind of hoping you'd argue.
+--
+{home} -> picture
+
+== race
+[set field morning fog]
+{coming} > 7:58 in the morning. You slept for four hours, and you told work you'd be out. It's cold, there's fog, and there are about two hundred kids at the starting line.
+{askedhim} > 7:58 in the morning. You canceled the call in the parking lot. It's cold, there's fog, and there are about two hundred kids at the starting line.
+{trying} > 7:58 in the morning. You moved the call to nine-thirty, and nobody at work even asked why. You never told Cal you were coming. It's cold, there's fog, and there are about two hundred kids at the starting line.
+[sound buzz]
+[show phone hand]
+> The race starts. A few minutes later you see them coming up the hill, right at you. Then your phone starts buzzing. It's work.
+HOLD 7 He's about to run right past you, and it's going to take four seconds. Can you keep your eyes on him? | You watched him the whole way. | You looked down at your phone. | Check the phone
+held:
+  = notice 3, empathy 2; cal +3; +watched
+  > He's behind two guys in red. He sees you. He doesn't wave or anything, but he passes both of them before the top of the hill.
+  # It was four seconds. That's what he's going to remember, and you've got it too.
+left:
+  = notice 0; cal -2; +missed
+  > It was a reminder about a meeting on Tuesday. When you look up, all you can see is the back of his shirt. "He looked right at you," says Theo's mom.
+  # You looked down for one second. It happens. But he only came by one time, and he was looking for you.
+--
+
+== finish
+{watched} [hide phone]
+[CAL enter]
+{trying} > He's looking at you like he wasn't sure that was you, back there on the hill.
+{trying} CAL surprised: Wait, you came?
+CAL tired: I got forty-first.
+? He's covered in mud up to his knees, he can't really breathe yet, and he's kind of grinning. What do you say?
+* "You gave it everything, bud." <comfort>
+  ~ that's okay, you gave it everything | that's okay, there's always next year | you'll do better next time | don't be too hard on yourself | forty-first's not bad | you'll get them next year
+  = empathy 1; cal -2; +nextyear, ^steady
+  CAL annoyed: I wasn't trying to win. I was trying to beat eighteen minutes.
+  YOU: Did you?
+  CAL proud: Seventeen fifty-two.
+  # That's a really kind thing to say to somebody who lost. He was grinning. He'd just had the best race of his life.
+{watched} * "You passed two guys on that hill." <praise-work>
+  ~ I saw you pass those guys | that hill was amazing | I saw you on the hill, you passed two of them | you got both of those guys in red
+  = empathy 3, notice 3; cal +3; +hill, ^steady
+  CAL surprised: You saw that?
+  YOU: Yeah, both of them. The tall one looked so mad.
+  CAL proud: That kid beat me by like a minute last time.
+  # You told him something only a person who was watching would know. That's worth more than "good job."
+{missed} * "I missed you on the hill. I looked at my phone." <own>
+  ~ I looked down and I missed you | I have to be honest, I missed it | I was looking at my phone when you ran by | I didn't see the hill, I'm sorry
+  = notice 2, repair 3, empathy 3; cal +3, ^steady
+  CAL neutral: Yeah. I saw.
+  > He doesn't seem mad. It's more like he figured.
+  YOU: Tell me what happened up there.
+  CAL thoughtful: I passed two guys.
+  # He already knew. If you'd said "great job out there," he would've known that too.
+* "Is that good?" <ask>
+  ~ forty-first, is that good | were you happy with it | what were you going for
+  = notice 3, candor 2, empathy 2; cal +2; +isitgood
+  CAL thoughtful: I mean, I was trying to beat eighteen minutes.
+  YOU: Did you?
+  CAL proud: Seventeen fifty-two.
+  {missed} > Then he looks at the phone in your hand. He saw you on the hill, too.
+  # You didn't know, so you asked, and it didn't even sound nice. But he got to be the one to tell you it was good, and he's been waiting three weeks to tell you something.
+* "How do you feel?" <ask>
+  ~ are you okay | how was it | you okay, bud | do you need water | how are your legs
+  = empathy 3, notice 1; cal +1; +howfeel, ^steady
+  CAL tired: Like I'm gonna throw up.
+  > He's still grinning, though. You find him some water.
+  # That's a nice question, and he answered it. But the first thing he said was "forty-first." He was waiting for you to ask about that.
+* "Forty-first in the whole state? Wow." <praise-person>
+  ~ that's incredible | that's amazing | you're so talented | I'm so proud of you | forty-first is so good
+  = empathy 3, notice 1; cal +1, ^easy
+  CAL embarrassed: Out of like two hundred. But, yeah. Thanks.
+  # He likes it. He's going to act like he doesn't. But you'd say "wow" about anything, so he can't really tell if you know what he did.
+--
+[hide phone]
+{howfeel} > A minute later he does throw up, behind the team tent. He looks really proud of himself.
+{drove & !nextyear} > He tells his coach he's riding home with you. He snores the whole way.
+
+== laptop
+[set kitchen evening]
+[show laptop table]
+[CAL lean]
+> It's Wednesday, 5:57. You've got an email that has to go out by six. He comes in and opens the fridge.
+{isitgood & !missed} > There's a sticky note on it that says 17:52. You put it there on Sunday. He hasn't said anything about it, but he hasn't taken it down.
+{hill} CAL neutral: So Theo's telling everybody you yelled at the hill. Anyway. Something kind of funny happened in chem today.
+{!hill} CAL neutral: So something kind of funny happened in chem today.
+? He said it to the inside of the fridge. What do you do?
+* Close the laptop and turn all the way around. <act>
+  ~ I put it away | I shut the laptop and look at him | look up | stop typing and turn around | forget the email
+  = notice 3, empathy 3; cal +1; +allears, ^steady
+  CAL embarrassed: Oh. No, it's not like, a big thing.
+  CAL amused: Okay, so there's this kid Bryce.
+  # You'd think that's the one, and it's a good one. But he said it to the fridge because it's a small story. For a second it had to be a really good story. And your email's late.
+* "Two minutes. Don't eat all the cheese." <boundary>
+  ~ hang on, let me finish this and then tell me | one sec, I want to hear it | give me two minutes, okay? | hold that thought | two minutes, let me just send this
+  = candor 3, empathy 3, notice 1; cal +2; +twomin, ^strict
+  > He leans on the counter and eats cheese out of the bag. You hit send, and you close the laptop. It was two minutes.
+  CAL amused: Okay, so there's this kid Bryce.
+  # It sounds like you're putting him off. But you said two minutes, and it was two minutes. He's heard "that's great, bud" from behind that laptop. He's never seen you do what you just did.
+* "Come sit. Tell me while I finish this." <invite>
+  ~ sit with me | I'm listening, I just have to send this | keep me company while I type | go ahead, I can do both
+  = empathy 2; cal -1; +typing, ^easy
+  CAL neutral: Nothing. It's not that funny.
+  # It's so friendly, and you wanted him there. But he looked at your hands, and they were still going. He's been here before.
+* "Is this good funny, or email-from-your-teacher funny?" <joke>
+  ~ is this about your chem grade | did you get the test back | what did you do | are you in trouble | uh-oh, what happened
+  = candor 1, empathy 1; cal -2; +grade, ^strict
+  CAL cold: No. Never mind.
+  # You were kidding, mostly. But he was about to tell you a funny story, and now it's about school.
+* "Ha. What happened?" Keep typing. <ask>
+  ~ mm-hm, go ahead | I'm listening, keep going | oh yeah? | what'd he do
+  = empathy 1; cal -2; +typing, ^away
+  CAL neutral: Nothing. It's not that funny.
+  # You asked, and you even said "ha." He looked at your hands, though, and they were still going.
+--
+{typing} -> bus
+{grade} -> bus
+{workcrazy} -> bus
+{nextyear} -> bus
+{cal<5} -> bus
+[music hopeful]
+> It's not even that funny. It's about this kid Bryce and a paper towel. It takes him six minutes to tell it, and he does all the voices.
+{twomin} > He also ate all the cheese.
+{allears} > At 6:08 you get a text from your boss. "Did you send that?" You didn't.
+LATER: On Friday you're on your laptop, and he comes in and stands there. He doesn't say anything till you look up. "I made indoor track," he says.
+END He waited for you to look up
+
+== bus
+{typing} > He closes the fridge and goes upstairs.
+{grade} > He closes the fridge and goes upstairs.
+{!typing & !grade & !workcrazy} > He tells you about it. It takes him about a minute. He keeps checking to see if you're bored.
+{!typing & !grade & workcrazy} > He tells you about it. It takes him about a minute. "I know you're busy," he says.
+{typing} > You hit send, and then you hear what you just did. You go up after him, and you knock.
+{grade} > You sit there for a second. Then you go up after him, and you knock.
+{!typing & !grade} > He gets all the way to the stairs, and then he turns around. "I made indoor track, by the way," he says, and he keeps going. You go up after him, and you knock.
+LATER: He opens the door about halfway, and he looks at your hands. You left the laptop downstairs. So he tells you some of it.
+END You went up and knocked
+
+== picture
+[set kitchen morning]
+[sound buzz]
+[show phone table]
+[show coffee table]
+> 8:40 on Saturday morning. You're at the kitchen table with your coffee. It's a picture from Theo's mom.
+> It's Cal at the finish line, covered in mud, laughing so hard his eyes are closed. Theo's dad has an arm around him. She wrote, "FORTY FIRST IN THE STATE!!! 17:52!!!" You don't know if 17:52 is good.
+[CAL enter]
+> He gets home around noon. You tell him you saw the picture, and that he looked really happy.
+CAL neutral: Yeah. It was fun. Theo's dad drove us to get pancakes.
+{again} CAL neutral: He was really loud, too.
+LATER: It is good. You looked it up. You want the picture for the fridge, so you try to crop Theo's dad out of it. You can't. His arm's all the way around Cal.
+END You got a picture of it

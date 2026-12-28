@@ -1,0 +1,359 @@
+title: I'm Not Okay
+id: i-need-help
+region: broca
+role: friend
+level: 1
+minutes: 5
+skills: courage, candor, language, limits
+cast: thandi
+set: park, evening
+notes: A low mood that has gone on for months. A friend asks directly about suicide, and the answer is no.
+whatif: In this one, you haven't been okay for a while.
+logline: Something's been wrong for months, and nobody knows. Your friend Thandi just asked why you're walking so slow.
+before: It's October, and it's been like this since March. Some nights you sleep three hours, and some days you sleep eleven. Thandi's one of your best friends, and you two go for a walk on Thursdays. She's a public defender, and she's always busy.
+goal: You want to tell Thandi what's going on, and you don't know how to say it.
+principle: Ask for one specific thing
+why: Most friends want to help, but they can't tell that you need it. If you hint, they have to guess. If you ask for one specific thing, with a day and a time, all they have to do is say yes.
+takeaway: She was never gonna guess. But when you asked, she said yes.
+mission: Ask one person for one specific thing today. Tell them what it is and when.
+ifthen: When I notice I'm just hinting | I'll say it out loud, and ask for one thing with a time on it
+help: 988
+---
+
+== start
+SPARE THANDI
+rude hurt: Wow. Okay. Where did that come from?
+huh confused: Say that again?
+nice warm: Aw. Thanks. You okay?
+ask thoughtful: I don't know. What made you think of that?
+joke warm: Ha. Okay. But for real, though.
+off thoughtful: Wait, what do you mean? Keep going.
+quiet curious: What? You got really quiet.
+--
+[THANDI pace]
+THANDI neutral: Why are you walking so slow today?
+> You and your friend Thandi do this every week, around the pond. She walks really fast.
+{far_thandi} > You almost didn't come tonight. It's been a little weird with her lately.
+> On Sunday you sat in your car outside the grocery store for almost an hour. You couldn't make yourself go in.
+? "Why are you walking so slow?" she says. What do you say?
+* "This is supposed to be relaxing." <joke>
+  ~ you're walking too fast | you're just too fast | slow down, my legs are short | it's not a race | normal people walk slower than this
+  = language 1, calm 1; thandi +1; +joked
+  THANDI amused: This is me relaxing! I ate lunch in a stairwell today.
+  # That was funny. It also got you out of saying anything.
+* "I've been kinda tired." <minimize>
+  ~ just tired | I haven't been sleeping great | I'm kinda run down | it's been a rough patch | idk, tired
+  = candor 2, language 1; thandi +0; +tired
+  THANDI neutral: You know what you should do is take magnesium at night, cause I take it and I sleep so good now.
+  # That's true, but it's the smallest piece of it. You told her you're tired, so she's helping you with being tired.
+* "I slept eleven hours yesterday." <deflect>
+  ~ I slept so much this week | I slept three hours last night | my sleep's been really weird | I couldn't get up yesterday
+  = candor 2, courage 1, language 1; thandi +0; +eleven
+  THANDI surprised: Eleven? Oh my god, I'm so jealous.
+  # That's a really big hint. But it sounds like good news, so that's how she heard it.
+* "Can we just go slow tonight?" <ask>
+  ~ can we slow down | I don't feel like going fast | can we sit down for a second | I need to talk to you | walk slow with me
+  = courage 3, candor 2, language 2; thandi +2; +slow
+  > She slows down. She never slows down.
+  [THANDI closer]
+  THANDI thoughtful: Of course. What's going on?
+  # It's a really small thing to ask for. But you don't ask for stuff, so she knew right away.
+* "Do you ever think, like, what's the point?" <deflect>
+  ~ does anything even matter | do you ever feel empty | what are we all even doing | what's the point of anything | life is kinda pointless sometimes
+  = candor 1, courage 2; thandi +0; +point
+  THANDI thoughtful: Every Tuesday. And then I eat something and I'm fine.
+  # You got really close. But you made it about everybody, so she figured you were just talking.
+--
+{slow} -> sentence
+
+== call
+{joked} > You laugh. She laughs. You're getting pretty good at this.
+{tired} > She tells you which brand, and when to take it, and what to eat with it.
+{eleven} > You tell her yeah, it was great.
+{point} > You say yeah, totally. That's the closest you've gotten since March.
+[sound phone]
+> Her phone rings. It's about one of her cases, and you tell her to go ahead and take it.
+[THANDI phone]
+THANDI stern: No. No, no, no. He was at his aunt's house, and the aunt has receipts. Like actual receipts.
+[THANDI pace]
+THANDI neutral: Sorry. Sorry about that. What were we talking about?
+
+== sentence
+(close THANDI)
+GUT say it | never mind | make a joke | keep walking
+?key Nobody knows how bad it's been, and right now she's listening. What do you say?
+* "It's work. I'm fine." <lie>
+  ~ I'm just tired | it's just stress | I'm okay, really | never mind | don't worry about me | just work stuff
+  = language 1; thandi +0
+  {slow} THANDI confused: So we're going slow cause you're tired?
+  THANDI neutral: You need to take a day off. When's the last time you took a Friday off?
+  # She believed you. You've been saying "I'm fine" since March, so you're really good at it by now.
+* "It's nothing. You've got people going to prison." <minimize>
+  ~ I don't wanna bother you with it | you've got real problems | other people have it way worse | I feel dumb even saying it | it's dumb, forget it
+  = courage 1, candor 1; thandi +0; +wrapped
+  THANDI stern: Okay, no. Back up. What's nothing?
+  > You just shrug.
+  # You said sorry for it before you even told her what it is. She's not going to compare it to anybody else's problems. She just wants to know.
+* "I've got a friend who's having a hard time." <deflect>
+  ~ asking for a friend | someone I know isn't doing well | hypothetically, if a person was not okay | it's not about me but
+  = courage 2, candor 2, language 1; thandi +1; +said, +a_friend
+  THANDI stern: Is the friend you?
+  YOU: ...Yeah.
+  # She figured that out in about one second. That's fine. It still counts, because now she knows.
+* "I haven't been okay. Not since like March." <disclose>
+  ~ I'm struggling | I think I'm depressed | I haven't been myself for months | something's really wrong | I'm not doing okay
+  = courage 3, candor 3, language 3; thandi +3; +said
+  > She always has something to say. Right now she doesn't.
+  THANDI thoughtful: March. Yeah, that's when you stopped making fun of my driving.
+  # You said the whole thing, and nothing bad happened. She'd already noticed something was off. Now she doesn't have to guess.
+* "On Sunday I sat outside the grocery store for an hour." <disclose>
+  ~ I couldn't get out of the car on sunday | I can't do normal stuff anymore | I sat in my car for an hour | I couldn't make myself go in the store
+  = courage 3, candor 3, language 1; thandi +3; +said, +store
+  YOU: I couldn't go in.
+  THANDI calm: Wait, what do you mean, you couldn't go in?
+  YOU: I don't know. I just couldn't do it.
+  # That's really honest, and now she knows something's wrong. She doesn't know it's been since March, though, so she still has to guess how bad it is.
+--
+{said} -> direct
+
+== lot
+{slow} > You do the rest of the pond really slowly. She tells you about a judge.
+[set carpark evening]
+[THANDI stand]
+[show keys hand THANDI]
+> Now you're back at the parking lot, and she's got her keys out.
+{tired} THANDI neutral: And I'm gonna send you some magnesium, cause you look really tired.
+{wrapped} THANDI thoughtful: And you never told me what you were gonna say. What's nothing?
+{!wrapped} THANDI neutral: So, same time next week?
+? She's about to get in her car and go home. What do you say?
+* "Don't go yet." <disclose>
+  ~ I'm not okay | I'm not fine | can you stay a minute | I need to tell you something | I lied, I'm not okay | I need help
+  = courage 3, candor 3, language 2; thandi +3; +said, +late
+  > She already unlocked her car. She locks it again.
+  YOU: I'm not okay. I haven't been okay for a while.
+  THANDI calm: Okay. I'm listening.
+  # You could've let her drive off, and you didn't. She's standing in a parking lot with her keys out, but she's not going anywhere.
+* "See you Thursday." <withdraw>
+  ~ I'm good, go home | it's nothing, go | never mind, see you next week | forget it | same time next week | text me when you get there
+  = language 1; thandi +0
+  THANDI neutral: Okay, but go home and eat something.
+  # She looked at you a little longer than usual. But you told her to go, so she went.
+* "Can we do Wednesday next week?" <deflect>
+  ~ can we do a different day | what time next week | I might be busy thursday | let's do the other park next time
+  = language 1, calm 1; thandi +1
+  THANDI neutral: Wednesday? Yeah, I can do Wednesday.
+  # You wanted to say something else, and Wednesday came out. She put it in her phone, and that's all she knows.
+{tired} * "Which magnesium was it?" <deflect>
+  ~ what brand is it | send me the link | ok I'll try the vitamins | which one do you take | what's it called
+  = language 1, calm 1; thandi +1
+  THANDI warm: No, don't buy anything, I'm just gonna send you mine. I'm ordering it right now.
+  # She'd do anything for you. So far all you've let her do is send you vitamins.
+* "I think I might be depressed. Probably not, though." <minimize>
+  ~ I might be a little depressed | idk maybe I'm depressed | maybe I'm just burned out or something | I think something's wrong with me, maybe
+  = courage 3, candor 2, language 1; thandi +2; +said, +late
+  THANDI stern: Wait, no, go back. You think you might be what?
+  # You said it, and then you tried to take it back. She only listened to the first part.
+--
+{!said} -> tablets
+
+== direct
+{!late} > There's a bench up ahead. She sits down on it, and she waits for you to sit down, too.
+{late} > She sits down on the curb, and she waits for you to sit down, too.
+{late} [THANDI ground]
+{!late} [THANDI sit]
+[music tender]
+THANDI calm: I'm gonna ask you something, and I need you to be honest with me. Are you thinking about killing yourself?
+> She just asks you, in her normal voice. It makes it a lot easier to answer.
+YOU: No. No, it's not that. It's more like everything's just really hard. Like, everything.
+THANDI calm: Okay. If that ever changes, you call me. And if I'm in court and I don't pick up, you call nine eight eight, and then you call me again.
+> 988 is the crisis line. You can call it or text it any time, day or night.
+{late} -> nine
+THANDI stern: So what do you need?
+? "So what do you need?" she says. What do you tell her?
+* "Nothing. I think I only needed to tell somebody." <minimize>
+  ~ nothing really | I don't need anything | I just wanted to say it out loud | just listen I guess | I just needed somebody to know
+  = candor 2, courage 1; thandi +0
+  THANDI thoughtful: Well, you told me. I'm glad you told me.
+  # That's real, and maybe it's enough for tonight. But now she's worried about you, and she doesn't know what to do about it.
+* "Can you check on me Monday?" <ask>
+  ~ just check in on me once in a while | check on me sometimes | text me once in a while | just be there for me | call me now and then
+  = courage 2, candor 1, language 1; thandi +1; +checkin
+  THANDI neutral: Of course. Yeah, I can do that. I'll check in.
+  [show phone hand THANDI]
+  > She puts it in her phone. It just says "check in."
+  # She means it, and she's going to do it. But it's really easy to text back "I'm good," and then you're by yourself with it again.
+* "Can you go to the store with me on Saturday?" <ask>
+  ~ come grocery shopping with me | can you come with me to the store | help me get groceries | can you go in with me
+  = courage 3, candor 2, language 1; thandi +2; +saturday
+  THANDI curious: Like, the grocery store?
+  YOU: I can't really go in there by myself right now.
+  THANDI calm: Okay. Saturday. I'm driving.
+  # That's one thing, and it's got a day on it, so all she had to do was say yes. It's a really good start. You still haven't talked to a doctor, though.
+* "I can't even think. That's kind of the whole problem." <honest>
+  ~ I have no idea what I need | idk, I can't even figure that out | I don't know what would help | I can't figure anything out
+  = candor 3, courage 2, language 1; thandi +2; +morning
+  THANDI thoughtful: Okay, then just pick one. I make you dinner, or we call a doctor, or I come over and we clean something.
+  YOU: ...The doctor.
+  THANDI neutral: I'll come over tomorrow at eight-thirty and we'll do it before I go to work. I'll bring breakfast.
+  # You don't have to know what you need. You told her you were stuck, and she could take it from there.
+* "Can you come over tomorrow while I call a doctor?" <ask>
+  ~ come with me to the doctor | sit with me while I make the call | help me find a therapist tomorrow | can you be here at nine when I call | help me make an appointment
+  = courage 3, candor 2, language 3; thandi +3; +morning
+  THANDI neutral: Yeah. What time?
+  YOU: Like nine?
+  THANDI neutral: I have court at ten, so can we do eight-thirty? I'll bring breakfast.
+  # That's one thing, and it's tomorrow. She didn't have to figure out how to help you. She just had to say yes.
+--
+
+== list
+[hide phone]
+[THANDI text]
+{!morning & !checkin & !saturday} > She's quiet for a second. Then she gets her phone out and starts making a list of everything she's going to do for you.
+{morning} > And then she can't stop. She gets her phone out and starts making a list of everything else she's going to do for you.
+{checkin} > And then she keeps typing. It's a list of everything else she's going to do for you.
+{saturday} > She puts "Saturday" in her phone, and then she can't stop. It's a list of everything else she's going to do for you.
+THANDI stern: So my cousin's a therapist. And my other cousin does nutrition. And I'm telling your boss you've got a thing. Give me your house keys, cause I'm cleaning out your fridge.
+? "Give me your house keys," she says, and she's still typing. What do you say?
+* "Okay. Yeah. Whatever you think." <comply>
+  ~ sure | ok do it all | take over, please | you're probably right | fine
+  = candor 1; thandi +1; +swamped
+  THANDI stern: Good. Get up, we're going to your house.
+  # That feels good for about a day. But you needed help with one thing, and now she's in charge of everything.
+* "See, this is why I didn't wanna tell you." <blame>
+  ~ stop trying to fix me | you're making it worse | I knew you'd do this | I'm not one of your cases
+  = candor 2, limits 1; thandi -3; +blamed
+  THANDI hurt: I'm just trying to help you! I don't know how else to do it!
+  [show phone hand THANDI]
+  [hide phone]
+  > She puts her phone away.
+  # She got scared and she went way overboard. You can ask her to slow down without making her sorry she tried.
+* "You can do the fridge." <comply>
+  ~ okay, just the fridge | you can clean out the fridge and that's it | slow down, just one thing | can we just do one thing | not all of it, please
+  = limits 3, candor 3, language 2; thandi +2; +one
+  THANDI annoyed: Just the fridge? What about your boss?
+  YOU: Just the fridge.
+  [show phone hand THANDI]
+  > She stops typing.
+  THANDI amused: Okay, fine, but I'm keeping the list.
+  # She's scared, and she needs something to do. So you gave in on one thing, and you picked which one. She argued with you, and you didn't back down.
+* "Can we just sit here for a while first?" <ask>
+  ~ can we just sit for a bit | can you just listen first | not yet, stay here a minute | I just need you to sit with me
+  = limits 2, candor 3, language 2; thandi +3; +sat
+  THANDI thoughtful: Yeah. Yeah, okay. I can do that.
+  [show phone hand THANDI]
+  [hide phone]
+  > She puts her phone away. Then she puts her head on your shoulder.
+  # You told her what you needed first. The list can wait. She just didn't know.
+--
+{swamped} -> cousins
+{blamed & morning} -> careful
+{morning} -> flute
+
+== better
+[set bedroom morning]
+[sound buzz]
+{blamed} > She's been kind of careful with you since Thursday.
+{saturday} > On Saturday you two went to the store. You sat in the car for a while first, and then you went in.
+[show phone hand]
+{a_friend} > On Monday morning your phone buzzes, and it's Thandi. "checking in! how's your friend??"
+{!a_friend} > On Monday morning your phone buzzes, and it's Thandi. "checking in! how are you??"
+> You slept three hours. You've been lying there since five.
+> There's a doctor's number in your phone. They open at 8:30. On Friday you looked at it till nine, and you didn't call.
+? Thandi's checking in. What do you text back?
+* Text back, "better!" <lie>
+  ~ I'm good! | all good, thanks | doing better thank you | so much better
+  = calm 1; thandi +0; +lied
+  > She sends you a heart. You put the phone back down.
+  [show phone table]
+  # It's one word, and then nobody has to worry. But she really asked, and she still doesn't know.
+* Text back, "it's monday lol" <joke>
+  ~ lol mondays | I mean it's monday | living the dream | ask me after coffee
+  = language 1, calm 1; thandi +0; +lied
+  > She sends you back a laughing face. You put the phone back down.
+  [show phone table]
+  # You didn't lie to her, exactly. But she laughed and went back to work, and you're still lying there.
+* Text back, "honestly not great" <honest>
+  ~ not good | kinda bad tbh | same as thursday | pretty bad actually
+  = candor 3, courage 2, language 1; thandi +2
+  [sound buzz]
+  > She writes back right away. "ok. what do you need"
+  > This time you know. You ask her to come over tomorrow and sit with you while you call a doctor.
+  # You told her the truth, so she could ask you again. And the second time it was easier to answer.
+* Text back, "are you free tomorrow at 8:30?" <ask>
+  ~ can you come over tomorrow while I call a doctor | can you sit with me while I call the doctor | can you come over before work | will you come help me call somebody | come over tomorrow at 8:30?
+  = courage 3, candor 2, language 3; thandi +3
+  [sound buzz]
+  > She writes back right away. "yes. why"
+  > You tell her you're calling a doctor, and you don't wanna do it by yourself. "bringing breakfast," she writes.
+  # That's one thing, and it's got a time on it. All she had to do was say yes. It took you until Monday, and it still worked.
+--
+{lied} -> lied_ending
+
+== flute
+[set kitchen morning]
+[THANDI enter]
+[THANDI sit]
+[show papers table]
+[music hopeful]
+> It's 8:30 the next morning, in your kitchen. Thandi brought breakfast sandwiches and a big box of work. She sits down next to you and reads her files while you call.
+{shes_fine:drive} THANDI warm: You sat in the car for me that time. I can sit in a kitchen.
+{a_friend} THANDI amused: Tell your friend I brought two sandwiches.
+{one} > She cleaned out your fridge first. It took her eleven minutes.
+{sat} > She doesn't say anything about the list. She hasn't since last night.
+> You're on hold for over twenty minutes.
+THANDI annoyed: Oh my god, this music. Do they want people to hang up?
+> Then somebody picks up, and you have to say the whole thing again. It's a little easier this time.
+[show phone hand THANDI]
+> The first appointment isn't for twelve days. She puts it in her phone before you do.
+{store & !saturday} LATER: On Saturday she comes to the grocery store with you. You both sit in the car for a while first. Then you go in.
+{morning} END She sat there while you called
+END It took you until Monday
+
+== careful
+[set kitchen morning]
+[THANDI enter]
+[THANDI sit]
+[show papers table]
+> It's 8:30 the next morning. She came, and she brought breakfast sandwiches. She asks if it's okay to sit down.
+THANDI neutral: I'm not gonna say anything. I'm just gonna read.
+> You call. You're on hold for over twenty minutes, and she doesn't look up. You kind of wish she'd say something about the music.
+> The first appointment isn't for twelve days. She says that's good, and she picks up her files.
+END She's being really careful with you
+
+== cousins
+[set kitchen day]
+[THANDI hips]
+> By Saturday you've heard from both of her cousins, and she's cleaned out your whole fridge.
+{morning} > She called the doctor for you, too. She told them everything, and you didn't get to say any of it yourself.
+{checkin} > She checks in now, too. It's about four times a day.
+THANDI warm: How are you feeling? Cause you look better. Do you feel better?
+LATER: You tell her you feel great. It's easier than telling her cousins to stop calling.
+END She took over everything
+
+== nine
+[sound phone]
+[hide keys]
+[show phone hand THANDI]
+> Then her phone rings. She looks at it, and she looks at you.
+THANDI pained: Somebody got arrested. I have to go down there. I have to go, like, right now.
+{tired} THANDI pained: And I was telling you to take vitamins. Oh my god.
+> She hugs you really hard. She makes you promise to pick up when she calls.
+[THANDI exit]
+[hide keys]
+[sound phone]
+> She calls at nine. You almost let it ring. You pick up, and she says, "Okay. Start over. Start in March."
+END You told her in the parking lot
+
+== lied_ending
+LATER: She asks every Monday, and every Monday you say you're good. Then one week she writes, "you sure?" You look at that one for a long time.
+END You told her you were fine
+
+== tablets
+[THANDI hug]
+> She gives you a quick hug and gets in her car.
+{tired} THANDI warm: Magnesium! I'm serious!
+{!tired} THANDI warm: Text me when you get home!
+[THANDI exit]
+{tired} LATER: The magnesium shows up on Monday. It's a huge bottle, and she paid extra to get it there fast. If she knew what was really going on, she would've driven over that night.
+{!tired} LATER: You text her when you get home. "home!" You put an exclamation point on it so she won't worry. If she knew what was really going on, she would've driven over that night.
+END You told her you were fine

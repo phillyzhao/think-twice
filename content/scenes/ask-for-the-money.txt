@@ -1,0 +1,296 @@
+title: Ask for the Money
+id: ask-for-the-money
+region: broca
+role: colleague
+level: 2
+minutes: 6
+skills: courage, number, calm, candor
+cast: gwen, luis
+set: bossoffice, day
+notes: none
+story: Bram | 3
+logline: You've got ten minutes with your manager, and you're about to ask her for a raise. She just got off the phone, and it didn't sound good.
+before: Gwen's been your manager for three years, and she's always telling you how good you are. You run a small team for her: Luis, Farah and Emiko. Last week Bram told you what he gets. So you asked Gwen for ten minutes, and you didn't tell her what it's about.
+goal: You want a fair number, and you want it to really happen, not just sound nice in the meeting.
+principle: Say one number and stop talking
+why: If you give a range, people hear the low end. If it gets quiet and you keep talking, you usually talk yourself down. So pick one number you can explain. Sometimes the person across from you really doesn't have the money, and then the thing to get is a date, in writing.
+takeaway: Say the number and stop. If it can't be today, get the day.
+mission: Look up what your job pays where you live. Pick one number, say it out loud in an empty room, and then count to nine.
+ifthen: When I've said my number | I'll stop talking and count to nine
+---
+
+== start
+[GWEN sit]
+[GWEN phone]
+SPARE GWEN
+rude cold: Okay, let's not do that.
+huh confused: Sorry, what?
+nice warm: Thank you. I don't get a lot of that in here.
+ask tired: I don't know. I'd have to ask Hollis.
+joke amused: Ha. Okay. I needed that.
+off confused: I'm not sure what that has to do with anything.
+quiet curious: You okay? You went kind of quiet.
+--
+GWEN annoyed: No, no, that was for my people, Hollis, you can't just take half of it back.
+> Gwen's on with her boss, so you wait at the door. You make $81,000. Bram makes $94,000 for the same job. You looked it up, and around here it pays between $88,000 and $104,000.
+CALC You're going to ask for the middle. What's halfway between $88,000 and $104,000? | 96000 | dollars
+right:
+  = number 3
+  > Ninety-six thousand. You write it in your notebook and circle it.
+wrong:
+  = number 0
+  > That's not it. You do it again on your phone and get ninety-six thousand. You write it in your notebook and circle it.
+  # 88,000 + 104,000 = 192,000, and half of that is 96,000. That's $15,000 more than you make right now.
+--
+[GWEN lean]
+[show phone hand GWEN]
+> She hangs up, and she looks at the phone for a second. Then she waves you in.
+[show phone table]
+GWEN neutral: Hey, come on in, sorry, I'm just trying to eat something before my two-fifteen. So what's up?
+? She's got ten minutes and a salad, and you never told her what this is about. How do you start?
+* "It's about my pay. I looked it up." <honest>
+  ~ I want to talk about my salary | can we talk about my pay | I'm here about a raise | I think I should be making more
+  = courage 3, candor 2; gwen +1
+  > She puts her fork down and moves her lunch out of the way.
+  # Now she knows what this is about. That was the hard part, and it was one sentence.
+* "What'd Hollis do now?" <deflect>
+  ~ what'd he take | that sounded bad | what was that about | is everything okay with hollis | what did he take back | what'd hollis take
+  = notice 3, judgment 3; gwen +1; +pot
+  GWEN tired: Half my raise money. I had eighteen thousand yesterday, and now I've got nine, and that's for everybody.
+  YOU: So, that's kind of what I'm here about.
+  GWEN pained: Oh, no. You're not.
+  # You came in here to talk about you, and you talked about her first. So now you know how much money there is before you've said a word about yours.
+* "You haven't eaten. I can come back at three." <withdraw>
+  ~ I'll come back later | you're busy, never mind | we can do this another day | sorry, is this a bad time
+  = calm 1, notice 1; gwen +0
+  GWEN tired: It's always a bad time, just sit down. What is it?
+  YOU: It's about my pay.
+  # You noticed she's having a rough day, and that's nice of you. But she's never going to have a good Tuesday.
+* "Somebody called me on Monday. Another company." <lie>
+  ~ someone else wants to hire me | I'm being recruited | I have another offer | I got another job offer
+  = courage 1, candor 0; gwen -2; +bluff
+  GWEN curious: Really? From who?
+  > There isn't one. You didn't think she'd ask.
+  YOU: Um, I'm not really supposed to say. But it made me think about what I make here.
+  # That works if it's true. It isn't, so now you have to keep a story straight while you're asking for money.
+--
+== ask
+(close GWEN)
+{bluff} GWEN neutral: Okay. Well, if it's more money, I think you should take it. Honestly, I would.
+{bluff} > She's not mad. She means it. You tell her you'd really rather stay.
+{bram_did_it_again:mine} GWEN thoughtful: I mean, that forecast was really good. I'm not gonna argue with you on that.
+{bram_did_it_again:gave_it} GWEN thoughtful: Okay. Cause all I hear about from Hollis is Bram's forecast, so I'm gonna need something I can show him.
+GWEN neutral: All right, so what did you have in mind?
+{pot} > She just told you all she's got is nine thousand, for everybody.
+?type She's asking you what you want, and you've got ninety-six thousand circled in your notebook. What do you say?
+* "Eighty-eight to a hundred and four. That's what the job pays around here." <inform>
+  ~ somewhere between 88 and 104 | the range is eighty-eight to one-oh-four | anywhere from 88 to 104 | something in the nineties
+  = number 2, candor 1; gwen +0; +low
+  GWEN amused: Okay. So I'm gonna go with the eighty-eight.
+  # You did your homework, and then you gave her both ends of it. Nobody ever picks the high one.
+* "I'd like to be at ninety-six thousand." <act>
+  ~ 96 | I want ninety-six | $96,000, that's the middle of what people make | I'm asking for ninety-six thousand | 96k
+  = courage 3, candor 3; gwen +1; +number
+  > You said it. She looks at you for a second.
+  # One number, and you didn't say sorry for it. She might not love it, but she knows exactly what you want.
+* "The same as Bram. He told me he's at ninety-four." <confront>
+  ~ my coworker makes more than me | bram gets paid more for the same job | whatever bram makes | ninety-four, like bram
+  = candor 2, courage 1; gwen -1; +bram
+  GWEN annoyed: Yeah, I'm not gonna talk about Bram's pay with you.
+  YOU: Okay. Then ninety-six. That's the middle of what the job pays.
+  # It's good to know what he makes, and in most jobs people are allowed to talk about their pay. But now she's thinking about Bram, and who else he's been telling.
+* "A hundred and four. That's the top for this job, and I think I'm there." <escalate>
+  ~ 104 | I want the top of the range | one hundred and four thousand | the most anybody gets for this
+  = courage 2, number 1; gwen +0; +high
+  GWEN surprised: A hundred and four? I mean, I'd have to fire somebody.
+  YOU: Okay. Ninety-six.
+  # Starting high is a real thing people do. But you couldn't tell her why it's a hundred and four, and she just watched you drop eight thousand dollars in a second.
+--
+{!number} -> counter
+
+== silence
+[music tense]
+> Gwen doesn't say anything. She's thinking about it, and it's really quiet in here.
+HOLD 9 You said the number, and she hasn't answered yet. Can you stay quiet until she does?
+held:
+  = calm 3, courage 2; gwen +1; +quiet
+  > You want to tell her you know it's a lot. You want to tell her you're flexible. You don't.
+  GWEN thoughtful: Ninety-six. All right.
+  > She writes it down.
+  # Everything you wanted to say right then would've made the number smaller. You let her be the one to answer.
+left:
+  = calm 0, courage 1; +flexible, +low
+  YOU: I mean, I know that's a lot. I'm flexible.
+  GWEN curious: How flexible are we talking?
+  > You kind of shrug. She writes something down.
+  # It was quiet for maybe four seconds, and you started lowering your own number. She hadn't even said no.
+--
+
+== counter
+{!low} GWEN tired: I'm gonna be straight with you, I can't do ninety-six today, cause anything over ninety I have to take to Hollis.
+{!low} GWEN neutral: I can do ninety, though, and I can start it on the first.
+{low} GWEN neutral: I can do eighty-eight, though, and I can start it on the first.
+{low} > Anything over ninety, she has to take to Hollis. She's told you that before.
+{!pot} GWEN tired: But that's the raise money. Hollis took half of it this morning, so that's it. That's you and Luis and Farah and Emiko.
+{pot} GWEN tired: But that's coming out of the nine. So that's Luis's, and Farah's, and Emiko's.
+> They all work for you. Luis has asked you twice this month if you've heard anything about raises.
+GUT take it | leave it for them | split it | ask about Hollis
+?key You can have a real raise on the first, and it's your team's raise money. What do you tell her?
+* "Can I take three, and they split the rest?" <fix>
+  ~ give me a little and them the rest | let's divide it up | just bump me to eighty-four | three for me, the rest for them
+  = number 1, calm 1; gwen +1; +three
+  > She types it in. Eighty-four for you, and two thousand each for the other three.
+  GWEN relieved: Yeah, of course. Well, that was easy.
+  # That was fair, and everybody gets a little. But eighty-four is your number now, until next year, and nobody's thinking about ninety-six anymore.
+* "Don't worry about me. Give it all to them." <refuse>
+  ~ no, give it to the team | I don't want it if it's theirs | give it all to luis, farah and emiko | I'll skip it this year | they need it more than I do
+  = candor 1, courage 2; gwen +2; +gave_all
+  GWEN warm: Are you sure? Okay. Thank you. I'm gonna make it up to you.
+  # That was a really decent thing to do. But "I'm gonna make it up to you" isn't a number, and she told you who has the money. You didn't ask about Hollis.
+* "Don't worry about mine right now. What does Hollis need to see?" <ask>
+  ~ give it to them, and tell me what gets me to 96 | not out of their money, when can we ask hollis | what do I need to do to get ninety-six from hollis | keep it for the team, let's set a date for mine
+  = judgment 3, courage 3; gwen +2; +plan
+  > She thinks about it for a second.
+  GWEN thoughtful: So let's say July. If you're running the Harlow meetings by then, like on your own, I'll take it to Hollis.
+  # You're walking out of here with nothing today, and that hurts. But you know what you have to do, and you know when you can ask again.
+* "I'll take it. Can we talk about the rest in July?" <comply>
+  ~ yes, thank you | deal | I'd like the raise | I'll take the ninety | sounds good to me
+  = courage 3, number 2, candor 1; gwen +0; +took
+  > "Sure," she says, and she writes it down. She doesn't say anything about the other three, and you don't, either.
+  # That's what the job pays, and you've been under it for three years. You're allowed to want that. You also know whose money it is, and now you're going to have to look at them.
+--
+{took} -> march
+
+== leave_it
+[music none]
+[GWEN stand]
+> Her phone starts beeping. It's her calendar, about the two-fifteen, and she's out of her chair before it stops.
+GWEN neutral: All right, well, leave it with me. I gotta run, I'm already late for my next thing.
+> She says "leave it with me" about a lot of stuff. Some of it happens.
+[show coat hand GWEN]
+? She's got her coat, and she's halfway out the door. What's the last thing you say to her?
+* "Thanks for telling me about the money." <validate>
+  ~ thank you, I appreciate it | thanks so much gwen | sounds good, thank you | thanks for being straight with me
+  = calm 1, candor 1; gwen +2
+  GWEN relieved: Thank you, you're the best.
+  # She needed that today, and you meant it. It just doesn't have a day on it.
+* "Can you ask Hollis for more today?" <act>
+  ~ could you ask him this afternoon | go talk to hollis now | can you mention it to him today | say something to hollis while it's fresh
+  = courage 2, judgment 0; gwen -1
+  GWEN tired: Oh, not today. Trust me, you don't want me to do that today.
+  # You want to keep it moving, and that makes sense. But you heard how that phone call went.
+* "I'll send you two lines on what we said, so we both remember it." <inform>
+  ~ I'll put it in writing | let me send you a summary | I'll write up the numbers and the date | I'll email you
+  = judgment 3, courage 1, calm 1; gwen +1; +written
+  GWEN amused: Please do. Just keep it short, I've got like two hundred emails.
+  # Now nobody has to remember anything. It's in her inbox, with today's date on it and about two hundred others.
+* "Can you put it in your calendar? Like, right now? I'll wait." <confront>
+  ~ what day should I check back | put a date on it | can we pick a day | write it in your calendar please
+  = courage 3, judgment 3; gwen -1; +dated
+  GWEN annoyed: Now? Okay, okay, hang on.
+  [show phone hand GWEN]
+  > She types it in standing up, with her coat under her arm.
+  # That was pushy, and she thought so, too. But you know how she is with "leave it with me," and now it's going to beep.
+--
+[GWEN exit]
+{plan & written & !bluff} -> july
+{plan & dated & !bluff} -> july
+{plan} -> forgot
+-> new_guy
+
+== july
+[set bossoffice morning]
+[music hopeful]
+[GWEN sit]
+> In March, Luis, Farah and Emiko all get raises. They think Gwen fought for them. You're still at eighty-one.
+> Now it's July. You've been running the Harlow meetings by yourself since May, and nobody's said anything about the money.
+{written} > So you find the email you sent her back then, and you show it to her.
+{dated} > Her calendar goes off while you're sitting there. She looks at it for a second.
+GWEN thoughtful: Huh. Ninety-six by July. Yeah, I did say that, didn't I?
+{bram_did_it_again:mine} > She goes and talks to Hollis. He knows who you are, because you sent him that forecast. It's done by four o'clock.
+{!bram_did_it_again:mine} > She goes and talks to Hollis. He wants to think about it, and it takes him two weeks.
+{quiet} GWEN amused: You were really good in here that day, by the way. You just said the number and then you sat there, and I'm like, oh my god, say something.
+{flexible} GWEN amused: Can I just tell you something, though? Next time don't say you're flexible, cause I was gonna give you ninety.
+{bram} > Bram stops by your desk. "Quick question," he says. "Did you tell Gwen what I make?"
+LATER: You made eighty-one for five more months. That's more than three thousand dollars you could've had. Luis still has no idea where his raise came from.
+END You got the ninety-six
+
+== forgot
+[set office day]
+> In March, Luis, Farah and Emiko all get raises. You're still at eighty-one.
+> Now it's July. You've been running the Harlow meetings by yourself since May, so you stop Gwen in the hall and ask her about the ninety-six.
+[GWEN enter]
+{bluff} GWEN confused: Wait, I thought you were leaving.
+{bluff} > She never took it to Hollis. She figured you had that other job.
+{!bluff} GWEN thoughtful: Didn't we say something about July, too?
+{!bluff} > You did. But nobody wrote it down, and now the budget's done for the year. She feels terrible about it.
+{bluff} LATER: She says she'll try again in January. She also asks you, really nicely, if there ever was another company.
+{!bluff} LATER: She says to remind her in January. This time you send her an email, right then, standing in front of her.
+{bluff} END She thought you were leaving
+END Nobody wrote it down
+
+== march
+[set office day]
+[music none]
+> It's March. You got your first bigger check on Friday, and it felt really good. This morning Gwen told your team there's almost nothing for raises this year.
+[LUIS enter]
+SPARE LUIS
+rude hurt: Whoa. Okay. I was just asking.
+huh confused: Huh?
+nice warm: Aw, thanks.
+ask nervous: I don't know. That's why I'm asking you.
+joke amused: Ha. No, but seriously.
+off confused: Wait, what's that got to do with it?
+quiet nervous: Okay, now you're making me nervous.
+--
+LUIS tired: So I guess that's it for this year. Did you get anything?
+? Luis works for you, and he just asked if you got a raise. What do you tell him?
+* "I'm really sorry, I can't talk about my pay." <boundary>
+  ~ I can't talk about that, luis | that's private | I'd rather not say | I'm not supposed to discuss pay | let's not talk about my pay
+  = calm 2, candor 1
+  LUIS embarrassed: No, yeah, of course. Sorry.
+  # That's true, and it's what a lot of bosses would say. He's been doing this for six years. He knows what that means.
+* "Yeah. I'm so sorry, I got pretty much all of it." <honest>
+  ~ I got a raise | yes, and it came out of the same money | I did, and I should've told you | it went to me
+  = candor 3, courage 3; +told
+  LUIS hurt: Oh. Okay. Wow.
+  > He looks at your notebook, and then he goes back to his desk.
+  # He's going to be mad for a while, and he's allowed to be. At least he's mad at something true.
+* "I did, and I'll get you yours by July." <fix>
+  ~ I'll fight for you | I'll get you a raise this summer | let me work on it | you're next, I promise
+  = courage 1, judgment 1; +promised
+  LUIS surprised: Wait, really? For real?
+  # You told him the truth, and then you added a date. There isn't any more money, though. Gwen said that this morning, and he's already doing the math.
+* "She told me the same thing she told you." <lie>
+  ~ nope, same as you | I didn't get anything either | nobody got one this year | no, it was a bad year for everybody
+  = candor 0; +lied
+  LUIS relieved: Okay. I mean, that sucks, but at least it's everybody.
+  # You wanted him to feel better, and he does. Now you just have to hope he never sees a piece of paper.
+--
+[LUIS exit]
+{low} > You make $88,000 now. There was two thousand left, and the three of them split it.
+{!low} > You make $90,000 now. That was all of it.
+{bram} > Bram stops by your desk. "Quick question," he says. "Did you tell Gwen what I make?"
+{told} LATER: Luis doesn't really talk to you for two weeks. Then he shuts your door and asks you how you did it. You help him pick a number.
+{lied} LATER: On Thursday somebody leaves a page on the printer with everybody's pay on it. Luis is the one who finds it.
+{promised} LATER: In the morning there's a coffee on your desk. He already told his wife, he says. She put it on the calendar.
+{!told & !lied & !promised} LATER: He never asks again. He stops telling you stuff, too, like when he's running late, or that somebody else called him.
+END You took the raise
+
+== new_guy
+[set office day]
+{three} > You go up to $84,000. Luis, Farah and Emiko each get two thousand. Everybody's pretty happy, so you take a friend out to dinner.
+{gave_all} > Luis, Farah and Emiko get three thousand each. You stay at $81,000. Gwen brings you a plant.
+{three & written} > It starts on the first. It was in your email, so nobody had to remember it.
+{three & dated} > It starts on the first, because her calendar told her to.
+{three & !written & !dated} > It's supposed to start on the first. It doesn't, and you have to ask her about it three times.
+{gave_all & written} > You sent her two lines about making it up to you. She wrote back, "Yes!!"
+{gave_all & dated} > Her calendar goes off the next Tuesday. It says "make it up to them," and she can't remember what that was.
+{gave_all & !written & !dated} > She said she'd make it up to you. Neither of you ever said how.
+> Then they hire somebody new for the desk next to yours. He does the same job you do. On his second day he asks you if he should've asked for more money. He's getting ninety-four.
+{high} > You think about the time you said a hundred and four out loud.
+{number} > Ninety-six is still circled in your notebook. You did say it, at least.
+{bram} > Ninety-six is still circled in your notebook. You did say it, at least.
+{!high & !number & !bram} > Ninety-six is still circled in your notebook. You never said it out loud.
+LATER: You eat lunch with him most days. You really like him, which is kind of annoying.
+END The new guy makes more than you

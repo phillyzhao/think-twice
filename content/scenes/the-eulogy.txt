@@ -1,0 +1,391 @@
+title: The Eulogy
+id: the-eulogy
+region: insula
+role: sibling
+level: 3
+minutes: 6
+skills: candor, courage, perspective, notice
+cast: val, nico
+set: chapel, day
+notes: The funeral of a father who was cruel. A childhood cruelty is described. Nobody is hit.
+logline: Your dad was mean to all three of you, and now he's dead. In about ten minutes you have to stand up and tell everybody about him.
+before: Your dad died last week, and your mom's been gone a long time. He was cruel to you and your brother and sister when you were kids, but he was really charming with everybody else, so most people never knew. Your big sister, Val, wrote the speech, and she can't stand the idea of a scene. Your little brother, Nico, got the worst of it, and nobody was sure he'd come.
+goal: You want to get through this without lying to everybody, and without losing your sister or your brother over it.
+whatif: In this one, your dad was cruel to all of you, and he just died.
+principle: Say something true and stop there
+why: When somebody who hurt you dies, you can feel sad and relieved in the same hour, and a lot of people think one of those has to be fake. It doesn't. Just saying what happened leaves room for both. And nobody has to forgive anybody by the end of the funeral.
+takeaway: You don't have to explain him to anybody. One true thing is enough.
+mission: Think of somebody you have mixed feelings about. Write down two true sentences about them that don't go together.
+ifthen: When somebody wants me to say something nice that isn't true | I'll find something smaller that is
+---
+
+== start
+SPARE VAL
+rude pained: Don't swear. The minister's right there.
+huh nervous: What? What'd you say?
+nice sad: Don't be nice to me, I just did my face.
+ask anxious: I don't know! I don't know, I've never done this before.
+joke pained: Stop. If I start laughing I'm not gonna be able to stop.
+off confused: What? What are you talking about?
+quiet nervous: Say something. People are looking.
+--
+[NICO shades]
+[show casket back]
+[show papers hand VAL]
+[VAL closer]
+VAL nervous: Okay, so it's six cards. It takes like four minutes, I timed it. All you have to do is read it.
+> The casket's closed. The first card says, "Our father was a devoted family man."
+[NICO lean]
+NICO sarcastic: Devoted to who?
+> That's your brother Nico. He's wearing sunglasses inside, and your sister Val keeps looking around to see who noticed.
+VAL annoyed: Are you drunk?
+NICO tired: No, I'm not drunk! People wear sunglasses at funerals, Val.
+> Val's biting her lip. You all used to do that at dinner, so your dad wouldn't catch you laughing.
+{far_val} VAL nervous: I know we're not really talking right now. Just do this one thing.
+{close_nico} NICO warm: Hey. I only came cause you did.
+? Val's holding the cards out to you, and Nico's watching you. What do you say?
+* "I can't say 'devoted,' Val. Nico's standing right here." <honest>
+  ~ I can't read this | this isn't true | that's not who he was | he wasn't devoted to anybody
+  = candor 3, perspective 2; val -1, nico +2; +refused
+  [VAL headdown]
+  VAL hurt: Okay, so what am I supposed to put? I've been trying to write this since Tuesday! What do you want me to say, he was an asshole?
+  NICO amused: I mean, it'd be a lot shorter.
+  # You told her what's wrong with it, and you told her why. She already knew. She just couldn't come up with anything better.
+* "What would you put, Nico?" <ask>
+  ~ nico, what do you think it should say | what do you want it to say, nico | let nico decide | why don't you do it
+  = perspective 1, candor 1; val -2; +asked_nico
+  NICO sarcastic: Me? "He's dead. There's ham."
+  VAL angry: Nico!
+  # You wanted him to get a say. But Val was asking you, and now it's the two of them fighting and you watching. That's every dinner you ever had.
+* "Wait, who's this about? This guy sounds great." <joke>
+  ~ is this the right funeral | did you write this about a different guy | wow, what a dad | who is this guy
+  = candor 3, courage 3; val +1, nico +2
+  [NICO laugh]
+  VAL pained: Don't. Do not make me laugh right now, cause I'm not gonna be able to stop.
+  # This is how the three of you got through living with him. You didn't say yes and you didn't say no, and for a second it was just you three.
+* "Okay. Give them to me." <comply>
+  ~ sure, I'll read it | fine | whatever you need | okay, I'll do it
+  = empathy 3, candor 1; val +2, nico -1; +agreed
+  VAL relieved: Thank you. I just want one normal day, okay? Just one.
+  > You take the cards. Nico watches you do it, and he doesn't say anything.
+  # You helped Val, and she really needed it. But Nico was standing right there when you said yes.
+--
+{agreed} -> coats
+{asked_nico} -> coats
+
+== story
+[hide papers]
+{refused} > Val puts the cards in your jacket pocket herself. "Just in case," she says.
+{!refused} > She gives you the cards anyway. You put them in your pocket.
+(close NICO)
+[NICO noshades]
+> Nico takes the sunglasses off. He hasn't slept.
+NICO neutral: You know what I keep thinking about? I keep thinking about that rest stop.
+VAL tired: He came back, Nico.
+NICO neutral: I was six! I was six, and I took too long in the bathroom, so he just drove off, and I'm standing there by myself with all these trucks going by.
+[VAL hugself]
+VAL ashamed: But it was like ten minutes. And he came back.
+NICO sad: Yeah, that's what everybody always says.
+> You were thirteen. You were in the back seat of that car. You saw him out the back window, and you didn't say a word the whole time.
+? You've never told him that. He's looking at you now. What do you say?
+* "You had that yellow backpack on." <reflect>
+  ~ I remember your backpack | I remember that day | you had the backpack with the dinosaur | I remember what you were wearing
+  = candor 2, courage 2; nico +1; +backpack
+  NICO surprised: Yeah. With the dinosaur. How do you remember that?
+  > You were looking right at it, out the back window. You don't tell him that part.
+  # You got really close. He could tell there was more, and you stopped right before it.
+* "I told him to go back. He told me to shut up, so I did." <lie>
+  ~ I tried to make him turn around | I yelled at him to stop | I stuck up for you | I told dad to go back for you
+  = empathy 2, candor 0; nico -1; +made_it_up
+  NICO tired: No, you didn't.
+  > He's not mad about it. "Nobody did," he says. "It's fine."
+  # You wanted him to have had somebody. But he's known since he was six that nobody said anything.
+* "I saw you out the back window." <own>
+  ~ I was in the car and I didn't say anything | I saw you and I just sat there | I should've said something | I was there and I didn't do anything
+  = candor 3, courage 3; nico +3; +witness
+  [NICO closer]
+  NICO shocked: You never told me that.
+  YOU: You were waving at us. You thought he was just joking around. And I didn't say anything.
+  # You were thirteen, and you were scared of him too. It doesn't make you look good, and you told him anyway.
+* "Tell me in the car, after. I want to hear the whole thing." <wait>
+  ~ not right now, nico | can we do this after | this isn't the time | people are coming in
+  = calm 1, perspective 0; nico -3; +hurried
+  [NICO headdown]
+  NICO numb: Right. Yeah. Sorry. Am I taking too long?
+  # You meant it, and it really is bad timing. But he got left at a rest stop for taking too long, and you just asked him to hurry up.
+--
+{witness} > Nico wipes his face with his sleeve. "Okay," he says. "Okay." He goes and finds a seat.
+{hurried} [NICO shades]
+{hurried} > He puts the sunglasses back on and goes and finds a seat.
+{made_it_up} > He puts his hand on your shoulder for a second when he goes by. That's worse, somehow.
+{backpack} > He looks at you a little too long, like he's waiting for the rest of it. Then he goes and finds a seat.
+[set chapel day]
+[show casket back]
+-> pews
+
+== coats
+[remember in_the_hall]
+{agreed} > Nico goes and finds a seat, way in the back. Val wants you to practice, so she pulls you out in the hallway, by the coats.
+{asked_nico} > "Not him," Val says. "You." She puts the cards in your pocket herself, and she pulls you out in the hallway, by the coats.
+[set hallway day]
+VAL nervous: Just read it like it's somebody else's dad. That's how I wrote it.
+> She fixes your collar. There's nothing wrong with it.
+VAL ashamed: He read my diary out loud one time, at Thanksgiving. He did, like, a voice. And the whole table's laughing, and I'm standing there with the potatoes.
+VAL tired: And that's all the same people out there. So I can't get up there, I just can't. I need you to do it.
+> She was fourteen. You were seven, and Nico was a baby. You remember that dinner. You were laughing, too.
+? She's still fixing your collar, and she won't look at you. What do you say?
+* "He did that to all of us, Val." <minimize>
+  ~ it wasn't just you | he was like that with everybody | we all got it | he did it to me, too
+  = perspective 1, candor 1; val -1; +all_of_us
+  VAL cold: I know he did. I was there.
+  # It's true, and you wanted her to know she wasn't the only one. But she told you about one night, and you made it one of a hundred.
+* "I laughed, too. I was sitting right there." <own>
+  ~ I was laughing, val | I remember that, and I laughed | I laughed at you, and I'm sorry | I was one of the people laughing
+  = candor 3, courage 3; val +3; +told_val
+  > She stops with the collar.
+  VAL surprised: You were seven. You laughed at, like, the word "spoon."
+  # You could've left that out, and she wouldn't have known. She's been thinking about that table for thirty years, and somebody who was at it finally said so.
+* "I'll read the whole thing. Every word." <comply>
+  ~ I'll read all six cards | I'll do it just like you wrote it | don't worry, I'll read it | I'll read it exactly how you wrote it
+  = empathy 2, candor 0; val +2; +promised
+  VAL relieved: Okay. Thank you. Every word.
+  # She really needed to hear that. But now you've told her you will, and you haven't figured out yet if you can.
+* "What part did he read?" <ask>
+  ~ what was in it | what did it say | what did you write | was it about a boy
+  = notice 3, perspective 2; val +2; +his_hair
+  VAL embarrassed: Oh my god. It was about this boy on my bus. It was like two pages about his hair.
+  [VAL laugh]
+  # Nobody's ever asked her that part. It was a funny thing to write. He's the one who made it something else, and for a second she got it back.
+--
+{told_val} > Somebody comes out and says they're ready. "Don't look at me when you're up there," she says. "I'll lose it."
+{his_hair} > She's still kind of laughing when somebody comes out and says they're ready for you.
+{all_of_us} > Somebody comes out and says they're ready, and she goes in ahead of you.
+{promised} > Somebody comes out and says they're ready. "Every word," she says again.
+[set chapel day]
+[show casket back]
+
+== pews
+(wide)
+[VAL sit]
+[sound churchbell]
+[show flowers right]
+> Dad was an electrician for forty years, so the union sent flowers. Val's in the front row, and Nico's all the way in the back.
+> Then it's your turn, and you walk up the aisle. Two guys from his bowling league are crying. Old Mrs. Petrie's laughing at something. Your Aunt Carol's got her purse on her lap, and she's holding on to it with both hands. The minister looks at his watch.
+LOOK 2 You're almost up at the front now. How can you tell who really knew him?
+* Two guys from his bowling league are crying. @said
+  # They really miss him. They got him for two hours a week, and he was really funny at bowling. They never had to go home with him.
+* Val's got the whole front row to herself. ! @room
+  = notice 3, perspective 1
+  # That's the family row. Sixty people came, and the rest of the family's sitting in the back, close to the door.
+* Mrs. Petrie's laughing at something. @said
+  # She's ninety, and she does that when she's nervous.
+* Your Aunt Carol won't let go of her purse. ! @said
+  = notice 2, perspective 1; +saw_carol
+  # She was always like that at your house, like she might have to leave. She used to show up on Saturdays and take the three of you out for ice cream, and she never said why.
+* The casket's closed. @casket
+  # Val picked that. It doesn't tell you anything about the people in here.
+* The minister's looking at his watch. @said
+  # He's got another funeral at three.
+
+== speech
+[show podium front]
+{agreed} > The first card's right on top. "Our father was a devoted family man." Val's nodding at you. There are about sixty people out there.
+{!agreed} > You take the cards out of your pocket, because you don't know what else to do with your hands. "Our father was a devoted family man." There are about sixty people out there.
+{witness} > Nico's looking right at you from the last row. He gives you a little nod.
+{backpack} > Nico's looking right at you from the last row. He's still waiting for the rest of it.
+{made_it_up} > Nico's in the last row, looking at his shoes.
+{hurried} > Nico's got the sunglasses back on. You can't tell if he's looking at you.
+{told_val} > Val looks right at you from the front row, and then she looks up at the ceiling.
+{his_hair} > Val's in the front row, looking at her shoes. You can't tell if she's still laughing.
+{all_of_us} > Val's in the front row with her arms crossed.
+{promised} > You told Val you'd read every word. She's watching your mouth.
+GUT read the card | tell them everything | go sit back down | make a joke
+?key It's really quiet, and everybody's waiting for you to say something about your dad. How do you start?
+* "My sister wrote something, so I'm gonna read that." <comply>
+  ~ I read the card | I read Val's speech | he was a loving father | our father was a devoted family man
+  = candor 0, courage 0, empathy 1; val +2, nico -3; +nice
+  > You read the first card, just the way she wrote it. People nod. In the front row, Val finally sits back. Then you hear the door in the back open and close.
+  [NICO exit]
+  > Nico's seat is empty.
+  # You gave Val her normal day. And Nico's been hearing that his whole life, and now he's hearing it from you.
+* "He could peel a whole apple in one long piece. We used to watch him do it." <praise-person>
+  ~ he was good with a knife and an apple | say one small good thing | tell them something he was good at | talk about the apples
+  = candor 3, perspective 2; val +2, nico +1; +apple
+  > You can hear Val laugh a little. She forgot about the apples.
+  # You found one good thing that was true, and you didn't hang anything else on it. It doesn't make the bad ones okay.
+{in_the_hall} * "One Thanksgiving he read my sister's diary out loud. He did a voice." <confront>
+  ~ tell them about the diary | I tell the thanksgiving story | let me tell you what he did to val | he read my sister's diary to everybody
+  = candor 2, courage 0, perspective 0; val -4; +told_hers, +told_it
+  > Everybody turns and looks at Val. Some of them were at that table. She's looking at the floor.
+  # It's true, and you were trying to stick up for her. But she'd just told you she can't get up in front of those people, and you put her in front of them.
+{!in_the_hall} * "When my brother was six, he left him at a rest stop. On purpose." <confront>
+  ~ tell them about the rest stop | I tell the rest stop story | let me tell you what he did to nico | he left my brother at a rest stop
+  = candor 2, courage 0, perspective 0; nico -3, val -2; +told_his, +told_it
+  > Everybody turns around and looks at Nico. He's looking at the floor.
+  # It's true, and you were trying to stick up for him. But that's his story, and he only told you and Val. Now sixty people know it, and they're all staring at him.
+* "I walked in here today, and I looked over there to see what kind of mood he was in." <disclose>
+  ~ I'm still a little scared of him | I still walk in quietly | I checked what mood he was in | I was careful around him my whole life
+  = candor 3, courage 3; nico +3, val +1; +mood
+  > You can hear somebody's coat move. Val shuts her eyes. Then your Aunt Carol laughs, really loud, and puts her hand over her mouth.
+  > She's not laughing at you. She was scared of him too.
+  {saw_carol} > When she came to get you guys for ice cream, she used to sit out in her car for a minute before she rang the doorbell.
+  # That was about you, and you didn't tell anybody else's story. The people who knew him at home knew exactly what you meant.
+--
+
+== bowling
+{nice} > The second card says he never raised his voice. That's true. He never had to.
+{told_his} > Val's shaking her head at you. She doesn't stop.
+{apple} > You leave it there. You don't say what he was like on the other nights.
+{mood} > A couple of other people laugh too. They stop pretty fast.
+
+{told_it} > Then one of the bowling guys stands up. "He was the nicest guy I ever met," he says. "I don't know what you're talking about." He's not lying. They bowled together every Thursday for thirty years, and that's who showed up.
+{!told_it} > Then one of the bowling guys wipes his whole face with his hand. "He was the nicest guy I ever met," he says, out loud. He means it. They bowled together every Thursday for thirty years, and that's who showed up.
+? Everybody turns and looks at him, and then they all look at you. What do you say?
+* "I wish I'd met that guy." <joke>
+  ~ I wish I knew him | he sounds great | that's not the one I got | wish he'd come home with you
+  = candor 3, perspective 1; nico +2, val +1; +wished
+  > Somebody laughs, and then stops. The bowling guy doesn't laugh. He looks like he's trying to figure out what he said wrong.
+  # It's a really good line, and it's true. But he's a guy who lost his friend, and everybody got it except him.
+* "I believe you." <validate>
+  ~ I know he was | I'm glad he had you | that's who you got, and I believe it | I bet he was
+  = candor 3, perspective 3; val +2, nico +1; +believed
+  > He nods. He waits for the rest of it, and there isn't any. You can see a couple of people out there start to put it together.
+  # You didn't call him a liar, and you didn't say you got the same guy. Everybody who needed to hear it heard it.
+* "He talked about you guys all the time." <comfort>
+  ~ he loved you guys | thank you for coming | that means a lot | you were his best friends
+  = perspective 2, candor 1; val +1, nico -1; +thanked
+  > So he tells everybody about the time they went to Cleveland for the finals. It takes five minutes, and it's a really good story. Your dad's great in it.
+  # It's true, he did. You could've left it there, but you opened the door, and now sixty people are laughing at how great he was. The three of you had to live with him.
+* "Not at our house." <confront>
+  ~ not to us | you didn't have to live with him | that's not who he was | you didn't know him
+  = candor 1, perspective 0; val -4, nico +1; +blunt
+  [VAL coverface]
+  > It gets so quiet you can hear the lights buzzing. The bowling guy looks at his hands.
+  # It's true. But he didn't do anything to you. He's a guy who lost his friend, and he's the one who had to hear it.
+--
+
+== last_line
+{thanked} > The two bowling guys are holding on to each other now.
+{wished} > Val's got her hand over her mouth. You can't tell if that's good.
+{believed & told_it} > The bowling guy sits back down. He's still nodding.
+{believed & !told_it} > The bowling guy's still nodding.
+{blunt} > You've still got to finish. You can't feel your hands.
+{agreed & nice & !blunt} > There are still four cards you haven't read. Val's holding up one finger, like, one more.
+{agreed & !nice & !told_hers & !blunt} > You've still got all six cards. Val's holding up one finger, like, just read one.
+{told_hers} > In the front row, Val still hasn't looked up.
+{told_his} > In the back, Nico still hasn't looked up.
+{refused & !nice & !told_his & !hurried} > In the back, Nico's got his chin on his chest. He's listening.
+> The minister's looking at his watch again. They've put the food out in the next room, and everybody can smell it.
+? You get one more line, and then you can go sit down. What do you say?
+* "I've been sleeping better since he died. And I can't throw out his boots. So, I don't know." <disclose>
+  ~ I'm relieved and I miss him | I feel two things at once | I'm less sad than I expected and also sadder | I sleep better now, but I kept his boots
+  = candor 3, courage 2; val +3, nico +1; +boots
+  [VAL cry]
+  > Val puts both hands over her face. She hasn't cried all day.
+  # You feel two different things about him, and you just said both. A lot of the people in that room have somebody like that.
+* "I don't forgive him. But I came." <confront>
+  ~ I haven't forgiven him but I came | I'm not going to forgive him today | I'm here, that's what I've got | I came anyway
+  = candor 3, courage 1; nico +2, val -1; +not_yet
+  > It gets really quiet. You go sit down, and nobody looks at you till you do.
+  # That's how you really feel right now, and you said it. A lot of people never forgive somebody, and they turn out okay.
+* "Come tell me your stories after." <invite>
+  ~ I'd love to hear your stories | come tell me your favorite memory | rest in peace, dad | we'll miss you
+  = empathy 2, candor 0; val +1, nico -2; +stories
+  > A lot of people nod. A couple of them are already trying to pick one.
+  # It's the polite thing to say, and you don't want to hear a single one of them. Now you're going to have to.
+* "That's all I've got. There's ham." <withdraw>
+  ~ that's it | okay, I'm done | there's food after | that's all, thanks for coming
+  = candor 3, perspective 3; val +2, nico +2; +ham_line
+  > It takes them a second to figure out you're done. Then the guy on the organ drops his book and starts playing.
+  # You didn't try to wrap it all up for them, and nobody out there needed you to. You can just stop.
+--
+{nice} -> where
+{told_his} -> where
+{hurried} -> where
+{blunt} -> weeks
+{told_hers} -> weeks
+
+== ham
+[set carpark day]
+[music hopeful]
+[show plate hand VAL]
+> The three of you end up eating in Val's car, off one paper plate.
+{agreed} > You give Val her cards back. You didn't use any of them. She wipes her hands on the first one.
+{!agreed} > Val gets the cards out of your jacket pocket. She looks at the first one, and then she uses it to scoop up the potato salad.
+{promised} VAL amused: You said every word!
+{his_hair} > "So how was his hair, though?" you ask Val, and she loses it.
+{his_hair} NICO curious: What? Whose hair?
+{his_hair} VAL embarrassed: Nobody's!
+{told_val} > Every time you laugh at something, Val says "spoon," really quietly. Nico has no idea why that's funny.
+[NICO lean]
+{wished} NICO amused: "I wish I'd met that guy." Oh my god. I almost died.
+{thanked} NICO tired: He did love those guys, though. He knew all their birthdays.
+{not_yet} > "I don't forgive him, but I came," Nico says. He does your voice pretty well.
+{not_yet} NICO amused: Dude, I can't believe you said that in front of the minister!
+{boots} VAL sad: I've got his hat in my trunk. It's been in there since the hospital, and I don't know what to do with it, so I'm driving around with his hat.
+{believed} > The bowling guys walk by the car, and Nico watches them go.
+{believed} NICO curious: Do you really believe that guy?
+{believed} YOU: Yeah. He got the Thursday one.
+{stories} > It took you forty minutes to get out here. Everybody had a story.
+{stories} NICO tired: I got the one about the boat three times.
+{mood} VAL ashamed: I did that too. When I got here this morning, I looked over there to check.
+{!mood} VAL tired: Mrs. Petrie goes, oh, he would've loved this. And I'm like, no, he would've asked how much we paid for the ham.
+{apple} > "I forgot about the apple peels," she says. "They were so long."
+{apple} NICO thoughtful: He never let us touch it, though, remember? Like, not even the apple.
+{ham_line & !asked_nico} > "There's ham," Nico keeps saying, and Val keeps telling him to stop.
+{ham_line & asked_nico} NICO amused: "There's ham"? That was mine! You stole that from me!
+{witness} NICO thoughtful: Was I really waving?
+{witness} YOU: Yeah. With both hands.
+{backpack} NICO thoughtful: How'd you know about the backpack?
+{backpack} YOU: I was in the car. I was looking right at you.
+{backpack} > He chews for a while. Then he gives you the end piece.
+{in_the_hall} LATER: That night Val calls you. She found her old diary when she was looking for pictures of him for the funeral, and she's had it in her purse all day. She reads it to you over the phone, two whole pages about some boy's hair. This time she's laughing, too.
+{in_the_hall} END She read it to you herself
+LATER: On the way home Nico has to pee. Val pulls into a rest stop, and it's that one, the one where your dad left him. Nobody says anything about it. You and Val get out too, and you wait for him right outside the door.
+END You waited for him
+
+== where
+[NICO exit]
+[show plate table]
+{blunt} [remember awkward]
+{told_his} [remember awkward]
+{wished} [remember not_perfect]
+{not_yet} [remember not_perfect]
+{boots} [remember not_perfect]
+{awkward & !stories} > After the service there's food, and it's mostly ham. Nobody knows what to say to you.
+{awkward & stories} > After the service there's food, and it's mostly ham. A couple of people start to come over to you, and then they don't.
+{nice & !blunt & !not_perfect} > After the service there's food, and it's mostly ham. About ten people tell you it was beautiful.
+{nice & !blunt & not_perfect} > After the service there's food, and it's mostly ham. A few people hold on to your hand a little too long. They're the ones who figured it out.
+{hurried & !told_his & !nice & !blunt} > After the service there's food, and it's mostly ham. A few people hold on to your hand a little too long. They're the ones who figured it out.
+{told_his} VAL hurt: You can't just get up there and tell everybody that! That's his! Did you even look at him? Where is he?
+{blunt & !told_his} VAL cold: He was crying! That guy was just crying, and you said that to him, in front of everybody!
+{blunt & !told_his} > Then she looks at the back of the room. "Where's Nico?" she says.
+{nice & !blunt & !not_perfect} VAL relieved: That was perfect. Everybody said so, they all said it was perfect. Wait, where's Nico?
+{nice & !blunt & not_perfect} VAL nervous: Wait, where's Nico? He was in the back. Did you see him leave?
+{hurried & !told_his & !nice & !blunt} VAL nervous: Wait, where's Nico? He was in the back. Did you see him leave?
+{!hurried} > His sunglasses are on a chair in the last row. He's gone.
+{hurried} > There's a program on his chair, and nobody opened it. He's gone.
+{nice & !in_the_hall} > An hour ago he told you about that rest stop. Then you got up there, and the first thing he heard you say was "devoted."
+{nice & in_the_hall} > "Devoted to who?" he said. Then you got up there and told everybody.
+{hurried & !told_his & !nice} > You said a true thing up there. You don't know if he was still in the room for it.
+{witness} > You finally told him you were in that car. And then he was the one who left.
+{backpack} > You never told him how you knew about the backpack.
+{made_it_up} > "Nobody did," he said. "It's fine." You keep hearing it.
+> You go out to the parking lot.
+{saw_carol} > Your Aunt Carol's by her car, with her purse. "He's walking," she says. "He's okay. I asked him."
+> You call him, and it rings in your hand for a long time.
+END Nico left early
+
+== weeks
+[show plate hand VAL]
+[NICO enter]
+> After the service there's food. Val's handing out plates of ham, and she won't look at you.
+[VAL turnaway]
+{!told_hers} VAL cold: He was crying! That guy was just crying, and you said that to him, in front of everybody!
+{told_hers} VAL cold: Half of those people were there! They'd forgotten about it! They'd finally forgotten about it.
+{promised} > "Every word," she says. "You stood there and you told me every word."
+{agreed} VAL cold: I asked you to do one thing. It was four minutes, and you couldn't just do it.
+> She takes the plates and goes to the other side of the room. She gives the bowling guy his first.
+NICO tired: Just give her a week. Maybe like two weeks.
+LATER: It takes three. She calls you about the headstone, and right before she hangs up she says, "You weren't wrong, okay? I just had to stand there with all those people."
+END Val didn't talk to you for three weeks

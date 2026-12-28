@@ -1,0 +1,380 @@
+title: Bram Did It Again
+id: bram-did-it-again
+region: broca
+role: colleague
+level: 1
+minutes: 5
+skills: candor, courage, judgment, calm
+cast: bram, gwen
+set: hallway, day
+notes: none
+story: Bram | 2
+logline: Bram got up in front of everybody this morning and showed them your work. They loved it. He never said your name.
+before: You spent three weeks figuring out how much the company's going to sell next year. You and Bram have the same job, so on Monday you sent it to him to look over. He did something like this to Luis in March, too.
+goal: You want people to know it's your work, and you have to sit across from Bram every day after this.
+principle: Tell him alone, then fix it yourself
+why: If you accuse somebody, they argue with the accusation. It's harder to argue with their own words, said back to them in private. But don't leave the fixing up to them. The people who got it wrong should hear it from you, that same day, with something useful attached.
+takeaway: He's never going to fix it for you. Send your own work, with your own name on it.
+mission: Think of something you did that somebody else got credit for. Send one useful thing about it to the person who should know, with your name on it.
+ifthen: When someone presents my work like it's theirs | I'll tell them alone, and then I'll send the next version myself
+---
+
+== start
+[sound applause]
+SPARE BRAM
+rude hurt: Whoa. Okay. Where's that coming from?
+huh confused: Sorry, what?
+nice happy: Aw, thank you! You're the best.
+ask thoughtful: That's a good question. Let me circle back on that.
+joke amused: Ha! I'm gonna use that.
+off confused: Okay, I'm not totally following.
+quiet nervous: What? Why are you looking at me like that?
+--
+BRAM happy: That went so well, right? Did you see Hollis? He was nodding the whole time!
+> In there he called next year's forecast "something I've been playing with." Slide four still says FORCAST, with no E, because that's how you typed it.
+{reply_all:plan} BRAM proud: First the one-day thing, now this. We're on a roll!
+{reply_all:bram_only} BRAM proud: First my one-day rule, now this. I'm on a roll!
+{reply_all:sent & !reply_all:timer} BRAM amused: And nobody had to email anybody at midnight. I'm kidding! I'm kidding.
+[GWEN enter]
+GWEN to BRAM warm: That's the first forecast I've ever actually understood. Nice job.
+BRAM proud: Thank you! I mean, it was kind of a team effort, but yeah, it just sort of came together.
+> You've seen Bram get corrected in front of people. It takes about an hour.
+? Gwen's your boss, and Bram's, and she's about to walk off to her next meeting. What do you say?
+* "Slide four's got my typo on it, Gwen. That one's mine." <honest>
+  ~ gwen, I made that | that was my forecast | I'm the one who made it, look at slide four | actually that's my work
+  = candor 3, courage 1; bram -2, gwen +1; +gwen_heard
+  GWEN confused: Wait, so whose is it?
+  BRAM warm: It's both of ours! I'm telling you, team effort.
+  [show phone hand GWEN]
+  > Gwen's phone rings. She holds up one finger and walks away with it.
+  # You said it, and you had proof. But with him standing there it turned into "both of ours," and that's what she left with.
+* "It went great. They were nodding." <comply>
+  ~ yeah great job | good meeting | nice one | congrats | people were really into it
+  = candor 0, calm 1; bram +1; +fine
+  BRAM happy: Right? I was so nervous!
+  > He puts his hand up for a high five, and you give him one. Gwen's looking right at you when you do it.
+  # It's true, they were. But now Gwen's heard you be happy for him.
+* "Gwen, do you have two minutes before your next one?" <ask>
+  ~ can we talk later gwen | do you have time this afternoon | I need to talk to you about the forecast | can I stop by your office
+  = judgment 2, candor 1; bram -1; +later
+  GWEN tired: Can it be tomorrow? Cause I'm in meetings till like six.
+  BRAM curious: Wait, what about the forecast?
+  > You didn't say it was about the forecast.
+  # She's fair, and she'd listen. But she hasn't got two minutes today, and now Bram knows something's up and she doesn't.
+* "Bram, do you have two minutes?" <invite>
+  ~ can we talk in private | come in here a second | let's go in the meeting room | I need a quick word
+  = courage 1, judgment 3, calm 2; bram +0; +private
+  > Gwen's already halfway down the hall. You go into an empty meeting room, and he holds the door for you.
+  # Gwen walked off thinking it was his, and that stings. But nobody's watching him now, so he doesn't have to win.
+--
+[GWEN exit]
+
+== say_it
+{private} [set meeting day]
+{fine} [set breakroom day]
+{gwen_heard} > She's gone. Now it's just you and Bram, and you're still standing there.
+{fine} > He's so happy that he wants to buy you a coffee. It takes ten minutes to get to the machine, because people keep stopping him to tell him how good it was.
+(two BRAM)
+{gwen_heard} BRAM annoyed: Okay, what was that? You couldn't just text me?
+{later} BRAM curious: So what's up? Is it the numbers? Did I mess up one of the numbers?
+{private} BRAM curious: So what's up? Is it the numbers? Did I mess up one of the numbers?
+{fine} BRAM happy: Get the big one. No, seriously, get the big one, I'm buying.
+? It's just the two of you now. How do you tell him?
+* "You called it 'something I've been playing with.' I sent you that on Monday." <honest>
+  ~ that was my forecast from monday | you said it was yours and it was mine | you said I, and I'm the one who made it
+  = candor 3, courage 2, calm 1; bram +0; +admits
+  > He doesn't get mad. He tries to remember it.
+  # You didn't say he stole anything, so he can't argue with that part. It's what he said, and it's when you sent it.
+* "You did this to Luis in March, and now you're doing it to me." <confront>
+  ~ this is a pattern with you | you always do this | you do this to everybody | you did this to luis too
+  = candor 2, calm 0; bram -2; +march
+  BRAM annoyed: Wait, what did I do in March?
+  YOU: Forget March. In there you called it "something I've been playing with." I made that.
+  # You're right about March. But you gave him something else to argue about, and he took it.
+* "Slide four still says FORCAST. That's how I type it." <inform>
+  ~ that typo's mine | look at slide four | you left my typo in | I can prove it, look at the title
+  = candor 2, calm 1; bram +0; +typo
+  BRAM shocked: Wait, that's spelled wrong? You should've told me!
+  YOU: No, I mean, I made it. You called it "something I've been playing with."
+  # It's good proof, and it's kind of funny. But he heard that there's a typo, so that's what he's worried about.
+* "I was gonna present that. I've been getting ready for it all week, I had a whole thing." <disclose>
+  ~ that was supposed to be my presentation | I was really looking forward to that | I practiced and everything | I wanted to be the one up there
+  = candor 2, courage 1; bram +0; +admits
+  BRAM surprised: Oh, you should've said something! You can totally have the next one.
+  YOU: You called it "something I've been playing with." I made that, Bram.
+  # That's true, and it wasn't easy to say. But now it's about you wanting a turn, and he gets to be nice about it.
+--
+{admits} -> had_nothing
+
+== i_or_we
+BRAM confused: Did I say "I"? I thought I said "we."
+BRAM neutral: No, I'm like ninety percent sure I said "we." I always say "we."
+{march} BRAM annoyed: And I still don't know what you're talking about with Luis.
+{typo} [show phone hand BRAM]
+{typo} > He's got slide four open on his phone. He's zooming in on the title.
+? You heard him say "I." He says it was "we." What do you say?
+* "You said 'I.' Luis was in there, ask him." <confront>
+  ~ ask luis, he was in there | luis heard you | let's go ask luis what you said | you said I, ask luis
+  = candor 2, calm 0; bram -2
+  BRAM annoyed: Seriously? You wanna go around asking people?
+  # He did say it. And you could spend the rest of the day proving it, and he'd still have your forecast.
+* "It wasn't a 'we.' It was three weeks, and it was just me." <honest>
+  ~ there is no we, I did it | I made it by myself | you didn't do any of it | it was all me
+  = candor 3, courage 1; bram -1
+  BRAM annoyed: I mean, I did all the fonts.
+  # It's true. But he did stay up and do the fonts, so now he feels like part of a "we," and you're arguing about fonts.
+* "Okay, you're right, 'we.' Gwen still thinks it was you." <comply>
+  ~ fine, you said we | it doesn't matter which one, nobody knows I made it | sure, we. but they think it's you | maybe I heard it wrong, but they think it's yours
+  = judgment 3, calm 3; bram +1; +got_it
+  > He looks at the floor for a second, and then you can see him get it.
+  [BRAM headdown]
+  BRAM embarrassed: Oh. Oh, no. The forecast thing. That was yours.
+  # You let him have the one word he was hanging on to. That was the only thing he had, so now he's looking at the rest of it.
+* "Then tell Gwen 'we' made it." <appease>
+  ~ okay, just say we from now on | fine, then share it with me | tell her it was both of us | put both our names on it
+  = candor 1, judgment 1; bram +1; +dropped
+  BRAM relieved: Oh, for sure. I kind of already did.
+  # That's generous of you, and it's half of something you made by yourself. He's going to remember it as the day you two agreed on "we."
+--
+[hide phone]
+{got_it} BRAM ashamed: I was up till like one last night moving stuff around, and I changed all the fonts, and I swear, somewhere in there I just kind of forgot it wasn't mine.
+{fine & got_it} BRAM confused: Wait, then why'd you give me a high five?
+{!got_it & !dropped} > He's got his arms crossed now. You're not getting anywhere with this.
+-> column_f
+
+== had_nothing
+[BRAM headdown]
+> He doesn't say anything for a second. That's a long time for Bram.
+BRAM embarrassed: Okay, so, Hollis stopped me yesterday, and he's like, what have you got for next year? And I had nothing. Like, a blank page.
+BRAM nervous: And yours was right there, and it was so good, and he's standing there looking at me.
+? "I had nothing," he says. You've never heard him say that before. What do you say?
+* "You could've called me, I was here till six." <honest>
+  ~ why didn't you call me | you could've just asked | I would've helped you | I was right there at my desk
+  = candor 2, courage 1; bram +0; +couldve_called
+  BRAM guilty: I know. I know, I should've called you.
+  # He should have, and he knows it. But now you two are talking about a phone call, and everybody in that room still thinks it's his.
+* "Okay, so who do they think made it?" <ask>
+  ~ so what do they think now | who does gwen think made it | whose do they think it is | okay, but what does hollis think
+  = judgment 3, calm 3; bram +1; +got_it
+  > You can see him think about it.
+  BRAM embarrassed: Me. Oh, no. They think it's me.
+  # He'd just told you something he never tells anybody, and you didn't jump on it. You let him get to the bad part by himself.
+* "So go tell Hollis, he's right upstairs." <confront>
+  ~ then go tell him it's mine | tell hollis today | go fix it, he's upstairs | you need to tell hollis right now
+  = courage 2, candor 1; bram -1; +on_his_hand
+  BRAM nervous: Yeah. No, yeah, I will. This week, for sure.
+  > He writes "tell Hollis" on the back of his hand.
+  # That's what he should do, and he's not going to do it. You could've been upstairs by now.
+* "No, I get it, I've done stuff like that." <comfort>
+  ~ it happens | we've all been there | it's okay, I would've panicked, too | don't beat yourself up
+  = empathy 2, calm 1; bram +2; +dropped
+  BRAM relieved: Oh my god, thank you. I felt so bad.
+  # He told you the truth, and you were nice about it. So now he feels better, and it's still his forecast.
+--
+{fine & got_it} BRAM confused: Wait, then why'd you give me a high five?
+{couldve_called} [show phone hand BRAM]
+{couldve_called} > He puts you in his phone as a favorite. He shows it to you.
+{dropped} > He wants to know if you're free for lunch.
+
+== column_f
+[music tense]
+[sound buzz]
+[show phone hand BRAM]
+{!gwen_heard} > His phone buzzes. He looks at it, and he's happy again.
+{gwen_heard} > Both your phones buzz. It's from Hollis. "Gwen says you two did this together. Nice!" Bram's happy again.
+BRAM excited: Hollis wants to send it to the board! Like, he wants it by noon!
+> Hollis runs the whole department. It's 11:48, and Bram's already got the file open. It's the wrong one. There's a mistake in column F. You fixed it yesterday, and you never sent him the new one.
+GUT let him send it | give him the right one | send it yourself | make a deal
+?key He's about to send your forecast to the board, and only you know there's a mistake in it. What do you do?
+* "Oh, hang on, column F's wrong in that one. Here, send him this one." <fix>
+  ~ there's a mistake, use this version | here, take mine | here's the fixed one | wait, let me give you the new file
+  = judgment 2, calm 1, candor 1; bram +2; +gave_it
+  BRAM shocked: It's wrong? I read that out loud to the whole room!
+  > You show him what was wrong with it, and he sends the new one. He writes, "Caught a mistake, so here's a better version!"
+  # You saved him, and nobody on the board gets a wrong number. It's also the second time today that Hollis got your work from Bram.
+* "Don't send that one. I'll send it to him." <act>
+  ~ that's an old one, I'll send him the right one | I'll send it to hollis myself | don't send that, I've got the new one and I'll email him | let me send it, I made it | I'm sending it to hollis and gwen right now
+  = judgment 3, courage 2, candor 1; bram -1; +mine
+  BRAM annoyed: But he asked me for it.
+  [show phone hand]
+  > You're already typing. You send it to Hollis, and you copy Gwen. "Here's the right version. I fixed column F. Call me if you've got questions."
+  # He's annoyed, and you didn't wait for him to be okay with it. Hollis got the right file, from the person who can answer questions about it.
+* "There's a mistake in it, and I'll give you the right one when you tell Hollis it's mine." <boundary>
+  ~ you get the file when you tell him whose it is | say it's mine first | I'm not giving it to you until you tell hollis | tell hollis who made it and then we'll talk
+  = courage 2, limits 2; bram -3; +deal
+  BRAM angry: Are you serious right now? It's eleven-fifty!
+  > He types it while you stand there. "With a ton of help from," and then your name. So you give him the file.
+  # You had something he needed, and you used it. You got your name in there, in the worst way he could think of.
+* "Go ahead and send it. I'll fix it after lunch." <wait>
+  ~ let him send it | say nothing about the mistake | I'll send a correction later | it can wait till this afternoon
+  = candor 0, judgment 0; bram +1; +let_him
+  BRAM happy: Thank you! Seriously, you're being so cool about this.
+  > He hits send. He didn't even hear the part about fixing it.
+  # You'd get to it, and nobody would have to rush. But Hollis wants it by noon because the board gets it at noon, and after lunch is too late.
+--
+{let_him} -> credit
+{gave_it} -> board_day
+
+== thursday
+[set meeting day]
+[music none]
+[GWEN sit]
+{mine} > It's Thursday. Hollis used the one you sent him, and Gwen wants to go over it with the whole team.
+{!mine} > It's Thursday, and Gwen wants to go over the forecast with the whole team.
+> Bram's already up at the front, because he got here first.
+{on_his_hand} > It still says "tell Hollis" on his hand. It's kind of coming off.
+BRAM excited: So, this is something we've been playing with...
+> At least he said "we" this time.
+?12 He's presenting your forecast again, and the clicker's right next to your hand. What do you do?
+*! Let him talk. Wait till somebody asks him a question. <wait>
+  ~ say nothing | just sit there for now | let him do it and wait | he can't answer the questions anyway
+  = judgment 3, calm 3; bram +0; +waited
+  > He's doing great, until Gwen asks him where the number in column F comes from. He looks at it for a really long time. Then he looks at you.
+  > So you tell her. After that, all the questions come to you.
+  # It's hard to sit there and watch him do it again. But anybody can read slides. The questions are where people find out who made it.
+* "I can take this one, Bram, since I'm the one who made it." <act>
+  ~ thanks bram, I'll present this | I can walk you through it, I built it | stand up and take the clicker | I got it from here
+  = courage 3, candor 2; bram -1; +took_it
+  > You get up and take the clicker. Bram sits down in your chair.
+  {mine} > Gwen doesn't look surprised at all.
+  {deal} > Bram doesn't look at you for the rest of the meeting.
+  # You didn't make a speech about it. It's a little awkward, and everybody saw it.
+* "Real quick, before you start, can you say who worked on this?" <ask>
+  ~ can we say whose this is | who made this, bram | maybe start with who did the work | can you give credit first
+  = candor 1, calm 1, courage 0; bram +0; +team
+  BRAM happy: Oh, for sure! You guys, this was a huge team effort.
+  > Somebody starts clapping, so then everybody has to.
+  # That was a polite way to do it, and you gave him the chance. That's what he does with a chance.
+* "Sorry, who's 'we'?" <mock>
+  ~ we? | I'm sorry, we? | oh so it's WE now | you mean me
+  = candor 1, courage 1, calm 0; bram -2; +who_we
+  > People laugh. Bram turns red, and he starts going through the slides really fast. Gwen writes something down.
+  # It was funny, and you're right. But all anybody learned is that you two have a problem.
+--
+{mine & !fine & waited} -> forcast
+{mine & !fine & took_it} -> forcast
+-> half
+
+== board_day
+[set hallway day]
+[music none]
+[BRAM pace]
+> It's Thursday, and the board wants to hear it out loud. Bram's going in there in two minutes. He's wearing a tie.
+{on_his_hand} > It still says "tell Hollis" on his hand. It's kind of coming off.
+BRAM nervous: Quick question. Where does the number in column F come from again?
+> You told him yesterday. He wrote it down, and now he can't find where.
+? He's going in there with your forecast, and nine people are waiting for him. What do you tell him?
+* "It's last spring's orders, plus twelve percent." <inform>
+  ~ spring orders plus twelve percent | it's the spring numbers, plus twelve | okay, so it's last year's orders and you add twelve percent | write this down, last spring plus twelve percent
+  = calm 1, candor 1; bram +2; +explained
+  > He says it back to you three times. Then he goes in there, and he says it perfectly.
+  # It took you ten seconds, and it's a nice thing to do for anybody. But now he's got the answers, too, so nobody in there is ever going to need you.
+* "I'm coming in. You do the slides, I'll do the questions." <act>
+  ~ let me come in with you | I'll take the questions | we're going in together, I'll answer that one | you talk, and when they ask something I'll take it
+  = judgment 3, courage 2; bram +1; +went_in
+  BRAM relieved: Oh my god, yes. Please.
+  > You sit in the chair by the door. The first time you answer something, all nine of them turn around.
+  # You didn't fight him for it. You got yourself in the room, and the questions are where they find out who made it.
+* "Tell them it's mine, and they can call me." <boundary>
+  ~ say I made it, and I'll answer questions after | just tell them who made it | have them call me if they've got questions | give them my name when they ask
+  = candor 2, courage 1; bram +0; +call_me
+  BRAM warm: Yeah, totally. I'll tell them.
+  [show phone hand]
+  > You sit by your phone for an hour. It doesn't ring.
+  # You asked him for the right thing, and he meant it when he said yes. That's kind of how you got here, though.
+* "I don't know, Bram. What's it say on the slide?" <mock>
+  ~ you tell me, it's your forecast | shouldn't you know that | I thought you made it | look it up
+  = candor 1, courage 1, calm 0; bram -2; +wont_say
+  BRAM hurt: Seriously? Like, right now?
+  > He tells the board he'll have to "circle back on that." He says it four times.
+  # You're allowed to be mad. But it's your number, and now nine people think somebody made it up.
+--
+{went_in} -> half
+-> playing
+
+== forcast
+[music hopeful]
+(close GWEN)
+> Slide four comes up. Gwen's squinting at the title.
+GWEN curious: Is "forecast" spelled wrong up there?
+YOU: Yeah, that was me.
+GWEN amused: I figured. You do that every time.
+BRAM warm: I read that out loud yesterday, and I didn't even notice.
+> After the meeting she stops you at the door. She just got off the phone with Hollis.
+GWEN neutral: Hollis said the second version's a lot better, by the way. I told him they were both yours.
+{reply_all:plan} GWEN thoughtful: And that one-day rule, that was you, too, wasn't it?
+BRAM happy: We killed it! We should totally do the next one together.
+LATER: The next day you hear Bram by the coffee machine. He's telling somebody he "kind of mentored" you on it. You don't send him your stuff to look over anymore.
+END Now they know it's yours
+
+== half
+{took_it} > You get through it. Everybody claps. You're not sure what they think they just saw.
+{waited} > By the end, half the room's looking at you and the other half's looking at Bram.
+{went_in} > By the end, half of them are talking to you and the other half are shaking Bram's hand.
+{!took_it & !waited & !went_in} > Bram gets through the whole thing, and he's pretty good at it.
+{team} > On the way out somebody thanks "the whole team."
+{went_in} [GWEN enter]
+> Gwen stops you on the way out.
+GWEN thoughtful: Hey, is there something going on with you and Bram? Is it something I need to know about?
+> You tell her the whole thing.
+{fine} GWEN tired: Okay, but you told him nice job. I was standing right there.
+{!fine & gwen_heard} GWEN tired: And I know you said something in the hall, but I had like four people calling me.
+{later & !fine} GWEN tired: That's what you wanted to talk about yesterday. And I told you I was busy.
+{!fine & !gwen_heard & !later} GWEN tired: I wish you'd told me that yesterday, cause I've been telling everybody it's his.
+{deal} > Bram already told her about the file. The way he tells it, you wouldn't give it to him.
+{who_we} > After that Bram emails you his numbers before every meeting. He doesn't say hi or anything. It just says, "Is this right?"
+LATER: Hollis calls it your forecast. Everybody else calls it Bram's. You stop correcting people after about a week.
+END Half of them know it's yours
+
+== playing
+{!wont_say} > "Great work, Bram," Hollis says when they all come out. He says it right in front of you.
+{!wont_say} BRAM proud: Oh, hey, team effort!
+{wont_say} > "He'll have the rest for you by Monday," Hollis tells them when they come out. Bram looks at you.
+{call_me} > "I totally told them," he says to you. "They were just kind of in a hurry."
+{explained} > He emails you his numbers before every meeting now. He doesn't say hi or anything. It just says, "Is this right?"
+> A couple weeks later people are still calling it "Bram's forecast."
+{fine & !wont_say} BRAM warm: You were always so cool about that project. You gave me a high five!
+{!fine & !wont_say} BRAM warm: You've always been so nice about that project, you know that?
+LATER: One day you go in and fix the typo. Now there's nothing on it that says it was yours.
+END Everybody thinks Bram made it
+
+== credit
+[set meeting day]
+[music dark]
+[GWEN sit]
+[show papers table]
+> It's Thursday, and somebody on the board found the mistake. There's a printout on the table with a big red circle around column F.
+GWEN cold: So this went to nine people on the board, and it's wrong. Who put this together?
+> Bram looks at you. He's not going to take credit for your work again.
+BRAM warm: Oh, no, I can't take credit for this one. This was all you.
+GWEN tired: All of it?
+BRAM proud: Yeah, every single column!
+? It is yours, and you knew it was wrong before he sent it. Everybody's looking at you. What do you say?
+* "It's mine. I'll have the right one to you by noon." <fix>
+  ~ yes, that's mine, I'll fix it | my mistake, I'll send a new one | that's me, give me an hour | I'll get you the right version today
+  = calm 2, candor 1, judgment 1; gwen +0
+  GWEN neutral: Okay. Thank you. Noon.
+  # That was a good, calm answer. You left out that you've had the right one since Tuesday, and somebody's going to notice the date on it.
+* "It's mine. I'm so sorry, I should've checked it before he sent it." <apologize>
+  ~ I'm sorry, I didn't check it | that's my mistake, I missed it | I should've caught that | my fault, I didn't look it over
+  = candor 1, courage 1; gwen +0; +said_missed
+  GWEN tired: Okay. So how'd you miss it?
+  > You didn't miss it. You fixed it on Tuesday, and the file says so.
+  # It sounds like you're taking the blame. But you did check it. That's the part you'd have to tell her.
+* "It's mine. I've had the right one since Tuesday." <own>
+  ~ I'm so sorry, I knew it was wrong and I let him send it | it's mine, and I knew | that's on me, I should've told him | I knew and I let him send it | my fault, I didn't say anything
+  = candor 3, courage 3; gwen +1; +owned
+  > It gets really quiet. You tell her you knew, and you let him send it. Bram turns all the way around in his chair.
+  GWEN neutral: Okay. Well, I appreciate you telling me. Can you get me the right one by noon?
+  # That was the worst ten seconds of your week, and now nobody's going to find it out later.
+* "He sent the old one. I fixed it on Tuesday." <defend>
+  ~ the right one's from tuesday | I fixed it on tuesday | that's the old version | he sent the wrong one | mine's right
+  = candor 2, courage 1; gwen -1; +said_tuesday
+  GWEN suspicious: Wait, so you knew it was wrong?
+  # It's true, and it's a good fact. But now nobody's asking about the mistake. They're asking why you didn't tell anybody.
+--
+{owned} LATER: You send the right one before noon, with your name on it. At two Gwen has you come in and go through it with her, one column at a time. She's nice about it.
+{!owned & !said_missed & !said_tuesday} LATER: It comes out that you fixed it on Tuesday. Then somebody asks why you let it go to the board, and you don't have a good answer.
+{said_tuesday} LATER: "So you fixed it on Tuesday," Hollis says to you that afternoon, "and you let it go to the board on Wednesday?" You don't have a good answer.
+{said_missed} LATER: You send the right one. It says "last changed Tuesday" right at the top. Gwen doesn't say anything about it. She just stops asking you things.
+END You got all the credit

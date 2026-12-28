@@ -1,0 +1,377 @@
+title: The Hand
+id: the-hand
+region: amygdala
+role: colleague
+level: 3
+minutes: 6
+skills: courage, limits, calm, candor
+cast: hollis, gwen
+playing: emiko
+set: restaurant, night
+notes: Unwanted touching at a work dinner. Nothing graphic. There is no option that makes it not have happened. Skipping this one is always allowed.
+story: Emiko | 5
+logline: In this one, you're Emiko. You're at a work dinner, and the executive sitting next to you just put his hand on your back.
+before: You're Emiko. You're 25, and you've been at this company for a year. Last week you caught a mistake that saved your biggest customer, Harlow. So tonight there's a nice dinner, with Harlow and all the important people, and they sat you next to Hollis.
+goal: You want to get home okay, and you want to still have the job you worked really hard for.
+principle: There's no right way to handle this
+why: There's no score for this one. Freezing is one of the most common things a body does when this happens. It doesn't mean you're okay with it, and you didn't decide to do it. Nothing you did made him do it, and it wasn't your job to stop him. In real life, a lot of companies make a boss report what she saw, so ask her that first. And there's a deadline for taking it outside the company, usually 180 or 300 days (EEOC).
+takeaway: He did it. Everything after that was you taking care of yourself with what you had.
+mission: Next time you're at a table and somebody has gone really quiet and stiff, ask them to come help you with something in the other room.
+ifthen: When I see somebody's hand where it shouldn't be | I'll give the other person a reason to get up, and I'll tell them later that I saw it
+help: rainn
+---
+
+== start
+SPARE HOLLIS
+rude surprised: Whoa, hey! What'd I do?
+huh amused: What's that, kiddo?
+nice happy: See? What did I tell you? She's great.
+ask amused: Hang on, hang on, let me finish this.
+joke happy: Ha! There she is!
+off amused: Sorry, kiddo, one second. So anyway, the boat.
+quiet happy: See, she's listening. She likes the boat.
+--
+[HOLLIS sit]
+HOLLIS happy: And this one right here, she doesn't say much, but when she does, you better write it down. She saved our ass on this, she really did.
+> That's Hollis. He's about as high up as it gets. Everybody laughs, and so do you.
+{everyone_saw:gave_floor} > The last time he came at you in front of people, your boss stopped him. Your boss isn't here tonight.
+{everyone_saw:silent & !everyone_saw:gave_floor} > The last time he came at you in front of people, everybody looked at the table. He's never said anything about it.
+(close HOLLIS)
+> He starts telling Pete from Harlow about his boat. His arm's on the back of your chair, and then his hand is on your lower back, where nobody can see it.
+[sound muffled]
+> He just leaves it there. You count when you're nervous, so you start counting. One. Two.
+GUT freeze | lean away | say something | look for help
+?8 His hand is on your back, and he's not moving it. What do you do?
+*! Don't move. <wait>
+  ~ I freeze | I hold still | say nothing | I can't move
+  = calm 3, notice 2; +froze
+  > Five. Six. You're looking at a candle. You notice you've stopped chewing.
+  # That's what bodies do when this happens. It doesn't mean yes, and it doesn't mean you're weak. He's the one who should've moved.
+* Lean forward and get some bread. <deflect>
+  ~ move away a little | sit forward | reach for something so he has to let go
+  = limits 2, calm 3; +bread
+  > His hand comes off. You get your bread and you sit back, and it's right there again.
+  # You gave him an easy way to stop, and he didn't take it. So he's not confused. He knows what he's doing.
+* Say it quietly. "Could you please move your hand." <boundary>
+  ~ can you take your hand off me | don't touch me | please don't
+  = limits 3, courage 3; hollis -2; +told_him
+  > He moves it. He doesn't even stop talking. Then he makes a little face at Pete, like you're the one being rude.
+  # You said it, and it was really clear. Now he's annoyed with you, and he's somebody who can make your job harder. That's not fair, and it's not on you.
+* Get up, say "Excuse me," and go stand in the bathroom. <withdraw>
+  ~ go stand by the sinks | leave the table | I excuse myself
+  = limits 3, calm 2; +left
+  > You run cold water over your hands. You stay in there for about four minutes.
+  # Leaving is always allowed. It cost you four minutes and a hot dinner, and you shouldn't have to go hide in a bathroom because of him.
+--
+
+== gwen
+[music tense]
+{left} > You go back, because your coat's there. He's there too. You haven't even picked up your fork, and his hand is on your back again.
+{told_him} > He leaves you alone until the boat story's over. Then his hand is back, and you already asked him to stop.
+{froze} > It's still there. You were counting how long it's been, and you lost count. You never lose count.
+{bread} > You eat the bread really slowly. It's still there when you're done.
+[GWEN sit]
+(close GWEN)
+> Gwen's across the table. She's your boss's boss, and she's worked with him for twenty-one years. She looks at his arm, and then she looks at where it goes.
+? Gwen just saw where his hand is, and now she's looking at you. What do you do?
+* Look right at her. Don't smile. <disclose>
+  ~ hold her eyes | let her see my face | I look straight at gwen
+  = candor 3, courage 3; gwen +2; +looked
+  > You've been smiling for an hour, and you just stop.
+  # You didn't say anything, and you didn't have to. What she does about it is on her now.
+* Look down at your plate. <withdraw>
+  ~ look away | I look down | I can't look at her
+  = calm 3, limits 2; +plate
+  > You look at your fish. When you look up again, she's still looking at you.
+  # It's really hard to have somebody see it while it's happening. You didn't do anything wrong. She already saw it, and she's the one who's been here for twenty-one years.
+* Smile at her, so she thinks it's fine. <appease>
+  ~ pretend I'm fine | smile | act normal | show her it's okay
+  = calm 3, limits 2; +smiled
+  > She doesn't smile back.
+  # You were trying to keep the dinner nice for everybody. A lot of people learn to do that really early. It shouldn't be your job tonight.
+* Text her under the table. Just the word "help." <invite>
+  ~ text gwen | send her a message | hold out my phone so she can see it
+  = courage 3, limits 2; gwen +2; +looked, +texted
+  [sound buzz]
+  [show phone hand]
+  > It takes you three tries, because your hands are cold. Her bag buzzes on the back of her chair.
+  [hide phone]
+  # It's one word, and it's a really hard one to send. Now you're not the only one dealing with this.
+--
+
+== chair
+{looked} [GWEN stand]
+{looked} > Gwen gets up so fast that her chair scrapes on the floor. Everybody stops talking.
+{!looked} > She keeps talking to the woman next to her. It takes her about a minute. You count it.
+{!looked} [sound glass]
+{!looked} [show spill table]
+{!looked} [GWEN stand]
+{texted} GWEN neutral: Emiko, can I grab you for a second? I just got this thing on my phone, it's kind of urgent.
+{looked & !texted} GWEN neutral: Emiko, can I grab you for a second? There's, um, there's a problem with the numbers.
+{looked & !texted} > There's no problem with the numbers. You did the numbers.
+{!looked} GWEN neutral: Oh, shoot, I got it all over me. Emiko, can you come help me with this?
+{!looked} > You saw her push the glass.
+HOLLIS amused: Oh, come on, Gwennie, don't take her! We're just getting to the good part.
+GWEN neutral: And bring your coat.
+[HOLLIS wave]
+> You stand up. You can still feel where his hand was. Hollis puts both his hands in the air, like, "What did I do?" and everybody laughs.
+? Gwen's getting you out of there, and the whole table's looking at you. What do you do on your way out?
+* Just say "Good night," and don't explain anything. <boundary>
+  ~ I just say goodnight | goodnight everyone | leave without explaining
+  = limits 3, calm 2
+  > You say it to Pete, and you say it to everybody else. You don't say it to Hollis. He notices.
+  # You left him out, and he knows you did. You don't owe him a good night.
+* "Um, thank you so much for dinner, and sorry, thank you." <appease>
+  ~ thanks for having me | sorry to run | it was really nice, thank you
+  = calm 3, limits 2; +thanked
+  HOLLIS warm: Anytime, kiddo! Get home safe!
+  # You might hear yourself saying that at three in the morning, and feel sick about it. You were just getting out of there. That's all it was for, and it worked.
+* Say it out loud. "Don't put your hand on me again." <confront>
+  ~ he had his hand on my back | don't touch me again hollis | tell everyone what he did
+  = courage 3, limits 3; hollis -3; +said_it
+  > Nobody says anything. Pete looks down at his plate.
+  HOLLIS surprised: What? Oh, come on. I'm a hugger! Ask anyone here!
+  # You said it in front of everybody, and you're allowed to. Some people are probably going to be weird about it tomorrow, and that's a crappy thing to have to deal with. He did that. You didn't.
+* Don't say anything. Get your coat and go. <withdraw>
+  ~ walk out | leave quietly | don't look at him
+  = limits 3, calm 2; +walked_out
+  > You put your arm in the wrong sleeve, and you just keep walking.
+  # You don't have to say goodbye. You wanted to get out of there, and you got out.
+--
+
+== hallway
+[set hallway night]
+[music tender]
+SPARE GWEN
+rude sad: Yeah. I'd be mad at me, too.
+huh confused: Sorry, honey, say that again?
+nice sad: Don't be nice to me right now. I'm okay.
+ask tired: I don't know. I'll find out, though.
+joke sad: Ha. Oh, god. Yeah.
+off neutral: It's okay. You don't have to make sense right now.
+quiet neutral: You don't have to say anything.
+--
+[GWEN enter]
+(two GWEN)
+{!said_it} > You're out in the hallway, by the front door. You can still hear them laughing in there.
+{said_it} > You're out in the hallway, by the front door. You can hear Hollis in there, telling everybody he's a hugger.
+{said_it} GWEN shocked: Oh my god. You said it, like, right to his face.
+{!said_it & looked} GWEN tired: I saw it. I saw it the second he put his arm up, and I just sat there, like an idiot, buttering a roll.
+{!said_it & !looked} GWEN tired: I saw it. You don't have to tell me anything, okay? I saw it.
+{walked_out} > You left your scarf on your chair. She's got it, and she keeps twisting it around in her hands.
+{thanked} > You said thank you to him. You keep hearing it.
+GWEN tired: I should've gotten up sooner. That was my job, that's on me, and I didn't do it.
+?type You're out of there, and it's just you and Gwen. What do you say?
+* "It's okay, it's fine, I'm fine." <minimize>
+  ~ don't worry about it | I'm sure he didn't mean anything by it | he's just friendly | I don't want to make a big deal out of it
+  = calm 3, limits 2; gwen +0; +minimized
+  GWEN sad: No, it's not fine. You don't have to do that for me.
+  # You said it so she'd feel better, or because it's just what comes out. You don't have to take care of anybody else tonight.
+* "Has he done this before?" <ask>
+  ~ is he like this with everybody | who else | do people know about this | how many times
+  = candor 3, courage 3; gwen +1; +asked
+  > She doesn't answer you right away.
+  GWEN ashamed: There was this girl in accounting. Anjali. And she was really good, and she left, and I wrote her a really nice reference. And that's all I did.
+  # That's a hard question to ask, and now you know. People knew about him, and somebody still sat you next to him. That's on them.
+{froze} * "At first I couldn't even move. Why couldn't I move?" <disclose>
+  ~ I froze | I didn't do anything | I should have said something | I just sat there
+  = candor 3, courage 3; gwen +2; +elevator
+  GWEN thoughtful: I was thirty-four. It was in an elevator. And I didn't do anything either, I just stood there and counted the floors.
+  > She's never told you anything like that before.
+  GWEN neutral: There were nineteen.
+  # There's nothing wrong with you. It happens to so many people that it happened to her, too.
+{!froze} * "My hands won't stop shaking." <disclose>
+  ~ I'm shaking | I feel sick | I can still feel his hand | I don't feel good
+  = candor 3, courage 3; gwen +2; +elevator
+  GWEN thoughtful: Yeah, mine did that, too. I was thirty-four, and it was in an elevator, and they were still shaking when I got home.
+  > She's never told you anything like that before.
+  # You told her what was really going on, and she knows exactly how that feels.
+* "So what happens now?" <ask>
+  ~ what do I do | should I report him | what are you going to do about it
+  = courage 2, limits 2, candor 2; gwen +1; +asked_next
+  GWEN neutral: Right now, nothing, you just go home. And then you tell me what you wanna do about it, and I'll deal with the rest of it.
+  # You get to decide. The meetings and the paperwork and the arguing should be somebody else's job, and she just said she'd do it.
+--
+
+== note
+[set car night]
+[music none]
+> It's 9:30 p.m., and you're in the back of a cab.
+{thanked} > You keep thinking about how you told him thank you. You were trying to get out of there. That's all that was.
+{said_it} > You keep hearing yourself say it, in front of everybody. Your heart's still going really fast.
+{minimized} > "I'm fine," you told Gwen. You said it like three times.
+{elevator} > You keep thinking about Gwen in that elevator. You wonder how many floors it was.
+[show phone hand]
+? You can't stop going over it in your head. What do you do?
+* Write it all down. What time, which hand, who saw it. <act>
+  ~ make a note with the details | record what happened | write what I remember
+  = courage 2, calm 2, judgment 2; +noted
+  > "Tuesday the 14th, 8:52 to about 9:05 p.m. His left hand on my lower back. Gwen saw it." You email it to yourself so there's a time on it.
+  # You don't ever have to do anything with it. But if you want to someday, you won't have to try to remember. It'll be right there.
+* Call your sister. <invite>
+  ~ call someone | phone my mom | text a friend | talk to somebody I trust
+  = courage 2, calm 3; +called
+  > You tell her. She calls him a word you've only ever heard her use for her landlord. Then she says, "Stay on the phone till you're inside, okay?"
+  # You don't have to go home alone with this. And now somebody who loves you knows what happened, and what day it was.
+* Put on a podcast and try not to think about it the whole way home. <withdraw>
+  ~ listen to music | think about something else | look out the window | play a game on my phone
+  = calm 3, limits 2; +podcast
+  > It's two guys talking about bridges. You don't really hear any of it, but it gets you home.
+  # That's okay. You've had enough for one night. If you want to remember the details later, you can write one line down before you go to sleep.
+* Start writing an email to the whole company. <escalate>
+  ~ write to everyone | post about it | tell everybody what he did
+  = courage 3, candor 2; +drafted
+  > You put his name in. You take it out. You put it back in. The driver asks if this corner's okay, and you say yes, and it's the wrong corner.
+  # You have every right to send it. You also get to pick when, and who's there with you when you do.
+--
+{said_it} -> own
+{told_him} -> own
+{minimized & !looked} -> sweater
+-> tuesday
+
+== tuesday
+[set office morning]
+[GWEN lean]
+[show papers table]
+> It's 7:50 the next morning. Gwen's leaning on the edge of your desk with a piece of paper. She doesn't look like she slept.
+{minimized} GWEN neutral: I know you said you were fine. I wrote it down anyway.
+GWEN neutral: So this is what I saw last night, and what time I saw it, and I signed it. I can take it upstairs, or it can sit in my drawer, or I can throw it out. It's up to you.
+{podcast} > You slept for about two hours. You couldn't tell anybody one thing about bridges.
+-> paper
+
+== own
+[set office morning]
+{said_it} > It's 9:05 the next morning. Three different people have told you that you were really brave. They all did it by the elevator, and they all whispered.
+{!said_it} > It's 9:05 the next morning. Hollis walks right past your desk. He says good morning to everybody else.
+> Then you get an email from Hollis's office. You're off the Harlow account. It says that's to "give you some breathing room." You're the one who saved that account.
+{eleven_minutes:safe} > Your boss told you once to leave your stuff where it is. You look at your stuff for a while.
+[GWEN enter]
+[show papers table]
+GWEN neutral: Hey, so I wrote down what I saw. And it's there whenever you want it.
+> You show her the email. She reads it twice, and then she writes that down, too, with today's date.
+-> paper
+
+== paper
+(close GWEN)
+{noted} [show phone hand]
+{noted} > You check it against the note on your phone. For the time, she has 8:51 and you have 8:52. Everything else is the same.
+{noted} [hide phone]
+{!noted} > For the time, she put down 8:51. It was 8:52. You tell her, and she gets out a pen and fixes it.
+{asked} GWEN ashamed: And I called Anjali. I didn't think she'd even pick up. But she did.
+{asked} > Anjali's the one who left. She told Gwen she'll come in and say what he did to her, too, if you want to do this.
+{elevator} > There's a second page. It's about the elevator. She says she's never written that down before.
+{asked_next} GWEN neutral: There's someone in HR who can see us at ten, if you want. Or we can just go get coffee, whatever you want.
+{called} > Your sister texts you, "WELL???" You turn the phone over. You're kind of smiling.
+{drafted} > You show Gwen the email in your drafts, the one to the whole company. She reads all of it. "Don't delete that," she says.
+{everyone_saw:gave_floor} GWEN neutral: Your boss asked me if you're okay, by the way. I didn't say anything. That's up to you, too.
+?key Gwen wrote down what he did, and she signed it. What do you want her to do with it?
+* "Okay, yeah. Take it to HR. I want them to know." <act>
+  ~ take it upstairs | report him | turn it in | give it to them | yes, send it up
+  = courage 3, limits 3; +upstairs
+  [show papers hand GWEN]
+  GWEN neutral: Okay. I'll go up there right now. You don't have to come.
+  # You want something to happen to him, and you're allowed to want that. You don't have to be the one who carries it up there, either.
+* "Can you come with me? I wanna tell them myself." <invite>
+  ~ let's go together | I want to say it, but come with me | will you sit with me | I'll go if you go
+  = courage 3, candor 3; +together
+  GWEN warm: Yeah. Of course. I'll sit right next to you.
+  # You didn't owe this to anybody. But you wanted to say it in your own words, and now you won't be by yourself when you do.
+* "Can you just hang on to it? I'm not ready." <boundary>
+  ~ put it in your drawer | not yet | I need some time | keep it for now
+  = limits 3, calm 3; +drawer
+  [show papers hand GWEN]
+  GWEN neutral: Yeah, no, of course. You don't have to tell me why.
+  # "Not yet" is an answer. It's written down, it's signed, and it'll still be there when you want it.
+* "You can just throw it out. I want this to be over." <refuse>
+  ~ get rid of it | I don't want to do anything | I just want to forget about it | rip it up
+  = limits 3, calm 2; +tossed
+  [hide papers]
+  > She rips it up and puts it in your trash can. She doesn't argue with you.
+  GWEN neutral: Okay. But I still saw it. So if you ever change your mind, come find me.
+  # It happened to you, so you get to say what happens next. Nobody gets to tell you that's the wrong choice.
+--
+{upstairs} -> told_them
+{together} -> told_them
+-> yours
+
+== told_them
+[music hopeful]
+{upstairs} > She's up there for an hour and a half. Then she comes back down.
+{upstairs} GWEN tired: Okay. They know.
+{together} > You say it one time, in a little room, with Gwen sitting next to you. Your voice shakes, and they write it all down.
+{together} GWEN warm: You wanna get out of here for a while?
+{asked} > When you two come back from lunch, there's a woman at the front desk you've never met. She says her name's Anjali.
+{said_it} > You get the Harlow account back that same week.
+{told_him & !said_it} > You get the Harlow account back that same week.
+[remember told_hr]
+LATER: HR emails you that night. They want to talk to you again on Thursday, and after that they're going to talk to him. You forward it to Gwen. She writes back in about ten seconds. "I'll be there for all of it."
+END You told them what he did
+
+== yours
+{drawer} > She folds it up and puts it in her drawer. She locks it, and she gives you the other key.
+{tossed} > She doesn't bring it up again all day. At six she walks out with you.
+{said_it} > By Friday you're back on the Harlow account. Gwen won't tell you what she said to him.
+{told_him & !said_it} > By Friday you're back on the Harlow account. Gwen won't tell you what she said to him.
+{called} > Your sister comes over that night. You watch a really bad movie, and she doesn't ask you anything.
+[remember kept_it]
+LATER: The next week there's a lunch with Harlow, and this time there are name cards. Gwen's the one who wrote them. She's sitting next to him, and you're all the way at the other end.
+END You get to decide what happens
+
+== sweater
+[set office morning]
+[GWEN sit]
+> It's 8:58 the next morning. You're wearing your biggest sweater. You tell yourself it's cold in here.
+{plate} > Last night you looked down at your plate. This time you look back at her.
+{smiled} > Last night you smiled at her. This time neither of you smiles.
+{noted} > The note's still in your email, with the time on it. You check.
+{drafted} > The email to the whole company is still in your drafts. You didn't send it, and you didn't delete it.
+{called} > Your sister texts you, "just checking." She's never said that before in her life.
+> You told Gwen you were fine, so she doesn't come over. She just looks at you from across the room, and she pulls out the empty chair next to her.
+?key Gwen pulled out a chair for you, and she's not saying anything. What do you do?
+* Go sit in it. <stay>
+  ~ go over there | sit down next to her | go talk to gwen | walk over and sit
+  = courage 3, candor 3; gwen +2; +sat
+  GWEN neutral: Hi.
+  > You tell her you weren't fine. It takes about a minute. She opens her drawer, and it's all in there. She wrote it down last night, with the time.
+  # You didn't have to tell her last night, and you didn't have to tell her today. You wanted to, so you did.
+* Shake your head, and go back to your screen. <boundary>
+  ~ not today | no | tell her no | look back at my computer
+  = limits 3, calm 3; +no_chair
+  > She nods. She leaves the chair out.
+  # "Not today" is an answer. You don't have to give anybody a reason, and she's not asking for one.
+* Text her. "Did you write it down?" <ask>
+  ~ ask her if there's a record | text gwen | ask if she wrote what she saw | did you write down what you saw
+  = candor 3, limits 2; gwen +1; +knows
+  [sound buzz]
+  [show phone hand GWEN]
+  > Her phone buzzes. She looks at it, and then she looks at you, and she puts her hand flat on her drawer.
+  [hide phone]
+  # Now you know it's there. You didn't have to say any of it out loud to find that out.
+* Tell them you're sick, and go home. <withdraw>
+  ~ go home | leave | I don't feel good, I'm going home | take the day off
+  = limits 3, calm 2; +went_home
+  > Nobody asks you anything. When you get home there's a text from Gwen. "Take as long as you want. It's written down."
+  # You didn't want to be in that building today. That's a good enough reason.
+--
+{sat} -> told_gwen
+-> still_there
+
+== told_gwen
+[music tender]
+[GWEN sit]
+GWEN neutral: So I can take it upstairs, or it can stay in my drawer. You don't have to know yet.
+{noted} > You show her your note. She has 8:51 and you have 8:52. She gets out a pen and fixes hers.
+{called} > You text your sister back. "I told somebody." She sends you eleven hearts.
+[remember told_gwen]
+LATER: You sit there till ten. You eat half of her muffin. Nobody asks what you two are doing.
+END You told Gwen
+
+== still_there
+[remember kept_it]
+{no_chair} > At lunch it's still out. At four it's still out.
+{knows} > You think about that drawer all day. It helps a little, and you don't really know why.
+{went_home} > You sleep for eleven hours.
+{!went_home} [GWEN sit]
+{!went_home} GWEN neutral: Night, Emiko.
+LATER: The chair's there the next morning, and the morning after that. She never says anything about it. She just never pushes it back in.
+END The chair's still there

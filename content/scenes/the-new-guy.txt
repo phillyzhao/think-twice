@@ -1,0 +1,390 @@
+title: The New Guy
+id: the-new-guy
+region: faces
+role: colleague
+level: 1
+minutes: 5
+skills: notice, empathy, perspective, courage
+cast: man(Anselm: young glasses), farah, bram
+set: breakroom, day
+prop: cornertable
+notes: none
+logline: The new guy has eaten lunch by himself four days in a row. Bram says he likes it that way.
+before: You eat lunch with Farah and Bram pretty much every day, at the same table. Anselm started on Monday, and you've barely talked to him. You remember your own first week here. You ate in your car.
+goal: You want him to know he can sit with you, and you don't want to make a big thing out of it.
+principle: Say when and where, and then be there
+why: "You should join us sometime" leaves all the work to the new person. A time and a place does most of it. After that, somebody actually has to be sitting there. And once he's talking, ask about what he just said. People like you more for that than for being clever (Huang, 2017).
+takeaway: "Friday at noon, that table" only works if you're at that table on Friday at noon.
+mission: Think of whoever's newest where you work or where you live. Tell them where you're having lunch tomorrow, and what time.
+ifthen: When something better comes up and I already told somebody I'd be there | I'll go where I said I'd be
+---
+
+== start
+SPARE MAN
+rude embarrassed: Oh. Okay. Sorry.
+huh confused: Um, sorry, what?
+nice happy: Oh! Thanks. Thank you.
+ask nervous: Um, I don't know. I just started.
+joke amused: Ha. Um. Good one.
+off confused: Sorry, are you talking to me?
+quiet nervous: Um. Hi.
+--
+[MAN sitalone]
+[show openbook near MAN]
+[show note table]
+[MAN write]
+[MAN face sad]
+FARAH thoughtful: That's like four days now that he's been over there by himself.
+> It's 12:50. She means the guy over by the recycling, with the book. He's been on the same page since you sat down.
+BRAM warm: He's fine! Some people like to eat alone. He's an introvert, I can always tell.
+FARAH neutral: You said that about me, too.
+BRAM proud: Yeah, and look at you now!
+{the_prayer_room:kept_room} > Farah saved you the good chair again. She's been doing that since the thing with the room.
+LOOK 3 That's Anselm, the new guy. What's really going on over there?
+* He's still got his badge on at lunch. @clothes
+  # Everybody forgets to take theirs off. Bram went to a wedding in his once.
+* He hasn't turned a page since you sat down. ! @openbook
+  = notice 2
+  # He's not reading. He's been listening to you guys all week.
+* He looks kind of sad over there. @face
+  # That's just his face. It turns out that's his happy one.
+* He's writing something in his lap, under the table. ! @hands
+  = notice 2; +napkin
+  # It's a napkin with everybody's name on it, and where they sit. He doesn't know yours yet, so he put "blue mug."
+* There's a little sign on your table. ! @note
+  = notice 3; +saw_sign
+  # It says RESERVED FOR FINANCE. Somebody put it there years ago, and nobody ever took it down. None of you work in Finance. You don't even see it anymore.
+* He picked the table by the recycling. @said
+  # It's the only one that's ever empty.
+[MAN lean]
+GUT leave him alone | yell over to him | go over there | check your phone
+? It's almost one. There's an empty chair at your table, and he's putting the lid back on his lunch. What do you do?
+* Leave a napkin on his table. "Noon. That table. Bring a fork." <invite>
+  ~ write him a note | leave him a note with the time | put a note on his table | slide him a napkin that says to come eat with us
+  = empathy 1, notice 1; man +1; +napkin_note
+  > He reads it, and he looks around to see who put it there. You wave. He thinks you're waving at somebody else.
+  # It's got a time and a place, and nobody turned around to look at him. But he's been here four days, and he can't tell who it's from.
+* Go sit with him. <stay>
+  ~ mind if I sit here | sit with him today | I go eat with him | keep him company | can I sit with you
+  = courage 2, empathy 1; man +2; +sat_with
+  MAN nervous: Oh. No, yeah, go ahead. I was just, um, reading.
+  > He's already done with his. He stays and watches you eat yours.
+  # That was nice, and he wasn't by himself for ten minutes. But he was finished, and tomorrow he's got to figure it out all over again.
+* Let him read his book. <withdraw>
+  ~ leave him alone | he probably wants some quiet | let's not bother him | give him time | bram's probably right | he'll come over when he wants to
+  = empathy 1; farah -1; +left_alone
+  YOU: He'll come over if he wants to.
+  BRAM proud: Thank you. Introvert.
+  FARAH thoughtful: How would he know he's allowed to, though?
+  # That's you being considerate, and it might even be right. But he's been here four days, and nobody's told him it's okay.
+* Go over there. "We eat at noon." <invite>
+  ~ we eat at twelve, come tomorrow | come have lunch with us tomorrow at noon | we'll save you a seat on friday | tomorrow, noon, that table | come eat with us tomorrow
+  = empathy 3, notice 2; man +3; +invited
+  YOU: Tomorrow, I mean. There's this, like, awful hot sauce.
+  MAN surprised: Oh! Okay. Wait, how awful?
+  YOU: It's really awful. Farah makes it. I don't know what she puts in it.
+  # It came out kind of blunt. But he was done for today, and now he knows where, and he knows when, and he knows who's asking.
+--
+{napkin_note} > He puts the napkin in his book, to hold his place.
+{invited} FARAH neutral: It's not that bad. It's not.
+{sat_with} -> chair
+{left_alone} -> lot
+
+== sign
+[set breakroom day]
+[show note table]
+(close MAN)
+{invited} > Later on, he catches you by yourself at the coffee machine.
+{napkin_note} > Later on, he catches you by yourself at the coffee machine. He's got your napkin.
+{napkin_note} MAN nervous: Um, is this for me? Cause it says that table, but there's a sign on it. For, like, Finance.
+{!napkin_note} MAN nervous: Hey, um, can I ask you something? Do you have to be in Finance to sit there?
+{!napkin_note} YOU: To sit where?
+{saw_sign} > Oh, no. The sign on your table.
+{!saw_sign} > He looks over at your table. There's a little sign on it that says RESERVED FOR FINANCE. It's been there for years, and none of you work in Finance.
+{!napkin_note} > He's not kidding. He looks like it took him all day to ask.
+? He's been looking at that sign for four days. What do you do?
+* "Wait, did you ask anybody?" <ask>
+  ~ why didn't you ask | did you ask somebody about it | did anybody tell you that | you could've just asked
+  = notice 2; man -1; +caught
+  MAN nervous: I almost did, on Tuesday. But you guys were all laughing and stuff.
+  # It's a fair question, and now you know about Tuesday. But he just asked you something, and it wasn't easy, and you still haven't told him.
+* Go over there and rip it off the table. <fix>
+  ~ take the sign down | remove the sign | put it in the recycling | tear it off
+  = perspective 2, courage 2; man +2; +sign_down, +welcome
+  > The tape's so old that you have to scrape it off with your key.
+  [hide note]
+  MAN amused: Wait, don't they need that?
+  # Now the next new person won't have to wonder. He's still kind of wondering, though. You never told him who "they" is.
+* "Oh my god. None of us work in Finance." <honest>
+  ~ oh wow, I never noticed that | we're not finance, I'm so sorry | I've sat there for years and never seen it | I've never even read that sign | no, just ignore it
+  = candor 3, perspective 2; man +3; +welcome
+  [MAN laugh]
+  MAN relieved: Oh, thank god. I thought you were all accountants! I've been like, so careful all week.
+  # He asked you a yes-or-no question, and it wasn't easy to ask. And now you're the one who looks kind of dumb, and that helps.
+* "Yeah. There's a test." <joke>
+  ~ you have to know algebra | only if you can do taxes | yes, and there's a fee | sorry, finance only
+  = calm 1; man -1; +test
+  MAN embarrassed: Right. No, yeah. Obviously.
+  > He laughs, but it takes him a second.
+  # It's funny, and Farah would've laughed. He's known you for about a minute, though, and he can't tell yet.
+--
+{welcome} > He gets his coffee, and he's still kind of laughing.
+{caught} > He gets his coffee, and he says he should get back.
+{test} > He gets his coffee, and he looks at the sign one more time on his way out.
+-> friday
+
+== chair
+> His book's about owls. You only know that because he never turned the page.
+[BRAM closer]
+> Then Bram drags his chair over. He does it with one foot, and it's really loud.
+BRAM happy: So is this the cool table now?
+MAN nervous: Um, no, you guys have the good one. Do you, like, have to be in Finance to sit there?
+> There's a little sign on your table. It says RESERVED FOR FINANCE. It's been there for years, and none of you work in Finance.
+BRAM amused: Ha! Yeah, and there's a test. It's all math.
+MAN embarrassed: Right. No, yeah. Obviously.
+? Bram's cracking up. Anselm's laughing, too, but it took him a second. What do you do?
+* "Bram failed it twice." <joke>
+  ~ bram didn't pass | I only got a C | yeah it's really hard | bram's still studying for it
+  = calm 1, empathy 1; man +1, bram +0; +test
+  > That one gets a real laugh out of him.
+  # You got the joke off him and onto Bram, and that was nice. He still doesn't know if he can sit there, though.
+* Go get the sign, and throw it out. <fix>
+  ~ rip the sign off the table | take the sign down | put the sign in the recycling | get rid of the sign
+  = perspective 3, courage 2; man +3; +sign_down, +welcome
+  [hide note]
+  > The tape's so old that you have to scrape it off with your key. You put it in the recycling, right behind him.
+  MAN amused: Wait, don't they need that?
+  # Bram was kidding, and you could've been kidding, too. He knew you weren't when you got your key out.
+* "Bram. He's been here four days." <confront>
+  ~ bram, come on | give him a break, bram | bram, be nice, he's new | don't mess with him, he just started
+  = courage 2; man -1, bram -1; +caught
+  BRAM hurt: What? I'm being nice!
+  MAN embarrassed: No, it's fine. It was funny.
+  # You stuck up for him. But now he's the guy you have to be careful around, and nobody ever answered his question.
+* "There's no test. Nobody at that table's in Finance." <honest>
+  ~ he's kidding, none of us are in finance | we don't work in finance either | ignore the sign, anybody can sit there | there isn't a test, come sit with us
+  = candor 2, perspective 2; man +3; +welcome
+  [MAN laugh]
+  MAN relieved: Oh, thank god. I thought you were all accountants! I've been like, so careful all week.
+  # He asked you a real question, and Bram made a joke out of it. You gave him the answer.
+--
+{welcome} > Bram wants to know who put that sign there in the first place. Nobody knows.
+{test} > He packs up his lunch, and he looks at the sign one more time on his way out.
+{caught} > Bram drags his chair back. It's still really loud.
+-> friday
+
+== lot
+[set carpark evening]
+[MAN ground]
+[show book hand MAN]
+> At ten to six you go out to your car. He's sitting on the curb next to his, and he's eating the rest of his lunch.
+MAN embarrassed: Oh. Hey. It's, um, it's quieter out here.
+> It isn't. There's a truck backing up right behind him.
+> You ate in your car your whole first week here. You told everybody you had calls.
+? "It's quieter out here," he says. What do you do?
+* "You wanna go get a pizza? Like, right now?" <invite>
+  ~ let's get dinner | I'm starving, come get something with me | you want to grab some food | come on, I'll buy you a slice
+  = courage 2, empathy 1; man +1; +pizza
+  MAN nervous: Oh, um, I'm almost done. But thanks. Thank you.
+  # You meant it, and he'll think about it the whole way home. But he's got a fork in his hand, and tomorrow at noon he's still by himself.
+* "I did that for a week. I said I had calls." <disclose>
+  ~ I ate in my car, too | that was me, my whole first week | I used to eat out here and say I had calls | I did the exact same thing when I started
+  = empathy 3, courage 2; man +3; +invited
+  MAN surprised: Really? So, um, how'd you stop?
+  YOU: This guy from shipping goes, "We eat at noon." So, yeah. We eat at noon.
+  # You told him something kind of embarrassing, so he could ask you the thing he really wanted to know. And you had a time for him.
+* "Ooh, what are you reading?" <ask>
+  ~ what's the book about | is that a good book | what's that you're reading | how's the book
+  = notice 2, empathy 1; man +1; +book_talk
+  MAN happy: Um, it's owls. It's, like, all owls.
+  # He liked that you asked. He's still eating on a curb, though, and nobody's told him he doesn't have to.
+* Wave, and get in your car. <withdraw>
+  ~ wave at him | say hi and go home | leave him alone, he said it's quieter | let him have some quiet
+  = calm 1; man -1; +waved
+  > He waves back with his fork.
+  # He said it's quieter, and you were being polite. You used to say you had calls, though.
+--
+
+== friday
+[set breakroom day]
+{!sign_down} [show note table]
+[FARAH stand]
+[BRAM stand]
+{invited} > It's Friday, 11:58. You've been watching the door for about ten minutes.
+{napkin_note} > It's Friday, 11:58. You got an extra plate, just in case.
+{sat_with} > It's Friday, 11:58. There's one empty chair at your table.
+{left_alone & !invited} > It's Friday, 11:58. There's nobody at the table by the recycling.
+BRAM excited: You guys, get your coats! Hollis is taking people to lunch, and he's only got three seats left!
+> Hollis is your boss's boss. He never takes anybody to lunch.
+[MAN enter]
+[show dish hand MAN]
+{invited} > Anselm comes in with a huge plastic container. He's got a shirt on with a collar.
+{!invited} > Anselm comes in with a huge plastic container.
+{invited} MAN nervous: You said noon, right?
+{napkin_note} MAN nervous: So, um, it said to bring a fork.
+{sat_with} MAN nervous: Hey! So, um, I brought lunch for everybody.
+{pizza} MAN nervous: So, um, you asked me about pizza, and then I went home and I felt bad.
+MAN nervous: I made pierogi, and I didn't know how many people it was gonna be, so I made like sixty.
+{!welcome} MAN nervous: So, um, you guys can have them. I'm just gonna go eat over there.
+{!welcome & !left_alone} > He's looking at the little sign on your table when he says it.
+{sat_with} BRAM excited: Ansel! Dude, you cook?
+{!left_alone & !sat_with} BRAM excited: There he is! Everybody, this is Ansel!
+{left_alone} BRAM excited: Oh, hey, look at that! That's so nice, um, Ansel!
+MAN neutral: Um, it's Anselm.
+?key Hollis has three seats, he's leaving in a minute, and Bram's holding the door. Anselm's holding sixty pierogi. What do you do?
+* "Bring them. Hollis will eat ten." <invite>
+  ~ come with us | there's room for one more | let's bring anselm | we'll squeeze you in | you can sit in the back with me
+  = courage 1, empathy 1; man -1; +went, +squeezed
+  MAN embarrassed: Oh, no, that's... he said three. It's okay, I've got, um, all this.
+  # You didn't want to leave him out, and that's nice. But it's three seats and three of you, and he did that math before you did.
+* "Monday. Noon. I'll bring the plates." <boundary>
+  ~ rain check | let's do it monday instead | can we do monday, same time | I'm so sorry, can we do another day | next week for sure
+  = candor 1, limits 1; man -2; +went, +monday
+  MAN embarrassed: No, yeah. Yeah, of course.
+  > He looks around for somewhere to put the pierogi down.
+  # It's a real plan, with a day and a time and plates. He made sixty of them for today, though.
+* "Farah, stay with him? I'll bring you guys dessert." <fix>
+  ~ farah can keep him company | you two eat, I'll be back soon | farah, can you stay | I'll go, you two have fun
+  = notice 1; man -2, farah -1; +went, +pawned
+  FARAH neutral: Sure.
+  MAN embarrassed: She doesn't have to.
+  # That way somebody's there, so it's not nothing. But he just stood there and listened to you find somebody to take care of him.
+* "Go ahead. I'm gonna eat here." <stay>
+  ~ I'm staying here | I already have plans | tell hollis next time | no thanks, I'm eating with anselm | go without me | I'm having pierogi
+  = empathy 3, courage 2; man +3, bram -1
+  BRAM annoyed: Are you serious? It's Hollis!
+  FARAH amused: Yeah, I'm staying, too. Bye, Bram.
+  # You probably won't get another lunch with Hollis for a while. But he made sixty pierogi, and you're here to eat them.
+--
+{went} -> back
+
+== moss
+[music hopeful]
+[BRAM exit]
+[MAN sit]
+[FARAH sit]
+[show dish table]
+> Farah gets out her awful hot sauce. She asks Anselm what he's doing this weekend.
+MAN thoughtful: Um, I'm probably just gonna go look at birds, actually.
+> Nobody says anything, so he keeps going. There's this one owl he's been going out to look for since August. That gets him onto the list on his phone, with every bird he's ever seen, and he talks about that for a while.
+[MAN headdown]
+MAN embarrassed: Sorry, that was a lot about birds.
+?type He's putting the lid back on the pierogi. What do you say?
+* "Wait, don't close that. I'm not done." <joke>
+  ~ wait, I want more | leave it open | give me another one | pass me one more of those | don't put that away
+  = empathy 2, courage 1; man +1; +not_done
+  MAN amused: Ha. Okay. Here.
+  # He was putting it away because of the birds, and you made it about lunch. That was nice of you. You didn't say anything about the birds, though, and neither does he.
+* "So how many are on the list?" <ask>
+  ~ how long is the list | how many birds have you seen | what number are you up to | is that a lot
+  = empathy 2, notice 2; man +2; +list
+  MAN happy: Four hundred and eleven. Um, twelve. I saw a duck this morning.
+  # You asked about something he told you, and he lit up. It's a number, though, so then he was done. He told you a lot more about that owl.
+* "Wait, so did you ever find the owl?" <ask>
+  ~ what happened with the owl | how'd you get into that | where do you go to see them | what kind of owl is it
+  = empathy 3, notice 3; man +3; +asked_moss
+  > He stops, and he takes the lid back off.
+  MAN excited: Okay, so no! I've been out there like six times. And then last week I'm walking back to my car, and it's right there, it's right above me, and I couldn't get my phone out!
+  # That's the one thing he's been trying to do since August, and he never said how it went. You were the one who noticed.
+* "My dad used to do that. He had, like, a whole notebook." <disclose>
+  ~ my grandpa loved birds | I used to go with my dad | my uncle does that | I had a bird book as a kid
+  = candor 1, empathy 1; man +0; +your_dad
+  MAN neutral: Oh, cool. Um, does he still do it?
+  > You talk about your dad for a while.
+  # You were showing him he's not the only one. But he was in the middle of telling you something, and now he's asking the questions.
+--
+{asked_moss & welcome} -> twelve
+-> fridays
+
+== back
+[set breakroom day]
+{!sign_down} [show note table]
+{!pawned} [MAN sitalone]
+{pawned} [MAN sit]
+[show dish near MAN]
+{squeezed} > It's ten after one. There really were only three seats. Hollis talked about his boat the whole time.
+{monday} > It's ten after one. Hollis called you "chief" for fifty minutes. He never asked what your name was.
+{pawned} > It's ten after one. You've got half a piece of cake in a box. Hollis talked about his boat the whole time.
+{pawned} [FARAH stand]
+{pawned} FARAH cold: We had a really good time, actually. You missed a really good story about an owl.
+{!pawned} > Anselm's over by the recycling with his book, and the container's almost full.
+{monday} > There's a sticky note on the lid. It says "FREE, please take."
+{squeezed} MAN warm: How was it? Did you guys fit?
+?type You're back, and he's still in here. What do you do?
+* "I should've stayed." <own>
+  ~ I'm sorry I left | I shouldn't have gone | that was a mistake, I'm sorry | sorry, hollis never does this | I feel bad about that
+  = candor 2, repair 1; man +0; +explained
+  MAN warm: No, it's fine! It's your job.
+  # It's true, and it only took you three words. But now he has to tell you it's okay, and you both know who he made those for.
+* "Are there any left? I'm starving." <ask>
+  ~ are there any left | can I have one | sit with him | have some pierogi with him | pull up a chair | eat with him now | I'm still hungry
+  = empathy 3, courage 1; man +2; +came_back
+  MAN surprised: Oh. You don't have to. They're kind of gross when they're cold.
+  > You sit down and eat a cold one.
+  YOU: No, they're good.
+  # You can't get noon back. You sat down anyway, and you ate a cold pierogi, and he saw you do it.
+* "I'm eating here on Monday, no matter what." <invite>
+  ~ monday at noon, I'm not going anywhere | I'll be there monday | monday at noon, I promise | same table monday | I'll make it up to you on monday
+  = courage 1, empathy 1; man +0; +promised
+  MAN neutral: Okay. Sure. Yeah.
+  # That's a time and a place, and you mean it. He made sixty pierogi for today, though, so he's not really counting on Monday.
+* Put the box from the restaurant in front of him. "I saved you half." <appease>
+  ~ give him my leftovers | I brought you something back | bring him dessert | here, I got you this
+  = empathy 1; man -1; +leftovers
+  MAN neutral: Oh. Thanks. I'm kind of full.
+  # You thought about him in there, and that's nice. But he made you lunch today, and you brought him what was left of the other one.
+--
+{came_back} -> fridays
+-> bench
+
+== twelve
+[set breakroom day]
+{!sign_down} [show note table]
+[MAN stand]
+> It's a few weeks later, and there's a woman at the table by the recycling, eating a yogurt and looking at the wall. It's her first day.
+> You start to get up. Anselm's already over there.
+MAN warm: Hey, so we're eating at noon tomorrow, at that table. There's this hot sauce, it's really bad.
+{sign_down} > She looks over to see if there's a sign on it or anything. There isn't.
+{!sign_down} MAN amused: Don't worry about the sign, either, cause nobody over there works in Finance.
+{napkin} > There's a napkin up on the bulletin board now, with everybody's name on it and where they sit. You're not "blue mug" anymore. He put your name.
+> Bram's not here. He's having lunch with Hollis again. That's the third time, and you haven't been asked.
+[FARAH enter]
+FARAH amused: He told her it's bad? It's not that bad.
+LATER: The next day at noon she comes in and stops at the door. Anselm moves over, and so do you.
+END Now he's the one inviting people
+
+== fridays
+[set breakroom day]
+{!sign_down} [show note table]
+[MAN sit]
+[FARAH sit]
+> He comes on Fridays. The rest of the week he's back over there with his book.
+{list} > He tells you the number every week now. It's up to four hundred and fifteen.
+{asked_moss} > One Friday there's a pair of old binoculars at your spot. "You can borrow them," he says. "If you want."
+{came_back} > He always looks up when you come in, to see if you're going to sit down.
+{not_done} > He hasn't said anything else about birds.
+{your_dad} > He always asks how your dad's doing.
+{book_talk} > One day the owl book's on your desk. There's a napkin in it, at page forty.
+FARAH warm: Fridays is good, though. I started with just Fridays, too.
+LATER: Then one week he comes and sits down on a Wednesday. Nobody says anything about it. Farah just hands him her hot sauce.
+END He comes on Fridays
+
+== bench
+[set breakroom day]
+{!sign_down} [show note table]
+[FARAH stand]
+[BRAM stand]
+{promised} > On Monday you're there at noon. You wait till twenty after.
+{!promised} > On Monday there's nobody at the table by the recycling.
+> He found a bench outside, by the loading dock. He told Farah it gets a lot of sun.
+FARAH neutral: Does it, though?
+{pawned} FARAH neutral: He's really funny, you know. You'd like him.
+{explained} FARAH neutral: He said he doesn't want to be in the way.
+{leftovers} > There's a container in the fridge with four pierogi in it. It's got your name on it.
+{test} > The sign's still on your table. It says RESERVED FOR FINANCE.
+{caught} > The sign's still on your table. You think about going out there and sitting with him. It's kind of hard to do.
+{waved} > You wave at him through the window sometimes. He waves back with his fork.
+{left_alone} > You sit down at your table. There's a little sign on it that says RESERVED FOR FINANCE. It's been there for years. He read it every day for a week.
+BRAM proud: See? What'd I tell you? Introvert.
+LATER: You can see the bench from the window by your desk. He's got his jacket on, and he's reading, and this time he's turning the pages.
+END He found somewhere else to eat

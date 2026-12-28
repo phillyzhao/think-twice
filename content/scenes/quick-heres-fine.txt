@@ -1,0 +1,112 @@
+title: Here's Fine
+id: quick-heres-fine
+region: cerebellum
+role: parent
+level: 1
+minutes: 2
+quick: yes
+skills: perspective, judgment, calm
+cast: cal
+set: car, morning
+notes: none
+logline: Cal wants you to let him out before you get to the school. Then you find his lunch.
+before: You drive your son most mornings. When he was six he held your hand right up to the classroom door. He's 15 now.
+goal: You want him to have a good day, and you want him to keep riding with you.
+strict: You lean strict, so this might feel like disrespect. It's a two-minute walk. Save it for something that matters.
+easy: You lean easygoing, so you might throw some money at the lunch thing. Think about what he can really use at noon.
+away: You lean hands-off, so you might ask him what he wants and leave it at that. He's going to say he's fine.
+steady: You usually talk things through with him. This isn't one of those. He's got ten minutes, and people are waiting for him.
+principle: Help him where his friends can't see
+why: At 15, other kids are watching, or it feels like they are. Wanting to walk the last two blocks isn't about you. If you make the small stuff easy, he'll keep getting in your car, and a lot of kids that age talk more in the car.
+takeaway: "k thx" is a pretty good grade.
+mission: Next time a teenager asks you for something small and you don't get why, just do it.
+ifthen: When my kid wants some distance | I'll give it to him, and I'll help him from around the corner
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice embarrassed: Okay. Can I go now?
+ask neutral: I don't know.
+joke embarrassed: Please don't be funny right now.
+off confused: What does that have to do with anything?
+quiet nervous: So, like, can I?
+--
+[car park]
+CAL nervous: You can just let me out here, like, here's fine.
+> You're two blocks from the school. There are some kids he knows up on the corner. It's 7:50, and they lock up their phones at eight.
+{style_strict} > Your rule is the front door, so you know he's there.
+{style_easy} > Last week he asked you to stop singing in the car, and you did.
+{style_away} > You weren't really listening. You almost missed it.
+{style_steady} > He told you once that the drop-off line is the worst part of his day.
+? The light's still red. What do you tell your son?
+* "Is it cause of the car?" <ask>
+  ~ are you embarrassed of me | is it because of me | what's wrong with the front door | is somebody bothering you
+  = perspective 2, judgment 0, calm 1; cal -1; ^easy
+  CAL embarrassed: No. I mean, kind of. Can I just get out?
+  # You asked him nicely, and he told you the truth. But the light's about to change, and now he feels bad about the car, too.
+* "It's on my way. I'll take you." <refuse>
+  ~ I'm taking you all the way | it's two blocks, I'll drop you at the door | no, we're almost there | just sit tight
+  = perspective 0, judgment 0, calm 0; cal -2; +door, ^strict
+  CAL annoyed: Oh my god, fine, whatever.
+  # To you it's two blocks. To him it's all those kids watching him get out of this car.
+* "Okay." Pull over. <comply>
+  ~ sure | no problem, hop out | okay, have a good day | alright, see you later
+  = perspective 3, judgment 2, calm 1; cal +2; ^steady
+  CAL relieved: Cool, thanks.
+  # He asked for something small, and it didn't cost you anything. That was the whole thing.
+* "Text me when you're inside." <boundary>
+  ~ let me know you got there | call me when you're in | okay, but text me | send me a text at the door
+  = perspective 1, judgment 1, calm 1; cal +0; ^away
+  CAL annoyed: It's literally two blocks, I'm fine.
+  # You let him go, and you like to know he's there. But he's 15, and you'll be able to see him the whole way.
+--
+{!door} CAL neutral: I'll see you after school.
+{door} > He gets out at the front door with his hood up. He doesn't say bye.
+[CAL exit]
+> His lunch is still on the seat. He's already standing with four of his friends, and there's a low brick wall right next to your car.
+?key He hasn't noticed yet. What do you do?
+* Take it to the front office. <fix>
+  ~ drop it off at the office | bring it inside | leave it with the secretary | have the school give it to him
+  = perspective 1, judgment 2, calm 1; cal -1; +office, ^strict
+  > At 11:40 they call him on the loudspeaker. "Cal, somebody brought your lunch. Cal. Your lunch."
+  # That's what most parents would do, and he gets to eat. The whole school just has to hear about it first.
+* Leave it on the wall, and text him. <inform>
+  ~ text him that he forgot it | put it by the stop sign and tell him | I'll text him where it is | leave it somewhere and tell him
+  = perspective 3, judgment 3, calm 2; cal +2; +wall, ^steady
+  > You drive around the corner. In the mirror you can see him look at his phone, and then at the wall.
+  # He gets to eat, and nobody has to watch him get it.
+* Send him ten dollars for lunch. <fix>
+  ~ venmo him some money | he can buy lunch | he'll figure it out | send him cash for the cafeteria
+  = perspective 1, judgment 1, calm 1; cal +0; ^easy
+  > It says "delivered." He doesn't see it, and then it's eight o'clock.
+  # That was fast, and it was nice of you. But they lock up the phones at eight, and that's where the money is.
+* Text him. "want me to bring it over?" <ask>
+  ~ ask him what he wants me to do | text him that he forgot it, and ask | see if he wants it | walk it over to him
+  = perspective 2, judgment 1, calm 1; cal +0; ^away
+  [sound buzz]
+  > He looks at his phone, and then at his friends. "no im good"
+  # You asked, and you didn't embarrass him. But he's got four friends standing right there. What else was he going to say?
+--
+{wall & !door} -> thx
+{wall} -> k
+{office} -> k
+
+== hungry
+[sound buzz]
+> At 2:50 he gets his phone back. "do u still have my lunch"
+END He was hungry till three
+
+== thx
+[sound buzz]
+> "k thx"
+> That's from Cal. For him that's a lot of letters.
+END k thx
+
+== k
+{office} > At 2:50 he gets his phone back.
+[sound buzz]
+> "k."
+> He put a period on it.
+END k.

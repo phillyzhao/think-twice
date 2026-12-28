@@ -1,0 +1,147 @@
+? "So is it you?" she's yelling, and everybody in line is watching. What do you say?
+1 ~ What happened to the blender? | what happened | what's wrong with the blender | what's the problem | tell me what's going on
+2 ~ Yes, it's me. I'm gonna help you. | I'm the one. Tell me what happened. | yep thats me whats up | Yes, you've found me, and I'm sorry you got bounced around like that. Let's get you cleaned up a little and you can tell me the whole thing. | Yes, ma'am, it's me. Set that down and tell me what happened. | Um, yes, I think so. How can I help? | It's me. Let me grab you some paper towels and we'll get this sorted out. | I'm the one. What happened with the blender? | It's me, you made it to the end of the line. Looks like that blender got you pretty good, there's some still on your glasses, so take your time and tell me. | It's me, and I'm so sorry you had to go to three people. That'd make anybody mad. | Yes ma'am, I'm the one. Let's see what we can do. | It's me. Set that down for a second and tell me from the start, and I'll see what I can actually fix. | yea its me whats up | yes it's me | yeah i can help you | that's me, how can i help | i'm the right person
+3 ~ Ma'am, I can help you, but I need you to stop yelling. | It's me, but I can't help if you're yelling at me. | please stop yelling | calm down ma'am | i can't help you if you yell | can you lower your voice
+4 ~ do you have the receipt | got a receipt for that | when did you buy this
+5 ~ I'm so sorry you've had such a rough time, I really want to help. | i'm so sorry | oh my god sorry about that | i'm sorry this happened to you
+* She takes them and wipes her hands, and they turn pink right away.
+CUSTOMER angry: So is it you or not?
+~ Oh no, are you okay? Here, take some paper towels. | I hand her a roll of paper towels and pull up a chair. | pull out a chair and hand her some napkins | i grab a roll of paper towels and hand them to her | give her paper towels | get her some napkins | here, let me help you clean up | offer her a chair
+CUSTOMER furious: They told me it's not their department! That's what they told me! So is it yours?
+~ What did the other three people tell you? | what did the other people say | who did you talk to | who sent you here
+CUSTOMER furious: The kitchen people sent me to you! I was just there!
+~ Nope, not me, you want the kitchen department. | no it's not me | you want the kitchen department | that's not my job | wrong desk, sorry
+CUSTOMER furious: I know it's on my glasses! It's on everything! Can you help me or not?
+~ Ma'am, is that beets on your glasses? | is that beets | what's that pink stuff | you've got something on your glasses | it's all over your glasses
+CUSTOMER furious: Are you making jokes right now? Is it you or isn't it?
+~ Depends. Is that thing gonna explode again? | It depends, are you gonna throw the blender at me? | depends who's asking | is that thing gonna blow up | are you gonna hit me with it
+
+? There's beet soup in her mom's hearing aid, and you're trying really hard not to laugh. What do you say?
+1 ~ Is everybody okay? Did anybody get burned? | Oh, hon. Was anybody hurt? | lol wait is ur mom ok | Oh my gosh, is your mom okay, and is her hearing aid still working? | Did anybody get hurt when the lid came off? | is your mom alright | did anybody get hurt | is everyone ok | how's your mother
+2 ~ did you find the lid | so where's the lid now | do you have the lid with you
+3 ~ I'm sorry, I can't, the cat part got me. I'm laughing. | wait, the cat? | what happened to the cat | sorry, i'm laughing about the cat | what'd the cat do
+4 ~ do you want a refund | i can get you a new one | you want your money back
+CUSTOMER angry: It's in a bag of rice! I don't even know if that works!
+~ Is your mom's hearing aid still working? | Okay, first let's get her hearing aid looked at. Do you have it with you? | omg not the hearing aid | does the hearing aid still work | can they fix the hearing aid | not the hearing aid
+CUSTOMER angry: It was awful! And everybody's just standing there looking at me!
+~ Oh no, I'm so sorry. On her birthday? | That sounds like an awful day. Let's see what we can do about this. | Oh no. I'm so sorry, that sounds awful. | That sounds awful, especially after all that work for her. Let's take it one thing at a time. | oh no i'm so sorry | that's terrible | what a nightmare | that sounds like a horrible day
+CUSTOMER angry: We ordered pizza! For her eightieth birthday! Pizza!
+~ Twenty-two people and soup all over the ceiling, that's a nightmare. I'm really sorry that happened at her eightieth. Did you still get to have the party? | Twenty-two people and beet soup on the cat, that's a nightmare. Did you still get to have the party, or did that wreck the whole thing? | did you still have the party | was the party ruined | what did everybody eat then
+CUSTOMER angry: The cat's under my bed! She won't come out!
+~ omg is the cat ok | Is the cat still pink? | is the cat okay | how's the cat | did the cat get hurt | is the cat still covered in it
+CUSTOMER furious: The lid was on! I pushed the button! That's it, that's all I did!
+~ Did you have the lid on all the way when you turned it on? | What happened right before the lid came off? Was the soup hot? | was the lid on right | what did you do before it blew up | was it too full | did you close it properly
+* You write down "soup," and you write down "cat." She leans over the counter to see what you're writing.
+~ bite the inside of my cheek and write it all down really seriously | i bite the inside of my cheek and write it all down | write it down | take notes | bite my lip and write it down | write up a report
+CUSTOMER furious: I'm not being loud! This is how I talk!
+~ Ma'am, you've got to lower your voice a little so I can help you. | please keep your voice down | you need to calm down | stop yelling please
+* She wipes her hands on it, and now it's pink. Her glasses don't look any better.
+~ hand her a clean towel for her glasses | give her a towel | hand her a tissue for her glasses | offer her a napkin
+CUSTOMER angry: It was supposed to be nice! I've been planning this for two months!
+~ You went to all that work for her eightieth. She's lucky to have somebody who'd do that. | Eighty is such a big deal, and it sounds like you really love her. | your mom's lucky to have you | you did all that for her | that was so nice of you | you must really love your mom
+CUSTOMER annoyed: Is that supposed to be funny? It was her eightieth birthday!
+~ Well, at least nobody can say the party was boring. | Well, happy birthday to your mom. Did everybody at least get some on them as a party favor? | at least it wasn't boring | sounds like a fun party | well that's one way to paint a ceiling
+
+? She came in about a blender, and now she's telling you about her brother. What do you say?
+1 ~ where was your brother when it happened | did your brother help at all | what was he doing
+2 ~ That sounds so unfair. You did the whole thing yourself. | That's a lot of work to do by yourself and then have him waltz in and get all the credit. No wonder you're upset. It's not really about the blender, huh? | Sounds like you did all the work and he got the credit. That happens in every family. | Five in the morning, soup, cake, all the chairs, and he walks in with one balloon. I'd be upset too, did anybody even help you set up? | It sounds like you did all of that yourself and nobody helped. I'm sorry. | Before we get to the blender, I just wanna say that's a lot of work for one person. | you did all of it by yourself | that's a lot of work for one person | you made the soup and the cake and everything | nobody helped you?
+3 ~ I'm sorry. I hope somebody thanked you. | Maybe she just doesn't see him much. But I bet she knows who did all of it. | Your mom's lucky to have somebody who'd do all that for her. | i'm sure your mom knows it was you | your mom's lucky to have you | did she at least say thank you | she knows who did the work
+4 ~ Was it at least a nice balloon? | what kind of balloon was it | what did the balloon say | was it a birthday balloon
+CUSTOMER annoyed: One! And everybody's like, oh, look, he brought a balloon!
+~ He brought one balloon? After you did all that? | one balloon lol wow | one balloon lmaooo thats wild | just one balloon? | one balloon, wow | seriously, a balloon | that's all he brought? | He brought ONE balloon? After you did all that? I'm so sorry. Let's get you a new blender right now.
+CUSTOMER annoyed: He's been like this his whole life! He's fifty-four years old!
+~ Your brother sounds useless, honestly. | Does your brother usually leave everything to you? | tbh ur brother sucks | your brother sucks | your brother sounds awful | is he always like that | what a jerk
+CUSTOMER annoyed: I'm getting to the blender! I'm telling you what happened!
+~ Okay, I hear you. Let's take care of the blender first. | Let's take care of the blender so there's one less thing on you. | Ma'am, I can't do anything about your brother, I just need to see the blender. | let's get back to the blender | can we talk about the blender | i can't help you with your brother | ok but what about the blender | Ma'am, I can help with the blender. I can't help with your brother
+CUSTOMER hurt: She had a great time! With him!
+~ Did your mom have a good time, at least? | did your mom have fun | did she enjoy it at least | was your mom happy
+CUSTOMER hurt: She never even got to try it! It's her favorite soup!
+~ Did your mom say anything about the soup? | What did your mom say about the soup? | what did your mom say about the soup | did she like the soup | did your mom get any soup
+* She shakes her head.
+CUSTOMER hurt: He didn't get up once! Not one time!
+~ lean on the counter and let her get it all out | Oh. That's really hard, I'm sorry. | nod and keep listening | just listen | nod | i'm sorry, that's hard | let her talk
+* She looks at the chair, and she doesn't sit down. She just holds on to the back of it.
+~ i pull out a chair and get her to sit down | get her a chair | ask her to sit down | do you want to sit
+CUSTOMER tired: Good luck. He never paid me back for the chairs, either.
+~ I'm sending your brother the dry cleaning bill. | make your brother pay for it | send him the bill | your brother should buy you a new one
+
+? She's eleven days too late to return it, and the thing blew up on her. What do you tell her?
+1 ~ It's past the return window, but it's broken, so let me check the manufacturer warranty. | I can't do a refund on the date, but that lid's snapped. I'll get you an exchange or a warranty claim. | Let me call the manufacturer with you right now, it should be under warranty. | The arrow's snapped off, so that's not a change of mind. Let me call the manufacturer about the warranty. | the warranty should cover it | let me call the manufacturer | i'll file a warranty claim | the company has to pay for that
+2 ~ I'm gonna make an exception and take it back. | ok dont tell my boss. im just gonna refund it | Return window's closed, but a broken product isn't a return. I'm calling it defective. | take the blender and start filling out a defective item form | i take the receipt and process the return anyway | i'll give you your money back anyway | i'm making an exception | forget the thirty days, here's your refund | just do the refund
+3 ~ I can't do a return, but let me call my manager and ask. | get on the phone and call my manager at lunch | You're past the thirty days, I won't pretend you're not. But that little arrow snapped clean off, so let me wait for my manager and go to bat for you. | let me ask my manager | i'll call my boss | i have to check with my manager | wait here till my manager's back
+4 ~ i can give you store credit | how about a gift card | i'll put it on a store card
+5 ~ I'm sorry, it's thirty days. I can't take it back. | I'm really sorry, it's past thirty days. I don't think I can. | I'm sorry, it's past thirty days, so I can't take it back. | sorry, it's too late | i can't take it back | it's past thirty days | no refunds after thirty days
+CUSTOMER suspicious: Okay, so what does that mean? Am I getting my money or not?
+~ ill take care of it dont worry | This isn't a change-your-mind return, it's a defective product. I can't promise a refund yet, but I'm not sending you out of here with nothing. | Don't look at the sign. The sign doesn't know what you've been through. | It blew up on you, that's not you changing your mind. I'm gonna find a way to make this right. | I can't do a normal return after thirty days, but let me see what else I can do, because this thing is defective. | ngl ur 11 days over but imma see what i can do | let me see what i can do | i'll figure something out | don't worry, i'll take care of it | i'm gonna make this right
+CUSTOMER tired: It was fine! I locked it, I heard it click, and then it blew up!
+~ Did the arrow snap off before or after it blew up? | Did the lid fly off the first time you used it, or had it been working fine? | Was the lid locked when you turned it on? | was the lid locked | was it broken before | how many times did you use it | did you use it right
+CUSTOMER tired: My bank? No. I've talked to enough people today.
+~ Did you pay with a credit card, because they might cover it? | did you pay by card | your credit card might cover it | call your bank about it
+CUSTOMER tired: So is that a no?
+~ I really wish I could make this right for you. | i wish i could help | i'm so sorry about all this | i really want to help you
+CUSTOMER annoyed: I don't want your money. I want the store's money.
+~ I'll buy it off you myself, and you can get your brother to pay me back. | i'll pay for it myself | i'll give you cash out of my pocket | i'll buy it from you
+
+? She's about to walk out with a broken blender and no money. What do you do?
+1 ~ come around the counter and take the bag from her before it drips more | step around the counter and take the dripping bag for her | carry the bag for her | take the bag, it's dripping | let me help you to your car
+2 ~ Forget it, I'll give you the refund. | wait dont go lemme try something | wait wait come back i got an idea | Forget the sign, give me the blender. | wait, come back | stop, i'll give you the refund | hold on, i changed my mind | ok forget the rule, you get your money
+3 ~ I'm really sorry, I know that's not what you wanted to hear. Give me your number and I'll talk to my manager when he's back, because this shouldn't have happened to you. | leave me your number | i'll call you tomorrow | give me your phone number and i'll ask
+4 ~ Ma'am, I'm really sorry. I wish I could do more. | I'm sorry, that was a lousy way to say it. You did a beautiful thing for your mom. | I'm really sorry, and I hope your mom had a good birthday anyway. | i'm really sorry | sorry i couldn't help | tell your mom happy birthday
+CUSTOMER tired: I'm not waiting for one more person. I've been here an hour already.
+~ Wait, hold on. Let me call my manager. | Don't walk out yet. My manager's back from lunch soon, and a lid that flies off isn't the same as a tent somebody camped in all summer, so let me ask him. | I can't refund it, but I can write down what happened and ask my manager when he's back. | let me ask my manager | wait for my manager | i'll talk to my boss when he's back | my manager can fix this
+CUSTOMER tired: I called the company this morning. It's a recording.
+~ Hang on, there might be a warranty from the company. Let me help you file it. | Hang on, sit tight. A broken lid's a warranty problem, and I'll help you file it. | Here's the manufacturer's number, and I'll write them a note with your receipt. | Wait, hang on. It broke, so that's a warranty thing, let me call the company for you. | call the manufacturer | it should be under warranty | i'll help you file a warranty claim | here's the number for the company
+CUSTOMER cold: I don't want to buy anything else here.
+~ Can I at least give you store credit? | wait dont go lemme give u a gift card or smth | i can give you store credit | take a gift card | how about a coupon
+CUSTOMER tired: And then what? I come back and tell it all over again?
+~ Do you wanna leave the blender with me so I can see what I can do? | Can you come back after lunch? | leave it here with me | come back later | can you come back tomorrow | let me keep it and look into it
+* You put a second bag around the first one. It drips a little less. She's still holding it.
+~ i come around the counter and get her a new bag so it stops dripping | get her a new bag | give her a dry bag | put another bag around it
+* You look at the next person in line, and he looks at her. She's still standing there with the bag.
+~ I watch her leave and call the next person up. | let her go | next please | don't say anything | help the next customer
+CUSTOMER numb: She lives with me. She's at home looking at the ceiling.
+~ Is your mom still in town? How's she doing? | how's your mom | where's your mom now | is your mom doing okay
+CUSTOMER annoyed: No, I don't have the box. Who keeps the box?
+~ Do you still have the box it came in? | do you have the box | where's the packaging | did you keep the box
+CUSTOMER cold: I don't want your money. Put that away.
+~ I hand her twenty bucks out of my own wallet. | give her some cash | pay her out of my own pocket | here's twenty dollars
+* She looks down. Her shoes are pink now, too.
+~ Watch the shoes. | careful, your shoes | it's dripping on you | watch your shoes
+
+? She's got her keys out, and she just kind of said sorry. What do you say?
+1 ~ sounds like you're really mad at your brother | you should tell your brother that | talk to your brother
+2 ~ how was the cake | what about the cake you made | did you get to eat the cake
+3 ~ that was some good yelling | best yelling all week | you're really good at yelling
+4 ~ Don't even worry about it. That's what I'm here for. | I'm just glad I could help. Drive safe. | its all good have a good one | all good lol drive safe | Oh, it's okay. Really. | np lol u were fine | it's ok, have a good day | no problem | all good, take care | don't worry about it, bye
+CUSTOMER embarrassed: Still. You're just doing your job, and I'm yelling at you about beets.
+~ It's okay. You had a really bad weekend. | Don't you apologize, you've had a week. Go wash those glasses. | You were pretty loud, but I get it. | Hey, after soup on the cat and one balloon, you were allowed to yell at somebody. I'm just glad I was the one standing here, and tell your mom happy birthday. | No need to be sorry. You worked really hard for her and it went sideways. | Don't be sorry, you had every reason to be upset. | It's okay. After the weekend you had, I'd have yelled too. I hope you get some rest. | i would've yelled too | you had a bad day, i get it | you don't have to be sorry | you had every right to be mad
+CUSTOMER warm: I'll tell her. She's gonna love that.
+~ No worries. I hope your mom had a happy birthday. | Tell your mom happy birthday from me. | tell your mom happy birthday | say hi to your mom | happy birthday to your mom
+CUSTOMER amused: My brother? He'd forget.
+~ You don't have to apologize, I'd be yelling too. Next time make your brother bring the cake. | Next year make your brother do the soup. | let your brother cook next time | make your brother do it next year | your brother can bring the soup next time
+CUSTOMER tired: Oh, the ceiling. I'm gonna be up on a ladder till Friday.
+~ Do you have somebody at home who can help you clean that ceiling? | Did anybody ever help you clean the ceiling? | who's cleaning the ceiling | did the ceiling come clean | is somebody helping you clean up | good luck with the ceiling
+* She takes it and says thank you, and then she just stands there for a second.
+~ smile and hand her a wad of napkins for the road | Here's your refund slip, and take these wipes for your coat. | smile and hand her the receipt | i hand her a clean bag for her coat and smile | give her the receipt | hand her some napkins | smile and give her a clean bag | here, take some wipes
+CUSTOMER embarrassed: Me? Yeah, no, I'm fine. I'm just tired.
+~ Are you gonna be okay? Sounds like your brother's still on your mind. | Are you gonna be okay getting home? | are you ok | are you gonna be alright | can you drive | how are you doing
+CUSTOMER embarrassed: I know. I know. I got it all over your desk, too.
+~ You should be sorry, you got beet juice all over my desk. | you should be sorry | that was really rude | you made a mess | you can't talk to people like that
+
+? She's got her answer about the blender, and she's still standing there with a pen. What do you say?
+1 ~ i should've just given you the refund | i'm sorry about the money | i should've paid you right away
+2 ~ I'm sorry I let you down, that's not what I wanted at all. | i'm sorry, i didn't listen | you're right, i messed up | i should've listened to you | sorry, i was bad at this today
+3 ~ Sure, here's the comment card. | hand her a form and keep smiling | slide the complaint form across the counter | i hand her the form and hold the clipboard for her | Sure, I'll help you fill it out. How do you spell my name, you wanna check the tag again? | give her the form | here's a complaint form | sure, fill this out | here's the form and a pen
+4 ~ Oh. Okay. Did I do something wrong? | wait me?? what did i do | You've got every right to. I just want to know what bugged you so I can do better next time. | bruh what did i do | Oh. Um, did I do something wrong? | Tell me what went wrong and I'll fix it right now, before you write anything. | What'd I do that upset you? | That's fair. What did I do that bothered you, so I can understand it? | wait me?? what did i do lol | what did i do wrong | me? why me | what did i do to you | tell me what i did
+CUSTOMER cold: I don't want to talk to him. I want to write it down.
+~ You can talk to my manager, he's right there. | Great, he's right over there. He loves paperwork. | You've got every right. Here's the manager's card, spell my name right. | Well, that'd be my manager, the guy who just signed your form without reading it. My name's right here on the tag, so what are we putting down? | You're welcome to complain, here's the manager's name. I was just trying to get it approved. | talk to my manager | my manager's over there | i'll get my boss | here's my manager's name
+CUSTOMER cold: It's not about the waiting.
+~ I'm sorry you had to wait so long. You can write it down. | That's fair, you had to wait half an hour. I'm sorry it took so long. | sorry you had to wait | i'm sorry it took so long | sorry about the wait
+CUSTOMER cold: I'm gonna say exactly what happened.
+~ What are you gonna say about me? | what are you gonna write | what are you going to say about me | is it gonna be bad
+CUSTOMER cold: That was about the blender. This is about you.
+~ Go ahead. I got you your money, didn't I? | Did you not get your money back? | but i helped you | you got what you wanted | didn't you get your money | i did everything i could
+CUSTOMER furious: Excuse me? Every store takes complaints!
+~ Nobody, we don't take complaints here. | you can't complain about me | we don't do complaints | there's nobody to talk to | no
+CUSTOMER cold: My brother's got nothing to do with this.
+~ Are you gonna put the brother in there too? | this is about your brother | are you mad at me or your brother | is your brother in there too

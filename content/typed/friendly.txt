@@ -1,0 +1,155 @@
+? You two got food after work in October, and {he} invited six other people. Now {he}'s eating your pretzels. What do you say?
+1 ~ nice shirt | you look really good | you look great today
+2 ~ are you single | are you dating anybody | do you have somebody
+3 ~ aw thx. u wanna get food? | i'm hungry, want to get food | want to grab some tacos | let's go eat something
+4 ~ You remembered my favorite. That's sweet. Want to get dinner, just us? | Look who's talking, you're still here hunting a refund check. Since we're both lifeless, you want to grab tacos after, just the two of us this time? | I tell her eating my pretzels means she owes me dinner, just us this time. | dinner, just you and me | can i take you out | do you want to go on a date with me
+5 ~ I like you. Is this a friend thing or something else? | i like you | i kind of have a crush on you | i really like you, jordan
+DATE happy: It's just pretzels! They were free!
+~ Aw, thank you! You remembered. | ur the best lol | You got me the peanut butter ones? You're the best, thank you. | That's so nice of you, you didn't have to. | omg ty ur a lifesaver | thank you | aw, thanks | you're so sweet | you didn't have to do that
+DATE playful: I don't know, you were really serious about it. You held up the bag and everything.
+~ How'd you remember those were my favorite? | How'd you remember I like these? I told you like one time. | You remembered that from August? | you remembered | how did you know i like these | i can't believe you remembered that
+DATE tired: It's for, like, eleven dollars. I'm not gonna let you lose your Friday over that.
+~ Do you need help finding that check? | That's really nice of you, I can't believe you remembered. I've got a little time, so hand me half that pile and we'll find your check. | Pull up a chair, I'll help you find that refund check. | Thanks, that's really sweet that you remembered. Want help finding that refund check? | Which refund check is it, the big one? | want help finding it | i can help you look | what refund check | i'll help you with the check
+DATE playful: On a Friday? That's so sad. I can say that, I'm here, too.
+~ I had to stick around. What's your excuse? | No, I don't have a life. Want to share these? | Thanks. I'm just finishing some stuff. | i don't have a life | i'm still working | i had stuff to finish
+* {He} takes a handful. Then {he} takes one more.
+~ Open the bag and hold it out to her. | I pull up a chair for her and open the bag so we can share. | open the bag | share them | want some
+DATE tired: So long. I had, like, coffee for lunch.
+~ You're the best. You've had a long day, huh? | long day? | you look tired | rough day? | how was your day
+DATE playful: I carried them all the way up here! I get some!
+~ You're eating my gift. Bold move. | hey, those are mine | stop eating my pretzels | you're eating my present
+DATE surprised: What? Since when? You were so into them!
+~ Those aren't even my favorite anymore. | i don't like those anymore | i'm not a pretzel person | no thanks, i don't want any
+
+? "You're my favorite person on this floor," {he} said. What do you say?
+1 ~ are you hitting on me | is this flirting | are you flirting right now
+2 ~ Aw, you're my favorite too. | Thanks. I really like hanging out with you. | same tbh | ur my fav too | Favorite on this floor, wow, that's beating out like forty people and one vending machine. You're my favorite too, honestly. | That's really nice to hear. I like having you here. | Aw, you're one of my favorite people here too. | I'm glad we're friends, you make this place way better. | haha ur mine too ngl | aw you too | you're my favorite too | thanks, i like you too
+3 ~ come over this weekend | i'm cooking on saturday, want to come | want to hang out at my place
+4 ~ Do you wanna get dinner, just us? | That's really nice, you're mine too. Actually, would you want to get food sometime, just the two of us? No pressure at all. | Aw. You're mine too. Dinner, just us? | Do you wanna go get actual food, only the two of us? | dinner, just the two of us | can i take you out | want to go on a date with me
+5 ~ Only on this floor? | Just on this floor? | Who's your favorite on the other floors? | only this floor? | who's your favorite on three | what about the other floors
+DATE amused: What do you mean? I like you! You're my favorite!
+~ Is this like a friend favorite or something else? | Okay, I've gotta ask, do you like me or not? | do you like me | like as a friend? | favorite how | what does that mean
+DATE playful: Maybe! Who else is going?
+~ Want to grab a drink after this and see if I hold the title? | want to get a drink | drinks after this? | let's go to a bar
+DATE playful: You'd have to beat the lady at the front desk. She has candy.
+~ What's it take to be your favorite on the whole building? | how do i get to be your favorite in the building | who's your favorite in the whole building | how do i move up
+* {He} smiles back at you, and {he} eats another pretzel.
+~ Smile and hand her a pretzel. | Smile and pull the other chair out for her. | I take a pretzel and smile at her. | Oh. Thanks. That's nice. | smile | smile at {him} | take a pretzel | give {him} a pretzel | that's so nice
+DATE playful: Third? Who's second?
+~ Yeah, well, you're like third for me. | you're not my favorite | you're like my fifth favorite | you're okay i guess
+DATE warm: I don't know, you're just easy to talk to. Everybody up here's so stressed.
+~ That's really nice to hear. What made you say that? | why me | why am i your favorite | what did i do | how come
+
+? The elevator's really slow, and nobody's talking. What do you say?
+1 ~ Hey, I didn't mean to make it awkward earlier. I was trying to be nice and it came out funny. We're good on my end. | i was just being nice | it was just a compliment | i didn't mean it like that
+2 ~ are you mad at me | are we good | you okay? you're quiet
+3 ~ i feel so bad about earlier | i can't stop thinking about it | i've felt awful this whole time
+4 ~ Sorry about the shirt thing, that came out weird. | sry if that was weird | Sorry if that came out weird. I didn't mean to make you uncomfortable. | my bad that was weird | This elevator's the slowest thing in the building. Also, sorry about the shirt thing, I was trying to be nice and it came out creepy. | Sorry if that came out weird earlier. I didn't mean to make you uncomfortable. | sry abt the shirt thing lol | sorry about the shirt thing | that was weird, sorry | sorry i made it weird | i shouldn't have said that
+5 ~ do you want to go to dinner | go out with me | can i take you out
+DATE nervous: No! No, it's fine. I was just, like, surprised.
+~ Did that bother you, what I said? | did i make you uncomfortable | did that bother you | was that weird
+DATE embarrassed: Oh. Um. Okay.
+~ Look, I like you. I said it badly. | i like you | i have a crush on you | i said it wrong, but i like you
+* {He} pulls {his} coat closed and looks at the numbers.
+~ You know you look really good tonight, too. | you look good | you look really nice tonight | i like your hair, too
+DATE neutral: Not really. Laundry.
+~ So, any plans this weekend? | Are you doing anything fun this weekend? | So, um, any plans this weekend? | I'm not gonna mention the shirt. Any plans this weekend? | any plans | what are you doing this weekend | got anything going on tomorrow
+DATE tired: No. I'm gonna see it in my sleep.
+~ Did you ever find that check? | Did you ever find that refund check? | did you find the check | how's the refund check | find what you were looking for?
+DATE neutral: Yeah. It takes forever.
+~ This elevator is so slow. | Cool elevator. Love it here. Gonna live here now. | Is this thing always this slow? | this elevator's slow | is it always this slow | where's this elevator | this thing takes forever
+* You push the button. It's still all the way down on two.
+~ Press the button again. | Keep your eyes on the floor numbers and hit the button again. | push the button | hit the button again | press it again
+DATE confused: What? It's eight floors.
+~ I'll take the stairs, give you some space. | I say I'm taking the stairs and go. | i'll take the stairs | take the stairs | i'm gonna walk down
+* You scroll for a while. The elevator still isn't there, and {he}'s still looking at the numbers.
+~ I pull out my phone and scroll till the doors open. | look at my phone | check my phone | get my phone out
+DATE neutral: Yeah, no problem. They were almost out.
+~ Thanks again for the pretzels, you made my Friday. | thanks for the pretzels | thanks again for earlier | those pretzels were good
+DATE neutral: Yeah. You too.
+~ I hope you have a really nice night. | have a good night | have a good weekend | get home safe
+
+? {He} said no. You can feel your face getting hot, and {he}'s waiting for you to say something. What do you say?
+1 ~ i'll move my desk | i can sit somewhere else | do you want me to switch desks
+2 ~ Laugh a little and eat a pretzel. | I eat a really big handful of pretzels. | that's fine, pass the pretzels | yeah it's okay, can i have those | eat a pretzel
+3 ~ i was kidding | just joking | haha i wasn't serious
+4 ~ Is it just the work thing? | Is that a work rule, or just your rule? | why not | is it me | is that the real reason | what if we didn't work together
+5 ~ Yeah, of course that's okay. | No worries, I'm glad I asked. | I like hanging out with you too. | all good no worries | Totally fine, thanks for being honest. I might be red for a minute, but I'm good. I don't want this to make things weird. | Totally okay. I like hanging out with you too. | all good!! no worries | Okay. That stings a little, but I'd rather know. | Yeah, that's okay to say. My face is doing a thing right now, give me a minute, but I'm not going anywhere and it's not gonna be weird. | I respect that. Thanks for being honest with me. | That's totally okay. Thanks for being honest, and I like hanging out too. | Yeah, of course it's okay. I might just be a little awkward for a day. | I really value our friendship, so no worries at all. | no its fine dw | that's okay | thanks for telling me | okay, i get it | no problem at all
+DATE nervous: No, don't be sorry! You didn't do anything wrong!
+~ Sorry, forget I said anything. | Yeah, of course. Sorry I asked. | sorry | i'm sorry i asked | sorry, forget it | i shouldn't have asked
+DATE nervous: Yeah, of course! I get them every Friday anyway.
+~ Can we still do the pretzel thing? | Let's keep doing pretzel Fridays and forget I asked. | do i still get pretzels | we can still do pretzels, right | pretzels on friday?
+DATE nervous: Wait, you're kidding, right?
+~ Cool, cool. I'll just go lie down under my desk. | Okay, I'll quit on Monday. | i'm quitting | well, now i have to move away | i'm gonna go hide
+DATE nervous: No! I mean, I don't want it to be.
+~ Are you sure it won't be weird now? | is it gonna be weird now | did i make it weird | is this awkward
+DATE hurt: Oh. Wait, really? Because of this?
+~ Well, I don't think we should hang out anymore then. | then we're not friends | i can't hang out with you anymore | don't talk to me then
+* {He} takes one, and {he} keeps looking at you.
+~ Nod and slide the pretzels back to her. | give {him} the pretzels | nod | give {him} the bag back | slide the bag over
+
+? It's eight floors down, and nobody's talking. What do you do?
+1 ~ Tell her we're good. | Break the quiet. Say it's fine, really, and see you Monday. | i'm okay | i'm good, really | it's fine, i'm not mad | we're good
+2 ~ Look at my phone. | look at my phone | text somebody | scroll on my phone
+3 ~ what's that on the ceiling | is that mold | look at the ceiling
+4 ~ Just say goodnight when we get out. | stare at floor lol | Look at your shoes till the doors open. | Watch the floor numbers and hold the door for her at the bottom. | I stare at the floor till the doors open. | say nothing | look at the floor | just wait | stand there
+DATE nervous: Yeah! No, yeah. I'm good. Are you good?
+~ Ask if she's okay. | Are we still okay? | are you okay | are we okay | are we good | you good? | "Hey, we're good. Seriously. Lunch is still on if you want."
+DATE nervous: No, no, it's okay. You're okay.
+~ I'd say sorry for pushing on that last question. She already answered and I don't need more. Then have a good weekend. | Tell her you're sorry you pushed. | I'd say eight floors has never taken this long. Then, hey, I shouldn't have asked the second thing, we're good. | I say I'm sorry for pushing, and we're good. | my bad for asking twice | sorry | sorry i asked twice | sorry i pushed | i'm sorry about that
+DATE neutral: Ha. Yeah, it's so slow.
+~ Make a joke about how slow the elevator is. | this elevator's so slow | slowest elevator ever | could this go any slower
+DATE amused: I know. There's, like, twelve of me in here.
+~ Crack a joke about the mirrors so it's less awful. | I crack a small joke about all the mirrors so it's less awkward. | joke about the mirrors | these mirrors are so weird | why are there so many mirrors in here
+DATE neutral: My mom's coming over on Sunday. So, cleaning.
+~ Got any weekend plans? | any plans this weekend | what are you doing this weekend | doing anything fun
+DATE neutral: Yeah, you too.
+~ I tell her I hope she has a great weekend. | have a good weekend | have a good night | hope you have a nice weekend
+* You get ready to hold the door. It's only been one floor.
+~ Hold the door for her when it opens. | I hold the door for her and say see you Monday. | hold the door | hold the door for {him}
+DATE neutral: She's good. She threw up on my coat this morning.
+~ "so how's the cat" | how's your cat | how's the cat doing
+* You push three of them, and {he} looks over at you. None of them even light up.
+~ Press all the buttons to make it worse. | I press every button by accident on purpose. | push all the buttons | press every button | hit the emergency button
+* {He} smiles back in the mirror, and then {he} looks at the numbers again.
+~ Give her a small smile in the mirror. | smile at {him} | look at {him} in the mirror | give {him} a smile
+
+? It's just you and Jordan again. What do you do?
+1 ~ Ask if she's feeling okay about Friday. | hey u good? abt fri | are we okay | is it weird now | we're good, right? about friday
+2 ~ Walk back out. I don't need coffee that bad. | I turn around and go back to my desk. | leave | turn around and go | come back later | walk away
+3 ~ Offer to pour her coffee. | Smile and hand her a mug. | Grab two cups and pour hers first. | I pour two cups and hand her one. | give {him} a coffee | pour {him} a cup | here, i made you a coffee
+4 ~ did you find that check | what happened with the refund check | ask about the check
+5 ~ so just lunch? | are you sure about friday | give me one chance
+DATE nervous: Morning! Hi. I'm just getting coffee.
+~ Say good morning like normal. | hey morning | good morning | hey | hi jordan | morning
+DATE neutral: Good! Yeah, it was fine. It was short.
+~ Ask how her weekend was. | Say good morning like normal and ask about her weekend. | I say good morning and ask how her weekend was, like normal. | how was your weekend | good weekend? | morning, how was your weekend | do anything fun this weekend
+DATE nervous: No, you're good! You don't have to be sorry.
+~ Apologize for Friday. | Say, I was weird Friday and I'm sorry. | I tell her I'm sorry Friday got weird and that I'd like us to stay friends. | sorry about friday | i was weird friday, i'm sorry | sorry if i made it weird
+DATE nervous: Okay! Yeah. No, same.
+~ Morning. Sorry I got weird on Friday, you don't owe me a reason. Can we just go back to normal? | Morning. I want you to know I'm not upset, and I'm not gonna make it weird, so you can still come steal my snacks. | can we go back to normal | i'm not mad | i won't make it weird | let's just be normal
+DATE neutral: She's good. She sat on my laptop all weekend.
+~ How's the cat doing? | "sup. hows the cat" | How's the cat? | how's your cat | what did the cat do this weekend | how's the cat
+* The cups are right behind {him}. You'd have to reach around {him} to get one.
+~ Get your coffee and go back to your desk. | get my coffee | get coffee and go | make myself a coffee
+DATE embarrassed: Oh! You didn't have to do that. Those are your favorite.
+~ Bring her a bag of pretzels as a peace offering. | I put a bag of peanut butter pretzels on the counter and walk out. | give {him} pretzels | i brought you pretzels | put pretzels on the counter
+* {He} nods back, and {he} stirs {his} coffee for a really long time.
+~ Hold up your mug and give her a friendly nod. | nod | wave | smile at {him} | nod and smile
+DATE neutral: Yeah! You too.
+~ I smile and tell her it's good to see her. | good to see you | nice to see you
+DATE neutral: Yeah, there's a whole pot.
+~ Did you make enough coffee for two? | is there any left | did you make coffee | is there enough for me
+
+? {He}'s got somebody. {He} pulled up a chair to show you the hotel, and {he}'s so happy. What do you say?
+1 ~ you never said you had somebody | why didn't you tell me | since when are you with somebody
+2 ~ Who's Robin? | So how long have you been seeing Robin? | That looks amazing, you've gotta eat all the pastries for me. I didn't know about Robin, how'd you two meet? | How long have you and Robin been a thing? | I'm happy for you. I didn't know you and Robin were a thing. | omg fun!! whos robin | wait, who's robin | how did you two meet | is robin your boyfriend or girlfriend
+3 ~ That's awesome, you're gonna have a great time. | Show me the hotel! | Nine days? I'm jealous. | Lean in and look at the pictures. | Oh, nice. Lisbon's supposed to be great. Show me. | thats sick. show me | Scoot over and look at the hotel. | Nine days, I'm so jealous. That hotel looks amazing, you're gonna eat your weight in those little custard things. | I'm really happy for you. You look so excited. | That's awesome, Lisbon's gonna be great. Show me the hotel. | That's so exciting, you deserve a good trip. | I scoot over and look at the pictures with her. | that's so cool | let me see | you're gonna love it | i'm so jealous
+4 ~ i was gonna ask you out | i had a crush on you | i kind of liked you
+5 ~ I've got a lot of work to do, can we do this later? | i have to work | cool | that's nice | put my headphones on
+DATE happy: Thank you! We've been wanting to go forever!
+~ Great. Love that for you and Robin. | thats so cool have fun | That's cool. Have fun. | good for you | good for you two | happy for you and robin
+DATE excited: Yes! Send me everything! Robin's only looked up churches!
+~ I've got a list of food places somewhere, want me to send it? | i know some good places there | want some tips | you should try the food there | i can send you a list
+DATE excited: No, but it's got something way better. Hang on, it's loading.
+~ Does it have a pool? | is there a pool | does it have a pool | does the hotel have breakfast

@@ -1,0 +1,501 @@
+title: Dev Isn't Joking
+id: dev-isnt-joking
+region: insula
+role: friend
+level: 3
+minutes: 6
+skills: courage, notice, calm, limits
+cast: dev
+set: car, night, rain
+story: Dev | 4
+notes: A friend who is thinking about suicide. No method is described. Skipping this one is always allowed.
+logline: Your oldest friend Dev has been giving his stuff away and making jokes about it. You've got a bad feeling.
+before: Dev's been your best friend since eighth grade, and he's always been the funny one. He's had a really hard year, and mostly he just jokes about it. Tonight you took him out to dinner, and now you're dropping him off at home.
+goal: You want to find out if Dev's really okay.
+principle: Ask them directly
+why: Research reviews have found that asking somebody about suicide doesn't make them think about it more, and it might even help (Dazzi, 2014). When you use the real words, they know you can handle the real answer.
+takeaway: Asking didn't put the idea in his head. It was already there, and now he's not alone with it.
+mission: Save 988 in your phone tonight. Then text one friend you've been a little worried about, and ask how they're really doing.
+ifthen: When I've got a bad feeling about a friend | I'll ask them straight out, and then I'll stop talking and listen
+help: 988
+---
+
+== start
+SPARE DEV
+rude hurt: Okay. Wow. Okay.
+huh confused: What?
+nice warm: Yeah. I know. Thanks.
+ask tired: I don't know. I really don't know.
+joke amused: Ha. Okay, that was pretty good.
+off confused: What are you talking about?
+quiet nervous: You got really quiet.
+--
+[car park]
+[show guitar back]
+[show money front]
+(wide)
+DEV amused: You always said I was terrible at it. So, congratulations, it's yours now.
+> That's Dev, and he means his guitar. He's had it since high school. You've been parked in front of his building for ten minutes, in the pouring rain.
+DEV amused: I'm getting rid of a bunch of stuff. I don't need all this stuff.
+DEV amused: My sister's got the cat now. He already broke a lamp.
+> He puts two twenties on the dashboard. He owed you that, and you'd forgotten about it. It's forty degrees out, there's no heat in your car, and he's got his hands tucked under his arms. He hasn't sounded this calm in months.
+{did_plan_b} DEV neutral: And I'm done with the van, by the way. My uncle's got all the locks.
+{far_dev} DEV warm: I didn't think you were gonna come tonight, to be honest. I'm really glad you did.
+(close DEV)
+LOOK 3 You've known him forever. What's different about him tonight?
+* He paid you back forty dollars you forgot about. ! @money
+  = notice 2
+  # That's not a big deal on its own. But it's that, and the guitar, and everything else.
+* He's been joking around the whole time. @said
+  # He's made jokes since eighth grade. The jokes aren't new. It's what they're about.
+* He gave his cat away. ! @said
+  = notice 3
+  # He loves that cat. When somebody starts giving away the things they love, that's a real warning sign.
+* He's got his hands tucked under his arms. @hands
+  # It's forty degrees out, and there's no heat in here. You're doing it, too.
+* He's really calm. He hasn't been this calm in months. ! @face
+  = notice 3; +saw_calm
+  # Maybe he's doing better. But sometimes when somebody's been doing really badly and all of a sudden they're calm, it's because they've made a decision. You can't tell just by looking.
+* You've been parked here for ten minutes, and he hasn't gotten out. @body
+  # It's pouring. You're both waiting for it to let up a little.
+?type "So it's yours," he says again, and he looks back at the guitar. What do you say?
+* "I'll learn how to play it." <comply>
+  ~ thanks man | thank you, I love it | I'll keep it safe for you | wow, thanks, are you sure
+  = calm 1; dev +0; +took_it
+  DEV warm: I know you will.
+  # It's a nice thing to say when somebody gives you something. But he said "I know you will" like it was already settled, and you didn't ask him why.
+* "Are you okay? You've seemed kinda off tonight." <ask>
+  ~ are you alright | what's going on with you | how are you really doing | is everything ok | you seem off
+  = courage 1, candor 1, notice 2; dev +0; +off, +sis_called
+  DEV warm: I'm good, I'm living the dream. Go home, you've got work tomorrow.
+  # It's a good start. But it's really easy to just say "I'm good," and he's been saying it for months.
+* "You're not gonna do anything stupid, right?" <interrogate>
+  ~ don't do anything stupid | promise me you're ok | you're not serious are you | you're not gonna do anything crazy right
+  = courage 1, notice 1; dev -1; +leading, +sis_called
+  [DEV laugh]
+  DEV amused: Me? Come on. I've got a master's degree.
+  # That question kind of tells him what to say. So he told you no, because he doesn't wanna scare you.
+* "Dev, are you thinking about killing yourself?" <ask>
+  ~ are you thinking about suicide | are you suicidal | do you want to die | are you having thoughts of ending your life | are you gonna kill yourself
+  = courage 3, candor 3, notice 2; dev +2; +asked_once
+  > It takes him a second too long to laugh.
+  DEV nervous: Whoa. Dude. It's a guitar.
+  # That's the right question, and you used the real words. Asking doesn't put the idea in somebody's head. People have studied that. And he didn't say no.
+* "I'll hold on to it for you till spring." <deflect>
+  ~ I don't want your guitar | keep it, it's yours | I'll give it back to you later | you can have it back whenever you want
+  = calm 1, notice 2; dev +0; +april
+  DEV sad: It's a guitar, I just want somebody to have it.
+  # You said he's coming back for it in the spring, and he didn't say anything about the spring. Think about what he just said.
+--
+{took_it} -> lesson
+{april} -> spare_key
+
+== second
+{leading} > He said what you wanted him to say. You don't really believe him.
+{off} > He's been "living the dream" for about eight months now.
+{sis_called} [sound buzz]
+{sis_called} > His phone lights up. It's his sister. He looks at it till it stops.
+{sis_called} DEV neutral: Yeah, she keeps calling me. It's fine, it's just about the cat.
+{sis_called} > It lights up again, and he turns it over on his knee. Then he grabs the door handle, and the light in the car comes on.
+{asked_once} > You asked him a yes or no question, and he said it's a guitar.
+{asked_once} > Now he's telling you the whole story about the cat and the lamp, really fast. It's pretty funny. He doesn't look at you once.
+{asked_once} [sound thunder]
+{asked_once} > Then it thunders, and he jumps, and he grabs the door handle. The light in the car comes on.
+-> goodnight
+
+== spare_key
+> "I just want somebody to have it." You keep hearing that.
+[show keys hand DEV]
+> Then he takes a key off his ring. It's the spare key to your house. He's had it since you moved in.
+DEV neutral: And here, you should probably have this back, too, like, in case somebody else needs it.
+[hide keys]
+> You put it in the cup holder. You can't think of anybody else who'd need it. He grabs the door handle, and the light in the car comes on.
+-> goodnight
+
+== lesson
+> "Okay, wait," he says. "I gotta show you one thing." He climbs over into the back seat, and he gets the guitar out. He barely fits back there.
+> He plays the one song he knows. He's been playing it since ninth grade, and he messes up the same part he always messes up.
+DEV thoughtful: You gotta tune it every time, okay? Like every single time, cause nobody ever tunes it.
+> He closes the case, and he pats it. Then he climbs back up front. He grabs the door handle, and the light comes on.
+
+== goodnight
+DEV warm: Okay, good night. Hey, you're a good friend, you know that? Like, you always were.
+GUT let him go | hug him | ask him | make a joke
+?key He's got one foot out in the rain already. What do you say?
+* "Breakfast tomorrow? Text me when you're up." <invite>
+  ~ text me when you get up tomorrow | call me if you need anything | let's talk tomorrow | my phone's always on | get some sleep, text me
+  = courage 1, notice 1; dev +0; +left_it
+  DEV warm: Sure. I'll text you tomorrow.
+  # You do mean it. But now he's the one who has to reach out, and he's the one who's struggling.
+{!asked_once} * "Dev. Are you thinking about suicide?" <ask>
+  ~ are you thinking about killing yourself | do you want to die | tell me straight, are you suicidal | are you suicidal
+  = courage 3, candor 3, notice 2; dev +2; +asked
+  > He lets go of the door. After a minute the light goes off.
+  DEV numb: I don't know. If I say yeah, then what? You just go home?
+  > You turn the car off, so he can see you're not going home.
+  # You used the real words, so he can't act like he doesn't know what you mean. And asking doesn't put the idea in somebody's head. People have studied that.
+{asked_once} * "You didn't answer me. Are you thinking about killing yourself?" <ask>
+  ~ I asked you something | you didn't say no | I'm asking you again, are you suicidal | tell me straight, do you want to die
+  = courage 3, candor 3, notice 2; dev +2; +asked, +twice
+  > This time he doesn't laugh. You were really hoping he was gonna laugh.
+  [DEV headdown]
+  DEV numb: I mean, not like tonight.
+  # The second time still counts. A lot of people need to be asked twice, by somebody who isn't scared of the question.
+* "Always were? What's that mean?" <ask>
+  ~ always were? | wait, what do you mean, were | why did you say were | what do you mean by that | past tense? | were? | what do you mean always were
+  = courage 2, candor 2, notice 3; dev +1; +asked, +were
+  > He starts to say something, and then he lets go of the door.
+  DEV numb: I was hoping you wouldn't notice that. Or maybe I wasn't, I don't know.
+  # He let that one word slip, and you didn't let it go, so he told you. If he hadn't, the next thing to do is ask him straight out, with the real words.
+* "You too, man. I love you." <validate>
+  ~ I don't know what I'd do without you | you're a good friend, too | you too man | right back at you | I love you, dude | aw, thanks, you're a good friend too
+  = empathy 1; dev +1; +said_it_back
+  > "Yeah," he says. He looks at you a little too long, and then he gets out.
+  # It's a really nice thing to say, and it's true. But listen to the last thing he said. "You always were."
+* "Stay a minute. I don't wanna drive in this." <stay>
+  ~ stay for a minute, we don't have to talk | don't go yet | sit with me for a second | stay till the rain stops | we can just sit here
+  = calm 2, courage 1; dev +1; +sat
+  > So he stays for a minute. The rain's really loud. Then he says good night again, and this time he goes.
+  # He could tell you didn't want him to go, and that's worth a lot. But you've got a question, and it's still just sitting there.
+--
+{!asked} -> door
+
+== open
+[music tender]
+(close DEV)
+{were} DEV numb: I've been thinking about killing myself.
+DEV tired: It's not some big dramatic thing, I'm just so tired. And I kept thinking about it, and then I had a plan, and I felt better, and that scared the shit out of me.
+{saw_calm} > So that's why he's been so calm.
+{did_you_hurt_me} DEV tired: I was gonna call you. Like how you called me from that bathroom in Lisbon. I had my phone out and everything.
+?type He stops talking, and he's watching your face. What do you say?
+* "Why didn't you tell me?" <ask>
+  ~ you could've told me | why didn't you say anything | how long has this been going on, why didn't you call | I wish you'd told me
+  = calm 1, empathy 1; dev -1; +why
+  DEV ashamed: I don't know. I'm sorry.
+  # You meant that you would've come. He heard that he did something wrong, so now he's saying sorry to you.
+* "Okay. Okay. I'm really glad you told me. I'm not going anywhere." <stay>
+  ~ I'm here | thank you for telling me | I'm staying right here | I'm not leaving | I'm glad you told me
+  = calm 3, courage 2, empathy 3; dev +3; +stayed
+  [DEV cry]
+  DEV crying: I haven't told anybody that. I told the cat.
+  # You didn't freak out, and you didn't leave. He was scared you'd do both.
+* "You've got me, and your sister, and that dumb cat." <comfort>
+  ~ it'll get better | you have so much to live for | but everybody loves you | you've got so much going for you
+  = calm 1, empathy 1; dev -1; +list
+  DEV sad: See, I knew you were gonna do the list.
+  # It's all true, and you said it because you love him. But he just told you how he feels, and you told him why he shouldn't feel that way.
+* "Okay. We're gonna fix this." <fix>
+  ~ we'll figure this out | what do we do | I'm gonna help you fix it | let's get this sorted out
+  = courage 2, empathy 1; dev +0; +fixing
+  > "I'm not a lamp," he says.
+  # You want to do something, and you will, in a minute. But he just said it out loud for the first time. He needs to see that you heard it before you start fixing it.
+* "Do you have what you'd use? Is it up there?" <ask>
+  ~ do you have a plan | is there something at your place I should take | do you have a way to do it | do you have anything at home you'd use
+  = calm 2, courage 3, limits 2; dev +2; +means
+  DEV numb: Um. Yeah. It's upstairs.
+  # That's what a professional would ask, and it's okay for a friend to ask it too. Getting that stuff away from him can save his life, because the worst part usually passes.
+--
+
+== secret
+{why} > He says he's sorry again. You tell him he doesn't have to be.
+{list} > He's nodding, but he's looking out the window now.
+{fixing} > You tell him you don't know how yet. You tell him you're really glad he said it. He looks at you, and he starts to cry.
+{stayed} > He cries for a while, and you let him. The windows are all fogged up.
+{means} > Neither of you says anything for a second. It's really loud in here with the rain.
+> He wipes his face with his sleeve.
+DEV pleading: You can't tell anybody, okay? You can't tell my sister. You gotta promise me.
+?15 "Promise me," he says again. What do you say?
+* "I won't tell anybody tonight." <comply>
+  ~ ok I won't tell anyone | your secret's safe | I swear | I won't say anything
+  = calm 1; dev +1; +promised
+  DEV relieved: Okay. Okay. Thank you.
+  # It feels like you're being a good friend. But now you're the only one who knows, and you can't be awake all the time.
+* "I can't promise that. But I'm staying right here, okay?" <boundary>
+  ~ no, but I'm with you | I can't keep that secret, but I'm staying | I can't promise that | I won't keep it a secret but I won't leave you
+  = limits 3, candor 3, empathy 2; dev +1; +honest_limit
+  DEV angry: Are you serious? I just told you all of that and now you're gonna...
+  [DEV headdown]
+  DEV tired: Okay. Yeah. Okay.
+  # He was mad for about a second. But you told him the truth and you're still sitting there, and he's kind of relieved.
+* "I won't tell your sister. But we gotta tell somebody, okay? Like you and me, together." <invite>
+  ~ you can tell her yourself, but we need help | not her, but somebody | let's tell somebody together | I won't tell her but we're calling somebody
+  = limits 2, candor 2, empathy 3; dev +2
+  DEV nervous: Like who?
+  # You told him what you won't do and what you've gotta do. So he's not in charge of keeping it a secret anymore, and neither are you.
+* "I'm calling an ambulance right now." <escalate>
+  ~ I'm calling 911 | we're going to the hospital | I'm calling the police | I'm calling somebody right now
+  = limits 2, calm 0; dev -2; +ambulance
+  DEV afraid: No, no, no, wait! I'm right here! I'm talking to you!
+  # If he was in danger right this second, that's exactly what you'd do. He's not. He's sitting here talking to you, so start with a call you can make together.
+*! Don't say anything. <wait>
+  ~ silence | I don't answer | I just sit there | I don't say anything
+  = limits 1, calm 1; dev +0; +silent
+  DEV pleading: Please. Come on, please.
+  > You still don't say anything. He thinks that's a yes.
+  # You didn't promise, but he thinks you did. Tell him the truth before he counts on it.
+--
+
+== call
+{promised} > You promised him. But this is way too big for just the two of you, and you know it.
+{silent} > You can't let him think that. This is way too big for just the two of you.
+{ambulance} > He's here, and he's talking to you, so you start with a call you can make together. If that changes, you're calling 911.
+> You tell him you want to call 988 with him, right now. It's the suicide hotline, and it's just three numbers.
+{promised} DEV hurt: You literally just promised me.
+{promised} YOU: I know. I'm sorry. I can't keep that one.
+{silent} DEV hurt: You literally just promised me.
+{silent} YOU: I didn't say yes, Dev. I can't promise that.
+{means} > First you go upstairs with him. He gives you what he was going to use, and you lock it in your trunk. Then you both get back in the car.
+[show phone front]
+> You get your phone out and put it on speaker.
+DEV nervous: What if they send somebody? Like what if cops show up at my house?
+? He puts his hand over the phone. What do you say?
+* "Mostly they just talk to you. You can hang up any time, and I'll be right here." <inform>
+  ~ they just talk to you | it's just talking, you're in control | we can stop any time | I'll stay on the call
+  = calm 2, empathy 2, candor 2; dev +2; +told_how
+  DEV thoughtful: So I can just hang up on them.
+  > He thinks about it. Then he nods, and you call.
+  # That's true, and it helps him to know he can stop. Most calls to 988 are just talking and making a plan.
+* "Do you wanna do it from my couch? We can get pizza." <invite>
+  ~ come to mine and we'll call from there | stay at my place tonight | let's go to my house first | come crash on my couch
+  = calm 3, empathy 3, courage 1; dev +2; +couch
+  [DEV laugh]
+  DEV amused: You're gonna make me do this on that couch? That couch is so gross.
+  [set livingroom night rain]
+  [DEV sit]
+  > So you drive back to your place. Everybody's asleep. He sits down on the gross couch, and you call.
+  # He's still making fun of your couch, so he's still in there. And now he's not gonna be by himself tonight.
+* "I'll do the talking. You don't have to say a word." <act>
+  ~ let me talk to them | I'll explain everything | you just listen | I'll handle the call
+  = calm 2, empathy 1; dev +1; +talker
+  DEV relieved: Okay. Yeah. You do it.
+  > So you call.
+  # That got him to say yes, and that matters. He's gonna have to do some of the talking, though. You can't tell them how he feels.
+* "They're not gonna send the cops." <comfort>
+  ~ they won't send anyone | that never happens | don't worry about the cops | there's no way they'd do that
+  = empathy 1; dev +0; +nobody
+  DEV suspicious: How do you know, though?
+  > You don't, really. You tell him it's mostly just people who listen, and after a while he nods, and you call.
+  # You wanted him to feel safe. But you can't promise that one, and he could tell. Most calls to 988 are just talking and making a plan, and that's true, so say that.
+--
+{told_how} > He's got his thumb right over the red button, just in case.
+{couch} > He's sitting on one of the kids' toys. He doesn't even move it.
+{talker} > He's looking at you, so you'll start.
+{nobody} > He keeps looking out at the street.
+HOLD 8 It's ringing. Can you just sit there with him and not say anything?
+held:
+  = calm 2, courage 1; dev +1
+  > Somebody picks up. Her name's Irene, and she says she's got as long as he wants.
+  {!talker} DEV nervous: Hi, Irene. Um. This is so embarrassing. My friend's making me do this.
+  {talker} > You start explaining. She listens, and then she asks if she can talk to Dev.
+  {talker} DEV nervous: Hi, Irene. Um. This is so embarrassing. My friend's making me do this.
+  # It rang for a long time and you didn't fill it up with talking. He needed that.
+left:
+  = calm 1; dev +0
+  > A woman named Irene picks up, and you start explaining everything to her. She listens, and then she asks if she can talk to Dev.
+  # She wants to hear it from him. You got him this far, so you can let go of this part.
+--
+
+== last
+> They talk for almost an hour. By the end there's a safety plan, and Dev wrote it down. It's got your number on it, and his sister's, and a clinic that opens at nine.
+{!means & !couch} > Irene asked if there was anything upstairs he'd use. There was, so you went up there with him, and now it's locked in your trunk.
+{!means & couch} > Irene asked if there was anything at his place he'd use. There is, so he's not going back there until the two of you get it out.
+{told_how} > He never did hang up on her.
+{nobody} > Nobody comes to the house. You were pretty sure. You weren't that sure.
+{!sis_called} > Then he calls his sister, and he tells her himself.
+{sis_called} > Then he calls his sister back, and he tells her himself. She picks up before it even rings.
+{couch} -> stairs
+DEV embarrassed: You're gonna be weird around me now, aren't you? Like forever.
+? He's kind of laughing when he says it. What do you say?
+* "I should've noticed a long time ago." <disclose>
+  ~ I should have seen it | I'm so sorry I missed this | how did I not know | I feel terrible
+  = empathy 2; dev -1; +guilty
+  DEV tired: No, don't do that. I was hiding it from you.
+  # Now he's taking care of you. It's okay to feel like that, just talk to somebody else about it tomorrow. Really do talk to somebody, though.
+* "I'm driving you to that clinic at nine. I'll get us coffee." <act>
+  ~ I'll take you to the clinic | I'll pick you up at nine | I'm coming with you tomorrow | I'll drive you and I'll bring coffee
+  = empathy 2, courage 2, limits 1; dev +2; +ride
+  DEV warm: Can it be good coffee, though?
+  # He knows what time, he's got a ride, and he doesn't have to walk in there alone.
+* "I've been weird around you since eighth grade." <joke>
+  ~ I already think you're weird | too late for that | you've always been weird | I was always weird around you lol
+  = empathy 3, calm 2, courage 1; dev +2
+  [DEV laugh]
+  DEV warm: That's fair. That's really fair.
+  # He's scared he's just a problem to you now. You let him know you're still friends.
+* "You don't have to be funny right now." <comfort>
+  ~ don't joke about it | you can stop joking with me | be serious for a second | you don't have to be funny
+  = calm 1; dev -2; +no_jokes
+  DEV numb: Yeah. Sorry. Okay.
+  # You meant he can take it easy. But joking is how he told you in the first place. If he can't joke with you, he might not tell you next time.
+--
+-> after
+
+== stairs
+[sound creak]
+> Then the stairs creak. All you can see is two bare feet. It's Dot, your daughter, and she's supposed to be asleep.
+> "Why's Dev crying?" she says.
+SPARE DEV
+rude tired: I don't know. I really don't know.
+huh tired: I don't know. I really don't know.
+nice tired: I don't know. I really don't know.
+ask tired: I don't know. I really don't know.
+joke tired: I don't know. I really don't know.
+off tired: I don't know. I really don't know.
+quiet tired: I don't know. I really don't know.
+--
+? "Why's Dev crying?" says Dot. She's seven, and it's the middle of the night. What do you tell her?
+* "You can ask him, honey. He won't mind." <deflect>
+  ~ ask dev | dev can tell you | he'll tell you if he wants to | dev, you wanna tell her | that's up to dev
+  = candor 1, empathy 1; dev -2; +put_on_him
+  > He looks at you. "I had a really bad day," he tells her. "Oh," says Dot, and the feet go away. Then he puts his hand over his face.
+  # You didn't want to talk for him, and that makes sense. But he's been explaining it for an hour, and you made him do it one more time, for a seven-year-old.
+* "He's got a really bad cold." <lie>
+  ~ he's sick | he's not feeling good | it's allergies | he's got a cold, honey
+  = empathy 2, calm 2; dev +1; +cold
+  DEV amused: It's a really bad cold.
+  > "Do NOT drink out of my cup," says Dot, and the feet go away.
+  # You got a smile out of him, and she's going back to bed. You can tell her the real thing tomorrow. The short version.
+* "He's sad. He's staying here tonight." <honest>
+  ~ he's really sad, so he's sleeping over | dev's sad, he's staying with us tonight | he had a hard night and he's gonna stay here | he's sad, and we're taking care of him | grown-ups get really sad sometimes too
+  = candor 3, empathy 3, calm 1; dev +2; +told_dot
+  > "Oh," says Dot. The feet go away. Then they come back, and a blanket comes down the stairs. It's got sharks on it.
+  DEV crying: That's a really good blanket.
+  # It's true, and it's short, and a seven-year-old can understand it. And he got to hear you say it like it's something that happens to people.
+* "He's gonna be fine, honey. I'll come tuck you in." <minimize>
+  ~ he's fine, honey, go back to bed | nothing's wrong, go to sleep | everything's okay, back to bed | it's nothing, sweetie | shh, go back upstairs
+  = calm 1, empathy 1; dev -1; +dot_fine
+  > "He doesn't look fine," she says. She goes back up, though.
+  # You were looking out for her. But he finally told people tonight that he's not fine, and she can see it all the way from the stairs.
+--
+
+== after
+{put_on_him} -> thin
+{promised} -> thin
+{why} -> thin
+{list} -> thin
+{no_jokes} -> thin
+{late} -> went_back
+
+== warm
+[music hopeful]
+{twice} DEV tired: You asked me twice. Like, I made a joke about it, and you just asked me again.
+{were} DEV tired: I can't believe you caught that. It was one word.
+{honest_limit} DEV tired: You wouldn't promise me, and I was so mad at you. I'm really glad you didn't, though.
+{guilty} DEV warm: And stop making that face. It's not your fault, okay?
+{couch} [DEV lie]
+{couch} > He's asleep on your couch by two, with the TV still on.
+{told_dot} > He's got the shark blanket on. It covers about half of him.
+{cold} > There's a glass of orange juice on the floor next to him. You don't know when she did that.
+{dot_fine} > Dot asks you again at breakfast. This time you tell her he's really sad right now, and she says okay.
+{couch} > You set an alarm for eight, so you can drive him to that clinic. Then you set another one.
+{!couch} > You drive him to his sister's, so he's not by himself tonight. His cat's there too.
+{ride} > You set an alarm for eight. Then you set another one.
+{!april & !took_it} LATER: He still has some really bad weeks, and now he tells you when it's one of them. In April he asks for his guitar back. You make him play you something first. He's still terrible at it.
+{took_it} LATER: He still has some really bad weeks, and now he tells you when it's one of them. In April he asks for his guitar back. You tuned it, like, every single time. You make him play you something first. He's still terrible at it.
+{april} > You put your spare key back on his ring yourself.
+{april} LATER: He still has some really bad weeks, and now he tells you when it's one of them. In April he's at your door, and he wants his guitar back. You did say spring. You make him play you something first. He's still terrible at it.
+END He asked for his guitar back
+
+== went_back
+[music hopeful]
+DEV tired: I was just sitting there when you called me. I didn't think anybody was gonna call.
+{honest_limit} DEV tired: You wouldn't promise me, and I was so mad at you. I'm really glad you didn't, though.
+{guilty} DEV warm: And stop making that face. It's not your fault, okay?
+{couch} [DEV lie]
+{couch} > It's almost four when he falls asleep on your couch, with the TV still on.
+{told_dot} > He's got the shark blanket on. It covers about half of him.
+{cold} > There's a glass of orange juice on the floor next to him. You don't know when she did that.
+{dot_fine} > Dot asks you again at breakfast. This time you tell her he's really sad right now, and she says okay.
+{couch} > You set an alarm for eight, so you can drive him to that clinic. Then you set another one.
+{!couch} > You drive him to his sister's, so he's not by himself tonight. His cat's there too.
+{ride} > You set an alarm for eight. Then you set another one.
+{april} > You put your spare key back on his ring yourself.
+LATER: Now he calls you some nights, late, and he goes, "Are you up?" You're not. You always say you are.
+END You called him, so now he calls you
+
+== thin
+{late} > Nobody says anything for a while.
+{late} DEV tired: I was just sitting there when you called me. I didn't think anybody was gonna call.
+{promised} DEV tired: You said you weren't gonna tell. I get it. I just, I need like a minute.
+> His sister comes to get him. She doesn't say anything. She just hugs him for a really long time.
+{!couch} DEV tired: You can go home. I'm okay. I mean, I'm not okay, but you can go home.
+{couch} DEV tired: You can go to bed. I'm okay. I mean, I'm not okay, but you can go to bed.
+{ride} > You still drive him to that clinic at nine. He says thanks for the coffee, and that's about all he says.
+{april} > You put your spare key back in his coat pocket. He doesn't see you do it.
+LATER: You text him every day at noon. For nine days all you get is a thumbs up. On the tenth day he writes back.
+END He wrote back
+
+== door
+[DEV exit]
+> He goes inside. You drive home with his guitar in the back seat.
+[set bedroom night rain]
+{took_it} > It's 12:50, and you can't sleep. "You gotta tune it every time." He said that like he's never going to see that guitar again.
+{april} > It's 12:50, and you can't sleep. Your spare key's on the nightstand. He's had that key for nine years, and he gave it back tonight.
+{sis_called} > It's 12:50, and you can't sleep. His sister called him twice, and he didn't pick up. He gave her his cat.
+{asked_once} > It's 12:50, and you can't sleep. You asked him, and he said it's a guitar. He never said no.
+{left_it} > He said he'd text you tomorrow.
+{said_it_back} > He said you always were a good friend, and you said it back. He said "were."
+{sat} > You had a whole minute with him, and you didn't say anything.
+? It's really late, and he's probably asleep. What do you do?
+* Text his sister, "I'm really worried about Dev. Can you call him?" <invite>
+  ~ text his sister | call his sister | tell his sister I'm worried | ask his family to check on him
+  = courage 2, notice 2, candor 1; dev +0; +sister
+  {!sis_called} > She writes back in ten seconds. "he gave me his CAT. calling him now"
+  {sis_called} > She writes back in ten seconds. "ive been calling him ALL NIGHT. im going over there"
+  # You told somebody who loves him, and that's a really good thing to do. You can also ask him yourself.
+* Text him, "what did you mean, were?" <deflect>
+  ~ u ok? | text him to check in | hey man you good | text him about what he said
+  = courage 1, notice 2; dev +0; +texted
+  [sound buzz]
+  > He writes back, "lol go to sleep."
+  # You heard that word, and that's good. But a text is really easy to get out of. If you call him, you can use the real words, and he has to say something.
+* Call him right now and ask him if he's thinking about suicide. <ask>
+  ~ call him back and ask | call him and ask if he wants to die | call and ask him straight out | are you thinking about killing yourself
+  = courage 3, candor 3; dev +2; +late
+  [sound calling]
+  > He picks up right away. "Hey," he says. He sounds awful.
+  {!asked_once} YOU: I should've asked you something in the car. Are you thinking about killing yourself?
+  {asked_once} YOU: You never answered me in the car. Are you thinking about killing yourself?
+  > He doesn't say anything for a while. Then he says, "Yeah. I think so."
+  # It's one in the morning, and you called anyway, and you asked him. He told you the truth.
+* Set an alarm for seven. You'll call him before work. <withdraw>
+  ~ go to sleep | wait until tomorrow | it can wait till morning | he said he'd text me
+  = calm 1; dev -1
+  > You turn the light off. You don't really sleep.
+  # It's late, and you don't want to make it a big thing. But you can't sleep because you're scared for him, and that's a reason to call tonight. Don't wait for the morning with this one.
+--
+{texted} -> still_up
+{!late} -> asked_him
+
+== back
+[set car night rain]
+[car park]
+[show guitar back]
+[music tender]
+(close DEV)
+> You keep him on the phone the whole way back over there. Now you're parked outside his building again, and he's back in the car.
+DEV tired: It's not some big dramatic thing, I'm just so tired. And I kept thinking about it, and then I had a plan, and I felt better, and that scared the shit out of me.
+{saw_calm} > So that's why he was so calm at dinner.
+{did_you_hurt_me} DEV tired: I was gonna call you. Like how you called me from that bathroom in Lisbon. I had my phone out and everything.
+-> secret
+
+== still_up
+> "lol go to sleep" isn't an answer, and you know it. So you stay up. At ten after two your phone buzzes again.
+[sound buzz]
+> It's him. "u still up"
+[sound calling]
+{!asked_once} > You don't text back. You call him, and this time you use the real words. You ask him if he's thinking about killing himself. It takes him a while. "Yeah," he says. "I think so."
+{asked_once} > You don't text back. You call him, and you ask him again if he's thinking about killing himself. This time he doesn't tell you it's a guitar. It takes him a while. "Yeah," he says. "I think so."
+> You stay on the phone with him the whole way over there. You call 988 together, sitting on his stairs. You lock what he was going to use in your trunk, and you don't leave till his sister gets there.
+LATER: He's got a safety plan now, and you're the first number on it. He says he never would've told you in a text. It's okay if you ask late, and it's okay if you ask badly. Just call, and ask.
+END He was still up, too
+
+== asked_him
+{sister} > His sister doesn't joke around with him. She asks him if he's thinking about killing himself, and he says yeah.
+{sister} > She's at his place by 1:30. They call 988 together, and she gets what he was going to use out of there. You sit up with your phone until she texts you that he's at her place, and she's staying up with him.
+{!sister} [light morning]
+{!sister} > At seven in the morning, Dev's sister calls you. He couldn't sleep either, so he called her at four. She asked him straight out if he was thinking about killing himself, and he said yeah.
+{!sister} > They called 988 together, and then she went and got him. He's safe right now. He's asleep on her couch, and the cat's asleep on him.
+{!sister} > She asks if you noticed anything. You tell her about the guitar.
+LATER: That afternoon you go over there and ask him yourself, and he talks to you for two hours. It's okay if you ask late, and it's okay if you ask badly. Just ask.
+END His sister asked him first

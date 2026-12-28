@@ -1,0 +1,89 @@
+? You've pulled over, and there's a cop walking up to your window. You've got maybe twenty seconds. What do you do?
+1 ~ Tell Dev to stay quiet and let me do the talking. | Dev, can you just be quiet for a minute? | Dev, shut up. Right now. | Dev, listen, don't argue and don't reach for anything. I'm gonna do the talking. Put your hands where he can see them. | I tell Dev to stay still and keep his hands where they can be seen. | Dev, can you not reach for anything, please? | dev shut up for a sec ok | dev, be quiet | dev, let me talk | don't say a word, dev
+2 ~ Turn on the dome light and put my license and registration on the dash | Where's my registration, is it in the glove box? | get my registration | open the glove box | get my papers out
+3 ~ Roll the window down, turn on the inside light and put both hands on the wheel. | Keep my hands where they can see them and don't reach for anything. | hands on wheel, shut up dev | Turn the light on, window down, hands at ten and two. Then tell Dev real quick, don't move and don't argue, I'll explain later. | Window down, engine off, both hands on top of the wheel. | hands on wheel. dev chill | Put my hands on the wheel and stay really still | I roll down the window, turn on the inside light, and put both hands on top of the wheel. | hands on the wheel | light on, window down | keep my hands where he can see them
+4 ~ Text my location to a friend | text thandi | send thandi my location | tell somebody where i am
+* You get your phone out. Your thumb's shaking, and it keeps hitting the wrong thing.
+~ Start recording on my phone and set it on the dash. | I start recording on my phone and set it in the cup holder. | I text my mom that I love her. | start recording | film it | call somebody | text my family
+* You take a breath. You can hear his shoes on the road.
+~ Take a deep breath and turn the engine off. | I take a deep breath and remind myself to be polite no matter what. | breathe | calm down | turn the car off | stay calm
+DEV annoyed: Got what? You didn't even do anything!
+~ "It's okay, man, I've got this." | it's fine, dev | don't worry, i've got it | we're ok
+* You don't. You've known since you were sixteen that you don't get out of the car.
+~ I get out of the car and ask what the problem is. | get out of the car | go talk to him | open my door
+
+? He asked if this is your car, and he didn't say why he stopped you. What do you say?
+1 ~ Yes, officer, it's mine. | ya its mine | Keep my hands on the wheel and nod. | Yes, officer, it's mine. Registration's in the glove box. | yes sir its mine | "Yes, sir." | Keep both hands on the wheel and nod | "Yes, sir. Have a good evening." | Yes, officer, it's my car. The registration's in the glove box. | Yes, sir, we're just heading home from dinner. | yes sir | yes, it's my car | it's mine, officer
+2 ~ Yes, sir. Can I ask why you stopped me? | Yes, sir, it's my car. Was I doing something wrong? | What's the reason for the stop, officer? | It is. Why'd you stop me? | "It is. Can I ask what this is about?" | Can you tell me why you stopped me first? | Is something wrong with the plates? | why did you stop me | what did i do wrong | yes, what's this about
+3 ~ would you ask him that | you wouldn't ask a white guy that | is it because i'm black
+4 ~ Yes. The registration's in the glove box, is it okay if I get it? | Yes, sir, this is my car. My license is in my back pocket and the registration's in the glove box. Tell me when it's okay to reach for them. | "Yes, sir. I can get the registration, is it okay if I reach for the glove box?" | "Yes, sir, it's my car. My license is in my back pocket and the registration's in the glove box. I'm gonna move slow." | It is, yes, sir. I'm going to reach for my wallet now, if that's okay. | I hand him my license with my other hand still on the wheel. | my license is in my pocket, can i get it | i'm gonna reach for my wallet | is it ok if i open the glove box
+OFFICER cold: It's a simple question. Is this your vehicle?
+~ No, I just like the seat settings. | Why do you wanna know whose car it is? | I ask if his body camera is on. | why do you want to know | no, i stole it | is your camera on | what's your badge number
+
+? Dev's going to tell the cop you've got a good job. What do you say?
+1 ~ Don't. Please just stay quiet. | Dev, no, that's gonna make it worse. | Don't tell him anything about me unless he asks. | I appreciate it, but let me handle this. | nah dont. just chill | Put my hand up to stop him without taking my eyes off the mirror. | Dev, I know you're trying to help, but don't. If you start talking, this gets longer. Just sit there and we'll talk about it in the car after. | Don't. Just let him write whatever he writes. | dude no. dont say anything | Please don't. Just stay quiet. | Put my hand up to stop him | I know you mean well. But if you start talking, this gets longer, and I'm the one he's looking at. Let me get us home. | I appreciate it, man. Just not tonight. | Please don't. Just let me handle it, Dev. | I know you're trying to help, but saying anything could make this go longer. I'll explain later. | I shake my head at him and keep my hands on the wheel. | nah dont do that trust me | don't do that | please don't say anything | no, dev, stop | stay out of it
+2 ~ Yeah, lead with the sales director thing, cops love regional numbers. | tell him about the soup | lol yeah, and tell him about the soup
+3 ~ he doesn't care about my job | it's because i'm black, dev | he sees a black guy in a nice car
+4 ~ watch the mirror | don't answer him | say nothing
+DEV embarrassed: I don't know, so he knows you're, like, a normal guy.
+~ Why do you think that'd help? | My job's got nothing to do with it, and it shouldn't have to. | Why do you think that'd fix it? | Why do you think that would matter? | why would that help | what's my job got to do with it | what do you think that's gonna do
+DEV nervous: Okay. Good. So I just say, like, sales director?
+~ Yeah, tell him, maybe it'll help. | sure, go ahead | yeah, tell him | maybe it'll help
+
+? Dev's got one hand in his jacket, looking for his phone, so he can film it. What do you say?
+1 ~ Don't reach in your pocket right now. Leave it. | Stop moving your hands, Dev. | Please don't, he'll think you're grabbing something. | dude STOP hands out | Grab his wrist and hold it still. | Dev, freeze. You can't go digging in your jacket with him right behind us. Hands on your knees, and I'm not kidding. | Take your hand out of your jacket. Slow. Now. | dude STOP. hand out | Please don't. He'll think it's something else. | You're gonna get me shot. Quit it. | Tell him to leave it, and I'll start the recording on my own phone on the dash | Grab his wrist and hold it still | Dev, listen to me, he can see you moving and he doesn't know what's in there. Sit still till he's back, then keep your hands on your knees. | I know you're trying to help. Help me by not moving. | Leave it in your pocket, Dev. Take your hand out slow, right now. | I know you mean well, man, but let's just get home. | I grab his arm and pull his hand out where it can be seen. | dude STOP moving | hand out of your jacket | don't move | stop reaching | hands where he can see them
+2 ~ If you're gonna film, take it out slow and keep it where he can see it. | Yeah, film it. Get his badge number. | If you want to record, tell me first and move really slow. Don't let him think you're reaching. | film it, but leave it on the dash | ok, but put it where he can see it | record it and don't touch it
+3 ~ you can do that, i can't | it's different for me | if i did that he'd shoot me
+4 ~ keep watching the mirror | don't say anything | ignore dev
+DEV confused: What? No, I'm just looking for my phone!
+~ Do you know what that looks like from back there? | Do you even hear yourself right now? | What do you think he sees when your hand's in your jacket? | Is it already recording? | what are you doing | do you know how that looks | what if he thinks it's a gun | are you filming
+
+? It's shoes and a towel, and he's asking, so you're allowed to say no. What do you say?
+1 ~ Sure, go ahead, it's just shoes and a towel. | Knock yourself out, the socks are a crime. | Um, it's just shoes and a towel. Go ahead. | Sure, go ahead, there's nothing in there. | Sure, but it smells really bad. | go ahead | sure, it's open | yeah, you can look
+2 ~ I'd rather you didn't, officer. | No, sir, I don't consent to a search. | nah id rather not | I'm not trying to give you a hard time, sir, but I'd rather not have my stuff searched. It's sneakers and a towel. Am I being detained? | No, sir, I'd rather you didn't. | no sir i dont consent | No. You still haven't told me why you stopped me. | "I can tell you what's in it, shoes and a towel, but I'd rather not have a search." | Keep my hands on the wheel and shake my head | "I don't consent to a search, officer. It's just my shoes and a towel, and we're only headed to his place." | "I understand you're doing your job, but I'd like to just get home." | No, officer, I don't consent to any searches. | I'd rather you didn't, sir. Are we free to go? | no, i don't consent | i'd rather you didn't | no sir | i do mind
+3 ~ Is there a reason you want to look? | what are you looking for | why do you want to look | what do you think is in there
+4 ~ I unzip it from the front seat so he can see. | i'll show you what's in it | i'll open it myself, slowly | let me hold it up for you
+OFFICER neutral: I'm just asking.
+~ It's just my gym stuff. Are you asking or do I have to? | Keep my hands on the wheel and look straight at him. | "Am I allowed to say no?" | do i have to | can i say no | is that an order | look at him and say nothing
+OFFICER neutral: Okay. So you don't mind if I look?
+~ It's just shoes and a towel, officer, I promise I've got nothing to hide. | its just gym stuff man | it's just gym stuff | it's just shoes | there's nothing in there | i've got nothing to hide
+OFFICER cold: In a minute. I'm asking you about the bag.
+~ Am I free to go? | Can you tell me why you stopped us first? | can we go | why did you stop me | are we done here
+
+? He's looking at Dev's phone. The little red light's on. What do you say?
+1 ~ Yes, sir, we're recording. It's just for everybody's safety. | Yes, officer. We're not touching it. | ya its recording | Yes, sir, it's on, and it's staying on the dash where you can see it. We're not trying to cause any trouble. I just want us all to be safe. | Yes, sir, it's recording. It's just sitting there. | yes sir its on | It's on. I'm allowed to do that. | "It's on the dash, nobody's gonna touch it." | "Yes, sir, it's recording. It's his phone, it's staying right there, and my hands are staying right here." | "It's just for everybody's safety, yours too." | Yes, sir, it's recording. | Yes, it is. He's just nervous, and it's not aimed to bother you. | We just want everybody to feel safe, officer. | yeah its on sorry | It's on, and a friend of ours is watching it live. | yes, it's recording | yes sir, it's on | we're filming this
+2 ~ My friend's recording. We can turn it off if you want. | Yes. We can turn it off if you want. | Did you want him to turn it off? | we can turn it off | he'll turn it off | dev, turn that off
+3 ~ Yes, it's on. Is that a problem? | Is there a reason it shouldn't be? | "Is that a problem, officer?" | Is that a problem? | is that a problem | does it bother you | we're allowed to film, why
+4 ~ Keep my hands on the wheel and don't move toward it. | Keep my hands on the wheel and don't look at the phone | I keep both hands on the wheel and tell Dev not to touch it. | say nothing | look at dev | let dev answer
+OFFICER stern: I can see the light.
+~ No, that's a very tiny night light. | No, it's off. | no, it's not on | it's off | i don't know | what phone
+
+? Dev just said the guy was only doing his job, and it's ten more minutes to his place. What do you say to him?
+1 ~ Can we talk about the lime soup instead? | so how about that soup | let's talk about the soup | are you gonna make that soup
+2 ~ How many times have you been pulled over like that? | how often do you get pulled over | has that ever happened to you | when's the last time a cop stopped you
+3 ~ feel my hand | look, i'm still shaking | give me your hand
+4 ~ It was bad, man. You just don't know. | u dont get it man | you don't get it | you have no idea | you'll never get it, dev
+DEV nervous: You're being really quiet, though. Are you mad?
+~ I don't wanna talk about it right now. | Turn the music up and keep driving. | Yeah. Maybe. | Let's just get you home, and we'll talk about it tomorrow. | Turn the radio up and keep driving | Yeah, I guess it could've been worse. | It's all good, man, we're home safe. | I turn the radio up and don't answer. | yeah, i guess | i don't wanna talk about it | turn the radio on | it's fine | say nothing
+DEV embarrassed: I mean, yeah, that part was weird.
+~ No, Dev, that wasn't his job. My car's blue. | He went through my stuff and smelled my water bottle looking for a gray car. I said thank you to him. That's not nothing to me. | Yeah, great job, he really nailed the colors. | No. He made up a blue car being gray and smelled my water bottle. | Would he have smelled your water bottle? | Did it look to you like my car's gray? | You saw him smell my water bottle, right? | my car's blue | he said gray | he went through my stuff | he never even said sorry
+DEV confused: Wait, what do you mean? What'd I miss?
+~ it wasnt fine dev | bro that was not normal | I get why it looked that way to you. It's different from my seat. | I don't want to fight about it. But that didn't feel like nothing to me. | that wasn't ok | that was bad | no, he wasn't | it's different for me
+DEV shocked: Wait, what? Since when?
+~ That's happened to me ten times before. | Honey, that wasn't a job. That was number eleven. | That's the eleventh time I've been pulled over, Dev. You didn't know because I never said. So no, it didn't feel like a guy doing his job. | He wasn't doing his job, Dev. That's happened to me ten times. | this happens to me all the time | that wasn't the first time | i get pulled over a lot
+
+? He just asked you what he should've done back there. It's late, and you're really tired. What do you say?
+1 ~ Exactly what I did. Hands where he can see them, say yes sir, don't argue. I've had practice, Dev. This was eleven. | Next time, hands on your knees, no reaching, and remember everything he says. | remember what he says | keep still and watch him | be a witness | write everything down
+2 ~ You wanted to stick up for me, and I appreciate that. I'm just wiped out. | Can we talk about it tomorrow? | idk dev im so tired | not tonight, man | i'm too tired for this | can we do this tomorrow | go look it up
+3 ~ nothing man. its fine. go to bed | Nothing, man. There wasn't much you could do. | nothin u did ok | It's okay. You didn't really do anything wrong. | You did fine, man. Don't worry about it. | nothing, you were fine | you did ok | don't worry about it
+4 ~ Just don't tell me he was doing his job. | Honestly, you did what I needed, you let me talk. The part I want you to work on is after, when you said it wasn't that bad. For me it was. | don't say he was doing his job | you didn't have to defend him | not say it wasn't that bad
+DEV ashamed: Yeah, I know. I do dumb stuff when I'm nervous.
+~ You could've just stayed quiet, like I asked. | Nothing. Stay quiet and keep your hands still. | honestly just chill and follow my lead | Listen the first time I tell you something. | You did the part that mattered, you shut up when I asked. The phone scared me. Just don't dig around in your pockets with a cop right there. | Nothing. You couldn't have done anything, you just needed to stay quiet. | just be quiet next time | listen to me when i say stop | keep your hands out of your pockets | follow my lead
+DEV ashamed: I do. I do believe you.
+~ You did fine. Just believe me when I tell you it wasn't okay. | What you can do is believe me when I say it happens a lot. That's it. | just believe me | believe me when i tell you | i need you to believe me
+DEV embarrassed: I don't know, man. I just wanted to do something.
+~ What did you want to do? | You should've told him off. | What made you want to tell him my job title? | what did you want to do | you should've said something | why'd you want to help so bad
+DEV embarrassed: I mean, yeah. A little.
+~ Were you scared back there? | were you scared | did he scare you | were you nervous
+* It's quiet for a minute. He's still waiting for you to say something.
+~ Pull up to his place, turn off the engine and sit there a minute. | Pat his shoulder and keep my eyes on the road | I pull up to his place and shut the engine off so we can talk for a minute. | say nothing | sigh | pat him on the shoulder | pull over

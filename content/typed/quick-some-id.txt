@@ -1,0 +1,39 @@
+? You've got your bag, and you can go. What do you do?
+1 ~ I tell Peg he's my neighbor and I'll vouch for him. | i know this guy, peg | he comes here every month | he's good peg, i know him
+2 ~ they started a new thing, they ask everybody | it's a new policy, sorry | i think it's a new rule this week
+3 ~ Tell Peg she didn't ask me for ID | Say excuse me Peg, how come I didn't have to show ID? | Peg, you didn't ask me for ID. You need to. | Peg, why does he need ID and I didn't? | I say something to Peg, like why does he need ID when I didn't? | thats messed up she didnt ask me for anything lol | you didn't card me | why does he have to show id and i don't | how come you didn't ask me
+4 ~ Peg, you just gave me mine without asking for anything. If he needs ID then I guess I should've shown you mine too. | show her my ID too so it's the same for everybody | stand there and wait with my ID out | Hang on, Peg, you just gave me mine with only a last name. If there's a new rule, you might wanna check mine too. | Peg, do you want to see my ID too? | I take my license out and put it on the counter. | do you want to see mine too | hold up my id | you want my id too peg
+* You get as far as the greeting cards, and you look back. Peg's holding his ID up to the light.
+~ Just grab my bag and go home | just leave | grab my bag and go, not my business | I leave. It's not my business and I wanna get home. | leave | go home | not my business | walk out
+* You hang back. Peg looks at his ID, and then at him, and then at his ID again.
+~ hang back by the blood pressure machine and watch what happens | I hang back a second and see how it goes before I say anything. | wait and see what happens | stand there and watch | stay a minute
+CLERK neutral: New? I don't know, hon, I just need to see it.
+~ Peg, is that a new rule or something? You didn't card me. | ask Peg if that's a new rule | is that a new rule | since when do you ask for id | did the rules change
+* He gives you a little nod. Then he looks back at Peg.
+~ Tell the man I'm sorry that happened | I smile at him so he knows not everybody here thinks he's suspicious. | smile at him | tell him i'm sorry about that | say sorry to the man
+MAN neutral: I'm sure she is.
+~ tell him she's really nice, she's just doing her job | she's really nice | she's just doing her job | peg's a sweetheart, i promise
+* You can't tell. She called you "hon," and she didn't say it to him.
+~ Does she know this guy, or has he been coming here a while? | does peg know him | is he new here | has he been here before
+
+? She hasn't typed anything yet. What do you do?
+1 ~ get your manager | can i talk to your boss | where's the manager
+2 ~ Come on Peg, give him a break, he's gonna miss his bus | Peg, give the man his medicine, he's got a bus. | Peg, I know you're just doing your job, but he's in a hurry. | peg cmon hes gonna miss his bus jst give him the meds | hurry up peg, his bus is coming | his bus is in five minutes | he's gonna be late
+3 ~ Peg, you didn't ask me for any of that | Peg, I've been coming here forever and you never ask me for a card or a spelling. Can you just do his the same way you did mine? | you didn't ask me for any of this and you know it | Peg, I just walked up, said one word and got my bag. He had his ID out before you even asked. Can we just do him the same way? | Peg, you didn't ask me for ID. Why does he need all that? | all you asked me for was my last name | you didn't need all that from me | do it the way you did mine
+4 ~ sir do you want me to step in | want me to say something to her | should i help or stay out of it
+CLERK annoyed: I can't just give it to him, hon, it's medicine.
+~ peg just give him his stuff | peg cmon just give it to him | Can you just ring him up first and type the rest after? | just give him his stuff | give it to him already | do the typing later
+MAN neutral: No, thank you. I just want to catch my bus.
+~ Mr. Ellis, do you want a ride if you miss it? | offer to drive him home if he misses the bus | I offer him a ride home. | need a ride | i can drive you home | want a lift
+CLERK confused: I already gave you yours, hon. What's that for?
+~ pull out my own ID and set it on the counter | set my bag down and hold my ID and card up next to his | Here, Peg, check my ID and my insurance card too, spell my name and everything. | show her my id | put my insurance card on the counter | check mine too
+MAN tired: Don't worry about it.
+~ Sorry, I don't really know you, I just saw what happened and it didn't seem fair | sorry Mr. Ellis, she's usually really sweet, I don't know what's going on | Mr. Ellis, I'm sorry, I was trying to help and I made it weird. | sorry about this | i'm sorry, i was trying to help | i'm so sorry sir
+CLERK annoyed: Different? It's not different, hon, I'm just being careful.
+~ why's it different for him, Peg? | why are you treating him different | why is it different for him | would you do this to me
+CLERK neutral: Nothing's wrong with it, hon, I'm just checking.
+~ Peg, is there something wrong with his prescription or are you just checking? | is something wrong with his prescription | is there a problem with it | what are you checking
+* Peg still isn't typing. He looks out the window for his bus, and you're still standing there.
+~ keep quiet, I already made it worse | I say sorry, I'm not getting involved, and I head out. | say nothing | stay out of it | just leave | mind my own business
+MAN tired: It's the 7:40. And the next one's in an hour.
+~ What time is his bus, and is there a later one? | when's your bus | is there another bus | which bus are you taking

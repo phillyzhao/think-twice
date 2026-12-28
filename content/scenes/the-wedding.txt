@@ -1,0 +1,514 @@
+title: The Wedding
+id: the-wedding
+region: insula
+role: friend
+level: 3
+minutes: 8
+skills: repair, notice, candor, empathy
+cast: oscar, dev, remy, woman(Bettina)
+set: car, golden
+notes: A fight with a partner about a broken confidence. Heavy drinking at a party. A divorce in the room.
+story: Oscar | 6
+logline: Remy told you something in private, and you told Dev. Now you're at a wedding, {he}'s barely talking to you, and the groom won't come out of the kitchen.
+before: A few nights ago Remy was crying, and told you {he}'s thinking about quitting teaching. You promised you two would be fine. Then you went and told Dev, your oldest friend. Today your friend Oscar's getting married, and Dev's going to be there.
+goal: You want to make things right with Remy, and you want Oscar to actually get married tonight.
+principle: Say when you'll finish the fight
+why: Couples who do well still fight. What helps is making up soon, even in a small way. When people rated apologies, saying what you did counted the most, and asking to be forgiven counted the least (Lewicki, 2016).
+takeaway: You told Dev you were scared. The person who needed to hear it was Remy.
+mission: Is there somebody you still owe a "sorry"? Say it today, in one sentence, and don't ask for anything back.
+ifthen: When we're fighting and there's no time | I will say when and where we'll finish it, and then show up
+---
+
+== start
+[car park]
+[show phone hand REMY]
+REMY cold: Dev just texted me. "Heard you're quitting teaching, good for you!" With a thumbs-up.
+[REMY armscrossed]
+> {He} whispered it to you on Tuesday night, in bed. You said it'd be fine, and then you lay awake till four, doing math. By Wednesday you'd told your buddy Dev. Now it's Saturday, and you're parked outside the restaurant, all dressed up.
+REMY cold: I haven't even told my mom. I don't even know if I'm doing it yet!
+REMY tired: You know what, whatever. It's a wedding. Just smile.
+SPARE REMY
+rude hurt: Wow. Okay. That's really great.
+huh confused: What?
+nice tired: I know you do. I'm just really mad right now.
+ask tired: I don't know. Can you not ask me stuff right now?
+joke cold: I'm not laughing with you yet.
+off confused: What does that have to do with anything?
+quiet cold: Okay. Don't say anything. That's fine too.
+--
+? Somebody's waving at you two from the front steps, so you've got about ten seconds. What do you say?
+* "It slipped out. I tell him everything." <defend>
+  ~ I didn't mean to | dev won't say anything | I tell him everything | it was an accident
+  = candor 1; remy -3; +excuse
+  REMY cold: Yeah, I know you tell him everything. I know that now.
+  # You told {him} how it happened. {He}'s mad that it happened, and you haven't said anything about that.
+* "I know. You only told me, and I went and told him. I'm sorry." <own>
+  ~ I shouldn't have told dev | that wasn't mine to tell | I broke your trust | I'm sorry I told him
+  = repair 3, candor 3; remy +1; +owned_car
+  > {He} looks out the window for a while.
+  REMY pained: Okay. I'm still really mad, though.
+  # You said what you did, and you didn't make excuses. {He} doesn't have to be done being mad just because you said it.
+* "Can we please not do this right now? It's Oscar's day." <dismiss>
+  ~ not today | let's talk about it later | don't ruin the wedding | leave it for tonight
+  = repair 1, notice 1; remy -2; +later_please
+  REMY hurt: That's what I just said! I literally just said, it's a wedding, smile!
+  # {He} was already letting it go for tonight. Now it sounds like {he}'s the one making trouble.
+* "Can we talk after the cake? Like, by the coats, just us?" <invite>
+  ~ let's talk after the cake | can we find ten minutes later | I wanna fix this tonight, just us | meet me by the coats
+  = repair 3, candor 2, notice 2; remy +2; +promised
+  > {He} looks at you for a second.
+  REMY suspicious: Okay. After the cake.
+  # You didn't fix it. But you told {him} when and where, so {he} doesn't have to think about it all night. Now you've got to be there.
+--
+
+== room
+[set restaurant evening]
+[music light]
+[DEV sit]
+[REMY sit]
+[show candle table]
+[show coat front]
+[DEV stand]
+[show twobeers hand DEV]
+> This is your friend Oscar's restaurant, and it's his second wedding. He's marrying Pilar. His ex-wife is Bettina, and her name's still on the sign out front.
+{promised} > Remy leans over. "After the cake," {he} says again.
+{owned_car} > Remy hasn't said anything since the car. {He} did hold the door for you.
+{excuse} > Remy walked in way ahead of you. {He}'s already smiling at everybody.
+{later_please} > "It's Oscar's day," Remy says at the door, in your voice. Then {he} smiles at everybody.
+> Oscar's mom has been crying since noon. She keeps telling everybody she's just happy. Oscar's still in the kitchen, and the door's closed.
+LOOK 3 The music's started twice already, and Oscar still hasn't come out. What should you be worried about?
+* Oscar's mom won't stop crying. @said
+  # She cries at every wedding. She cried at his first one, too.
+* Remy's coat is on the chair between you. ! @coat
+  = notice 2; +saw_coat
+  # There are forty chairs in here, and {he} needed one of them to be in between you.
+* Dev got himself two beers. ! @twobeers
+  = notice 2; +saw_dev
+  # He told you he was only having one tonight. He's already really loud.
+* Bettina's name is still on the sign out front. @said
+  # It's been up there since the two of them got married. Nobody's gotten around to it.
+* The kitchen door's closed. ! @said
+  = notice 3; +saw_door
+  # It's been closed for eleven minutes, and Oscar's supposed to come out of there. Somebody must be holding it shut.
+* Dev came to a wedding in a T-shirt. @clothes
+  # That's just Dev. Oscar told him he could wear whatever he wants.
+
+== dev
+{saw_coat & promised} > You pick up the coat, so you can sit closer. {He} lets you.
+{saw_coat & owned_car} > You pick up the coat, so you can sit closer. {He} thinks about it, and then {he} moves over.
+{saw_coat & excuse} > You pick up the coat, so you can sit closer. {He} puts it back.
+{saw_coat & later_please} > You pick up the coat, so you can sit closer. "Not today," {he} says, still smiling.
+{saw_coat & !excuse} [hide coat]
+[DEV closer]
+(two DEV)
+DEV drunk: There they are! These are my favorite people! You guys, this one's quitting teaching!
+> He's got his arm around Remy's neck. Two teachers from Remy's school eat here all the time, so Oscar invited them. They're right behind you, and they both look up.
+{did_you_hurt_me} > It's Lisbon all over again. Only this time you're the one who told.
+[REMY flinch]
+SPARE DEV
+rude confused: What? What'd I say?
+huh confused: What? What'd I say?
+nice confused: What? What'd I say?
+ask confused: What? What'd I say?
+joke confused: What? What'd I say?
+off confused: What? What'd I say?
+quiet confused: What? What'd I say?
+--
+?10 Dev just told two of Remy's coworkers that {he}'s quitting. What do you do?
+* Laugh. "Ignore him, he's had like nine drinks." <joke>
+  ~ he's drunk | don't listen to dev | haha he's joking | make light of it
+  = calm 2; remy -2; +joked
+  REMY cold: Ha. Yeah.
+  # People laughed, so it's over for them. But that was Remy's secret, and you just made it a joke.
+* "That's my cousin, Dev. My cousin's quitting." <lie>
+  ~ no, that's somebody else | wrong person, dev, that's my cousin | you're thinking of my cousin | dude, that was my cousin
+  = notice 3, calm 3, repair 2; remy +3; +covered, +with_remy
+  DEV confused: What? No, you said... Oh. Oh, yeah. Your cousin.
+  > The two teachers turn back around. Remy lets go of the chair {he} was holding.
+  # It's a lie, and it was a good one. What {he} was scared of was those two people finding out, and you fixed that in about two seconds.
+* Tell Dev, "Go get some water. Right now." Then put your hand out to Remy. <boundary>
+  ~ dev go get some water | send dev away and go to remy | dev stop, remy come with me | take remy's hand
+  = notice 3, calm 3; remy +2; +picked_remy, +with_remy
+  DEV confused: What? What'd I say?
+  > It takes a second, but Remy takes your hand.
+  # You got rid of Dev in one sentence, and then you went to Remy. {He} was watching to see which one of them you'd go to.
+* Grab Dev by the elbow and walk him outside before he can say anything else. <act>
+  ~ get dev out of here | take him out for air | walk dev to the street | deal with dev first
+  = calm 2, notice 1; remy -1, dev +1; +picked_dev
+  DEV ashamed: Oh, shit. Wait, was that a secret?
+  > You sit him down on the curb. It takes a few minutes.
+  # Somebody had to get him out of there. But now Remy's by {himself} with two people from work asking {him} about it.
+*! Look down at the program. <withdraw>
+  ~ freeze | say nothing | pretend not to hear | stare at my shoes
+  = notice 1; remy -3; +froze
+  [show letter hand]
+  > It's one page. You read the whole thing.
+  # Remy had to handle that all by {himself}, and you were sitting right there.
+--
+{picked_dev} -> curb
+{covered} > Dev says "sorry" to you across the room, like eight times, without making any noise.
+{picked_remy} [hide twobeers]
+{picked_remy} > Dev goes to get water. He comes back with four glasses, and he puts them all down in front of Remy.
+{joked} > Remy laughs, too, about a second after everybody else.
+{froze} [hide letter]
+{froze} > By the time you look up, Dev's finished both drinks.
+{froze} [hide twobeers]
+{!covered} > One of the teachers leans in. "Wait, you're leaving us?" she says to Remy.
+{!covered} REMY numb: He's joking. You guys, it's a joke.
+{with_remy} -> kitchen_two
+
+== kitchen
+[set kitchen evening]
+[OSCAR stand]
+(close OSCAR)
+> Then somebody says Oscar's asking for you, so you have to leave Remy there. He's in the kitchen in his tuxedo, with an apron on over it, and he's leaning against the door so nobody can get in.
+{saw_door} > So that's who was holding it closed.
+{joked} > You can hear somebody out there say "nine drinks" and laugh.
+{froze} > You've still got the program in your hand.
+OSCAR anxious: I was married for nine years, and I was really bad at it. Like, what if I just do the same thing again?
+? "What if I just do the same thing again?" he says, and there are forty people out there. What do you say?
+* "You two are good together." <praise-person>
+  ~ don't worry | you'll be fine | she loves you | you're going to be amazing
+  = empathy 1; oscar -1; +cheered
+  OSCAR sad: Yeah, that's what everybody said the last time. I'm pretty sure you said it, too.
+  # You're trying to cheer him up. But he asked you a real question, and that wasn't an answer.
+* "Okay, so what'd you do this morning that you never did with Bettina?" <ask>
+  ~ what's different this time | what do you do differently now | how are you different with pilar | tell me what changed
+  = empathy 3, notice 2, candor 1; oscar +3; +asked_oscar
+  > He really thinks about it.
+  OSCAR surprised: I asked her how she slept.
+  OSCAR warm: And then she told me, and I just stood there and listened, for like ten minutes. I burned the eggs.
+  # He found the answer himself, and he'll get to keep it. It did take a while, and Remy's out there without you.
+* "It's nerves. Give it ten minutes." <minimize>
+  ~ it's just nerves | cold feet | everyone feels like this | it's normal to be scared
+  = empathy 2; oscar +0; +nerves
+  OSCAR annoyed: I'm not nervous! I was a bad husband, and that's not nerves, that happened.
+  # He's not scared of the wedding. He's scared he'll mess it up again, and he did mess it up the first time.
+* "Okay, so you'll be a terrible husband, but we'll have really good lamb. Come on." <joke>
+  ~ make him laugh | at least the lamb is good | then be terrible together | tease him
+  = empathy 3, calm 3, notice 1; oscar +2; +lamb
+  [OSCAR laugh]
+  OSCAR amused: It is really good. You have to try it, it's so good.
+  # He was freaking out, and you got him to laugh. It's not an answer, but there are forty people out there, and now he can walk.
+--
+{asked_oscar} > He takes the apron off and folds it.
+{lamb} > He takes the apron off and throws it at you.
+{asked_oscar} -> sign
+{lamb} -> sign
+
+== hiding
+> He ties the apron tighter. You try two more things, and neither one works.
+[WOMAN enter]
+[show keys hand WOMAN]
+> Then the back door opens, and it's Bettina, his ex-wife. She's in a green dress, and she's got the keys to a van in her hand.
+WOMAN annoyed: Are you hiding in here? Oscar. Are you seriously hiding in the kitchen?
+OSCAR to WOMAN embarrassed: I'm checking the lamb.
+WOMAN to OSCAR neutral: The lamb's fine, Oscar. Take that thing off, she's waiting for you.
+[hide keys]
+> He takes the apron off. Bettina fixes his tie. It takes about four seconds, and then she pushes him out the door.
+[remember van]
+-> closet
+
+== kitchen_two
+[set kitchen evening]
+[OSCAR stand]
+[REMY stand]
+{covered} > You've got about one minute of peace. Then somebody says Oscar's asking for you, and Remy gets up, too. "I'm not staying here with those two," {he} says.
+{picked_remy} > Then somebody says Oscar's asking for you, and Remy gets up, too. {He} hasn't let go of your hand.
+> He's in the kitchen in his tuxedo, with an apron on over it, leaning against the door. He lets you two in, and he closes it again.
+OSCAR anxious: I was married for nine years, and I was really bad at it. Like, what if I just do the same thing again?
+REMY to OSCAR neutral: Do you tell her stuff? Like, when you're scared?
+OSCAR to REMY confused: I make her soup.
+REMY to OSCAR tired: That's not telling her, Oscar. You gotta tell HER, and not, like, your friend.
+[sound sizzle]
+SPARE REMY
+rude hurt: Wow. Okay. That's really great.
+huh confused: What?
+nice tired: I know you do. I'm just really mad right now.
+ask tired: I don't know. Can you not ask me stuff right now?
+joke cold: I'm not laughing with you yet.
+off confused: What does that have to do with anything?
+quiet cold: Okay. Don't say anything. That's fine too.
+--
+? {He}'s talking to Oscar, but {he}'s looking at you. What do you say?
+* "Can we get him married first? Forty people are waiting." <wait>
+  ~ he's got forty people waiting out there | can we do this later | not now, he's getting married | let's just get him out there | this isn't about us right now
+  = calm 1, notice 1; remy -2; +not_now
+  > "I was talking to Oscar," {he} says.
+  # He does have forty people waiting. But some of that was for you, and this is the second time tonight that it's not a good time.
+* "Yeah. I'm pretty bad at that one, too." <own>
+  ~ I'm really bad at that, too | I do the same thing | I'm the same way | I should've done that | I'm not great at that either
+  = candor 3, repair 2, notice 2; remy +2; +bad_too
+  OSCAR confused: Bad at what?
+  > Nobody answers him.
+  # {He} wasn't only talking to Oscar, and you didn't act like you didn't notice. It's not the whole thing yet. You still have to tell {him} the rest.
+* "Don't tell Dev, though. I tried that one." <joke>
+  ~ or you text dev, he's up all night | dev's a great listener | make a joke about dev | you could tell dev, he'll tell everybody | dev's really good with secrets
+  = calm 1, candor 2; remy -1, oscar +1; +dev_joke
+  [OSCAR laugh]
+  > Oscar laughs. Remy looks like {he} might, and then {he} doesn't.
+  # It's kind of funny, and you're making fun of yourself. But it was {his} secret, and it's been like two hours.
+* "That's good advice, for both of us." <validate>
+  ~ that's really good advice | listen to remy | you should do that | that's a good point | do what remy says
+  = notice 2, empathy 1, candor 1; remy +1; +good_advice
+  > "I know it is," Remy says.
+  # It's true, and you got pretty close. But {he} wasn't looking at both of you. {He} was looking at you.
+--
+> Oscar takes the apron off, and he folds it up really small. "Okay," he says. "I'm gonna go tell her I'm scared." And he walks right out there.
+[OSCAR exit]
+-> closet
+
+== curb
+[set street evening]
+[DEV ground]
+[REMY exit]
+> You can see Remy through the window. {He}'s nodding, and both teachers are leaning in.
+DEV sad: I just thought it was, like, good news! And you were so freaked out, dude, you kept saying the number.
+> He means Wednesday, when you told him. You did keep saying the number.
+[show van right]
+> Then a van pulls up, and it's Bettina, Oscar's ex-wife. She drags something big out of the back, with a blanket over it.
+[WOMAN enter]
+[show sign left]
+[show blanket left]
+WOMAN neutral: It's a new sign, for out front. I'm so sick of driving past here and seeing my own name.
+[hide blanket]
+> She pulls the blanket back. It says PILAR'S.
+> "Oh my god," says Dev. "That's so nice. That's so SAD."
+-> weird
+
+== sign
+{lamb} > He makes you try the lamb before you go. It really is good.
+{asked_oscar} > He's still telling you about the eggs.
+[WOMAN enter]
+[show sign left]
+[show blanket left]
+(two WOMAN)
+> Then the back door opens, and it's Bettina, his ex-wife. She's dragging something big with a blanket over it.
+WOMAN neutral: It's a new sign, for out front. I'm so sick of driving past here and seeing my own name.
+[hide blanket]
+> She pulls the blanket back. It says PILAR'S.
+[OSCAR turnaway]
+> Oscar puts his hand over his mouth. Then he goes to check on the lamb, and he stays over there with his back to you.
+
+== weird
+{the_toast:pilar_stood} WOMAN neutral: And she stood up for me at that party, like, she literally stood up, so.
+WOMAN nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+SPARE WOMAN
+rude nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+huh nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+nice nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+ask nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+joke nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+off nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+quiet nervous: It was like eleven hundred dollars. Is it weird? It's weird, right? I'm just gonna put it back in the van.
+--
+? "It's weird, right?" she says. What do you tell her?
+* "Leave it in the van for tonight." <refuse>
+  ~ I'd wait | not today | that might be too much | he's emotional already
+  = candor 2; woman -1; +van
+  WOMAN embarrassed: No, yeah, you're right. You're right.
+  [show blanket left]
+  > She puts the blanket back over it.
+  # You were being careful. But it was really hard for her to come here with that, and now she thinks she shouldn't have.
+* "So is it, like, a present, or are you still kinda mad at him?" <ask>
+  ~ why are you giving it to him | what do you want it to say | how do you mean it
+  = candor 3, notice 3; woman +2; +asked_bettina
+  > She looks at the sign for a while.
+  WOMAN amused: I was really mad when I ordered it. But it took like six weeks to get here.
+  # You just asked her, so she could be honest about it. She's not that mad anymore, and now she knows it, too.
+* "Do it right after the vows." <invite>
+  ~ show everybody | do it in front of everybody | unveil it | make an announcement
+  = empathy 1; woman -1; +van
+  WOMAN afraid: What, in front of everybody? Oh my god, no.
+  [show blanket left]
+  > She puts the blanket back over it.
+  # She came in through the back so nobody would see her. She doesn't want a big thing.
+* "Give it to Pilar. Like right now, just you and her." <invite>
+  ~ show it to the bride first | do it privately | let pilar decide | give it to her quietly
+  = empathy 3, notice 2, candor 2; woman +2; +gave_pilar
+  WOMAN thoughtful: To Pilar. Huh. Yeah, okay.
+  {!picked_dev} > You go get Pilar, and you take Oscar out of there so they can be alone. A minute later you can hear them both laughing.
+  {picked_dev} > You go get Pilar, and she comes out in her dress. You walk Dev around the parking lot so they can be alone. A minute later you can hear them both laughing.
+  # It's got Pilar's name on it, so it's Pilar's present. And nobody had to do it in front of forty people.
+--
+{picked_dev} > "He's hiding in the kitchen, isn't he?" Bettina says. She goes in through the back. Two minutes later the music starts again, and this time Oscar comes out.
+{picked_dev} > You've still got Dev's sunglasses in your hand. You don't know how that happened.
+
+== closet
+[set hallway night]
+[music tender]
+[REMY stand]
+[show coat back]
+(close REMY)
+{gave_pilar} > Then Oscar and Pilar got married. He cried, the smoke alarm went off, and now everybody's had cake.
+{with_remy} > So Oscar told Pilar he was scared, in front of all forty people. "Oh my god, me too," she said. Then the smoke alarm went off, and now they're married, and everybody's had cake.
+{!gave_pilar & !with_remy} > So Oscar did finally come out of the kitchen. He cried, the smoke alarm went off, and now they're married, and everybody's had cake.
+{asked_oscar} > In his speech he told everybody about the eggs.
+{cheered} > Oscar finds you at the bar to tell you that you did say that at the first wedding, too. He's laughing this time.
+{nerves} > "It was twelve minutes," Oscar tells you on his way past.
+{gave_pilar} > Pilar's shown everybody the sign by now. She keeps hugging Bettina.
+{lamb} > Somebody's mom had three plates of the lamb.
+{asked_bettina} > Bettina stayed. She danced with Oscar's mom.
+{van} > Bettina stood by the back door the whole time, with her keys in her hand.
+{later_please & !with_remy} > Remy's barely said a word to you since the parking lot. {He}'s been really nice to everybody else.
+{good_the_toast} > People keep coming up to you about the toast you gave at the engagement party.
+{poor_the_toast} > Nobody's said one word about the toast you gave at the engagement party.
+{promised} > So it's after the cake. You go to the coat closet, and Remy's already in there, waiting for you.
+{!promised} > You go to get your coat, and Remy's in the closet, too. {He}'s just standing there with the coats.
+{not_now} > "Is this a better time?" {he} says.
+{dev_joke} > "Don't tell Dev about this," {he} says.
+{covered} REMY tired: Your cousin, huh? That was really fast.
+{picked_remy} REMY tired: You told Dev to go get water. That was good.
+{picked_dev} REMY tired: Is Dev okay?
+{joked} REMY sarcastic: That was a really funny joke, by the way. Everybody laughed.
+{froze} REMY sarcastic: So how was the program? Was it good?
+{did_the_notification} REMY hurt: Last time I told Kit first, and you were so hurt, so this time I told you first. Like, that was the whole point.
+{!did_the_notification} REMY pained: I'd never even said it out loud before, like, to anybody, and I told you.
+REMY sad: Why'd you even tell him, though?
+SPARE REMY
+rude hurt: Wow. Okay. That's really great.
+huh confused: What?
+nice tired: I know you do. I'm just really mad right now.
+ask tired: I don't know. Can you not ask me stuff right now?
+joke cold: I'm not laughing with you yet.
+off confused: What does that have to do with anything?
+quiet cold: Okay. Don't say anything. That's fine too.
+--
+GUT the truth | say sorry again | a hug | "I don't know"
+?key You've got maybe four minutes before somebody comes looking for you. Why did you tell Dev?
+* "I'd had like four beers." <honest>
+  ~ I was drunk | I'd been drinking | it was the beer | we were at a bar and I was drunk
+  = candor 2; remy -2; +beers
+  REMY cold: Oh, okay. So it was the beers.
+  # It's true, and it's embarrassing, and it's not why. You'd been lying awake with this since the night before.
+* "I was proud of you. I wanted to tell somebody." <praise-person>
+  ~ I was happy for you | I think it's brave | I was excited for you | I was bragging about you
+  = empathy 2; remy -2; +proud
+  REMY cold: Proud of me? I was crying when I told you.
+  # It's a really nice reason. It's just not the reason, and {he} was there on Tuesday, so {he} knows.
+* "I was freaking out about the money." <disclose>
+  ~ I got scared about the money, and I didn't wanna say that to you | I was scared | I was worried about money | I was freaking out so I talked to dev | I should've told you I was scared
+  = candor 3, repair 3, empathy 2; remy +2; +money
+  > {He} looks at you for a long time.
+  # That's what you were doing till four in the morning, and that's what you should've told {him} on Tuesday. It's going to make things worse for a minute, and that's okay.
+* "You were asleep, and I needed to talk to somebody." <honest>
+  ~ I couldn't sleep and I needed to talk | I was up all night thinking about it | I needed to get it off my chest | I had to talk to someone
+  = candor 3, repair 2; remy +0; +money
+  REMY hurt: So wake me up! What was so bad that you had to go tell Dev?
+  > So you tell {him}. It's the money. You two can't really do it without {his} paycheck.
+  # That's half of it, and {he} had to ask you for the other half. But you did say it.
+* "You didn't say it was a secret." <defend>
+  ~ you didn't tell me not to | how was I supposed to know | you should have said it was private | you never said it was private
+  = candor 1; remy -3; +secret
+  REMY cold: It was two in the morning, I was literally whispering! What did you think that was?
+  # Okay, {he} didn't say the word "secret." But you knew, and {he} knows you knew.
+--
+{secret} -> coats
+{proud & remy>=-3} -> home
+{proud} -> coats
+{beers & remy>=-3} -> home
+{beers} -> coats
+
+== fine
+REMY hurt: But you said we'd be fine! I asked you, and you were like, yeah, we'll be fine.
+{the_notification:be_fine} REMY hurt: You said it the last time, too!
+? "You said we'd be fine," {he} says. What do you say?
+* "I know. I say that every time, and I don't even think about it." <honest>
+  ~ it's what I always say | it came out by itself | I say it to everybody | it's a habit
+  = candor 3, notice 1; remy -1; +habit
+  REMY hurt: I was crying, and you didn't even think about it?
+  # It's half true, and it came out worse than it is. You thought about it till four in the morning. {He} just doesn't know that yet.
+* "You were crying, and I wanted you to get some sleep." <honest>
+  ~ I said it so you'd stop crying | I didn't want to make it worse | you were so upset | I was trying to take care of you | I wanted you to go back to sleep
+  = candor 3, empathy 2; remy +1; +both_awake
+  REMY tired: Well, I didn't! I was up till like four, I just didn't tell you.
+  # That's a real reason, and you said it. So you were both lying there wide awake, being nice to each other.
+* "Yeah. I don't know if that's true." <own>
+  ~ I made that up, I have no idea if we'll be fine | I wasn't sure, and I'm still not sure | I lied, I didn't know | I didn't know if that was true | I just said that | I don't know if we'll be fine
+  = candor 3, repair 3, empathy 1; remy +3; +both
+  REMY surprised: Wait, you're scared about it?
+  REMY relieved: I'm freaking out about it! I thought you were trying to be nice to me!
+  # There's nothing comforting about that sentence, and {he} was so happy to hear it. You've both been scared about the same thing since Tuesday.
+* "What should I have said?" <ask>
+  ~ what did you want me to say | what was I supposed to say | what do you want from me | how was I supposed to tell you that | you wouldn't have wanted to hear it
+  = candor 2, empathy 2; remy +0; +asked_what
+  REMY hurt: That! That you're scared! You could've just said that!
+  # You asked, so now you know. {He} wanted the scared version. {He} had to say it for you, though.
+* "We will be. I'm gonna make it work." <comfort>
+  ~ we will be fine | it's gonna be okay | we'll figure it out | we always do | don't worry about it, we'll be fine
+  = empathy 1; remy -3; +again
+  REMY cold: See, you're doing it again. You're literally doing it again.
+  # You wanted {him} to stop looking at you like that. But you just told {him} you're scared, and then you took it back.
+--
+{remy>=8} -> dance
+{remy>=-3} -> home
+-> coats
+
+== dance
+[set restaurant night]
+[music hopeful]
+[REMY hug]
+> You go back in and you dance. It's a terrible song, and you both know every word.
+REMY amused: I'm still mad at you, by the way. I'm just also dancing.
+{promised} > You were by the coats when you said you'd be. {He} says that, too, kind of into your neck.
+{picked_remy} > {He} hasn't let go of your hand since the closet.
+{both_awake} > "You could've woken me up," {he} says. You say {he} was already awake.
+{lamb} > Oscar dances by with a plate of lamb. He holds it out to you, and he doesn't stop.
+{covered} > One of the teachers yells at you from the bar. "Tell your cousin good luck!"
+{gave_pilar} > Outside, Pilar and Bettina are up on ladders in their nice clothes, taking the old sign down.
+{asked_bettina} > Outside, the new sign's leaning against the wall. It says PILAR'S.
+{with_remy} > Outside, Bettina's showing Pilar something big in the back of her van. They're both laughing.
+{van} > Outside, the sign still says BETTINA'S. There's something big in the back of her van, with a blanket over it.
+{saw_dev} > Dev's asleep on a pile of coats. You leave him a glass of water.
+LATER: On Sunday you two do the money, on the back of a wedding program. It's not great. It's not as bad as either of you thought. {He} hasn't decided about teaching, and you don't tell anybody.
+END You both said you were scared
+
+== home
+{gave_pilar} > On your way out you pass Pilar and Bettina. They're up on ladders in their nice clothes, taking the old sign down.
+[set car night]
+{money} > You drive home with the windows down.
+{!money} > You drive home. The heat's on, and nobody's talking.
+REMY tired: I'm not done being mad.
+YOU: Okay.
+{owned_car} REMY tired: You did say sorry before we even went in, though. You get points for that.
+{covered} REMY tired: And the cousin thing was pretty good.
+{bad_too} > "You said you're bad at it," {he} says at a red light. "In front of Oscar. I liked that."
+{good_advice} > "You know I was talking to you, right?" {he} says. "In the kitchen." You say yeah.
+{joked} > "Nine drinks," {he} says to the window. "Everybody thought that was so funny."
+{froze} [show letter hand REMY]
+{froze} > There's a wedding program on the dashboard. {He} reads you the whole thing out loud.
+{froze} [hide letter]
+{picked_remy} > {He} lets you hold {his} hand at one red light, and then {he} takes it back.
+{picked_dev} > Dev was still out on that curb when you left. He waved with both arms.
+{proud} REMY tired: But I don't need you to be proud of me. I just need you to not tell Dev.
+{beers} > "You've had four beers before," {he} says. "You didn't tell anybody my stuff."
+{again} REMY tired: And please stop telling me it's gonna be fine.
+{both_awake} > It turns out you both lay there till four on Tuesday, about a foot apart.
+{asked_what} > "Next time start with the scared part," {he} says.
+{both} REMY amused: I'm like sixty percent mad.
+{!both} REMY tired: I'm like eighty percent mad.
+{money} > You're both scared about the money, and now you both know it. Neither of you wants to do the math tonight.
+{habit} > "So you did think about it," {he} says, a few blocks later. You say yeah, till four.
+LATER: By Tuesday {he}'s at about forty percent. On Thursday, at two in the morning, {he} tells you something, and then {he} goes, "And that one's a secret." You say, "Got it."
+END {He}'s still a little mad
+
+== coats
+> Somebody yells for you from the dance floor. By the time you turn back around, Remy's got {his} coat on. {He} gets a ride home with the two teachers.
+[set street night]
+[DEV ground]
+[show shoes hand DEV]
+> You go outside, and Dev's sitting on the front steps with his shoes in his hand.
+DEV ashamed: I messed up, right? Like with Remy? I messed up really bad.
+YOU: No. That one was me.
+{covered} DEV sad: I almost had it, too. I was like, oh yeah, the cousin.
+{beers} > You tell him you'd had four beers on Wednesday. "So did I," Dev says. "I didn't tell you any secrets."
+{joked} > "It was five drinks tonight," he says. "It wasn't nine."
+{secret} > "Did you know it was a secret?" he says. You say yeah.
+{proud} > "I'm really proud of {him}, though," Dev says. You tell him you already tried that one.
+{again} > You tell him it's gonna be fine. Then you hear yourself say it.
+{froze} > There's a wedding program sticking out of his pocket. You know what it says.
+{picked_dev} > He's still got gravel on his pants, from the curb.
+{picked_remy} > There's a glass of water next to him. He got one for himself this time.
+{owned_car} LATER: You did say sorry in the car, and then in the closet it kind of fell apart. On Monday at breakfast you say it again, and this time you don't add anything after it.
+{!owned_car} LATER: On Monday at breakfast you finally say you're sorry, and you don't make any excuses. You could've done that in the closet.
+END You said sorry on Monday

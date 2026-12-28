@@ -1,0 +1,372 @@
+title: Credit
+id: credit
+region: prefrontal
+role: boss
+level: 1
+minutes: 5
+skills: candor, courage, repair
+cast: hollis, luis
+set: meeting, day
+notes: none
+story: Luis | 3
+logline: Thirty people are clapping for you, for something Luis did. He's in the room, and he's clapping too.
+before: You run a small team, and nobody on it knows Harlow better than Luis. They're your biggest customer. Two weeks ago the scale at their loading dock died on a Sunday, they couldn't ship anything, and they were done with you. So you called Luis. Now it's the meeting everybody has to go to. Hollis runs it. He's your boss's boss, and he decides who gets a raise.
+goal: You want the big bosses to like you, and you want Luis to pick up the next time you call him on a Sunday.
+principle: Fix it while they're still clapping
+why: People remember whoever got named in front of everybody. If you correct it in the same room, with the person's name, it takes one sentence. If you say it later in the hallway, only one person hears it, and that person already knew.
+takeaway: Somebody who can't say no to you is always going to say it's fine.
+mission: Tell somebody today about a good thing a coworker or a friend did, and say their name. Pick somebody who doesn't know about it yet.
+ifthen: When somebody thanks me for something another person did | I'll say that person's name right then
+---
+
+== start
+(wide)
+[HOLLIS stand]
+[LUIS sit]
+HOLLIS happy: And Harlow! Harlow was gone, people, they were leaving us. And on a Sunday, on a Sunday, this one picks up the phone and saves the whole account!
+SPARE HOLLIS
+rude cold: Whoa. Okay. Somebody needs lunch.
+huh amused: What? Speak up!
+nice happy: See? That's what I like to hear.
+ask amused: Ha! Good question. Ask me at lunch.
+joke amused: Ha! This is why I love this one.
+off curious: I have no idea what that means, but I love it.
+quiet amused: Look at that, speechless!
+--
+[HOLLIS point]
+[sound applause]
+> He means you. You picked up the phone. Then Luis, who works for you, drove a new scale up there in his minivan, four hours each way. He had to hold the side door on with one hand for part of it. "Don't tell anybody about the door," he said.
+{luis_is_slipping:lost_harlow} > It isn't even his account anymore. You tried Bram first, and he didn't pick up.
+(close LUIS)
+[LUIS clap]
+> Luis is clapping for you.
+{the_nine_oclock_rule:nine_thirty} > He starts at nine-thirty now. That Sunday he picked up at seven in the morning.
+?9 Thirty people are looking at you. What do you say?
+* "That was Luis. He drove it up there himself." <honest>
+  ~ it was luis, not me | luis did that | thank luis, he drove eight hours | actually luis saved harlow | no that was all luis
+  = candor 3, courage 2; luis +2, hollis -1; +named
+  > Everybody turns around to look at him. Luis looks behind him.
+  HOLLIS surprised: Louie! No kidding!
+  # One sentence, and they were all still listening. That'd be a lot harder tomorrow.
+* "Luis, stand up. That was you." <invite>
+  ~ stand up luis | get up here luis | luis take a bow | give it up for luis | everybody clap for luis | come on, stand up
+  = courage 2, candor 2; luis +1; +named, +stood
+  [LUIS stand]
+  HOLLIS happy: Stand up, Louie! Look at this guy!
+  > They clap for him, and he sits back down as fast as he can.
+  [LUIS sit]
+  # Now they've all seen his face, and he hated every second of it. You didn't say what he did, though, so half of them have no idea why they just clapped.
+* "It was four hours each way, in a minivan." <inform>
+  ~ we took it up in a van | it was a long drive in that van | four hours in a minivan | eight hours in a minivan
+  = candor 1; luis -2, hollis +1; +minivan
+  HOLLIS excited: In a minivan! You hear that, people? A minivan!
+  > Luis stops clapping for a second. Then he starts again.
+  # Every word of that is true. And now thirty people think you were the one driving.
+* "It was one phone call. I called Luis." <minimize>
+  ~ all I did was make a call | I just made a phone call | I made one call, to luis | all I did was call luis | omg stop all I did was make a call
+  = candor 2; luis +0, hollis +1; +one_call
+  HOLLIS amused: One phone call! That's what I'm talking about, people. One phone call!
+  # You did say his name. It went by so fast, though, that all anybody heard was "one phone call," and that one was yours.
+*! Just smile. You can fix it after. <wait>
+  ~ say nothing | nod | just take it | smile and wave | don't say anything
+  = candor 0; luis -2, hollis +1; +smiled
+  > You look over at Luis. He gives you a thumbs-up.
+  # He's being nice about it. You're his boss, so he doesn't really have a choice.
+--
+
+== story
+{named} HOLLIS happy: Gives the credit away! You see that, people? That's a leader.
+{named} > So now they're clapping for you again.
+{named} HOLLIS amused: Careful, though. You're gonna talk yourself right out of a bonus!
+{named} > Everybody laughs. He's the one who hands those out.
+{!named} HOLLIS happy: Come on, tell them how you did it! People love this stuff.
+{minivan} > He puts his hand on your shoulder and waits.
+{one_call} > Somebody in the front row does a little phone with their hand.
+{smiled} > Everybody else stopped clapping. Luis is still going.
+?type Everybody's looking at you, and Luis is looking at the table. What do you say?
+* "Okay, okay. There's like nine more slides, and then there's lunch." <deflect>
+  ~ let's move on | okay, next slide | enough about that | we should keep going | anyway, moving on | can we get back to the slides
+  = calm 1; luis -1, hollis +1; +moved_on
+  HOLLIS amused: Always working, this one! All right, all right.
+  # You got out of it, and people laughed. But the last thing any of them heard is how great you are.
+* "No, seriously, I was on my couch. Luis did all of it." <honest>
+  ~ I didn't do anything, luis did all of it | luis drove, I was on my couch | no, really, it was all luis | I was literally at home | it was luis. he drove 8 hours | I just made a phone call, luis did the work
+  = candor 3, courage 3; luis +2, hollis -2; +known, +couch
+  > It gets really quiet. People don't usually correct Hollis.
+  HOLLIS cold: Well, all right. Good for Louie.
+  # He can wave it off when you're just being modest. He couldn't wave that off, and he didn't love it.
+{!named} * "We had a new scale up there by eight that night." <inform>
+  ~ we heard they were unhappy and we moved fast | we worked the weekend | we found a way | we got them a new scale by sunday night | we just moved really fast
+  = candor 1; luis -2, hollis +1; +claimed
+  > Luis looks down at his hands.
+  # There's no lie in it anywhere. But "we" was him, and you both know that.
+{named} * "Do I still get the bonus, though?" <joke>
+  ~ can I still have the bonus | what about my bonus | wait, but I want the bonus | do I lose the bonus
+  = calm 1; luis -1, hollis +1; +bonus_joke
+  > Hollis laughs so hard that he has to hold on to the table. Luis laughs, too.
+  # They loved that. You did the hard part, and then you gave them something funnier to remember than who drove.
+* "Ask Luis about the van door." <invite>
+  ~ ask him about his van | luis, tell them about the van door | tell them about the door, luis | ask him what happened to his van | luis had to hold the van door shut
+  = courage 2, candor 1; luis +0; +known, +van
+  HOLLIS curious: What van door?
+  [LUIS stand]
+  LUIS embarrassed: Oh. Um, so I'm like halfway there and the van door comes off, like the side door. So I just held it. I held it for like sixty miles.
+  > Everybody laughs, and it's a nice laugh. "That's Louie for you!" Hollis says. His name's Luis.
+  # Now everybody in there knows what he did, and they loved it. They know about the door, too, and that's the one thing he asked you not to tell.
+--
+
+== hall
+[set hallway day]
+> They're all still in there, eating sandwiches. You're waiting for the elevator.
+[LUIS enter]
+(two LUIS)
+{known} -> proud
+-> fine
+
+== proud
+LUIS embarrassed: You really didn't have to do that.
+{the_nine_oclock_rule:nine_thirty} LUIS warm: And I was gonna pick up no matter what. I mean, you fixed my hours.
+{the_nine_oclock_rule:leaked} LUIS neutral: I kinda figured I had to go, though. After the whole being-late thing.
+{couch} LUIS amused: Were you really on your couch?
+{van} LUIS embarrassed: I can't believe you made me tell the van door thing.
+{van} > His phone buzzes. It's Ana, his wife. Somebody in that meeting is friends with her.
+{named & !stood} LUIS amused: Did you see me look behind me? I was like, wait, who's Luis?
+{stood} LUIS amused: And when you made me stand up, I was like, do I bow?
+LUIS nervous: He calls me Louie, though. Like every single time. I never said anything.
+? Hollis has called him Louie for six years. What do you say to Luis?
+* "Do you want me to say something to him?" <ask>
+  ~ would you like me to tell him | should I correct him or leave it | it's your name, what do you want to do | want me to say something | do you want me to correct him
+  = perspective 3, limits 1; luis +1; +asked_name
+  LUIS thoughtful: No! No, no. I mean, maybe? No, it's fine.
+  # It's his name, so you asked. But Hollis decides if he gets a raise. Of course he said it's fine.
+* "He called me Glenn for, like, a year." <joke>
+  ~ he does that to everyone | don't take it personally | he's terrible with names | he called me glenn lol | he does that to everybody
+  = empathy 2; luis +1; +glenn
+  [LUIS laugh]
+  LUIS amused: Glenn? Oh my god.
+  # Now he doesn't feel so dumb about it. He's still Louie, though.
+* "I'll just call his assistant, and it'll be fixed by Monday." <fix>
+  ~ I'll sort it out | leave it to me | I'll tell him for you | I'll email his assistant | I'll get it fixed
+  = judgment 2, courage 3; luis +1; +emailed
+  LUIS nervous: Does he have to know it came from me, though?
+  YOU: Nope. It came from me.
+  # He was never going to ask you for that. It costs you one phone call, and it would've cost him a lot more.
+* "Next time, just tell him, like, hey, it's Luis." <lecture>
+  ~ you should correct him | just say something next time | speak up for yourself | tell him your name's luis | you gotta tell him
+  = candor 1; luis -1; +next_time
+  LUIS nervous: Yeah. No, yeah, I could do that.
+  # That's easy for you to say. He's been waiting a year for that guy to sign off on his raise.
+--
+-> box
+
+== fine
+LUIS happy: Hey, great job on Harlow! Seriously, that was awesome.
+> He's the one who drove for eight hours. He sounds totally normal.
+{named} > You did say his name in there. By the time Hollis was done with it, it was your story again.
+{claimed} > He was sitting right there when you said "we" got a scale up there.
+{bonus_joke} > "So did you get the bonus?" he says, in a Hollis voice. He does a pretty good Hollis.
+{one_call} > He does the little phone with his hand, too. Everybody's doing it now.
+{minivan} > "Four hours each way," he says, and he laughs. "In a minivan."
+{moved_on} > He's got two sandwiches with him. One's for you.
+? He just told you great job. What do you say?
+{!named} * "I should've told them it was you, and I'm really sorry." <own>
+  ~ I'm sorry, that was yours | I should have corrected him | that was wrong of me | I should have said your name | sorry, I should've said it was you
+  = repair 2, candor 2; luis +1; +sorry
+  LUIS happy: No, it's fine! It's totally fine.
+  # He said that before you were even done. It's just the two of you out here, and the people who got it wrong are in there.
+{named} * "I should've said it louder, and I'm really sorry." <own>
+  ~ I'm sorry, that was yours | I shouldn't have let him turn it around | I should have said it again | I should have told them what you did | sorry, I let him make it about me
+  = repair 2, candor 2; luis +1; +sorry
+  LUIS happy: No, it's fine! It's totally fine.
+  # He said that before you were even done. It's just the two of you out here, and the people who got it wrong are in there.
+* "I know it was you. I was on my couch." <validate>
+  ~ I know who really did it | between us, that was all you | you and I both know the truth | we both know it was you | you know that I know it was you, right
+  = repair 1, candor 1; luis +0
+  LUIS warm: Yeah, no, I know you know.
+  # He does know that. There are thirty people in there who don't, and one of them decides on raises.
+* "Hold the elevator. I forgot to say something in there." <act>
+  ~ I'm going to go tell them | wait here, I'll fix it now | come back in with me | I'm going back in there | hold on, I'm gonna tell them | hang on, I'm going back in
+  = courage 3, repair 3; luis +3, hollis -2; +known
+  LUIS afraid: No, no, no, you really don't have to do that...
+  {!named} > You do it anyway. Everybody stops eating. You tell them it was Luis, and that he drove for eight hours, and that you should've said so the first time.
+  {named} > You do it anyway. Everybody stops eating. You tell them again that it was Luis, and this time you tell them about the eight hours. Nobody makes a joke.
+  # That was really awkward. It was also the same thirty people, so now they know.
+* "I've got ten minutes with Hollis on Friday. I'll tell him then." <wait>
+  ~ I'll talk to hollis about it | I'll tell him later | I'm gonna fix it on friday | I'll set him straight in private | I'll let him know it was you
+  = repair 1, candor 2; luis +1; +friday
+  LUIS warm: Okay. Yeah. I mean, if it comes up.
+  # That's a real plan, and Hollis would know. But thirty people just clapped for the wrong person, and they're all still in there with their sandwiches.
+--
+
+== box
+[set office day]
+[show boxes table]
+[show trophy table]
+> On Friday there's a box on your desk from Hollis's office. Everybody's heard about it already. It's a glass trophy, and it says FOR SAVING HARLOW.
+{friday} > Your ten minutes with Hollis are at three. It's eleven.
+{glenn} > There's a card, too. It says, "Way to go, Glenn!"
+{emailed} > There's a note from his assistant, too. It says, "Luis, not Louie. Got it! So sorry!"
+LUIS excited: Oh my god, is that it? Elias told his whole class I'm getting a trophy.
+> Elias is his youngest. He's six. Luis picks it up and turns it around.
+[show trophy hand LUIS]
+> It's got your name on it.
+LUIS neutral: Oh. No, yeah. That makes sense.
+? He's holding the trophy with your name on it. What do you say to Luis?
+* "That's wrong. I'll have a new one by Tuesday." <act>
+  ~ I'm sending it back | that's a mistake and I'll fix it | that should have your name on it | I'll get them to change it | no, that's yours | okay, well, that's wrong, so I'm gonna fix that
+  = repair 2, candor 2; luis +1; +promised
+  LUIS nervous: No, it's fine. Seriously. Don't make it a whole thing.
+  # He says it's fine a lot. Now you've given him a day, so you kind of have to do it. Tonight he still has to tell a six-year-old something.
+* "Just take it home anyway, he's six, he's not gonna check." <joke>
+  ~ show it to elias anyway | just tell him it's yours | put some tape over my name | take it, he'll love it | he's six, he won't notice
+  = empathy 3, calm 2; luis +2; +joked
+  [LUIS laugh]
+  LUIS amused: He can read! He reads, like, everything.
+  # He was trying really hard to look fine, and you got him to laugh. It's still your name on there, though.
+* "He told his whole class?" <reflect>
+  ~ what did elias tell them | he told everybody? | oh no, his whole class | wait, the whole class | he told them already
+  = empathy 2; luis -1; +his_class
+  LUIS embarrassed: Yeah. I'm supposed to bring it in on Thursday.
+  # You heard the part that hurts. Then he had to say it again, and he's still holding a trophy with your name on it.
+* "This is the year you get that raise, though." <comfort>
+  ~ the raise is what matters | don't worry about that, you'll get your raise | it's only a piece of glass | you'll get something better | the money's coming
+  = empathy 1; luis +1; +raise_talk
+  LUIS hopeful: Really? You think so? Because that would be, like, huge right now.
+  # You don't know that. You don't decide on raises. Hollis does, and he thinks you saved Harlow.
+--
+
+== down
+[HOLLIS enter]
+{!emailed} HOLLIS happy: You got it! That's real glass, you know.
+{emailed} HOLLIS happy: You got it! That's real glass. And look, it's Luis! See? I've got it on a sticky note now.
+HOLLIS warm: So I've got one raise this year for the whole floor, one, and it's yours. I already told the board it was you, so don't go getting modest on me, okay?
+{known} > He was in that room, too. He knows it was Luis.
+{raise_talk} > A minute ago you told Luis this was the year.
+{promised} > A minute ago you told Luis there'd be a new one by Tuesday.
+{his_class} > He's supposed to bring that thing to Elias's class on Thursday.
+{!joked} > Luis has been asking for a raise for a year. He's looking at the trophy.
+{joked} > Luis has been asking for a raise for a year. He's not laughing anymore.
+GUT say thank you | say it was Luis | make a deal | talk to him later
+?key Hollis told the board you saved Harlow, and Luis is standing right there. What do you say?
+* "Thank you, Hollis. Half of it's going to Luis." <comply>
+  ~ I'll split it with luis | half of that is for luis | I'm giving luis half | half goes to luis
+  = calm 1; hollis +2, luis -3; +took_it
+  HOLLIS happy: You earned it!
+  > Luis puts the trophy back in the box, really carefully.
+  # You meant to split it with him. But Hollis stopped listening after "thank you," and the board still thinks it was you.
+* "It wasn't me, so tell them it was Luis." <honest>
+  ~ it was luis, tell the board it was luis | I can't take that, luis did it | no, it has to say luis | give it to luis, he's the one who did it | that's not mine, it's his | I can't take credit for that | I didn't save harlow, he did | it was all luis, please fix it
+  = candor 3, courage 3; luis +3, hollis -3; +told_him
+  HOLLIS cold: So you want me to call the board and tell them I got it wrong.
+  YOU: Yeah.
+  > He looks at Luis like he just walked in. "How do you spell it?" he says.
+  # You just cost yourself a raise, and Hollis isn't going to forget it. Neither is Luis. But there was only one raise, and now it's gone.
+* "Give Luis the raise. I'll keep the trophy." <appease>
+  ~ give the raise to luis instead | let luis have the money | I don't need it, give it to luis | you can say it was me, but he gets the raise | how about luis gets the raise | luis deserves the raise, not me | give the raise to luis
+  = judgment 3, repair 3; hollis +1, luis +2; +traded
+  HOLLIS happy: See, now that I can do! Done! Congratulations, Louie!
+  > He shakes Luis's hand, and then he's gone.
+  LUIS shocked: Wait, what just happened?
+  # He gets the money, and Hollis doesn't have to call anybody. It cost Luis one thing. As far as the company knows, you're the one who saved Harlow.
+* "Can you put both our names on it?" <fix>
+  ~ put luis's name on it too | it should say both of us | can it say me and luis | add luis to the trophy | we should both be on there | put luis on the trophy too
+  = repair 1, candor 1; hollis +1, luis +0; +both
+  HOLLIS happy: Both names, sure, why not! I'll get you another one.
+  > He goes back to the elevator. Luis looks at the trophy again.
+  # That sounds fair, and it was easy for him to say yes. It's a piece of glass, though. He never said anything about the raise, and you didn't, either.
+* "Can I come up at two and talk to you about it?" <wait>
+  ~ can we talk about it in private | let's talk about this upstairs | can I think about it | I need to talk to you alone | can I get back to you | could we talk privately
+  = judgment 1, calm 1; hollis +0, luis -1; +later
+  HOLLIS amused: About what? It's good news! Go celebrate!
+  > He pats the box twice, and he's already walking.
+  # You didn't want to do it in front of Luis, and that makes sense. But Hollis thinks it's settled, and Luis just watched you not say it.
+--
+{traded & known & emailed & joked} -> weekends
+{traded} -> deal
+{told_him & known & emailed & !raise_talk} -> luis
+{told_him} -> most
+-> sunday
+
+== weekends
+[set office day]
+[show trophy table]
+[music hopeful]
+> The raise starts on the first. The letter says LUIS, and they spelled it right.
+LUIS happy: We can get somebody for my mother-in-law now! Like, three days a week!
+> She's got dementia, and she lives with them. He's been trying to do that since March.
+{van} > The first thing Ana made him pay for was the van door.
+> Everybody who was in that meeting knows it was him. The board still thinks it was you, and everybody else sees the trophy on your desk and tells you "great job on Harlow."
+> On Fridays he puts it in his backpack, and on Mondays he brings it back.
+LUIS amused: So Elias put tape over your name, and he wrote DAD on it.
+[remember got_raise]
+END Elias gets it on weekends
+
+== luis
+[set office day]
+[show trophy hand LUIS]
+[music hopeful]
+> It takes two weeks. The new one says LUIS, and they spelled it right.
+> Nobody on your floor gets the raise. Hollis says it got complicated. He used to stop at your desk whenever he came down here, and he doesn't do that anymore.
+> Luis was going to use that raise to get somebody for his mother-in-law. She's got dementia, and she lives with them.
+{van} > He did get the van door fixed. Ana wasn't kidding.
+{his_class} > He had to tell Elias's whole class it was still being made.
+{luis_is_slipping:lost_harlow} > Harlow asked for Luis back, so Bram had to send the folder over. He put a cover page on it.
+LUIS warm: Elias wants to sleep with it. I'm like, buddy, it's glass.
+{joked} LUIS amused: And he read it to everybody. Like, he read it to the mailman.
+[remember elias_has_it]
+END Everybody knows it was Luis
+
+== most
+[set office day]
+[show trophy hand LUIS]
+{emailed} > It takes two weeks. The new one says LUIS, and they spelled it right.
+{!emailed} > It takes two weeks. The new one says LOUIS.
+{!emailed} [LUIS laugh]
+{!emailed} LUIS amused: Well, good for Louis!
+{glenn} > You tell him it could've been worse. It could've said Glenn.
+{asked_name & !emailed} > He says it's fine. He's been saying that for six years.
+{next_time & !emailed} > He says he was gonna tell Hollis. He was gonna be like, hey, it's Luis.
+{his_class} > He had to tell Elias's whole class it was still being made.
+{!known} > The board knows now. The thirty people who clapped for you don't. About once a week somebody tells you "great job on Harlow," and Luis has to hear it.
+> Nobody on your floor gets the raise. Hollis says it got complicated.
+{raise_talk} LUIS nervous: So, um, do you know when the raise thing happens?
+{raise_talk} > You're the one who told him this was the year.
+{!raise_talk} LUIS warm: Elias wants to sleep with it. I'm like, buddy, it's glass.
+{!raise_talk} [remember elias_has_it]
+END You fixed most of it
+
+== deal
+[set office day]
+[show trophy table]
+> The raise starts on the first.
+LUIS happy: We can get somebody for my mother-in-law now! Like, three days a week!
+> She's got dementia, and she lives with them. He's been trying to do that since March.
+{van} > The first thing Ana made him pay for was the van door.
+{!emailed} > The letter says LOUIE. He signed it anyway.
+{asked_name} > Hollis still calls him Louie. Luis still says it's fine.
+{next_time} > He was gonna tell Hollis, like, hey, it's Luis. Then Hollis yelled "Louie!" across the parking lot, and he waved.
+{known} > The people who were in that meeting know it was him. Everybody else sees the trophy on your desk and tells you "great job on Harlow."
+{!known} > The trophy's on your desk. About once a week somebody looks at it and tells you "great job on Harlow," and Luis has to hear it.
+{his_class} > He went to Elias's class that Thursday without it. He brought the handle from the van door.
+{promised} > You did say there'd be a new one by Tuesday. That was three weeks ago.
+LUIS amused: Elias keeps asking when I'm bringing it home.
+[remember got_raise]
+END He got the raise, and you got the trophy
+
+== sunday
+[set livingroom day]
+[sound calling]
+> It's Sunday, and Harlow's scale is down again. You call Luis, and it just rings.
+{later} > You did go up at two to talk to Hollis. He was on a plane, and then he was in meetings, and then it was the first and the money was in your account.
+{both} > The new trophy says both your names. The raise showed up on the first, and it only had yours on it.
+{took_it} > You gave Luis half of the first one, in an envelope. He said thank you, and it was really weird for both of you, so there wasn't a second one.
+{took_it & known} > Everybody in that meeting knows it was Luis. Then you took the raise.
+{took_it & !known} > You never told anybody it was him, and he never brought it up.
+{sorry} > You did tell him you were sorry, that one time by the elevator.
+{friday} > You did get your ten minutes with Hollis that Friday. He talked for nine of them.
+{his_class} > He told Elias's class the trophy was still being made.
+[set office morning]
+[show trophy table]
+LUIS neutral: Oh, hey. I just saw that you called. Is it too late?
+> It's Monday, one minute after nine. He's really nice about it.
+END He stopped picking up on Sundays

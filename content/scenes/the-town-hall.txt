@@ -1,0 +1,462 @@
+title: The Town Hall
+id: the-town-hall
+region: prefrontal
+role: boss
+level: 3
+minutes: 7
+skills: candor, courage, perspective, limits
+cast: hollis, gwen, farah, bram
+set: bossoffice, morning
+notes: Layoffs, and being asked to lie about them.
+whatif: In this one, your company's running out of money.
+story: The layoffs | 3
+logline: Your company laid off forty-one people on Monday. In forty minutes you have to talk to everyone who's left, and what they want you to say isn't true.
+before: On Monday your company let forty-one people go. Three hundred and fifty are left, and they're all scared they're next. You just run a small team. But Hollis, who runs the whole place, wants you to be the one who gets up this morning and talks to everybody.
+goal: You want people to still trust you when this is over, and you'd also like to keep your own job.
+principle: Say what you know, and say when you can't say
+why: People get over bad news a lot faster than they get over finding out you knew. When you know something that's going to change somebody's life, you can't always tell them. But you never have to lie to them about it.
+takeaway: You're allowed to say "I can't promise you that." It's true, and people know what it means.
+mission: Next time you can't share something, say "I can't share that." Don't act like there's nothing to share.
+ifthen: When somebody hands me something to say and I don't believe it | I'll find the part that's true, and only say that part
+---
+
+== start
+[HOLLIS stand]
+[show papers hand HOLLIS]
+HOLLIS warm: There's my favorite public speaker! Okay, so it's two paragraphs. You read it, you smile, you take like three questions, and you're home for lunch. Easy.
+{the_reorg:told_luis} HOLLIS warm: Gwen says you fired your own friend, like, right to his face. That's why it's you. People believe you.
+{the_reorg:told_emiko} HOLLIS warm: Gwen says you told that girl yourself, the computer one. That's why it's you. People believe you.
+{the_reorg:preston} HOLLIS amused: And you don't have to fire anybody this time, don't worry. That's all Stuart.
+> The second paragraph says, "No further changes are planned." That means no more layoffs, and it isn't true. There's another round in March. You saw the list last night.
+HOLLIS warm: And hey, you're not on the next one. I made sure of that. We take care of each other, right?
+? He's holding out the paper. What do you say to Hollis?
+* "So which part of this is true?" <ask>
+  ~ is this accurate | is the second paragraph true | what about march | are there really no more changes
+  = candor 3, courage 1; hollis -1; +asked_true, +bram_has_it
+  > He looks at the paper for a second.
+  HOLLIS smug: Well, "planned" is kind of a flexible word. I mean, nothing's really planned until we announce it, right?
+  # You made him say it out loud. Now you both know it's not true, and he knows you know.
+* "Sure. Give it to me." <comply>
+  ~ yeah, no problem | okay I'll do it | sounds good | got it | will do
+  = calm 2, judgment 3; hollis +2; +took_it
+  HOLLIS happy: Love it. See, this is why I asked you.
+  # He's happy, and he's not going to watch you too closely. You didn't say you'd read it. You just said you'd take it.
+* "I'm not reading the second paragraph." <refuse>
+  ~ I'm not saying that | no | I can't read that line | find someone else to say it
+  = courage 3, candor 1; hollis -3; +refused, +bram_has_it
+  HOLLIS cold: Okay. No, that's fine, I'll just get Bram to do it. Bram would love to do it.
+  > Bram's on the March list. Hollis knows that.
+  # That's as clear as it gets, and somebody should say it to him. But now he's looking for somebody who'll read it.
+* "Can I put it in my own words?" <appease>
+  ~ can I change a few words | could we tweak it | maybe rephrase | can I make it sound more natural
+  = courage 1, candor 1; hollis +0; +own_words
+  HOLLIS amused: Of course, make it yours, as long as it still says that!
+  # You asked if you could change how it sounds. How it sounds isn't the problem.
+--
+{bram_has_it} -> practicing
+
+== gwen
+[set hallway morning]
+[GWEN enter]
+(two GWEN)
+> You've got the paper in your pocket. Gwen's waiting in the hall. She's your boss.
+{took_it} GWEN suspicious: Wait, you took it? You're not actually gonna read that, are you?
+{took_it} YOU: I said I'd take it.
+{own_words} GWEN tired: Your own words. Yeah, he let me do that one time, too. I still had to say it.
+GWEN neutral: Okay, so you can't say anything about March, I'm serious, because if that gets out early, the people on that list lose their severance.
+> That's the money you get when you're laid off. For most of them it's about two months of pay.
+GWEN tired: But you can say you can't promise anything. That's allowed. I checked with legal, I checked twice.
+{gwens_door:said_night} GWEN tired: Somebody asked me if he was fine one time, and I said good night. I still think about it, like, every day.
+{gwens_door:silent} GWEN tired: Somebody asked me one time if he was on the list. I just looked at him. It was awful, but he knew.
+> She gives you a sticky note. It says "12% of 350." That's the March list.
+CALC The March list is 12% of the 350 people who are left. How many people is that? | 42 ~0.5 | people
+right:
+  = number 3, judgment 1
+  > It's forty-two. That's one more than they let go on Monday.
+wrong:
+  = number 0
+  > Gwen writes 42 on it and gives it back to you. That's one more than they let go on Monday.
+  # 10% of 350 is 35. Another 2% is 7. So that's 42 people.
+--
+{own_words} GWEN sad: I keep looking at everybody's cars in the parking lot, and I'm like, okay, that one, and that one. It's awful, I can't stop doing it.
+{took_it} GWEN sad: I counted last night, cause I couldn't sleep, and I hired nineteen of them.
+-> lease
+
+== practicing
+[set hallway morning]
+[BRAM stand]
+[show papers hand BRAM]
+(two BRAM)
+{refused} > It takes Hollis about two minutes to find him. Bram's in the hall by the stage door, and he's got the paper. Nobody's told him about the list.
+{asked_true} > Hollis didn't like that question. Two minutes later Bram's in the hall by the stage door, and he's got the paper. He's on the March list, and nobody's told him.
+BRAM proud: "No further changes are planned." Is that too fast? I feel like that's too fast.
+BRAM curious: Hollis said you've got a sore throat. You don't sound like you've got a sore throat.
+? Bram's about to get up there and read that line to everybody. What do you say to him?
+* "That was good. Maybe a little slower." <praise-work>
+  ~ you sound great | no, that was perfect | slow down a little and you've got it | sounds good to me
+  = calm 1; bram +1; +go_slower
+  BRAM happy: Slower. Okay. "No further... changes... are planned."
+  # He was nervous, and you were being nice. But that line isn't true, and he's one of the people it isn't true about.
+* "Leave out the second paragraph, okay?" <boundary>
+  ~ don't read the second part | skip the second paragraph | do the first one and stop there | I wouldn't read that last part
+  = candor 2, courage 1; bram +1; +leave_it_out
+  BRAM suspicious: Why? That's the good part.
+  > You don't say anything. He reads it again, really slowly. "Okay, then you do it," he says, and he gives it to you.
+  # You told him as much as you're allowed to, and maybe a little more. He's going to think about it all morning.
+* "I've got it, Bram. Give me the paper." <act>
+  ~ it's fine, I'll do it | let me have that | I'm gonna do it after all | give it back, I'll read it
+  = judgment 3, courage 2; bram +0; +took_back
+  BRAM confused: Wait, so you don't have a sore throat?
+  > He gives it to you, but he's still reading it over your shoulder.
+  # Now he's not the one who tells everybody they're fine. He did notice how fast you wanted it back, though.
+* "Yeah, my throat's killing me. Thanks, Bram." <lie>
+  ~ it really hurts | yeah, I can barely talk | thanks for doing this | I'm losing my voice
+  = calm 1; bram +1; +sore_throat
+  BRAM warm: Aw, no. You want some tea? I'm gonna get you some tea.
+  # That's an easy way out, and he was so nice about it. But then he's the one who stands up there and tells everybody they're safe.
+--
+{go_slower} > Gwen comes around the corner. She's your boss, and his. She takes the paper out of his hand, and she gives it to you. "Go sit down, Bram," she says.
+{sore_throat} > Gwen comes around the corner. She's your boss, and his. She takes the paper out of his hand, and she gives it to you. "Go sit down, Bram," she says.
+{leave_it_out} > He goes in to find a seat. Gwen comes around the corner. She's your boss, and his.
+{took_back} > He goes in to find a seat. Gwen comes around the corner. She's your boss, and his.
+[BRAM exit]
+[GWEN enter]
+{refused} > She just came from Hollis's office.
+{refused} GWEN tired: He's telling everybody you said no. So, I mean, good for you. Just be careful.
+{asked_true} GWEN amused: You asked him if it's true? Oh my god. What'd he say?
+{asked_true} YOU: He said "planned" is a flexible word.
+GWEN neutral: So you can't say March. If that gets out, all forty-two of them lose their severance, and that's like two months of pay. But you can say you can't promise anything. I checked with legal, I checked twice.
+{gwens_door:said_night} GWEN tired: Somebody asked me if he was fine one time, and I said good night. I still think about it, like, every day.
+{gwens_door:silent} GWEN tired: Somebody asked me one time if he was on the list. I just looked at him. It was awful, but he knew.
+
+== lease
+[GWEN exit]
+[FARAH enter]
+(close FARAH)
+FARAH nervous: Hey, sorry, this is super quick. So I'm signing a lease at noon. Like, my own place, finally.
+SPARE FARAH
+rude hurt: Okay. Wow. Never mind.
+huh confused: Sorry, what?
+nice warm: Aw. Thank you.
+ask confused: I don't know. I was gonna ask you.
+joke nervous: Ha. No, but seriously, though.
+off confused: Sorry, is that a yes?
+quiet nervous: Is something wrong?
+--
+> Farah's on your team. She's the best person you've got. She's also on the March list.
+FARAH nervous: I just wanted to ask you first. Is this, like, an okay time to do that?
+?type "Is this an okay time to do that?" she says. She's signing at noon. What do you tell her?
+* "Your own place. Farah, that's amazing." <praise-person>
+  ~ congratulations! | that's so exciting | yeah, go for it | I'm so happy for you | you should be fine
+  = empathy 1; farah +2; +lied_farah
+  FARAH happy: I know! Okay. Okay, good. I was so nervous.
+  # You were really happy for her for about one second. You never said it's an okay time. She thinks you did.
+* "Let's get lunch, and we'll talk about it." <invite>
+  ~ let's talk at lunch | I'll tell you over lunch | can we get lunch and talk | let's have lunch today
+  = empathy 2; farah +0; +lunch_talk
+  FARAH confused: Lunch? I mean, I'm signing at noon, though.
+  > You look at your watch. You have to be on that stage in ten minutes.
+  # You wanted to help her, and you couldn't do it in a hallway. But she'd already told you noon.
+* "Don't sign it. You're on the list for March." <inform>
+  ~ you're going to be laid off | there's another round and you're on it | don't sign, you'll lose your job
+  = candor 3, courage 2; farah +1; +told_farah
+  > She sits down on the bench by the elevator. She doesn't say anything for a while.
+  FARAH numb: Does anybody else know? Can I tell my sister?
+  YOU: You can't tell anybody, okay? Not till March.
+  # It's her life, and she should know. But if it gets out, she loses two months of pay, and now she has to go sit in there and act normal.
+* "Can you get the guy to wait till April?" <ask>
+  ~ could you push it back a month | ask him for more time | I'd wait a little if I were you | what if you waited until april | maybe ask for more time | maybe give it another month | I'd wait
+  = limits 3, perspective 3; farah +2; +warned_farah
+  FARAH confused: April? Why April?
+  > You don't say anything. She stops smiling.
+  FARAH neutral: Okay. No, yeah. I can ask him.
+  # You didn't tell her about March. You said a month, and she's really smart.
+* "I can't talk about that. I gotta get up there." <withdraw>
+  ~ I can't discuss it | ask HR | not now | I'm late, sorry
+  = limits 3, candor 1; farah -1; +dodged
+  FARAH neutral: Oh. No, totally. Sorry.
+  > She's still standing there when the elevator closes.
+  # You kept the secret, and you didn't tell her anything that isn't true. She's still got till noon to decide, though.
+--
+
+== stage
+[set townhall day]
+[show crowd back]
+[show podium front]
+[sound crowd]
+[music tense]
+(wide)
+> Ten o'clock. Three hundred and fifty people are looking at you. There are nine empty seats in a row where the support team used to sit. People keep looking over there, and then at the floor.
+{the_reorg:luis_out} > Somebody else is sitting where Luis always sat.
+{the_reorg:emiko_out} > Luis waves at you. The seat next to him is empty. That was Emiko's.
+{refused} > Hollis wanted Bram up here, and he got you. He's standing right behind you.
+{asked_true} > Hollis is off to the side with his arms crossed. He's watching the paper in your hand.
+{own_words} > You changed "we are pleased to confirm" to "we can confirm." It's still not true.
+{took_it} > Hollis is off to the side, giving you a thumbs-up.
+{go_slower} > Bram gives you a thumbs-up from the second row. "Slower," he goes, without making any sound.
+{sore_throat} > There's a cup of tea on the podium. Bram put it there. It's got honey in it.
+{leave_it_out} > Bram's in the second row. He's already writing something down, and you haven't said anything yet.
+{took_back} > Bram's in the second row. He's looking at the paper in your hand.
+{told_farah} > Farah's in the third row. She's trying really hard to look normal.
+{lied_farah} > Farah's in the third row. She looks really happy.
+{dodged} > Farah's in the third row, and she's watching your face.
+{lunch_talk} > Farah's in the third row, and she keeps checking the time.
+{warned_farah} > Farah's in the third row with her phone in her lap. She's texting the landlord.
+? The microphone's on. How do you start?
+* "Thank you for being here this morning." <praise-work>
+  ~ good morning everybody, thank you for coming | thank you all for your hard work | we really appreciate you | start with the statement | read the first paragraph | first of all, thank you for everything you do
+  = empathy 1; bram -1, farah -2; +spin
+  > Somebody laughs. It's not a nice laugh.
+  # It's how every one of these starts. On Monday they said thank you, too.
+* "Hollis asked me to read you something." <blame>
+  ~ don't shoot the messenger | this is from management | I'm just reading this | these aren't my words | I didn't write this, they just asked me to read it
+  = candor 2; hollis -1, bram -1; +messenger
+  > People look over at Hollis. Then they look back at you.
+  # That's true, and now they know it isn't yours. They also know you're going to read it to them anyway.
+* "Last week there were three hundred and ninety-one of us." <inform>
+  ~ forty-one people are gone | we lost forty-one people on monday | there are three hundred and fifty of us left | say how many people got laid off
+  = candor 2; bram -1, farah -1; +counted
+  > "They had names," says a woman near the front.
+  # The number's right, and it's the first thing anybody told them all week. But they've been looking at nine seats, and they know who sat in every one of them.
+* "So there's stuff I can tell you, and there's stuff I can't." <boundary>
+  ~ I'm going to be straight with you | some things I can't share | here's what I can and can't tell you | I'll tell you what I know
+  = candor 3, limits 1; bram +1, farah +2; +straight
+  > People put their phones down. Like, all of them.
+  # Nobody likes hearing that. But you said it out loud, so now they can believe the rest.
+* "I'm gonna start with those seats over there." <validate>
+  ~ talk about the people who left | I want to say something about the people we lost | mention the empty chairs | we all know who sat there
+  = candor 2, perspective 3; bram +1, farah +1; +chairs
+  > A guy in the fourth row takes his glasses off and wipes his eyes.
+  # Everybody was looking at those seats and acting like they weren't. Now nobody has to.
+--
+
+== question
+[BRAM enter]
+[show book hand BRAM]
+{straight} > You tell them what you can. Forty-one people are gone, and the company's still losing money. Then you ask if there are any questions.
+{chairs} > You talk about the support team for a minute, and you say who sat where. Then you do the first paragraph, and you stop before the second one. You ask if there are any questions.
+{counted} > You get through the first paragraph. Nobody's listening, they're still counting. You stop before the second one, and you ask if there are any questions.
+{messenger} > You read the first paragraph, and people watch Hollis the whole time. You stop before the second one, and you ask if there are any questions.
+{spin} > You get through the first paragraph, and nobody looks up. You stop before the second one, and you ask if there are any questions.
+{!bram_has_it} > Nobody moves. Then Bram gets up. He runs the team next to yours, and he's got a notebook. He's on the March list. Nobody's told him.
+{bram_has_it} > Nobody moves. Then Bram gets up, and he's got his notebook with him.
+SPARE BRAM
+rude hurt: Wow. There are three hundred people in here.
+huh confused: Sorry, can you say that into the microphone?
+nice neutral: I'm good. I just wanna know.
+ask neutral: I don't know. That's why I'm asking you.
+joke cold: I'm not really in the mood.
+off confused: That's not what I asked.
+quiet neutral: It's a yes or no question.
+--
+{spin & !bram_has_it} BRAM cold: Quick question. You're welcome. Is there more coming?
+{!spin & !bram_has_it} BRAM neutral: Quick question. Is that it? Like, are we done, or is there more coming?
+{bram_has_it} BRAM neutral: Quick question. There was a second paragraph, I had it in my hand. So how come you didn't read it? Is there more coming?
+{refused} > Hollis is standing so close behind you that you can hear him breathing.
+{asked_true} > Hollis uncrosses his arms. He nods at you, like, go ahead, tell him no.
+{!refused & !asked_true} > Hollis is nodding at you, like, go ahead, tell him no.
+GUT say no | say yes | look at Hollis | say you can't say
+?key "Is there more coming?" Bram says, and the whole room's listening. What do you tell him?
+* "No further changes are planned." <lie>
+  ~ no | that's it, it's over | no more layoffs | you're all safe | there's nothing more coming | no, that's it | we're finished with layoffs
+  = calm 1; bram -4, farah -3, hollis +2; +lied
+  BRAM calm: Okay. Good. Thank you.
+  > He looks up at the clock, and he writes that down, too.
+  # You read it off the paper, so it kind of feels like it wasn't you. It was you. He asked you.
+* "I can't promise you it's over." <boundary>
+  ~ I can't make any promises | don't count on it being over | I can't answer that | I wish I could tell you no | plan like there's more | I can't promise anything | I'm not allowed to say | I can't guarantee it's over | I wish I could say no
+  = candor 3, limits 3; bram +2, farah +3, hollis -2
+  BRAM suspicious: So that's a yes.
+  YOU: That's me saying I can't promise.
+  > All over the room, people start writing stuff down.
+  # That's exactly what legal said you could say, so nobody loses their money. A lot of them are going to go home and look at their bank account. Some of them figured you were just being careful, though.
+* "They gave me a line that says we're done, and I'm not gonna read it." <refuse>
+  ~ I've been told to say no and I won't | they want me to say it's over and I'm not going to | I'm supposed to say no, but I can't say that | yes, there's more | yes | yes, there is | they want me to lie to you about that | I was told to say no, and I'm not going to
+  = candor 3, courage 3; bram +3, farah +3, hollis -5; +broke
+  > It's dead quiet. Everybody looks over at Hollis.
+  BRAM thoughtful: Okay. So I guess that's the answer.
+  # Everybody in that room knows now, and you never said the word "March." But Hollis was right there when you said it, and he's the one who makes the list.
+* "Ask me again on March first." <inform>
+  ~ wait until march | you'll know in march | it's coming in march | ask me in march | march is when you'll find out
+  = candor 1, courage 1; bram -1, farah -1, hollis -5; +broke, +march_out
+  > It's dead quiet. Then everybody's phone comes out at the same time.
+  BRAM thoughtful: Okay. So I guess that's the answer.
+  # Now everybody knows, and it only took you six words. One of them was the one Gwen told you not to say.
+* "I don't know. I'll find out by Friday." <deflect>
+  ~ that's above my pay grade | I'll find out | ask hollis | I'll get back to you | that's more of a question for the leadership team | I don't know | I'll look into it | good question, let me find out and get back to you
+  = calm 1, candor 1; bram -2, farah -1; +passed
+  BRAM cold: So you don't know, or you can't say?
+  > You tell him you'll find out. He writes that down.
+  # You didn't lie about March. You lied about not knowing, and he already wrote it down.
+--
+
+== curtain
+[set hallway day]
+[HOLLIS enter]
+(close HOLLIS)
+[music dark]
+{!lied} > When it's over, Hollis gets you alone in the hallway behind the stage. He shuts the door, and he stands in front of it.
+{lied} > When it's over, Hollis pulls you into the hallway behind the stage, and he shuts the door. He's so happy that he's kind of bouncing.
+{broke} HOLLIS furious: What the hell was that? Do you have any idea what you just did? Do you have any idea what that's gonna cost us?
+{lied} HOLLIS happy: That was perfect! You were so calm up there, I almost believed it myself!
+{!broke & !lied} HOLLIS cold: Okay. So, that wasn't really what we talked about, was it?
+{!lied} HOLLIS cold: You know there's room on that list, right?
+? It's just you and Hollis now. What do you say to him?
+{!broke & !lied} * "Sorry. I got really nervous up there." <appease>
+  ~ I'm so sorry | I got nervous | I messed up, it won't happen again | sorry hollis | I forgot what I was supposed to say
+  = judgment 3, calm 2; hollis +2; +smoothed
+  HOLLIS warm: Hey, hey, no, it's fine! Everyone gets nervous, it happens to me all the time.
+  # You weren't nervous. But they already heard you, and he can't take that back. Now he thinks it was an accident, and you've still got a job.
+{broke} * "Sorry. I got really nervous up there." <appease>
+  ~ I'm so sorry | I got nervous | I messed up, it won't happen again | sorry hollis
+  = calm 1; hollis +0
+  HOLLIS cold: No, you didn't.
+  # He's a lot of things, but he's not dumb. You meant every word, and he knows it.
+{lied} * "Thanks. I was so nervous." <appease>
+  ~ thank you | thanks, I was really nervous | glad it went okay | I'm just happy it's over
+  = calm 1; hollis +1; +thanked
+  HOLLIS warm: Hey, hey, no, it's fine! Everyone gets nervous, it happens to me all the time.
+  # He's being really nice to you. He's being nice because you said the thing that isn't true, and you said it well.
+* "They're gonna find out in March anyway, and I still have to look at them." <honest>
+  ~ they deserve the truth | I have to live with it | I couldn't lie to them | they would've found out
+  = candor 2, courage 1; hollis -1; +said_it
+  > He starts to say something, and then he stops.
+  {!lied} HOLLIS tired: Yeah. I used to do it like that. The first couple times.
+  {lied} HOLLIS tired: Yeah. You get used to it, though.
+  # He knew exactly what you meant. He's still going to do it his way.
+* "Excuse me, Hollis. I gotta get back out there." <withdraw>
+  ~ I'm leaving | let me past | we're done here | walk past him
+  = limits 3, calm 1; hollis -1; +walked
+  > He moves. He looks kind of surprised that he was in your way.
+  # He wanted you to stand there and take it. There are three hundred and fifty people out there, and he's one.
+* "Next time, you get up there and do it." <confront>
+  ~ do it yourself | you should have been out there | why didn't you say it | your words, your mouth
+  = courage 2; hollis -3; +you_read
+  HOLLIS cold: You know what? Next time I will.
+  # That probably felt great. He just told you there's room on the list, though, and he's got a pen.
+--
+{lied} -> written
+{march_out} -> early
+{broke} -> list
+{you_read} -> list
+{passed} -> wished
+{lied_farah} -> but_farah
+{lunch_talk} -> but_farah
+-> hi
+
+== early
+[set breakroom day]
+[show boxes floor]
+[music dark]
+> It's March first, two and a half weeks later, and they lay off forty-two more people. The lawyers say it got out early, so nobody on that list gets the two months of pay.
+[BRAM enter]
+[show book hand BRAM]
+BRAM tired: You said March, so I put it in the group chat, cause I was trying to help people.
+> He turns the notebook around so you can see. It says "MARCH 1," and he drew a box around it.
+[FARAH enter]
+{warned_farah} FARAH neutral: I had the two months all planned out, like, I made a whole spreadsheet.
+{told_farah} FARAH cold: You told me not to tell anybody, so I told my sister, and that's it. And then you told, like, three hundred and fifty people.
+{dodged} FARAH neutral: I didn't sign it. You said you couldn't talk about it, so I kinda figured.
+{lied_farah} FARAH cold: You said "amazing." I asked you if it was an okay time, and you said "amazing."
+{lunch_talk} FARAH cold: You were like, let's talk at lunch, and I'm like, I'm signing at noon, though.
+{lunch_talk} > She signed it at noon that day. You didn't find her till one.
+> Nobody yells at you. Most of them say thanks for telling them. Then they ask you if you know a good lawyer.
+END You said March
+
+== list
+[set breakroom day]
+[show boxes floor]
+[music hopeful]
+> It's March first, two and a half weeks later. Forty-two people were on that list. Now it's forty-three. Your name's at the bottom, in pen.
+[BRAM enter]
+BRAM proud: I start somewhere else on the tenth. I had my résumé out, like, an hour after your thing.
+[FARAH enter]
+{warned_farah} FARAH warm: So I found a place that's month to month. It's tiny. Thank you. Like, really.
+{told_farah} FARAH calm: I didn't tell anybody. I mean, I told my sister. But she didn't tell anybody.
+{dodged} FARAH neutral: I didn't sign it. You said you couldn't talk about it, so I kinda figured.
+{lied_farah} FARAH cold: You said "amazing." I asked you if it was an okay time, and you said "amazing."
+{lunch_talk} FARAH cold: You were like, let's talk at lunch, and I'm like, I'm signing at noon, though.
+{lunch_talk} > She signed it at noon that day. You didn't find her till one.
+{refused & !broke} > Bram says he would've told Hollis no, too. You remember him practicing it in the hall.
+{broke} > Nobody else on that list looks surprised. A lot of them already have someplace to go.
+> You're putting your stuff in a box. A guy from the warehouse, who you've never talked to, picks it up and carries it down for you.
+END You're on the list, too
+
+== hi
+[set breakroom day]
+[show boxes floor]
+[show cake table]
+[music hopeful]
+> It's March first, two and a half weeks later, and they lay off forty-two more people. There are boxes everywhere. Somebody brought a cake, for some reason.
+[BRAM enter]
+BRAM proud: I start somewhere else on the tenth. I had my résumé out, like, an hour after your thing.
+{chairs} BRAM warm: You know what I remember, though? The seats. Nobody else would even look over there.
+{counted} > "Three hundred and eight," he says, and he looks at the boxes. He did the math. Everybody does the math now.
+[FARAH enter]
+{warned_farah} FARAH warm: So I found a place that's month to month. It's tiny. Thank you. Like, really.
+{told_farah} FARAH calm: I didn't tell anybody. I mean, I told my sister. But she didn't tell anybody.
+{dodged} FARAH neutral: I didn't sign it. You said you couldn't talk about it, so I kinda figured.
+{said_it} > Hollis sends you an email from upstairs. All it says is, "How are they doing?" He's never asked that before.
+{smoothed} > Hollis already asked if you can do the next one. He says you're a natural, once you calm down.
+{walked} > Hollis hasn't talked to you since that morning. He sends you things through Gwen.
+> There's a guy from shipping who took his kids to Florida last week. "I heard what you said," he tells you. "I figured you meant somebody else."
+> You carry boxes down to the parking lot all afternoon. People honk when they leave.
+END They still say hi to you
+
+== but_farah
+[set breakroom day]
+[show boxes floor]
+> It's March first, two and a half weeks later, and they lay off forty-two more people. A lot of them already have somewhere to go.
+[BRAM enter]
+BRAM proud: I start somewhere else on the tenth. I had my résumé out, like, an hour after your thing.
+[FARAH enter]
+{lied_farah} FARAH cold: I signed it at noon. You told them you couldn't promise anything at, like, ten-fifteen, and I'm sitting there going, no, I already asked.
+{lied_farah} FARAH cold: You said "amazing." I asked you if it was an okay time, and you said "amazing."
+{lunch_talk} FARAH cold: You were like, let's talk at lunch, and I'm like, I'm signing at noon, though.
+{lunch_talk} > People kept stopping you with questions till a quarter after twelve. She'd waited till ten after, and then the guy called.
+> It's a twelve-month lease. People stop by all day to say bye to you. She doesn't.
+END Everybody says bye but Farah
+
+== wished
+[set breakroom day]
+[show boxes floor]
+> It's March first, two and a half weeks later, and they lay off forty-two more people. Most of them had no idea it was coming.
+[BRAM enter]
+[show book hand BRAM]
+BRAM neutral: So did you ever find out? You said you'd find out.
+> He turns the notebook around so you can see. It says "will find out," with the date.
+{messenger} > You start to explain. "No, I know," he says. "Hollis asked you to read something."
+[FARAH enter]
+{warned_farah} FARAH warm: So I found a place that's month to month. It's tiny. Thank you. Like, really.
+{told_farah} FARAH calm: I didn't tell anybody. I mean, I told my sister. But she didn't tell anybody.
+{dodged} FARAH neutral: I didn't sign it. You said you couldn't talk about it, so I kinda figured.
+{lied_farah} FARAH cold: You said "amazing." I asked you if it was an okay time, and you said "amazing."
+{lunch_talk} FARAH cold: You were like, let's talk at lunch, and I'm like, I'm signing at noon, though.
+{lunch_talk} > She signed it at noon that day. You didn't find her till one.
+> There's a woman from accounting at the sink. She bought a car the week after your town hall. "I just wish somebody had said something," she says.
+END She wishes somebody had said something
+
+== written
+[set breakroom day]
+[show boxes floor]
+[music dark]
+> It's March first, two and a half weeks later, and they lay off forty-two more people. Bram's one of them. Nobody's really talking to you.
+[BRAM enter]
+[show book hand BRAM]
+BRAM calm: February eleventh, ten fourteen in the morning. I asked you if there was more coming, and you said, no further changes are planned.
+> He's not yelling. He's just reading it to you.
+[FARAH enter]
+{dodged} > Farah heard you say it at ten-fourteen, too. So she went and signed at noon.
+{lied_farah} FARAH numb: I signed it for twelve months.
+{dodged} FARAH numb: I signed it for twelve months.
+{lunch_talk} > Farah heard you say it at ten-fourteen, too. So she didn't wait for lunch.
+{lunch_talk} FARAH numb: I signed it for twelve months.
+{warned_farah} BRAM cold: But you told Farah to wait on her lease. So you told her, and you didn't tell the rest of us.
+{told_farah} BRAM cold: But you told Farah to wait on her lease. So you told her, and you didn't tell the rest of us.
+{refused} > You told Hollis you weren't going to read that line. And then you read it.
+{thanked} > Hollis said you were perfect up there, and you said thanks.
+{said_it} > You told Hollis you'd still have to look at these people. This is what you meant.
+BRAM cold: Did you know? Like, did you know how many people?
+{!bram_has_it} > You did. You had it on a sticky note.
+{bram_has_it} > You did. Gwen told you in the hall, about a minute after he left.
+END Bram wrote down what you said

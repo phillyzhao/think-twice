@@ -1,0 +1,430 @@
+title: What You Saw
+id: what-you-saw
+region: tpj
+role: friend
+level: 1
+minutes: 6
+skills: candor, courage, empathy, notice
+cast: woman(Marisa: she long brown), man(Joel: he beard cap), customer(Somebody else: she short red)
+set: restaurant, night
+notes: About cheating.
+logline: On Tuesday night you saw something you can't stop thinking about. On Saturday you're having coffee with Marisa, and you've never seen her this happy.
+before: Marisa's one of your closest friends. She and Joel got married six years ago, and they've been trying to buy a house for the last two. You like Joel. Everybody likes Joel. He's got a beard and an old red cap, and he never takes that cap off.
+goal: You want to do right by Marisa, and you don't want to lose her.
+principle: Say what you saw, and stick to it
+why: You don't know what's going on in somebody else's marriage. You do know what you saw. If you tell her that and nothing else, she can do what she wants with it. A lot of people get mad at the friend who tells them first, and that doesn't mean you shouldn't have.
+takeaway: She gave you a way to take it back. You didn't have to use it.
+mission: Think of something you've been putting off telling a friend. Write down only the part you're sure about.
+ifthen: When somebody wants me to say maybe it was nothing | I will say again what I saw
+---
+
+== start
+[MAN sit]
+[CUSTOMER sit]
+[sound horn]
+> The light's green, and the guy behind you is honking, and you can't move. There's a guy in the window of that restaurant who looks just like Joel, your friend Marisa's husband. That's not Marisa with him. She told you he's working tonight.
+[show candle table]
+[show wine table]
+[MAN leanover]
+[CUSTOMER laugh]
+LOOK 2 You've got about five seconds before you have to drive. What makes you sure it's Joel?
+* He's got that red cap on. ! @clothes
+  = notice 3; +cap
+  # Marisa makes fun of that cap all the time. It's not just somebody who looks like him.
+* He's got a beard. @face
+  # So do a million other guys.
+* There's a light on right over their table. ! @light
+  = notice 3
+  # It's dark out here, but it's not dark in there. You can see his whole face.
+* He's supposed to be at work right now. @said
+  # That's what he told Marisa. It doesn't tell you who's sitting in that window.
+* He's looking at her like nobody else is in there. @face
+  # That one's hard to look at. It doesn't tell you who he is, though.
+> Then she puts her hand on his face, and he kisses her. The guy behind you honks again, so you drive.
+
+== cafe
+[set cafe day]
+[show crowd back]
+[WOMAN sit]
+WOMAN excited: Okay, so, we got it! We got the house, they took our offer!
+SPARE WOMAN
+rude hurt: Wow. Okay. Where'd that come from?
+huh confused: What?
+nice warm: Aw, you're so sweet.
+ask confused: I don't know. Why are you asking me that?
+joke confused: Is that supposed to be funny?
+off confused: Wait, what does that have to do with anything?
+quiet nervous: What? Say something.
+--
+WOMAN happy: Joel's making tacos tonight, and then we sign on Monday, and I'm putting in the money from my mom, like, all of it, and I'm not even scared!
+> That's Marisa. It's Saturday, and you still haven't told anybody. It's packed in here, and her boss just waved at you two from two tables over.
+WOMAN curious: What? What's that face?
+? "What's that face?" Marisa says. Her boss is two tables away. What do you say?
+* "It's about Joel, but not in here." <honest>
+  ~ it's joel | I have to tell you something about joel | I need to talk to you about your husband | not here, but it's about joel
+  = courage 2, candor 1; +phoned
+  WOMAN afraid: What about Joel? Is he okay? Did something happen?
+  > Her boss looks up.
+  # You didn't lie, and you even tried to get her out of there. But after she heard his name, she couldn't hear the rest of it.
+* "Can I come over tonight? Like, I'll bring dinner." <invite>
+  ~ let's talk at your place later | are you home tonight | can we talk tonight | I'll come by later, okay
+  = empathy 1; +at_house
+  WOMAN happy: Yes! Joel's gonna be so happy, he's making way too much. Wait, you're doing it again. What?
+  # You wanted to do it somewhere private, and that's a good instinct. But Joel's making tacos tonight. She just told you.
+* "Can we go outside for a minute?" <invite>
+  ~ let's go sit outside | can we talk somewhere else | come with me for a second | not in here, let's go for a walk
+  = empathy 3, courage 2; +out
+  WOMAN confused: Outside? It's freezing. Why, what's going on?
+  # She's never going to forget where she was when she heard this. Now it won't be ten feet from her boss.
+* "Okay, show me the kitchen. I wanna see it." <lie>
+  ~ nothing, I'm so happy for you | it's nothing, tell me about the house | no, I'm fine, I'm tired | that's amazing, congratulations
+  = candor 0, courage 0; +lied, +joel_came
+  WOMAN happy: Okay, so there's gonna be an island, look at this, look at this.
+  [show phone hand WOMAN]
+  > She shows you eleven pictures. She gets to the paint colors, and then she stops.
+  WOMAN suspicious: No, seriously, what? You're being weird.
+  [show phone table]
+  # You wanted her to have ten more minutes of being happy. She's going to think about every one of those minutes later.
+--
+{joel_came} -> truck
+{at_house} -> house
+{out} -> outside
+
+== phoned
+[sound calling]
+[show phone hand WOMAN]
+> She's already calling him. He's fine. He's at the store, and he wants to know if you like cilantro.
+WOMAN relieved: Okay, he's fine, he's literally buying cilantro. So what is it?
+[show phone table]
+> She puts her phone down. Her boss is still looking over here.
+-> tell
+
+== outside
+[set street day]
+[WOMAN sit]
+WOMAN nervous: Okay, you're freaking me out. Did somebody die?
+YOU: No. No, nobody died.
+WOMAN afraid: Are you sick? Are you moving? Is it the house? Oh my god, you hate the house.
+YOU: I don't hate the house.
+-> tell
+
+== house
+[set porch day]
+[WOMAN stand]
+> She doesn't wait for tonight. She gets both of your coats, and now you're two blocks away, on the front porch of an empty house.
+WOMAN excited: That's it! That's our porch! And that's the kitchen window, right there!
+> There's a SOLD sign out in the yard. Joel put a big red bow on it.
+? She's so happy that she's kind of jumping up and down. What do you do?
+* "It's really beautiful, Marisa." <validate>
+  ~ I love it | it's perfect for you two | wow, look at that porch | it's so cute
+  = empathy 1; +nice_house
+  > "RIGHT?" she says. She tells you where the couch is going to go, and where the other couch is going to go.
+  # It is, and you're allowed to think so. But now she's picturing the whole thing in there, and she's putting you on the couch.
+* "Come sit on the steps with me." <invite>
+  ~ let's sit down | can we sit down for a second | come sit over here | sit with me for a minute
+  = empathy 3, courage 2; +sat_down
+  [WOMAN ground]
+  > You sit down on the top step. "Our step," she says. She pats it.
+  # You got her to sit down, and there's nobody else around. It's never going to be a good place for this. This is about as good as it gets.
+* "Can you guys still get out of it?" <ask>
+  ~ is it too late to back out | have you signed anything yet | what if you change your mind | is it final
+  = judgment 2, candor 1; +get_out
+  WOMAN confused: Why would we wanna get out of it?
+  # It's the right thing to worry about. But you started with the house, and now she thinks there's something wrong with the house.
+* Take a picture of her with the sign. <comply>
+  ~ take her picture | let me get a photo of you | get one with the bow | say cheese
+  = empathy 1; +took_picture
+  [show phone hand]
+  > She holds her arms all the way out. You take four, so she can pick one.
+  # She'd love that picture on any other day. She's going to remember who took it.
+--
+[hide phone]
+{nice_house} > You're not saying anything, and she notices.
+{took_picture} [show phone hand WOMAN]
+{took_picture} > She looks at the pictures. Then she looks at you.
+[hide phone]
+WOMAN nervous: Okay, you're freaking me out. Just say it.
+-> tell
+
+== truck
+[sound shopbell]
+[MAN enter]
+[show keys hand MAN]
+> Then the door opens, and it's Joel. He's got a red cap on. It's the same one he was wearing on Tuesday.
+MAN warm: There she is! You left your keys in my truck again. Did she show you the island yet? Cause she showed the mailman.
+> He kisses her on top of the head. His truck's out front with the blinkers on, and there's a bus stuck behind it.
+? Joel's got his hand on her shoulder, and he's smiling at you. What do you do?
+* "So what'd you do Tuesday, Joel?" <confront>
+  ~ where were you on tuesday | how was your tuesday night | did you go out on tuesday, joel | I ask him about tuesday
+  = courage 2; +asked_joel
+  MAN neutral: Tuesday? Working. Why, what'd I miss?
+  # You thought you'd see it on his face, and you didn't. Now she's heard him say it in his nice regular voice, and he knows that you know something.
+* "Congratulations, you guys. Really." <lie>
+  ~ I'm so happy for you two | congrats on the house | that's amazing, joel | I can't wait to see it
+  = empathy 1; +hugged
+  [MAN hug]
+  > He gives you a hug. It's a really good hug, too.
+  # There's not much you can say with him standing there. But she watched you hug him, and she's going to think about that later.
+* Drink your coffee. <wait>
+  ~ say nothing | wait till he goes | I look at my cup | just smile and wait
+  = calm 3, judgment 2; +coffee
+  > He says he's making the good ones tonight, with the pineapple. You say "cool" into your cup.
+  # You can't do it with him standing there. He'd have an answer for everything, and she'd be listening to both of you at the same time.
+* "Can I steal her for like two minutes?" <invite>
+  ~ marisa, can you come outside with me | can we have a second, joel | I need to borrow marisa | can you give us a minute
+  = courage 1, empathy 1; +stole_her
+  MAN playful: Uh-oh. What'd I do?
+  # You need to get her alone, and that part's right. But he was about to leave anyway, and now he's wondering what it's about.
+--
+[hide keys]
+[sound horn]
+{asked_joel} > The bus honks, and he runs. "Why'd you ask him that?" Marisa says.
+{hugged} > The bus honks, and he runs. He waves at you through the window, and you wave back.
+{coffee} > The bus honks, and he runs. Marisa watches him go. Then she looks at you, and you're not smiling.
+{stole_her} > The bus honks, and he runs. He looks back at you one time.
+[MAN exit]
+WOMAN nervous: Okay, you're freaking me out. Just say it.
+
+== tell
+? She's waiting, and she isn't smiling anymore. How do you tell her?
+{!asked_joel} * "Where was Joel on Tuesday night?" <interrogate>
+  ~ do you know where joel was on tuesday | did joel tell you what he did on tuesday | was joel home on tuesday | where's joel been lately
+  = candor 1; +quizzed
+  WOMAN confused: Working. Why?
+  YOU: Cause I saw him, and he was kissing somebody.
+  # You wanted her to get there by herself. But you already knew the answer when you asked, and now she knows you did.
+* "So there was a woman with Joel on Tuesday." <minimize>
+  ~ this might be nothing, but I saw joel with somebody | I saw joel at a restaurant, and he wasn't alone | joel was having dinner with a woman | he was with somebody, and it looked like a date
+  = candor 1, empathy 1
+  WOMAN calm: Oh, that's Dana, from work.
+  YOU: Marisa, they were kissing.
+  # You made it a little smaller so it'd hurt less. So she had an answer for it, and you had to tell her twice.
+* "I saw Joel kissing somebody." <inform>
+  ~ I saw joel kissing another woman | I drove by a restaurant and joel was in there kissing somebody | he was with a woman, and they were kissing | joel was kissing someone else on tuesday
+  = candor 3, courage 3; +plain
+  WOMAN amused: What? When?
+  YOU: Tuesday. At that place on Fifth.
+  WOMAN amused: No, he was working on Tuesday.
+  # You told her what you saw, and when, and where. You didn't tell her what it means. She's still kind of laughing, because it hasn't landed yet.
+* "Joel's seeing somebody, Marisa." <honest>
+  ~ joel's having an affair | I think joel's cheating on you | your husband is cheating | he's cheating, marisa
+  = candor 2, courage 2
+  WOMAN shocked: What? No, he's not! Why would you even say that?
+  YOU: I saw them kissing. On Tuesday, at that place on Fifth.
+  # You're probably right. But you led with what you think it means, so she was already defending him before she heard what you saw.
+--
+{quizzed} WOMAN cold: I just told you, he was working.
+{!plain & !quizzed} WOMAN cold: No, he was working on Tuesday.
+{plain} > She looks at you. You're not laughing.
+{!phoned & !joel_came} WOMAN nervous: Where were you, like in your car? It was dark, right?
+{phoned} WOMAN cold: I just talked to him, though, and he was fine! He was totally normal!
+{joel_came} WOMAN cold: He was literally just in here, he brought me my keys.
+WOMAN pleading: So it could've been anybody, there's like a million guys with a beard.
+GUT take it back | say it again | hug her | say maybe
+?key "It could've been anybody, right?" Marisa says. What do you say?
+* "I'm pretty sure it was him." <honest>
+  ~ I'm like ninety percent sure | I only saw him for like five seconds | maybe I got it wrong | I could be wrong | it looked like him
+  = empathy 1, candor 1; woman +2; +maybe
+  WOMAN relieved: Oh my god, okay. So you don't know. You scared me so bad.
+  # It was only five seconds, so it sounds like the honest way to say it. But you're not pretty sure. You're sure. She heard the one word she needed.
+* "I wish it was." <comfort>
+  ~ I wish I was wrong | I hate this for you | I wish it was somebody else | oh, honey
+  = empathy 3, candor 1
+  WOMAN crying: No, don't say that, just say you're not sure!
+  YOU: I'm sure.
+  # That was kind, and she could tell what it meant. She needed you to say it, though, so she made you.
+* "So ask him about it when I'm not there." <deflect>
+  ~ talk to joel | ask joel about it | he should be the one to tell you | ask him where he was on tuesday | see what he says
+  = calm 2, perspective 1; +askhim
+  WOMAN thoughtful: Yeah, okay. Yeah, I'll just ask him.
+  # He should be the one to answer that. But you already know what he's going to say. He was working.
+* "No, Marisa. I'm so sorry." <honest>
+  ~ it was him | no, it was definitely him | I'm so sorry, it was him | I know what I saw | I know what joel looks like
+  = candor 3, courage 3, calm 1; woman -1
+  {cap} YOU: He had that stupid red cap on.
+  {!cap} YOU: I was like twenty feet away.
+  WOMAN angry: Stop it, just stop. Why are you doing this?
+  > She looks away for a long time. She doesn't say it wasn't him again.
+  # She wanted you to say maybe so bad. You're the first person who's told her, so you're the one she's mad at. She heard you, though.
+--
+{maybe} -> signed
+{askhim} -> porch
+{joel_came} -> here
+{at_house} -> porch_step
+
+== tuesday
+{phoned} > Her boss gets his coat and leaves. He doesn't wave this time.
+WOMAN hurt: Wait, you said Tuesday. It's Saturday. Why didn't you tell me?
+> On Tuesday you drove past her house twice. The lights were on. You didn't stop.
+? "Why didn't you tell me?" Marisa says. You've known for four days. What do you say?
+* "I should've called you that night, I'm so sorry." <apologize>
+  ~ I'm sorry I waited | I should have told you right away | you're right, I waited too long | I messed up, I'm sorry
+  = candor 1, empathy 2
+  WOMAN crying: Yeah. You should've.
+  # You're right, and it helps a little. But she asked you why, and now she still doesn't know.
+* "I drove by your house that night, like, twice." <disclose>
+  ~ I almost came in on tuesday | I was outside your house | I tried to tell you, I drove over there | I came by, but I couldn't do it
+  = candor 2; woman -1
+  WOMAN shocked: You were at my house? And you just went home?
+  # You wanted her to know that you tried. To her, it's one more person who knew something and didn't come in.
+* "I wanted to be sure first." <defend>
+  ~ I needed to think about it | I had to be certain | I didn't want to say anything until I was sure | I was trying to figure out what to do
+  = perspective 1; woman -1
+  WOMAN cold: So are you sure or not?
+  # It sounds reasonable. But you were already sure on Tuesday, in the car. Now she's wondering what else you're not telling her.
+* "I don't know, I was scared you'd hate me." <disclose>
+  ~ I was afraid of losing you | I got scared | I didn't want you to be mad at me | I was scared to tell you
+  = candor 3, courage 2; +scared
+  WOMAN crying: I do. I kind of do right now.
+  # It's not a very good reason, and it's the real one. She asked you why, and you told her why.
+--
+{scared} > Neither of you says anything for a while. She gives you a napkin, and she takes one too.
+{!scared} > Neither of you says anything for a while. She takes her ring off, and then she puts it back on.
+{phoned} [sound buzz]
+{phoned} > Her phone buzzes. Joel sent her a picture of two different salsas.
+-> tonight
+
+== porch_step
+{get_out} > "That's why you asked me if we can still get out of it," she says.
+{took_picture} > "You took my PICTURE," she says.
+{nice_house} > "You said it was beautiful," she says.
+{sat_down} > You're both still sitting on her step. She's holding on to the railing.
+WOMAN hurt: He put a bow on it. Like, he went out and he bought a bow.
+> She takes her ring off, and then she puts it back on.
+-> tonight
+
+== here
+{lied} WOMAN angry: You let me sit there and show you the kitchen!
+WOMAN angry: And he was just here! Like, he was standing right there, and you didn't say anything!
+{asked_joel} > "And he said he was working," she says. "He looked right at me."
+{hugged} > "You hugged him," she says. "I watched you hug him."
+{stole_her} > "'What'd I do,'" she says, in his voice. "Oh my god."
+{coffee} YOU: I couldn't say it in front of him.
+{coffee} > She thinks about that. She looks out at where the truck was.
+
+== tonight
+WOMAN crying: I don't know what I'm supposed to do. Like, tonight. What do I do tonight? He's making tacos.
+? "What do I do tonight?" Marisa says. "He's making tacos." What do you say?
+* "Don't sign on Monday." <fix>
+  ~ don't sign yet | call and move the signing | hold off on the house | whatever you do, don't put the money in
+  = judgment 2, candor 1
+  WOMAN angry: I know that, I'm not gonna sign! I mean tonight!
+  # You're right, and it's the biggest thing on the list. But she'd gotten there without you, and she asked you about tonight.
+* "I'd ask him about it, like, over the tacos." <confront>
+  ~ hear him out | talk to joel before you do anything | give him a chance to explain | tell him you know
+  = perspective 2
+  WOMAN sad: And then he'll say he was working.
+  # He should have to explain it, and that's fair. But she's known for about ten minutes, and you sent her home to go have dinner with him.
+* "You can sleep on my couch, okay?" <invite>
+  ~ stay with me tonight | I've got a couch | come home with me | you don't have to go home tonight
+  = empathy 3, judgment 2; woman +1; +couch
+  WOMAN sad: I can't, he'll know something's wrong.
+  # She asked you about tonight, and you had an answer for tonight. She said no. She's going to remember that you said it, though.
+* "I'd, like, look at his phone tonight, before you say anything." <fix>
+  ~ check his texts first | get proof | find out who she is before you talk to him | go through his phone
+  = judgment 0, calm 0; +phone
+  WOMAN numb: I know his code. It's our anniversary.
+  # It's what a lot of people would do. But you told her what you saw, and now you've sent her home to go look for the rest of it by herself.
+--
+{phone} -> stayed
+{lied} -> sister
+
+== called
+WOMAN tired: I can't really look at you right now. I'm not mad, I just... I can't.
+YOU: That's okay.
+[WOMAN exit]
+[set livingroom night]
+[show phone table]
+> She doesn't answer any of your texts, not on Sunday and not on Monday. You don't even know if she signed.
+[sound buzz]
+{couch} > Monday night, 11:40. "i didnt sign. it was him." And then, a minute later: "is your couch still ok"
+{!couch} > Monday night, 11:40. "i didnt sign. it was him." And then, a minute later: "can you come get me"
+END You're the one she texted
+
+== sister
+WOMAN tired: I'm gonna go.
+[WOMAN exit]
+[set livingroom night]
+[show phone table]
+> You text her that night, and the next day, and the day after that. Nothing.
+[sound buzz]
+> On Wednesday you get a text from her sister. "marisa's w me. she didnt sign. she keeps saying you let her show you the kitchen."
+END She went to her sister's
+
+== stayed
+[WOMAN exit]
+[set livingroom night]
+[show phone table]
+> It was all in there. She doesn't sign on Monday. She doesn't leave him, either. They're going to counseling.
+[sound buzz]
+> It's Marisa. "hey. i think it's better if you don't come saturday. joel knows it was you"
+> Saturday's her birthday. You've never missed one.
+END She stayed, and you're the one who's gone
+
+== porch
+> So that night she asks him, and he says he was working.
+[WOMAN exit]
+[set porch night]
+[sound knock]
+[MAN enter]
+> On Sunday somebody knocks on your door, pretty late. It's Joel, and he's by himself.
+MAN nervous: Okay, so, it's over, all right? It's done. And I'm gonna tell her, I just gotta do it after Monday.
+> They sign on Monday. She's putting in the money from her mom, all of it.
+? "I'm gonna tell her," Joel says. "I just gotta do it after Monday." What do you say?
+* "Monday's when she signs, Joel." <honest>
+  ~ she's signing on monday | that's her mom's money | you know she's putting all her money in | you can't wait till after you sign
+  = candor 2, courage 1
+  > "I know when it is," he says. He looks at his shoes for a while. Then he goes home.
+  # He knows what day it is. He came over to find out if you're going to tell her, and you didn't say.
+* "Tell her tonight, or I'm calling her." <boundary>
+  ~ you tell her or I will | tell her before she signs, or I'm telling her | if you don't tell her tonight, I will | you've got till tomorrow morning
+  = limits 3, courage 3; +ultimatum
+  > "Wow," he says. "I thought we were friends."
+  # You were. But she's about to put her mom's money into that house, and now she gets to know first.
+* "Okay, but you gotta do it Monday night." <comply>
+  ~ fine, but right after | okay, but tell her as soon as you sign | promise me you'll tell her | you better tell her after
+  = empathy 1; +deal
+  MAN relieved: I will. I swear to god, I will. Thank you.
+  # You got him to promise you a day, and that feels like something. But he also told her he was working. And by Monday night her money's in the house.
+* "I don't wanna be in the middle of this." <withdraw>
+  ~ this is between you two | leave me out of it | it's not my business | I already said what I had to say
+  = calm 1
+  > "No, totally," he says. "Totally. You're not." He looks so relieved.
+  # You've been in the middle of it since Tuesday. Now you know for sure, and he knows you know, and she's the only one who doesn't.
+--
+[MAN exit]
+{ultimatum} -> heard
+
+== thanks
+[set livingroom evening]
+[show phone table]
+[sound buzz]
+> It's Monday, a little after five. It's a text from Marisa. It's a picture of a key. "WE DID IT!!!!"
+[sound buzz]
+{deal} > Then there's one from Joel. "tonight. i swear. thank you"
+{!deal} > Then there's one from Joel. It just says "thank you."
+LATER: He doesn't tell her that night. That Saturday you're over there helping them carry boxes, and he brings you a beer before you even sit down. He doesn't bring anybody else one.
+END Joel says thank you
+
+== heard
+[set livingroom night]
+[show phone table]
+> You're still up at one in the morning. Your phone's on the table.
+[sound buzz]
+> It's Marisa. "he told me. were not signing." And then, a minute later: "i asked you if it was him and you said go ask joel"
+END She heard it from him
+
+== signed
+{!lied} [show phone hand WOMAN]
+{!lied} > She gets her phone out and shows you the kitchen. There's going to be an island.
+{lied} [show phone hand WOMAN]
+{lied} > She gets her phone back out and goes on with the paint colors.
+[WOMAN exit]
+[set kitchen evening]
+> The next Saturday you're at their new house with a plant. They've been in there for two days. Joel gets the door. He's wearing the red cap.
+[MAN enter]
+MAN warm: Hey, there you are! Come in, come in. So I hear I've got a twin.
+> He's laughing. He's not really letting go of your hand.
+[WOMAN enter]
+WOMAN happy: Did you see the kitchen? Come look at this island!
+END She signed on Monday

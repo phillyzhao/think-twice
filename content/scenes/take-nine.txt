@@ -1,0 +1,332 @@
+title: The Same Fight Again
+id: take-nine
+region: cingulate
+role: partner
+level: 2
+minutes: 5
+skills: calm, perspective, candor
+cast: remy
+set: car, day
+notes: none
+logline: You and Remy are late to a surprise party because of a plant. You two have been having this same fight since the day you met.
+before: Remy's mom, Gloria, is flying in for her birthday, and she thinks it's just lunch. Thirty people are waiting to surprise her at Remy's brother's house, and your kids are already over there. You two are bringing the cake. You like to be early, and {he}'s always, always late. {His} whole family jokes about it.
+goal: You want to get there before Gloria does, and you want to still like each other when you walk in.
+principle: You won't win this one, so have some fun with it
+why: Most couples who've been together a long time have one fight they never settle, and plenty of them are happy anyway. What seems to help is laughing in the middle of it, letting the other person be right about the small stuff, and saying so when it's your turn to be the one who messed up.
+takeaway: You've had this fight a hundred times, and it's never made the car go any faster.
+mission: Next time an old fight starts up, say what the other person's about to say before they do. Be nice about it.
+ifthen: When I hear myself start the same old speech | I will stop and say their next part instead of mine
+---
+
+== start
+[car park]
+[REMY unseen]
+[sound horn]
+REMY happy: Two minutes!
+> That was at 1:38. You've been out here with the engine on ever since, like your dad used to.
+[sound door]
+[REMY enter]
+> Now it's 1:52, and {he}'s got dirt all over {his} arms. This morning you wrote "1:30" on {his} hand, in pen.
+REMY happy: Okay! I'm ready, let's go.
+REMY neutral: So the fern was dying, and I had to repot it, and it couldn't wait.
+REMY neutral: And you've got the cake, right? Okay, good, go, go.
+SPARE REMY
+rude hurt: Okay, wow. That was mean.
+huh confused: What?
+nice warm: Aw. Love you too. Watch the road.
+ask confused: I don't know! Why are you asking me?
+joke amused: Ha ha. Drive.
+off confused: What are you even talking about?
+quiet nervous: Are you not talking to me now?
+--
+? It's twenty-five minutes to the party, and {his} mom gets there at 2:15. What do you say?
+* "How's the fern?" <ask>
+  ~ is the fern okay | tell me about the fern | did the fern make it | is the plant gonna live
+  = calm 2, perspective 2; remy +1; +fern
+  REMY suspicious: Are you being sarcastic?
+  YOU: No, I'm really asking. We're gonna be in here for twenty-five minutes.
+  REMY warm: Honestly, I think it's gonna be really good. It just needed like a way bigger pot.
+  # {He} was all ready for the fight, so it took {him} a second to believe you. But now you're talking about a pot.
+* "We'll make it, if we get all the green lights." <comfort>
+  ~ it's fine, let's go | we're fine | we're gonna make it | it's okay, we've got time | i'm not mad
+  = calm 2; remy -1; +its_fine
+  REMY suspicious: Are you mad?
+  YOU: I'm not mad.
+  REMY annoyed: That's your mad voice, though.
+  # You were being nice about it. But you were just out here leaning on the horn, and {he}'s known you a long time.
+* "Look at your hand." <joke>
+  ~ i wrote one-thirty on it | i wrote it on your hand | what does your hand say | check your hand, remy
+  = calm 3, perspective 2; remy +2; +on_hand
+  > {He} looks at it.
+  REMY amused: It's under the dirt.
+  # You're late, and you both know it. But you got {him} to laugh, and you're not even out of the driveway.
+* "What happened to one-thirty?" <interrogate>
+  ~ we said one-thirty | you said you'd be ready | it's eight minutes to two | you're late again | every single time
+  = candor 2; remy -1; +we_said
+  {the_dishes:scored} REMY annoyed: Oh, are we counting again?
+  REMY playful: I know, and at one-thirty I was almost ready!
+  YOU: You were holding a plant!
+  REMY playful: I was holding a plant and I was almost ready!
+  # {He} just told you what happened to one-thirty. So it wasn't really a question, and that's how it always starts.
+--
+
+== red_light
+[car drive]
+{on_hand} > {He} gets a napkin out of the glove box and starts looking for the one-thirty.
+{fern} > You hear about the pot for six blocks. Then {he} runs out of pot.
+{its_fine} > Nobody says anything for six blocks.
+{we_said} > You turn on the radio. {He} turns it off.
+[car park]
+{!its_fine & !we_said} > You hit a red light, and you look at the clock. {He} sees you do it.
+{its_fine} > You hit a red light. "Of course," you say to the light. {He} hears you.
+{we_said} > You hit a red light. You tap on the clock with one finger. {He} sees you do it.
+REMY annoyed: You act like I'm doing it to you on purpose.
+> This is where you always say, "I just think it shows what you care about." And then {he} says, "I'd be ready if you didn't rush me." You've both said it a hundred times.
+> Your son, Cal, does the whole thing at dinner sometimes, both voices. Remy laughs the hardest at the Remy one.
+?9 "You act like I'm doing it to you on purpose," {he} says. What do you say this time?
+* "Here it comes. 'I just think it shows what you care about.'" <blame>
+  ~ it shows what you care about | if it mattered you'd be on time | you don't respect my time | you just don't care
+  = candor 2; remy -1; +said_it, +quiet_car
+  > {He} says it with you, word for word. {He} even does your voice.
+  # You kind of meant it as a joke. But that's your half of the fight, and you just did it again.
+* "I know you're not. It makes me nuts, and that's not your fault." <honest>
+  ~ i know it's not on purpose | i know, it just stresses me out | i know you don't mean to | i just hate being late
+  = candor 3, calm 2; remy +2; +so_nuts
+  REMY tired: I know. I know it does.
+  # That's true, and it's nice, and nobody's in trouble. It's still the same fight, though. You're just both being polite about it.
+* "'I'd be ready if you didn't rush me.' That's you next." <joke>
+  ~ i say {his} line for {him} | i do an impression of {him} | let me guess what you're gonna say next | i do {his} voice
+  = calm 3, perspective 3; remy +3; +swapped
+  [REMY laugh]
+  REMY shocked: I do not sound like that! And I don't do that with my hand!
+  YOU: You're doing it right now.
+  # That's {his} half of the fight, and you did it for {him}, even the hand. It could've come out mean, and it didn't.
+*! Don't say anything. Watch the light. <wait>
+  ~ say nothing | sit there | i don't answer | just stare at the light
+  = calm 1; remy +0; +missed_light, +quiet_car
+  [sound horn]
+  > It turns green. The guy behind you leans on his horn.
+  REMY smug: Okay, so now who's making us late?
+  # You were looking right at it, too. You were just trying to think of the right thing to say.
+--
+[car drive]
+{swapped} REMY playful: Okay, fine, now I'm you. "What if there's traffic?" We were walking! We were walking to the farmers market!
+{said_it} > {He} looks out the window for the next two miles.
+{so_nuts} > {He} pats your leg. Now there's dirt on your good pants.
+{missed_light} > You catch the next two red lights, too. {He} doesn't say anything. {He} just looks at you.
+
+== alder
+[sound buzz]
+> It's 2:04. {His} brother's texting, "everybody's behind the couch WHERE ARE YOU"
+> And then, "i've got 20 bucks on u missing it lol." {He} reads that one twice.
+{!quiet_car} REMY anxious: Okay, take Alder. Just trust me, take Alder.
+{quiet_car} > {He} says something to the window. It sounds like "Alder."
+{quiet_car} REMY tired: Take Alder. It's faster. You don't have to believe me.
+? The turn for Alder's coming up fast, and it's usually backed up on Saturdays. What do you do?
+* Check the map, and then take Alder. <fix>
+  ~ hang on, what does the map say | let me look it up | what does the phone say | check the map first | i'll look at the traffic
+  = calm 2, candor 1; remy -1; +alder, +asked_phone
+  > The map thinks about it. Then it says to take Alder, and you take the turn on about two wheels.
+  REMY cold: Cool.
+  # You got there. But {he} said "trust me," and you asked your phone.
+* "You do the directions. I'll drive." <boundary>
+  ~ you navigate and i drive | tell me where to go and i'll go | you're in charge of directions | you do the map
+  = calm 3, perspective 2; remy +2; +alder
+  REMY excited: Okay, left! Left! And then it's a right at the... yep, that one. You're doing so good.
+  # You put {him} in charge, and {he}'s great at it. {He} only asked you to trust {him} on one street, though, and now {he}'s got a whole job.
+* "Okay, okay! Alder!" <comply>
+  ~ take alder | okay, alder | i turn onto alder street | fine, let's try your way | fine, we'll do alder | okay i trust you
+  = perspective 3, calm 3; remy +2; +alder
+  > Alder's completely empty. You're going to be hearing about this for years.
+  REMY smug: I'm not gonna say anything.
+  > {He} says that like three more times.
+  # {He} said "trust me," so you did, and you only made a little noise about it. After that text, {he} really needed to be right about something.
+* Stay on the main road. It's Saturday. <refuse>
+  ~ stay on the highway | it's faster if i stay on this | no way, not alder | i know a better way | i'm staying on the highway | alder's always a mess
+  = candor 2; remy -1; +late, +highway
+  > You stay on the main road. Nobody on the main road is moving.
+  REMY cold: Okay. You're driving.
+  # You're probably right about Alder most Saturdays. {He} had an idea, though, and you didn't even think about it.
+--
+
+== engine
+{alder & !asked_phone} > There aren't any red lights for a while. {He}'s picking dirt out of {his} watch.
+{asked_phone} > "Continue on Alder," the phone says. It says that like four times.
+{highway} > Now you're stuck in traffic. You can see Alder from here. It's empty.
+{alder} REMY curious: Can I ask you something, though? Like, why do you always sit out there with the car on?
+{alder} YOU: What do you mean?
+{alder} REMY curious: Like today, you sat out there for fifteen minutes with the engine running, like you were gonna leave without me.
+{!alder} REMY curious: You know what I don't get? Like, I'm not even mad, I just don't get it. Why do you always sit out there with the car on?
+{!alder} YOU: I don't always do that.
+{!alder} REMY neutral: You've done it since I met you.
+?type "Why do you always sit out there with the car on?" {he} says. What do you tell {him}?
+* "I like it out there. I get like ten minutes to myself." <deflect>
+  ~ it's the only ten minutes nobody needs me | it's nice out there | it's quiet | i was listening to the radio | habit, i guess | it's good for the car
+  = calm 2; remy +0; +i_like_it, +no_answer
+  REMY suspicious: You honked, though. Like twice.
+  # It sounds nice, and it might even be true some days. But you were leaning on the horn, so {he} knows you weren't out there relaxing.
+* "I don't know. My dad always did it." <disclose>
+  ~ my dad used to leave without us | it's a dad thing | that's what my dad did | when i was a kid we got left behind | my father would drive off
+  = candor 3, perspective 2; remy +3; +dad
+  REMY curious: What do you mean, he always did it?
+  YOU: We'd hear the car start and we'd have to run. If you weren't out there, he left.
+  REMY shocked: He'd leave you there?
+  YOU: Just to the end of the block. But yeah.
+  # You'd never really thought about that before. {He}'s still going to be late for stuff. But now {he} knows where the thing with the car comes from, and so do you.
+* "Cause I was ready at one-thirty." <defend>
+  ~ because i care about being on time | being late is rude | because i was ready | some of us care about being on time | we said one-thirty
+  = candor 1; remy -2; +lectured, +no_answer
+  REMY sarcastic: Okay, cool. Never mind.
+  # You were, and {he} knows it. You wrote it on {his} hand. But {he} asked you a real question, and what {he} got back was the same old fight.
+* "So you'll hear it and hurry up." <honest>
+  ~ to put pressure on you | so you know i'm waiting | it's a hint | so you'd come out faster
+  = candor 3, calm 1; remy +1; +hear_it
+  REMY tired: I do hear it! I hear it and I freak out, and then I start dropping stuff.
+  # That's honest, and now you know something you didn't know. The engine's been making {him} slower.
+--
+
+== cake
+{dad} > Nobody says anything for a minute. You turn the AC down.
+{lectured} > {He} turns the radio back on, and {he} turns it up.
+{hear_it} > You think about how many plates that probably adds up to.
+{i_like_it} > You don't really have an answer for the honking.
+[sound buzz]
+> It's {his} brother again. "dads 5 min away!! mom keeps asking if YOU GUYS are coming. u have the cake right"
+{!no_answer} REMY happy: Tell him yeah, we've got it.
+{no_answer} REMY neutral: We've got it, right? Just tell him we've got it.
+> You don't have it. It's on the kitchen counter. You put it next to your keys at one-twenty, so you wouldn't forget it. Then you went and sat in the car.
+> {He}'s almost smiling. {He} doesn't know yet. For once {he}'s not the one who forgot something.
+GUT blame {him} | lie | laugh | say sorry
+?key "We've got it," {he} says. The cake's on your kitchen counter, fifteen minutes behind you. What do you say?
+* "I forgot it. I was watching the door for you the whole time." <defend>
+  ~ i'd have it if i wasn't waiting for you | this is because i was waiting for you | you distracted me | it's your fault i forgot it
+  = candor 2; remy -3; +cake_fight
+  REMY annoyed: Oh, so now the cake's my fault? The cake?
+  # That's even how it happened. But you said it was you, and then you said it was {him}, and {he} only heard the second one.
+* "I left it on the counter. That's on me." <own>
+  ~ i forgot the cake, i'm sorry | the cake's at home, i'm so sorry | it's my fault, i left it at home | oh my god i forgot the cake | i'm such an idiot
+  = candor 3, calm 2, perspective 1; remy +2; +together
+  > {He} looks in the back seat, just to make sure.
+  {lectured} REMY cold: Huh. Okay, so who's making thirty people wait now?
+  {!lectured} REMY surprised: Okay. No, hey, it's okay, it's just a cake.
+  # You said it right away, and you said it was you. {He}'s being really nice about it. {He}'s also trying really hard not to look happy.
+* "Okay. You're gonna love this." <joke>
+  ~ guess who forgot the cake | you're never gonna let me live this down | go ahead, say it | you're gonna be so happy | so, funny story
+  = candor 3, perspective 3, calm 1; remy +3; +together
+  REMY suspicious: What.
+  YOU: The cake's on the counter. At home. I put it there so I wouldn't forget it.
+  {lectured} REMY cold: Huh. Okay, so who's making thirty people wait now?
+  {!lectured} [REMY laugh]
+  {!lectured} REMY amused: You sat out there for like fifteen minutes with the engine on!
+  {said_it & !lectured} REMY smug: I just think it shows what you care about.
+  # {He}'s always the one who messes up, and everybody knows it. You let {him} enjoy this one.
+* "Wait. Did either of us actually grab it?" <lie>
+  ~ i thought you had it | i thought you grabbed it | didn't you get it | you were supposed to bring it | i figured you had it
+  = calm 1; remy -3; +cake_fight, +lied
+  REMY confused: Me? I had a fern.
+  > {He} looks in the back seat. Then {he} looks at you.
+  REMY cold: You put it right by your keys. I literally watched you do it.
+  # You knew nobody grabbed it. It would've been the first time all day {he} wasn't in trouble, and you kind of tried to put {him} back in it.
+--
+
+== now_what
+{cake_fight} > {He}'s got {his} arms crossed, and there's dirt on the seat belt.
+{together & lectured} > You don't have a good answer for that.
+{together & !lectured} > {He} doesn't text {his} brother back. {He} just looks at the phone, and {he}'s still kind of laughing.
+? If you go back for the cake, you'll miss the surprise. If you don't, there's no cake. What do you do?
+* That gas station's got donuts. Stop for three boxes. <fix>
+  ~ let's get donuts | stop at the gas station | we'll get something on the way | donuts, we'll put a candle in one
+  = calm 2, perspective 2; remy +2; +donuts
+  {together} REMY amused: Can you put a candle in a donut?
+  {!together} REMY cold: Fine. Donuts.
+  > {He} runs in, and {he}'s back in the car in ninety seconds. {He}'s never been that fast in {his} life.
+  # It's not a cake. But nobody's in trouble for the next five minutes, and you've got thirty-six donuts.
+* "It's your mom's party. What do you wanna do?" <ask>
+  ~ you decide | you pick | up to you | it's your family | i'll do whatever you want | i don't know, what do you think
+  = perspective 1; remy -1; +late, +you_pick
+  REMY anxious: I don't know! Don't make me pick! What do you think?
+  > Nobody picks anything, and you miss the exit.
+  # It's {his} mom, so that sounds fair. But {he}'s the one they've got twenty bucks on, and you just made it {his} call.
+* Keep driving. "She's not coming for the cake." <own>
+  ~ i'll tell them it was me | keep going | forget the cake | we don't need a cake | i'll say it was my fault | just go without it | nobody cares about the cake
+  = candor 3, calm 2; remy +2; +no_cake
+  REMY nervous: My brother's gonna kill us.
+  {!lied} YOU: I'll tell him it was me.
+  # {His} mom keeps asking if you're coming. Nobody's asking about a cake except {his} brother, and he can be mad at you for once.
+* Turn around. She's getting a cake on her birthday. <act>
+  ~ go back for the cake | turn the car around | we're going back | i'll go get it
+  = perspective 2, candor 1; remy +0; +late, +went_back
+  REMY afraid: We're gonna miss the whole thing!
+  # She's going to have a cake, and you won't be there when she walks in. She wasn't asking about the cake.
+--
+{!late & together & !lectured} -> couch
+{!late} -> couch_cold
+{together & !lectured} -> screamed_at
+-> driveway
+
+== couch
+[set livingroom dusk]
+[light dusk]
+[REMY ground]
+{donuts} [show boxes floor]
+> You make it with one minute to spare, and then {his} mom's late. {His} dad got lost coming from the airport. So you're behind the couch in the dark with thirty other people, and there's already dirt on the couch.
+REMY amused: Okay, we're early. We're literally early. You have to say it.
+YOU: We're not early.
+REMY smug: Okay, then say I was right about Alder.
+{asked_phone} > "The phone was right about Alder," you say. That's not what {he} asked for.
+{no_cake} > {His} brother crawls over. "Where's the cake?" he whispers. He's looking at Remy. They're all looking at Remy.
+{no_cake} YOU: That was me. I forgot it.
+{no_cake} > Nobody knows what to do with that. Then Remy starts laughing, and {he} can't stop, and thirty people go "shhh."
+{donuts} > Your daughter, Dot, crawls over and takes a donut. That's her third one.
+{dad} > {He} grabs your hand in the dark. There's still dirt on it.
+[sound door]
+> Somebody's unlocking the front door.
+END You made it just in time
+
+== couch_cold
+[set livingroom dusk]
+[light dusk]
+[REMY ground]
+> You make it with one minute to spare, and then {his} mom's late. {His} dad got lost coming from the airport. So you're behind the couch in the dark with thirty other people.
+> Remy went and hid at the other end, next to {his} brother. You crawl over there.
+REMY cold: Don't talk to me right now.
+{no_cake & !lied} > "Where's the cake?" {his} brother whispers. He's looking at Remy. "It was me," you say. Remy doesn't look at you.
+{no_cake & lied} > "Where's the cake?" {his} brother whispers. "Apparently I had it," Remy says.
+[sound door]
+> Somebody's unlocking the front door.
+LATER: Everybody yells "surprise," and {his} mom cries, and it's a really good party. You two don't talk the whole way home. When you get there, the cake's still on the counter, right where you left it.
+END You were on time, and you weren't talking
+
+== screamed_at
+[set livingroom dusk]
+[light dusk]
+{went_back} [show cake hand REMY]
+{!went_back} > It's 2:24. The curtains are all closed, and {his} mom's not there yet. {His} dad got lost coming from the airport.
+{went_back} > It's ten to three. The curtains are all closed, and {his} mom's not there yet. {His} dad got lost coming from the airport. You've got the cake.
+> You two let yourselves in, really quietly.
+[sound cheer]
+> Thirty people jump out from behind the furniture and scream "surprise" right in your faces.
+REMY shocked: Oh my god! No! It's us, it's just us!
+{went_back} [hide cake]
+{went_back} > {He} was the one holding the cake. Now most of it's on the rug.
+> Gloria gets there a minute later. They do it all again, but it's not as good.
+{went_back} > She eats the part that didn't touch the rug. She has two pieces.
+{!went_back} [show candle table]
+{donuts} > She blows out a candle in a donut. She says it's the best cake she's ever had.
+{no_cake} > Everybody looks at Remy when she asks about a cake. "That was me," you say. So somebody puts a candle in a dinner roll.
+{you_pick} > There's no cake. Nobody ever did pick anything. So somebody puts a candle in a dinner roll.
+{fern} > On the way home you ask about the fern again. {He} has pictures.
+LATER: The next morning Cal acts it out at breakfast, the two of you in the doorway with your mouths open. In his version you were both late. You don't correct him.
+END They yelled surprise at you
+
+== driveway
+[car park]
+[remember driveway_fight]
+{cake_fight & !lied} > You pull into the driveway, and you're both still yelling about whose fault the cake was.
+{lied} > You pull into the driveway, and {he}'s still saying, "I had a fern! I had one job, and it was the fern!"
+{!cake_fight} > You pull into the driveway, and you're both yelling. It's not even about the cake. It's about who's always late.
+> {His} mom was late, too. She's getting out of the car right in front of you, and she can hear the whole thing. She waves. "What are you two doing here?"
+> Somebody opens the curtains to see what's going on. Behind them, thirty people slowly stand up.
+REMY embarrassed: Hi, Mom. Happy birthday.
+LATER: Somebody got a picture of it through the window, the two of you in the driveway, yelling. Gloria wants it for her hallway. You think she's kidding. She isn't.
+END You ruined the surprise

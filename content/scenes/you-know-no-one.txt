@@ -1,0 +1,551 @@
+title: You Know No One Here
+id: you-know-no-one
+region: faces
+role: self
+level: 2
+minutes: 5
+skills: notice, courage, calm, perspective
+cast: oscar, woman(Bettina), man(Ferris: glasses)
+set: livingroom, night
+story: Oscar | 1
+notes: none
+logline: You're at a party where you don't know anybody, and you've been standing by the chips for ten minutes.
+before: Your friend Oscar's ex-wife, Bettina, just got her own place. She's lived at her sister's since the divorce, and tonight's her first party. Oscar didn't want to walk in by himself, so he brought you. He owns a restaurant. You're really not a party person.
+goal: You want to have one normal conversation before you go home.
+principle: Notice something and ask about it
+why: When you ask somebody a follow-up question, they like you more (Huang, 2017). You don't need a great opening line or a good story. Just notice one thing that's really there, and ask about it.
+takeaway: Half the people there didn't know anybody either.
+mission: Say one thing you notice to a stranger today, and make it a question.
+ifthen: When I'm stuck by the snacks at a party | I will find somebody else who's by themselves and ask about whatever they're looking at
+---
+
+== start
+(wide)
+[show crowd back]
+[show fishtank left]
+[show dish table]
+[show cake table]
+[show pillow hand WOMAN]
+[MAN lean]
+[WOMAN stand]
+[sound crowd]
+OSCAR warm: Okay, just give me ten seconds, I'm just gonna look at her stove.
+[OSCAR exit]
+> That was twenty minutes ago. He used to be married to Bettina, this is her new apartment, and he's in there using all her pans. Somebody just came in and still has a coat on. Six people are laughing about something. One lady asked you if the chips are gluten free. She's got a babysitter till ten, and she keeps checking the time.
+[MAN lookdown]
+[WOMAN face nervous]
+LOOK 3 You're not the only one in here who'd rather be at home. What tells you?
+* The chips lady keeps looking at the time. @crowd
+  # She's got a babysitter till ten. She told you that. She'd stay all night if she could.
+* Oscar said ten seconds, and it's been twenty minutes. ! @said
+  = notice 3
+  # Nobody needs twenty minutes to look at a stove. He used to be married to her, and he's hiding in there.
+* Somebody by the door still has a coat on. @crowd
+  # They just got here. People are still coming in.
+* Bettina keeps fixing the same couch pillow. ! @pillow
+  = notice 3; +cushion
+  # It's her party, and she's nervous. She keeps counting how many people came.
+* The sandwiches still have the plastic on them. @dish
+  = +wrapped
+  # Everybody can smell what Oscar's making. They're waiting for that.
+* A guy with glasses has been looking at the fish this whole time. ! @fishtank
+  = notice 2
+  # He's all by himself, and he hasn't moved. He'd probably be really happy if somebody said hi.
+? You can't stand by the chips forever. What do you do?
+* Go stand with the six people who are laughing. <act>
+  ~ join the big group | go and stand with them | jump into the conversation
+  = courage 2, calm 1; +group, +coats
+  > They laugh, so you laugh. Then a guy turns around and goes, "So how do you know Philip?" You don't know who Philip is. You back away slowly.
+  # That took guts. But six people in the middle of a story is about the hardest thing to walk into.
+* Read the back of the chip bag. <withdraw>
+  ~ check if the chips are gluten free | look at my phone | read the bag | stay by the chips
+  = calm 1; +bag, +coats
+  > They are gluten free. You look around for the person who asked, and they left.
+  # Now you know, and that's something. But to everybody else, it looks like you'd rather read a bag than talk to anybody.
+* Go see if Oscar needs help in the kitchen. <deflect>
+  ~ find oscar | offer to help cook | hide in the kitchen
+  = calm 1, courage 1; oscar -1; +kitchen
+  [set kitchen night]
+  [show dishes counter]
+  [OSCAR stand]
+  OSCAR stern: No, no, no, out, there's no room in here. Go talk to people!
+  > He's using every pan she owns. He's not talking to people either.
+  # You were gonna hide in there, but he's already hiding in there.
+* Go look at the fish tank. <act>
+  ~ stand by the fish | go over to the guy with glasses | look at the fish | go see what he's looking at
+  = notice 3, courage 2, calm 1; man +1
+  [MAN lean]
+  > The guy with the glasses moves over a little, so you can see.
+  # He's by himself, and there's something to look at. That's about as easy as it gets.
+--
+{kitchen} -> stove
+{coats} -> coats
+
+== fish
+SPARE MAN
+rude hurt: Oh. Okay. Sorry.
+huh confused: What? Sorry, it's really loud in here.
+nice relieved: Thanks. You too.
+ask nervous: Um, I don't really know.
+joke amused: Ha! Okay, that's pretty good.
+off confused: Are you talking about the fish?
+quiet nervous: So. Yeah.
+--
+(two MAN)
+> There's one big orange fish in there. It's just facing the wall.
+? Now you're both standing there looking at a fish. What do you say?
+* "So what do you do?" <ask>
+  ~ where do you work | what's your job | what do you do for a living
+  = courage 2, calm 1; man +1; +job
+  MAN nervous: Um, filters. I do, like, water filters.
+  # Everybody asks that. But now he has to talk about work, and he was looking at a fish.
+* "I don't know a single person here." <disclose>
+  ~ I hate parties | I don't know anyone here | I'm so awkward at these things | I wanna go home
+  = courage 3, calm 1, perspective 1; man +2; +both
+  MAN relieved: Oh, thank god. Me too.
+  # He feels the same way, so it worked. Be a little careful with that one, though. Some people will think they have to cheer you up.
+* "What's wrong with the fish?" <ask>
+  ~ is the fish okay | why is it facing the wall | is he sick | what's he doing
+  = notice 3, courage 2, perspective 2; man +3; +rock
+  MAN warm: Oh, he's mad. Somebody moved his rock. He'll do that for like two days.
+  # He was already looking at the fish, so you asked about the fish. You didn't have to come up with anything.
+* "Is that a goldfish?" <ask>
+  ~ is it a goldfish | that's a goldfish, right | nice fish | big fish
+  = courage 1, notice 1; man +0; +goldfish
+  > "Yeah," he says. It is.
+  # It was about the fish, and that's a good start. But all he could say to that is "yeah." And you could see it was a goldfish.
+--
+{rock} > He shows you which rock. It really does look better on the left.
+{job} > He points at the one in the tank. That one's his. Then he points at the fish.
+{both} > You both feel a little better. It's not like either of you is leaving, though. Then he points at the fish.
+{goldfish} > You both look at the goldfish for a really long time. Then he points at it.
+MAN thoughtful: His name's Oscar. If you move any of his stuff, he gets really mad and he just starts banging everything around.
+[sound slam]
+> Somebody's banging pans around in the kitchen. That's the other Oscar, the one you came with.
+{!both} MAN nervous: So, um, do you know a lot of people here?
+{!both} YOU: No, I just came with Oscar.
+{both} MAN curious: So who'd you come with?
+{both} YOU: Oscar.
+> He looks at you. Then he looks at the tank.
+MAN confused: With the fish?
+
+== five
+(close MAN)
+> You tell him no, a different Oscar. He tells you his name's Ferris.
+{!job & !both} MAN embarrassed: I don't know anybody here either. I just came to fix the filter, and that was at like five.
+{job} MAN embarrassed: The filter thing, that's actually why I'm here. I came to fix it, and that was at like five.
+{both} MAN embarrassed: I'm not even supposed to be here. I came to fix the filter, and that was at like five.
+MAN embarrassed: And she was so nice about it, and she gave me a drink and said I should stay. So I stayed, and now I don't know how to leave.
+> So he's not a guest. He came to fix Bettina's fish tank, and his toolbox is under everybody's coats.
+> He's not looking at the door, though. He's telling you what the fish eats.
+-> nine
+
+== coats
+[WOMAN closer]
+{group} > You keep backing up till you bump into somebody.
+WOMAN nervous: Hi, sorry, are you busy? Can you go throw these on my bed?
+> That's Bettina. She gives you three coats, and she's gone before you can say hi.
+[set bedroom night]
+[MAN kneel]
+> There are like twenty coats on her bed already, and a guy with glasses is digging through them.
+MAN afraid: I'm not stealing! I swear I'm not stealing, my toolbox is under here.
+SPARE MAN
+rude hurt: Oh. Okay. Sorry.
+huh confused: What? Sorry, it's really loud in here.
+nice relieved: Thanks. You too.
+ask nervous: Um, I don't really know.
+joke amused: Ha! Okay, that's pretty good.
+off confused: What? Is this one yours?
+quiet nervous: So. Yeah.
+--
+? "My toolbox is under here," he says. He's got somebody's scarf on his arm. What do you say?
+* "Okay. I believe you." <comfort>
+  ~ it's fine, I believe you | don't worry about it | sure, okay | I didn't think you were stealing
+  = calm 1, perspective 1; man +0; +believed
+  > "You don't sound like you believe me," he says.
+  # You meant it. But he's on his knees in a stranger's coats, so it sounds like you're thinking about it.
+* "What do you need a toolbox for?" <ask>
+  ~ what's the toolbox for | what do you fix | are you like a plumber | why'd you bring a toolbox to a party
+  = notice 3, courage 2, perspective 1; man +3; +tools_q
+  > "Fish tanks!" he says. "That's, like, my whole job."
+  # It's a weird thing to bring to a party, and you asked about it. Nobody's asked him one thing all night.
+{group} * "Do you know who Philip is?" <ask>
+  ~ are you philip | are you a friend of philip's | which one's philip | how do you know philip
+  = courage 2, notice 1, calm 1; man +2; +philip
+  > "Who's Philip?" he says. You tell him you were hoping he'd know.
+  # It's kind of random. But now there are two of you who don't know Philip.
+* "I'm just gonna put these on top real quick." <deflect>
+  ~ I'm just dropping these off | sorry, I just need to put these down | don't mind me | where do you want these
+  = calm 1; man -1; +on_top
+  > You put three more coats on top of his toolbox. He watches you do it.
+  # That's what she asked you to do. But you went looking for one normal conversation, and there's a guy right there.
+* "Here, I'll take that side." <act>
+  ~ I'll help you look | let me help you dig | which side did you check | hold on, I'll help
+  = courage 2, calm 2, notice 1; man +2; +dug
+  MAN relieved: Thank you. Cause people keep coming in, and I keep acting like I'm looking for my phone.
+  # You didn't make him explain it. It's a lot easier to talk to somebody when you've both got something to do.
+--
+{on_top} > You feel bad about it, so you help him get them back off.
+{believed} > So you get down there, too, and you help him look.
+{philip} > You help him look. Neither one of you finds a toolbox or a Philip for a while.
+{tools_q} > He tells you about a tank he did at a dentist's office. He's still digging the whole time.
+{dug} > You find two phones, and neither one's his.
+[show tools floor]
+> It's at the very bottom, under somebody's fake fur. He picks it up, and then he just stands there with it.
+[MAN stand]
+MAN embarrassed: I just came to fix Oscar, and that was at like five. And then everybody put their coats on my toolbox.
+YOU: You came to fix Oscar?
+MAN thoughtful: Yeah, his filter was, like, completely clogged.
+[sound slam]
+> Somebody's banging pans around in the kitchen. That's Oscar, the one you came with. As far as you know, he doesn't have a filter.
+YOU: Wait. Who's Oscar?
+MAN confused: The fish?
+> So Bettina's got a fish named Oscar, and this guy came to fix the tank. His name's Ferris.
+{bag} MAN embarrassed: I was gonna come say hi to you before, but you were reading the chips.
+{group} > He doesn't know anybody here, either.
+
+== nine
+? He was done at five, and it's nine now. What do you say?
+* "You wanna come stand by the chips with me?" <invite>
+  ~ come stand by the snacks | keep me company over there | we can be the chip people
+  = calm 2, courage 2, notice 1; man +2; +chips
+  MAN thoughtful: Sure. Are they gluten free?
+  {bag} YOU: Yeah. I checked.
+  {!bag} YOU: You're the second person who's asked me that.
+  # It's a lot better than hiding by yourself. You're both still kinda hiding, though.
+* "Four hours? Dude, you basically live here now." <joke>
+  ~ you live here now | that makes you family | you should be giving the tour
+  = calm 3, perspective 2, courage 2; man +2; +lives_here
+  [MAN laugh]
+  MAN amused: I did show somebody where the towels are.
+  # He was really embarrassed about it, and you made it funny. Now it's just a good story.
+{coats} * "Well, you've got your toolbox. Go, I'll cover for you." <fix>
+  ~ just leave | you can go now | the door's right there | nobody will mind if you go | I'll tell her you said bye
+  = calm 1, courage 1, perspective 2; man -1; +told_go
+  MAN nervous: Yeah, but my wrench is in her bathroom.
+  # He's had his toolbox for a minute now, and he didn't go. You were trying to help him out. But he was in the middle of telling you something, and it sounded like you wanted him gone.
+{!coats} * "I'll get your toolbox, and you go." <fix>
+  ~ just leave | say goodbye and go | I'll help you sneak out | nobody will mind if you go
+  = calm 1, courage 1, perspective 2; man -1; +told_go
+  MAN nervous: Yeah, but my wrench is in her bathroom.
+  # He said he doesn't know how to leave, so you were trying to help him out. But he was right in the middle of telling you about the fish, and it sounded like you wanted him gone.
+* "Come on, let's go find out who made that cake." <invite>
+  ~ let's go talk to someone together | come with me | let's do a lap together | stick with me
+  = courage 3, notice 2, perspective 1; man +2; +cake
+  > There's a lady standing next to it. It fell off the seat on the way here, and she's been waiting all night for somebody to ask her about it.
+  # It's so much easier to walk up to somebody when there are two of you. Even if you're both nervous.
+--
+{lives_here} -> locked
+{told_go} -> locked
+
+== bettina
+{coats} [set livingroom night]
+{coats} [show crowd back]
+{coats} [show fishtank left]
+{coats} [show dish table]
+{coats} [show cake table]
+{coats} [show pillow hand WOMAN]
+SPARE WOMAN
+rude cold: Wow. Okay. You want your coat?
+huh confused: Sorry, what? I'm all over the place tonight.
+nice relieved: Aw. No, seriously, thank you.
+ask nervous: I don't know. Ask me tomorrow.
+joke amused: Ha. Okay, that's funny.
+off confused: What does that have to do with anything?
+quiet nervous: What? Do I have something on my face?
+--
+[WOMAN closer]
+(close WOMAN)
+{cake} > The cake lady cuts you both a really big piece. It leans, but it's good.
+{chips} > So now there are two of you by the chips.
+WOMAN nervous: Hi, you two! Do you have drinks? Is it hot in here? I feel like it's really hot in here.
+{cushion} > It's Bettina, and she's still got that pillow.
+{!cushion & !coats} > It's Bettina. She's carrying a couch pillow around with her.
+{!cushion & coats} > It's Bettina again. She's carrying a couch pillow around with her.
+? The whole time she's talking to you, she's looking around the room. What do you say?
+* "You seem kinda stressed." <honest>
+  ~ is everything okay | you look nervous | you seem tense | relax, sit down
+  = notice 2, courage 1; woman -1; +stressed
+  WOMAN cold: I'm fine. I'm hosting.
+  # You're right, she's really stressed. But she's been trying to hide it, and you just told her it's not working.
+* "What was it like, your first night here?" <ask>
+  ~ how's the new place | how do you like living here | what's it like having your own place
+  = perspective 3, courage 2; woman +3; +crackers
+  WOMAN thoughtful: Oh. Well, I didn't have any furniture yet, so I just sat on the floor and ate crackers. It was so quiet.
+  WOMAN warm: I really thought I was gonna hate it, and I didn't. I kinda liked it.
+  # It's a really nice question, and she gave you a real answer. She was still counting people over your shoulder, though. It was kind of a big one for the middle of a party.
+* "It smells so good in here." <praise-work>
+  ~ everything's perfect | it's great | the food smells amazing | something smells good
+  = calm 1; woman -1; +smell
+  WOMAN tired: Yeah. That's not me.
+  # You were being nice. But that's Oscar, in her kitchen, with her pans. She got sandwiches.
+* "Wait! Is the fish named after Oscar?" <joke>
+  ~ is the fish named after your ex | why is he named oscar | is that a coincidence | tell me about the fish
+  = notice 3, courage 2, perspective 2; woman +3; +named
+  WOMAN amused: I've been telling everybody it's a coincidence.
+  WOMAN amused: But, like, he sulks, and he moves everything around, and he won't look at me. What was I supposed to call him?
+  # She's been waiting all night for somebody to notice. You did, and you asked her about it.
+--
+{crackers} [hide pillow]
+{crackers} > She puts the pillow back on the couch, and she leaves it there.
+{named} > She looks at the fish, and she starts laughing again.
+{smell} > She looks over at her sandwiches.
+{stressed} > She fixes her hair, and then she fixes it back.
+WOMAN nervous: Nobody's touched the sandwiches, though. Do people not like sandwiches?
+-> trays
+
+== locked
+[set hallway night]
+[MAN stand]
+{lives_here} > Then somebody asks Ferris where the bathroom is, and he points without even looking. She comes right back. It's locked, and it's been locked for a while. So you two go look.
+{told_go} > So you go with him to get it. The bathroom's locked, and three people are waiting.
+[WOMAN unseen]
+[sound knock]
+WOMAN nervous: Somebody's in here! I'll be right out!
+> That's Bettina. It's her party, so nobody wants to knock again. Then the door opens, but only a couple of inches.
+[WOMAN enter]
+WOMAN embarrassed: Sorry, I just needed a minute, cause there's like twenty people out there, and I know like six of them.
+{told_go} > Ferris reaches in past her and gets his wrench. "Sorry," he says.
+SPARE WOMAN
+rude cold: Wow. Okay. You want your coat?
+huh confused: Sorry, what? I'm all over the place tonight.
+nice relieved: Aw. No, seriously, thank you.
+ask nervous: I don't know. Ask me tomorrow.
+joke amused: Ha. Okay, that's funny.
+off confused: What does that have to do with anything?
+quiet nervous: What? Do I have something on my face?
+--
+? "There's like twenty people out there, and I know like six of them," Bettina says. What do you say?
+* "You want me to go get Oscar?" <fix>
+  ~ should I get oscar | I'll go find oscar for you | do you want oscar to come here | let me get somebody you know
+  = courage 1; woman -2; +get_him
+  > "Oh my god, no," she says. "He'd bring me soup."
+  # You wanted to get her somebody she knows. But that's her ex-husband, and he's been in her kitchen all night. He's one of the reasons she's in there.
+* "I know three, and two of them are named Oscar." <joke>
+  ~ is the fish named after your ex | I know less people than you do | I know ferris, oscar, and the other oscar | why is the fish named oscar
+  = notice 3, courage 2, perspective 2; woman +3; +named
+  WOMAN amused: I've been telling everybody it's a coincidence.
+  WOMAN amused: But, like, he sulks, and he moves everything around, and he won't look at me. What was I supposed to call him?
+  # You're doing worse than she is, and you told her so. And she's been waiting all night for somebody to say something about that fish.
+* "Nobody even noticed you were gone." <comfort>
+  ~ it's fine, nobody noticed | don't worry, they're all having fun | everybody's fine out there | you didn't miss anything
+  = calm 1; woman -1; +not_missed
+  > "Oh," she says. "Okay. Good."
+  # You meant she doesn't have to worry. But it's her party, and what she heard is that nobody missed her.
+* "Take your time. We'll stand here." <stay>
+  ~ take as long as you need | we'll watch the door | go back in, we'll tell people it's broken | take another minute
+  = calm 3, perspective 2; woman +2; +guarded
+  > She shuts it again. You and Ferris stand there like you work for her. It takes her about four minutes.
+  # She said she needed a minute, so you got her one. You didn't try to talk her into having fun.
+--
+[WOMAN stand]
+{get_him} > She fixes her hair, and then she fixes it back.
+{named} > She's still laughing when she comes out.
+{not_missed} > "Nobody noticed," she says to herself on the way out.
+{guarded} [show pillow hand WOMAN]
+{guarded} > When she comes out, she looks a lot better. She's got a couch pillow with her, and she doesn't say why.
+WOMAN nervous: Nobody's touched the sandwiches, though. Do people not like sandwiches?
+[set livingroom night]
+[show crowd back]
+[show fishtank left]
+[show dish table]
+[show cake table]
+[WOMAN stand]
+{told_go} > Ferris has his wrench now, so he could go. He walks back out there with the two of you.
+{lives_here} > Ferris shows three people where to put their cups.
+-> trays
+
+== stove
+SPARE OSCAR
+rude hurt: Whoa, whoa, whoa. What did I do?
+huh confused: What? I can't hear you, the fan's on.
+nice warm: Yeah, yeah. You want some bread?
+ask nervous: I don't know. I don't know, I'm just tired.
+joke amused: Okay, that's funny. That's very funny.
+off confused: What does that have to do with anything?
+quiet anxious: What? What's that face?
+--
+OSCAR nervous: Wait, wait, wait. Come here. Does she look mad to you?
+> He means Bettina. He hasn't gone out there since you two got here. On your way in you saw her fix the same couch pillow like four times.
+? "Does she look mad to you?" Oscar says. He's stirring something really fast. What do you tell him?
+* "No, she's having a great time." <comfort>
+  ~ she's fine | no, she looks happy | don't worry about it | she's having fun
+  = calm 1; oscar +1; +great_time
+  OSCAR relieved: Oh, good. Good, good, good. Okay, so then I'm gonna do the other tray, too.
+  # You wanted him to stop worrying, and he did. But he heard that everything's great, so now there's going to be even more food.
+* "You could go out there and ask her." <invite>
+  ~ go talk to her | ask her yourself | come out there with me | why don't you just ask her
+  = courage 1, perspective 1; oscar -1; +go_ask
+  > "I can't," he says. "I've got stuff on the stove." He turns the stove up, so now he does.
+  # He could, and he knows that. But he asked you a real question, and he still doesn't know.
+* "She looks nervous to me." <honest>
+  ~ I think she's nervous | no, she's just nervous | she keeps fixing the same pillow | she's kind of freaking out
+  = notice 3, perspective 2; oscar +1; +told_nervous
+  > He stops stirring. "Bettina? Nervous?" he says. He has to think about that one for a while.
+  # You told him what you saw. He's been in here this whole time thinking it was about him.
+* "She's gonna be, when she sees this kitchen." <joke>
+  ~ have you seen this kitchen | she will be in a minute | you used every pan she's got | wait till she sees this
+  = calm 2, courage 1; oscar +1; +saw_mess
+  [OSCAR laugh]
+  > "I'm gonna clean it," he says. "I always clean it."
+  # He was worried, and you got him to laugh. He still wants to know, though.
+--
+[sound water]
+[WOMAN enter]
+WOMAN nervous: Don't mind me, I just need the ice. Wait, is he making, like, another tray?
+> That's Bettina. She's whispering, and he's got the water running, so he can't hear her. Out on the table her sandwiches still have the plastic on.
+SPARE WOMAN
+rude cold: Wow. Okay. You want your coat?
+huh confused: Sorry, what? I'm all over the place tonight.
+nice relieved: Aw. No, seriously, thank you.
+ask nervous: I don't know. Ask me tomorrow.
+joke amused: Ha. Okay, that's funny.
+off confused: What does that have to do with anything?
+quiet nervous: What? Do I have something on my face?
+--
+? "Is he making another tray?" Bettina whispers. What do you say?
+* "He's trying to help. He thinks people are hungry." <defend>
+  ~ he means well | he just wants it to be nice | he's doing it for you | he thinks people are hungry
+  = perspective 1, calm 1; woman -2; +helping
+  WOMAN cold: I know. He's always helping.
+  # He is. But she got divorced from that, and now it's in her new kitchen.
+* "Yeah. You want me to stop him?" <fix>
+  ~ I can tell him to stop | do you want me to talk to him | should I get him out of here | I'll tell him you've got food
+  = courage 2; woman +0; +offered
+  > "No," she says, really fast. "Then he'll come out there."
+  # You were ready to do it, and that's nice. But then she'd have a fight in the kitchen at her own party.
+* "It smells really good, though." <praise-work>
+  ~ it's gonna be good | whatever he's making smells amazing | at least it smells good | I'm kinda hungry
+  = calm 1; woman -1; +smell
+  WOMAN tired: Yeah. That's not me.
+  # It does. But it's her party and her kitchen, and all anybody can smell is him.
+* "What kind of sandwiches did you get?" <ask>
+  ~ what's on the sandwiches | tell me about the sandwiches | where are the sandwiches from | which one's the best one
+  = notice 3, courage 1, perspective 2; woman +3; +figs
+  WOMAN happy: Oh! Okay, so there's turkey, and there's this really good one with figs. I tried like six places!
+  # Everybody's been smelling his food all night. You're the first person who asked her about hers.
+--
+{helping} > She takes the whole bag of ice.
+{offered} > She looks at all of her pans.
+{smell} > She looks at the stove. Then she looks at how many pans she owns.
+WOMAN nervous: Nobody's touched the sandwiches, though. Do people not like sandwiches?
+[set livingroom night]
+[show crowd back]
+[show fishtank left]
+[show dish table]
+[show cake table]
+[WOMAN stand]
+> You go back out there with her, and you help her with the cups.
+
+== trays
+[OSCAR enter]
+[show plate hand OSCAR]
+(wide)
+OSCAR happy: Okay, everybody, it's ready! Nobody leave, there's a second tray!
+WOMAN sarcastic: I ordered sandwiches, Oscar.
+OSCAR sad: Yeah, I know. I saw them.
+> It gets really quiet. He's holding his tray, and she's standing next to hers.
+{group} > Even the big group stopped talking. A guy in the middle's got a plate in his hand. He's probably Philip.
+{crackers} > Bettina's looking around for that pillow.
+{guarded} > Bettina looks back at the bathroom.
+{great_time} > Oscar looks at you, like, you said she was having a great time.
+{go_ask} > So he did come out here. This probably isn't what you had in mind.
+{saw_mess} > Behind him, the kitchen looks like somebody robbed it.
+{kitchen} > You're the only one here who's talked to both of them tonight.
+GUT hide | say something | eat his | eat hers
+?key Nobody in the whole room is moving. What do you do?
+* Take a plate from Oscar. "What'd you put in this?" <praise-work>
+  ~ try oscar's food | tell oscar it looks amazing | get in line for his food | have some of his
+  = calm 1, courage 1; oscar +3, woman -3; +ate_his
+  OSCAR proud: It's the lemon! Here, take two!
+  # It does smell good, and he looked so sad. But everybody does what the first person does, and it's her party.
+* "Oscar, come on. It's her party." <confront>
+  ~ this is bettina's night | put it back in the kitchen | she already has food | you should've asked her
+  = courage 2, perspective 1; oscar -3, woman -1; +told_off
+  OSCAR ashamed: I just thought people would be hungry.
+  WOMAN embarrassed: No, it's fine. Everybody, it's fine! Eat whatever you want!
+  # You're right, it is. But you said it in front of the whole room, so now they're both embarrassed.
+* Get a plate, and take some of both. <appease>
+  ~ have some of each | be fair and try both | one sandwich and some of his | take a little of everything
+  = notice 1, courage 2, perspective 3; oscar +1, woman +1; +some_of_both
+  > You take the plastic off her sandwiches, and then you go get some of Oscar's. Everybody watches you try them both.
+  # Somebody had to go first, and now it's okay to eat either one. Bettina would've loved it if one person came just for the sandwiches, though.
+* Walk past Oscar and eat a sandwich. <act>
+  ~ eat a sandwich | take one of hers first | grab a sandwich | have a sandwich
+  = notice 3, courage 2, perspective 2; woman +3, oscar -1; +ate_hers
+  {!figs} > You take the plastic off, and everybody watches you chew.
+  {figs} > You take the plastic off and get the one with the figs, and everybody watches you chew.
+  OSCAR hurt: Really? You're having the SANDWICH?
+  WOMAN hopeful: They're good, right?
+  # It's her first party, and that's her food, and somebody had to go first. Oscar's a little hurt. He'll live.
+{!kitchen} * "Did you guys know the fish is named Oscar?" <joke>
+  ~ tell everybody about the fish | the fish is called oscar | funny story about that fish | point at the fish
+  = courage 2, calm 1; oscar -2, woman -2; +outed
+  > Everybody laughs, except the two of them.
+  OSCAR confused: What fish?
+  WOMAN afraid: Oh my god.
+  # You got everybody laughing, so that part worked. But she named that fish after him and hoped he'd never find out, and now he's walking over there to look at it.
+--
+{ate_his} -> wrapping
+{told_off} -> early
+{outed} -> pot
+{some_of_both} > Oscar asks you which one's better. You point at your mouth, because it's full.
+{told_nervous} > Oscar looks at Bettina for a second. Then he takes a sandwich, too, and he eats the whole thing right next to her.
+> Then somebody else takes one. Oscar puts his tray down right next to hers, and pretty soon people are eating both.
+{man>=4} -> elevator
+
+== rug
+[MAN exit]
+[OSCAR exit]
+[music hopeful]
+> It's 1:15 in the morning, and you're sitting on the rug with the big group. Oscar's washing every single pan.
+{group} > You finally know which one's Philip.
+{!kitchen} > Ferris finally said bye and walked out. It took him till ten-thirty.
+{saw_mess} > He did say he'd clean it.
+WOMAN warm: You had the first sandwich! This is the one who had the first sandwich!
+> Somebody just got here from work. She's still got her coat on, and she's standing by the chips all by herself.
+{!kitchen} YOU: Hey, do you wanna come see this fish? He's so mad.
+{kitchen} YOU: Hey, are you hungry? There's two kinds of everything.
+LATER: You always tell people you're not a party person. You don't get home till three.
+END You were the last one to leave
+
+== elevator
+[set hallway night]
+[MAN stand]
+[music hopeful]
+{!coats} > It's almost midnight when you and Ferris leave. He finally got his toolbox out from under all the coats. Nobody says anything in the elevator till the third floor.
+{!coats} MAN amused: I really thought you meant the fish.
+{coats} > It's almost midnight when you and Ferris leave. Nobody says anything in the elevator till the third floor.
+{coats} > "You really thought I came to fix your friend," he says.
+LATER: You're both still laughing when you get to the lobby. He gives you his number, and it's on a magnet with a picture of a filter.
+END You made a friend
+
+== wrapping
+> Everybody gets in line behind you. After about a minute nobody's even looking at the sandwiches.
+OSCAR happy: See? People were hungry! There's another tray!
+> At 10:30 you go to say bye. Bettina's by the table, putting all her sandwiches in little bags.
+WOMAN tired: Take some home. No, seriously, take like ten.
+{crackers} > "It was good, right?" she says. "It was a good party." You tell her yeah, it was.
+{!crackers} > You tell her it was a great party. She says, "Yeah, everybody loved the food."
+LATER: You eat sandwiches till Wednesday. They were actually really good.
+END She sent you home with ten sandwiches
+
+== early
+> Oscar puts his tray down on the floor, because there's no room on the table. Then he goes and gets his coat.
+OSCAR neutral: I gotta be up early. You stay, though. No, stay, stay.
+[OSCAR exit]
+> There's still another tray in the kitchen. Everybody ends up eating it, and nobody says who made it.
+{wrapped} > Nobody ever takes the plastic off the sandwiches.
+LATER: At midnight he texts you. "did they like it?"
+END Oscar left before you did
+
+== pot
+> Oscar stands in front of the tank for a really long time. "He doesn't look like me," he says.
+WOMAN embarrassed: It was a joke. It was mostly a joke.
+> Nobody wants to go first now, so nobody eats anything. By ten-thirty people are looking for their coats.
+> Oscar's still over there. The fish has its back to him, and it's facing the wall. He moves one of the rocks over a little, and the fish turns around and looks at him.
+WOMAN tired: You know what? Just take him.
+[OSCAR exit]
+> So he takes the fish home, in her biggest pot. You carry the rock.
+LATER: At midnight he sends you a picture. The fish is on his mom's kitchen counter, and it's facing the wall again.
+END Oscar took Oscar home

@@ -1,0 +1,337 @@
+title: The Vape
+id: the-vape
+region: striatum
+role: parent
+level: 1
+minutes: 6
+skills: calm, empathy, candor, limits
+cast: cal
+set: bedroom, day
+notes: A teenager using nicotine. An unsafe driver is mentioned. Nobody is hurt.
+logline: A vape just fell out of your 15-year-old's jacket. He's downstairs, and you've got about four minutes before he comes back up.
+before: Cal is your son. He's 15. He's a good kid, and you've never really had to worry about him. Lately he's been kind of jumpy, and when you ask him about it, he says he's just tired. This morning you went in his room to get his laundry.
+goal: You want him to stop, and you want him to still call you when something goes wrong.
+caution: Grounding a kid usually isn't the best way to get him to stop something like this. Mostly he learns to hide it better, and he's less likely to call you when it's something worse. What works better is staying calm, asking what he gets out of it, and helping him quit. You can still ground him in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so grounding him is probably your first idea. You can say no to the vape without punishing him. Keep the vape, and ask him why he does it.
+easy: You lean easygoing, so you might settle for "just not in the house." To him that sounds like a yes. Say no, say it nicely, and offer to help him stop.
+away: You lean hands-off, so it'd be easy to put it back in his pocket and act like you never saw it. Stay in the room. One real question is enough to start.
+steady: You'll probably stay calm with him. At some point he's going to ask about something you did. Just tell him the truth.
+principle: Be the one he calls
+why: Parents mostly know what their teenagers are up to because the kids tell them, not because they check (Stattin and Kerr, 2000). If he thinks you're going to blow up, he stops telling you things. Asking what he gets out of it is usually where helping starts. You can do that and still say no.
+takeaway: If you blow up about the vape, he won't call you when it's something worse.
+mission: Tell a teenager you know that you'll come get them from anywhere, any time, and you won't ask any questions till the next day.
+ifthen: When I find something I wasn't supposed to find | I will give myself a few minutes, and then ask what they get out of it
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay.
+huh confused: What?
+nice nervous: Okay. Are you mad, though?
+ask nervous: I don't know. I don't know, okay?
+joke nervous: Are you laughing? Why are you laughing?
+off confused: What does that have to do with it?
+quiet nervous: Can you just say something?
+--
+(wide)
+[CAL unseen]
+[show vape floor]
+CAL neutral: Are you doing laundry? Can you do my jacket, too?
+> He's yelling up the stairs with his mouth full of cereal. You've already got the jacket, and something orange just dropped out of the pocket. It smells like fake mango.
+{style_strict} > The last time he got in trouble, you took his phone for two weeks. He hasn't told you a whole lot since then.
+{style_easy} > You smelled that mango smell on him last week. He told you it was gum, and you said okay.
+{style_away} > You've been thinking he seemed kind of off lately. You asked him once, he said he was tired, and you left it at that.
+{style_steady} > The two of you talked about vaping last year. He told you he thought it was gross.
+> Your face is hot, and everything you can think of to say is loud.
+? It's a vape, and he's downstairs finishing his cereal. What do you do?
+* Sit down on his bed with it, and wait for him. <wait>
+  ~ I wait for him | I sit in his chair and face the door | I leave it where he'll see it | I sit there till he comes up | call him upstairs
+  = calm 2, limits 1; cal -1; +sitting, ^steady
+  > You cross your legs. Then you uncross them.
+  # You weren't going to hide it, and you weren't going to put it off. But he's going to see you sitting there before you say a word, and then he's got about two seconds to come up with something.
+* Check his desk, too. <interrogate>
+  ~ I search his desk | check under the mattress | go through his drawers | see what else he's hiding | go through the rest of his room | there might be more
+  = limits 1; cal -2; +searched, ^strict
+  > There's nothing else. In the desk you find every birthday card his little sister ever made him.
+  # You had a good reason to be scared. But there wasn't anything there, and he's going to see that you looked.
+* Make his bed first. <deflect>
+  ~ put it in my pocket and finish making his bed | I calm down first | I sit and think | I don't do anything yet | take a breath | I hold on to it for a minute
+  = calm 3, empathy 2; cal +0; +pocket, ^easy
+  > You put it in your pocket. You do the pillowcases and everything, and you think about it the whole time. You used to smoke. It took you forever to quit.
+  # It looks like you're avoiding it. But you were ready to yell at him, and now you've had four minutes to figure out what you actually want to say.
+* Take a picture of it and send it to Remy. <inform>
+  ~ I text my partner | I call remy | I send a picture with three exclamation marks | tell my partner first
+  = calm 2, candor 1; cal +0; +toldremy, ^steady
+  > Your {husband} texts back, "oh no." And then, "wait is that a highlighter"
+  # It helps to tell somebody. That made you laugh, so you're not as mad as you were a minute ago. Cal still doesn't know you know.
+* Put it back in his jacket, and fold the jacket. <withdraw>
+  ~ put it back | pretend I never saw it | leave it where it was | I don't want to know | act like nothing happened
+  = calm 2; cal +0; +putback, ^away
+  > You fold it really well. You never fold his stuff.
+  # You were going to give him a chance to tell you himself, and that's a nice idea. But he doesn't know you know, so he doesn't know there's anything to tell.
+--
+
+== theo
+[CAL enter]
+{searched} CAL shocked: Wait, why is my desk open?
+{searched & cal_fifteen:twice} CAL cold: You said you'd ask me first.
+{putback} CAL confused: Did you just fold that?
+{pocket} CAL neutral: What are you doing in here?
+{sitting} CAL suspicious: Why are you just sitting there like that?
+{toldremy} CAL suspicious: Why are you smiling?
+{style_away} CAL suspicious: You never come in here.
+[hide vape]
+[show vape bed]
+{putback} > He picks it up off the bed, and the vape falls right back out. You both look at it.
+{!putback} > You put it on the bed, right between you.
+(close CAL)
+CAL nervous: That's not mine. That's Theo's.
+?type Theo's his friend from school, and the jacket's definitely Cal's. What do you say?
+* "It was in your jacket." <confront>
+  ~ I'm not mad, I just want the truth | oh, come on | nice try | just be honest with me | then why was it in your pocket
+  = candor 2, calm 1; cal -1; ^strict
+  [CAL armscrossed]
+  CAL cold: I'm just telling you whose it is. I don't know what you want me to say.
+  # It's true, and you didn't even raise your voice. What he heard was "I don't believe you." Now he has to stick to the story, and all he has to do is keep saying it.
+* "Huh. What does Theo get out of it?" <ask>
+  ~ why does theo do it | what does it do for him | and how's theo doing with it | does theo like it
+  = empathy 3, calm 2; cal +2; +viatheo, ^steady
+  CAL confused: What?
+  [CAL shrug]
+  CAL nervous: I don't know, it's just like, something to do with your hands. Like, his hands.
+  # You both know this isn't about Theo. But he'll tell you things about Theo that he won't tell you about himself.
+* "Do you know what's in these things?" <lecture>
+  ~ these things are poison | you're damaging your lungs | don't you know how dangerous this is | your brain isn't even done growing
+  = candor 1; cal -2; ^strict
+  CAL bored: Yeah, I know. We had a whole assembly about it.
+  # You're right about all of it, and he's heard all of it. So he's just waiting for you to be done.
+* "Okay. Tell Theo he's not getting it back." <joke>
+  ~ well, theo can't have it back | tell theo I'm keeping it | theo's gonna have to buy a new one | sorry, theo
+  = calm 3, limits 3, empathy 1; cal +2; +viatheo, ^easy
+  CAL confused: What? Okay. He's gonna be mad, though.
+  YOU: He'll live.
+  # It sounds like you fell for it. You didn't, and he knows that. You're keeping it, nobody had to win an argument, and now he can tell you all about Theo.
+* "If it was yours, I'd want you to tell me." <invite>
+  ~ you can always tell me stuff | you can talk to me | I'm always here | I'm just disappointed | I thought we told each other things
+  = empathy 2, calm 1; cal -1; +ashamed, ^easy
+  [CAL headdown]
+  CAL ashamed: Okay. Great.
+  # You meant it to be warm. But he'd just lied to you, and now you both know that you know. You still don't know why he's doing it.
+--
+{ashamed} > He won't look at you. He's looking at the vape.
+{!viatheo} > You don't say anything, and neither does he. It takes about ten seconds.
+{!viatheo} CAL annoyed: Fine, it's mine, okay?
+{!viatheo} CAL annoyed: It's not even a big deal, it's like once a day, before third period. Okay, like twice.
+{viatheo} CAL nervous: He mostly does it before third period. He says it makes it go faster.
+> Third period is Spanish. In October he threw up right before a speaking test, and you figured it was something he ate.
+? It's always right before third period. What do you say?
+* "That's being hooked, bud." <inform>
+  ~ that's how people get hooked | you're addicted | you're hooked | this is an addiction | that's what addiction is
+  = candor 2; cal -2; +said_it, ^strict
+  [CAL stand]
+  CAL angry: Oh my god, I'm not addicted!
+  # He might be. But now it's an argument and he has to win it, so he can't tell you if he's worried too.
+* "You threw up before that test, too. Is it the talking?" <reflect>
+  ~ is it the speaking tests | is that why you threw up | you get nervous, don't you | it's the presentations, isn't it
+  = empathy 2, candor 2; cal +1; ^steady
+  CAL embarrassed: That was like, one time.
+  # You put it together, and you're probably right. But you got there before he did, so now he has to say it isn't a big deal.
+* "Does it help?" <ask>
+  ~ does it work | what does it do for you | does it make it better | how does it feel
+  = empathy 2, calm 2; cal +1; ^easy
+  {viatheo} CAL neutral: He says it does. For like an hour.
+  {!viatheo} CAL neutral: I don't know. For like an hour.
+  # It's a good question, and you didn't sound mad. But now you're both talking about the vape. He said "third period," and that was the strange part.
+* "What happens in third period?" <ask>
+  ~ what's going on in spanish | why third period | what class is that | when do you want it most
+  = empathy 3, calm 2, candor 1; cal +3; +spanish
+  [CAL turnaway]
+  {viatheo} CAL embarrassed: She makes you stand up in front of everybody and talk, and your brain just goes blank, and everybody's just sitting there looking at you. At him. Like, at Theo.
+  {!viatheo} CAL embarrassed: She makes you stand up in front of everybody and talk, and your brain just goes blank, and everybody's just sitting there looking at you.
+  # You didn't say what you thought it was. You asked like you didn't know, so he got to tell you all of it himself.
+{viatheo} * "Has he ever tried to go a day without it?" <ask>
+  ~ is theo trying to quit | does he want to quit | has he ever tried stopping | has theo ever tried to stop
+  = empathy 2, calm 2; cal +2; +tried, ^steady
+  CAL tired: Yeah, like once. But he gets these really bad headaches, and then he's super mean to everybody.
+  # You didn't tell him he has to stop. You asked, and now you know he already tried and it was awful.
+{!viatheo} * "Have you ever tried to go a day without it?" <ask>
+  ~ do you want to quit | have you tried quitting | did you ever stop | have you ever tried to stop
+  = empathy 2, calm 2; cal +2; +tried, ^steady
+  CAL tired: Yeah, like once. But I got these really bad headaches, and I was super mean to everybody.
+  # You didn't tell him he has to stop. You asked, and now you know he already tried and it was awful.
+--
+
+== hat
+{viatheo & !said_it} YOU: Well, Theo's gotta stop. It's really bad for you.
+{viatheo & said_it} YOU: Well, you've gotta stop. It's really bad for you.
+{!viatheo} YOU: Well, you've gotta stop. It's really bad for you.
+[CAL point]
+CAL suspicious: Okay, but you smoked. I've literally seen the picture. With the hat.
+? He's right. You smoked for twelve years, and there's a picture, and it's a really bad hat. What do you say?
+* "Yeah, and it's the dumbest thing I ever did." <own>
+  ~ and I regret every day of it | biggest mistake of my life | I wish somebody had stopped me | yeah, and look how that went
+  = candor 2, empathy 1; cal +0; ^steady
+  CAL bored: Yeah. That's what everybody says.
+  # It's true, and it's honest. But it's also what the assembly said. He wanted to know if you'd get it, and you told him not to do it.
+* "Well, people didn't really talk about it back then." <defend>
+  ~ times were different | we didn't have the information | that's not the same thing | we didn't know how bad it was
+  = calm 1; cal -2; +excuse, ^strict
+  CAL amused: It says it right on the pack, though. You can read it in the picture.
+  # You kind of believe that yourself. But he can tell it's an excuse, and he was checking if you'd be honest about yours.
+* "Yeah, and it took me like six tries to stop." <honest>
+  ~ I did, and it took me years to stop | quitting was the hardest thing I ever did | yes, for a long time | I did, for twelve years
+  = candor 3, empathy 3; cal +2; +quit, ^steady
+  CAL curious: Wait, six? How'd you actually stop?
+  YOU: I just ate carrots all day, like bags and bags of carrots.
+  # That's true, and it helps. You did go right to the quitting part, though. He knows it's bad for you. He wanted to know if you'd get why he does it.
+* "Honestly, I loved it, and that was the whole problem." <disclose>
+  ~ honestly, it was great, and that's the problem | I still miss it | yes, and I liked it | I'd still do it if it didn't kill you
+  = candor 3, empathy 3, calm 1; cal +3; +quit
+  CAL surprised: I don't think you're supposed to tell me that.
+  YOU: It also took me six tries to quit. I was eating like a bag of carrots a day.
+  # It sounds like the last thing you should tell a fifteen-year-old. But he already knew it's bad for you. He wanted to know if you'd get it, and you do.
+* "That is a terrible hat, though." <deflect>
+  ~ don't bring the hat into this | that hat was cool at the time | we're not talking about my hat | ha, the hat
+  = calm 2, empathy 1; cal +0; ^easy
+  CAL amused: It's so bad.
+  > He waits for a second, in case there's more.
+  # That was funny, and it helped. But he asked you something real, and all he got was the hat.
+--
+{excuse} > He kind of laughs, but he stops looking at you.
+{quit} > He looks at the vape for a while. Then he looks at you for a while.
+
+== now
+[CAL sit]
+CAL nervous: So what happens now? Am I grounded?
+{i_hate_you:grounded} CAL nervous: Like with the phone?
+{style_strict} CAL nervous: Can you just tell me how long?
+{style_easy} CAL nervous: Or are we just not gonna talk about it?
+{style_steady} CAL ashamed: And I know I said it was gross. I know.
+GUT "yes" | "no" | "I don't know" | hug him
+?key He's asking if he's grounded. What do you tell him?
+* "I have to talk to Remy first." <honest>
+  ~ not right now | I have to think about it | let me talk to your other parent | we'll see | we'll talk about it later
+  = candor 2, calm 2; cal -1; +later, ^away
+  CAL nervous: Okay. So, do I get it back, or?
+  > You put it in your pocket and go downstairs.
+  # That's honest, and it's okay not to know. But he was sitting right there, ready to talk about it, and "later" has a way of not happening.
+* "Yeah. Two weeks." <escalate>
+  ~ I can't just let this one go | no phone, no friends, one month | you're not going anywhere | you've lost my trust | grounded, two weeks
+  = limits 1, candor 1; cal -3; +grounded, ^strict
+  [CAL turnaway]
+  CAL cold: Okay. I figured.
+  # It feels like you did something, and nobody would blame you. But he told you all that, and what he learned is to hide it better.
+* "No, but I'm keeping it, and if you ever get stuck somewhere you call me." <boundary>
+  ~ if you're ever in trouble, call me | no, but it's mine now, and I'll always come get you | no questions, just call | any night, anywhere, you call me
+  = limits 3, empathy 3, candor 2; cal +3; +ride, ^steady
+  CAL suspicious: Okay, but that has nothing to do with this.
+  YOU: I know. Say okay anyway.
+  CAL embarrassed: Okay. Okay!
+  # You said no to the vape, and you told him you're on his side. He rolled his eyes, but he heard you.
+* "No, but I'm keeping it, and we're gonna ask your doctor how people quit." <fix>
+  ~ I'm taking it, and we'll get you help to stop | not in this house, and we're making a plan | let's go see your doctor
+  = limits 3, candor 2, empathy 2; cal +2; +doctor, ^steady
+  CAL confused: Wait, so I'm not grounded?
+  {tried} CAL thoughtful: Do they have something for the headaches?
+  # You said no, and you said you'd help him. He was all ready to get punished, so he doesn't know what to do with that.
+* "No. Not in the house, though." <appease>
+  ~ just not around your sister | I don't want to see it here | keep it away from dot | do it outside | just be smart about it
+  = limits 1; cal +1; +outside, ^easy
+  CAL relieved: Okay. Yeah, that's fair.
+  # That was easy, and nobody's mad. But what he heard is that it's fine as long as you don't have to see it.
+--
+
+== weeks
+[CAL exit]
+[set bedroom night]
+{ride} > It's three weeks later, a Saturday night. Cal's at a party, and you're asleep.
+{doctor} > It's three weeks later, a Saturday night. He went to his doctor, and he's got a plan for quitting. Some days it works. Tonight he's at a party, and you're asleep.
+{later} > It's three weeks later, a Saturday night. You told him you had to talk to Remy first. It never came up again. Tonight he's at a party, and you're asleep.
+{grounded} > It's three weeks later, a Saturday night. He was really polite the whole two weeks, and he didn't tell you anything. Tonight he's at a party, and you're asleep.
+{outside} > It's three weeks later, a Saturday night. He doesn't vape in the house anymore. You don't really know what he does everywhere else. Tonight he's at a party, and you're asleep.
+{spanish} > You did email his Spanish teacher. Now he does his speaking tests after class, when nobody's there.
+{grounded} -> asleep
+{outside} -> asleep
+{later & cal<4} -> asleep
+
+== call
+[sound phone]
+[CAL call]
+CAL nervous: Hey, it's me. Um, so the guy who was gonna drive us home is really not okay to drive.
+> It's 1:07 in the morning. You can hear music behind him.
+CAL nervous: Can you come get me? Please don't be mad.
+?10 You were asleep ten seconds ago. What do you say?
+* "Are you okay? Did you drink anything?" <interrogate>
+  ~ what have you taken | have you been drinking | are you drunk | who are you with | what happened
+  = calm 1, candor 1; cal -2; +asked_now, ^strict
+  CAL nervous: Can you please just come get me?
+  > You tell him you're coming.
+  # Of course you want to know. You get to ask him that, just not while he's standing on somebody's lawn. Ask him in the morning, and he'll probably tell you.
+* "Where are you?" <act>
+  ~ I'm on my way | send me the address | stay there, I'm coming | I'm getting my keys
+  = calm 3, empathy 1; cal +2; ^steady
+  CAL relieved: It's that blue house by the reservoir. There's like a canoe out front.
+  # You're going, and that's the big thing. But he said, "Please don't be mad," and he still doesn't know. He's going to stand on that lawn for fifteen minutes and wonder.
+* "It's one in the morning, Cal." <blame>
+  ~ are you kidding me | do you have any idea what time it is | I can't believe this | you said you'd be home by eleven
+  = calm 1; cal -3; +almost, ^strict
+  CAL ashamed: Yeah. Sorry. Never mind, I'll just figure something out.
+  > You tell him no, wait, you're already in the car. You're not, but you will be in a second.
+  # You were half asleep, and it just came out. He almost hung up and got in the car with that guy.
+* "I'm not mad, I'm putting my shoes on." <comfort>
+  ~ you're not in trouble | I'm glad you called | it's okay, I'm coming | don't worry, I'm leaving now
+  = empathy 3, calm 3; cal +3; ^easy
+  CAL relieved: Okay. Okay, thank you.
+  > You're in the driveway before you remember to ask him where he is.
+  # "Please don't be mad." That's what he asked you for, so that's what you said first. The address was the second thing.
+*! Just sit there with your heart pounding. <wait>
+  ~ I can't speak | silence | I freeze
+  = calm 1; cal -1
+  > You can hear music, and somebody laughing really loud.
+  CAL nervous: {Parent}? Hello? Are you there?
+  > You tell him you're there, and you're coming.
+  # It was the middle of the night, and it scared you. But for a few seconds he thought you'd hung up.
+--
+
+== reservoir
+[set car night]
+[CAL enter]
+{ride & !asked_now} > Fifteen minutes later he gets in the car. You can smell the bonfire on him. You don't ask. It's a really long drive.
+{ride & asked_now} > Fifteen minutes later he gets in the car. You can smell the bonfire on him. You already asked once on the phone, so you don't ask again. It's a really long drive.
+{!ride} > Fifteen minutes later he gets in the car. You ask if he's okay, and he says yeah. Then it's quiet for a long time.
+{quit & cal>=7 & !almost} -> carrots
+-> toast
+
+== carrots
+[music hopeful]
+(two CAL)
+{viatheo} CAL tired: So, um. Theo quit, by the way.
+{viatheo} YOU: Oh yeah? Good for Theo.
+{viatheo} CAL tired: Yeah, it took him like three tries. He ate so many carrots, it was disgusting.
+{!viatheo} CAL tired: So, um. I quit, by the way. Like two weeks ago.
+{!viatheo} YOU: Oh yeah? How'd you do it?
+{!viatheo} CAL tired: It took me like three tries. I ate so many carrots, it was disgusting.
+> Carrots. That's how you did it, too. You both keep looking at the road.
+{viatheo} LATER: On Sunday you buy a really big bag of carrots, and you put a sticky note on it. "For Theo," it says. By dinner it's half empty.
+{viatheo} END Good for Theo
+LATER: On Sunday you buy him a really big bag of carrots. He tells you he still wants to do it, like every single day. You say you know. You eat some, too.
+END He ate a lot of carrots
+
+== toast
+CAL tired: Thanks for coming to get me.
+{almost} CAL tired: I almost just got in his car.
+{excuse} CAL neutral: Did your parents ever have to come get you? When you smoked and stuff?
+{excuse} YOU: Yeah. A couple of times.
+LATER: He comes down at ten the next morning and tells you what happened. You can tell he's leaving some stuff out, and you let it go. He's home, and he's eating toast.
+END He called you
+
+== asleep
+> Your phone never rings. You sleep right through.
+[set kitchen morning]
+[CAL sit]
+> In the morning you ask him how the party was.
+CAL neutral: It was fine, we just hung out.
+{grounded} LATER: On Tuesday another parent tells you what happened. The kid who drove them home was drunk, and they got lucky. You ask Cal why he didn't call you. He thinks about it. "I figured you'd ground me again," he says.
+{outside} LATER: On Tuesday another parent tells you what happened. The kid who drove them home was drunk, and they got lucky. You ask Cal why he didn't call you. He thinks about it. "I figured you didn't really wanna know," he says.
+{later} LATER: On Tuesday another parent tells you what happened. The kid who drove them home was drunk, and they got lucky. You ask Cal why he didn't call you. He thinks about it. "I didn't know if you'd be mad," he says. "You never said."
+END He didn't call you

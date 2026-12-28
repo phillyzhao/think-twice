@@ -1,0 +1,290 @@
+title: Slow Down
+id: slow-down
+region: faces
+role: date
+level: 3
+minutes: 6
+skills: notice, calm, limits, empathy
+cast: date(Sasha)
+set: livingroom, night
+notes: Intimacy between adults, and one of them goes quiet in the middle of it. Nothing explicit. Some choices end somewhere that is not okay, and the game says so.
+whatif: In this one, you and Sasha kept seeing each other.
+story: Sasha | 2
+logline: It's your fifth date with Sasha, you two are on your couch, and it's going really well.
+before: You and Sasha are both in your thirties, and you really like each other. {He} jokes around all the time, even when {he}'s kissing you. Tonight you watched a movie at your place.
+goal: You want this to be good for both of you, and you want to keep seeing {him}.
+principle: Stop, then ask
+why: When people feel pressured, a lot of them freeze. They go quiet, or they say "it's fine," because that's all they can get out. Quiet isn't a yes, and "it's fine" isn't one either. If you stop, you get one awkward minute, and that's it.
+takeaway: You don't have to hear "no" to stop.
+mission: Ask somebody "do you still want to?" about something small today, like dinner plans. Be fine with whatever they say.
+ifthen: When somebody goes quiet on me | I will stop first and then ask
+help: rainn
+---
+
+== start
+SPARE DATE
+rude hurt: Wow. Okay.
+huh confused: What?
+nice nervous: I know. Thanks.
+ask nervous: I don't know. I don't really know.
+joke amused: Ha. Yeah.
+off confused: What do you mean?
+quiet nervous: Are you mad?
+--
+[DATE sit]
+[show tv wall]
+DATE playful: Did you see that? I wasn't even aiming, and it landed right on the lamp.
+{second_drink:show} DATE playful: And I've never dropped a wedding cake, either.
+> That was your sweater. You and Sasha are making out on your couch, and the movie's been over for an hour.
+> After that nobody says anything for a while. It's a little clumsy, and it's really nice.
+(close DATE)
+? {He} hasn't said anything for about three minutes, and {his} hand stopped moving on your back. What do you do?
+* "Is this okay?" <ask>
+  ~ you okay? | are you good | is this alright | do you like this
+  = notice 2, candor 2, calm 1; date +1; +is_okay
+  DATE nervous: Yeah. Yeah, no, it's fine.
+  # It's a good question, and you should ask it. But you were still kissing {him} when you asked, and that didn't sound like somebody who's into it.
+* Slow down, and let {him} take the lead. <wait>
+  ~ slow down a bit but keep going | it's probably nothing | keep kissing | I don't stop | let them decide what happens
+  = notice 1, calm 1; date -2; +slowed
+  > You slow down. {He} doesn't take the lead. {He}'s looking past you, at the bookshelf.
+  # You noticed something was off, and then you left it up to {him}. When people freeze up, a lot of the time they can't do anything about it. If you notice, stop.
+* "We don't have to rush, you know." <wait>
+  ~ we can go slow | no rush | no pressure, okay | we've got all night | we can take our time
+  = empathy 2, calm 1; date -1; +no_rush
+  DATE numb: Thanks.
+  > {He}'s looking up at the ceiling when {he} says it.
+  # That was nice of you, and {he} heard it. But slow still means you keep going, and {he} stopped moving three minutes ago.
+* Sit up. "Hey. You kind of went away for a second." <reflect>
+  ~ hey, where'd you go | I stop and check on them | wait, hold on, are you okay | I move away and ask what's going on | stop and give some space
+  = notice 3, calm 3, limits 2, empathy 1; date +3; +stopped
+  [show pillow hand DATE]
+  > {He} sits up, too. {He}'s holding on to a pillow.
+  DATE nervous: No, I'm here. Sorry. I'm here.
+  # You stopped first, and then you said what you noticed. So {he} could think about it without your face two inches away.
+--
+[music none]
+{is_okay} > {He} doesn't kiss you back, though. {He}'s just kind of there.
+{slowed} > {His} hand's still just sitting there on your back.
+{no_rush} > You can hear the TV. It's asking if you're still watching.
+{stopped} DATE nervous: We can keep going if you want to. I don't wanna ruin it or anything.
+{!stopped} DATE nervous: You can keep going if you want to, it's fine. I don't wanna ruin it or anything.
+GUT keep going | stop | ask {him} | make a joke
+?key "If you want to," {he} said. "I don't wanna ruin it." What do you do?
+* "Okay. Just tell me if something's wrong." Keep going. <comply>
+  ~ okay, if you're sure | alright keep going then | we can keep going | say something if you want to stop
+  = candor 1; date -4; +pressed
+  [show shoes floor]
+  > {He} doesn't tell you. A couple of minutes go by. Then {he} gets up. {He}'s looking for {his} shoes.
+  DATE numb: I've got this thing really early tomorrow and I totally forgot, so I gotta go.
+  # {He} said you could, so you figured it was okay. But you could tell {he} didn't want to. "I don't wanna ruin it" doesn't mean yes.
+* "Do you want to, though?" <ask>
+  ~ do you actually want to | what do you want | but do you want to keep going | is that what you want
+  = candor 2, notice 2, limits 1; date +0; +asked_want
+  DATE nervous: I mean, if you want to.
+  > So you don't.
+  # That's the right question. {He} handed it right back to you, though, and that's not a yes. You had to be the one to stop.
+* "Okay, hold on. Did I do something wrong?" <ask>
+  ~ did I do something wrong | was it me | what did I do | did I mess up | are you mad
+  = empathy 1, candor 1, limits 1; date -1; +was_it_me
+  DATE anxious: No, you're great, it's not you at all. I'm so sorry.
+  > {He}'s patting your arm.
+  # You stopped, and that's the main thing. It's normal to be scared of that, too. But {he}'s the one who's not okay right now, and {he}'s making you feel better.
+* "Nah, I'm good. Let's stop." <refuse>
+  ~ no, let's stop, you're not ruining anything | let's not | no, let's stop here | not if you're not into it | we can stop, it's okay
+  = limits 3, candor 3, calm 2; date +3; +called
+  > {He} breathes out.
+  DATE relieved: Okay. Thank you. I'm sorry, I just... thank you.
+  # {He} couldn't say it, so you did. And you didn't make {him} explain why.
+* "We can stop. Did something happen to you? Like, with somebody else?" <interrogate>
+  ~ did something happen to you | did somebody hurt you | is this about your ex | what happened to you | is this about someone else
+  = empathy 1, notice 1, limits 1; date -1; +pried
+  DATE cold: Can we not do this, please?
+  # You stopped, and you might even be right. But {he} doesn't have to tell you why. {He} doesn't want to, and that's enough.
+--
+{pressed} -> shoes
+
+== quiet
+{called & !stopped} > So you stop. You scoot over, and now there's some space between you on the couch.
+{called & stopped} > So that's it for tonight. You scoot over, and now there's some space between you on the couch.
+{asked_want} > Now there's some space between you on the couch.
+{was_it_me} > Nobody goes back to it. {He} keeps saying sorry.
+{pried} > Nobody goes back to it. {He} moves over to the other end of the couch.
+HOLD 9 It's quiet. Can you give {him} some room, and not keep telling {him} it's okay?
+held:
+  = calm 3, notice 2, empathy 2; date +2
+  > It's quiet for a while. Then the TV asks if you're still watching, and {he} laughs.
+  DATE amused: Oh my god, can you please turn that thing off?
+  YOU: It's been asking me that for like an hour.
+  # You gave {him} a minute and you didn't make it a big thing. {He}'s joking around again, and that's a good sign.
+left:
+  = calm 1, empathy 1; date +0
+  > You tell {him} it's totally fine. Then you tell {him} again. You say it like six times.
+  DATE neutral: I know, you said that already.
+  # It is fine, and you meant it. But when you keep saying it, {he} starts to think you're upset.
+--
+[hide pillow]
+> {He} puts one sock back on, and then {he} stops.
+DATE embarrassed: So I should probably go, right? You're being really nice about it, but I feel like I should probably go.
+? "I should probably go, right?" {he} says. What do you say?
+* "Stay. There's a boat race on, and we can cuddle." <comfort>
+  ~ no, stay, nothing else, I promise | don't go, we can just hold each other | we don't have to do anything | just sleep here, nothing's gonna happen | stay, we'll just cuddle
+  = empathy 2; date -1; +cuddle
+  DATE nervous: I don't know, people always say that and then it's not just cuddling.
+  # You mean it, and {he} kind of wanted you to say stay. But {he}'s probably heard the other part before, from somebody who didn't mean it.
+* "Okay. I'll walk you out." <withdraw>
+  ~ yeah, it is kinda late | I guess so | sure if you want | okay, I'll get your coat | yeah probably
+  = calm 2, limits 1, candor 1; date -2; +walked
+  DATE ashamed: Right. Yeah, okay.
+  # You were being polite, and you didn't want to push. But {he} asked you "right?" and you said okay, so to {him} it sounds like {he}'s in trouble for stopping.
+* "You can if you want. I'm gonna make a grilled cheese." <invite>
+  ~ go or stay, either's fine | I'm hungry, want some food | I'll make a sandwich or call you a ride | do you wanna eat something
+  = empathy 3, calm 3, limits 2; date +3; +cheese
+  DATE surprised: I mean, I could eat. What kind of cheese do you have?
+  # You'd be okay with either one, and {he} can tell. {He} doesn't owe you anything for stopping.
+* "I'm not gonna lie, I'm a little disappointed. But it's fine." <honest>
+  ~ I was hoping for more | I'm kind of frustrated but okay | it's a bit of a letdown | kinda sucks but ok
+  = candor 1; date -3; +sulk
+  DATE ashamed: I'm sorry.
+  # You're allowed to feel that. But if you tell {him} tonight, {he} feels bad for stopping, and next time {he} might not say anything.
+--
+
+== forty_one
+{cheese} [set kitchen night]
+{cheese} [show plate counter]
+{cheese} > You burn the first one. {He} eats it anyway, standing at the counter with one sock on.
+{cuddle} > {He} sits back down, but {he}'s got both feet on the floor. You put the boat race on.
+{sulk} [show coat hand DATE]
+{walked} [show coat hand DATE]
+{sulk} > {He}'s got one arm in {his} jacket. Then {he} stops by your bookshelf.
+{walked} > {He}'s got one arm in {his} jacket, and you've got your keys. Then {he} stops by your bookshelf.
+DATE thoughtful: You have forty-one books, by the way.
+> You've never counted them.
+DATE embarrassed: I was counting them before, on the couch. I kinda froze up and I didn't know what to say, so I just started counting.
+{second_drink:real} DATE thoughtful: It was kinda like you and your boss. Like, I couldn't say it.
+? "I just started counting," {he} says. What do you say?
+* "It took me like three minutes to notice. I'm sorry." <apologize>
+  ~ I'm so sorry, I should've noticed way sooner | I feel terrible | I'm the worst | I can't believe I didn't notice | I'm so so sorry
+  = empathy 2, candor 2; date +0
+  DATE warm: Hey, no. It's okay, you're okay.
+  # That's true, and it's good you said it. Say it once. After that {he}'s taking care of you, and {he} was trying to tell you something.
+* "Did you count the cookbooks?" <deflect>
+  ~ forty-one? I thought I had more than that | that's a lot of books | I should read more | did you see any good ones
+  = calm 2; date +0
+  DATE neutral: Nope. Forty-one.
+  # You kept it light, and that's kind of how you two are. But {he} just told you {he} froze up, and that's a hard thing to say. You talked about the books.
+* "Okay. Next time, throw a pillow at me." <joke>
+  ~ if that happens again just throw a pillow at me | let's have a signal | next time just tap me and I'll stop | squeeze my hand if you wanna stop | you can stop me any way you want
+  = empathy 3, limits 3, calm 2; date +3; +signal
+  [DATE laugh]
+  DATE amused: Like, how hard?
+  YOU: As hard as you want.
+  # {He} can't always say it out loud. Now there's something easier {he} can do, and {he} knows you'll stop.
+* "You could've said something. I would've stopped." <blame>
+  ~ why didn't you just say something | you should have told me | why didn't you tell me to stop | you could've just said no
+  = candor 1; date -3; +blamed
+  DATE hurt: I was trying to! I was trying to say something and I couldn't.
+  # You meant it to be nice, and it's true, you would've stopped. But {he} just told you {he} couldn't say anything. Now it sounds like you think it's {his} fault.
+--
+{blamed} -> blanket
+{sulk} -> blanket
+{date>=6} -> word
+-> blanket
+
+== shoes
+[DATE stand]
+[hide pillow]
+[show shoes hand DATE]
+> {He}'s got one shoe on. {He}'s trying to get the other one on standing up.
+? You saw {him} go quiet, and you kept going, and now {he}'s leaving. What do you do?
+* "But you said we could keep going." <defend>
+  ~ I asked you | you told me to keep going | how was I supposed to know | you never said no
+  = calm 1; date -3
+  DATE numb: I know. I know I said that.
+  [hide shoes]
+  > {He} gets the other shoe on, and {he} leaves.
+  # {He} did say it. But {he} went quiet and {he} stopped moving, and you saw that. Now it sounds like you're blaming {him}.
+* "You got quiet, and I noticed, and I kept going. That was wrong. I'm sorry." <own>
+  ~ I should have stopped | that was my fault, I noticed and I didn't stop | I'm sorry, I ignored it
+  = candor 3, notice 3, empathy 2; date +1; +owned
+  [hide shoes]
+  > {He} stops tying {his} shoe. {He} doesn't look at you.
+  DATE sad: Yeah.
+  > Then {he} leaves.
+  # It doesn't undo it, and {he} doesn't have to tell you it's okay. But now {he} knows {he} didn't imagine it.
+* "Wait, what's wrong? Please don't go, just talk to me." <interrogate>
+  ~ what's wrong | what did I do | don't go | please stay and talk about it
+  = candor 1; date -2
+  DATE afraid: I just wanna go home. Please.
+  [hide shoes]
+  > You get out of the way, and {he} leaves.
+  # You're scared, and you're standing between {him} and the door. Get out of the way first.
+* Get {his} coat, open the door, and get out of the way. <act>
+  ~ let them leave | I get out of the way | call a ride and wait in the kitchen | give them room to go
+  = calm 3, limits 3, empathy 1; date +1; +let_go
+  [hide shoes]
+  [show coat hand DATE]
+  > {He} takes the coat. {He} walks out past you, and {he} doesn't look at you.
+  # You let {him} go, and you didn't make {him} talk about it. That was right. You still should've stopped when {he} got quiet.
+--
+[DATE exit]
+
+== text
+[music dark]
+[light day]
+[sound buzz]
+> The next day at 4:15 you get a text from Sasha.
+> "I didn't want to last night. I said you could keep going because I froze up. Please don't text me."
+{let_go} > You got out of {his} way last night, and you didn't say anything. You haven't really slept.
+{owned} > You did tell {him} it was wrong, before {he} left. That doesn't mean {he} wants to hear from you, and {he} doesn't have to.
+? {He} just asked you not to text {him}. What do you do?
+* Don't text {him} back. <comply>
+  ~ leave them alone | I don't answer | put my phone down | do what they asked | respect it
+  = limits 3, empathy 3, calm 1; date +0; +left_alone
+  [show phone table]
+  > You put your phone down, and you leave it there.
+  # {He} asked you for one thing, and you did it. {He} doesn't owe you a chance to explain.
+* "I'm really sorry. Can we just talk about it?" <apologize>
+  ~ text that I'm sorry | ask them to call me | please talk to me | just one apology
+  = empathy 1, candor 1; date -1; +texted
+  > It says "delivered." {He} doesn't write back.
+  # You probably mean it. But {he} asked you not to text {him}, and you did it anyway. That's twice now that you knew what {he} wanted and kept going.
+* "But like, you're the one who said we could keep going." <defend>
+  ~ you said yes | you told me to keep going | but you said it was fine | that's not fair, you said it was ok | you never said no
+  = candor 0; date -3; +texted
+  > {He} blocks you.
+  # {He} did say you could. {He} also got quiet and stopped moving, and you saw that. You can't argue somebody into having wanted it.
+* Write down what happened, just for you. Don't send it. <act>
+  ~ write it in my notes app | write it out but don't send it | I write a text and delete it | be honest with myself
+  = candor 3, limits 3; date +0; +left_alone
+  > The first four tries all have "but {he} said" in them. The fifth one says, "{He} got quiet, and I saw it, and I kept going."
+  # {He} won't ever see it, and that's fine. It isn't for {him}. You quit arguing with it.
+--
+{left_alone} LATER: You never text {him}, because {he} asked you not to. You noticed {he} didn't want to, and you kept going. You can't undo that. From now on, when somebody gets quiet, you stop.
+{texted} LATER: {He} doesn't write back. You tell a friend about it, and you say {he} told you to keep going. Your friend goes, "Okay, but did {he} seem okay?" You don't answer that. {He} did say it. But you saw {his} face, and you knew.
+END {He} didn't want to
+
+== word
+[music hopeful]
+[DATE exit]
+{cheese} > {He} goes home around one, with a grilled cheese wrapped in foil. At 1:20 {he} texts you a picture of the foil. It's empty.
+{!cheese} > {He} goes home around one. At 1:20 {he} texts you a picture of {his} own bookshelf: "i only have twelve."
+{signal} LATER: Two dates later you're kissing, and a pillow hits you in the head. You stop, and you both crack up, and then you go make pancakes.
+{!signal} LATER: Two dates later you're kissing, and {he} says, "Wait, can we stop?" You stop. Then you both go see what's in the fridge.
+END {He} knows you'll stop
+
+== blanket
+[hide coat]
+{cheese} > {He} washes {his} plate before {he} goes. {He}'s being really polite.
+{cheese} [hide plate]
+{!cheese} [show blanket hand DATE]
+{!cheese} > {He} folds up the blanket before {he} goes. {He}'s being really polite.
+DATE warm: This was really nice. I had a really nice time.
+{!cheese} [hide blanket]
+[DATE exit]
+{blamed & !sulk} LATER: {He} texts you "home!" After that it takes {him} a really long time to write back. {He} told you {he} froze up and couldn't say anything, and you told {him} {he} could've.
+{sulk & signal} LATER: You don't hear from {him} for a week, because you made {him} feel bad for stopping. Then {he} texts you a picture of a pillow. So {he} did hear that part.
+{sulk & !signal} LATER: The next week {he} has a cold, and the week after that {he}'s busy. You tell a friend you don't know what happened. But you do, kind of. You made {him} feel bad for stopping.
+{!sulk & !blamed & !signal} LATER: {He} texts you "home!" and you text back that you're glad you guys stopped. You leave it at that. On Sunday {he} asks if you wanna see a movie.
+{!sulk & !blamed & signal} LATER: {He} texts you "home!" and you text back that you're glad you guys stopped. You leave it at that. On Sunday {he} asks if you wanna see a movie, and {he} says {he}'s bringing a pillow.
+END {He} went home

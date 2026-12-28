@@ -1,0 +1,98 @@
+title: Must Be Nice
+id: quick-must-be-nice
+region: occipital
+role: sibling
+level: 1
+minutes: 2
+quick: yes
+skills: notice, empathy, repair
+cast: val
+set: backyard, golden
+notes: none
+logline: You told your sister about your vacation. She said, "Must be nice."
+before: Val's your older sister. She lives ten minutes from your mom and dad, and you live half an hour away. You've been looking forward to this trip since January.
+goal: You want to go on your trip, and you want your sister to still like you.
+principle: Take something off the list
+why: Envy usually isn't about the thing. It's about who gets to leave and who has to stay. "Tell me how I can help" sounds nice, but it gives a tired person one more job. Taking one whole thing doesn't.
+takeaway: She didn't want your vacation. She wanted somebody else to do Tuesday.
+mission: Think of the person in your family who does the driving. Take one trip this month, and only ask them what time.
+ifthen: When somebody says "must be nice" | I'll find one thing I can take off their list
+---
+
+== start
+SPARE VAL
+rude angry: Wow, really? Okay.
+huh confused: What?
+nice suspicious: Okay. What do you want?
+ask tired: I don't know, okay?
+joke annoyed: Ha ha.
+off annoyed: That's not what we're talking about.
+quiet sarcastic: Okay, great talk.
+--
+[VAL turnaway]
+VAL sarcastic: The beach for a whole week? Wow. Must be nice.
+> You two are cleaning up after Sunday dinner at your parents', and you leave on Wednesday. Your sister's driven your dad to the eye doctor three times this month. You had to hear that from your mom.
+{far_val} > You and Val haven't really been okay for a while.
+? She's got her back to you. What do you say to Val?
+* "How's Dad's eye?" <ask>
+  ~ what did the eye doctor say | is dad's eye getting better | is dad doing okay | what's going on with dad
+  = notice 2, empathy 1; val +0
+  VAL cold: You could ask him, he's right in there.
+  # You were thinking about your dad, and that's nice. She's the one who's been driving him, though, and you skipped right over that.
+* "Mom says you've taken Dad three times." <reflect>
+  ~ I heard you've been driving dad | I know you took him again | mom told me about all the driving | you've been taking dad to the eye doctor a lot
+  = notice 3, empathy 2; val +1
+  VAL surprised: She told you? I mean, yeah. Three so far.
+  # She was never going to bring it up. So you did, and you didn't say a word about the beach.
+* "Are you mad at me?" <confront>
+  ~ what's that supposed to mean | do you have a problem with that | okay, what | why'd you say it like that
+  = notice 1, empathy 0; val -2; +fight
+  VAL cold: No, I'm doing the dishes.
+  # You could tell something was up, and you were right. But now it's about you two, and she's not going to tell you the rest.
+* "Come with us. There's a pullout, and two pools." <invite>
+  ~ you should come | there's room for you | why don't you come for the weekend | you need a vacation, too
+  = notice 1, empathy 1; val +0; +tuesday
+  VAL tired: And who's gonna take Dad on Tuesday?
+  # You meant it, and there's really room. She can't just leave, though, and now you know why.
+--
+[VAL turnback]
+{!tuesday} VAL tired: Dad's got another eye thing on Tuesday, and he won't get in a cab.
+{tuesday} VAL tired: Cause he won't get in a cab.
+VAL annoyed: And don't say you're gonna help, cause you always say you're gonna help.
+?key She's looking right at you now. What do you say?
+* "You're right. I do say that." <own>
+  ~ I know, I always say that | yeah, that's fair | I'm sorry, you're right | I haven't been helping
+  = repair 2, empathy 1, notice 1; val +1
+  > She nods. She's still got him on Tuesday.
+  # That's hard to say about yourself, and she liked hearing it. It just doesn't get him to the eye doctor.
+* "I'll get him a car on Tuesday." <fix>
+  ~ I'll pay for a cab | I'll call him a car | let me get him an uber | I'll pay somebody to drive him
+  = repair 1, empathy 0, notice 0; val -1
+  VAL annoyed: I literally just said he won't get in one.
+  # You had a plan, and you'd even pay for it. But she'd just told you why that one doesn't work.
+* "I've got Tuesday. Don't argue with me." <act>
+  ~ I'll take him tuesday, what time | I'll take dad this time | I'm driving him tuesday | tuesday's mine
+  = repair 3, empathy 2, notice 2; val +2; +dad
+  VAL suspicious: Nine-fifteen, and you can't let him drive.
+  # You didn't say you'd help. You took Tuesday, and all she had to do was tell you the time.
+* "I'll take all of next month." <invite>
+  ~ I'll do it when I get back | next month's all mine | I'll do the next ones | after my trip I'll drive him every time
+  = repair 1, empathy 1, notice 1; val +0
+  VAL tired: Okay, but it's this Tuesday.
+  # That's a much bigger thing to offer, and you'd really do it. But it starts after the beach, and he has to be there in two days.
+--
+{dad & fight} -> monday
+{dad} -> movie
+
+== again
+> On Tuesday you're packing, and your mom texts you. "Val's got Dad at the eye doctor. Have fun at the beach!!"
+END Val had him on Tuesday
+
+== movie
+VAL thoughtful: You know what I'm gonna do? I'm gonna go see a movie by myself, like at ten in the morning.
+END Val went to the movies
+
+== monday
+VAL neutral: Okay, I'm gonna call you on Monday and remind you.
+> She calls on Monday. Then she calls again at eight on Tuesday.
+END She called to check

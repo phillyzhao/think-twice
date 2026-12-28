@@ -1,0 +1,338 @@
+title: You Were Wrong
+id: you-were-wrong
+region: precuneus
+role: boss
+level: 2
+minutes: 6
+skills: repair, candor, courage, judgment
+cast: farah, bram, emiko, gwen
+set: meeting, day
+notes: none
+story: Farah | 2
+logline: Another company just came out with something really good. It was Farah's idea first, and you're the one who said no.
+before: Your company makes the little machines you tap your card on at a store. Farah's the best person on your team, and she used to bring you a new idea pretty much every week. She's mostly stopped, and you never asked her why.
+goal: You want Farah to start bringing you ideas again. You'd also like to not look like an idiot in front of your boss.
+principle: Say what you did, not just that you're sorry
+why: When people rated apologies, owning what you did counted the most, and asking to be forgiven counted the least (Lewicki, 2016). "That's on me" sounds like owning it. But if you don't say what "that" is, the person you did it to still has to carry it.
+takeaway: "That's on me" is easy to say. "She had the idea and I laughed at it" is the part that counts.
+mission: Think of one idea you said no to. Go ask that person to show you the rest of it.
+ifthen: When somebody asks how something got missed, and I'm the one who missed it | I'll say what I did, in one sentence, with the other person's name in it
+---
+
+== start
+SPARE FARAH
+rude cold: Okay. Great.
+huh confused: Sorry, what?
+nice neutral: Thanks. I'm fine.
+ask neutral: I don't know. It was July.
+joke cold: Yeah. That's kind of what happened the last time.
+off confused: Sorry, are we talking about the card reader?
+quiet neutral: Okay, so... nothing?
+--
+[sound tv]
+[FARAH sit]
+[EMIKO sit]
+[BRAM sit]
+BRAM excited: Wow. I mean, nobody could've seen that coming, right?
+> It's an ad for a card reader that still works when the internet's out. You just watched it with your team, and Bram's.
+(close FARAH)
+> Farah pitched you that in July. On slide five you said, "Who even loses their internet?" Nobody's looking at her now but you.
+{the_prayer_room:lost_room} > She hasn't asked you for anything since that thing with the room.
+{the_prayer_room:kept_room} > She got you a coffee on her way in this morning. That was before anybody saw the ad.
+{the_prayer_room:bumped_room} > She came by your desk this morning to ask if the little room's free today. You said you'd check.
+GUT agree with Bram | say it was you | say it was Farah | change the subject
+? Bram just said nobody could've seen it coming. Farah's looking at the screen. What do you say?
+* "Um, I should've. I had it right in front of me in July, and I said no." <own>
+  ~ I missed it, that's on me | I saw this in july and passed | that was my mistake | I turned this down last summer | I should have seen it
+  = candor 2, courage 1; farah -1; +mine
+  BRAM surprised: Wait, you had this in July?
+  > He looks kind of impressed. Farah looks at the table.
+  # You owned up, in front of everybody. But you left out whose it was, so now Bram thinks the idea was yours.
+* "Farah did. She pitched us that exact thing in July." <honest>
+  ~ farah did, she pitched it in july | farah called this in july | farah had this idea | that was farah's idea and I said no | she pitched this and I turned it down | actually farah had it
+  = candor 3, courage 2; farah +2; +named
+  BRAM embarrassed: Okay, well, I mean...
+  # It's the thing nobody was saying. Now nobody in there can act like they don't know whose idea it was.
+* "Wait, how does it do that with no internet?" <ask>
+  ~ wait how does that work | how can it work offline | what happens to the card then | play it again | that's cool, how
+  = notice 2, judgment 1; farah +0; +how
+  FARAH neutral: It saves the card, and then it sends it when the internet's back.
+  BRAM surprised: Wait, how do you know that?
+  # It was a real question, and she knew the answer. You just let her be the one to tell everybody why.
+* "So how fast can we catch up?" <fix>
+  ~ let's focus on what's next | what's our plan | we need to move quickly | ok how do we catch up | how fast can we build one
+  = judgment 2; farah -1
+  FARAH neutral: Catch up. Okay.
+  # That's a good question. But nobody's said whose idea it was yet, and she was waiting to see if you would.
+--
+
+== slides
+{named} FARAH neutral: I had fourteen slides, and you stopped me on, like, the fifth one.
+{how} FARAH neutral: Cause I pitched it. In July. I had fourteen slides, and we got to, like, the fifth one.
+{!named & !how} FARAH neutral: Sorry, can I just add something? I did pitch this in July, and you stopped me on, like, the fifth slide.
+FARAH neutral: And on the next one I was gonna show you one that worked. Like, I'd already built it.
+> You never knew that. She had it with her that day, in her bag. And you remember that meeting. It was just your team and Bram's, same as today, and you'd stopped following her around slide three.
+? She'd already built one that worked, and you stopped her one slide too early. What do you say?
+* "I was kind of showing off. Hollis was in there, and I wanted him to laugh." <lie>
+  ~ I wanted to look good in front of hollis | I was trying to impress everybody | I was being a jerk | I was playing to the room
+  = candor 1; farah -2; +showoff
+  FARAH cold: Hollis wasn't there.
+  # It sounds like you're being really hard on yourself. It just isn't what happened, and she was there.
+* "Emiko, can you read out what I said? Like, exactly?" <ask>
+  ~ read me what I said | emiko, what do the notes say | I want to hear how I put it | emiko what did I actually say | read it back to me
+  = courage 2, candor 1; farah +1; +minutes
+  EMIKO nervous: Um, it says, "Who even loses their internet?" And then somebody put "laughter," in brackets.
+  # You had to hear it out loud, in front of the same people who laughed, and that's not easy. Farah had to hear it again, too, though.
+* "Do you still have it? Like, the one that works?" <ask>
+  ~ do you still have it | can I see the working one | where is it now | is it here
+  = notice 1, judgment 1; farah -1; +still_got
+  FARAH suspicious: Why? Cause now there's an ad for it?
+  # You do want to see it, and you should. But she was telling you about July, and you went right to the part you can use.
+* "I was kind of lost by, like, slide three. So I made a joke." <own>
+  ~ I didn't get it, that's why I made the joke | I didn't get it and I covered it with a joke | I laughed it off because I was lost | I was too proud to say I didn't follow | I should've just asked you | I didn't understand it
+  = repair 3, candor 2; farah +3; +joke
+  > Farah finally looks at you.
+  FARAH thoughtful: I thought you hated it. I didn't know you just didn't get it.
+  # All this time she thought you hated it. What really happened is kind of dumb, and you told her anyway.
+--
+{joke} BRAM embarrassed: Yeah, but I laughed. Like, I laughed pretty hard.
+{minutes} BRAM hurt: Because you were being funny!
+{!joke & !minutes} BRAM guilty: To be fair, it did sound kind of crazy back then. I feel like anybody would've said no.
+
+== boss
+[sound door]
+[GWEN enter]
+SPARE GWEN
+rude stern: Excuse me?
+huh stern: What?
+nice tired: Thanks, but I still need something to tell Hollis.
+ask stern: I'm asking you.
+joke stern: That's not funny. He's waiting for me to call him back.
+off stern: Okay, but how did we miss it?
+quiet stern: Somebody say something.
+--
+GWEN stern: Okay, did everybody see that ad? Hollis just called me, and he wants to know how we missed it.
+> Gwen's your boss, and Hollis is hers. She's got a pen in her hand.
+{mine} EMIKO nervous: Um, right now it says you had it in July.
+{joke} > Farah's still looking at you.
+?key Gwen's asking how your company missed this. Farah, Bram and Emiko were all just talking about it. What do you tell her?
+* "Yeah, I missed it. You can tell him that." <own>
+  ~ blame me | I take full responsibility | it's my fault, I run this team | that's on me | I'll take the hit
+  = courage 2, candor 1; farah -2, gwen +1; +vague
+  GWEN warm: Okay. I appreciate that.
+  > She writes something down. It isn't Farah's name.
+  # It sounds like you're owning all of it, and that took some guts. But you never said Farah had it, so now your boss thinks nobody did.
+* "Um, can I tell you in your office? It's kind of a long story." <deflect>
+  ~ let's talk about it in private | I'll fill you in later | not in front of everybody | can we do this after | we considered it, I'll explain
+  = judgment 1; farah -3; +office
+  GWEN neutral: Okay. Ten minutes.
+  > Farah closes her laptop.
+  # You'd probably tell Gwen the truth in there. But three people just watched you ask for a door first.
+* "So Farah had it in July, and I laughed at it." <honest>
+  ~ farah had it and I turned it down | I'm the one who said no to it | she brought it to me and I laughed | it was farah's idea and I killed it | I told farah no
+  = candor 3, repair 3; farah +3, gwen -1; +straight
+  GWEN stern: You said no to this?
+  YOU: Yeah.
+  GWEN tired: Okay. I have to go tell him that, you know that, right?
+  # It's got her name in it, and it's got what you did. It's also going to cost you something with Hollis.
+* "So Farah brought it to us in July, and we passed." <honest>
+  ~ we had something like this | it came up in july and we passed | farah pitched it and we turned it down | the team had it, we said no | farah had something close to this
+  = candor 2; farah -2; +handed
+  GWEN stern: Who's we?
+  > It gets really quiet. You're about to say it.
+  FARAH neutral: Um. It just wasn't the right time, I guess.
+  # You gave her the credit, right away. But you said "we," and when Gwen asked who, Farah covered for you before you got it out.
+--
+[GWEN exit]
+{straight} BRAM shocked: You didn't have to tell her about the joke.
+{vague} FARAH cold: You missed it?
+{vague} > You don't really have an answer for that, not with everybody standing there.
+{handed} EMIKO neutral: Should I write down that it was all of us?
+{handed} > Farah doesn't say anything.
+{office} EMIKO confused: Um, so what do I write down?
+{office} -> hall
+
+== others
+> People start packing up. Emiko doesn't.
+EMIKO nervous: Um, do you want the other ones, too?
+YOU: What other ones?
+EMIKO neutral: The other stuff you said no to. I read all the old notes when I started, and there's thirteen of them.
+[show bag hand FARAH]
+> Everybody stops packing up. Farah's got her bag open on her lap. Nobody's told her what happens with hers yet.
+?9 Emiko's got a list of thirteen more ideas you said no to. What do you say?
+* "Okay, read them to me. Like, all thirteen." <stay>
+  ~ I want to hear every one | go ahead, read the list | let's go through them right now | tell me all of them
+  = courage 2; farah -1; +read_all
+  > She reads them. Number nine is about the boxes.
+  BRAM amused: Oh, like when I wanted to make all the boxes blue? Yeah, that was me.
+  > It takes twenty-five minutes, and this time nobody laughs.
+  # That took some guts, and you kind of needed to hear it. But Farah sat there with her bag open and listened to twelve other ones.
+*! "Send it to me. I'll have answers by Friday." <withdraw>
+  ~ put it in my inbox | maybe later | send it to me, I'll look later | when things calm down | I'll go through it this weekend
+  = judgment 1; farah -1; +by_friday
+  > She writes down "Friday." Then she puts a question mark.
+  # You gave them a day, and you might really do it. But nobody in there would bet on it, and you wouldn't either.
+* "Um, not today, Emiko. One at a time." <refuse>
+  ~ later, let's finish farah's first | one thing at a time | let's talk about those another day | not right now, farah's first | not now
+  = perspective 3, judgment 2; farah +2; +hers_first
+  EMIKO neutral: Okay. Um, Thursday?
+  YOU: Thursday's good. Today's Farah's.
+  # You put it off, and it's the right call. You've got one person sitting there who's been waiting since July.
+* "Can we put them up on the wall, with like a date next to each one?" <act>
+  ~ let's look at every one again | put the list up where everyone can see it | yes, and we'll revisit them all | print it and put it on the wall | yeah put them all up with dates
+  = judgment 3; farah +0; +wall
+  EMIKO surprised: On the actual wall?
+  # If there's a date next to it, somebody has to look at it, and that's a good system. But a minute ago this was about Farah's, and now hers is one of fourteen.
+--
+[BRAM exit]
+[EMIKO exit]
+{!still_got} > Everybody leaves except Farah. She's looking at something in her bag, and she's not taking it out.
+{still_got} > Everybody leaves except Farah. She hasn't let go of that bag since you asked if she still had it.
+-> now
+
+== hall
+[set hallway day]
+[show bag hand FARAH]
+> The meeting's over about two minutes later, and Farah's the first one out the door. You catch up with her by the water cooler. She's got one hand in her bag, and she's not taking it out.
+
+== now
+(close FARAH)
+SPARE FARAH
+rude cold: Okay. Great.
+huh confused: Sorry, what?
+nice neutral: Thanks. I'm fine.
+ask neutral: I don't know. It was July.
+joke cold: Yeah. That's kind of what happened the last time.
+off confused: Sorry, are we talking about the card reader?
+quiet neutral: Okay, so... nothing?
+--
+[show bag hand FARAH]
+{read_all} FARAH neutral: Six of those were mine, by the way.
+{wall} FARAH neutral: So am I number one, or number fourteen?
+{the_prayer_room:kept_room} FARAH neutral: I've got the room at one, so I've got, like, ten minutes.
+{the_prayer_room:lost_room} FARAH neutral: I gotta be up on four at one, so I've got, like, five minutes.
+{the_prayer_room:bumped_room} FARAH neutral: Did you find out if the room's free at one?
+{the_prayer_room:bumped_room} YOU: Not yet. I'll check.
+{straight} FARAH suspicious: Okay, so what do you want me to do about it now?
+{!straight} FARAH cold: Okay, so what do you want me to do about it now?
+? It's just you and Farah. What do you say?
+* "Okay, so how many people, and how long?" <ask>
+  ~ tell me what it takes | what do you need from me to build it | who and how long | what do you need | what would it take to do it right
+  = repair 2, judgment 2; farah +2; +gave
+  {straight} FARAH hopeful: Emiko, and like six months. And I don't want everybody asking me how it's going the whole time.
+  {!straight & !handed} FARAH neutral: Emiko, and six months. And you tell Gwen I had it.
+  {handed} FARAH neutral: Emiko, and six months. And you tell Gwen it wasn't me who said no.
+  > You say yes to all of it.
+  # You gave her a person and six months, and that's real. You still haven't looked at the thing, though, and it's right there.
+* "So what's in the bag?" <ask>
+  ~ is it in there | can I see it | show me the one you built | can you show me slide six | I want to see the rest of it | can you show me the rest
+  = repair 3, judgment 2; farah +3; +six
+  {straight} FARAH suspicious: Slide six.
+  {!straight} FARAH cold: Slide six. Why, cause there's an ad for it now?
+  YOU: Can I see it?
+  # She's had it with her since July, and nobody ever asked. It doesn't fix it. It's just where you stopped her.
+* "It's yours. You can have whoever you want, and you've got till March." <act>
+  ~ I'm giving you the project now | you'll lead it, but we have to hurry | take it and run with it | it's yours now | it's your project, we need it fast
+  = judgment 1, candor 1; farah -1; +rush
+  FARAH thoughtful: So now it's urgent? Because, like, everybody was laughing about it in July.
+  # It's good that you gave it to her. But it's only late because of you, and she's the one who has to hurry.
+* "Whatever you want. Like, you tell me, and I'll do it." <comply>
+  ~ it's up to you | what do you want to happen | you decide | I'll do anything you say | your call
+  = candor 1; farah -1; +blank
+  FARAH tired: I don't know. I'm not the one who said no.
+  # You meant that, and it sounds generous. But she asked you what happens now, and you gave the question right back to her.
+--
+{six & straight & !showoff} -> finish
+{gave & straight} -> hers
+{six & straight} -> hers
+{six & !office} -> emailed
+{gave & !office} -> emailed
+{rush & straight} -> hers
+-> good
+
+== finish
+[set meeting day]
+[music hopeful]
+[FARAH stand]
+[show bag table]
+> She takes it out. It's a card reader with tape around it, and she sets it down on the table.
+FARAH nervous: Um, can you turn off your wifi?
+> You turn it off. She taps your card on the thing.
+[sound register]
+> It beeps.
+FARAH proud: So that's slide six.
+{joke} [BRAM enter]
+{joke} BRAM thoughtful: Wait, this is really good. And I laughed at this!
+{joke} FARAH warm: And if there's anything you don't get, just stop me, okay?
+{minutes} [EMIKO enter]
+{minutes} EMIKO neutral: No laughing so far. I'm writing that down.
+{wall} > Through the glass you can see Emiko taping a list up on the wall.
+{hers_first} [show phone table]
+{hers_first} > Your phone buzzes. It's Emiko, putting the other thirteen on your calendar for Thursday.
+{the_prayer_room:kept_room} > At one she goes to pray, and at 1:15 she's back, and she picks up at slide nine.
+> Around slide eleven you think of a joke. You don't say it.
+[remember hers]
+LATER: She gets Emiko, and she gets until the summer. Gwen says Hollis wants to talk to you tomorrow, and it isn't going to be fun.
+END You let her finish
+
+== hers
+[set office day]
+[FARAH sit]
+{rush} [show calendar wall]
+{rush} > She takes it. She circles March on her calendar, and she's still at her desk at nine that night.
+{gave} > She takes it. She clears off her desk, and Emiko moves over next to her.
+{six} [show bag hand FARAH]
+{six} > She zips up the bag and says maybe later. You tell her the project's hers if she still wants it, and by three o'clock Emiko's moved over next to her.
+{showoff} FARAH neutral: I'll just send you the slides, if that's okay. You can show them to Hollis.
+{gave & !showoff} FARAH neutral: I'm not gonna show you till it's done, though. Is that okay?
+{gave & !showoff} YOU: Yeah. That's okay.
+{rush & !showoff} FARAH tired: It's fine. I'd rather it was me than somebody else.
+{wall} [show papers wall]
+{wall} > The list's up on the wall, with the dates.
+{wall} [BRAM enter]
+{wall} BRAM proud: I wanted to make all the boxes blue, remember? That one's September second, so everybody get ready.
+{minutes} > Emiko's notes from today go out to everybody. This time it says who said no.
+[remember hers]
+LATER: Hollis calls you in the next morning, and it's about as bad as you thought. When you get back there's a sticky note on your screen. "Thanks for telling Gwen."
+END She got her project back
+
+== emailed
+[set office day]
+> That afternoon Gwen's notes go to the whole department.
+{vague} > They say your team missed it, and that you took responsibility. They don't say anything about Farah.
+{handed} > They say Farah had a similar idea last summer, and that she didn't think the time was right.
+[FARAH enter]
+FARAH neutral: So this isn't what happened.
+{gave} > You were going to go tell Gwen. The notes went out first.
+{gave} FARAH neutral: I'll still build it. I want to. I just wanted you to know I read it.
+{six} FARAH neutral: I'll show you slide six some other time. I kind of don't feel like it today.
+[remember hers]
+{wall} LATER: Emiko puts the other thirteen up on the wall, with the dates. She asks Farah if hers should go up there, too, and Farah says don't bother.
+{!wall} LATER: She builds it, and it's good. In the meetings, when you ask if anybody has anything, she looks at her laptop.
+END That's not what happened
+
+== good
+[set meeting day]
+[FARAH sit]
+[EMIKO sit]
+[BRAM sit]
+> It's the next Monday, same meeting.
+{mine & vague} > The notes from last week say you had the idea in July. Nobody's corrected them.
+{office} > The notes from last week say, "To be discussed." You did tell Gwen all of it, in her office, with the door shut. Farah doesn't know that.
+{rush} > Farah has until March. There are bags under her eyes already.
+{gave} > Farah and Emiko start on the card reader on Wednesday.
+{six} > You asked to see slide six. She said she'd email it to you, and she hasn't.
+{blank} > You told her you'd do whatever she wants. She hasn't come back with anything.
+{read_all} > Nobody's said a word about those thirteen since you heard them.
+{wall} [show papers wall]
+{wall} > The list is up on the wall. Farah sat down with her back to it.
+{by_friday} > You said you'd get back to everybody by Friday. It's Monday.
+YOU: Okay, anybody have anything new?
+BRAM excited: What if the boxes were blue?
+EMIKO neutral: Um, that one's already on the list.
+{office} > She's got a list of everything you've ever said no to. It's the first you've heard of it.
+> Farah's got her laptop open. You can see that she's got something on there, with pictures.
+FARAH warm: Nope. I'm good.
+[remember stopped]
+LATER: On the way out you ask her what that was, on her laptop. "Oh, it's nothing," she says, and she closes it.
+END She had something, and she didn't show you

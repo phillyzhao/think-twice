@@ -1,0 +1,154 @@
+? Somebody's waving at you two from the front steps, so you've got about ten seconds. What do you say?
+1 ~ it just came out | i didn't mean to tell him | i tell dev everything, you know that
+2 ~ I'm so sorry. I told him, I shouldn't have. | im sorry babe my bad | That's on me. You told me something private and I passed it along. I'll fix it with Dev before he says it to anybody else. | I messed up. I told Dev. I'm sorry. | shit. i told him. my bad | I'm so sorry. I didn't think he'd say anything. | That was me, I told him Wednesday, and I had no right to. I'll catch him the second we get in and tell him to keep it to himself. | You're right to be mad. That was yours to tell. | I'm really sorry. I told him, and I shouldn't have. | omg im so sry ill fix it | i'm sorry | i messed up | you told me in private and i told him
+3 ~ can we not right now | it's oscar's day | let's not do this here
+4 ~ can we talk after the cake | meet me by the coats later | let's find ten minutes tonight, just us
+REMY suspicious: After what? We're gonna be here till midnight.
+~ Let's talk about it after, okay? | I messed up. We've got ten seconds, but I want to talk about it for real after. | let's talk after | can we talk about it later tonight | we'll talk about it for real after this
+REMY hurt: So talk to me! Not Dev!
+~ I was just freaking out and needed to talk to somebody. | Yeah, I told him. I needed to talk to somebody. | i needed to talk to somebody | i was freaking out | i had to tell somebody
+REMY tired: He already knows! What's that gonna do?
+~ I'll tell Dev to keep his mouth shut. | I'll text him right now to shut his mouth. | Do you want me to tell him to keep it to himself? | i'll talk to dev | i'll tell him to keep quiet | i'll text dev right now | i'm gonna kill dev
+* {He} lets you take {his} hand for about a second, and then {he} pulls it back.
+~ reach over and take her hand | take her hand before we get out | i grab her hand before she gets out of the car | hold {his} hand | grab {his} hand | reach for {his} hand
+REMY cold: We can't. They already saw us.
+~ Do you wanna sit here a few more minutes? | Want to skip the ceremony and sit in the car eating fries instead? | can we stay in the car a minute | let's just go home | let's skip it
+REMY pained: I don't know! That's why I didn't want anybody to know yet!
+~ Are you thinking you don't wanna do it anymore? | do you still want to quit | are you gonna do it | did you decide yet
+REMY cold: I told one person. One. And it was you.
+~ I didn't tell him anything, he must've heard it somewhere else. | it wasn't me | i didn't tell him | maybe he heard it from somebody else
+REMY tired: That's nice. You still told Dev.
+~ I love you, and whatever you decide, I'm behind you. | i love you | i support you | whatever you want to do is fine with me
+REMY anxious: Oh my god. I don't know. Oscar knows everybody.
+~ Who else is going to be in there that knows you from school? | is anybody from your school here | who else is coming | who else knows
+
+? Dev just told two of Remy's coworkers that {he}'s quitting. What do you do?
+1 ~ Say he's kidding, Dev's had a few. | Laugh it off and change the subject to Pilar. | I'd say Dev's already two drinks in and doesn't know what he's talking about. Then I'd steer him to the bar and tell him to zip it. | I laugh and say Dev's drunk, Remy's not going anywhere. | he's drunk, ignore him | laugh it off | he's joking
+2 ~ Whoa, no, that's my cousin who's quitting, he's got it all mixed up. Dev, come with me, I need you. | Say he's mixed up, it's my cousin who's quitting. | I say it's my cousin who's quitting teaching, he mixed it up. | that was my cousin | he means my cousin | wrong person, dev, it's my cousin
+3 ~ go get some water, dev | dev, go away, and take remy's hand | tell dev to get water and go to remy
+4 ~ Pull Dev away and take him outside. | pull dev aside rn | take Dev by the arm and walk him outside | I pull Dev aside and quietly tell him to drop it right now. | grab dev by the arm and walk him outside | take dev outside | drag him out of here | get him away from there
+5 ~ Look down at my shoes and hope they didn't hear. | I don't say anything, it'll only make it a bigger deal. | don't say anything | look at the floor | pretend i didn't hear it
+DEV drunk: What? I'm being supportive!
+~ shut up dev | Dev, shut up. That's not yours to announce. | dev shut up lol wrong person | shut up, dev | stop talking | dude, stop | dev, that was private
+DEV drunk: To Oscar and Pilar! And to Remy!
+~ Jump in loud and change the subject. | Hey, everybody, let's keep the focus on Oscar and Pilar tonight. | change the subject | let's toast oscar and pilar | today's about oscar
+* You get in there. Dev moves over a little, and the two teachers are still looking at Remy.
+~ step between Dev and the teachers | Get his arm off Remy and stand next to her so she's not alone. | get in between them | get his arm off remy | go stand next to remy
+* "We eat here all the time," one of the teachers says. She's still looking at Remy.
+~ Ask the teachers how they know Oscar, to get them off it. | ask the teachers something | talk to the teachers | how do you two know oscar
+DEV confused: What idea? The teaching thing?
+~ Dev, where'd you get that idea? | who told you that | where'd you hear that | what are you talking about, dev
+DEV drunk: Like three! I'm totally fine!
+~ How many drinks has Dev had? | how much did you drink | are you drunk | how many have you had
+
+? "What if I just do the same thing again?" he says, and there are forty people out there. What do you say?
+1 ~ ur gonna be fine man | dude ur good. she picked u | You'll be okay. You really will. | Pilar loves you, and you're gonna be great. | dude ur gonna be fine, shes waiting | you're gonna be great | she loves you | it'll be fine, man
+2 ~ what's different this time | what do you do now that you didn't do then | how are you different with pilar
+3 ~ Being scared means you care about not messing it up. | It's normal to be scared. You care this much because you want it to work. | it's just nerves | everybody gets scared | it's cold feet
+4 ~ Then you'll get really good food at your third one. | at least the food's good | then you'll be a bad husband with good lamb | make a joke
+OSCAR anxious: How do you know? I feel like the same guy.
+~ You're not the same guy you were. | You know you were bad at it, and that's more than you knew back then. Talk to her when it gets hard. You want this, right? | You're not the same guy you were then. Do you love her? | Nine years taught you something, or you wouldn't be hiding by a door worrying about it. Pilar's out there, and she knows what she's signing up for. | You're not the same guy you were. You're scared because you care this time. | you're not the same guy | you've changed | you learned from it | you're different now
+OSCAR anxious: Of course I do! I did the last time, too!
+~ Do you love her? Cause that's a good start. | Don't marry her because people are waiting. Do you want to? | do you love her | do you want to marry her | do you wanna do this
+OSCAR sad: I was always in here. Like, every night. She ate dinner by herself.
+~ What did you do wrong last time, do you think? | What do you think you did wrong last time? | What was it you did wrong last time? Because you can do that one thing different. | what did you do wrong | what happened last time | why were you bad at it
+OSCAR annoyed: Oh, just don't be bad at it? Great. Thanks.
+~ Then don't be bad at it this time. Get out there. | then don't do it again | just be better this time | get out there
+* He holds on to the apron with both hands. "Not yet," he says.
+~ Take off the apron, drink some water, and we'll walk out together. | hand him the program and take his apron off him | i take the apron off him and straighten his tie | take his apron off | come on, let's go out there | take that thing off
+* You stand there with him for a second. The music starts again out there, and then it stops.
+~ lean on the door next to him | stand there with him | don't say anything | put a hand on his shoulder
+OSCAR anxious: No, I'm sure about Pilar. It's me I'm worried about.
+~ Then don't go out there if you're not sure. | then don't do it | are you sure about this | you don't have to go out there
+OSCAR afraid: No! I can't tell her that, she's already in the dress!
+~ Does she know you're scared? | does pilar know | did you tell her that | go tell pilar you're scared
+OSCAR embarrassed: Somebody's gotta watch the lamb.
+~ What's with the apron, are you cooking at your own wedding? | why are you wearing an apron | are you cooking right now | what are you doing in here
+OSCAR confused: Wait, what'd you do to Remy?
+~ I tell him about how I just screwed up with Remy, and what not to do. | i messed up with remy | remy's mad at me | remy and i are fighting
+
+? {He}'s talking to Oscar, but {he}'s looking at you. What do you say?
+1 ~ I know I screwed up. Can we not do it in Oscar's kitchen? | not here | let's get him out there first | can we do this later, he's getting married
+2 ~ I mess that up too. I told the wrong person. | yeah shes right oscar. im learning that rn | i'm bad at that too | i do that too | i should've done that
+3 ~ whatever you do, don't tell dev | dev can't keep a secret | make a joke about dev
+4 ~ She's right. Tell her when you're scared. | She's right. You tell her first, even the scary stuff. | Oscar, she's right. Tell Pilar you're scared, she'd rather hear it from you. | {he}'s right | listen to remy | that's good advice | we should both do that
+OSCAR confused: Wait, what happened? Are you two okay?
+~ I'm sorry, Remy. | She's right. I did the opposite, I got scared and told my buddy instead of the person it was about. Don't do that. | She's right, man, I had something scaring me the other night and I took it to my buddy instead of her. Don't do that, go tell Pilar. | You're right. I told Dev and I should've talked to you first. I'm sorry. | i'm sorry, remy | i told dev and not you | i should've come to you
+OSCAR nervous: What, right now? Before the whole thing?
+~ Just go tell Pilar what you told us. | ya tell her not us | Oscar, tell Pilar you're scared, today, before you walk out there. | go tell pilar | tell her, not us | tell her you're scared
+* {He} looks at you for another second, and then {he} looks back at Oscar.
+~ look right back at her and nod | yeah... she got me there | i look at her and nod | nod | look at {him} | don't say anything | you got me
+REMY tired: Can we not do this in front of Oscar?
+~ What are you scared of, Remy? | Remy, can we talk about this tonight, just us? | what are you scared of | can we talk later, just us | are you talking to me
+OSCAR anxious: No! She thinks I'm checking on the lamb!
+~ Oscar, does Pilar know you're freaking out? | does pilar know you're scared | did you tell pilar | where does pilar think you are
+* {He} lets you hold {his} hand. {He}'s still looking right at you.
+~ reach for Remy's hand | hold {his} hand | take remy's hand | grab {his} hand
+REMY cold: Oh, is it?
+~ Some stuff you tell a friend first, that's normal. | it's normal to tell a friend | sometimes you need to talk to a friend first | what's wrong with telling a friend
+OSCAR anxious: That's what I'm worried about!
+~ Everybody messes up sometimes, what matters is that you keep trying. | everybody messes up | nobody's perfect | you're gonna make mistakes
+OSCAR afraid: No, no, no, don't get her! She can't see me like this!
+~ I go get Pilar so he can tell her through the door. | i'll go get pilar | let's bring her in here | want me to get her
+
+? "It's weird, right?" she says. What do you tell her?
+1 ~ It's sweet, but maybe give it to them later. | I think it's really generous. Maybe wait till after they're married so it doesn't throw him off right now. I'll help you carry it then. | help her pull the blanket back over it | It's a little weird for your ex to show up with a sign, but it's a good weird. I'd hang onto it till after they say I do. | Yeah, it's pretty weird. Put it back in the van. | Maybe give it to them after, so it doesn't turn into a thing in the middle of the wedding. | i help her put the blanket back over it | maybe not tonight | put it back in the van | i'd wait till later
+2 ~ So is it, like, a present, or are you still kinda mad at him? | are you still mad at him
+3 ~ Let me help you carry it, we'll give it to them after the vows. | do it after the vows | show everybody | give it to them at the party
+4 ~ show pilar first | give it to pilar | let pilar decide
+WOMAN nervous: Okay, but is it nice, or is it like, oh my god, why is she here?
+~ It's not weird, it's really nice. | not weird its nice | It's not weird. It's a kind thing to do. | not weird its sweet | Um, I think it's nice. | That's really generous of you. Not a lot of people could do that. | It's not weird. It's really sweet, and I think she'd like it. | I think it shows you've really got a good heart. | it's not weird | it's really nice | that's so sweet | that's really generous
+WOMAN nervous: See, I knew it. I knew it was weird.
+~ It's kind of a lot, but it's a nice kind. | Eleven hundred bucks? Yeah, it's weird. It's also awesome. | It's a little weird, yeah. Do it anyway. | lol little weird but in a good way | it's a little weird | kind of weird, but good | yeah, it's a lot
+WOMAN nervous: You think so? What if she hates it?
+~ Pilar's gonna love it. | pilar will love it | she's gonna like it | she'll be so happy
+WOMAN nervous: No! I didn't tell anybody. I just showed up.
+~ Does Oscar know you're doing this? | does oscar know | who knows about this | did you tell anybody
+* You help her stand it up straight, and you both take a step back and look at it. It's a really nice sign.
+~ help her lean it against the van and take a good look | look at the sign | help her with it | help her stand it up
+WOMAN nervous: I'm fine! I'm totally fine. I just don't know what to do with it.
+~ Why tonight? Are you okay with all this? | Are you okay with all this, though? | are you okay with this | why are you doing this | are you alright
+
+? You've got maybe four minutes before somebody comes looking for you. Why did you tell Dev?
+1 ~ i was drunk | i had a couple beers | we were drinking
+2 ~ i was proud of you | i thought it was brave | i was bragging about you
+3 ~ I was scared about money and I didn't wanna scare you. | I told you we'd be fine and then I lay there doing math. I didn't wanna say I was scared to you, so I said it to him. That was wrong. | Because I was scared, and I went to the wrong person first. | I lay there till four doing math and I didn't wanna wake you up and sound like I was taking it back. So I dumped it on Dev, and that was wrong. | I was scared about money and I needed to say it to somebody. It should've been you. | I didn't want you to see me freaking out right after I said we'd be fine. | i was freaking out abt money tbh | i was scared about the money | i was worried how we'd pay for it | i got scared and i didn't tell you
+4 ~ i couldn't sleep and i needed to talk | you were asleep | i had to tell somebody
+5 ~ i didn't know it was a secret | you never told me not to | you should've said something
+REMY hurt: About what? What were you so freaked out about?
+~ I panicked. There's no good reason. | i freaked out sorry | idk i panicked | i panicked | i freaked out | i don't know, i just panicked
+REMY hurt: Okay, but why this? You could've told him anything else.
+~ Because I tell him everything, and I shouldn't have told him that. | Because I tell him everything, and I didn't think about whose it was. | i tell him everything | he's my best friend | i always talk to dev
+REMY tired: I know you're sorry. I'm asking you why.
+~ I'm sorry. It wasn't mine to tell. | I'm sorry. I shouldn't have. | You trusted me with it first, and I didn't take care of it. I'm sorry. | I'm really sorry, I never wanted to hurt you. | i'm sorry | i shouldn't have | it was wrong | i never wanted to hurt you
+REMY cold: It's a big deal to me.
+~ I don't know, it just slipped out. It's not a big deal. | it's not a big deal | it just slipped out | you're making this too big
+REMY hurt: I haven't decided anything yet! Now everybody's gonna be asking me about it!
+~ Did you want me to not tell anybody at all? | Why didn't you want anybody to know? | why was it a secret | i can't tell anybody anything | why don't you want people to know
+REMY sad: I just wanted you to know. Like, just you.
+~ What did you need from me that night? | what did you want from me | what did you need | what should i have done
+REMY tired: That's not what I asked you.
+~ I'll tell him and the teachers to drop it, and next time I ask you first. | I'm gonna tell you something I haven't told anybody, so we're even. | i'll fix it | i won't do it again | i'll talk to dev | i'll tell you one of my secrets
+REMY tired: I don't know. Can we do one thing at a time?
+~ Do you still want to quit? | do you still want to quit | are you really gonna quit | what are you gonna do about school
+* You close the door. It's pretty dark in there, and {he}'s still waiting for you to say something.
+~ close the closet door behind us | step into the closet and shut the door | i shut the closet door and hand her the bow tie so she laughs | shut the door | close the closet | go in and close the door
+
+? "You said we'd be fine," {he} says. What do you say?
+1 ~ i always say that | i just say that | it's a habit
+2 ~ I didn't wanna make it about money when you were crying. | i know. i didnt wanna freak u out | you were crying | i didn't want to make it worse | i wanted you to sleep
+3 ~ I'm sorry. I should've told you I was worried. | I wanted it to be true when I said it. Then I started doing math and got scared. I still want you to quit if you need to. | I said it because I wanted it to be true. I should've told you I was worried. | I didn't know if we'd be fine. I still don't. | I did say that, and I meant I want you to do it if you need to. Then I started adding it up and got scared, and I hid it instead of telling you. | I wanted it to be true. I didn't know if it was, and I didn't want to scare you. | I said it too fast. I should've said I'm scared, but let's figure it out. | ik i said that. i was scared | i don't know if we will | i was scared too | i didn't know if it was true
+4 ~ what was i supposed to say | what did you want me to say | what should i have said
+5 ~ We will be fine. I just got scared. | we will i just panicked | We're gonna be okay, and you don't have to stay somewhere that makes you cry. | We will be fine, I still mean it. | we will be fine | it's gonna be okay | i promise we'll be fine
+REMY hurt: So you didn't know! You could've said you didn't know!
+~ I meant it, I just didn't know how yet. | I'm sorry. I didn't know what else to say. | i meant it, i just don't know how | i was gonna figure it out | i thought i'd come up with something | i didn't know what else to say
+REMY tired: Not tonight. I can't look at numbers tonight.
+~ Can we sit down and go over the numbers together tomorrow? | Let's sit down tomorrow with the bank stuff and figure it out together. | How much do you have saved in your school account, if we add it up together? | Let's sit in the car and do the math together right now. | let's do the math together | let's look at our money | let's figure it out tomorrow
+* {He} lets you. {He}'s still waiting for you to say something, though.
+~ hold her hand in between the coats | hold her and don't let go for a while | i hold both her hands there by the coats | hold {his} hand | hug {him} | hold {him}
+REMY pained: I don't know! You said we'd be fine, so I was really thinking about it!
+~ Do you still want to quit, after all this? | do you still want to quit | so are you gonna quit | what do you want to do
+REMY tired: I know you do. I just want you to tell me stuff.
+~ I just want you to be happy, whatever it takes. | i just want you to be happy | i'll do whatever it takes | i want what's best for you
+REMY hurt: No! It sounded like you totally meant it!
+~ Did it sound like I didn't mean it? | did you believe me | could you tell i was lying | did i sound like i meant it

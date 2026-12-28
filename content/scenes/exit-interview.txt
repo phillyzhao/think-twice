@@ -1,0 +1,314 @@
+title: Exit Interview
+id: exit-interview
+region: auditory
+role: boss
+level: 2
+minutes: 6
+skills: calm, perspective, courage, repair
+cast: farah, emiko, man(Doug: suit gray)
+set: cafe, day
+notes: none
+story: Farah | 5
+logline: Farah was your best person, and she doesn't work for you anymore. So now she can tell you what it was really like.
+before: Farah used to be on your team. When she left, she told HR she just got a better offer. Since then two more people have quit, and they said the exact same thing. So you asked her to meet you for tea and tell you the real reason.
+goal: You want to find out why people keep leaving, even if the reason is you.
+principle: Ask for the rest of it
+why: People are careful about what they tell their boss, and they're still careful after they leave. Asking works better than guessing what somebody thinks (Eyal, 2018). If you start defending yourself, even if you're right, they stop talking.
+takeaway: People tell you a small thing first, to see how you take it.
+mission: Ask somebody who knows you well what you're like when you're stressed. Say thank you, and don't say anything else.
+ifthen: When I'm twenty feet away from somebody who's dealing with something alone | I'll walk over and stand next to them
+---
+
+== start
+SPARE FARAH
+rude cold: Okay. I can also just go.
+huh confused: Sorry, what?
+nice warm: Aw. Thank you. That's really nice.
+ask thoughtful: Um, I don't know, honestly.
+joke amused: Ha. See, that would've been a good day in the group chat.
+off confused: Sorry, wait, what does that have to do with anything?
+quiet nervous: Um. You okay?
+--
+[FARAH sit]
+[show coffee table]
+FARAH warm: Hi! It's good to see you. Is this weird? It's a little weird, right?
+> She got here first, and she already paid for her own tea. HR talked to her when she left. They had a form with eleven questions on it, and a lady who typed the whole time. None of the questions were about you.
+{farah_resigns:stayed} FARAH warm: I'm really glad I stayed till Christmas, though. I loved that team.
+{farah_resigns:left_well} FARAH amused: They read me your reference, by the way. "She can be impatient."
+{farah_resigns:left_quiet} > You didn't really get to talk before she left. There was a cake.
+FARAH neutral: So what did you wanna know?
+? Three people are gone, and nobody will tell HR why. What do you ask Farah first?
+* "When did you first think about leaving? Like, what week?" <ask>
+  ~ when did you start looking | what was the moment you decided | when did it start | what month was it
+  = notice 2, courage 1; farah +1; +when
+  FARAH thoughtful: Um. I don't know. May?
+  # That's a smart question, and you got a real answer. But it's just a month. She's not going to tell you what happened in May till she sees how you take the small stuff.
+* "Um, was it me?" <ask>
+  ~ was it something I did | it was me, wasn't it | did you leave because of me | was I the reason
+  = candor 1; farah -1; +was_me
+  FARAH warm: No! No, no, no. You're great.
+  > She said that really fast.
+  # That took some guts. But it's a yes-or-no question, and there's only one answer you can give somebody over tea.
+* "What was I like to work for?" <ask>
+  ~ how was I as a boss | what was it like working for me | was I a good boss | be honest, what was I like | tell me what I was like
+  = courage 3, perspective 2; farah +2; +me
+  > She doesn't answer right away.
+  FARAH thoughtful: It was good. It was mostly good.
+  # You asked about you, which HR didn't, and she can't just say yes or no to it. And you both heard the "mostly."
+* "What would you fix first, if you had my job?" <ask>
+  ~ what could the company do better | any suggestions | what should we improve | what would you do if you were me | got any feedback for us
+  = perspective 2; farah +0; +change
+  FARAH neutral: Um, the parking's pretty bad.
+  # It's a good question for somebody who still works there. She doesn't want your job, so she gave you the parking.
+--
+{me} YOU: Mostly?
+{when} > You try to remember May. There was the trade show, and you had a cold.
+{change} > You both laugh about the parking. It really is bad.
+{was_me} > She turns her cup around a couple times.
+
+== chat
+FARAH amused: Can I tell you about the group chat?
+> You didn't know there was a group chat.
+FARAH amused: So Luis sits by the window, right? And he could always tell what kind of mood you were in from how you shut your car door. So he'd text all of us, like every single morning, and he was never wrong.
+> She's kind of laughing. She's also watching your face.
+GUT laugh it off | defend yourself | ask for more | feel terrible
+?type Your whole team was texting about your mood every morning, and Luis still works for you. What do you say?
+* "Is Luis scared of me?" <ask>
+  ~ were you guys afraid of me | is he okay | am I that bad | oh my god, is everybody scared of me | that's so embarrassing
+  = empathy 1, notice 1; farah -1; +shut
+  FARAH warm: You're not a monster! It's just a dumb group chat, it was mostly a joke.
+  # You got worried about him, and that's decent of you. But she told you a funny one first, to see what you'd do, and now she's busy telling you you're not a monster.
+* "Wait, so what does a bad one sound like?" <ask>
+  ~ how could he tell | what's the difference | do the bad door for me | so what's a bad door sound like
+  = calm 2, perspective 2; farah +2; +sound
+  FARAH amused: Like, boom. And then you don't say hi to anybody till ten.
+  # You just asked her to do an impression of you, and she did it. She wouldn't do that if she thought you were mad.
+* "Okay, so I'm gonna start parking around the corner." <joke>
+  ~ I'll take the bus | I'm gonna start leaving the door open | I'll shut it more quietly | guess I'm walking in the back way
+  = calm 1; farah -2; +shut
+  FARAH amused: That's, um. That's kind of worse.
+  # It's funny, and you didn't get mad. But everybody was watching for a warning, and your fix is to take away the warning.
+* "Like, every morning? And he was never wrong?" <joke>
+  ~ he was never wrong? | luis is that good? | what did he say about today | okay, that's kind of impressive | not even once
+  = calm 3, courage 2; farah +2; +funny
+  FARAH amused: Okay, one time. You had a flat tire.
+  # It stung, and you still wanted to hear more. That's what she was checking for.
+--
+{shut} > She looks at her tea for a while. But she did come all the way out here, so she tries one more thing.
+{funny} FARAH amused: He put "false alarm." Everybody was so relieved.
+{sound} YOU: Who's in it?
+{sound} FARAH amused: Everybody? It's been going for like four years. I think the mail guy's in it.
+
+== interesting
+FARAH thoughtful: And you do this thing where you go, "Huh. Interesting."
+FARAH neutral: I thought you actually thought it was interesting! It took me like a year to figure out that means no.
+? You were just about to say "interesting." What do you do instead?
+* Ask her for a pen, and write it down on your napkin. <act>
+  ~ take notes | I write that on my napkin | can I write this down | hang on let me write that down | write it down
+  = calm 1, perspective 1; farah -1; +wrote
+  [show papers table]
+  FARAH nervous: Oh. Are you writing this down?
+  > She sits up a little straighter.
+  # You wanted her to know it counts. But the last person who wrote down what she said was that lady from HR, and you saw what HR got.
+* "So would you rather I said no?" <ask>
+  ~ should I just say no | so I need to say no when I mean no | from now on I'll just say no | do you want me to be more direct | is it better if I say no
+  = candor 1, perspective 2; farah +1; +say_no
+  FARAH amused: Honestly? Yeah. That'd be so much faster.
+  # It's a good question, and the answer's yes. But it's about the next time, and she was telling you about a whole year of it.
+* "I think I got that from my dad. Like, he does it, too." <disclose>
+  ~ my dad does that | that's how I grew up | I do that to everybody, even at home | I say that to my kids, too
+  = candor 1; farah -2; +my_dad
+  FARAH warm: Aw. That's kind of funny.
+  # You told her something real. But a second ago this was about what you do to her, and now it's about your dad.
+* "When's the last time I did it to you?" <ask>
+  ~ give me an example | when did I say that | what was I saying no to | did I do that to you | when did I do that to you
+  = courage 3, perspective 2; farah +2
+  FARAH thoughtful: When I wanted to do that scale project. You said it like twice.
+  # You remember that. You thought you were being nice about it. If you'd asked her that like you were mad, she would've stopped.
+--
+{farah>=3} -> scarf
+
+== parking
+{my_dad} > You talk about your dad for a while. She's really nice about it.
+{wrote} > She keeps looking at the napkin.
+> After that she mostly tells you about her new job. You ask her about the old one again.
+FARAH warm: It was great, honestly. Except for the parking.
+[show coat hand FARAH]
+[FARAH stand]
+> She starts putting her coat on. It's raining, and she's parked way at the other end. The only times she really told you something, she was looking at her tea, and not at you.
+? She's about to leave, and all you've got is the parking. What do you say?
+* "I got kind of defensive. I'm sorry. Can we start over?" <own>
+  ~ sorry, I was being defensive | can we start over | I didn't really listen, tell me again | I shut you down, I'm sorry, keep going
+  = repair 2, candor 1; farah +0; +nothing
+  FARAH warm: It's okay, really. It was a while ago.
+  # That's a good apology, and it's true. But she's standing there with her keys in her hand, and "it was a while ago" is what people say so they can go.
+* "Can I walk you to your car? I have an umbrella." <stay>
+  ~ I'll walk out with you | let me walk you out | I've got an umbrella | where are you parked | I'll come with you
+  = perspective 3, calm 2; farah +3; +half
+  FARAH surprised: Oh. Sure. Okay.
+  # You didn't ask her for anything. You got another two minutes, and she doesn't have to look at you.
+* "What's, like, the one thing you want me to know?" <ask>
+  ~ just tell me one thing | what's the real reason | what should I know | be straight with me | you can be honest with me
+  = perspective 1, courage 1; farah -1; +nothing
+  FARAH thoughtful: Um. I don't know. Maybe the parking?
+  # That's a big question to get with one arm in your coat. So she gave you the small answer again.
+* "You can text me the rest tonight, if that's easier." <invite>
+  ~ email me if you think of anything | you can text me later | send me an anonymous note | write it down if that's easier | thanks, this was super helpful
+  = perspective 1; farah -1; +nothing
+  FARAH warm: Yeah, totally!
+  # You were trying to make it easy for her. But "the rest" is the hard part, and now she'd have to sit there at night and type it.
+--
+{half} [set carpark day rain]
+{half} [FARAH stand]
+{half} > You walk really slowly, and you both look at the puddles. She stops at her car.
+{half} FARAH neutral: Do you remember that guy at the trade show? The one who said that thing about my scarf?
+{half} > It was last May. He said something really ugly about it, in front of a bunch of people. You were right there.
+{half} FARAH neutral: I gotta go. But that's the one I still think about.
+{half} > She doesn't tell you the rest of it. She gets in, and she shuts her car door really softly.
+{nothing} > You watch her run out to her car. She shuts the door really softly.
+-> monday
+
+== scarf
+[music tender]
+(close FARAH)
+{wrote} > You put the pen down, and that helps.
+FARAH neutral: Do you remember that guy at the trade show? The one who said that thing about my scarf?
+> It was last May. He said something really ugly about it, in front of a bunch of people. You were proud of her for staying so calm.
+FARAH neutral: And then after, you came up to me and you were like, "You handled that so well."
+HOLD 10 You really want to explain yourself. Can you just let her finish?
+held:
+  = calm 3, courage 2; farah +2; +heard
+  FARAH hurt: I didn't want to handle it well. I wanted you to come over there.
+  > You saw the whole thing. You were like twenty feet away, getting food.
+  # If you'd started talking, she would've stopped there, and you'd still think you gave her a compliment.
+left:
+  = calm 1; farah -1
+  > "Well, you did," you tell her. "You were amazing."
+  FARAH neutral: Yeah, that's what you said then, too.
+  # You gave her the same compliment again. She was trying to tell you what was wrong with it.
+--
+{!heard} FARAH hurt: I didn't want to handle it well, though. You were right there, you were like twenty feet away getting food.
+? You saw that guy going after her, and you didn't go over there. What do you say?
+* "I was kind of scared of him, too. He's a huge customer." <disclose>
+  ~ I didn't want to lose the customer | I froze, he's a big deal | I didn't want to make a scene | I didn't want to make it a bigger thing
+  = candor 1, courage 1; farah -1; +told, +excused
+  FARAH cold: Yeah. So was I.
+  # That's honest, and most people wouldn't say it. But he was yelling at her, and there were two of you in there, and only one of you was getting food.
+* "What do you think I should've done?" <ask>
+  ~ what did you need from me | what would have helped | tell me what you wanted me to do | what did you want me to do | what could I have done
+  = perspective 2, courage 1; farah +1; +told, +knows
+  FARAH thoughtful: Just come over. Like, you didn't even have to say anything, you could've just stood there with me.
+  # You'll need that answer. But she'd just told you she wanted you to come over there, so you made her say it twice.
+* "Yeah. I saw it." <own>
+  ~ I saw what happened and did nothing | I should have come over and I didn't | you're right, I left you alone with it | I saw it and I didn't do anything | yeah I saw. I should've come over
+  = repair 3, candor 2; farah +3; +told, +owned
+  FARAH thoughtful: I know. I saw you see it.
+  # You didn't give her a reason. She's wondered this whole time if you even noticed, and now she knows.
+* "I told Hollis about it that night. Like, how calm you were." <disclose>
+  ~ you were amazing though | I bragged about you | I was so proud of you | you really did handle it well | I meant it as a compliment
+  = candor 1; farah -2; +told, +proud
+  FARAH cold: Yeah. He came by and shook my hand.
+  # You really were proud of her, and you told the boss. It's also the exact thing she's upset about.
+--
+{owned} > Neither of you says anything for a minute.
+{excused} > She finishes her tea pretty fast after that.
+{proud} > She looks out the window for a while.
+{farah_resigns:on_the_phone} FARAH neutral: I was kind of gonna tell you that one on that Friday. But you were on the phone.
+{farah_resigns:stayed} FARAH neutral: I almost told you that one at Christmas. I just didn't want it to be, like, the last thing.
+FARAH thoughtful: So what are you gonna do with all this?
+YOU: I don't know. I have to think about it.
+FARAH amused: So, like, "interesting"?
+
+== monday
+[set office morning]
+{told} > On Monday you shut your car door really, really carefully. When you walk in, Luis looks at his phone, and then at you, and then at his phone.
+{half} > On Monday you shut your car door really carefully. Luis looks confused.
+{say_no} > In the Monday meeting somebody pitches you something, and you say, "No." Out loud. Three people get out their phones.
+{nothing} > On Monday you shut your car door the way you always do, and when you walk in, Luis is already typing.
+{nothing} > Gwen wants to know what Farah said. You tell her it was mostly the parking.
+
+== plate
+[set hotelbar evening]
+[show plate counter]
+[EMIKO stand]
+[MAN stand]
+MAN amused: No, but where are you really from?
+EMIKO neutral: Um, Columbus.
+{told} > The next week you're back at the trade show. It's May again, it's the same room, and you're getting food. Emiko's the youngest one on your team, and that's the second time she's told him.
+{told} > It's the same guy. He buys about a thousand card readers a year.
+{half} > The next week you're back at the trade show. It's May again, and you're about twenty feet away from them, getting food. Emiko's on your team, and that's the second time she's told him.
+{half} > You know that guy. He's the one who said that thing to Farah. He buys about a thousand card readers a year.
+{nothing} > The next week you're at the trade show. It's May, and you're about twenty feet away from them, getting food. Emiko's on your team, and she's already told him that twice.
+{nothing} > You've seen that guy somewhere before.
+MAN amused: No, no, I mean originally.
+[show plate hand]
+?key He keeps asking her. You're twenty feet away with a plate in your hand. What do you do?
+* Hold up a plate and wave her over. "Emiko. Shrimp." <invite>
+  ~ call her over | give her an excuse to leave | get her to come to you | tell her somebody needs her | emiko, come here for a second
+  = perspective 2, courage 1; emiko -1; +waved
+  > She laughs, and she holds up one finger, like, one second. He's got his hand on the table in front of her. He asks her again.
+  # That's a smart way out, and you gave it to her. But she couldn't get to it, and you were still twenty feet away.
+* Go over there. "She said Columbus, man." <confront>
+  ~ tell him to leave her alone | hey, what's your problem | tell him that's racist | she already told you | get in his face
+  = courage 3, perspective 1; emiko +1; +went, +loud
+  MAN annoyed: Whoa, okay! I'm just making conversation!
+  > He's loud, and now everybody by the food is looking at Emiko.
+  # You went over there, and that's the big thing. It also turned into a scene, and she's the one everybody's looking at.
+* Text her. "want me to come over there?" <ask>
+  ~ catch her eye first | see if she wants me to come over | check with her before I do anything | give her a look | give it a minute
+  = perspective 1; emiko -2; +texted
+  [sound buzz]
+  [show phone table]
+  > Her phone lights up on the table. She can't look at it, because he's still talking. He asks her again.
+  # You didn't want to decide for her, and that's thoughtful. But she's got a customer in her face, and now she's got a question from you, too.
+* Put your plate down, and go stand next to her. <stay>
+  ~ go over there | go stand with her | walk over and stand next to her | join them | go say hi to them
+  = perspective 3, courage 2; emiko +3; +went, +stood
+  [show plate counter]
+  MAN nervous: Oh, hey. We were just talking.
+  > You just stand there. He looks at you, and then he remembers he has to be somewhere.
+  # It took ten seconds. It's a small thing, unless you're the one standing there by yourself.
+--
+[MAN exit]
+{went & told} -> over
+{went} -> stillquit
+{nothing} -> onlyparking
+-> again
+
+== over
+[music hopeful]
+{stood} EMIKO relieved: Oh my god. Is the shrimp any good?
+{loud} EMIKO nervous: Thank you. Um, next time you could also just, like, stand there.
+{knows} > It's exactly what Farah said.
+{owned} > You think about Farah, and how she saw you see it.
+{excused} > He's still a huge customer. On Monday you'll find out if he still is.
+LATER: You text Farah about it that night. She writes back, "Huh. Interesting."
+END You went over there
+
+== stillquit
+{stood} EMIKO relieved: Oh my god. Is the shrimp any good?
+{loud} EMIKO nervous: Thank you. Um, next time you could also just, like, stand there.
+{half} > You think about Farah, and what she was going to say before she had to go.
+{nothing} EMIKO thoughtful: That guy was here last year, too. Farah told me about him.
+{nothing} > Farah never told you about him.
+LATER: On Monday Colin from your team quits. He tells HR everything was great, and he just got a better offer.
+END Emiko's okay, and people are still quitting
+
+== again
+{texted} EMIKO neutral: Oh, sorry, I just saw your text. It's fine. He's gone.
+{waved} EMIKO warm: It's fine! He was just, like, really interested.
+YOU: You handled that so well.
+> And then you hear yourself say it.
+{owned} > You told Farah you saw it and you didn't go over there. That was ten days ago.
+{knows} > Farah told you exactly what to do. You didn't even have to say anything.
+EMIKO neutral: Thanks.
+LATER: You go get the shrimp for her. You carry it all the way across the room, those same twenty feet, and it takes about ten seconds.
+END You did it again
+
+== onlyparking
+EMIKO neutral: Hi. Is the shrimp any good?
+YOU: Yeah, it's great. Hey, you handled that so well.
+EMIKO neutral: Thanks.
+> She takes one shrimp, and she goes up to her room at 7:30.
+LATER: On Monday you walk in, and Luis looks at you, and then he picks up his phone. Colin from your team quits that afternoon. He tells HR he just got a better offer.
+END You told your boss it was the parking

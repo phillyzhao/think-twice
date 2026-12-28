@@ -1,0 +1,293 @@
+title: Pass the Potatoes
+id: pass-the-potatoes
+region: tpj
+role: child
+level: 1
+minutes: 6
+skills: perspective, calm, candor, courage
+cast: ray, mom
+set: livingroom, evening
+prop: dining
+notes: Contempt for immigrants, spoken by someone you love. No slurs.
+logline: It's Thanksgiving, and your uncle Ray's going off about immigrants again.
+before: Your uncle Ray taught you how to ride a bike, and he's the first one there when anybody in the family needs help moving. He's your mom's brother. He also says awful stuff about immigrants every Thanksgiving, and the whole family just waits for him to finish. Your mom decides who sits where, and you're next to him again.
+goal: You want to get through to him a little, and you want him to still be your uncle tomorrow.
+principle: Get his story, tell him one of yours, and stop there
+why: In three studies with almost 7,000 voters, swapping real stories without judging made people a little less prejudiced, for months. Arguing by itself did nothing (Kalla and Broockman, 2020). It's a small change, and you won't see it at the table.
+takeaway: He didn't change his mind. He told you something he'd never told anybody, and he listened to one story.
+mission: Ask somebody you disagree with how they came to think that. Ask one more question. Then change the subject.
+ifthen: When somebody in my family says something ugly at the table | I'll find out how they got there before I say what I think
+---
+
+== start
+SPARE RAY
+rude angry: Hey. Watch it. I'm still your uncle.
+huh confused: What? Speak up, I can't hear over your mother.
+nice warm: Ah, come here. You're a good kid.
+ask neutral: How should I know? Ask your mother.
+joke amused: Ha! All right. That's a good one.
+off confused: What's that got to do with anything?
+quiet suspicious: What? You're giving me a look.
+--
+[RAY sit]
+[MOM sit]
+[show dish table]
+[show plate table]
+RAY annoyed: So I call the knee doctor, and they can't see me till March. March! And you should see who's sitting in that waiting room.
+RAY annoyed: They come over here and they get a phone, they get a doctor, they get everything, and I gotta wait till March.
+> He's rubbing his knee under the table the whole time.
+{table_six:stopped} RAY suspicious: Don't give me that look. It's not a joke. I'm talking about my knee.
+MOM nervous: Ray. Have a roll.
+> Everybody else is really interested in their plates. It's two tables pushed together, and you're sitting right on the crack.
+? Your uncle just said that, and nobody's saying anything. What do you say?
+* "My doctor can't see me till April, Ray." <inform>
+  ~ it's not their fault, everybody waits | it's like that all over | I've gotta wait, too | there aren't enough doctors
+  = reasoning 2, calm 1; ray -2; +april
+  RAY annoyed: Yeah, and why do you think that is?
+  # You figured if it's everybody, it can't be their fault. But he'd already told you whose fault he thinks it is, and you gave him one more month.
+* "Did something happen, Ray? Like, why do you talk like that?" <ask>
+  ~ where is this coming from | how did you come to think that | what happened to you | why do you say stuff like that
+  = perspective 3, courage 2; ray +1; +asked_why
+  RAY suspicious: What do you mean? Talk like what?
+  > But he puts his fork down.
+  # Usually people argue with him or change the subject. He wasn't ready for a question.
+* "That's racist, Ray." <confront>
+  ~ that's really racist | how can you say that | you should be ashamed | you can't say that, ray
+  = candor 3; ray -3; +called_it
+  RAY angry: Oh, here we go. You can't say anything anymore.
+  MOM pleading: Can we please not do this? It's a holiday.
+  # You're not wrong, and it's about time somebody said it. But now he's busy proving he isn't, so he's done listening for a while.
+* "March? For a knee? That's terrible." <comfort>
+  ~ march, wow | that's a long time to wait | is it really bad, the knee | that sounds painful, ray
+  = empathy 3, calm 3; ray +2; +knee
+  RAY relieved: Thank you! It's bone on bone in there. That's eleven years of drywall, right there.
+  # You left the ugly part lying there for now, and you went for the part that hurts. He's got a lot more to say about that.
+--
+{april} > So now he's got two doctors to be mad about.
+{asked_why} > He doesn't answer. He butters the same corner of his roll for a while.
+{called_it} > Somebody's kid asks if they can be excused.
+{knee} > He rolls up his pant leg under the table to show you. So you look.
+
+== rolls
+[MOM closer]
+(close MOM)
+> Your mom leans over and puts another roll on your plate. That's three.
+MOM nervous: Don't start with him, okay? He goes home at eight. We just have to make it to eight.
+? She's whispering, and it's 5:50. What do you tell her?
+* "Then why do you always put me next to him?" <ask>
+  ~ you're the one who seated us together | why am I always next to him | who did the seating | then why am I sitting here
+  = perspective 3, notice 3; mom +2; +seat
+  MOM embarrassed: Because he listens to you. I mean, a little bit.
+  # So that's why. She's been hoping you'd talk to him, and she's scared of how it'll go.
+* "Okay, Mom. I'll be good." <comply>
+  ~ fine | okay mom | I'll be quiet | for you, fine
+  = calm 2, empathy 1; mom +2; +be_good
+  MOM relieved: Thank you. Here, there's butter.
+  # She gets two quiet hours. She's been trying to get those for about forty years.
+* "I just wanna ask him something." <honest>
+  ~ I just want to talk to him | I won't fight, I promise | I'm only going to ask a question | I'm not gonna yell
+  = candor 2, calm 2; mom +1; +will_ask
+  MOM anxious: Well, ask him about the boat, then. He loves that boat.
+  # You told her what you were going to do. She's still nervous, but she'll let you.
+* "Why do you always let him get away with it, Mom?" <blame>
+  ~ you always let him get away with it | you always protect him | why do you never say anything | you're part of the problem | you never say anything to him
+  = candor 2; mom -2; +blamed_mom
+  MOM hurt: He's my brother. What do you want me to do?
+  # There's some truth in that. But she's the one who's kept him and everybody else at the same table all these years.
+--
+{seat} > She fixes your collar, like that's what she leaned over for.
+{be_good} > She pats your hand, and she looks at the clock.
+{will_ask} > She crosses herself. She's not even that religious.
+{blamed_mom} > She takes the roll back.
+
+== kessler
+(two RAY)
+{knee} > He's still on the drywall. That's what he used to do for a living.
+{!knee} > Ray's going again. Nobody asked him. He used to hang drywall for a living.
+RAY annoyed: See, you wouldn't know, you never had to go up against a crew that'll do it for half of what you charge.
+HOLD 10 "There's like forty million of them just in this state," he says. That's not even close. Can you let it go and keep listening? | You let it go, and you listened. | You corrected him. | Correct him
+held:
+  = perspective 3, calm 3; ray +2; +lunch
+  RAY tired: You know I did drywall for eleven years? For Kessler. And in ninety-eight he brings in this crew from God knows where, and that's it, I come in on a Monday and I don't have a job.
+  RAY ashamed: And I didn't tell Carol. I'd still get up at five, and she'd pack my lunch, and I'd go sit in the car at the library and eat it. I did that for seven months.
+  > Carol's his wife. She's at her sister's this year. Your mom's stopped buttering her roll.
+  # He got the number wrong and you let it go, so he kept talking. You didn't know any of that.
+left:
+  = perspective 1, calm 1; ray -1
+  > You tell him it's more like four.
+  RAY annoyed: Four million, forty million, whatever, you weren't there. I did drywall for Kessler for eleven years, and in ninety-eight he brings in this crew and I'm out. So.
+  > Kessler was his boss. Your mom's stopped buttering her roll.
+  # You were right about the number. But he was about to tell you something, and you only got the short version.
+--
+
+== carrot
+? He lost his job to a crew that charged half, and none of you ever knew. What do you say?
+* "I'm sorry, Ray, I didn't know." <comfort>
+  ~ that's awful | I'm sorry that happened to you | that must've been so hard | wow, I'm sorry
+  = empathy 3, calm 1; ray +1; +sorry
+  RAY embarrassed: Ah, it was a long time ago. Eat your turkey.
+  # You meant it, and he liked it, and he had no idea what to do with it. So that was the end of that.
+* "Did you ever talk to any of those guys?" <ask>
+  ~ what were they like, the crew | they needed work too | it wasn't their fault, it was kessler's | did you ever meet the other guys
+  = reasoning 2, perspective 1; ray -1; +those_guys
+  RAY annoyed: What, so they could tell me how they like my job?
+  # That's a good question for some other day. But he'd just told you about the worst year of his life, and you asked about the other guys.
+* "What'd you do all day?" <ask>
+  ~ how did you get through it | what was that like | what did you do after that | where did you go
+  = perspective 3, empathy 3; ray +3; +gardening
+  {!lunch} RAY embarrassed: I sat in the car, over at the library. I didn't even tell Carol I got fired.
+  {!lunch} > Carol's his wife. She's at her sister's this year.
+  RAY thoughtful: I don't know, after a while I went in. I read every single Western they had, and then I started on the gardening books.
+  MOM sad: Oh, Ray. Is that the year you had all those tomatoes?
+  # He's been keeping that to himself for more than twenty years. You asked him one small thing, and your mom figured out the rest.
+* "Does Aunt Carol know?" <ask>
+  ~ did you ever tell carol | does your wife know | who else knows about this | you never told aunt carol?
+  = notice 1; ray -2; +carol
+  RAY stern: No. And she's not gonna hear it from you.
+  # You were surprised, so it just came out. But now he's sorry he said it in front of people.
+--
+{sorry} > He puts more gravy on his plate, and then he doesn't eat it.
+{those_guys} > He chews for a long time.
+{gardening} > "I gave you a whole bag of those," he says. She says she remembers.
+{carol} > He looks over at your mom. She looks at the rolls.
+
+== yours
+[music tender]
+{ray<=-3} [remember got_up]
+{got_up} [RAY stand]
+{got_up} RAY cold: You know what? I'm gonna head out. Thanks for dinner.
+{got_up} MOM pleading: Ray, come on, sit down! We didn't even have pie yet!
+{got_up} > He's got his hand on the back of the chair. It's not even six-thirty.
+{called_it} RAY stern: You called me a racist, by the way. At your mother's table.
+{table_six:laughed & !called_it} RAY stern: You laughed at that joke, you know. At Carol's birthday. So don't look at me.
+RAY stern: So, you know, that's how I got there. I don't know how you got there.
+> He's had this fight every Thanksgiving, and by now he's got an answer for everything.
+GUT argue with him | tell him a story | say nothing | eat something
+?key He just told you how he ended up thinking like that, and now he's asking about you. What do you tell him?
+* "Your grandfather came over with eleven dollars and a salami, Ray. How's that any different?" <confront>
+  ~ didn't your grandfather come over with nothing | your family were immigrants too | we all came from somewhere | your grandpa was one of them | what's the difference
+  = reasoning 2; ray -2; +grandpa
+  RAY annoyed: Because he came legal, and he learned English, and he never took a dime from anybody.
+  # He's heard that one before, and he had his answer ready. People don't usually change their minds because you caught them.
+* "My friend Tunde at work, his dad came here from Nigeria and drove a cab for thirty years." <inform>
+  ~ I work with a guy whose parents are immigrants | my friend's dad came from nigeria and worked his whole life | let me tell you about tunde | tunde's dad drove a cab for thirty years
+  = candor 1, perspective 2; ray +0; +best_guy
+  {did_table_six} RAY warm: Tunde? I like Tunde! I'm not talking about Tunde.
+  {!did_table_six} RAY neutral: Well, see, that's different. That's a guy with a job.
+  # You picked the hardest worker you could think of, so he made him an exception. Now there's one guy who's okay, and everybody else is still in that waiting room.
+* "You drove nine hours to help me move, Ray. And then you say stuff like that." <honest>
+  ~ you're like the nicest guy I know, and then you say that | it makes me sad when you talk like that | I look up to you and that hurts | you're better than that
+  = candor 3, courage 2; ray +1; +nine_hours
+  > He rubs his knee for a minute.
+  RAY embarrassed: Well, I'm not talking about anybody you know.
+  # That got to him a little. But it was about you and him, and he still isn't thinking about anybody in that waiting room.
+* "My neighbor came here from Romania in '81 with two suitcases, and one was all dish towels." <disclose>
+  ~ can I tell you about my neighbor | I know someone who came here with nothing | let me tell you about Mirela | my neighbor's from Romania
+  = perspective 3, courage 2, candor 2; ray +3; +towels
+  > Her name's Mirela. She walked across the border with a baby, and somebody at the refugee camp told her Americans don't have towels. She cleaned offices at night for nineteen years, and she's still got six of them.
+  RAY suspicious: Wait, a whole suitcase? Of dish towels?
+  # You told him about one lady and some towels, and you didn't tell him what he's supposed to think about it. There's nothing in there for him to argue with.
+--
+{got_up} > He sits back down. He doesn't pull his chair in, though.
+{towels} RAY thoughtful: Well, she's different, though, your neighbor. I mean, she worked.
+{!towels} RAY thoughtful: Look, I'm not saying every single one of them. I'm just saying, you know, in general.
+> For Ray, that's a lot.
+
+== inch
+[RAY sit]
+? He's pushing a carrot around on his plate. What do you say?
+* "So who are you talking about, Ray?" <ask>
+  ~ see, so it's not all of them | then which ones do you mean | so you admit it | most of the people in that waiting room have jobs
+  = reasoning 2; ray -3; +pressed
+  RAY stern: No, don't do that. Don't do the lawyer thing with me.
+  # It's a fair question, and he was already halfway there. Now he has to take it back, so it doesn't look like you won.
+* "I bet I can get you in somewhere sooner, give me a second." <fix>
+  ~ let me find you a doctor | I'll find you somebody for that knee | I'll look on my phone | who's your insurance, I'll call around
+  = empathy 3, perspective 2; ray +2; +knee_fix
+  [show phone hand]
+  RAY surprised: You can do that on there?
+  # He came in here mad about one thing, and nobody's done anything about it. You didn't let him off the hook for the rest. You just started with the knee.
+* "You want the last roll?" <withdraw>
+  ~ can you pass the gravy | I let it go | you want some more | want to split that roll
+  = calm 3, perspective 3; ray +2, mom +1; +roll
+  [show dish hand]
+  > He takes half of it. Then he passes you the potatoes, and he holds the bowl for you while you get some.
+  RAY warm: She always gives you the bad seat, huh?
+  # He backed up a little, and you let him. People don't do that while somebody's staring at them.
+* "So you've been sitting on that since, like, ninety-eight?" <reflect>
+  ~ I'm glad you told me about kessler | thanks for telling me that | I didn't know that about you | that took guts to say
+  = empathy 3, calm 1; ray +2; +thanked
+  {!carol} RAY embarrassed: Yeah, well. Don't say anything to Carol, all right?
+  {carol} > He nods. He looks at the door, like Carol might walk in.
+  {!lunch & !gardening & !carol} > Carol's his wife. He never told her he got fired.
+  # It's been more than twenty years. He trusted you with that, and you noticed.
+--
+{pressed} > He's annoyed with you for the whole second helping.
+{knee_fix} > You type with one hand, and he leans over to look.
+{roll} > Your mom watches the two of you, and she forgets to look at the clock.
+{roll} [show dish table]
+{thanked} > He gets himself some more potatoes, and he puts some on your plate, too. You didn't ask.
+{towels & ray>=9 & !pressed} -> plate
+{knee_fix & ray>=2} -> thursday
+{ray>=3} -> coffee
+-> eight
+
+== plate
+[remember plate]
+[music hopeful]
+[hide phone]
+[RAY stand]
+[show pie table]
+> It's a quarter to nine, and he's still there. He's eating pie right out of the pan.
+MOM warm: Ray, it's almost nine o'clock.
+{gardening} RAY amused: See, if you want good tomatoes, you gotta start them in February, inside. I'll bring you some.
+{seat} > She gives you a look, like, see? I told you he listens to you.
+RAY neutral: So your neighbor, the towel lady, is she by herself tonight?
+YOU: Yeah. It's just her.
+[show plate hand RAY]
+> He gets a plate and he fills it up. Dark meat, the good potatoes, two rolls. He puts foil on it, and then he puts more foil on it.
+[hide plate]
+[show foil hand RAY]
+RAY annoyed: Don't look at me like that, okay? It's a plate.
+{knee_fix} > You got him in for next Thursday. Dr. Adeyemi. He wrote it on his hand, and he didn't say one word about the name.
+> On his way out he says it again, the thing about the phones and the doctors. He says it to the coat closet. Then he hugs you for a really long time.
+END He made your neighbor a plate
+
+== thursday
+[show phone table]
+> There's an opening next Thursday, at the clinic by the mall.
+RAY happy: What, like this Thursday? Who's the doctor?
+YOU: Dr. Adeyemi.
+RAY suspicious: What kind of a name is that?
+YOU: The kind that can see you on Thursday.
+> He thinks about it. He's rubbing his knee. Then he takes your pen and writes it on his hand.
+RAY stern: I'm not saying anything.
+{seat} > Your mom gives you a look, like, see? I told you he listens to you.
+> He goes home at eight, like always. At the door he tells your cousin the thing about the phones.
+END He's got an appointment on Thursday
+
+== coffee
+[show coffee table]
+> At eight o'clock he gets up to go home. Then he sits back down.
+RAY neutral: What? I can have a cup of coffee.
+{nine_hours} RAY amused: It was eleven hours, by the way.
+{seat} > Your mom gives you a look, like, see? I told you he listens to you.
+{gardening} RAY amused: See, if you want good tomatoes, you gotta start them in February, inside. I'll bring you some.
+{best_guy} > He asks you if that guy at work likes fishing.
+{!best_guy} > He tells you about the boat for half an hour.
+> Then somebody says "doctor," and he starts up again. "They come over here," he says. Your mom says, "Ray." He looks at you, and he drinks his coffee.
+END He stayed for coffee
+
+== eight
+[hide phone]
+[RAY stand]
+[show coat hand RAY]
+> He gets his coat at seven thirty. Your mom makes him a plate to take home, and she puts two rolls on it.
+{pressed} RAY cold: You should've been a lawyer, you know that?
+{grandpa & !pressed} > At the door he tells her the whole thing about his grandfather and the salami. It's pretty much what you said.
+[RAY exit]
+MOM tired: Well, we almost made it to eight.
+{blamed_mom} > She does the dishes, and she doesn't want any help.
+{!blamed_mom} > She sits down in his chair and eats the other half of his pie.
+> You got some good points in. You go over them in the car. He's going to say the same thing to somebody else on Monday.
+END He went home early

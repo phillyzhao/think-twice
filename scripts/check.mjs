@@ -1,0 +1,15 @@
+// node scripts/check.mjs [id ...] [--syntax]   validates scene scripts (--syntax: only what would break, not how good it is); no args = all, plus coverage against docs/03-scene-plan.md
+import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { parseScene } from './scene-format.mjs'; import { advice } from './scene-quality.mjs';
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'); const dir = path.join(root, 'content/scenes');
+const ids = process.argv.slice(2).filter(a => a[0] !== '-'); const files = fs.readdirSync(dir).filter(f => f.endsWith('.txt') && !f.startsWith('.')).filter(f => !ids.length || ids.includes(f.slice(0, -4)));
+// flags from other simulations: {i_hate_you:took} has to exist over there, and a flag nobody reads is a promise nobody keeps
+const every = Object.fromEntries(fs.readdirSync(dir).filter(f => f.endsWith('.txt') && f[0] !== '.').map(f => { const { scene } = parseScene(fs.readFileSync(path.join(dir, f), 'utf8'), f); return [scene.id.replace(/-/g, '_'), scene]; })), elsewhere = new Set(Object.values(every).flatMap(s => s._reads || []));
+const UN = new Set([...fs.readFileSync(path.join(root, 'src/data/program.ts'), 'utf8').matchAll(/UNGRADED = new Set\(\[([^\]]*)\]/g)][0]?.[1].match(/[a-z0-9-]+/g) || []), QUIET = process.argv.includes('--syntax');
+let bad = 0, warn = 0; for (const f of files) { const { scene, errors, warnings } = parseScene(fs.readFileSync(path.join(dir, f), 'utf8'), f); const me = scene.id.replace(/-/g, '_');
+  for (const r of scene._reads || []) { const [id, flag] = r.includes(':') ? r.split(':') : [r.replace(/^(did|good|poor)_/, ''), null]; if (!every[id]) errors.push(`"${r}" is about a simulation that doesn't exist`); else if (flag && !every[id]._sets.includes(flag)) errors.push(`"${r}": nothing in ${id} sets "${flag}"`); }
+  for (const u of scene._unused || []) if (!elsewhere.has(`${me}:${u}`)) warnings.push(`flag "${u}" is set but never used, here or in another simulation`); if (!errors.length && !QUIET) warnings.push(...advice(scene, !UN.has(scene.id)));
+  if (errors.length || warnings.length) { console.log(`\n${errors.length ? 'FAIL' : 'ok  '} ${f}`); errors.forEach(e => console.log('   ERROR ' + e)); warnings.forEach(e => console.log('   warn  ' + e)); } bad += errors.length ? 1 : 0; warn += warnings.length;
+  if (ids.length && !errors.length) console.log(`   ${f}: decisions ${scene._stats.minDecisions}-${scene._stats.maxDecisions}, endings ${JSON.stringify(scene._stats.endings)}`); }
+console.log(`\n${files.length} scenes, ${bad} failing, ${warn} warnings`);
+if (!ids.length) { const plan = [...fs.readFileSync(path.join(root, 'docs/03-scene-plan.md'), 'utf8').matchAll(/^### ([a-z0-9-]+)/gm)].map(m => m[1]); const have = new Set(files.map(f => f.slice(0, -4))); const miss = plan.filter(p => !have.has(p)); console.log(`plan ${plan.length}, missing ${miss.length}${miss.length && miss.length < 60 ? ': ' + miss.join(', ') : ''}`); }
+process.exit(bad ? 1 : 0);

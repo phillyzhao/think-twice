@@ -1,0 +1,506 @@
+title: The Fourteenth
+id: the-fourteenth
+region: cingulate
+role: partner
+level: 3
+minutes: 6
+skills: repair, empathy, candor, notice
+cast: remy
+set: bedroom, evening
+prop: drawer
+notes: Pregnancy loss. It's the due date of a baby who wasn't born.
+whatif: In this one, you and Remy lost a baby in January.
+logline: You come home early with dinner and good news. Remy's sitting on the bed, and you forgot what day it is.
+before: You two don't really talk about what happened in January. Since then you've been buried in one huge deal at work, and you're never home. Remy teaches seventh grade, and {he} went back after a week. {He} says {he}'s fine.
+goal: You want to have a nice night with {him}, because it's been a really long time since you had one.
+principle: Say you forgot, and stop there
+why: Researchers had people rate different apologies. Saying "this was my fault" helped the most, and asking to be forgiven helped the least (Lewicki, 2016). When you add a reason, even a true one, the hurt person ends up having to be nice to you about it.
+takeaway: You couldn't get the day back. You could still ask what it was like.
+mission: Put one date in your phone that matters more to somebody else than it does to you.
+ifthen: When I forgot something that really mattered to somebody | I will say "I forgot" and stop before I explain why
+help: maternal
+---
+
+== start
+[REMY sit]
+[show muddyshoes floor]
+[show papers wall]
+[show wine table]
+[sound door]
+YOU: They signed! It took a year and a half, and they finally signed!
+SPARE REMY
+rude hurt: Don't. Not today, okay?
+huh confused: What? Sorry. I wasn't listening.
+nice numb: Yeah. Thanks. I'm okay.
+ask numb: I don't know. I can't really think.
+joke tired: Not right now, babe.
+off confused: What are you talking about?
+quiet sad: You can say something, you know.
+--
+(wide)
+[show bag table]
+> You're home by six-thirty for once, and you brought Thai food. Remy, your partner, starts nodding before you've even finished.
+REMY numb: Oh, that's great. That's really great, babe.
+> You go to write it on the calendar. There's already something on today. It's just a little pencil dot.
+LOOK 3 {He}'s saying all the right things, but something's off. What kind of day did {he} have?
+* There are two wine glasses on the table. @wine
+  # It looks like somebody was here. Those are from Sunday, and one of them's yours.
+* {His} good shoes are really dirty. ! @muddyshoes
+  = notice 3; +saw_mud
+  # That's mud. {He} was supposed to be teaching today, and there's no mud at school.
+* {He} didn't get up when you came in. @body
+  # You're never home at six-thirty. {He} wasn't expecting you.
+* There's a pencil dot on the calendar, on today. ! @papers
+  = notice 3; +saw_dot
+  # {He} put it there in December, when you got the new calendar. {He} said {he} didn't need to write down what it was for.
+* {He}'s still dressed for school. @clothes
+  # {He} looks like that every weekday. It doesn't tell you where {he} went.
+* The bottom drawer's open a little. ! @room
+  = notice 2; +saw_drawer
+  # You two never open that one. There's a tiny yellow hat in there. It's the only baby thing you kept.
+--
+(close REMY)
+[music tender]
+{saw_dot} > It's the fourteenth. You know what that dot's for, and {he} just saw you look at it.
+{!saw_dot} REMY numb: It's the fourteenth.
+> The baby was due today. You two lost the baby in January. And you just walked in yelling about a contract.
+?type You forgot what today is, and {he} didn't. What do you do?
+* "I'm sorry. I've left you alone with this since January." <apologize>
+  ~ I've been gone since January, and I walk in here yelling about a contract | I'm so sorry, I'm never home | it's been so crazy with this contract, I don't even know what day it is | I'm sorry, work has been insane | I've been so busy | I lost track, it's been crazy | sorry, it's been a crazy week
+  = repair 2, candor 1; remy -1; +busy
+  REMY numb: No, I know. I know you've been busy.
+  # All of that's true, and you meant it. But it sounded like you were sorry for working so much, so now {he}'s being nice to you about work. You never said you forgot.
+* Put the food down and sit next to {him}. <stay>
+  ~ I sit down with {him} | sit on the bed | sit down and say nothing | I just go sit with {him} | put the bag down and sit
+  = empathy 3, repair 1; remy +2; +sat, +said_it
+  > You sit down. Your knees are touching. Neither of you says anything for a while.
+  REMY numb: You forgot.
+  YOU: Yeah. I forgot.
+  # That was gentle. But {he} was waiting for you to say it, and {he} ended up having to. At least you didn't put anything after it.
+* "I wish you'd called me. I would've come home." <blame>
+  ~ why didn't you call me | why didn't you remind me | you should have told me | how was I supposed to know | why didn't you say something | you could have said something
+  = empathy 1; remy -3; +why_call
+  REMY cold: I texted you. At like eleven-thirty. I said can you call me, and you sent me a thumbs up.
+  # You would've, too. But you felt awful, so it came out like {he} was the one who should've done something. And {he} did.
+* "I forgot. You were by yourself with it all day, and I forgot." <own>
+  ~ I forgot and you were alone with it | I'm sorry, I forgot | I should have been here and I wasn't | I completely forgot
+  = repair 3, candor 3; remy +2; +owned, +said_it
+  > {He} nods. {He} keeps nodding.
+  REMY sad: Yeah. I was.
+  # You said you forgot, and you stopped there. So {he} didn't have to tell you it's okay, because it's not. {He} just got to be sad.
+* "I think about it every day. In the car, mostly." <disclose>
+  ~ I think about it all the time | I haven't forgotten the baby | of course I remember, just not the day | I think about it too | I just lost track of what day it was
+  = candor 2, courage 1; remy -1; +think
+  REMY hurt: You do? Cause you never say that. You never say anything about it.
+  # You've both been sad about this, in the same house, and neither of you said so. {He} needs to know that. Today it came out sounding like an excuse.
+--
+{busy} > {He} gets up. {He} moves the food over to the dresser so it won't leak on the bed.
+{think} > You never said anything, because you figured it'd make it worse. {He} never said anything, either.
+{sat} > {He} leans on you a little.
+{owned} > You sit down on the bed. {He} moves over to make room for you.
+{said_it} -> sub
+{why_call} -> thumbs
+
+== app
+[remember app]
+[show phone bed]
+[sound buzz]
+> {His} phone's buzzing on the bed. {He} turns it over so you can't see it.
+REMY numb: It's that app. It's been doing that all day.
+> You both had it last fall. Every week it told you how big the baby was. First it was a blueberry, and then it was a peach. You took it off your phone in January.
+REMY numb: It goes, "Is Baby here yet?" With like a little stork.
+> {He}'s telling it really fast, and {he} isn't looking at you. {He} starts opening the rice.
+REMY numb: It's fine. It's just a stupid app.
+-> rice
+
+== thumbs
+[show phone hand]
+> You look at your phone. It's right there, at 11:32. "can you call me?" And then your thumbs up.
+[hide phone]
+REMY numb: I was up at the reservoir.
+> That's twenty minutes out of town. {He} was supposed to be teaching today.
+REMY numb: It's fine. We don't have to make it a whole thing. It's just a day.
+> {He} starts opening the rice.
+REMY numb: The food's gonna get cold.
+-> rice
+
+== sub
+REMY numb: So I got to school, and there was a sub in my room.
+REMY numb: They booked her last fall, for when I was gonna be out. For the leave. And nobody ever canceled it.
+> {He} was supposed to be home with a baby this week. The school never took it off the schedule.
+REMY numb: And she had my lesson plan. Like the one I wrote for her, back then. I forgot I even wrote it.
+REMY numb: And she goes, "Oh my god, congratulations!"
+> {He} does a big smile, like the sub did. Then {he} gets up to open the rice.
+REMY numb: It's fine. We don't have to make it a whole thing. It's just a day.
+
+== rice
+GUT explain | say sorry | cry | hold {him}
+{said_it} -> sub_key
+{why_call} -> thumbs_key
+
+== app_key
+?key The app wants to know if the baby's here yet. Now {he} says it's fine, it's just a stupid app, and {he}'s opening the rice. What do you do?
+* "You want me to take it off your phone?" <fix>
+  ~ give me the phone, i'll get rid of it | delete that app | let me delete it for you | i'll take it off your phone | that app is the worst | they shouldn't be allowed to send that
+  = empathy 2; remy +0; +mad
+  [hide phone]
+  > "I can do it," {he} says. {He} puts the phone in {his} pocket.
+  # It'd take you two seconds, and it's a nice thing to do. But {he} knows how to delete an app, and {he}'s had that one on there since January. You still don't know why.
+* "It's not just an app, babe." <reflect>
+  ~ is it just an app, though | it's not fine, though | you don't have to say it's fine | do you want to talk about it | want to tell me about it | do you wanna talk
+  = empathy 2, notice 1; remy +0; +offered
+  REMY numb: I'm okay. Let's just eat.
+  # It isn't, and you both know that. But {he} already had an answer ready for that one. {He} stopped in the middle of a story, and you still don't know how it ends.
+* "What'd you put?" <ask>
+  ~ what did you say | did you answer it | what did you press | what did you tell it | what'd you type in | then what did you do
+  = empathy 3, courage 2, notice 1; remy +3; +asked
+  REMY suspicious: In the app? It doesn't matter.
+  YOU: What'd you put, though?
+  # {He} gave you a really easy way out, and you didn't take it. You just asked what happened next.
+* Put your arms around {him}. <comfort>
+  ~ i hug {him} | hold {him} | i just hold {him} | give {him} a hug | come here
+  = empathy 3, calm 1; remy +1; +hugged
+  [REMY hug]
+  > {He} lets you. {He} pats you on the back a couple times.
+  REMY numb: I'm okay. Let's just eat.
+  # {He} needed that, probably. But a hug can also be the end of a conversation, and {he} hadn't told you the rest yet.
+* "Okay. You want the noodles, or the rice?" <comply>
+  ~ let's eat | okay, if you're sure | alright, let's have dinner | we don't have to talk about it | okay, let's just eat
+  = calm 1; remy -1; +ate
+  REMY numb: Sure.
+  # {He} said {he} was fine, and you believed {him}, and it was kind of a relief. You asked noodles or rice, and {he} said "sure."
+--
+-> after_rice
+
+== thumbs_key
+?key {He} was up there by {himself}, and you sent {him} a thumbs up. Now {he} says it's fine, it's just a day. What do you do?
+* "I thought it was about dinner. I'm sorry." <defend>
+  ~ i was in a meeting, i couldn't call | i didn't know it was important | i thought you wanted to know about dinner | i couldn't talk right then | i was in there all day
+  = candor 2, repair 1; remy -1; +mad
+  REMY numb: No, I know. I know you've been busy.
+  # That's really what happened, and you are sorry. But {he} told you where {he} was, and you told {him} why you didn't call. Now {he}'s being nice to you about it.
+* "It's not just a day, babe." <reflect>
+  ~ is it just a day, though | it's not fine, though | you don't have to say it's fine | do you want to talk about it | want to tell me about it | do you wanna talk
+  = empathy 2, notice 1; remy +0; +offered
+  REMY numb: I'm okay. Let's just eat.
+  # It isn't, and you both know that. But {he} already had an answer ready for that one. {He} told you where {he} was, and you still don't know what happened.
+* "What were you gonna say?" <ask>
+  ~ what were you gonna tell me | what happened | why were you up there | what did you want to say | what would you have said | why weren't you at school | tell me now
+  = empathy 3, courage 2, notice 1; remy +3; +asked
+  > "When I texted you? It doesn't matter," {he} says.
+  YOU: What were you gonna tell me, though?
+  # {He} gave you a really easy way out, and you didn't take it. You just asked for the call you didn't make.
+* Put your arms around {him}. <comfort>
+  ~ i hug {him} | hold {him} | i just hold {him} | give {him} a hug | come here
+  = empathy 3, calm 1; remy +1; +hugged
+  [REMY hug]
+  > {He} lets you. {He} pats you on the back a couple times.
+  REMY numb: I'm okay. Let's just eat.
+  # {He} needed that, probably. But a hug can also be the end of a conversation, and {he} hadn't told you the rest yet.
+* "Okay. You want the noodles, or the rice?" <comply>
+  ~ let's eat | okay, if you're sure | alright, let's have dinner | we don't have to talk about it | okay, let's just eat
+  = calm 1; remy -1; +ate
+  REMY numb: Sure.
+  # {He} said {he} was fine, and you believed {him}, and it was kind of a relief. You asked noodles or rice, and {he} said "sure."
+--
+-> after_rice
+
+== sub_key
+?key The sub said congratulations. Now {he} says it's fine, it's just a day, and {he}'s opening the rice. What do you do?
+* "Somebody should've canceled her in January. I'm calling them tomorrow." <confront>
+  ~ she said congratulations? who says that | that's awful, i'm calling them | how does nobody cancel that | somebody should have checked | that school is unbelievable | i'm gonna call the principal
+  = empathy 2; remy +0; +mad
+  REMY numb: It's nobody's fault. They forgot.
+  # You got mad for {him}, and you meant it. But now you're both talking about the school. And "they forgot" is kind of hard to hear today.
+* "It's not just a day, babe." <reflect>
+  ~ is it just a day, though | it's not fine, though | you don't have to say it's fine | do you want to talk about it | want to tell me about it | do you wanna talk
+  = empathy 2, notice 1; remy +0; +offered
+  REMY numb: I'm okay. Let's just eat.
+  # It isn't, and you both know that. But {he} already had an answer ready for that one. {He} stopped in the middle of a story, and you still don't know how it ends.
+* "What'd you say?" <ask>
+  ~ what did you say to her | what did you tell her | and then what | what happened then | tell me the rest | what did you do
+  = empathy 3, courage 2, notice 1; remy +3; +asked
+  REMY suspicious: To the sub? It doesn't matter.
+  YOU: What did you say, though?
+  # {He} gave you a really easy way out, and you didn't take it. You just asked what happened next.
+* Put your arms around {him}. <comfort>
+  ~ i hug {him} | hold {him} | i just hold {him} | give {him} a hug | come here
+  = empathy 3, calm 1; remy +1; +hugged
+  [REMY hug]
+  > {He} lets you. {He} pats you on the back a couple times.
+  REMY numb: I'm okay. Let's just eat.
+  # {He} needed that, probably. But a hug can also be the end of a conversation, and {he} hadn't told you the rest yet.
+* "Okay. You want the noodles, or the rice?" <comply>
+  ~ let's eat | okay, if you're sure | alright, let's have dinner | we don't have to talk about it | okay, let's just eat
+  = calm 1; remy -1; +ate
+  REMY numb: Sure.
+  # {He} said {he} was fine, and you believed {him}, and it was kind of a relief. You asked noodles or rice, and {he} said "sure."
+--
+
+== after_rice
+{asked} -> gary
+{ate} -> flowers
+{mad} -> flowers
+{why_call} -> flowers
+
+== shoes
+{hugged} > You get two forks. {He} eats about half of a spring roll.
+{offered} > You get two forks. {He} says the noodles are really good, and {he} doesn't eat any.
+REMY numb: I really am glad they signed.
+[REMY stand]
+[hide muddyshoes]
+[show muddyshoes hand REMY]
+{saw_mud} > Then {he} picks up {his} work shoes. The mud's dry now, and it's coming off on the rug.
+{!saw_mud} > Then {he} picks up {his} good work shoes. There's dried mud all over them. {He} was supposed to be teaching today.
+? {He}'s standing there holding the muddy shoes. {He} hasn't said where {he} went today. What do you say?
+* "Here, give me those. I'll clean them." <fix>
+  ~ i'll clean them | let me do that | give me the shoes | i got it, let me wash them | i'll get the mud off
+  = empathy 3, repair 2, notice 1; remy +2; +cleaned
+  REMY tired: You don't have to do that.
+  YOU: I know.
+  [hide muddyshoes]
+  > You sit on the edge of the tub with an old toothbrush. {He} stands in the door for a while, and then {he} starts talking.
+  # You couldn't fix today, so you fixed the shoes. And {he} had somebody to talk to who wasn't staring at {him}.
+* "Is that from the soccer field at school?" <ask>
+  ~ did you have recess duty | is that from school | did you go outside with the kids | is that from the soccer field
+  = notice 1; remy -1; +soccer
+  REMY numb: Yeah. Probably.
+  # {He} wasn't on any soccer field today. But you gave {him} an answer that was easier than the real one, and {he} took it.
+* "Where'd you go today?" <ask>
+  ~ where did you go | what happened to your shoes | how'd you get so muddy | did you go somewhere | you weren't at school
+  = empathy 2, notice 2, courage 1; remy +1; +where
+  > {He} looks at the shoes for a while.
+  # You didn't ask about the first part, and you still got to ask about this part. {He} only needed one question.
+* "Leave those. Come lie down, I'll put something on." <comfort>
+  ~ let's watch something | come watch tv with me | just leave them | let's just relax | come sit down
+  = calm 2, empathy 1; remy +0; +tv
+  REMY numb: Okay.
+  [show tv back]
+  [show muddyshoes floor]
+  [REMY asleep]
+  > You watch two episodes of something. {He}'s asleep before the second one's over.
+  # That was a nice thing to do for somebody who's had a day like that. You still don't know what kind of day it was.
+--
+{cleaned} -> reservoir
+{where} -> reservoir
+-> dinner
+
+== flowers
+[remember flowers]
+{ate} > You eat on the bed, right out of the boxes. {He} asks you about the contract, and you tell {him}. You're right at the good part when the doorbell rings.
+{mad} > You get two forks. Neither of you says much. Then the doorbell rings.
+{hugged} > You get two forks. {He} eats about half of a spring roll. Then the doorbell rings.
+{offered} > You get two forks. {He} says the noodles are really good, and {he} doesn't eat any. Then the doorbell rings.
+[sound doorbell]
+[show flowers right]
+[show letter hand REMY]
+> It's flowers, from Gloria, {his} mom. The card says, "Thinking of you two today." You bring them up to the bedroom, and {he} reads the card for a really long time.
+REMY sad: She called me, too. At like seven this morning.
+? {His} mom remembered what today is, and {he}'s still looking at the card. What do you say?
+* "What'd you tell her?" <ask>
+  ~ what did you say to her | what'd you say | what did you guys talk about | did you tell her how you're doing | how was that
+  = empathy 3, notice 2; remy +2; +mom_asked
+  REMY numb: That I was fine. That I was going to work.
+  > {He} looks over at {his} good work shoes. There's mud all over them.
+  # You asked one small question, and now {he}'s telling you about today. Nobody else got this part. Not even {his} mom.
+{!said_it} * "She remembered, and I forgot." <own>
+  ~ i forgot and she didn't | your mom remembered and i forgot | i should have been the one who remembered | i forgot
+  = repair 3, candor 2; remy +2; +she_did
+  > {He} looks up from the card. {He} doesn't say it's okay. {He} moves over so you can sit down.
+  # That's the first time you've said it tonight. You forgot. {He}'s known that since you walked in, and now {he} doesn't have to act like you didn't.
+{said_it} * "She remembered. I still can't believe I forgot." <apologize>
+  ~ i feel so bad that i forgot | even your mom remembered | i can't believe i forgot and she didn't | i'm so sorry i forgot
+  = repair 1, candor 1; remy -1; +again
+  > "I know," {he} says. "It's okay." {He} pats you on the knee.
+  # You already said it once, and that was good. This time {he} had to tell you it's okay, and {he}'s the one with the card.
+* "That's so nice of her. Let's call her back." <invite>
+  ~ we should call her | that was sweet of her | let's call and say thank you | you should call your mom
+  = empathy 1, calm 1; remy +0; +call_her
+  > "Tomorrow," {he} says. {He} puts the card back in the envelope.
+  # It was nice of her. But {he}'d just started telling you about this morning, and now you're talking about {his} mom.
+* Go find a vase. <act>
+  ~ i put them in water | put the flowers in water | i go get a vase | i'll find something to put them in
+  = calm 2; remy +0; +vase
+  [show tv back]
+  > You don't have a vase. You end up using the big measuring cup. When you get back upstairs, {he}'s got the TV on.
+  # Somebody had to do it, and it's easier than standing there. But {he}'d just started telling you about this morning, and you went to look for a vase.
+* "She could've called me, too." <blame>
+  ~ why didn't she call me | somebody could have told me | she could have reminded me | nobody told me
+  = candor 1; remy -2; +nobody_told
+  REMY cold: It's on the calendar.
+  # She could have. But it's not her job to tell you what day it is. And {he}'s right, it is on the calendar.
+--
+[hide letter]
+{mom_asked} -> reservoir
+{she_did} -> reservoir
+-> dinner
+
+== gary
+{why_call} REMY numb: So there was a sub in my room this morning.
+{why_call} > The school booked her last fall, because {he} was supposed to be home with a baby this week. Nobody ever took it off the schedule.
+{why_call} REMY numb: And she goes, "Oh my god, congratulations!"
+{why_call} > {He} does a big smile, like the sub did. Then {he} stops.
+HOLD 8 {He}'s still holding the lid. Can you stay quiet and let {him} get there?
+held:
+  = empathy 3, calm 2; remy +1; +gary
+  > {He} picks at the lid on the rice for a while.
+  {!app} REMY numb: And she's like, "What'd you have?" And I said, "Gary."
+  {app} REMY numb: I pressed yes. And then it wants to know the name. So I put Gary.
+  > That's what you two called the baby, ever since the first ultrasound. It started out as a joke, and then it was just the name.
+  [REMY laugh]
+  {!app} REMY crying: And she said that was a good strong name.
+  {app} REMY crying: And it goes, "Welcome, Gary!" With like, balloons.
+  # You would've said something nice, and {he} would've stopped there. You never would've heard about Gary.
+left:
+  = empathy 1, calm 1; remy +0
+  {!app} > "That's awful," you say. "Somebody at that school should've..."
+  {!app} REMY numb: It's nobody's fault. They forgot.
+  {app} > "That's awful," you say. "They shouldn't be allowed to just..."
+  {app} REMY numb: It's an app. It doesn't know.
+  # You got mad for {him}, and you meant it. But {he} wasn't done with that part, and now {he}'s going to skip the rest of it.
+--
+
+== reservoir
+{said_it} REMY sad: So I left. I just drove up to the reservoir and walked around it, like twice. And I kept thinking, if you call me I'll tell you where I am.
+{why_call & asked} REMY sad: So I left. I just drove up to the reservoir and walked around it, like twice. And I kept thinking, if you call me I'll tell you where I am.
+{app} REMY sad: I got to school, and I couldn't stay there. So I drove up to the reservoir and walked around it, like twice. And I kept thinking, if you call me I'll tell you where I am.
+{why_call & !asked} REMY sad: I got to school, and I couldn't stay there. So I drove up to the reservoir and walked around it, like twice. And I kept thinking, if you call me I'll tell you where I am.
+{!why_call} > You didn't call. {He} asked you to, at eleven-thirty, and you sent back a thumbs up. You didn't even remember doing it.
+{why_call} > You didn't call. You sent a thumbs up.
+{!asked} -> pen
+> And at four you texted {him}, "Thai?" {He} said, "Sure."
+? {He} walked around up there with {his} phone in {his} hand, and you asked about dinner. What do you say?
+* "I would've come. I would've walked right out of that meeting." <defend>
+  ~ you know I would have dropped everything | I'd have been there in ten minutes | if I'd known I'd have come | I would have left work
+  = candor 2, empathy 2; remy -1; +wouldve
+  REMY sad: Yeah, I know you would've. If I asked you.
+  # It's probably true. But it kind of makes it {his} fault for not asking, and today {he} couldn't ask.
+* "I'm calling out tomorrow. We'll go up there together." <invite>
+  ~ let's go tomorrow | I'll take the day off tomorrow | we can go up there in the morning | I'll stay home with you tomorrow
+  = empathy 2, courage 1; remy +0; +tomorrow
+  > "Tomorrow's the fifteenth," {he} says.
+  # You'd really do it, and it's a nice thing to offer. But it's not a day off {he} needed. It was today.
+* "You wanna go back up there? It's light out till eight." <invite>
+  ~ let's go to the reservoir | take me there | come on, show me where you walked | do you want to go back there with me | let's go up there right now
+  = empathy 3, courage 3, repair 1; remy +2; +went
+  > {He} looks out the window for a while.
+  REMY surprised: You'd have to change your shoes, though. It's so muddy up there.
+  # You missed almost the whole day. There's still about an hour and a half of it, and you asked {him} for that.
+* "I can't read your mind, babe. Next time say 'reservoir,' and I'm in the car." <blame>
+  ~ you've gotta tell me though, I can't read your mind | why didn't you just say | I'm not a mind reader | you have to tell me these things | you should have told me where you were
+  = candor 1; remy -2; +mind
+  REMY cold: Yeah, I know you can't. I just wanted to see if you'd know.
+  # It was kind of a test, and that's not really fair, and {he} knows it's not. But {he} was up there by {himself}, waiting for you to call.
+* "And I texted you about Thai food." <own>
+  ~ I asked you about dinner | you were up there and I said Thai | that was all I sent you | all I said was Thai
+  = repair 3, candor 3; remy +3; +thai
+  REMY amused: You did. You were like, "Thai?" With a question mark.
+  # You said the worst part yourself, so {he} didn't have to. And it's so bad that it's a little bit funny.
+--
+
+== pen
+{!asked} [hide muddyshoes]
+[hide papers]
+[show papers hand REMY]
+{went} > {He}'s got {his} coat on already when {he} stops in front of the calendar. {He} takes it off the wall.
+{thai} > {He}'s still kind of laughing when {he} takes the calendar off the wall. Then {he} isn't.
+{wouldve} > Nobody says anything for a while. Then {he} takes the calendar off the wall.
+{tomorrow} > {He} looks over at the calendar when {he} says it. {He} gets up, and {he} takes it off the wall.
+{mind} > {He} gets up to get away from you for a second, and {he} ends up in front of the calendar. {He} takes it off the wall.
+{!asked & !cleaned} > {He} takes the calendar off the wall. {He} sits down on the bed with it.
+{cleaned} > You leave the shoes in the tub to dry, and you both go back in the bedroom. {He} takes the calendar off the wall. {He} sits down on the bed with it.
+{saw_dot} > There's that pencil dot, on the fourteenth. That's all it says.
+{!saw_dot} > There's a little pencil dot on the fourteenth, for the due date. That's all it says.
+{owned} REMY afraid: You know what I was scared of, though? Up there? That one of these years I'm gonna forget too.
+{sat} REMY afraid: You know what I was scared of, though? Up there? That one of these years I'm gonna forget too.
+{!owned & !sat} REMY afraid: I'm gonna forget too, one of these years. That's what I kept thinking about up there. I'm gonna forget.
+? "I'm gonna forget too," {he} says. What do you do?
+* "You remember what you ate on our first date. You're not forgetting this." <comfort>
+  ~ there's no way, you'd never forget that | of course you won't | that's impossible | you'll always remember | you could never forget | you're not gonna forget
+  = empathy 1; remy -1; +you_did
+  REMY sad: You did.
+  # You wanted that to help. But you're the one who forgot, and it was today.
+* "Then we'll take turns. You forget one year, and I'll forget the next one." <joke>
+  ~ one of us will remember | I'll cover for you | we'll trade off | I'll remember when you don't
+  = empathy 3, candor 2, courage 2; remy +2; +turns
+  [REMY laugh]
+  REMY crying: That's so dumb. That's such a dumb idea. Okay.
+  # It's a strange thing to joke about, but {he} got what you meant. {He} doesn't have to be the only one who remembers.
+* Get a pen and go over the dot. <act>
+  ~ I write it on the calendar | I put it in ink | write the name down | I make the dot permanent
+  = repair 3, empathy 2, courage 1; remy +3; +ink
+  {gary & !app} > You write "Gary" next to it. Nobody's ever written it down before.
+  {gary & app} > You write "Gary" next to it. Now it's written down someplace better than that app.
+  {gary} REMY crying: Okay. Yeah. That looks right.
+  {!gary} > You press so hard it goes through to the next month.
+  {!gary} REMY crying: Well, it's not coming off now.
+  # Now it's written down, so it's not all on {him} to remember.
+* "We could plant something. Like a tree, so it's there every year." <fix>
+  ~ let's plant a tree | we could plant something | let's do something for it every year | we should have a place for it
+  = empathy 2, repair 2; remy +0; +tree
+  REMY tired: Maybe. Yeah. Maybe a tree.
+  # That's a really good idea for some weekend. Right now it's a pencil dot, and {he}'s holding it.
+* "We could try again, you know. Whenever you're ready." <fix>
+  ~ there'll be another one | we can have another baby | next time it'll work out | we can always try again
+  = courage 1; remy -2; +another
+  REMY hurt: I'm not talking about another one! I'm talking about this one!
+  # Maybe you will, and maybe someday {he}'ll want to hear that. Today it sounded like you were ready to move on to the next one.
+--
+{went & !another & !you_did} -> water
+-> pen_end
+
+== water
+[set park dusk]
+[music tender]
+(wide)
+> You two eat Thai food on a bench by the reservoir. You don't really talk.
+{gary} REMY amused: Gary would've hated this. It's so windy.
+{!gary} REMY tired: It was way windier this morning.
+{ink} > You've both got ink on your hands.
+{tree} > {He} points at a spot past the dam. "There," {he} says. You think it's a good spot for a tree, too.
+{turns} REMY tired: So next year's my turn to forget, right?
+{turns} YOU: Yeah. I've got next year.
+> There's one spring roll left. You keep telling each other to take it.
+END You went back up there together
+
+== pen_end
+[music tender]
+[hide papers]
+[show papers wall]
+[REMY sit]
+{another & asked} > {He} doesn't say anything for a long time. Then {he} asks if you got spring rolls.
+{another & !asked} > {He} doesn't say anything for a long time. Then {he} asks if there's any rice left.
+{you_did & !went} > You don't have anything to say to that. {He} moves over on the bed, so there's room for you.
+{you_did & went} > You don't have anything to say to that. {He} takes {his} coat back off. {He} sits down on the bed, and {he} makes room for you.
+{went} > You don't end up going back to the reservoir. {He}'s too tired.
+{asked & busy} > You eat on the bed, right out of the boxes. The curry got all over the dresser.
+{asked & !busy} > You eat on the bed, right out of the boxes.
+[show hat bed]
+{flowers} > {He} goes to put {his} mom's card in the bottom drawer. There's a tiny yellow hat in there. It's the only baby thing you kept, and you forgot it had ears. {He} puts it on the bed between you.
+{saw_drawer & !flowers} > {He} gets the little yellow hat out of the drawer. {He} puts it on the bed between you. It's got ears.
+{!saw_drawer & !flowers} > After a while {he} opens the bottom drawer. There's a tiny yellow hat in there. It's the only baby thing you kept, and you forgot it had ears.
+{tree} [show phone hand]
+{tree} > You look up trees on your phone for a while. {He} picks one.
+{tree} [hide phone]
+{!ink} > Before you turn the light off, you get a pen, and you go over the dot on the calendar.
+{!ate} REMY tired: Okay, so tell me about the contract. No, I do wanna know. Just, like, in a minute.
+{ate} REMY tired: Okay, tell me the contract thing again. I wasn't really listening before.
+END You put it on the calendar
+
+== dinner
+{!flowers} [hide muddyshoes]
+{tv} [show muddyshoes floor]
+{tv} [REMY lie]
+{soccer} > {He} puts the shoes out in the hall. {He} doesn't say where {he} went, and you don't ask.
+{tv} [hide tv]
+{tv} > You turn it off. {His} shoes are still in the middle of the floor.
+{vase} > "What'd I miss?" you say. "Nothing," {he} says.
+{flowers} > {He} puts the card in the bottom drawer, next to a tiny yellow hat. It's the only baby thing you two kept. Then {he} pushes the drawer shut with {his} foot.
+{again} > {He} tells you it's okay one more time, when you go to turn the light off.
+{call_her} > {He} doesn't call back. On Saturday Gloria calls you, and she asks you how {he}'s doing. You say {he}'s fine.
+{nobody_told} > You look at the calendar on your way to bed. There's one little pencil dot on it.
+{saw_drawer & !flowers} > The bottom drawer's still open a little. You push it shut with your foot.
+{!saw_drawer & !flowers} > The bottom drawer's open a little. There's a tiny yellow hat in there. You push it shut with your foot.
+{said_it} LATER: That Sunday {his} brother comes over. You're in the kitchen, and you can hear {him} telling {his} brother about that day. There's a reservoir in it, and what {he} said to the sub. {He} never told you either one of those.
+{!said_it} LATER: That Sunday {his} brother comes over. You're in the kitchen, and you can hear {him} telling {his} brother about that day. There's a sub in it, and a reservoir. There's a lot in there that {he} never told you.
+END You heard the rest from the kitchen

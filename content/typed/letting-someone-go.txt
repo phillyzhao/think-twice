@@ -1,0 +1,117 @@
+? Bram's smiling at you, and he just asked what's up. What do you say?
+1 ~ How'd the game go after that? | Tell him congratulations, that's a big deal for a kid. | that's awesome, how old is he | tell me more about the game | good for lukas
+2 ~ this isn't working out
+3 ~ Bram, we're letting you go. Today's your last day. | Thanks for the coffee, and that's great about Lukas. I don't wanna drag this out, so I'm just gonna say it. I'm letting you go. | Bram, I'm letting you go. | Thanks for this, and congrats to Lukas, that's huge. I wish I had something good on my end, but I don't. Today's your last day. | you're fired | i'm letting you go today | today is your last day
+4 ~ i have to let you go, i know the holidays are coming | i hate doing this right before christmas but you're let go | i'm sorry about the timing, but it's your last day
+BRAM amused: Oh, sure. Wait, am I in trouble?
+~ Come in, shut the door. I need to talk to you about something serious. | That's awesome, tell Lukas congrats. Can you close the door? | hey sit down a sec | Get up, close the door and point to the chair. | hey. can u shut the door | Oh, thanks. Um, can you sit for a sec? | Shut the door, hand him the chair, and pull out the HR page | That's awesome about Lukas. Sit down, I need to talk to you. | Come in and shut the door, Bram. We need to talk. | I set the coffee down without drinking it and close the door. | thats awesome. uh we gotta talk | Sit down, Bram. I've got some bad news. | Sit down, Bram. This isn't a good one, so I'm just gonna say it. | That's great about Lukas. Sit down for a second, I've got something hard to tell you. | close the door | we need to talk | have a seat | can you sit down for a minute | i've got bad news | it's not good news
+BRAM happy: I was over there anyway! I'm in a good mood, okay?
+~ Thanks for the coffee! Not much, how's your week? | What's the coffee for? | thanks for the coffee | what's the coffee for | how are you | why'd you get me coffee
+BRAM confused: Is this an HR thing? I've been way better about that stuff.
+~ Do you remember the two warnings we talked about? | Has HR talked to you this morning? | remember your warnings | did hr talk to you | this is about the warnings
+
+? He just asked you for one reason. What do you tell him?
+1 ~ we're cutting your position | it's budget cuts | the company's downsizing
+2 ~ Because nobody on this team wants to work with you. | you take credit for other people's work | nobody wants to work with you | you stole luis's work
+3 ~ You had two warnings about checking your numbers, and then it happened again. | It's everything on this page. July, September and last week. | Slide the HR page across the desk to him. | You got warned in July and again in September about your numbers. Last week Harlow got the wrong price and we lost forty thousand. That's the reason. | The Harlow price, after two warnings. That's the reason. | You don't check your work, and you were told twice. | It's on this page. Let's go through it, then talk about your last check. | Slide the HR page across the desk | You got a warning in July and another in September about checking your numbers. Last week Harlow got the wrong price and it cost forty thousand dollars. That's why. | I'm sorry I let you go on about Lukas. The reason's the numbers, not you as a person. | The Harlow price. It cost us forty thousand, after two warnings about checking your numbers. | You're right, I should've told you first. It's the two warnings and then last week. | I slide the page across the desk. | you had two warnings | it's all on this page | july, september, and last week
+4 ~ The Harlow price. It cost forty thousand dollars. | the harlow price man | harlow. forty grand | It's the Harlow mistake. I'm so sorry. | u sent harlow the wrong price | the harlow mistake | you cost us forty thousand dollars | you sent harlow the wrong number
+BRAM annoyed: Everybody signs those! It's like a formality!
+~ Do you remember signing these? | Did you read the warnings when you signed them? | Do you remember signing the July and September warnings? | you signed these | did you read the warnings | is this your signature
+BRAM angry: That's not a reason! That's what people say when they don't have one!
+~ The decision's made, Bram. I'm sorry. | I just don't think this is working out. | This was a really hard decision, and it's nothing against you as a person. | it's just not working | it's not personal | the decision's been made | i'm sorry, it's final
+BRAM angry: I thought I did! I was doing like four things at once!
+~ Did you check that price before you sent it? | why didn't you check the price | did you even check it | how could you send that out
+
+? He's right. You never did. What do you say?
+1 ~ That's not true. I like you fine. | I'm sorry you feel that way, Bram. I've always respected what you bring. | i like you | that's not true at all | i've always liked you
+2 ~ You're right, I never liked you. | you're right, i never liked you | yeah, i should have told you | true, i never did
+3 ~ We didn't always get along, but that's not why. | You're right, we're not close. It still comes down to what's on this page. | No, I didn't. You still sent the wrong price. | You're not totally wrong that we've had our thing. But you got Harlow for us and I never forgot that. I didn't send them that price, though. | We've had our differences, but that's not why. You signed both of these. | No, I didn't. And I still kept you five years. | no, but that's not why | you're right, but it's about the work | we never got along, that's not the reason
+4 ~ It's not about liking you. It's about the numbers. | not about that bram | I'm not gonna argue about whether we clicked. You signed two warnings and then Harlow got the wrong price. I'd be doing this even if you were my best friend. | This is about the numbers, Bram. Not who I like. | its not about that. its the price | This is about the warnings and the forty thousand dollars. That's what's on the page. | thats not what this is about man | it's not personal | it's about the numbers, not you | i'd do this to anybody
+BRAM angry: You look at your phone every time I talk! Every single time!
+~ I'm sorry you feel that way. | What makes you think I've been waiting? | why do you think that | i'm sorry you feel like that | what makes you say that | when did i ever do that
+BRAM hurt: I don't know! You could've just been nice to me!
+~ Would you have checked the numbers if I liked you more? | What do you think I was supposed to do after forty thousand dollars? | Would it matter to you if I had? | what was i supposed to do | would that have changed anything | does it matter if i like you
+BRAM angry: I saw the page! I'm asking you!
+~ Tap the page where his signature is. | Let's stick to the page and talk about what happens next. | Tap the July warning with my finger | I don't take the bait, I just point at the page. | point at the page | look at the warnings again | it's all right here
+BRAM sarcastic: Oh, so now you say something nice.
+~ You've done good things here. This one just couldn't be fixed. | you did some good work here | you're good at a lot of things | i respect what you did for us
+
+? Nobody out there knows that Bram just got fired. They're all looking at you two. What do you do?
+1 ~ Tell everybody to give us a minute. | I announce it's lunch and everybody should go. | everybody go to lunch | can we have the room | take a break, everybody
+2 ~ Nobody told me anything. I saw it myself. | Luis didn't say a word to me, so leave him alone. This is between you and me. Come sit down. | Get up, close the door, and say quietly, "Nobody told me. Come sit." | Tell him Luis didn't say anything | "Luis didn't say a word. That was me noticing, and you're done shouting at him." | "Hey, this is between you and me, leave Luis out of it. Nobody came to me. Come back in and we'll finish." | I tell everybody Luis didn't say anything, this came from me. | luis didn't tell me anything | it was me, not luis | nobody said anything, i noticed it
+3 ~ Bram, come back inside and shut the door. | get back in here now | bram. get in here and shut the door | Walk him back in and call HR to come down | I step out and tell Bram to come back in my office, now. | bram stop. inside | get back in my office | bram, inside | come back in here and shut the door
+4 ~ I let Luis answer him. | let luis talk | wait for luis to say something | stay quiet
+BRAM angry: What, now you care what people think?
+~ Can we please talk about this in private? | "Come on, you don't want them seeing you like this." | I walk over and quietly ask Bram not to do this to himself. | Bram, do you really want to do this out here? | let's not do this here | can we talk in private | you're embarrassing yourself | please calm down
+BRAM angry: He's sitting right there! I'm just asking him a question!
+~ Stop it, Bram. Leave Luis out of this. | "Bram, why are you asking him?" | leave him alone | why are you yelling at luis | stop it bram | don't bring luis into this
+* You get in between them. Bram leans over so he can still see Luis.
+~ Walk over, stand between him and Luis and hold my office door open. | Step between him and Luis | I get between Bram and Luis's desk. | stand in front of luis | walk over to them | block him
+* Luis looks like he wants to hide under his desk. He still hasn't put the sandwich down.
+~ Enjoy your sandwich, Luis, nothing to see here. | Is Luis okay? | luis, are you ok | sorry about this, luis | look at luis | nothing to see here
+
+? You told him it's the money, and he just showed you a number. What do you say?
+1 ~ It isn't really the money. It's the warnings and the Harlow mistake. | I shouldn't have said it that way, because it's not about money. It's the numbers, two warnings and Harlow. I'd rather be straight with you than have you think a pay cut fixes it. | I wasn't straight with you. It's not money, it's the Harlow price. | Put that away, Bram, I shouldn't have said it that way. They're filling the job. It's the two warnings and last week. | It's not about the number, Bram. I wasn't honest with you, it's your mistakes. | i lied, it's not the budget | it's really the warnings | it was never about money
+2 ~ i already asked and they said no | i tried to get you that | i fought for you
+3 ~ Let me take that to HR and see. | i'll ask hr | let me see what they say | i'll check and call you
+4 ~ twenty percent isn't enough | it'd have to be more than that | that doesn't get us there
+BRAM pleading: But why not? If it's the money, I'm saving you money!
+~ I'm sorry, that's not an option. | I don't have any say in it. The decision's final. | Taking less won't change it, Bram. | cant do it man | It's not about the price of you, hon. The job's not open to you. | no sorry. thats not gonna work | I don't think they'll go for that. I'm sorry. | I'll ask about your severance, but taking less won't change it. | I can see how bad you want to stay. I wish it worked like that. | I'm sorry, the answer's no. This is final. | I wish I could, I really do. | i cant do that sorry | that won't work | no, i'm sorry | it's final | i can't do that
+* You push it back over to him. He turns it right around again so you can see it.
+~ Gently push the phone back toward him. | Turn his phone face down, gently | I gently push his phone back toward him. | give him his phone back | put the phone down | look at the number
+BRAM confused: What page? You just said it was the budget.
+~ Did you read the page? | look at the page | did you see the warnings | read this
+BRAM hopeful: I already checked it. We can make that work.
+~ Can you check that math? Just kidding. | Where'd you get twenty percent? | Would you really work four days? | How long can you guys get by without a paycheck? | How about you check that number twice first. | could you live on that | are you serious | would you really do four days | how'd you get that number
+
+? He just lost his job, and he's asking you about the kids' jerseys. What do you say?
+1 ~ We'll take good care of the kids, don't worry about that. | we'll keep paying for the team | nothing changes for the kids | we'll cover next year too
+2 ~ Honestly I don't know. I'll ask finance and I'll call you, even though you won't work here | I don't know yet, but I'll check and let you know. | I think so. I'll have to check. | I'll ask finance today and call you by Friday. | I write down "ice time" and tell him I'll ask. | i'll check and call you | let me find out | i don't know, i'll ask today
+3 ~ how's lukas gonna take it | what will you tell lukas | is lukas gonna be ok
+4 ~ Bram. the jerseys are fine. don't worry about that right now | No, they keep the jerseys. Those are paid for. | The jerseys are theirs. I'll find out about next year's ice time. | Don't worry about that. The kids aren't losing anything today. | nah they keep em | They keep the jerseys, no question. Next year's ice time gets decided in January and I can't promise it, but I'll put in a good word. | They keep them. The season's theirs. | they keep the jerseys ofc | Jerseys, yes. Ice time next year, I can't promise. | Nobody's taking jerseys off nine-year-olds, Bram. The ice time gets decided in January, and I don't know which way it goes. I'll put in a word. | The kids keep them. You did a nice thing setting that up. | The jerseys are theirs. Ice time's up to finance in January, and I can't promise it. | They keep the jerseys. I'll ask about next year, but I don't want to tell you something I don't know. | ofc they keep them | they keep the jerseys | of course they can keep them | no, those are theirs
+BRAM hurt: Are you serious? They're nine.
+~ Yeah, we're gonna need fifteen tiny jerseys on my desk by five. | Yeah, we're gonna need those back. | yes, we need them back | they have to give them back | send them back please
+BRAM embarrassed: No. I haven't told anybody anything.
+~ Have you told the team anything about the company? | Does Lukas know the company pays for it? | did you tell the team | does lukas know we pay for it | do the other parents know
+BRAM numb: There's like ten more games. They've gotta wear something.
+~ Is there anything else about the team you're worried about? | When does the season end? | when's the season over | anything else | what else are you worried about
+* He watches you write it down. He's still waiting for you to say something.
+~ Shake my head and write ice time on a sticky note. | Nod and write "ice time" on a sticky note | make a note | write that down | nod
+
+? He just asked you to say he quit. What do you tell him?
+1 ~ Sure, and I'll say you left to coach hockey. | Sure, we'll tell everybody you quit. | I'll say you left to coach hockey. | ok, you quit | sure, i'll say that | i'll tell them you found something better
+2 ~ I don't think I can do that. | You didn't quit, and I'm not saying you did. | i can't lie about it | i won't say that | that's not true, so no
+3 ~ I can't say you quit. You'd lose your unemployment. | If it says you quit, you probably can't file. You don't want that. | u dont want that. no unemployment | Do you know what that'd do to your unemployment? | On paper it can't say you quit, because you'd probably lose unemployment. What you tell Lukas or your friends is up to you, and I'll just say you've moved on. | I can't, and you don't want me to. You'd lose unemployment. | no man then u dont get unemployment | I'll tell people you're moving on, and the paperwork says let go. | If it says you quit, you probably can't collect unemployment, and you've got Lukas to think about. I won't announce anything about why. You can tell people whatever you like. | I can't say you quit. If it says that, you probably can't get unemployment. | You can tell people whatever you want, but on paper it stays the way it is, for your own good. | Did HR go over unemployment with you? | you'd lose your unemployment | say what you want but the paper stays | if you quit you can't get unemployment
+4 ~ what do you want me to say | how should i put it | you tell me what to tell them
+BRAM confused: Why not? What's the difference?
+~ Shake my head and lean in so nobody else hears. | Shake my head slowly | I shake my head and tell him to talk to HR before he signs anything. | u dont wanna do that trust me | no | you don't want that | shake my head | bad idea | talk to hr first
+BRAM nervous: They're gonna ask, though. What are you gonna say?
+~ I won't tell people anything either way. You can tell them what you want. | Let me check with HR what I'm allowed to say. | I get it, you don't wanna face them. I'll keep it quiet. | I won't say anything bad about you to anybody. | i won't tell them anything | i'll keep it private | i won't say anything bad | let me ask hr what i can say
+BRAM embarrassed: Cause they're all gonna talk about it.
+~ Why do you want it that way? | Why do you want them to think that? | why | why does it matter | why do you want that | who cares what they think
+
+? "So you'd be my reference, though, right?" he says. What do you tell him?
+1 ~ I can't be a reference on your work. HR can confirm your dates. | I'll have to check with HR. | I tell him to ask HR for a letter with his dates. | hr won't let me | it's against policy | ask hr for a letter
+2 ~ I can confirm your dates and that you brought in Harlow. That's it. | I'll write down what you're really good at, the sales part, and stand behind that. | I'll say every good thing I honestly can. | i'll tell them about harlow | sure, i can say you brought in harlow | i'll say what you're good at
+3 ~ Of course, have them call me anytime. | I'll help you however I can. | of course | yes, put me down | sure, anytime
+4 ~ ask pam | what about somebody at harlow | maybe pam could do it
+BRAM suspicious: Wait, what do you mean? You said it was the money.
+~ It's not just the money, Bram. I can't vouch for the numbers. | I can talk about Harlow, you got us that account. But if they ask about accuracy I'll be honest. | I need to be straight, I told you it was budget and that wasn't the whole truth. If somebody asks if you check your work, I can't say yes. I can say you're a heck of a closer. | No. It wasn't the money, and I can't say you check your work. | I wasn't straight with you, and you need to know before you give out my name. It's the numbers. I can talk up how you landed Harlow, but if they ask about checking, I won't lie. | I can't be your reference, Bram. It's not just the money. | I can confirm you worked here and that you landed Harlow. I can't say you check your work. | it wasn't just the money | i can't say you check your work | i'd have to tell them about the mistakes | i lied about the budget
+BRAM nervous: Come on. Who else am I gonna put?
+~ Let me think about it and get back to you. | idk bram, not sure im the best one | Is there somebody else you could ask too? | Pause and look at the HR page on the desk. | idk man. not sure i can | Take a breath and shake my head | idk man lets talk abt that later | Put Luis down. | i don't know | let me think about it | i'm not the right person | ask somebody else
+BRAM hopeful: I don't know, that I'm good? That I work hard?
+~ What would you want me to say about you? | what do you want me to say | what should i tell them | what would i say about you
+BRAM annoyed: No! I just found out!
+~ Have you got somewhere in mind already? | do you have something lined up | where are you applying | do you have another job
+
+? They're about to start making fun of Bram, and everybody's looking at you. What do you do?
+1 ~ Not funny, guys. He's got a kid. Get back to work. | Say he was a pain, but he loved that kid | he's got a kid | think about lukas | he has a son you guys
+2 ~ Hey, let's not. He worked here five years and got us Harlow, and he's got a kid. Let's all get back to it. | he got us harlow | he did some good stuff here | you know he landed harlow, right
+3 ~ I know, I heard him too, and he was a lot this morning. But I don't wanna be the one laughing at him on his last day, so let's drop it. | drop it | i don't want to talk about bram | we're not talking about him
+4 ~ Don't laugh. Just get my coffee and walk out. | Don't laugh, and just get my coffee and leave | Keep a straight face and walk out | I water the plant he left and don't say a word. | walk out | get my coffee and go | say nothing and leave
+* "Oh, come on, it's just a joke," somebody says. They're all still looking at you.
+~ Say, Come on, he just lost his job. | How would you like it if people did that after you left? | Keep a straight face and shake my head. | Laugh a little, then feel bad and tell everybody to quit it. | Knock it off. He got fired today. | Ask them how they'd feel if that was them | I tell them to knock it off. He just lost his job. | I say he had a rough day, so let's be kind. | How would you guys feel if it was you? | Tell them to knock it off. | not cool guys | nah cmon. not cool | I tell them the next one who does the voice gets his Harlow numbers to check. | he just lost his job | how would you feel | be nice | that's mean | shake my head | not cool | knock it off | let's not do this
+* That works for about five seconds. Then somebody does the voice again.
+~ Change the subject to something about work. | Change the subject and ask who's finishing Bram's accounts | I don't laugh, I just grab my water and say let's get back to work. | Who's gonna take over his accounts? | change the subject | who's taking his accounts | so how about that meeting | back to work everybody
+* You get one word out. It doesn't sound like him at all, and nobody laughs.
+~ I do the voice too and everybody cracks up. | do the voice | join in | make a joke about him | laugh with them

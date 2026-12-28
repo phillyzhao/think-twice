@@ -1,0 +1,116 @@
+? Your kid begged the nurse not to call you. What do you say?
+1 ~ did somebody do something to her | is somebody bullying her | is anybody being mean to her
+2 ~ I think it's spelling tests. I take her tablet if she does bad. | I didn't know this was a Friday thing. We've got a rule about spelling tests and the tablet, and I'm starting to think that's it. Can you tell me exactly what she said? | I think I know what this is, she's got spelling every Friday and I take her tablet if she gets under an eight. I didn't realize it was making her sick. | Thanks for telling me. I think she might be scared about spelling tests. | there's a spelling test on fridays | i take her tablet away for bad grades | it's the spelling test, i think
+3 ~ Thanks for calling. She probably just didn't eat. | idk she didnt eat prob | she probably didn't eat | i forgot her breakfast | she's just hungry
+4 ~ She's faking it because of the spelling test. | She's fine, she just doesn't want to go to school. I'll talk to her about lying. | she's faking | she didn't study | she's trying to get out of the test
+5 ~ i have to get back to work | can she stay here for a while | can she just lie down for a bit
+NURSE nervous: Hang on, just one second, okay? I wanted to get you by yourself first.
+~ Can I see her? | go in and sit on the cot next to her | go in and sit on the cot next to Dot | i walk into the next room and sit on the cot next to her | Is it okay if I talk to her here with you, so she doesn't think she's in trouble? | can i see her | go in and see her | can i talk to her | where is she
+NURSE neutral: Yeah. It's only Fridays, though. The rest of the week I never even see her.
+~ How long's she been feeling like this, and is it only Fridays? | wait every friday?? | I'll take her home and we'll see the pediatrician. | every friday | how long has this been going on | should i take her to the doctor | is it just fridays
+NURSE warm: Yeah. I kind of figured you didn't know.
+~ Oh. I didn't know it was that bad. | omg idk she hasnt said anything to me | i didn't know | she didn't tell me | she never said anything to me
+NURSE warm: Oh, of course. She's so sweet. She always asks about my plant.
+~ Thank you for looking after her. I'm glad she felt safe with you. | I'm really glad you're looking out for her. | thank you for calling | thanks for taking care of her | i'm glad she has you
+NURSE neutral: I gave her some crackers. She ate like six.
+~ Has she eaten anything this morning? | did she eat | has she thrown up | did you give her anything
+NURSE embarrassed: Oh, no, no! I didn't mean it like that.
+~ Wow, so I'm the bad guy now. | so it's my fault | so i'm the bad guy | are you saying i'm a bad parent
+NURSE nervous: She didn't say a lot. She just kept looking at the phone.
+~ Why wouldn't she want you to call me? | Has she said anything to you about what's going on? | Did she say why she didn't want you to call? | I didn't know she felt that way. Can you tell me exactly what she said? | Did she say why she didn't want you to know? | what did she say | why didn't she want you to call me | did she tell you why
+
+? "Are you mad?" she says, and she's waiting. What do you say?
+1 ~ I'm not mad. I'm worried about you. | I'm not mad at all. I was worried when the school called. You can tell me stuff, even the stuff you think is bad. | No, baby, I'm not mad. I was worried. | Nope, not mad, this is my worried face, and I guess it looks a lot like the other one. I'm glad you had a waffle. | I'm not mad. I was worried, and I think my worried face looks like my mad one. | i'm just worried | this is my worried face | i was worried about you
+2 ~ No, honey, I'm not mad. | nope not mad | This is just my face, kid. | nah im not mad | I'm not mad at you, honey. | I'm not mad at all. You didn't do anything wrong by feeling sick. | No, baby, I'm not mad. I'm just glad you're okay. | no bug im not mad | no, i'm not mad | not at all, honey | it's just my face
+3 ~ No. Is there something you think I'd be mad about? | why, did you do something | should i be mad | what would i be mad about
+4 ~ I'm not mad. But I need you to tell me the truth about your stomach. | not if you tell me the truth | that depends | tell me what's going on first
+5 ~ Let's get a snack and talk on the way. | no, let's get a snack | let's go get ice cream | wanna get a donut
+DOT nervous: Cause of your face. It's doing the thing.
+~ What makes you think I'm mad? | Why do you think I'm mad? | why do you think i'm mad | do i look mad | what makes you say that
+DOT confused: That's not a real face.
+~ turn around in my seat and make a goofy face | make a silly face at her in the mirror | i make a silly face at her | make a silly face | stick my tongue out | make a funny face
+DOT nervous: It hurts a little. But are you mad?
+~ I'm not mad about the waffle. How's your tummy? | Is your tummy still hurting? | how's your tummy | does your stomach still hurt | are you feeling better
+DOT nervous: Okay. But are you mad, though?
+~ I love you so much, you know that? | i love you | come here, honey | i love you so much
+DOT nervous: Um, my tummy hurts.
+~ What happens when you think I'm mad? | what happens when i'm mad | are you scared when i'm mad | what does it feel like when i'm mad
+DOT afraid: I knew it! I told her not to call you!
+~ I'm a little mad, yeah. Why didn't you tell me your stomach hurt? | yes, i'm mad | a little bit | yes, why didn't you tell me
+DOT nervous: Um. The mad one?
+~ Which face is this one? Guess. | guess | what do you think | which face is this
+
+? She got a six, she hid it, and she signed your name on it. What do you say?
+1 ~ You spelled Mom right, so that's something. | I sign it right under hers in purple marker and say your M is better than mine. | nice signature | that looks just like mine | you did a good job on my name
+2 ~ Were you scared to show me? | Is this why your tummy hurts on Fridays? | I'm not mad. You were scared, weren't you? | I'm not mad. It must've been scary carrying that around all week. | Were you scared of what I'd say? | Is this why your stomach hurts on Fridays? | were you scared to tell me | is that why your tummy hurt | did you think i'd be mad
+3 ~ It's okay. A six isn't the end of the world. | aw bug its ok. a six isnt the end of the world | a six is fine | i don't care about the grade | it's just a spelling test
+4 ~ You signed my name? That's lying, Dot. No tablet for two weekends. | no tablet for two weeks | you're in big trouble | you lied to me
+5 ~ we'll talk about it later | let's just go home | let's talk tonight
+DOT nervous: Really? Like, really really?
+~ its ok honey | its ok dot. not mad | It's okay, honey, everybody makes mistakes. | it's okay | i'm not mad | everybody makes mistakes
+DOT nervous: You already saw it, though. So I just gave it to you.
+~ Thank you for showing me. I'm not mad. | Thank you for showing me, honey. | You were gonna tell me, and you just did. That was brave. | thank you for showing me | that was brave | i'm glad you showed me
+DOT sad: It said it has to be signed, and I didn't wanna show you.
+~ You signed my name. Why'd you do that? | I'm really glad you gave it to me. Signing my name's not okay, but I think you did it because you were scared of the tablet rule. That one's on me to fix. | Signing my name's not okay. But I see why you did it. | Thank you for showing me. We do need to talk about the signing, but you're not in big trouble. | why'd you sign my name | you can't sign my name | signing my name is not okay | why did you do that
+DOT hopeful: So I still get my tablet?
+~ We're getting rid of the eight rule, and we'll practice together. | Six is more than half, kiddo, and you're not in trouble with me today. No signing my name, but the tablet thing was too much if it's making your tummy hurt. | we're changing the rule | no more tablet rule | you're not losing your tablet
+* She lets you hug her. Then she leans back and looks at your face again.
+~ put the paper down and hug her | pull her into my lap | i pull her into a hug with the paper still in my hand | hug her | hold her | pull her close
+DOT ashamed: Since I got it. I had it in my shoe.
+~ How long have you been worried about this one? | how long have you been hiding this | when did you get this | how long were you worried
+
+? Nobody told you about a test, and Dot's on the couch with both arms around her backpack. What do you say?
+1 ~ What's going on with the backpack, honey? | Unless that backpack's got a puppy in it, hand it over. | Honey, what's in the backpack? I'm not gonna yell. | I'd wait a second, sit by her, and ask if there's something in there that's worrying her. | Is there something you want to show me? | What are you hiding in there? | what's in there | what are you hiding | anything you wanna show me
+2 ~ Your teacher says there's a test. You're not in trouble. | Ms. Okafor wants me to sign something. I'm not gonna yell, and we'll talk about the tablet after. Can I see it? | I got an email from Ms. Okafor. Do you wanna show me together? | So Ms. Okafor wants me to sign something, and I've got a feeling it's in there with your waffle face. Whatever it says, we're gonna be okay. | Dot, Ms. Okafor emailed about a test. You can show me, I won't yell. | ms okafor emailed me kiddo. u wanna show me or nah | ms. okafor emailed me | your teacher says i have to sign something | i got an email about your test
+3 ~ how'd your spelling test go | what'd you get on spelling | did you get your test back yet
+4 ~ look in her backpack later | take the backpack and look | check it when she's not there
+DOT afraid: What test? Who told you about a test?
+~ Is there a test in there you wanna show me? | u got a test for me? | can i see the test | do you have a test for me | where's your test
+DOT afraid: No! It's mine!
+~ I know there's a test. Hand it over. | Give me the backpack. Now. | give me the backpack | hand it over | open it right now
+DOT nervous: Um. I forgot.
+~ Why didn't you tell me about last week's test? | why didn't you tell me about the test | how come you didn't say anything | why am i hearing this from your teacher
+DOT nervous: No. My tummy just hurts.
+~ Are you worried about what I'll say when I see it? | Are you scared about what's on it? | are you scared | are you worried i'll be mad | is something wrong
+DOT suspicious: Even if it's a really, really bad one?
+~ Show me, and no matter what's on it you keep the tablet this weekend. | You don't have to hide stuff from me. I love you even on bad spelling days. | you won't lose your tablet | i love you no matter what | it doesn't matter what you got
+* You sit down next to her. She moves the backpack over to her other side.
+~ sit down on the couch next to her | sit on the couch next to her and wait | i sit on the couch next to her and don't touch the backpack | sit with her | sit down next to dot | sit on the couch
+DOT nervous: I know. There's nothing, though.
+~ You know you can always tell me anything, right? | you can tell me anything | you can always talk to me | you know i'm here, right
+DOT curious: You failed a test? Did you get in trouble?
+~ I tell her about a test I failed when I was little. | i failed a test once | i was bad at spelling too | i got bad grades too
+
+? Under eight means no tablet. That's been the rule since September. What do you tell her?
+1 ~ No. We're changing that rule. | I don't think that rule's working if it's making you sick on Fridays. You can keep the tablet. Next week we'll practice together. | No tablet rule's done. We'll practice instead. | Thank you for showing me. That matters more to me than the six. | You're not losing the tablet this time. That rule isn't working. | I care more about you telling me than about any number. | i cross out the rule on the fridge | no more rule | that rule's over, just show me | i just want you to show me
+2 ~ Let's talk about the rule together. | What do you think the rule should be? | You know what, that rule isn't working, because you've been getting stomachaches and hiding stuff. We're gonna throw it out and figure out a new one together. | I think the rule's making you scared to tell me things, so let's change it together. | what do you think | what should the rule be | let's make a new rule together
+3 ~ The rule's the rule, but I'm not mad. | Yes, no tablet, and the fake signature's a separate talk. | Yes, it's no tablet. The rule's the rule. | it's still the rule | yes, no tablet | the rule stays, but i'll help you
+4 ~ don't hide them from me | only if you hide it | you're in trouble if you hide one
+5 ~ you don't have to show me | i won't check anymore | it's your business
+DOT nervous: Okay, but what about next time?
+~ You keep your tablet this time. | no u can keep it | nah u can keep the tablet | Let's not worry about the tablet right now. | set the tablet in her lap | no its ok u can keep it | you can keep it | keep the tablet this time | no, it's okay | don't worry about the tablet
+DOT confused: Like every day? Even Saturday?
+~ You keep it, but we do ten minutes of words every night. | You keep the tablet, and we'll use it to practice the words. | we'll practice every night | you keep it, but we practice | let's practice your words
+DOT sad: "Because." And "friend." And the other ones.
+~ Which words were the hard ones? | which ones are hard | what words did you miss | which ones can't you do
+* You sign it, and you give it back to her. She looks at your name, and then she looks at hers.
+~ sign the test with my real name and hand it back | sign the test | sign it for real | write my name on it
+
+? You practiced all week, and she got a four. She's holding it out to you. What do you say?
+1 ~ We're getting ice cream, and this one goes on the fridge. | put it on the fridge | let's hang it up | this goes on the fridge
+2 ~ A four's okay. Which ones were tricky? | I know you were nervous, and you showed me anyway. That's the part I care about most. Let's look at the ones you got and the ones you missed. | Let's look at which ones tripped you up, and try flash cards. | Which ones tripped you up? | which ones did you miss | let's see which ones were hard | what was the tricky one
+3 ~ A four! Well, we rocked those four. | you got four right | show me the four you got | four is better than nothing
+4 ~ you'll do better next time | next friday you'll get it | it's just one test
+5 ~ A four? We practiced all week. What happened? | but we practiced | you knew these | what happened
+DOT suspicious: But did you see it's a four?
+~ I'm so proud of you for showing me. | Thank you for showing me. We'll keep practicing. | good job showing me!! | I'm so glad you showed me. | ayy u showed me. proud of u | Look at you, holding it right out to me, that's a ten out of ten for that part. We'll get the words, we've got all week. | Thank you for showing me. I'm really proud that you did. | Four words is four words, and you showed me right away. That's the big part. | thats ok bug, u showed me!! | thank you for showing me | i'm proud of you | good job showing me
+DOT nervous: I was gonna hide it. But only for like one minute.
+~ You didn't hide it. That's huge. | A four's rough, but hiding it would've been worse. | you didn't hide it | i'm glad you didn't hide it | at least you told me
+DOT sad: I did try. I tried so hard.
+~ It's okay, honey. We'll keep trying. | You tried really hard. I saw you. | You tried your best, and that's all I ask. | you tried your best | you worked so hard | it's okay, we'll keep trying
+DOT confused: Why are we happy? It's a four.
+~ give her a high five and then a hug | give her a big hug | i take the paper and give her a high five | hug her | high five | give her a kiss
+DOT neutral: Just a little bit. Not like the other times.
+~ How'd your tummy feel today? | How are you feeling about it? Does your tummy hurt? | how's your tummy | does your stomach hurt | how do you feel
+DOT annoyed: Yeah! In the car I just say it. And Ms. Okafor goes so fast.
+~ Was it different when you had to write them by yourself? | was it harder at school | why was it different | is it harder when you write it

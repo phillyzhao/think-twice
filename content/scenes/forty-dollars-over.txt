@@ -1,0 +1,428 @@
+title: Forty Dollars Over
+id: forty-dollars-over
+region: orbital
+role: citizen
+level: 1
+minutes: 6
+skills: judgment, notice, empathy, candor
+cast: clerk(Marisol: she young apron), man(Man with a clipboard: he vest glasses), teen(Kayla: she long)
+set: carpark, evening
+notes: none
+logline: The cashier gave you way too much money back. You only noticed once you were outside, and now you're running late.
+before: You're bringing the salad to your sister's tonight, so you ran in for a few groceries and paid cash. Your niece Kayla's gonna be there. She's seventeen, and she's a cashier too, at a different store.
+goal: You want to make it to your sister's, and you want to feel okay about that money.
+principle: Give it back without getting her in trouble
+why: Giving it back is the easy part. The part people forget is who else can hear you. If her boss is standing right there, the same honest sentence could get her fired.
+takeaway: When a register comes up short, the cashier's the one who gets in trouble.
+mission: Give back one small thing you've been meaning to give back. Don't tell anybody you did it.
+ifthen: When I get too much change | I'll think about who gets in trouble for it, and give it back quietly
+---
+
+== start
+SPARE CLERK
+rude hurt: Okay. I'm just trying to do my job.
+huh confused: Sorry, what?
+nice embarrassed: Oh. Um, thanks. I'm good.
+ask nervous: I don't know. I just work here.
+joke embarrassed: Ha. Sorry, I'm kind of freaking out right now.
+off confused: Okay? Um, there's people behind you.
+quiet nervous: So, um. Did you need something?
+--
+(wide)
+[sound buzz]
+[TEEN texts]
+TEEN annoyed: Where are you? I just worked like six hours and Mom won't let us eat till you get here.
+[TEEN exit]
+[show money hand]
+> That's your niece, Kayla. It's 6:41, dinner's at seven, and you're still in the parking lot at the store. You go to put your change away, and there's three twenties, a ten, a one, and sixty-five cents.
+CALC You paid $50 for $18.35 worth of groceries, and you've got $71.65 in your hand. How much of that isn't yours? | 40 | dollars
+right:
+  = number 3
+  > Forty dollars. The three twenties are brand new, and they were stuck together. She thought she was giving you one.
+wrong:
+  = number 0
+  > You count it again on the hood of your car. It's forty dollars too much. The three twenties are brand new, and they were stuck together. She thought she was giving you one.
+  # 50 minus 18.35 is 31.65, so that's what you should've gotten back. 71.65 minus 31.65 is 40.
+--
+GUT keep it | go back in | do it tomorrow | check the time
+? Nobody saw, and nobody's coming out to stop you. What do you do about the forty dollars?
+* Go back in, and get in line. <act>
+  ~ I return it now | I walk back to the store | I take it back right away | go give it back
+  = judgment 2, courage 2; clerk +1
+  > You text Kayla that you're gonna be late.
+  [TEEN texts]
+  TEEN annoyed: Seriously? There's garlic bread.
+  [TEEN exit]
+  # You went, and you didn't give yourself time to come up with a reason not to. You still don't know who gets in trouble for this, though.
+* Text Kayla. "What happens to you if your register's forty short?" <ask>
+  ~ ask Kayla | text my niece, she'd know | does the cashier get in trouble for that | what happens to the person at the register
+  = judgment 3, notice 2; clerk +1; +warned
+  [TEEN texts]
+  TEEN confused: You get written up. Three times and you're fired. Why?
+  [TEEN exit]
+  > You're already getting out of the car.
+  # She's a cashier too, so you asked the one person who'd know. It took ten seconds, and now you know who to be careful for in there.
+* Call the number on the receipt. "You gave me forty dollars too much." <inform>
+  ~ I phone them and tell them | I'll call the manager | I let them know by phone | call the store
+  = candor 2, judgment 1; clerk -1; +phoned, +heard
+  > "Which register was it?" a guy says. You tell him four. "Register four. Okay. Can you bring it back in?" It sounds like he's writing it down.
+  # That was honest, and you did it right away. But the guy who picked up is her boss, so now he knows about it before she does.
+* Put it in an envelope, write "register 4" on it, and drop it off at eight tomorrow. <deflect>
+  ~ I'll sort it out later | I don't have time now | I'll drop it off in the morning | I'll do it tomorrow | I'm keeping it for now
+  = judgment 1, candor 1; clerk +0; +drove
+  [hide money]
+  [show envelope hand]
+  > You start the car. The envelope's in the cup holder, right there next to your knee.
+  # You probably mean it. But saying "tomorrow" is also what lets you drive away and feel okay about it.
+--
+{phoned} -> called
+{drove} -> exit_light
+-> inside
+
+== exit_light
+> You get as far as the exit, and the light's red. Right goes to your sister's, and left goes back around to the store. The receipt's on the dashboard. At the bottom it says, "Your cashier today was Marisol. How'd she do?"
+> Kayla's always complaining about the end of her shift. That's when they count her register.
+? So her name's Marisol. The light's gonna change in a minute. What do you do?
+* Fill out the survey on the receipt. Give her five stars. <praise-person>
+  ~ I leave her a good review | give her five stars | I write something nice about her | do the survey
+  = empathy 2, judgment 0; clerk +0
+  > It takes a minute and a half. You write "really nice," and you feel pretty good about it the whole way to your sister's.
+  # Somebody might even read it. But they count her register tonight, and it's forty dollars short.
+  -> dinner
+* Save it for the animal shelter on Saturday. <deflect>
+  ~ I'll donate it | I'll give it to charity | I'll do something nice with it | I'm just gonna keep it
+  = empathy 1, judgment 0; clerk +0
+  > You turn right. They've got a new dog down there with three legs, so it's a good cause.
+  # It'd be generous if it was your forty dollars. This forty is missing from Marisol's register.
+  -> dinner
+* Get in the left lane. <act>
+  ~ I go back | I make a U-turn | turn around right here | fine, I'll take it back now | ugh okay I'm going back
+  = judgment 3, courage 2; clerk +1; +turned, +heard
+  > The guy behind you honks. You wave at him, and you go left.
+  # You almost left, and then you didn't. That still counts.
+* Write "Marisol, $40" on the envelope, so it gets to her. <fix>
+  ~ I put her name on it | make sure it goes to Marisol | I stick to the plan, tomorrow at eight | it can wait one night
+  = notice 1, judgment 1; clerk +0
+  > You do it on your knee. The light turns green, and you're gonna be late either way.
+  # Now it'd get to the right person. But they count the registers tonight, and you're bringing it tomorrow.
+  -> dinner
+--
+-> called
+
+== called
+[set store evening]
+[CLERK stand]
+[MAN stand]
+[show papers counter]
+[show book counter]
+[music tense]
+{phoned} > The guy from the phone is already standing at register four with a clipboard. He's the shift manager. Your cashier's maybe nineteen, and her name tag says Marisol.
+{turned} > It's 7:02. A man with a clipboard is counting the money at register four. He's the shift manager, and he does one surprise count every night. Marisol's maybe nineteen.
+{phoned} MAN neutral: I just got a call about register four.
+{turned} MAN stern: I've got you forty dollars short.
+{phoned} CLERK nervous: Wait, is it about me? Did I do something?
+{turned} CLERK afraid: No, I counted it. I counted it twice.
+> There's a chemistry book open next to her register, and a list taped up that says "drawer errors, over or short." It's got two check marks on it, and at the bottom it says, "3 = termination."
+-> clipboard
+
+== inside
+[set store evening]
+[CLERK stand]
+[MAN stand]
+[show papers counter]
+[show openbook hand CLERK]
+[CLERK read]
+[show money counter]
+[show clipboard hand MAN]
+[MAN far]
+(wide)
+> Your cashier's standing in front of register four with a chemistry book open, and she's reading it out loud to herself. Her name tag says Marisol, and she's maybe nineteen. There's a list taped up by the register, with two check marks on it. She hasn't seen you yet.
+LOOK 3 You've got her two twenties in your pocket. What do you want to know before you walk up there?
+* There's a list by her register with two check marks on it. ! @papers
+  = notice 3
+  # It's for drawer errors, and at the bottom it says, "3 = termination." So she can't have one more.
+* There's a pile of ones sitting out on the counter. @money
+  # It looks kind of careless, but every register's got a pile of those. What you've got is twenties.
+* There's a man with a clipboard behind the counter. ! @body
+  = notice 3
+  # He's the shift manager. If you say it at a normal volume, you're telling him too.
+* She hasn't looked up since you came back in. @face
+  # It feels like she's avoiding you. She's studying, and she doesn't know anything's missing yet.
+* She's reading that book out loud. ! @openbook
+  = notice 3
+  # That's how she reads everything. If you hand her a note, the whole line's going to hear it.
+* She's only a little older than your niece. @face
+  # That's why you feel bad for her. It doesn't tell you how to give it back.
+--
+
+== four
+[show openbook counter]
+[CLERK stand]
+(close CLERK)
+{warned} > Three times and you're fired, Kayla said. There's already two check marks on that list.
+CLERK warm: Hi! Did you forget something?
+? There's a guy in line right behind you. How do you give Marisol the forty dollars?
+* Write "you gave me $40 too much" on the receipt, and slide it over. <inform>
+  ~ I pass her a note | I write it down for her | slip her a note about it | show her on the receipt
+  = candor 2, notice 2; clerk -2; +loud, +heard
+  > She reads it out loud, the way she reads everything. "You gave me forty..." Over at register five, the man with the clipboard turns around.
+  CLERK afraid: No, I counted it. I counted it twice.
+  # You kept it quiet, and that was smart. But she's been reading out loud since you walked in, and now her boss heard it too.
+* "Hey. I think you gave me forty dollars too much." <honest>
+  ~ you made a mistake with my change | you overpaid me | I got forty dollars extra | you gave me too much money
+  = candor 3, notice 0; clerk -3; +loud, +heard
+  > Over at register five, the man with the clipboard turns around.
+  CLERK afraid: No, I counted it. I counted it twice.
+  # It's all true, and you weren't rude about it. But her boss can hear you, so now he knows too.
+* Get some gum, and hand her both twenties for it. <act>
+  ~ I hand it back quietly | I whisper that she gave me too much | I buy something small and slip her the money | put the twenties under a pack of gum
+  = notice 3, judgment 3, empathy 2; clerk +3; +quiet
+  YOU: These were stuck together.
+  > She looks at the twenties. Then she looks at you.
+  CLERK shocked: Oh my God.
+  > She says it really quietly.
+  # You got in line like everybody else and kept your voice down. She can fix it, and nobody else has to know.
+* Give them to the man with the clipboard. "Somebody dropped these." <lie>
+  ~ I say I found it on the floor | can I talk to a manager | I hand it to her boss and don't say who | turn it in at lost and found
+  = empathy 2, judgment 1; clerk -2; +heard, +found
+  > "Huh. Thanks," he says. He's the shift manager. He drops them in the lost-and-found box, and then he goes over and counts register four.
+  [MAN closer]
+  MAN stern: I've got you forty dollars short.
+  CLERK afraid: No, I counted it. I counted it twice.
+  # You kept her out of it, and that was a smart thing to try. But the money's in a box now, and her register's still short.
+--
+
+== clipboard
+[music tense]
+{quiet} > Your line stopped moving, so the man with the clipboard comes over to see why. He's the shift manager.
+{loud} > The man with the clipboard is the shift manager. He's already on his way over.
+{!phoned & !turned & !found} [MAN closer]
+{!phoned & !turned & !found} MAN neutral: Everything okay over here, Marisol?
+{loud} MAN suspicious: I thought I heard somebody say forty dollars.
+{phoned} [show money hand]
+{phoned} > They both look at you. You've got the two twenties in your hand.
+{turned} [show money hand]
+{turned} > Then they both look at you, because you're standing there with two twenties in your hand.
+{found} > Then he looks at the lost-and-found box, and they both look at you.
+?key9 He's her boss, and he's got a pen in his hand. What do you say?
+{!heard} * "Yeah, we're good. I forgot something." <lie>
+  ~ all good here | no problem, just a pack of gum | everything's fine | we're fine, thanks
+  = empathy 3, judgment 3, courage 1; clerk +3
+  > He looks at you, and then he looks at her. Then he goes back to register five.
+  # The register's gonna come out right, so there's nothing he needs to do about it. And he never heard the word "mistake."
+{heard} * "Yeah, we're good. I forgot something." <lie>
+  ~ all good here | no problem | everything's fine | it's nothing
+  = empathy 2, judgment 0; clerk -1; +told
+  {!found} > He looks at the two twenties in your hand. He already knows about the forty dollars.
+  {found} > He looks at the lost-and-found box again. He already knows about the forty dollars.
+  # You were trying to cover for her. But he already knew, so now it looks like you're both hiding something.
+* "It was one mistake, and we're fixing it right now." <honest>
+  ~ she did nothing wrong, it was an accident | she's great, don't be mad at her | it was a simple error | she gave me too much change
+  = candor 2, judgment 0; clerk -3; +told
+  MAN curious: What kind of mistake?
+  {!quiet & !loud & !found} > She sees the two twenties in your hand, and she figures it out.
+  {found} > She looks at the box, and then at you, and she figures it out.
+  CLERK embarrassed: I gave them too much change by accident, so they came back with it.
+  # That's true, and you were sticking up for her. But all he heard was "mistake," and he's the one with the check marks.
+{!heard} * "That was me, sorry. I gave her the wrong bill and got all mixed up." <own>
+  ~ I messed up, not her | it's on me | that was my mistake, sorry
+  = empathy 2, judgment 2; clerk +1; +customer
+  > He writes "customer error" on his clipboard and goes back to register five.
+  # It gets her out of it. But he didn't know anything was wrong yet, and now it's written down.
+{heard} * "That was me, sorry. I gave her the wrong bill and got all mixed up." <own>
+  ~ I messed up, not her | it's on me | that was my mistake, sorry | it was my fault, not hers
+  = empathy 3, judgment 3, courage 1; clerk +3; +customer
+  > He looks at you for a second. Then he writes "customer error" on his clipboard and goes back to register five.
+  # He already knew about the forty dollars, so you made it your mistake and not hers. It's a small lie, and it got her out of trouble.
+*! Don't say anything. Look at Marisol. <wait>
+  ~ I wait for her to speak | I let her decide what to say | I don't say anything, I look at her | I just stand there
+  = perspective 2, judgment 2; clerk +0; +passed
+  {!heard} CLERK neutral: It was a price check. We're good.
+  {!heard} > He nods and walks away.
+  {heard & !loud & !found} > She sees the two twenties in your hand, and she figures it out.
+  {found} > She looks at the box, and then at you, and she figures it out.
+  {heard} CLERK embarrassed: I gave them too much change by accident, so they came back with it.
+  # It's her job, so you let her decide what to tell him. But it also left her alone with him, and she's the one who can get fired.
+--
+{told} -> strike
+{heard & passed} -> strike
+-> thumb
+
+== thumb
+[music tender]
+[MAN back]
+{quiet} > She puts the forty in the register and shuts it.
+{!quiet & !found} [hide money]
+{!quiet & !found} > You give her the two twenties and tell her they were stuck together. She puts them in the register and shuts it.
+{found} > The two twenties come back out of the lost-and-found box, and she puts them in the register and shuts it.
+CLERK relieved: That would've been my third one. You saw the paper, right? You get three and then they fire you.
+CLERK embarrassed: It's the new twenties. They stick together so bad. I told them that, and they were like, okay, so count slower.
+{quiet} > She pushes your gum back over to you.
+{!quiet} > She grabs a pack of gum and holds it out to you.
+CLERK warm: Here, just take it. It's on me.
+? There's a line behind you now, and her boss is one register over. What do you do?
+* Take it. "Thanks, Marisol." <comply>
+  ~ thanks, I'll take it | that's really sweet | are you sure? thank you | I take the gum
+  = empathy 2, candor 1, notice 0; clerk -1; +gum
+  > When you look back from the door, she's putting a dollar of her own in the register.
+  # Nothing can be missing from that register tonight, not even gum. So it was free for you, and she paid for it.
+* Take it, and leave her a five. <fix>
+  ~ I tip her | I give her some money for it | here, keep the change | I put a five on the counter
+  = empathy 2, judgment 0; clerk -1; +five
+  [show money counter]
+  > "I can't," she says. "It's gotta come out even." Her boss looks at the five on the counter, and then he looks at her.
+  # That was generous. But that list says "over or short," and now there's one more thing for him to look at.
+* Pay for it, and get out of her line. <withdraw>
+  ~ I pay and leave | thanks, have a good night | good night, Marisol | I pay for it and go
+  = judgment 3, notice 2; clerk +2; +chem
+  CLERK annoyed: No, seriously, take it.
+  YOU: I know. Good luck with the chemistry.
+  CLERK warm: Ugh, I have a test tomorrow and I'm so gonna fail it.
+  # Nothing's missing from her register, and nobody's looking at her. The best thing you could do was not make it a big moment.
+* "I once sent an email about my boss to my boss." <joke>
+  ~ we've all done it | I've done way worse | it happens to everybody | don't even worry about it
+  = empathy 3, perspective 1; clerk +3; +laughed
+  [CLERK laugh]
+  CLERK amused: Oh my God, no you didn't.
+  YOU: I did. He wrote back, "Okay, thanks."
+  # She was feeling really dumb. Then you told her something dumber, and she laughed. Her boss looked over when she did, though.
+--
+{quiet} -> sign
+-> penny
+
+== strike
+[music dark]
+(close CLERK)
+[hide money]
+> He walks over to the list that says "drawer errors," puts a third check mark on it, and goes back to register five.
+[MAN back]
+CLERK sad: That's my third one. You get three and then they let you go.
+CLERK embarrassed: It's the new twenties. They stick together so bad. I told them that, and they were like, okay, so count slower.
+? You came back to do the right thing, and now she's about to lose her job. What do you do?
+* "I'm sorry. I made it worse." <apologize>
+  ~ I'm so sorry | this is my fault | I feel terrible | I didn't mean to get you in trouble
+  = empathy 2, candor 1; clerk +1
+  > She says it's not your fault. She's looking at the paper when she says it.
+  # It was good to say it. But she's still got three check marks, and sorry doesn't take one off.
+* "I'll come back at nine tomorrow and talk to the store manager." <act>
+  ~ I'll talk to somebody in the morning | who's in charge here, I'll come back | they won't really fire you | I'll fix it tomorrow
+  = courage 1, judgment 1; clerk +0; +nine
+  > "Okay," she says. She looks over at register five. He's already got the form out.
+  # You'd really do it, too. But the guy who has to hear it is standing right over there, and he's filling it out now.
+* Write your number on the receipt. "I'll tell anybody who asks." <invite>
+  ~ here's my number | call me if you need a witness | tell them to call me | I'll vouch for you
+  = empathy 2, courage 1; clerk +1
+  > She puts it in her apron and says thank you. You can tell she's never gonna call you.
+  # It's a real offer. But it leaves her to do the hard part, and she's nineteen and scared of him.
+* Go over to register five, and show him how they stick. <confront>
+  ~ go tell the manager it wasn't her fault | she told you guys those bills stick | stand up for her | it could've happened to anybody, those bills stick | who do I talk to about this
+  = courage 3, candor 2, judgment 2; clerk +3; +stood_up
+  > He tries it with some new twenties from his own register, and it takes him a second to get them apart. "It's not up to me," he says. "You'd have to email the store manager." So you write the email right there in front of him.
+  # You helped get her into this, and you didn't stop at feeling bad about it. You told the people who can fix it exactly what happened.
+--
+{stood_up} -> off
+-> new_kid
+
+== sign
+[set store day]
+[CLERK stand]
+[music hopeful]
+> Two weeks later there's a sign taped to register four. It says, "New bills stick together! We count out loud." She made it herself.
+CLERK playful: Okay, so that's twenty, forty, and one is forty-one. See? I do it out loud now.
+{laughed} CLERK amused: Did you ever get fired for that email?
+{chem} > She got a B plus on that chemistry test. She tells you while she's scanning your eggs.
+{gum} > You've got a pack of gum in your cart, and you make sure she charges you for it.
+{five} > You don't try to leave her a five this time.
+LATER: Your sister still brings up the night everybody had to wait for the salad. You've never told her why.
+END She still works there
+
+== penny
+[set store night]
+[CLERK stand]
+> By the time they close, you're at your sister's eating salad, so you don't get to see this part. Marisol counts the register. Then she counts it again to make sure.
+CLERK relieved: Okay. Okay, thank God.
+{customer} LATER: It comes out right. But the next morning her boss asks her what "customer error" was, and she has to remember your story. She tells him you seemed really confused.
+{!customer} LATER: It comes out right, and nobody puts a third check mark on the paper. But the next time you're in her line, she counts your change three times, and she looks around for her boss before she says hi.
+END The register came out right
+
+== off
+[set store day]
+[CLERK stand]
+> You didn't get to your sister's till ten to eight. They'd already eaten, and nobody saved you any garlic bread. But the store manager wrote you back the next day.
+> He says Marisol did warn them about the new bills, so he took that third check mark off.
+CLERK embarrassed: He said a customer wrote him like a whole page. Was that you?
+LATER: Everybody at the store knows about it now. She's a little embarrassed when you're in her line, and she still works there.
+END They took the check mark off
+
+== new_kid
+[set store day]
+[MAN stand]
+{nine} > You come back at nine the next morning. The store manager's really nice about it. He says she signed the form last night.
+{!nine} > The next time you're there, there's a new kid on register four. You can hear him counting out loud.
+{phoned} MAN warm: You're the one who called, right? Thanks for letting us know.
+> The paper that said "drawer errors" is gone.
+{nine} LATER: By Friday there's a new kid on register four. You can hear him counting out loud. You ask him if he knows Marisol, and he says he just started.
+{!nine} LATER: You ask the kid if Marisol's off today. He says he doesn't know who that is. He just started.
+END She doesn't work there anymore
+
+== dinner
+[set livingroom evening]
+[TEEN sit]
+> Everybody likes the salad. You tell them about the forty dollars, because you keep thinking about it. "Nice! Free money," your brother-in-law says. Kayla isn't laughing.
+TEEN thoughtful: Wait, did they count the register yet? Cause at my store you get three of those and then they fire you.
+> "And don't call them," she says. "At my store the manager gets the phone."
+> It's ten to nine. That store closes at nine-thirty, and it's a forty-minute drive.
+[show pie table]
+?key The two twenties are out in your car, and somebody just put a pie on the table. What do you do?
+* Call the store from the driveway. Ask for Marisol. <inform>
+  ~ I call the store | I phone them and explain | tell the manager it wasn't stolen | I let them know I've got it
+  = candor 1, judgment 1; clerk -2; +told_them
+  > A guy picks up. "She can't come to the phone. What's it about?" You say it's about some change. "Register four," he says, like he's writing it down. "Okay. Thanks for telling us."
+  # You asked for her, and you were trying to be careful. But Kayla told you who gets the phone.
+* "Kayla, do you know anybody who works there?" <ask>
+  ~ can you ask somebody for me | could you text them for me | can Kayla fix it | text your friend who works there
+  = judgment 1, notice 1; clerk -1; +kayla
+  TEEN neutral: I kind of know a guy in produce.
+  > She texts him, and he's really nice about it. He goes right over and tells the manager.
+  # It was a smart idea. But now it's going through a guy in produce, and he doesn't know it's supposed to be quiet.
+* Set an alarm for six. Be there when they open. <act>
+  ~ I'll return it in the morning | don't worry, I'm giving it back | first thing tomorrow, I'll say it was my fault | I'll do it tomorrow
+  = candor 1, judgment 1; clerk +0; +alarm
+  TEEN confused: Okay. But they count it tonight, though.
+  # You'd really get up for it, too. But she told you when they count it, and it isn't in the morning.
+* Put your shoes back on. "Save me some pie." <withdraw>
+  ~ I leave right now | I get my keys and go | I drive back to the store | I'm going back over there
+  = judgment 3, courage 2; clerk +3; +went
+  > "It's forty dollars!" your brother-in-law says. You're already looking for your keys.
+  # You walked out on your own family's dinner for somebody you don't know. That's a hard thing to do for forty dollars.
+--
+{went} -> glass
+-> gone
+
+== glass
+[set carpark night]
+[music hopeful]
+> When you get there, the store's locked and half the lights are off. You can see Marisol through the window, counting the register. She gets to the end and starts over.
+[show money hand]
+> You hold the two twenties up against the glass and knock.
+[sound knock]
+[CLERK enter]
+CLERK shocked: Oh my God!
+CLERK relieved: I counted it like five times! I was just about to go tell him.
+LATER: She never has to tell her boss. It would've been her third mistake. By the time you get back to your sister's, it's after ten, and there's no pie left.
+END You got there just in time
+
+== gone
+[set store day]
+[MAN stand]
+[show money hand]
+{told_them} > You bring the two twenties in the next morning. A guy from the deli is on register four.
+{alarm} > You're standing there when they unlock the doors. A guy from the deli is on register four.
+{told_them} MAN warm: You're the one who called, right? Thanks for letting us know.
+{kayla} > You mean to go the next morning, and then it's Friday. When you finally walk in with the two twenties, there's a new kid on register four.
+{kayla} > Kayla's friend from produce told them right away. He thought he was helping.
+{!kayla} > You ask for Marisol. The deli guy looks over at the manager, and then he says she doesn't work here anymore.
+{kayla} > You ask for Marisol. The kid looks over at the manager, and then he says he just started.
+{!kayla} LATER: Her register was forty dollars short that night, and it was her third time. They took your two twenties, and she still lost her job.
+{kayla} LATER: Her register was forty dollars short that night, and it was her third time. They won't take the money now, because they already closed out that day. The two twenties are still in your cup holder.
+END You got there too late

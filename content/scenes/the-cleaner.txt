@@ -1,0 +1,432 @@
+title: The Woman Who Cleans
+id: the-cleaner
+region: tpj
+role: colleague
+level: 1
+minutes: 6
+skills: reasoning, courage, perspective, limits
+cast: woman(Rosalia: apron bun), bram
+set: office, night
+notes: A worker is suspected of stealing because of her job.
+logline: Bram's laptop is gone. He's already decided it was the woman who cleans the office.
+before: You and Bram work together. Tonight you were both stuck on a client call in the conference room until eight-thirty, and everybody else went home. Then Bram went out to get something to eat. The only other person here is the woman who cleans the office. She's been emptying your trash can for two years, and you've never really talked to her.
+goal: You want to help Bram find his laptop, and you don't want somebody to get blamed for something they didn't do.
+principle: Same rules for everybody in the room
+why: When something goes missing, people tend to look at whoever has the least power in the room. Slow down, stick to what you actually know, and ask everybody the same things. The person getting blamed might be the best witness you've got.
+takeaway: Everybody was looking at her. She was the only one who saw what happened.
+mission: Find out the name of somebody you see every week and have never talked to. Tell them yours first.
+ifthen: When somebody gets blamed and there's no proof | I'll say out loud what we actually know
+---
+
+== start
+(wide)
+SPARE WOMAN
+rude hurt: Okay. I'm just working.
+huh confused: Sorry?
+nice neutral: Thank you. I'm okay.
+ask neutral: I don't know. I just do the floors and the trash.
+joke neutral: Mm-hm.
+off confused: I don't know what you mean.
+quiet nervous: Is everything okay?
+--
+[BRAM pace]
+[show trashbag hand WOMAN]
+BRAM angry: It's gone! My laptop's gone! It was right here, and I went out to get a burrito, and now it's gone!
+> It's 9:15. He looks at his desk, and the charger's gone, too. Then he looks across the room, at the lady with the trash bag.
+BRAM cold: I mean... come on.
+[WOMAN turnaway]
+> She's here every night, by herself. You've got to read her name off her name tag. It says Rosalia.
+{far_bram} > You and Bram haven't been getting along. If you say anything, he's going to think it's about that.
+{close_bram} > You and Bram have been getting along lately. He looks over at you, like you're going to back him up.
+LOOK 3 Okay, slow down. What here really tells you something?
+* There's something flat and square in her trash bag. @trashbag
+  # It's a pizza box. You can see the grease on it from here.
+* His charger's gone, too. ! @said
+  = reasoning 2, notice 1
+  # Somebody got down under that desk and unplugged everything first. That's a lot of trouble to go to if you're stealing it.
+* She's up here by herself every single night. ! @said
+  = reasoning 3
+  # That's about five hundred nights alone with all these laptops, and nothing's ever gone missing. So you do know something about her.
+* It was there when he went out for his burrito. @said
+  # That's what he says. You were both on that call till eight-thirty, so when did he really look?
+* There aren't any laptops on the other desks, either. ! @room
+  = notice 2, reasoning 1; +gaps
+  # Luis's, Farah's and Emiko's are gone, too. So it's not just Bram's. He's just the only one yelling about it.
+* She's got her back to you two. @body
+  # So would you, if somebody was yelling like that. It doesn't tell you anything.
+--
+GUT ask her about it | look in her cart | call security | stop Bram
+?14 Bram's walking right at her. "Excuse me? Hey! Where is it?" What do you do?
+* "Bram, hang on, who else was up here tonight?" <ask>
+  ~ was anybody else here | who's been up here | did anybody come through tonight | who could've been at your desk
+  = reasoning 2, courage 1; woman -1; +who_else
+  BRAM annoyed: Nobody! It's just us and her!
+  > And he keeps walking.
+  # It's a good question, and it sounded fair. But everybody else had gone home, and he knew that. There was only one person that answer was going to land on.
+* "She's here every single night, man, and nothing's ever gone missing." <defend>
+  ~ she's here every night and nothing's ever been stolen | why would she start now | she's been here two years, bram | nothing has ever gone missing
+  = reasoning 2, courage 2; woman +2; +stopped
+  BRAM annoyed: Yeah, so she knows where they all are!
+  # It's a really good point, and he turned it right around on her. That's what happens when somebody's already decided.
+* "Bram, hang on, when did you last see it?" <ask>
+  ~ where did you have it last | walk me through your night | are you sure it was on the desk | when did you actually see it last
+  = reasoning 3, courage 2, calm 1; woman +1; +stopped
+  [BRAM turnback]
+  BRAM annoyed: Like eight-thirty! Or no, wait, I was on that call, so like... six?
+  > So it could've been gone for three hours.
+  # He said it was right there when he went to get his burrito. It wasn't. Nobody had asked him anything yet.
+* "Let me ask her. You're yelling." <appease>
+  ~ I'll talk to her | let me do it, you're yelling | sorry, did you see a laptop anywhere | I'll ask her nicely
+  = calm 2, empathy 1, courage 0; woman -2; +asked_nicely
+  YOU: Hi, sorry! You didn't, like, move a laptop by accident, did you?
+  WOMAN neutral: No.
+  > It's not the first time somebody's asked her that.
+  # You did it so Bram wouldn't yell at her, and that was kind. But you still asked her if she took it, and she knows that.
+*! Stay at your desk. It's not your laptop. <withdraw>
+  ~ say nothing | keep working | not my business | stay out of it
+  = courage 0, perspective 0; woman -2; +stayed_out
+  BRAM angry: Hello? Hey, I'm talking to you!
+  # She looked at him, and then she looked at you, and you didn't do anything. So now she thinks it's two against one.
+--
+
+== bag
+[hide trashbag]
+[WOMAN stand]
+{!stopped} -> on_speaker
+BRAM neutral: Okay, fine, I'll be nice about it.
+[BRAM text]
+> He's texting the building manager while he talks. "My laptop's gone and the cleaning lady's here."
+BRAM neutral: I'm not saying you took it. Could we just take a quick look in your bag, and then we'll all know, and that's it?
+[show bag hand WOMAN]
+> She's already got it halfway open. She does it so fast that you can tell she's had to do this before.
+(close WOMAN)
+WOMAN neutral: It's okay, you can look, it's only my lunch.
+-> her_bag
+
+== on_speaker
+{stayed_out} > It's gotten really loud over there, so you get up and go over.
+{asked_nicely} > Bram walks up right behind you.
+{who_else} > "Just us and her," he's still saying, when he gets to her.
+[BRAM phone]
+BRAM annoyed: Yeah, hi, it's Bram, up in the office. My laptop's gone, and, uh, the cleaning lady's here.
+> It's the building manager. He's on speaker, so she can hear all of it. "Is she still up there?" he says. "Have a look in her bag."
+BRAM embarrassed: So, um. He wants me to look in your bag.
+[BRAM stand]
+[show bag hand WOMAN]
+{stayed_out} > You're the last one to walk up. She's got it halfway open before he's done talking. You can tell she's had to do this before.
+{asked_nicely} > She's got it halfway open before he's even done talking. You can tell she's had to do this before.
+{who_else} > She heard that, too. She's got it halfway open before he's done talking. You can tell she's had to do this before.
+(close WOMAN)
+{asked_nicely} WOMAN neutral: I already got asked. You can look, it's only my lunch.
+{!asked_nicely} WOMAN neutral: It's okay, you can look, it's only my lunch.
+
+== her_bag
+?key She's holding her bag open for Bram, and she's looking at you. What do you do?
+* Zip her bag up for her, and give it back. <act>
+  ~ close her bag | I shut the bag for her | take the bag and zip it | close it and hand it to her
+  = courage 2, limits 1; woman -1; +grabbed
+  > She lets you do it. Then she opens it a little and checks that everything's still in there.
+  BRAM annoyed: Okay, so now we just don't know. Great.
+  # You wanted it to stop, and it did. But she was standing there like that because people keep putting their hands in her bag. And then you did, too.
+* "Okay, but do mine first." <act>
+  ~ look in my bag too | here, check mine | open my own bag | let's start with mine | search me first
+  = limits 3, courage 3, perspective 2; woman +3; +mine_first
+  [show backpack table]
+  > You put your bag on the desk, right next to hers.
+  BRAM annoyed: What? No, I don't need to see yours. It's not... I'm not saying it's you.
+  YOU: So who are you saying it is?
+  > He doesn't answer that. She looks at your bag for a second, and then she zips hers back up.
+  # You didn't tell him he was being unfair. You just put yours next to hers, and he couldn't say why it was different.
+* Call IT. "Did you guys come get Bram's laptop?" <act>
+  ~ phone the IT desk | maybe IT took it, call them | check with IT first | call the tech guys
+  = reasoning 2; woman -3; +searched
+  > It rings and rings. It's nine-twenty at night. By the time you hang up, Bram's had his look.
+  BRAM embarrassed: Okay. Yeah, okay. Cool.
+  WOMAN neutral: Okay?
+  # That was a really good guess, and you'll find out how good in about ten minutes. But she was standing there with her bag open, looking at you, and you looked at your phone.
+* "You can close that. He's not looking in there." <boundary>
+  ~ you don't have to do that | put it away, please | no, that's not okay, bram | no you're good, close it
+  = limits 3, courage 2, perspective 1; woman +2; +closed
+  > She closes it. She keeps her hand on the zipper.
+  BRAM annoyed: Okay, so now we just don't know. Great.
+  # She said yes really fast because she needs this job. You didn't take that as a real yes. Bram's still wondering, though, and so's the building manager.
+--
+{searched} -> after_bag
+-> witness
+
+== after_bag
+> She puts it all back in the bag, one thing at a time. Bram watches her do it. There's still no laptop.
+
+== witness
+{mine_first} > Your bag's still sitting on the desk. Bram never did look in it. There's still no laptop.
+{closed} > There's still no laptop. Bram's got his arms crossed, and he's looking at her bag.
+{grabbed} > There's still no laptop. She's holding her bag with both arms now.
+[show clipboard table]
+> Her clipboard's on your desk. There's a box for every room on this floor, with the time next to it. The first one says 5:05.
+? She just got treated like a thief, and she's still standing here. What do you say to her?
+* "Go home early, I'll do the rest of the trash." <fix>
+  ~ you can go home, I'll finish up | take the rest of the night off | I'll do your last rooms | go on, I've got the trash
+  = empathy 1; woman -1; +sent_home
+  WOMAN nervous: No, no, I have to do the whole floor, they check.
+  # You would've done it, too. But somebody reads that clipboard. If she leaves early on the night a laptop goes missing, guess what that's going to look like.
+* "I'm sorry. He shouldn't have asked you that." <apologize>
+  ~ I'm sorry about him | that wasn't okay, sorry | sorry you had to go through that | I apologize for him
+  = empathy 2, repair 1; woman +1
+  WOMAN neutral: It's okay.
+  > Bram's right there. What else is she going to say?
+  # You meant it, and somebody should say it. It doesn't get her out of this, though. There's still no laptop, and he's still looking at her.
+* "I should know this by now. It's Rosalia, right?" <own>
+  ~ I've never even asked you your name | I should know your name | we've never met properly | I'm sorry, what's your name
+  = perspective 2, repair 2; woman +2; +named, +cart
+  WOMAN thoughtful: Rosalia.
+  WOMAN amused: And you're the one with the crackers. Every night there's crackers in that keyboard.
+  > She looks at Bram's empty desk, and at the three other empty ones.
+  # You'd just read it off her name tag, and you asked her anyway. It turns out she already knew who you were.
+* "You were here the whole time. Did you see anybody?" <ask>
+  ~ did you notice anything tonight | who else was here | were you up here at six | was anybody else by the desks
+  = reasoning 3, perspective 3; woman +2; +asked, +cart
+  WOMAN neutral: Yeah, there was a boy with a blue cart, like six o'clock. He had a list, and he took four of them.
+  > Bram opens his mouth. Then he closes it.
+  # She's been on this floor since five. She saw the whole thing, and you're the first one who asked her.
+--
+{!cart} -> email
+
+== downstairs
+WOMAN neutral: I can show you where they are. I clean that room, too.
+[set hallway night]
+[BRAM stand]
+[WOMAN stand]
+[sound elevator]
+> It's two floors down. She's got a ring with about forty keys on it, and she finds the right one without looking.
+[sound keys]
+[show laptop right]
+> It's a closet with a blue cart in it. There are four laptops on the cart, and they've all got a yellow sticker on them. One of the stickers says BRAM.
+BRAM embarrassed: Oh. Huh. Okay.
+> There's an email taped to the cart. "Third notice. IT will be picking up laptops Thursday at 6 for an update." Everybody got that one on Monday, and nobody read it. That includes you.
+{named} > "Rosalia was up there the whole time," you say. Bram goes, "Who?"
+BRAM embarrassed: Okay! Well, there you go, mystery solved. No harm done, right?
+> He's got his laptop under his arm, and he's pushing the elevator button. She's still holding the door for him.
+-> last_word
+
+== email
+[show phone hand BRAM]
+> Bram gets his phone out to tell IT that his laptop got stolen. There's already an email from them. He reads it out loud.
+BRAM neutral: "Action required, third notice. IT will be picking up laptops tonight for..." Oh. Oh, shit.
+> Everybody's been getting those emails since Monday, and nobody read one. That includes you. Somebody from IT came by at six, when you were both on the call, and picked up four laptops for an update.
+WOMAN neutral: The boy with the blue cart. Yeah, I saw him.
+> You never asked her, and neither did Bram.
+{gaps} > So that's where the other three went, too.
+{sent_home} > She looks at her clipboard, and then at the clock. She's four minutes behind now.
+BRAM embarrassed: Okay! Well, there you go, mystery solved. No harm done, right?
+[hide phone]
+> He's putting his phone away, and he's putting his coat on.
+
+== last_word
+? Bram's on his way out, and she's still standing there. What do you say?
+* "I'm emailing the whole office that it was IT." <inform>
+  ~ I'll tell the whole office | I'll send everybody a message | I'm writing to the team that it was just IT | let me clear this up with everybody
+  = candor 2, courage 1; woman +0; +emailed
+  BRAM relieved: Oh, good, yeah. Do that.
+  [show phone hand]
+  > So you do it on your phone, right there. It goes to everybody who works at your company.
+  [hide phone]
+  # You wanted to clear her name, and that's the right idea. But nobody at your company thinks she took it. The guy who does manages the building, and all he knows is what Bram told him.
+* "There was some harm, though." <confront>
+  ~ that's not true, bram | there was harm | not to you, no | I mean, there kind of was, though
+  = candor 3, courage 2; woman +2; +harm
+  [show phone hand BRAM]
+  > Bram looks at his phone for a while.
+  BRAM ashamed: Yeah. No, I shouldn't have... with the bag. Ma'am, I'm really sorry.
+  [hide phone]
+  # He said "no harm done," and you didn't let that go. You didn't tell him what to say, either. The building manager still thinks she took it, though.
+* "Text the building guy back before you go." <fix>
+  ~ did you tell the building guy | you texted somebody about her, fix that | tell them it wasn't her | write to the building again before you go
+  = reasoning 3, judgment 3, courage 1; woman +2; +cleared
+  BRAM annoyed: I'll do it tomorrow, it's like nine-thirty.
+  YOU: Do it now. He thinks it was her.
+  [show phone hand BRAM]
+  > He gets his phone back out. He types it standing right there, and you wait till you hear it send.
+  # Saying sorry would've been nice. But there was a guy who still thought she took it, and you're the one who remembered him.
+* "She's still standing there, Bram." <escalate>
+  ~ say sorry to her | you owe her an apology | she's right here, you know | you need to apologize to her
+  = courage 2; woman +0; +made_him
+  BRAM embarrassed: Sorry! Sorry. No hard feelings, okay?
+  WOMAN neutral: No, it's okay. It's fine.
+  # He does owe her that. But he only said it because you were looking at him, and now she has to tell him it's fine.
+--
+[BRAM exit]
+{woman<=-4} -> vacuum
+{cart & !cleared} -> her_company
+
+== ring
+{cart} [set office night]
+[music tender]
+{!cart} > Bram goes home. You're getting your coat, and she's wiping down a desk that she already wiped.
+{cart} > Bram goes home. You ride back up with her. She goes right back to work, and she starts with Luis's desk, where one of the four laptops used to be.
+{asked} WOMAN amused: He had a list. I figured, okay, he's got a list.
+(close WOMAN)
+WOMAN neutral: You know, in my other building, a lady lost her ring, and then they found it, it was behind the sink. But that was after.
+> She means after they blamed her for it. Somebody emailed the cleaning company, and nobody ever called to ask her.
+{!cleared} > She's looking at Bram's desk. Nobody's told the building manager it was IT.
+?type She just told you this has happened to her before. What do you say?
+* "I'll email your company tonight and tell them what happened." <fix>
+  ~ I'll write to your boss | let me tell your company it wasn't you | I can send them a nice email about you | I'll put in a good word with your company
+  = empathy 2, courage 2; woman -1; +offered_email
+  WOMAN nervous: No, no. Please don't email them.
+  > She says it really fast.
+  # It would've been a good email, too. But that's how it went last time. Somebody sent her company an email, and that was that.
+* "Of course it was behind the sink." <validate>
+  ~ it's always behind the sink | wow, behind the sink | I'm so sorry that happened to you | that's messed up
+  = empathy 3, calm 1; woman +0; +that_sucks
+  WOMAN neutral: Yeah. It's a nice building, though. Big windows.
+  # You were on her side, and she could tell. But she didn't stop at the sink. She said, "But that was after," and you didn't ask her after what.
+* Write your number on a sticky note. "For if anybody calls you about tonight." <act>
+  ~ here's my number, I'll vouch for you | I'll tell them exactly what happened | if there's trouble, have them call me | give her my number
+  = courage 2, limits 2, perspective 3; woman +2; +vouched
+  > She reads it twice.
+  {!named} WOMAN amused: I know you, you're the one with the crackers in the keyboard.
+  WOMAN thoughtful: They don't really ask. They just move you to a different building.
+  > But she puts the note in her bag.
+  # There was more to that story, and you didn't get to hear it. But if somebody brings up tonight, she's got a name and a number now, and it's somebody who was there.
+* "So what did you do?" <ask>
+  ~ what happened then | then what did you do | then what happened | what'd you do after that
+  = perspective 3, empathy 3, notice 1; woman +2; +heard
+  WOMAN neutral: I got this job.
+  > So they fired her, and then they looked behind the sink.
+  # Nobody asked her about it then. You did, and you didn't make a big face about it. Now somebody here knows.
+--
+{cleared & vouched & !searched & !grabbed & !stayed_out & !sent_home} -> crackers
+{cleared & heard & !searched & !grabbed & !stayed_out & !sent_home} -> crackers
+{cleared} -> goodnight
+{vouched} -> goodnight
+-> different
+
+== her_company
+[music tense]
+> Bram gets on the elevator. She's locking the closet when her phone rings.
+[sound phone]
+[WOMAN phone]
+WOMAN neutral: Yes. No, they found it, it was down here the whole time. Okay. Which one? By the airport? Okay.
+> It's her company. The building manager already called them. She's writing the address on the back of her hand.
+?type They're moving her to another building, and she's still on the phone. What do you do?
+* "Did you tell them it was IT?" <ask>
+  ~ tell them it was the computer guys | did you say you didn't take it | tell them they found it | say it wasn't you
+  = empathy 1, courage 1; woman -1; +told_her
+  WOMAN neutral: I told him.
+  # She did. You were standing right there, and you heard her. He didn't call to ask.
+* "I'll email your company tonight and tell them what happened." <fix>
+  ~ I'll write to your boss | I can send them an email about you | I'll put in a good word for you | I'm gonna write them tonight
+  = empathy 2, courage 1; woman -1; +offered_email
+  WOMAN nervous: No, no. Please don't email them.
+  > She's got her hand over the phone, and she says it really fast.
+  # It would've been a good email, too. But he's on the phone right now, and by the time anybody reads it, she's gonna be out by the airport.
+* "Can I talk to him? I was here the whole time." <act>
+  ~ let me talk to them | give me the phone, I'll tell him | I saw everything, let me tell him | can I say something to him
+  = courage 3, perspective 3, limits 1; woman +2; +vouched, +talked
+  [show phone hand WOMAN]
+  [show phone hand]
+  > She looks at the phone, and she looks at you. Then she hands it over. It takes about a minute. He says "huh" four times.
+  WOMAN thoughtful: They don't really ask. They just move you to a different building.
+  [hide phone]
+  # Nobody had asked you what happened, either. You were there, so you told him, and he was still on the line.
+* Get the door for her, and let her finish. <withdraw>
+  ~ I give her some space | I wait by the elevator | it's her phone call | I don't listen
+  = calm 1, empathy 1; woman +0; +let_her
+  > She locks up, and she says thank you. She keeps looking at the back of her hand.
+  # It's her phone call, so you stayed out of it. But there was one person in that hallway who saw the whole thing, and that's you.
+--
+{talked} -> goodnight
+-> different
+
+== vacuum
+> Bram goes home. She plugs in the vacuum and turns it on, and she does the same piece of carpet for about five minutes. Her phone's on top of the cart, and she keeps looking at it.
+[WOMAN turnaway]
+? It's just you and her now, the vacuum's really loud, and she's not looking at you. What do you do?
+* Turn it off for her. "Hey, I'm sorry about all that." <apologize>
+  ~ unplug the vacuum and apologize | make her stop so I can say sorry | get her attention and apologize | shut the vacuum off
+  = repair 1, courage 1; woman -1; +unplugged
+  > She looks at your hand on the switch. "Okay," she says. "Thank you." Then she turns it back on.
+  # You wanted her to hear it. She'd turned that thing on so she wouldn't have to talk to anybody.
+* Wait till she's done. "I'm sorry. I just stood there." <own>
+  ~ apologize to her | I should have stopped him, I'm sorry | tell her I was wrong | say sorry for tonight | I went along with it, I'm sorry
+  = repair 3, courage 1, calm 1; woman +2; +sorry
+  [WOMAN turnback]
+  WOMAN neutral: Okay. Thank you.
+  > She waits to see if you're going to say anything else. You don't, so she turns it back on.
+  # You said the part you did, and you didn't ask her to say it was fine. She's still looking at that phone, though.
+* Leave your number on her cart, in case somebody calls about tonight. <act>
+  ~ give her my number | tell her company to call me | vouch for her | leave her a note with my number
+  = courage 2, limits 2, perspective 3; woman +3; +vouched
+  [WOMAN turnback]
+  > She turns off the vacuum, and she reads it twice.
+  WOMAN thoughtful: They don't really ask. They just move you to a different building.
+  > But she puts it in her bag.
+  # You got a lot wrong tonight. But you saw her looking at that phone, and you figured out who she's scared is going to call.
+* Leave twenty dollars on her cart, with a note that says thank you. <appease>
+  ~ give her some money | tip her | leave her some cash | put a twenty on the cart
+  = empathy 1, candor 0; woman -1; +twenty
+  [WOMAN exit]
+  [show money table]
+  > The next night it's on your desk, tucked under your keyboard.
+  # You felt bad, and you wanted to do something. But money's not the same as saying it, and she could tell what it was for.
+--
+{sorry} -> goodnight
+{vouched} -> goodnight
+{cleared} -> goodnight
+-> different
+
+== crackers
+[set office night]
+[music hopeful]
+[BRAM sit]
+> It's the next Tuesday, around nine, and you hear her cart coming.
+[WOMAN enter]
+WOMAN amused: Hi, crackers.
+{!named & !vouched} > You eat crackers at your desk. She's the one who's been getting them out of your keyboard.
+{mine_first} > She parks the cart next to your desk. Your bag's on the chair, and she looks at it, and she looks at Bram, and she almost laughs.
+{closed} [show bag table]
+{closed} > She leaves her bag on the end of your desk while she does the floor. She never used to put it down.
+{heard} > She tells you about the lady with the ring again, all of it this time. You're both supposed to be working.
+[BRAM stand]
+BRAM embarrassed: Oh, hey, hi, you need the door?
+> He holds it for her cart. He doesn't really know what else to do, so he does that every night now.
+LATER: When you get back from the printer, there's a little brush on your desk, for the crumbs. Bram didn't get one.
+END You know each other now
+
+== goodnight
+[set office night]
+[WOMAN stand]
+> When you leave the next night you say, "Good night, Rosalia." You say it on Monday, too.
+{sorry} > The first few times she just nods. After about a week she says it back.
+{talked} > The guy from her company said he'd see what he could do. She's still here, so you guess he did.
+{vouched & !cleared & !talked} > Her company did call you. It took them about a minute. You told them what happened, and she's still here.
+{cleared & !vouched} > Nobody ever called her about it. Nobody told her that, either, so she waited all week.
+{searched} > She's got a new bag. It's the clear plastic kind, so anybody can see what's in it.
+{grabbed} > She keeps her bag on her shoulder the whole time she works now. It keeps sliding off, and she keeps putting it back.
+{stayed_out} > She does your desk last now. She waits till you've gone home.
+{sent_home} > She does the whole floor every night, even the parts nobody walks on. They check.
+{twenty} [show money table]
+{twenty} > The twenty's still on your desk. You don't know what to do with it.
+LATER: That Friday Bram says it, too. He's kind of loud about it.
+END You say good night to her now
+
+== different
+[set office night]
+> It's the next Tuesday. There's a woman with a cart, and it's not Rosalia.
+BRAM nervous: I only mentioned it to the building guy. I didn't, like, file a complaint or anything.
+{harm} BRAM nervous: And I said sorry to her! You were standing right there!
+{made_him} BRAM nervous: And I said sorry to her! You were standing right there!
+{emailed} > You did email everybody at your company. Everybody at your company knows it was IT.
+{offered_email & !cart} > "Please don't email them," she told you. Somebody did.
+{offered_email & cart} > You did write the email. Somebody wrote back, "Thanks for the feedback!"
+{told_her} > "I told him," she said. She did, too. You heard her.
+{let_her} > You keep thinking about how she thanked you for getting the door.
+{unplugged} > You did say sorry. You're pretty sure she heard you.
+{heard} > "I got this job," she told you. You wonder what job she's got now.
+{that_sucks} > "But that was after," she told you. You never did ask her after what.
+{twenty} [show money table]
+{twenty} > The twenty's still on your desk. You don't know what to do with it.
+{!cart} > You ask the new woman what happened to Rosalia. She doesn't know who that is.
+{cart} > You don't have to ask the new woman where Rosalia is. She's out by the airport. You watched her write it down.
+LATER: The new woman has a name tag, too. By the time you think of reading it, she's already on the elevator.
+END Somebody else cleans the office now

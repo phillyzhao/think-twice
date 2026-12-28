@@ -1,0 +1,341 @@
+title: The Kind Exit
+id: the-kind-exit
+region: faces
+role: date
+level: 2
+minutes: 5
+skills: candor, courage, empathy, limits
+cast: date(Sasha)
+set: cafe, day
+notes: none
+whatif: In this one, you've been dating Sasha for two months.
+story: Sasha | 3
+logline: Sasha's really happy to see you, and you've got something to say.
+before: {He}'s sweet and {he}'s funny, and you've known for a while that it's not going to work for you. {He} has no idea. If you tell {him} something and there's a nice part in it, {he} hears the nice part. You asked {him} to meet you for coffee today so you can tell {him}.
+goal: You want to end it today, and you want to be nice about it.
+principle: Just say it clearly
+why: If you're vague, the other person has to figure out that it's over all by themselves, and that can take weeks. One short, true sentence hurts more that day and a lot less later on.
+takeaway: If you know it's over, say so. Don't make them guess.
+mission: If there's somebody you've been slowly not texting back, send them one honest sentence today.
+ifthen: When I already know it's a no | I will say so in the first five minutes, in one sentence
+---
+
+== start
+SPARE DATE
+rude hurt: Wow. Okay. What was that for?
+huh confused: What?
+nice nervous: Thanks. You're being kinda weird. Are you okay?
+ask confused: I don't know. Why?
+joke nervous: Ha. Okay. You're making me nervous.
+off confused: What does that have to do with anything?
+quiet nervous: Say something. You're freaking me out.
+--
+[DATE sit]
+[show gift table]
+DATE excited: Wait, don't say anything, open it first! It's not a big thing. It was like eleven dollars.
+{slow_down:signal} DATE playful: And it's not a pillow, before you ask.
+> That's Sasha. You came here to break up with {him}. Last week you said you needed some space, and {he} brought you soup.
+? "Open it!" {he} says. What do you do?
+* Open it. <comply>
+  ~ unwrap it | I open the present | okay let's see | aw thank you | what is it
+  = empathy 3, calm 1; date +1; +opened
+  > {He} leans in so {he} can see your face.
+  # It would've been rude not to. But now you're holding a present, and what you came here to say just got a lot harder.
+* "Put that back in your bag." <honest>
+  ~ hang on, don't give me that yet | wait, I have to tell you something first | before I open it I need to talk to you | not yet | can we talk first
+  = courage 3, candor 3, empathy 1; date +1; +first
+  > {He} puts {his} hand on top of the present.
+  DATE nervous: Oh no, I don't like that voice. What's wrong?
+  # It came out kind of rude. But {he} was about to give a present to somebody who's leaving, and {he} would've felt really stupid about that later.
+* "Did you wrap this yourself?" <ask>
+  ~ nice wrapping | did you wrap this | you wrapped this? | who wrapped it
+  = notice 2, empathy 1; date +0; +wrapped
+  DATE proud: It took me three tries. Open it!
+  # You noticed the tape, and now you're both having a nice time with a present. It just got a lot harder to say anything else.
+* "I didn't get you anything." <disclose>
+  ~ I don't have anything for you | I didn't bring you anything | I feel bad, I didn't bring anything | I don't have a present for you
+  = candor 2, empathy 1; date +0; +wrapped
+  DATE warm: It's not a trade! Open it!
+  # That's true, and it was a chance to say the rest of it. But {he} thinks you're being nice, so you're still opening a present.
+* "Two minutes. Let me get the coffees." <withdraw>
+  ~ I'll go order | do you want anything | let me just get in line | give me a sec | you want your usual?
+  = calm 1; date -1; +coffee
+  > You're gone for ten minutes. There were only two people in line.
+  DATE warm: Some guy tried to take your chair and I wouldn't let him. Now open it, come on.
+  # You wanted one more minute to practice. It didn't get any easier, and {he} just sat there getting more excited.
+--
+{!first} > So you open it. It's an old kids' book. Your grandpa used to read it to you, and your copy got lost when you moved. You told {him} that one time, on your second date.
+{!first} [show book table]
+{!first} [hide gift]
+{!first} DATE happy: I found it online! It took me like six weeks, cause I kept getting the wrong one. Is that weird? That's not weird, right?
+{opened} > Inside the cover {he} wrote, "Now you have it again. Love, Sasha." {He}'s never used the word "love" with you before.
+{wrapped} > You tell {him} it's not weird.
+{coffee} > {He} got you a muffin, too. It's the kind you like.
+
+== sentence
+(close DATE)
+{first} DATE nervous: Can you say it, please? You're freaking me out.
+{!first} DATE curious: What? Why are you making that face?
+GUT just say it | say I'm busy | say I'm a mess | put it off
+?key This is what you came here for. {He}'s looking right at you. What do you say?
+* "I really like you. I just can't do anything serious right now." <lie>
+  ~ I'm not ready for a relationship | it's bad timing for me | I've got a lot going on right now | you deserve somebody better than me
+  = courage 1, empathy 1; date -1
+  DATE hopeful: Oh! No, that's totally fine, we don't have to be serious. I'm not even a serious person.
+  # You put a nice part in it, and that's the part {he} heard. {He} thinks it's about timing, so {he}'s fixing the timing.
+* "I've been trying to tell you something for like two weeks." <honest>
+  ~ I have to tell you something | there's something I haven't told you | this is really hard to say | I don't know how to say this
+  = candor 2, courage 1; date +0; +lead_up
+  DATE nervous: Okay. Is it bad?
+  > You say no. It just comes out.
+  # That's true, and it was hard to say. It's still not the thing you came here to say, and now you told {him} it isn't bad.
+* "This isn't really working. I think we both know that." <honest>
+  ~ we both know this isn't working | this isn't going anywhere, right? | I think you feel it too | it's not working for either of us
+  = candor 2, courage 2; date -1; +clean, +we_both
+  DATE confused: We do? I didn't know that. I thought it was going really good.
+  # It's clear, and {he} gets it. But {he} didn't know anything about it, and now {he} feels kind of dumb, too.
+* "I'm breaking up with you." <honest>
+  ~ I want to break up | I'm ending this | we're breaking up | I'm here to break up with you
+  = candor 3, courage 3, empathy 2; date +1; +clean
+  > {He} doesn't say anything for a while. {He}'s straightening out the sugar packets.
+  DATE hurt: Okay. Wow. Um, okay. I wasn't... okay.
+  # That was a terrible ten seconds, and it sounded awful. But there's nothing nice in it, so there's nothing {he} could hear wrong.
+* "I don't wanna keep dating. I'm sorry." <apologize>
+  ~ I think we should stop seeing each other | this isn't working for me, I'm sorry | I don't want to date anymore | I'm sorry, I want to end this
+  = candor 3, courage 2, empathy 2; date +1; +clean, +sorry
+  DATE hopeful: Don't be sorry! We don't have to call it dating.
+  > You shake your head. It takes {him} a second.
+  # That's kind, and it's clear. {He} still went for the nice part first, and then {he} had to hear it all over again from your face.
+--
+{clean} -> why
+
+== again
+> {He} reaches over. {He}'s squeezing your hand.
+{lead_up} DATE warm: Whatever it is, it's okay.
+? You still haven't said it, and now {he}'s holding your hand. What do you do?
+* Take your hand back. <act>
+  ~ I pull my hand away | let go of their hand | move my hand | I sit back
+  = courage 1, candor 2; date +0; +hand
+  DATE embarrassed: Sorry. They're cold, I know. I had the iced one.
+  # You tried to say it without saying it. {He} found a nice reason for it in about one second.
+* "I don't feel the same way you do." <honest>
+  ~ I don't like you like that | my feelings aren't as strong as yours | I'm not where you are | where do you see this going
+  = candor 2, courage 2; date +0; +not_same
+  DATE warm: That's okay. I feel kind of a lot.
+  # That's honest, and it's a hard one to say. {He} heard "not yet," though, cause that's the nice way to hear it.
+* "It's over, Sasha." <honest>
+  ~ I'm trying to break up with you | I'm breaking up with you | I don't wanna keep seeing each other | no sasha, I don't want to date anymore
+  = candor 3, courage 3, empathy 1; date +1; +clear
+  DATE hurt: Oh. Then why didn't you just say that?
+  # It's harder the second time, cause {he} was just holding your hand. But now {he} knows, for real.
+* "It's not working, though." <honest>
+  ~ this isn't working | I'm just overwhelmed | it's just a lot, all of this | I don't know how to explain it
+  = candor 2, courage 1; date +0; +a_lot
+  DATE warm: No, I know, you've been working so much. You need like a nap and a sandwich.
+  # That was pretty close. But "it" could be anything, and {he} picked the nice one.
+--
+{clear} -> why
+
+== door
+{hand} > An hour goes by. {He} keeps {his} hands around the hot cup. You laugh at two of {his} stories, and they're actually funny.
+{not_same} > {He} told {his} sister about you. Then you hear all about the sister, who's a dentist, and that takes about an hour.
+{a_lot} > {He} goes to get you a sandwich.
+{first} > Then {he} makes you open the present. It's an old kids' book, the one your grandpa used to read to you. You told {him} one time that you'd lost your copy.
+> Then it's time to go, and you're both standing at the door.
+[DATE stand]
+DATE happy: My sister wants to meet you. Are you free on Friday?
+? "Are you free on Friday?" {he} says. What do you say?
+* "I don't think I should meet your sister." <refuse>
+  ~ I'd rather not | that's too soon for me | I'm not ready to meet your family | I don't think that's a good idea
+  = candor 2, limits 2; date -1; +busy
+  DATE embarrassed: Too soon? No, yeah, that's fair. We can do next month.
+  # That took something, and it's true. {He} found a nice reason for it before you were even done talking.
+* "Can we go sit in my car for a minute?" <invite>
+  ~ can we talk in my car | let's go sit in the car | come sit in my car with me | can we go to my car for a second
+  = empathy 2, courage 1; date +0; +busy
+  DATE happy: Are you gonna kiss me in your car?
+  > So now you've been kissed in your car.
+  # You wanted to do it somewhere private, and that's nice of you. But {he} hears the nice part, and you didn't say the other part.
+* "Friday's good. What time?" <lie>
+  ~ yeah okay | sounds good | I'd love to meet her | sure, friday works
+  = calm 1; date +1; +friday
+  DATE happy: Yay! She already knows everything about you. I can't shut up about it.
+  # You just made {him} really happy. But you already know you're going to break up with {him}, and it keeps getting harder.
+* "I don't wanna meet her." <refuse>
+  ~ I came here to break up with you | can we sit back down, I need to break up with you | I should have said this an hour ago | I don't want to keep dating
+  = candor 3, courage 3, limits 1; date +0; +late
+  DATE confused: Like, not yet? Or not ever?
+  YOU: Not ever. I came here to break up with you.
+  DATE hurt: Wait, today? You were gonna do it today, and you just let me sit there and talk?
+  # It sounded really mean, and it's a really hard way to do it. {He}'s mad. But {he} finally asked you the question, and you answered it, so you don't have to sit through dinner with {his} sister and pretend.
+--
+{late} -> store
+-> still_dating
+
+== why
+SPARE DATE
+rude hurt: Okay. You don't have to be mean about it.
+huh confused: Sorry, what?
+nice sad: Yeah. Okay. Thanks.
+ask sad: I don't know. I really don't know.
+joke hurt: Can we not do jokes right now?
+off confused: What are you talking about?
+quiet sad: You can just say it.
+--
+{clear} > {He} looks down at {his} coffee for a while.
+{sorry} > "Don't be sorry," {he} says again. {He}'s not really saying it to you.
+{we_both} > You tell {him} no, it was just you.
+DATE sad: Can I ask why, though? You don't have to tell me, I just don't wanna go home and have to guess.
+? "Can I ask why?" {he} says. What do you tell {him}?
+* "I'm not in love with you. I'm not gonna be." <honest>
+  ~ I don't love you | I don't feel that way about you | I like you but not like that | I don't have feelings for you
+  = candor 3, empathy 2, courage 2; date +2; +felt
+  DATE sad: Yeah. I kinda thought so, honestly. It always took you like a day to text me back.
+  # It hurts. But there's nothing in there for {him} to fix, and nothing left to guess about. {He} already sort of knew.
+* "I kept waiting to feel it, and I didn't." <honest>
+  ~ the spark isn't there for me | I just don't feel it | something was missing for me | I tried to feel it
+  = candor 3, empathy 2, courage 1; date +1; +waited
+  DATE hopeful: It's only been two months, though. Maybe you gotta wait longer.
+  # That's true, and you said it nicely. {He} heard "waiting," though, and that's something {he} could keep doing.
+* "It's not anything you did." <comfort>
+  ~ you're amazing | it's not you | you're a great person | there's nothing wrong with you
+  = empathy 2; date -1; +so_great
+  DATE confused: Okay. So then what is it?
+  # That's true, and it's nice of you. But {he} asked what it is, and you told {him} one thing it isn't.
+* "It's little things. Like, you talk during movies." <honest>
+  ~ you talk too much | here's what bothered me | honestly a few things | you're kind of a lot
+  = candor 2; date -2; +movies
+  DATE embarrassed: I talk during movies?
+  # It's true, and {he} did ask. But that's not why, and now {he}'s going to think about it every time {he} goes to a movie.
+* "I think I'm better by myself." <lie>
+  ~ I'm the problem | I'm a mess right now | I need to be alone | it's my own stuff
+  = candor 1; date +0; +by_myself
+  DATE hopeful: I can leave you alone. I'm really good at that.
+  # You were trying to make it about you. But now it sounds like something {he} could help with, and {he}'s already helping.
+--
+
+== parking
+{felt} > Nobody says anything for a minute. Somebody outside is trying to parallel park, and you both watch.
+{so_great} > {He} waits. You don't have anything else.
+{waited} > You tell {him} you don't think so. {He} nods like {he}'s still thinking about it.
+{by_myself} > {He} moves {his} chair back a little, like, see?
+{!movies} DATE hopeful: What if it's just a bad time, though? Like, what if I texted you this summer?
+{movies} DATE nervous: I could stop doing that stuff, though. Like, what if I texted you this summer?
+? "What if I texted you this summer?" {he} says. What do you say?
+* "You can. I don't think it's gonna be any different, though." <honest>
+  ~ maybe, who knows | you can text me, sure | let's see | possibly yeah | I guess, but don't count on it
+  = candor 2, empathy 2; date +1; +summer
+  DATE hopeful: Okay! Okay, cool. So, summer.
+  > {He} puts it in {his} phone.
+  # You told {him} the truth, and you left a nice part in it. Guess which part {he} heard. Now {he}'s going to wait for you.
+* "Can we not figure that out today?" <withdraw>
+  ~ can we not get into that right now | can we leave it there | I'd rather not go into it | I don't know
+  = limits 2; date +0; +summer
+  DATE thoughtful: So, like, it's not a no.
+  # You didn't say no, and {he} noticed. Now {he}'s going to keep hoping.
+* "Please don't." <refuse>
+  ~ no, I'm sure | no. I don't think that's gonna change | please don't wait for me | I don't want you to wait | don't text me
+  = candor 3, limits 3, empathy 1; date +1
+  > {He} nods. {He} keeps nodding for a while.
+  DATE tired: Yeah, okay. I got it.
+  # Two words, and it sounded awful. But there's nothing nice in it for {him} to hold on to, so {he}'s not going to spend the next four months waiting for you.
+* "I'd still wanna be friends." <invite>
+  ~ can we be friends | let's stay friends | I don't want to lose you | can we still hang out
+  = empathy 2, candor 1; date -1; +friends
+  DATE tired: I have friends. One of them told me it was too soon to buy you a present.
+  # Maybe you do mean it. But everybody says that when they're breaking up with somebody, so {he} can't really hear it today.
+--
+
+== book
+[music tender]
+{summer} > {He} looks a little better.
+{friends} > {He} doesn't say yes, and {he} doesn't say no.
+{second_drink:real & clean} DATE sad: Well, at least you didn't take three years, like with that job.
+{first} [hide gift]
+{first} [show book table]
+{first} > {He} opens the present {himself}. It's an old kids' book, the one your grandpa used to read to you. You told {him} one time that you'd lost your copy. There's something written inside the cover, and {he} puts {his} hand over it so you can't read it.
+{first} DATE sad: It took me like six weeks. I kept getting the wrong one.
+{!first} > The book's sitting there in the middle of the table. {He} looks at it, and then {he} looks at you.
+DATE sad: So, um, what do we do about this?
+? {He} looked for six weeks to find you your grandpa's book, and you just broke up with {him}. What do you do about it?
+* Push it back over to {him}. <refuse>
+  ~ I can't accept it | you should take it back | keep it, give it to someone else | I don't deserve it
+  = candor 2, limits 1; date +0; +back
+  DATE sad: What am I gonna do with it, though? I got it for you. No, it's fine, I'll take it.
+  # You're trying to do the right thing. But now {he} has to carry it home.
+* "Here. Eleven dollars." <fix>
+  ~ let me pay you for it | it was eleven dollars, right? | I'll reimburse you | what do I owe you | I can send you the money
+  = candor 1; date -3; +back, +money
+  DATE cold: You're gonna give me eleven dollars.
+  > You've already got your wallet open.
+  # You're trying to be fair. But it was a present, and now it feels like {he} sold you something.
+* "Can I keep it?" <ask>
+  ~ I'd love to keep it | I'd like to have it | it means a lot, I'd love to keep it | I really do want it
+  = candor 3, courage 2, empathy 2; date +2
+  > {He} has to think about it.
+  # It sounds kind of selfish. But {he} looked for that book for six weeks, for you. If you want it, it wasn't for nothing.
+* Leave it where it is. Don't say anything. <wait>
+  ~ I wait | it's your call | whatever you want to do | up to you
+  = empathy 2, calm 2, limits 1; date +1
+  > Nobody touches it. A guy comes by to clear the table and reaches for it, and you both go, "No!" at the same time.
+  # You were trying to let {him} decide. But {he} asked you, and now you're both just looking at it.
+--
+{summer} -> june
+{back} -> store
+{clean & date>=4} -> eraser
+-> spine
+
+== eraser
+[music hopeful]
+> {He} tears out the page with {his} note on it. {He} folds it up, and then {he} pushes the book over to you.
+DATE warm: Here. Now it's just a book.
+{slow_down:cheese} DATE amused: Your grilled cheese is really bad, by the way. I never told you.
+[DATE exit]
+{first} > You read the whole thing in your car before you drive home. You never find out what the note said.
+{opened} > You read the whole thing in your car before you drive home. You can still see where the page used to be.
+{!first & !opened} > You read the whole thing in your car before you drive home. It's the part with the bear that gets you.
+END {He} let you keep the book
+
+== spine
+[DATE stand]
+DATE neutral: Just keep it, I don't wanna carry it home.
+[DATE exit]
+> {He} leaves. A minute later {he} comes back for {his} sunglasses. {He} doesn't look at you, and then {he}'s gone again.
+{movies} > {He} didn't say one word on the way out, either time.
+LATER: You put it up on your shelf that night. You don't open it, because {his} note's still in there.
+END You kept it, but you didn't open it
+
+== store
+{late} > You guys go back in and sit down. It takes about an hour, and {he} doesn't look at you for most of it.
+[DATE stand]
+[hide book]
+[hide gift]
+{!coffee} > The book goes in {his} bag. {He} already paid for both coffees.
+{coffee & !late} > The book goes in {his} bag. {He} didn't touch the coffee you got {him}.
+{coffee & late} > The book goes in {his} bag.
+{!money} DATE neutral: Take care of yourself.
+{money} DATE cold: Keep your eleven dollars.
+[DATE exit]
+LATER: You can see {his} car from the window. {He} sits in it for a while before {he} starts it. The book's up on the dashboard.
+END {He} took the book home
+
+== june
+[DATE stand]
+{!money} > {He} hugs you at the door. "So, summer," {he} says, and {he}'s smiling.
+{money} > {He} doesn't hug you. But {he} turns around at the door. "So, summer, though?"
+[DATE exit]
+[sound buzz]
+{!back} > June 21, at 9:02 in the morning, you get a text from Sasha: "hey!! it's summer :)"
+{back} > June 21, at 9:02 in the morning, you get a text from Sasha: "hey!! it's summer :) i still have your book"
+LATER: {He} waited the whole time. You have to do it all over again on the phone, and this time it takes an hour and a half.
+END You had to break up with {him} twice
+
+== still_dating
+[set restaurant evening]
+[DATE sit]
+{friday} > So now it's Friday, and you're having dinner with {his} sister. She's really nice. She says she's heard so much about you.
+{busy} > You're busy that Friday, and you're busy the next one, too. {He}'s really nice about it. Now it's the third Friday, and you ran out of things to be busy with. {His} sister's really nice, too. She says she's heard so much about you.
+> {His} sister asks about the book. Sasha told her the whole story.
+DATE happy: Okay, so, our mom's birthday is on the twentieth.
+> They both look at you.
+END You're still dating Sasha

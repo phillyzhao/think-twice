@@ -1,0 +1,420 @@
+title: Aisle Nine
+id: aisle-nine
+region: tpj
+role: friend
+level: 2
+minutes: 5
+skills: perspective, notice, calm, courage
+cast: thandi, guard(Mr. Coyle: old uniform)
+set: store, day
+notes: A Black woman is followed by a security guard in a store.
+story: Thandi | 2
+logline: You're out shopping with your friend Thandi, and somebody's following her.
+before: Thandi's sister is coming over tonight, and she's bringing a homemade dessert. So now Thandi's baking, and hers is going to be better. You came along to help. She's 34, she's a public defender, and she's Black.
+goal: You want to have Thandi's back without making her day any worse.
+principle: Ask her what she wants you to do
+why: In 25 experiments, trying to imagine what somebody's thinking didn't help. In the last one, some people got to ask, and that did (Eyal, 2018). Thandi already had a plan for this. You only had to find out what your part in it was.
+takeaway: She didn't need a speech from you. She needed you to ask her, and then write it down.
+mission: Next time you want to step in for somebody, ask "What would help?" first. Then do that, even if it's smaller than what you had in mind.
+ifthen: When I see somebody getting treated badly | I'll ask what they want before I do what I want
+---
+
+== start
+SPARE THANDI
+rude annoyed: Excuse me?
+huh confused: Wait, what?
+nice tired: I know. I'm okay.
+ask tired: I don't know. Ask me later.
+joke amused: Oh my god, stop.
+off confused: What does that have to do with anything?
+quiet curious: What? Just say it.
+--
+[GUARD far]
+[show can hand GUARD]
+[show bag front]
+[show pan hand THANDI]
+[THANDI holdout]
+THANDI annoyed: Okay, who is buying a heart-shaped pan? Like, who is this for?
+> You and your friend Thandi need a cake pan, and she's in a hurry, so you didn't even get a basket. There's a security guard at the end of the aisle, reading a can of beans. He was in the last aisle, too.
+{shes_fine:drive} THANDI thoughtful: And I got this recipe from that mom out in Fairfield, so I can't mess it up.
+LOOK 3 You've been here for twenty minutes, and that guard keeps showing up. What tells you what's going on?
+* Everything in this aisle is for baking. ! @room
+  = notice 3
+  # And he's reading a can of beans. He brought it with him, so he'd have something to look at while he stands here.
+* You two never got a basket. @said
+  # You only need a couple of things. Lots of people don't get one, and nobody follows them around.
+* Your bag's been wide open the whole time. ! @bag
+  = notice 2
+  # You could have anything in there, and he hasn't looked at it once. He's not worried about what's in people's bags. He's watching her.
+* Thandi wants to get out of here fast. @said
+  # Her sister's coming at six-thirty, and she still needs eggs. She'd be in a hurry without him, too.
+* She's holding that pan way out in front of her. ! @hands
+  = notice 2
+  # With both hands. She does that in every store, so nobody can say she put something in her bag. You just never noticed before.
+* He's looking at you right now, not at her. @face
+  # You've been staring at him. Anybody would look back.
+--
+> Thandi looks right at him for about a second. Then she goes back to the pans.
+? The guard's still at the end of the aisle. Thandi's reading the back of a cake pan, and she just checked the time again. What do you do?
+* "I think that guard's following us." <inform>
+  ~ is that guard following us | we're being followed | that guy keeps showing up wherever we go | don't look, but that guard's right behind us
+  = notice 2, perspective 1, calm 1; thandi +0; +us
+  THANDI amused: Us? That's cute.
+  # You noticed, and you told her. But he's not following you, and she knew about him a long time before you did.
+* Walk over to him. "Can I help you with something?" <confront>
+  ~ hey, why are you following her | leave her alone | I ask the guard what his problem is | you've been following my friend since we got here | dude what's your problem
+  = courage 3; thandi -2, guard -1; +blew
+  GUARD neutral: I'm just doing my rounds.
+  YOU: You're following her, though!
+  [hide pan]
+  > A couple of people stop to look. Thandi hangs the pan back up.
+  THANDI tired: Great. Now everybody's looking at us.
+  # He kind of deserved it. But she's the one people are staring at now, and you didn't ask if she wanted to do this today.
+* "You wanna go to a different store?" <withdraw>
+  ~ let's leave | let's go somewhere else | come on, we're out of here | let's get out of here
+  = calm 2, perspective 1, notice 1; thandi -1; +eggs
+  THANDI annoyed: Go where? The other one's across the river, and they've got a guard too.
+  # You wanted to get her away from him. But then she's the one who has to leave, and she still doesn't have a pan.
+* "You want me to go talk to that guy?" <ask>
+  ~ should I say something to him | want me to deal with him | do you want me to go over there | I can go talk to him
+  = courage 1, notice 2, perspective 2; thandi +1; +offered, +eggs
+  THANDI tired: No. Please don't do that.
+  # You asked first, and that's good. But you asked about your plan. She's got one, too, and you didn't hear it.
+* "So, that guard. Am I supposed to do something?" <ask>
+  ~ am I supposed to do something | do you want me to do anything | he's following you, what do you want to do | how do you want to handle this | did you see him | what would help
+  = perspective 3, notice 2, calm 2; thandi +2; +asked
+  THANDI calm: Yeah, he's been there since the avocados. And yes, actually.
+  THANDI calm: If he asks for my bag, I'm gonna do the talking, and you write down the time and exactly what he says. And do not be nice to him.
+  # It sounded kind of clueless, and that's okay. She's dealt with this before, so she's already got a plan, and now you know your part.
+--
+{blew} -> back_again
+{eggs} -> eggs
+
+== pans
+{asked} > You find a pen in the bottom of your bag.
+{!asked} THANDI tired: Yeah, I saw him. He's been there since the avocados, and I'm just trying to buy a pan.
+> She holds up two cake pans, a dark one and a light one.
+THANDI thoughtful: Okay, dark or light? The dark one's faster, but I always burn it.
+? "Dark or light?" she says. She's not looking at the guard. She's only looking at the pans. What do you say?
+* "Dark. Then we can get out of here." <fix>
+  ~ the fast one | the dark one, let's hurry | whatever's faster | dark, and let's go
+  = calm 1, notice 1; thandi -1; +dark
+  THANDI annoyed: I'm not getting the wrong pan because of that guy.
+  # You wanted to get her out of there. But she told you she always burns that one, and he's not going to pick her pan.
+* "How are you so calm right now?" <ask>
+  ~ doesn't it make you furious | why aren't you angry | how can you just stand there | how are you not mad
+  = perspective 1, calm 1; thandi -1; +calm_q
+  THANDI tired: Because I've got like an hour, and I still need eggs.
+  # You meant it as a compliment. But now she has to stop and explain to you why she's not yelling.
+* "Light. Get two. The first one's gonna come out weird." <joke>
+  ~ get two of the light ones | light, and one to practice on | get both, the first one's gonna be bad | the light one, and a spare
+  = perspective 3, calm 3, notice 1; thandi +2; +two
+  [THANDI laugh]
+  THANDI amused: It's not gonna come out weird.
+  THANDI thoughtful: Okay, give me two.
+  # You kind of insulted her cake. But she asked you about pans, so you talked about pans, and nobody's done that with her since the avocados.
+* "Light. And I'm getting the manager." <act>
+  ~ should I get someone in charge | I could complain to the manager | do you want me to report him | I'm getting the manager
+  = perspective 2, courage 2; thandi +0; +manager
+  THANDI calm: After. I want a receipt in my hand first.
+  # She didn't say no. She said when. If she's got a receipt, nobody can say she took anything.
+* "Light," and go stand where he can't see her. <act>
+  ~ I walk between them | I stand closer to her | I block his view | I get in front of her
+  = notice 2, perspective 1, courage 1; thandi +0; +blocking
+  THANDI amused: What are you doing? You're standing like you're my bodyguard.
+  # It's a sweet thing to do. But she was thinking about pans for a second, and now she's thinking about him again.
+--
+{calm_q} > She takes the light one, and she doesn't ask you about anything else.
+{dark} > She takes the light one. She takes her time with it, too.
+{manager} > The guard heard "manager." He puts his can of beans down.
+{manager} [hide can]
+{blocking} > The guard takes one step to the left. Now he can see her again.
+[GUARD closer]
+> The guard comes down the aisle. He's got a bad knee, and his name tag says COYLE. He walks right past you and your open bag, and he stops in front of Thandi.
+{us} THANDI sarcastic: Oh, look. He's following us.
+-> bag
+
+== back_again
+[show pan hand THANDI]
+[GUARD far]
+> The guard goes back to the end of the aisle, and he says something into his radio. Thandi puts two cake pans under her arm.
+THANDI tired: I knew about him, okay? I've known about him since the avocados, and I was just trying to buy a pan.
+[GUARD closer]
+> Then he comes right back. He's got a bad knee, and his name tag says COYLE. He goes past you like you're not even there, and he stops in front of Thandi.
+-> bag
+
+== eggs
+{offered} > She sees your face.
+THANDI tired: You know what would help? Eggs. Can you just go get the eggs?
+> You turn around one time on your way. The guard didn't move. He's still with her.
+[set store day]
+> The eggs are all the way in the back, next to a door that says EMPLOYEES.
+[show papers wall]
+> Somebody left that door open, and there's a piece of paper taped up on the inside. WHO TO WATCH, it says. The first line is "Black women, big bags."
+? That's what they give the guards, and there's nobody back here but you. What do you do?
+* Rip it off the wall. <escalate>
+  ~ tear it down | crumple it up and throw it away | take the list down | get rid of it
+  = courage 2; +ripped
+  > It comes right off, and you throw it in the trash. There's another one under it, from last year.
+  # You were mad, and you should be. But they've got more paper and more tape, and it'll be back up there by tonight.
+* Get the eggs and go back. <comply>
+  ~ leave it alone | just get what she asked for | grab the eggs | mind my own business
+  = perspective 2, calm 2; thandi +1; +just_eggs
+  > You check every egg, because she'd check every egg.
+  # She asked you for one thing, and you got it. But hardly anybody ever gets to see that list, and now it's just going to hang there.
+* Run back and tell her about it. <inform>
+  ~ I go get thandi and show her | tell her what it says | she needs to see this | go back right now
+  = courage 1, notice 1; thandi -1; +told_list
+  > "There's a LIST," you tell her. "Yeah," she says. "Did you get the eggs?"
+  # You couldn't believe it, so you wanted to tell somebody. But it's not news to her, and she still needs eggs.
+* Take a picture of it. <act>
+  ~ I get my phone out and take a photo | get proof | take a photo of the list | photograph the paper
+  = notice 3, judgment 2, courage 1; +photo
+  > It comes out kind of crooked, but you can read every word. Then you get the eggs.
+  # It doesn't fix anything yet. But now nobody can tell her there's no list.
+--
+{told_list} > So you go all the way back there again.
+{ripped} > You feel better for about one aisle.
+{just_eggs} > You keep thinking about that first line.
+[set store day]
+[show bag front]
+[THANDI stand]
+[GUARD closer]
+[show pan hand THANDI]
+> You forgot to get a basket, so now there's a dozen eggs in your open bag. The guard's coming down the aisle. He's got a bad knee, and his name tag says COYLE. He smiles at you, and he goes right past your eggs, and he stops in front of Thandi. She's got two cake pans under her arm.
+
+== bag
+[music tense]
+(two GUARD)
+{blew} GUARD stern: Ma'am. I'm gonna need to take a look in your bag.
+{!blew} GUARD tired: Afternoon, ma'am. Sorry about this, I'm just gonna need to take a quick look in your bag.
+{!asked} > "Remember exactly what he says," Thandi tells you, really quietly.
+SPARE GUARD
+rude neutral: I'm just doing my rounds.
+huh neutral: I'm just doing my rounds.
+nice neutral: I'm just doing my rounds.
+ask neutral: I'm just doing my rounds.
+joke neutral: I'm just doing my rounds.
+off neutral: I'm just doing my rounds.
+quiet neutral: I'm just doing my rounds.
+--
+?9 He just asked to look in her bag, and he didn't ask to look in yours. Thandi's about to do the talking. What do you do?
+* Start filming him. <act>
+  ~ I film him | I start recording | I record the whole thing | I hold my phone up
+  = courage 2, notice 1, calm 1; thandi -1; +filmed
+  THANDI stern: Put that away. I'm not gonna be somebody's video.
+  # You wanted proof, and that makes sense. But she'd be in it, too, and you didn't ask her.
+* "You can check mine." <confront>
+  ~ search my bag instead | why aren't you asking me | check mine | I hold my bag out to him | you can look in mine
+  = courage 3, perspective 2; thandi +1; +mine
+  GUARD embarrassed: No, I'm not... it's not you I'm asking.
+  THANDI amused: No. It's not, is it?
+  # You got him to say it out loud, and that's worth something. It was your idea and not hers, though, so keep an eye on how she's doing.
+* "She's a lawyer, you know." <defend>
+  ~ she's an attorney | you're making a big mistake | you picked the wrong person | she's a public defender | do you know who she is
+  = courage 1; thandi -2; +lawyer
+  GUARD annoyed: Okay, well, then she knows I have to ask.
+  > Thandi looks at you for kind of a long time.
+  # You were sticking up for her. But she shouldn't have to be a lawyer to buy a pan, and neither should anybody else who gets followed in here.
+* Check what time it is. <act>
+  ~ I write down the time and what he says | I take notes and let her talk | I get a pen out | I write his name down
+  = perspective 3, calm 3, courage 1; thandi +3; +wrote
+  {blew} > It's 2:52. You write all of it down. 2:52, aisle nine, "take a look in your bag." He's trying to see what you're writing.
+  {!blew} > It's 2:52. You write all of it down. 2:52, aisle nine, "a quick look in your bag." He's trying to see what you're writing.
+  # She's doing the talking, and you're getting it all in writing. You've got the easy part, and it still helps her a lot.
+*! Don't say anything. Look at the stuff on the shelf. <withdraw>
+  ~ say nothing | I freeze | I look away | I stay out of it
+  = calm 1, perspective 1; thandi -1; +froze
+  > You stand there and read the back of a muffin tin. She looks over at you once.
+  # You froze, and that happens to a lot of people. But she noticed how quiet you got.
+--
+{filmed} GUARD annoyed: You can't be filming in here.
+{filmed} THANDI calm: It's away. And no, you can't look in my bag.
+{filmed} > A woman at the end of the aisle has her phone out now, too.
+{lawyer} THANDI calm: I do know. And I know I can say no. So, no.
+{mine} THANDI calm: So, no. You can't look in mine.
+{!lawyer & !filmed & !mine} THANDI calm: So are you stopping me, or are you asking me?
+{!lawyer & !filmed & !mine} GUARD nervous: No, I'm, uh... I'm just asking.
+{!lawyer & !filmed & !mine} THANDI calm: Okay, then no.
+{!lawyer & !filmed & !mine} > He can't look in there unless she says yes, and they both know it.
+{asked & !wrote} > Then Thandi looks at your hands. You were supposed to be writing this down.
+
+== sheet
+[GUARD lean]
+GUARD tired: It's nothing personal, okay? They give us a sheet that says who to keep an eye on. The guy before me missed somebody, and they fired him.
+{wrote} > You write that down, too.
+THANDI calm: What's on the sheet?
+GUARD embarrassed: It's a... it's only a sheet.
+{!eggs} > He won't say it to her face, but it's pretty obvious. The sheet says to watch Black people. Then he turns around and smiles at you.
+{eggs} > He won't say it to her face. You know what's on it, because you just read it. Then he turns around and smiles at you.
+GUARD warm: No hard feelings, all right? You have a good one.
+SPARE GUARD
+rude warm: No hard feelings, all right? You have a good one.
+huh warm: No hard feelings, all right? You have a good one.
+nice warm: No hard feelings, all right? You have a good one.
+ask warm: No hard feelings, all right? You have a good one.
+joke warm: No hard feelings, all right? You have a good one.
+off warm: No hard feelings, all right? You have a good one.
+quiet warm: No hard feelings, all right? You have a good one.
+--
+GUT smile back | walk away | go off on him | look at Thandi
+?key "No hard feelings, all right?" He's saying it to you, and Thandi's standing right there. What do you do?
+* "Don't tell me. Tell her." <boundary>
+  ~ I'm not the one you followed around | she's right there | you should be saying that to her | apologize to her
+  = courage 3, perspective 2; thandi +0, guard -1; +told_him
+  > It takes him a second to turn around and look at her.
+  GUARD embarrassed: Uh, ma'am. Sorry about that.
+  THANDI calm: Okay.
+  # He was being nice to the wrong person, and you said so. But now she's the one who has to stand there and tell him it's okay.
+* "You too, man. Take care of that knee." <appease>
+  ~ no worries, have a good one | it's fine, you too | no problem | don't worry about it | I know you're just doing your job
+  = calm 1; thandi -3; +forgave
+  > It just comes out. You weren't even thinking about it.
+  THANDI numb: I'm gonna go pay.
+  # You felt bad for him, and you were being polite. But he didn't do anything to you, so it wasn't yours to say it's fine.
+* "Who wrote that sheet?" <confront>
+  ~ I want a name | let me see the paper | what does it say | who gave you that sheet | show me the sheet
+  = courage 2, notice 1; thandi +0
+  GUARD stern: That's internal.
+  THANDI tired: It says Black people, okay? Can we please just go pay?
+  # It's a good question. But she already asked him, and she got her answer when he wouldn't read it to her.
+* Don't say anything back. <wait>
+  ~ I look at Thandi | I say nothing and turn to her | I let her answer | I just look at her | say nothing
+  = perspective 3, calm 2, courage 2, notice 1; thandi +3; +left_it
+  > He's still smiling at you, and you're not smiling back. After a while he stops.
+  THANDI calm: I'd like to pay for these, Mr. Coyle. And I want a receipt.
+  # It felt really rude. But he wanted you to tell him it was fine, and it wasn't yours to say. You left that up to her, and she saw you do it.
+--
+
+== trunk
+[set carpark day]
+[music tender]
+(two THANDI)
+[show receipt hand THANDI]
+{forgave} > She paid, and she didn't say anything the whole time. Now you're out at the car, and she's reading the receipt.
+{!forgave} > Now you're out at the car. She paid for everything, and she reads the whole receipt before she closes the trunk.
+{eggs} > There aren't any eggs on there. They're still in your bag. You walked right out with them, and nobody said a word.
+{eggs & !forgave} THANDI amused: Oh my god. You stole EGGS.
+{eggs & !forgave} > You go back in and pay for them. The guard holds the door for you.
+{eggs & forgave} > You go back in and pay for them. When you come out, she's still standing there with the receipt.
+{shes_fine:later} > Her client's sneakers are still in the trunk. She never did take them back to his mom. She moves them over so the bags fit.
+{forgave & asked} THANDI cold: I literally told you don't be nice to him, and you're like, take care of that knee!
+{forgave & !asked} THANDI cold: Take care of that knee. Really? I was standing right there.
+{told_him & !blew} THANDI tired: You know I had to say "okay" to him, right? I didn't wanna say okay.
+{lawyer & !forgave & !told_him & !blew} THANDI thoughtful: And what if I wasn't a lawyer, though? Like, then he can look?
+{blew & !forgave} THANDI tired: Next time you wanna go after somebody for me, can you just ask me first?
+{mine & left_it & !blew} THANDI amused: "It's not you I'm asking." He really said that. Like, out loud.
+{manager & !forgave & !blew} > She said "after," when you wanted to get the manager. Now she's got her receipt.
+
+{photo} [show phone hand]
+{photo} > You show her the picture of the list.
+{photo} THANDI thoughtful: Huh. They spelled "suspicious" wrong.
+{photo} [hide phone]
+{wrote & left_it & !blew} THANDI amused: Wait, did you write down the beans?
+{wrote & left_it & !blew} YOU: Yeah, I wrote down the beans.
+SPARE THANDI
+rude annoyed: Excuse me?
+huh confused: Wait, what?
+nice tired: I know. I'm okay.
+ask tired: I don't know. Ask me later.
+joke amused: Oh my god, stop.
+off confused: What does that have to do with anything?
+quiet curious: What? Just say it.
+--
+? It's over, and it's just you and her now. What do you say?
+* "I can't believe he did that." <comfort>
+  ~ that was awful | I'm so angry | I can't believe that happened | I feel terrible | I feel sick
+  = empathy 1, perspective 1; thandi -1
+  THANDI tired: Yeah, well. I can.
+  > She pats you on the arm.
+  # You're shocked, and she's not. Now she's standing in a parking lot patting your arm, and that's one more thing she had to do today.
+* "So what time's your sister coming?" <deflect>
+  ~ let's go make this cake | are we making this cake or what | we've got a cake to bake | let's go home
+  = perspective 2, calm 2, empathy 1; thandi +1
+  {forgave} THANDI tired: Six-thirty.
+  {forgave} > She doesn't laugh. She's still thinking about that guy's knee.
+  {blew & !forgave} THANDI tired: Six-thirty.
+  {blew & !forgave} > She doesn't laugh. She asked you for something, and you changed the subject.
+  {!blew & !forgave & thandi>=0} [THANDI laugh]
+  {!blew & !forgave & thandi>=0} THANDI playful: Six-thirty. Okay, get in the car.
+  {!blew & !forgave & thandi<0} THANDI tired: Six-thirty.
+  {!blew & !forgave & thandi<0} > She doesn't laugh. She just gets in the car.
+  # You're trying to give her the rest of her day back, and that's nice. If you messed something up in there, though, say that first.
+{!forgave} * "I'm gonna write to the store. Do you want your name in it?" <ask>
+  ~ I can send a complaint if you want | want me to report it, with or without you | I'll write to them, you decide how
+  = perspective 3, courage 3, calm 1; thandi +3; +letter
+  THANDI thoughtful: No, leave me out of it. But put the time in there. And put in the beans.
+  {!wrote & !photo} > You don't know what time it was. You didn't write it down.
+  {!wrote & photo} > You don't know what time it was. You've got that picture, though.
+  # You're doing the annoying part, and she gets to decide how much she's in it. That's a really good way to help.
+* "Does that happen to you a lot?" <ask>
+  ~ how often does that happen | has that happened before | is it always like that | wait is this like a regular thing
+  = perspective 2, empathy 1; thandi +0
+  > She gets in and opens the glove box to put the receipt away. It's completely full of receipts.
+  THANDI calm: I keep all of them.
+  # It's a fair question. She saves every receipt in case somebody says she stole something, so yeah, it happens a lot.
+{forgave} * "Yeah. I don't know why I said that to him. I'm sorry." <own>
+  ~ I'm sorry, I shouldn't have said that | that was dumb of me | you're right, I'm sorry | that wasn't mine to say
+  = perspective 3, courage 3, candor 2; thandi +3; +owned
+  THANDI tired: Okay. Thanks. It's just, I'm standing right there, and he gets to feel fine about it.
+  # You did the thing she was mad about, and you didn't explain it or defend it. You just said sorry for it.
+{blew & !forgave} * "Yeah. I should've asked you first. I'm sorry." <own>
+  ~ you're right, I'll ask next time | I'm sorry I went over there | my bad, I should've checked with you | that's fair
+  = perspective 3, courage 3, candor 2; thandi +3; +owned
+  THANDI warm: Thank you. I know you were trying to help. I just have to shop here.
+  # She told you what she needs, and you didn't argue with her about it. Now you know for next time.
+--
+{owned} -> cake
+{forgave} -> alone
+{letter & wrote & !blew} -> coupon
+{letter & photo} -> coupon
+{letter} -> believed
+{thandi<0} -> alone
+-> cake
+
+== coupon
+[set kitchen evening]
+[music hopeful]
+[THANDI hips]
+[show cake table]
+> It's dinnertime at Thandi's. The cake came out really crooked, and her sister won't stop taking pictures of it.
+{two} > This is the second one. The first one came out weird.
+THANDI proud: Okay, but did you taste it, though? Because it tastes amazing.
+{!photo} LATER: You write to the store, and you put in the time, what he said, and the beans. Nine days later they write back. They're so, so sorry, and here's a coupon for fifteen percent off. Thandi thinks it's the funniest thing she's ever seen. She puts it up on her fridge.
+{photo} LATER: You write to the store, and you put in the picture. Nine days later they write back. That list was never approved, and they're so, so sorry, and here's a coupon for fifteen percent off. Thandi thinks it's the funniest thing she's ever seen. She puts it up on her fridge.
+END They sent you a coupon
+
+== believed
+[set kitchen evening]
+[THANDI hips]
+[show cake table]
+> It's dinnertime at Thandi's. The cake came out really crooked, and her sister won't stop taking pictures of it.
+{two} > This is the second one. The first one came out weird.
+THANDI proud: Okay, but did you taste it, though? Because it tastes amazing.
+{blew} LATER: You write to the store. Nine days later they write back. They talked to Mr. Coyle, and he says somebody got in his face for doing his job. They'd like all their customers to be respectful.
+{!blew} LATER: You write to the store. Nine days later they write back. They talked to Mr. Coyle, and he says he doesn't remember asking to look in anybody's bag. Do you know what time it was, and what he said exactly? You don't. You didn't write it down.
+END They believed the guard
+
+== cake
+[set kitchen evening]
+[THANDI sit]
+[show cake table]
+> It's dinnertime at Thandi's. The cake came out kind of crooked. Everybody's too polite to say anything, except her sister.
+{two} > This is the second one. The first one came out weird.
+THANDI amused: She called it "rustic." I'm gonna be mad about that for like a year.
+> She doesn't bring up the store, so nobody else at the table knows anything happened. You look at each other once.
+{wrote} LATER: The next time you two go shopping, there's a guard by the door. Thandi looks at you. You've already got your pen out.
+{!wrote & asked} LATER: The next time you two go shopping, there's a guard by the door. Thandi looks at you. This time you've actually got your pen out.
+{!wrote & !asked} LATER: The next time you two go shopping, there's a guard by the door. This time you ask her what she wants you to do before anything happens.
+END She didn't tell anybody about it
+
+== alone
+[set car day]
+{forgave} > It's quiet in the car. You were nice to the guard, and she was standing right there.
+{blew & !forgave} > It's quiet in the car. Everybody in there was staring at her, and that's the last thing she wanted.
+{froze & !blew & !forgave} > It's quiet in the car. He tried to go through her bag, and you stood there and read the back of a muffin tin.
+{!froze & !blew & !forgave} > It's quiet in the car. She had to deal with the guard in there, and she had to deal with how upset you were, too.
+> You were supposed to help with the cake. She drops you off at your place first, even though it's out of the way.
+THANDI tired: I'm good from here. I still gotta make this cake.
+{wrote & forgave} > You've got it all written down, the time and everything. It just leaves out what you said.
+END She made the cake without you

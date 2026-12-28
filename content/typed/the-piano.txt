@@ -1,0 +1,114 @@
+? He's looking at the keys, not at you. What do you say?
+1 ~ you'll regret it | you're gonna wish you kept going | don't quit, you'll be sorry
+2 ~ take a break first | how about a few weeks off | let's wait and see
+3 ~ Since when? | Since when have you felt like this? | how long have you wanted to quit | when did this start | since when do you wanna stop
+4 ~ Oh. Okay. If that's what you want. | ok bud | alright, you can stop | ok, no more piano
+5 ~ is it cause of the recital | are you scared of the recital | is it nerves about the recital
+CAL nervous: I don't know. I just don't like it. Like, I sit down and I already want it to be over.
+~ Oh. Okay, can you tell me why? | wait what? why | Okay. I'm glad you told me. Tell me what's going on with it. | Okay. Tell me what's going on. | oh. how come? | Huh. Let me turn the rice down first. You've been doing this since you were seven, so I wanna hear the whole thing. | Okay. Can you tell me why? | wait fr? y | why | how come | what's going on | what made you decide that
+CAL tired: No, she's fine. She's nice. It's just, like, piano.
+~ Is it the piano, or is it Mrs. Abelard? | Is it Mrs. Abelard, or the piano, or something else? | Did something happen with Mrs. Abelard? | is it mrs. abelard | was she mean to you | did something happen at your lesson
+CAL annoyed: Okay, but that doesn't mean I like it.
+~ But you're so good at it. | you're so good though | but you're so talented | but you play so well
+CAL annoyed: So when can I, then? There's always gonna be a recital.
+~ You've got a recital in two weeks. You're not quitting now. | No, you're not quitting, you've got a recital in two weeks. | Let's talk after the recital. | no you're not | you can't quit now | not before the recital | no way | let's talk after the recital
+* You sit down next to him. He keeps looking at the keys.
+~ turn off the stove and sit on the bench next to him | Sit down on the bench next to him. | I sit down next to him on the bench. | sit with him | sit on the bench | go over and sit down
+CAL nervous: Um, okay. I thought you were gonna be mad.
+~ That took some guts to say. Thank you for telling me. | Thank you for telling me. Let's talk about it after I turn off the rice. | I just want you to be happy, buddy. | thanks for telling me | i'm glad you told me | i'm not mad
+CAL tired: It's not how long it is. I just wanna stop.
+~ What if we cut it to fifteen minutes and drop the timer? | what if you practice less | just do fifteen minutes | how about every other week
+
+? The rice is boiling, and he hasn't moved. What do you do?
+1 ~ do you know how much that cost | that's fourteen thousand dollars bud | i just added it all up
+2 ~ Toss the dish towel down and sit on the floor. | sit on the couch and wait | sit down and let him talk | sit and say nothing
+3 ~ what about a different teacher | want to try another teacher | we can find you someone new
+4 ~ Turn the stove down and sit next to him on the bench. | Go fix the rice and give myself a second. | turn off the rice | Turn off the rice and sit down with him. | sec lemme get the rice | Go stir the rice so I don't say the wrong thing. | I turn off the rice and sit down with him. | I take a second so I don't say anything about the money. | hang on the rice | go get the rice | turn down the stove | hold on, the rice
+5 ~ what do you wanna do instead | what would you do with your thursdays | is there something else you'd rather do
+CAL ashamed: I don't know. I kept thinking I'd start liking it again.
+~ Ask why he didn't say anything. | Why didn't you tell me? | Why didn't you tell me back then? | I'm sorry you felt like you couldn't tell me. | Two years? Why didn't you say anything? | why didn't you say anything | you could've told me | why now
+CAL nervous: Okay. You kinda look mad, though.
+~ Tell him we can talk about it, I'm not mad. | Two years is a long time to keep that in. I'm not mad, I just need a second. | I tell him it's okay and I love him no matter what. | i'm not mad | it's okay bud | i love you no matter what
+CAL nervous: I don't know. It's just, like, what I do on Thursdays.
+~ Okay, two years is a long time to do something every day when you don't want to. I wanna know what made you keep going. | why did you keep going | so why'd you keep doing it | what made you stick with it
+CAL tired: Can we just do it now? I already started.
+~ Ask if he wants to talk after we eat. | let's eat first | we'll talk at dinner | can we talk about this later
+CAL tired: No. It could be like five minutes and I still wouldn't want to.
+~ Is it the thirty minutes a day that's the problem? | is it too much practice | is thirty minutes too long | do you want to practice less
+CAL annoyed: Now? I just said I don't wanna play.
+~ I ask him to play me one thing before we talk. | play me something | can you play one song | play one more for me
+CAL nervous: What? Why are you just standing there?
+~ put the towel down and lean in the doorway | stand there | lean on the door | just look at him
+* You put the timer face down. He looks at it, and then he looks at you.
+~ I flip the timer over and leave it face down. | put the timer away | turn the timer over | flip the timer
+CAL embarrassed: I was never gonna go to Juilliard.
+~ Well, there goes Juilliard. | so much for being famous | you could've been a pianist | there goes your music career
+CAL ashamed: I know. That's kind of why I didn't say anything before.
+~ Two years and you didn't say anything? That's a lot of money, Cal. | I tell him we've spent way too much money for him to quit now. | that's a lot of money | we paid way too much for you to quit | we already spent so much on this
+
+? You used to play, too, till you were fourteen. You've never told him that. What do you say?
+1 ~ So you don't like it at all? | Do you like any part of it? | Do you like it at all? | is there anything you like about it | do you have a favorite song | did you like any of it
+2 ~ i never made you do it | nobody forced you | you never had to play
+3 ~ it's only thirty minutes | thirty minutes isn't that much | all i asked was thirty minutes
+4 ~ i had no idea bud | i feel so bad | oh no bud, i'm sorry | i'm so sorry, i didn't know
+5 ~ I quit when I was fourteen, and I've kind of always wished I hadn't. | I do love it, and I'm sorry if that got heavy on you. I quit at your age and I think I've been putting that on you. | I played too. I quit at fourteen, and I've missed it. | i used to play. quit at 14 | I took piano when I was a kid and quit at fourteen, right about your age. I think I stand there cause you're doing the thing I didn't, and that's my stuff, not yours. | I quit at fourteen, and I've always wished I hadn't. That's my thing, though, not yours. | i played too. quit at 14 | i used to play | i quit at your age | i played when i was a kid
+6 ~ i'll stay out of the room | i won't stand there anymore | i'll leave you alone when you play
+CAL amused: You're literally right there. I can see you in the piano.
+~ I didn't know you could see me. | you can see me | i thought you didn't notice | you saw that
+CAL amused: That's literally your face.
+~ That's not my face. Is that my face? | i don't do that face | is that what i look like | i don't look like that
+CAL nervous: I know I don't have to. I just, like, do.
+~ I love hearing you play, but you don't have to do it for me. | Don't play for my face, buddy. That's not your job. | I didn't know you were doing it for me. You don't have to do that. | don't do it for me | you don't have to play for me | it's not your job to make me happy
+CAL embarrassed: Okay, but see, that's the face. You're doing it right now.
+~ I do look happy, huh? That's cause I love you, not just the music. | You're so sweet, and I love hearing you play. | i love hearing you play | it makes me so happy | i love you bud
+* He lets you hug him. He's still got one hand on the keys.
+~ hug him | give him a hug | put my arms around him | hold him
+CAL confused: You don't even play, though.
+~ Maybe I should take lessons, and you're off the hook. | I say I'll take the lessons and he can stand there with the towel. | maybe i'll take lessons | i'll take your lessons | i should play instead
+* You try a couple of notes. They're all wrong. He looks at you like you're being weird.
+~ Scoot onto the bench and try to pick out something I remember. | play something | sit down and play | play a few notes
+CAL neutral: Nothing. I just count, and I think about when it's gonna be over.
+~ What happens in your head when you're playing? | what do you think about when you play | how does it feel when you play | what's it like for you
+CAL embarrassed: I don't know. Just, like, lie on my bed.
+~ What would you rather be doing? | what do you wanna do instead | what would you do with the time | what do you actually like
+CAL hurt: Did you even hear what I just said?
+~ Then I'll keep standing there and you keep playing. | then keep playing | good, so keep going | well i like it, so don't stop
+* You put the towel down on the couch. He watches you do it.
+~ I put the dish towel down. | drop the towel | hide the towel | take the towel off my shoulder
+
+? He's offering to play one more recital, for you. What do you say?
+1 ~ finish the year first | you can stop in june | you're finishing what you started
+2 ~ Do you want to do the recital? | Only do it if you want to. Not for me. | Only if you want to. You don't owe me a recital. | only if u want | Do you want to play it for yourself at all? | What do you want to do, if you take me out of it? | Do you want to? | do you wanna do it | what do you want | only if it's for you
+3 ~ No. Don't do it for me. That's how we got here. | no, you're done | you don't have to do the recital | no more recitals bud
+4 ~ I'd love that, if you're sure. | I'd love that, if it feels okay to you. Thank you. | Yes, please, do the recital. | yes please | i'd love that | ok, one more and then you're done
+5 ~ I'm not mad, I'm a little sad, and that's mine to deal with. If you want to play that one song at the recital, great. If not, that's okay too. | i'm sad but that's not on you | i'll be sad and that's ok | i'm just a little sad, it's not your job to fix
+CAL nervous: Okay. But you look kinda sad, though.
+~ No, I'm not mad at all. | not mad. ur choice | not mad at all bud | i'm not mad | no bud, not mad | of course i'm not mad
+CAL nervous: It's just one song. I already know it.
+~ That's really sweet. Are you sure? | That's really sweet of you, I'm proud of you. | that's so sweet of you | are you sure | you'd do that for me
+CAL embarrassed: Maybe. Not, like, right now, though.
+~ Would you play me the sad one sometime? | Would you still play the sad one after? | I ask him to just play the sad one for me tonight, and skip the recital. | will you still play sometimes | play me the sad one | would you ever play just for fun
+CAL nervous: The sad one's not in the recital. She picked a different one.
+~ Play just the sad one at the recital, and then you're done. | You're a really good kid for offering that. If you wanna play the sad one with the wrong note, I'll be there, and if you don't, I'll call Mrs. Abelard. | play the sad one at the recital | can you play that song instead | do the recital with the one you like
+CAL amused: That's not even the right wrong note.
+~ sit with him and press that note | I put my finger on the key and play the wrong note. | press a key | play a note | hit a note on the piano
+* He lets you. He's still waiting for you to say something.
+~ Put my arm around him. | hug him | put my arm around him | give him a hug
+CAL nervous: I know. That's what I'm saying. They already printed it.
+~ Your name's in the program, very official. | but your name's in the program | they're expecting you | they already have your name down
+
+? He's had a lesson with her every Thursday since he was seven. What do you say?
+1 ~ How about we tell her together? | you tell her and i'll come with you | i'll drive you there | let's go over there together
+2 ~ Okay. I'll call her tonight. | I will, but I think you should say goodbye to her. | Yeah, I'll tell her. You're done. | ok ill tell her | I'll tell her. It was brave to say it. She's had you since you were seven, so maybe write her a card. | Sure, I'll break her heart. No problem. | Yes. I'll call her tonight. | ya ill text her | Okay. I'll tell her. | I'll call her, but you need to say goodbye yourself. | I'll call, and let's bring her something this Thursday. | Take out my phone and find her number. | I'll call her. She's had you since you were seven, so maybe you write her a little card, and I'll do the hard part. | I'll tell her. She's gonna miss you, and that's cause you were good. | Yes, I'll call her. You can be done. | I'll tell her, and I'd like you to say goodbye to her since she's taught you so long. | Of course, I've got you. | ya ill text her. its ok | i'll do it | i'll call her | sure, i'll talk to her
+3 ~ just text her | send her a text | you can text her tonight
+4 ~ No, you can tell her yourself on Thursday. | no, you have to tell her | you owe her that | do it yourself
+CAL anxious: She's gonna be so nice about it. That's, like, worse.
+~ Are you scared she'll be upset with you? | What do you think she's gonna say? | what are you scared of | what do you think she'll say | she won't be mad
+CAL nervous: Yeah. I guess. Just not, like, to tell her.
+~ Do you want to see her one last time? | do you wanna say bye to her | do you want to go see her
+CAL anxious: No! No. I'd have to go upstairs.
+~ Do you want to be there when I call? | wanna listen when i call | should i call her now | do you want me to put her on speaker
+CAL confused: A note? Like, what, "Dear Mrs. Abelard"?
+~ I ask if he wants to write her a note to go with it. | write her a letter | write her a card | want to write her something
+* You hold on to his hands. They're really cold. He lets you.
+~ take his hands till they stop shaking | I hold his hands until they stop shaking. | hold his hands | take his hand

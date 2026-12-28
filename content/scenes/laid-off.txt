@@ -1,0 +1,469 @@
+title: Laid Off
+id: laid-off
+region: precuneus
+role: partner
+level: 2
+minutes: 6
+skills: courage, candor, empathy, calm
+cast: remy
+set: car, evening
+notes: Losing a job, and being ashamed of it.
+whatif: In this one, it's two years ago, and you work someplace else.
+logline: You lost your job today. It's almost six, you're picking up Remy from work, and you still haven't told anybody.
+before: Remy's your partner, and {he} teaches science. You've got two kids, Cal, who's 13, and Dot, who's 5, and you need both paychecks. Back in March your boss, Donna, warned you there might be layoffs. You never mentioned it at home. Today she let you go.
+goal: You want to tell {him}, and you want {him} to still be on your side after.
+principle: Say it right away
+why: When you're ashamed of something, it always feels smarter to wait a little. But every hour you wait is one more thing you'll have to explain. Nobody needs you to have a plan first. It's hard to be told bad news. It's harder to find out on your own that somebody was hiding it.
+takeaway: The job was the easy part to say. The hard part was March.
+mission: Tell somebody a piece of bad news today, while it's still small. Say it first, before anything else.
+ifthen: When I've got bad news and I'm waiting for a good time | I will say it in my next sentence
+---
+
+== start
+[car park]
+[show coat back]
+[sound door]
+[REMY enter]
+REMY happy: Okay, guess who got the grant! Guess who's getting sixteen microscopes!
+REMY confused: Wait, why does it smell like chicken in here?
+> Because you ate one, by yourself, with your hands, in a supermarket parking lot. Your mug, your plant, and your stapler are in the back seat, under a coat.
+SPARE REMY
+rude hurt: Hey. What was that for?
+huh confused: What?
+nice warm: Aw. What's going on with you today?
+ask confused: I don't know. Why?
+joke amused: You're being so weird today.
+off confused: What are you talking about?
+quiet nervous: Hello? Are you okay?
+--
+(close REMY)
+?12 Remy's your partner, and this is the best day {he}'s had all year. You got laid off at ten this morning. What do you do?
+* "Sixteen? That's a whole class." <deflect>
+  ~ congratulations | that's amazing news | wow, I'm so proud of you | no way, that's great
+  = empathy 3, calm 3; remy +1; +smiled
+  REMY excited: I know! And they've got the lights in them, and one of them has like a camera on it!
+  > You start the car and pull out. {He}'s talking with both hands.
+  # You meant it, and {he} got to have a few minutes of a really good day. {He}'s also going to remember that you sat there smiling.
+* "I got laid off this morning." <disclose>
+  ~ I lost my job | they let me go | I was fired today | I got fired
+  = courage 3, candor 3, calm 1; remy +3; +told, +early
+  > {He} stops with the seat belt halfway across.
+  REMY shocked: What? Today? Like today, today?
+  # You probably had a bunch of nicer ways to say it. It cost {him} the microscopes, at least for tonight. But you said it, and it's been eight hours.
+* "I ate a chicken in the car." <minimize>
+  ~ I skipped lunch, so I got a chicken | I had chicken for lunch | no reason | I just got lunch
+  = candor 1, calm 1; remy +0; +chicken
+  REMY amused: In the car? Like a whole chicken?
+  YOU: I skipped lunch.
+  > You pull out before {he} can ask you anything else.
+  # All of that's true. You just left out the only part that matters.
+* "I've got some bad news. It can wait till we're home." <wait>
+  ~ we need to talk later | I have some news, not now | can we talk tonight | I'll tell you at home
+  = candor 2, courage 1; remy -1; +later
+  REMY afraid: What? What is it? Is it Dot? Is it my dad?
+  YOU: No, no. Everybody's fine. It's not that.
+  # It felt kinder to wait. But if you say "bad news" and then stop, people think somebody died.
+*! Start the car and pull out. <withdraw>
+  ~ I say nothing | just drive | I start the car | I don't say anything
+  = calm 1; remy -1
+  > You check every mirror. You even use your blinker.
+  REMY amused: Why are you driving like it's your driving test?
+  # You bought yourself about a mile. It's not going to be any easier to say in a mile.
+--
+{told} -> bus_stop
+
+== lake
+[car drive]
+{later} > {He}'s looking over at you while you drive, and {he}'s not asking.
+{smiled} > {He}'s still going. One of {his} students cried, {he} says. Over a microscope.
+[sound buzz]
+[show phone hand REMY]
+> {His} phone buzzes. It's a reminder to pay for the lake house you're renting this summer.
+{!later} REMY happy: Okay, so I'm doing the deposit on the lake house. It's due at six and it's six hundred bucks, so last chance to say you hate lakes.
+{later} REMY nervous: Okay, so I'm doing the deposit on the lake house. It's due at six and it's six hundred bucks, so last chance to say you hate lakes.
+?9 {He}'s about to pay six hundred dollars. What do you do?
+* "Go for it. Dot's gonna love that dock." <lie>
+  ~ sure, pay it | I love lakes | yes, do it | go ahead
+  = calm 1; remy -2; +paid
+  [sound bell]
+  > It goes through.
+  REMY happy: Done! Oh my god, I'm so excited. We never go anywhere!
+  # You can probably get the money back. But you had one thing to tell {him}, and now you've got two.
+* "Can we do October instead?" <deflect>
+  ~ let's hold off | maybe not today | can we think about it | let's wait on that
+  = candor 2, courage 1; remy -1; +held_off
+  REMY suspicious: Why? You're the one who picked it.
+  # You stopped {him}, and that's something. But now {he} has to sit there and guess what's wrong.
+* "Let's not. I kinda hate lakes." <lie>
+  ~ I don't really want to go | I changed my mind about the lake | lakes are gross | I'm not a lake person
+  = courage 1, calm 1; remy -1; +held_off, +hate_lakes
+  REMY suspicious: You picked it. You sent me like nine pictures of the dock.
+  # {He} left the door open, so you took it. It worked for about four seconds. Now {he} knows something's up, and {he} thinks it's about the lake.
+* "Don't. I can't pay my half." <disclose>
+  ~ wait, don't, I lost my job today | wait, they let me go this morning | we can't, I was fired | stop, I got laid off
+  = courage 3, candor 3; remy +2; +told
+  YOU: I lost my job today.
+  > {He} puts the phone down in {his} lap.
+  REMY shocked: You what?
+  # Five minutes ago would've been better. But you said it before {he} hit the button, and that still counts.
+*! Keep your eyes on the road. <wait>
+  ~ say nothing | I don't answer | I keep driving | I watch the road
+  = calm 1; remy -2; +paid
+  [sound bell]
+  > It goes through.
+  REMY playful: Okay, well, you didn't say no, so we're doing the lake.
+  # You didn't say anything, so you kind of just said yes to six hundred dollars.
+--
+{told} -> bus_stop
+{!held_off} -> plant
+
+== about_us
+[music uneasy]
+[hide phone]
+> You stop at a red light. You still haven't come up with a reason. {He} puts {his} phone away without paying for anything.
+REMY afraid: Is this about us? Do you not wanna go with me?
+? {He}'s looking straight ahead when {he} says it. What do you say?
+* "No, no, it's nothing like that. It's like a work thing." <minimize>
+  ~ no, it's just work | no no, it's about my job | something happened at work | it's not you, it's work
+  = candor 2, empathy 1; remy -1
+  REMY suspicious: What work thing?
+  > So you tell {him}. It takes you three blocks to get to the end of it.
+  # It's true, and {he} needed to hear the first part. But "a work thing" is a printer that's broken. {He} still had to ask you one more time.
+* "It's the lake. I just don't like lakes." <lie>
+  ~ no, I really hate lakes | I'm scared of lakes | it's just the lake, I promise | I burn really easily
+  = calm 1; remy -3; +lied, +found
+  [hide coat]
+  [show boxes back]
+  > {He} doesn't say anything. {He} turns around to put {his} bag on the back seat, and {he} moves the coat, and there's your whole desk in a box.
+  REMY confused: Why's your plant in the car?
+  > So that's how you tell {him}. You start with the plant.
+  # {He} asked you something really scary, and you talked about lakes. And then {he} found it by {himself}.
+* "No. God, no. I got laid off today." <disclose>
+  ~ no, I lost my job | it's not us, I got fired | they let me go this morning | no! I got laid off
+  = candor 3, courage 3, empathy 1; remy +2
+  REMY relieved: Oh my god. Okay. I thought you were leaving me.
+  # For about a minute, {he} thought it was something a whole lot worse. You heard that, and you stopped it, even though it meant saying the thing.
+* "Can we talk about it at home?" <wait>
+  ~ not in the car | let's just get home first | I'll tell you later | can this wait till we're home
+  = calm 1; remy -3
+  REMY afraid: Talk about what at home?
+  > You look over, and {he}'s crying. So you tell {him} right there, at a green light, with somebody honking.
+  # You wanted to do it right, at the kitchen table. But {he} asked if this was about you two, and you didn't say no.
+--
+-> bus_stop
+
+== plant
+[hide phone]
+> You stop at a red light. {He} turns around to put {his} bag on the back seat, and {he} moves the coat.
+[hide coat]
+[show boxes back]
+> It's all right there. Your mug, your plant, a stapler, and the picture from your desk of the four of you in the snow.
+REMY confused: Why's your plant in the car?
+? {He} just found all the stuff from your desk. What do you tell {him}?
+* "I'm working from home tomorrow." <lie>
+  ~ I'm just moving some things | I'm redecorating | it needed some sun | I'm bringing some stuff home
+  = calm 1; remy -3; +found, +lied
+  > {He} picks up the stapler.
+  REMY afraid: With your stapler? Hey. Look at me. What's going on?
+  > You tell {him}, but it comes out all mixed up. The box, then your boss, then the job.
+  # {He} was holding your stapler and you still lied about it. That's going to bother {him} longer than the job does.
+* "Cause I don't have a desk anymore." <own>
+  ~ I got laid off, I've been trying to tell you | they let me go today, I didn't know how to tell you | that's my desk, they fired me | I got laid off
+  = candor 3, courage 3; remy +2; +found
+  REMY sad: Oh, no. Oh, babe. And they just let you take the plant?
+  # {He} sort of figured it out from the plant. But {he} asked you, and you told {him} the truth right away, and {he} didn't have to ask you twice.
+* "I was waiting for a good time to tell you." <defend>
+  ~ I didn't want to ruin your day | I was about to say something | I wanted to wait until we got home | I was going to tell you tonight
+  = candor 2, courage 1; remy -1; +found
+  REMY hurt: Tell me what? When was the good time gonna be?
+  > So you tell {him}. The light turns green, and somebody behind you honks.
+  # You've been waiting for a good time since ten o'clock this morning. There wasn't going to be one.
+* "You're gonna be mad at me." <appease>
+  ~ please don't be mad | promise you won't be upset | it's not that bad | don't freak out
+  = courage 1, candor 1; remy -1; +found
+  REMY afraid: Why would I be mad? What did you do?
+  > You tell {him}. {He} looks kind of relieved. {He} thought it was something way worse.
+  # That makes it sound like you did something bad. Losing your job isn't something you did.
+--
+
+== bus_stop
+[music tender]
+(close REMY)
+[car park]
+[hide phone]
+{early} > You start driving, and you make it about two blocks. Then you pull into a bus stop and put your hazards on.
+{!early & !held_off} > You pull over. It's a bus stop, but whatever. You put your hazards on.
+{held_off} > You pull into a bus stop, so people can get around you, and you put your hazards on.
+{later} REMY sad: Is that what you didn't wanna tell me till we got home?
+{paid} REMY shocked: Oh my god. I just paid for the lake house. I just paid six hundred dollars for a lake house!
+{smiled} REMY hurt: And you just let me go on and on about the microscopes.
+SPARE REMY
+rude hurt: I know you're upset, but don't do that to me.
+huh confused: What? Say that again?
+nice sad: I love you too. Obviously.
+ask anxious: I don't know. You just told me, I don't know anything yet.
+joke sad: You don't have to be funny right now.
+off confused: Wait, what does that have to do with it?
+quiet sad: You don't have to talk yet.
+--
+{early} REMY anxious: Okay. Okay, forget the microscopes. What did they say?
+{!early} REMY anxious: Okay. Okay, so what did they say? Like what did they actually say to you?
+? {He}'s turned all the way around in the seat, looking at you. What do you say?
+* "I've got three calls lined up, and we're good till September." <fix>
+  ~ don't worry, I have a plan | I've already started applying | we'll be okay, I ran the numbers | it's fine, I'm on it
+  = candor 1, calm 1; remy -3; +plan
+  REMY sad: You're doing your work voice.
+  > You've got one call lined up. It's with your friend Dev.
+  # You wanted it all fixed before {he} had time to get scared. But {he} knows you, and {he} knows that voice.
+* "I wore my good shoes. I thought it was gonna be a good meeting." <disclose>
+  ~ I dressed up for it | I feel so stupid | I thought it was a promotion meeting | I thought I was getting promoted
+  = candor 3, courage 2; remy +2; +shoes, +opened
+  > {He} looks down at your shoes.
+  REMY sad: Oh, babe. They're really nice shoes.
+  # It's a small thing, but you've been thinking about it all day, and you told {him}. {He} asked what they said, though, and you kind of went around that.
+* "I don't wanna talk about it yet." <boundary>
+  ~ not now | I can't do this right now | can we just drive | can we not
+  = candor 2, calm 1; remy -1
+  REMY sad: Okay. No, okay, that's fine. Do you wanna just sit here, or do you wanna go home?
+  # You don't have to talk about it yet, and {he}'s being nice about it. The thing is, {he} has no idea how bad this is.
+* "They said my position was being 'sunset.' That's the word they used." <honest>
+  ~ they used the word sunset | they read it off a sheet of paper | they called it a restructuring | they said I was being sunset
+  = candor 3, calm 2, courage 2; remy +3; +sunset, +opened
+  REMY furious: Sunset? Are you kidding me? What the fuck does that even mean?
+  # {He} asked what they really said, so you told {him}, and {he} got mad for you. You've been alone with that word all day.
+--
+
+== march
+{opened} > {He} looks at the floor of the car. There are greasy napkins everywhere.
+{opened & early} REMY confused: Wait, so if it was this morning, where have you been all day?
+{opened & !early} REMY confused: Wait, when was this? This morning? So where have you been all day?
+{opened & !chicken} YOU: In a parking lot. I ate an entire chicken with my hands.
+{opened & chicken} YOU: In a parking lot. With the chicken.
+{opened} REMY confused: Wait, a whole one?
+{opened} YOU: I left the wings.
+{opened} > {He}'s trying really hard not to laugh. Then {he} stops.
+{!opened} > You both just sit there. A bus comes up behind you, waits a second, and goes around.
+{!opened} > {He} picks a greasy napkin up off the floor. {He} doesn't ask.
+REMY nervous: Did you know? Like, did they tell you this might happen?
+> Your boss, Donna, told you in March. She shut her door and everything. You went home and made tacos, and you didn't say a word.
+GUT tell {him} | say no | change the subject | say sorry
+?key "Did they tell you this might happen?" {he} says. What do you tell {him}?
+* "No. I mean, you always kinda know. But no." <lie>
+  ~ no, it was out of nowhere | nobody saw it coming | no, I had no idea | not really, no
+  = calm 1; remy +0; +covered
+  REMY sad: God. So they just did that to you. I'm so sorry.
+  # It worked. {He} believed you, and {he}'s being so nice to you. Now you've got to hope Donna never says anything.
+* "I kinda had a feeling. I didn't wanna scare you for nothing." <minimize>
+  ~ I was a little worried | I had a bad feeling for a while | I suspected something | I didn't want you to worry
+  = candor 3, empathy 2; remy -1
+  REMY suspicious: A feeling since when?
+  YOU: March. Donna told me in March.
+  # {He} had to pull the last part out of you. But you did say it, and "I didn't want to scare you" is true, too.
+* "Donna said something back in March. I really thought it'd blow over." <defend>
+  ~ they warned me in march and I thought it'd be fine | in march, but I didn't think it'd really happen | donna told me, I was hoping it'd go away | yeah, in march, I kept thinking it would work out
+  = candor 3, courage 3, empathy 2; remy +2; +owned
+  REMY hurt: March? It's almost June!
+  # You told {him} when, and you told {him} what you were thinking. {He}'s still mad, and that's fair. But {he} doesn't have to find out later, and {he} doesn't have to guess why.
+* "Yeah. Since March. I should've told you, and I didn't." <own>
+  ~ yes, since march | I've known since march and I hid it | they warned me and I didn't say anything | I knew it might happen, I should have told you
+  = candor 3, courage 3, empathy 1; remy +2; +owned
+  REMY hurt: March? It's almost June!
+  # You could've gotten away with it. Now {he}'s mad at you on the worst day you've had in years, and {he} doesn't know why you'd do that. At least {he} heard it from you.
+--
+{covered} -> us
+
+== bench
+{early} REMY angry: The lake house is due tonight! I was gonna pay for it tonight! Were you just gonna let me do that?
+{!early & paid} REMY angry: You watched me pay for a lake house! Like ten minutes ago!
+{!early & !paid} REMY angry: We picked out a lake house! In April! You're the one who wanted a dock!
+{opened} -> cal_calls
+[REMY exit slam]
+> {He} gets out. Now {he}'s standing at the bus stop with {his} back to you and {his} arms crossed.
+? There's a bus coming, and {he}'s not looking at you. What do you do?
+* Stay in the car and leave the door open. <withdraw>
+  ~ I wait | I give {him} a minute | I leave {him} alone | I stay put till {he} comes back
+  = calm 3, empathy 3, courage 1; remy +3
+  > The bus pulls up and opens its doors. You can see {him} telling the driver no, sorry. The bus leaves.
+  # {He} got out because {he} needed to not be next to you for a minute, and you let {him}. It was a long minute.
+* Roll down the window. "Babe, come on. Get back in the car." <lecture>
+  ~ get in, let's talk about this | you're being dramatic | can you please get in | come on, people are looking
+  = calm 1; remy -3; +called_out
+  REMY furious: Do not tell me to get in the car!
+  > Everybody at the bus stop looks at you.
+  # You wanted {him} back in there with you. But {he} just found out you hid something for three months, and now you're giving instructions.
+* Get out and go stand next to {him}. <stay>
+  ~ I get out too | I go over there | I stand with {him} | I follow {him} and don't say anything
+  = empathy 3, courage 2, calm 1; remy +2
+  REMY tired: Can I just have like one minute?
+  > You give {him} one minute. You stand there next to an ad for a dentist.
+  # You didn't leave {him} out there by {himself}. {He} kind of wanted to be by {himself}. It worked out okay.
+* "I was so ashamed of it." <disclose>
+  ~ I felt so stupid | I was embarrassed | I didn't know how to say it | I was scared you'd be mad
+  = candor 3, courage 1; remy +0
+  > You have to kind of yell it, out the window.
+  REMY hurt: So was I supposed to guess that?
+  # It's true, and it's a big thing to say. But {he} was still in the middle of being mad, and {he} wasn't ready to feel bad for you yet.
+--
+[REMY enter]
+{called_out} > {He} stands out there for three more buses. Then {he} gets back in.
+{called_out} REMY cold: I'm not getting in cause you told me to.
+{!called_out} > After a while {he} gets back in. {He} shuts the door really quietly.
+-> anything_else
+
+== cal_calls
+[sound phone]
+> Then a phone rings, and it comes out of the car speakers. It's Cal. "When are you guys coming home?" he says. "Dot's eating cereal out of the box."
+> Neither of you says anything. "Hello?" he says. "Are you guys fighting?"
+? He's thirteen, and you're both on speaker. What do you say?
+* "No, bud. Everything's great." <lie>
+  ~ no, we're fine | everything's fine, bud | of course not | nope, all good here
+  = calm 1, empathy 1; remy -2; +all_great
+  > "You sound weird," he says, and he hangs up.
+  REMY sarcastic: Everything's great.
+  # You didn't want Cal to worry, and that's nice. It's also what you've been telling everybody since March, and Remy just watched you do it.
+* "Kind of. We'll be home in half an hour, okay?" <honest>
+  ~ a little bit, but we're okay | yeah, but we're coming home soon | we're having a talk, back in thirty minutes | sort of, bud
+  = candor 3, calm 2, empathy 1; remy +2; +kind_of
+  > "Okay," he says. "Can you bring chicken?"
+  # He can hear it in your voice, so you didn't pretend. You didn't tell him the rest, either. That one's for the two of you to do at home.
+* "I lost my job today. We'll tell you about it at home." <disclose>
+  ~ I got laid off, bud | I got fired today | there's some bad news, I lost my job | your {parent} got laid off
+  = candor 2, courage 1; remy -2; +told_cal
+  > It's quiet for a second. "Okay," he says. "Are we poor?"
+  REMY shocked: On the phone? You're telling him on the phone?
+  # You were done hiding it, and that's good. But he's thirteen, and he's by himself with his sister, and you two hadn't even talked about it yet.
+* Don't say anything. Let Remy answer. <wait>
+  ~ I let {him} talk | Remy can take this one | I look at Remy | I stay quiet
+  = calm 2; remy -1; +remy_got_it
+  > "No, buddy, we're stuck in traffic," {he} says, in {his} teacher voice. "We'll be home soon." Then {he} hangs up, and the voice is gone.
+  # It was easier, and {he}'s really good at it. But now {he}'s the one covering for you.
+--
+{kind_of} > {He}'s got {his} hand over {his} mouth. {He}'s laughing, and {he}'s still really mad.
+{!kind_of} > Nobody says anything for a while. A bus comes up behind you, waits a second, and goes around.
+
+== store
+[set store evening]
+[REMY stand]
+[music tender]
+> There's nothing at home for dinner, so you stop for a chicken. It's the same supermarket you were parked at all day.
+> {He}'s pushing the cart, and {he}'s putting things back on the shelf. The good coffee. The cereal Cal likes.
+REMY anxious: We don't need this one. We don't need this one, either. Do we need napkins? We probably don't need napkins.
+? {He}'s adding it all up, and {he}'s going faster and faster. What do you say?
+* "Okay, can we get the chicken and go home?" <boundary>
+  ~ let's just get the chicken | no plans tonight, please | can we do this tomorrow | let's just go home and eat
+  = calm 3, candor 2; remy +2
+  REMY relieved: Yeah. Yeah, okay. Let's just go home.
+  # You've got no idea what you'll need next month. But you knew what you needed tonight, and you said it.
+* "Wait, so which microscope's the one with the camera?" <deflect>
+  ~ tell me about the microscopes | I wanna hear about the grant | tell me your good news | go back to the microscopes
+  = empathy 3, calm 3, courage 1; remy +3; +scopes
+  REMY confused: What, like now?
+  YOU: Yeah, now. I could really use some good news.
+  # {He} had a really great day, and {he} forgot all about it the second you told {him} yours. You remembered.
+* "I'm really scared." <disclose>
+  ~ I'm really frightened | I don't know what's going to happen | I'm afraid we won't be okay | I'm scared
+  = candor 3, courage 3; remy +2; +scared
+  REMY afraid: Yeah, me too.
+  > {He} stops, with the napkins in {his} hand.
+  REMY relieved: Okay. Well, that's kinda better, right? It sucks, but it's better.
+  # {He} was acting like {he} had it handled so you wouldn't worry. You were doing the same thing. Now you can both quit it.
+* "Put the coffee back in. You're not giving up coffee because of me." <refuse>
+  ~ this is my problem, not yours | I'll take care of it | don't give stuff up for me | no way, this is on me
+  = courage 1; remy -3
+  REMY annoyed: It's not because of you, it's because of us! I live there too!
+  # You were being nice about the coffee. But you're not the only one who lives there. {He} wants to help, and you just told {him} it's none of {his} business.
+--
+-> how_it_goes
+
+== anything_else
+REMY tired: Is there anything else? Like, anything. Tell me now.
+YOU: I ate a whole chicken with my hands. In a parking lot. That's where I was all day.
+> {He} looks at you for a while. "The wings, too?" {he} says. "No," you say. "I left the wings."
+
+== us
+{covered} > {He} rubs your back for a while. You look out the window. Then {he} starts counting on {his} fingers.
+{!covered} > You sit there for a while with the hazards on. Then {he} starts counting on {his} fingers.
+REMY anxious: Okay, so I can do summer school, and I can ask my mom, and we can sell the, um... we've got that kayak...
+? {He}'s adding it all up out loud, and {he}'s talking faster and faster. What do you say?
+* "No. You're not doing summer school because of me." <refuse>
+  ~ I won't let you fix this | this is my problem | I don't want you to pay for my mistake | no way, this is on me
+  = courage 1; remy -3
+  REMY annoyed: It's not because of you, it's because of us! I live there too!
+  # You're not the only one who lives there. {He} wants to help, and you just told {him} it's none of {his} business.
+* "Wait, go back. Tell me about the microscopes." <deflect>
+  ~ I want to hear about the grant | tell me your good news | which one has the camera | tell me about your thing
+  = empathy 3, calm 3, courage 1; remy +3; +scopes
+  REMY confused: What, like now?
+  YOU: Yeah, now. I could really use some good news.
+  # {He} had a really great day, and {he} forgot all about it the second you told {him} yours. You remembered.
+* "Not your mom. Not tonight. Can we just go home and eat something?" <boundary>
+  ~ let's just go home | no plans tonight, please | tomorrow we can panic | can we just go home
+  = calm 3, candor 2; remy +2
+  REMY relieved: Yeah. Yeah, okay. Let's just go home.
+  # You have no idea what you'll need next month. But you knew what you needed tonight, and you said it.
+* "I'm really scared." <disclose>
+  ~ I'm really frightened | I don't know what's going to happen | I'm afraid we won't be okay | I'm scared
+  = candor 3, courage 3; remy +2; +scared
+  REMY afraid: Yeah, me too.
+  > {He} stops talking about the kayak.
+  REMY relieved: Okay. Well, that's kinda better, right? It sucks, but it's better.
+  # {He} was acting like {he} had it handled so you wouldn't worry. You were doing the same thing. Now you can both quit it.
+--
+
+== how_it_goes
+{covered} -> card
+{lied} -> back_seat
+{remy<1} -> back_seat
+{remy>=10} -> field_trip
+-> ten_oh_five
+
+== field_trip
+[set kitchen night]
+[music hopeful]
+{!told_cal} > You and Remy tell the kids at dinner. Cal's thirteen, and he asks if he can have your stapler. Dot's five, and she thinks about it for a while.
+{told_cal} > Cal told Dot before you even got home. He's thirteen, and he wants to know if he can have your stapler. Dot's five, and she's been thinking about it for a while.
+> "So can you come on my field trip?" she says. "It's on a Wednesday. Nobody's mom or dad ever comes, because it's on a Wednesday."
+YOU: Yeah. I can come on the field trip.
+{opened} REMY warm: And I'm making soup out of that chicken. Like, whatever's left of it.
+{scopes} [show phone hand REMY]
+{scopes} > After dinner {he} shows you a picture of the microscope with the camera. Then {he} shows you again.
+{scared} REMY tired: You still scared?
+{scared} YOU: Yeah, but it's a little better.
+{owned} > In bed {he} says, "Next time it's March, tell me in March." You say okay.
+LATER: It's the aquarium. You're the only parent there. Dot tells the lady at the front desk, "My {parent} got fired," like it's the best thing that ever happened to anybody.
+END You went on the field trip
+
+== ten_oh_five
+{found} > You drive home with the radio on low. {He}'s holding your plant.
+{!found} > You drive home with the radio on low. {He} found your desk plant in the back seat, and {he} holds it in {his} lap the whole way.
+{sunset} REMY angry: Sunset. I'm so mad about that. I'm gonna be mad about that for like ten years.
+{shoes} > At a red light {he} looks at your shoes again. "I'd hire you," {he} says. "Just for the shoes."
+{plan} > You tell {him} it's really one phone call, and it's with Dev. "Yeah," {he} says. "I figured."
+{scopes} > Then {he} tells you about the microscopes, and by the end {he}'s kind of happy about them again.
+{all_great} > When you walk in, Cal looks at both of you. "So you were fighting," he says.
+{remy_got_it} > {He} tells the kids there was a lot of traffic. {He} doesn't look at you when {he} says it.
+{hate_lakes} > "So do you hate lakes or not?" {he} says. You don't. You love that dock.
+REMY tired: I'm still mad about March. I'm just too tired to do it tonight.
+REMY tired: Next time just call me, okay? I had a free period at ten. I would've come and had chicken with you.
+{paid} > In the morning you call about the lake house. They give you back all of it except fifty bucks.
+LATER: You have an interview the next Thursday, and it goes really badly. You call {him} from the parking lot before you even start the car.
+END You call {him} first now
+
+== back_seat
+{scopes} > {He} starts telling you about the microscopes, but {he} loses {his} place twice, and then {he} stops.
+> You drive home. {He}'s quiet, and then {he}'s super helpful, and then {he}'s quiet again. {He} carries your stuff in. {He} doesn't ask you anything else.
+{all_great} > When you walk in, Cal looks at both of you. "So you were fighting," he says.
+{remy_got_it} > {He} tells the kids there was a lot of traffic. {He} doesn't look at you when {he} says it.
+{lied} > The stapler ends up on the kitchen table. Nobody moves it for a week.
+{paid} > In the morning {he} calls about the lake house {himself}. {He} doesn't ask you to do it.
+LATER: You pick {him} up again on Thursday, same as always. Before {he} puts on {his} seat belt, {he} turns around to look in the back seat.
+END {He} checks the back seat now
+
+== card
+{scopes} > {He} tells you about the microscopes the whole way home, and {he} squeezes your hand at every red light.
+{!scopes} > You drive home. {He} squeezes your hand at every red light.
+[set kitchen night]
+> It's a really nice night. {He} finds what's left of your chicken and makes soup out of it. {He} tells the kids you're the bravest person {he} knows.
+REMY warm: They didn't even give you a warning. I'm so mad for you.
+LATER: On Tuesday there's a card in the mail from Donna. "I'm so sorry again," it says. "I know it doesn't help that I warned you three months ago." When you get to the kitchen, Remy's reading it standing up.
+END {He} found out from a card

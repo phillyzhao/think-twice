@@ -1,0 +1,354 @@
+title: Nine-Nothing
+id: nine-nothing
+region: cerebellum
+role: parent
+level: 1
+minutes: 5
+skills: empathy, notice, limits, repair
+cast: dot
+set: field, day, rain
+notes: none
+logline: Your daughter's team just lost nine to nothing, and she was the goalie. She's walking over to you right now.
+before: Dot is your daughter, and she's seven. This is her first year playing soccer, and her team hasn't won yet. Today it rained the whole time, and you yelled a lot from the sideline.
+goal: You want her to feel okay about today, and you want her to still like soccer next week.
+strict: You lean strict, so you'll want to go over what went wrong while you both remember it. It can wait till practice on Tuesday. In the car, just let her be done.
+easy: You lean easygoing, so you'll want to cheer her up with a treat and tell her she was amazing. Find out if she's even sad first. She might be fine.
+away: You lean hands-off, so it's easy to talk about the rain and get going. You did stay today, though, and she noticed. She might want to know what you saw.
+steady: You usually let her have her own feelings about things. What's hard here is when the feeling's about you.
+principle: Let it be her game
+why: The ride home is where a lot of kids decide how they feel about a sport, and a lot of them say they'd like less coaching in the car. If you don't tell her how it went, she gets to tell you.
+takeaway: You were thinking about the nine she missed. She was thinking about the one she stopped.
+mission: Go watch somebody do something they're not that good at. Tell them you liked watching, and stop there.
+ifthen: When she gets in the car after a game | I'll talk about the snack, or nothing, until she brings it up
+---
+
+== start
+SPARE DOT
+rude hurt: That's mean. I was the GOALIE.
+huh confused: What? I can't hear you, the rain's loud.
+nice happy: Okay. My socks are all squishy.
+ask confused: I don't know. You have to ask Coach.
+joke annoyed: That's not funny. It was nine.
+off confused: What does that have to do with soccer?
+quiet curious: Are you mad? You're not saying anything.
+--
+(wide)
+[show bag hand DOT]
+[sound whistle]
+DOT neutral: Is it over? Is that the over one?
+> It is. She's had the gloves on since halftime. Near the end one hit her in the stomach and stayed out, and that was the only one. You've almost lost your voice.
+{style_strict} > Last week you wrote down everything she did wrong and read it to her.
+{style_easy} > Last week you bought her a stuffed penguin for losing. She wasn't even sad.
+{style_away} > Most Saturdays you drop her off and go get coffee. Today you stayed.
+{style_steady} > You told yourself you weren't gonna yell. That lasted about ten minutes.
+[DOT closer]
+?type She's coming over with the big wet gloves on and a snack bag in her hand. What's the first thing you say?
+* "I love watching you play." <validate>
+  ~ I liked watching you out there | that was fun to watch | I'm so glad I came | I had fun watching you
+  = empathy 3, notice 2; dot +2; +love, ^steady
+  DOT suspicious: Even when I'm goalie and they keep getting it in?
+  YOU: Yeah. Even then.
+  # There's nothing in there about the score, and it's a really nice thing to hear. But she'd already moved on, and now she's back to the nine.
+* "Your hands must be freezing, let's get those off." <comfort>
+  ~ you'll get them next time | come here, you're soaked | let's get you warm | here, take those gloves off | you must be so cold
+  = empathy 2, notice 1; dot +0; +handsoff, ^easy
+  DOT stern: No! I'm not done with them.
+  # They're soaked, and you were being nice. But she's been goalie in those gloves since halftime, and she's not done being goalie yet.
+* "Hey, that wasn't your fault." <blame>
+  ~ where was everybody | your team let you down | the ref was terrible | those other kids weren't even trying | your defense did nothing out there
+  = empathy 2, notice 0; dot -1; +fault
+  DOT nervous: Wait, whose fault was it?
+  # You were sticking up for her. But she wasn't blaming anybody till you brought it up.
+* "Ooh, what'd you get for snack?" <deflect>
+  ~ what's in the bag | was there a snack | ooh, what did you get | are you hungry
+  = notice 3, empathy 3; dot +2; +snack, ^steady
+  DOT happy: Orange slices, and then a cookie, and the cookie got rained on, but I ate it.
+  # You were still thinking about the game. She'd already moved on to the cookie, so you went there with her.
+* "You were just standing there, you gotta come out more." <fix>
+  ~ next time move your feet | you need to watch the ball | here's what went wrong | you gotta move more
+  = notice 1, empathy 0; dot -2; +coached, ^strict
+  [DOT headdown]
+  DOT sad: But Coach told me to stand there.
+  # You might even be right. But the game's been over for ten seconds, and she thought she was done.
+--
+[set car day rain]
+{snack} > She did her own seat belt with the gloves on, and it took forever. There's a wet cookie bag on her lap.
+{love} > She did her own seat belt with the gloves on, and it took forever. She looks at you in the mirror for a second.
+{coached} > She did her own seat belt with the gloves on, and it took forever. You didn't say anything about it.
+{fault} > She did her own seat belt with the gloves on, and it took forever. She waves at her friend Nora's car.
+{handsoff} > She did her own seat belt with the gloves on, and it took forever. She watched you the whole time, in case you tried to help.
+
+== wipers
+> She opens her mouth, and then she closes it again and looks out the window.
+?12 Nobody's said anything since the parking lot. What do you do?
+* "I scored on my own team one time, like in front of everybody." <disclose>
+  ~ I've lost worse than that | when I was a kid we lost every game | that happened to me | my team was so bad too | when I used to play, we lost all the time
+  = empathy 2, notice 1; dot +0; +myteam, ^away
+  DOT curious: Were you like, bad?
+  > You think about it. Yeah, you were pretty bad.
+  # You were trying to keep her company, and it's a good story. But she was about to say something, and now you're both talking about your soccer team.
+*! Keep your eyes on the road and don't say anything. <wait>
+  ~ say nothing | I just drive | I leave her alone | silence
+  = notice 3, empathy 3; dot +2; +quiet, ^steady
+  > You drive for a while. All you can hear is the wipers.
+  DOT thoughtful: I stopped one, you know.
+  # You let it be quiet, and she told you what she was thinking about. It wasn't the score.
+* "So let's pick like one thing to work on by Tuesday." <lecture>
+  ~ we should practice | let's go over what happened | I've got some ideas for next time | wanna practice this week
+  = limits 1, empathy 0; dot -2; +pushed, +shop, ^strict
+  [DOT slump]
+  DOT tired: Can you just turn the music on?
+  # Practice is on Tuesday. You can talk about it on Tuesday. Right now she just wants to ride in the car.
+* Put her song on. <comfort>
+  ~ I turn on the radio | put some music on | play her favorite song | I ask her how she's feeling | are you okay back there
+  = empathy 2, notice 1; dot +1; +song, +shop
+  > She knows all the words. Then the next one comes on, and she knows all the words to that one, too.
+  # That was nice, and she loves that song. But she was about to say something, and you turned up the radio.
+* Pull in for ice cream. <appease>
+  ~ who wants ice cream | let's get you a treat | want to stop and get something | how about a milkshake
+  = empathy 2, limits 0; dot +1; +icecream, +shop, ^easy
+  DOT confused: But we lost, though.
+  # It's always okay to get ice cream. But it looks like you think something bad happened, and she wasn't sure until now.
+--
+{shop} -> shop
+{myteam} > You tell her the whole thing. It was the only goal anybody scored that day. She thinks about that for a few blocks.
+{!quiet} DOT thoughtful: I stopped one, you know.
+{style_strict} DOT curious: Did you write that one down?
+{style_easy} DOT hopeful: Do I get something for that?
+{style_away & !the_cartwheel:caught} DOT curious: Did you see it, or were you getting coffee?
+{style_steady} DOT calm: You can ask me about it, if you want.
+{the_cartwheel:caught} DOT suspicious: Did you see it for real? Or like how you saw my cartwheel?
+{the_cartwheel:told & !the_cartwheel:caught} DOT calm: You can say if you missed it.
+
+== one
+? Nine balls went in, and she stopped one. "I stopped one, you know," she says. What do you say?
+* "Oh, the one you kicked away?" <praise-person>
+  ~ you're amazing | you were incredible | you're the best goalie ever | omg best save ever | that was a great kick
+  = empathy 1, notice 0; dot -1; +wrongone, ^away
+  DOT suspicious: But I didn't even do anything. It just hit me in the tummy.
+  # You wanted to have seen it, so you took a guess. She was there, so she knows what it did.
+* "Wait, the one that got you in the stomach?" <reflect>
+  ~ I saw that | I saw you stop it | yes, the one near the end | yeah I saw it hit you
+  = notice 3, empathy 3; dot +2; +sawit, ^steady
+  [DOT clap]
+  DOT excited: Wait, you saw it? You were watching?
+  # You knew exactly which one. Now she knows you were really watching, and not just yelling.
+* "Like the one right before halftime?" <inform>
+  ~ the one in the first half | the one at the beginning | was that the first one | the early one
+  = empathy 1, notice 0; dot -1; +wrongone
+  DOT confused: I wasn't even goalie yet.
+  # You were so close. It's just that she wasn't in goal till after halftime, and now she's wondering what you were looking at.
+* "Just use your hands next time, so it doesn't hurt." <fix>
+  ~ next time use your hands | you could have caught it | here's how to hold it | don't let it knock the wind out of you
+  = notice 2, empathy 0; dot -1; +hands, ^strict
+  DOT neutral: But I did stop it, though.
+  # It's good advice, and you can tell her on Tuesday. This is the one thing she's proud of today, and you're already fixing it.
+* "So what was that like?" <ask>
+  ~ how did it feel | tell me about it | did it hurt | what happened
+  = empathy 3, notice 2; dot +2; +bomf, ^steady
+  [DOT laugh]
+  DOT excited: It was so, so fast, and it went bomf, right in my tummy, and I couldn't breathe, and everybody was yelling, and then I looked down and the ball was just right there!
+  # The way she tells it, you'd never know they lost nine to nothing. You asked, so you got her version.
+--
+{fault} DOT neutral: And it wasn't Nora's fault, cause her shoe came off.
+{fault} > Nora's her best friend. She was on defense. You said it wasn't Dot's fault, so she's been trying to figure out whose it was.
+{bomf} > She does the noise two more times. Then it gets quiet again.
+{sawit} > She holds the gloves up and looks at them.
+{wrongone} > She looks at you in the mirror for a while.
+{hands} > She looks at her hands. You can't see them, because of the gloves.
+(close DOT)
+[DOT turnaway]
+DOT neutral: Coach asked if I'd be goalie again, cause nobody else wants to, and I said okay.
+DOT neutral: Do I have to go next week?
+? "Do I have to go next week?" she says. There are three games left. What do you say?
+* "I don't know, do you want to?" <ask>
+  ~ I don't know, do you want to | what do you think | how do you feel about going | is there a part you don't like | idk do you wanna go
+  = empathy 3, notice 2; dot +2; +likes, ^steady
+  DOT thoughtful: I like the gloves, and I like the snack. I don't like when it rains, and I don't like Addison's dad cause he yells at everybody.
+  # You would've guessed it was about losing. She didn't even bring up losing. She still doesn't know if she has to go, though.
+* "Not if you don't want to." <appease>
+  ~ you never have to go back | we can stop right now | no, no, it's up to you | you don't have to do anything you don't want to | no, of course not
+  = empathy 2, limits 0; dot +0; +optional, ^easy
+  DOT confused: I didn't say I don't want to.
+  # You said that so fast that now it sounds like you want her to stop.
+* "Well, yeah, you told Coach okay." <boundary>
+  ~ yep | yes, you do | finish the season and then decide | your team's counting on you | a few more and then it's your choice | just till the end of the season | yep, three more
+  = limits 3, empathy 2, notice 1; dot +1; +three, ^steady
+  DOT annoyed: Even if it rains?
+  YOU: Even if it rains.
+  DOT curious: How many more is that?
+  YOU: Three.
+  DOT thoughtful: Okay. Three's not that many.
+  # She already told Coach okay, and she wanted to know if that counts. It does. Now she knows how many it is, so she can quit wondering.
+* "We don't quit in this family." <lecture>
+  ~ you made a commitment | we finish what we start | winners never quit | nope, we're not quitters
+  = limits 1, empathy 0; dot -2; +pushed, ^strict
+  DOT confused: But you quit the gym.
+  # You did quit the gym. And she didn't say she was quitting, she just asked you a question.
+* "Let's see what the weather does." <deflect>
+  ~ we'll talk about it later | ask me on Friday | I don't know, we'll see | one thing at a time | let's not worry about that right now
+  = calm 1, limits 0; dot -1; +later, ^away
+  DOT confused: So is that a yes?
+  # It's a week away, and you're tired. But it was a yes or no question, and now she has to keep wondering.
+--
+{likes} > She thinks about the list some more. There's something else on it.
+{three} > She counts to three on the gloves.
+{optional} > She thinks about that one for a while.
+{later} > You say probably. She breathes on the window and draws a zero in it.
+
+== spread
+[car park]
+> You stop at a red light.
+[DOT turnback]
+DOT nervous: Can I go with Nora's mom next week?
+{!fault} > Nora's her best friend, and they're on the same team.
+YOU: How come?
+-> yell
+
+== shop
+[set cafe day rain]
+[DOT stand]
+[sound kids]
+{icecream} > You pull in at the ice cream place by the library. The whole other team's in there.
+{song} > Then she has to pee, so you pull in at the ice cream place by the library. The whole other team's in there.
+{pushed} > You turn the music on. Three songs later she has to pee, so you pull in at the ice cream place. The whole other team's in there.
+DOT nervous: That's number eleven. She got like five of them.
+> Number eleven comes right up to her. "You're the goalie," she says. "Did that hurt? When it hit you in the stomach?"
+? She's asking Dot about the one she stopped. Dot's still got the gloves on. What do you do?
+* Go get in line, and let them talk. <wait>
+  ~ I order the ice cream | I stay out of it | let dot tell it | I don't say anything
+  = notice 3, empathy 3; dot +2; +bomf, ^steady
+  DOT excited: It was so, so fast, and it went bomf, right in my tummy, and I couldn't breathe, and everybody was yelling, and then I looked down and the ball was just right there!
+  # Somebody asked her about the best part of her day, and you got out of the way. She told it a lot better than you would've.
+* "She stopped it, though. Did you see that?" <praise-work>
+  ~ she made a really good save | that's our goalie, she stopped it | yeah, and she kept it out | you should've seen it from where I was
+  = notice 2, empathy 2; dot +0; +sawit
+  DOT embarrassed: I was gonna say that part.
+  {the_cartwheel:caught} DOT suspicious: Did you see it for real? Or like how you saw my cartwheel?
+  # You saw it, and you were proud of her, and now she knows that. But it was her story, and you told the good part.
+* "You got five? You're really good." <praise-person>
+  ~ you guys played great | congratulations, that was a great game | wow, five goals | you've got a really good team
+  = empathy 1, notice 1; dot -1; +other
+  DOT sad: She was talking to me.
+  # You were being a good sport. But she came over to ask Dot about the one she stopped, and you brought up the five she didn't.
+* Get your phone out, and take a picture of the two of them. <act>
+  ~ I take a picture | hold on, let me get a picture of you two | smile, you guys | this is so cute, picture time
+  = empathy 2, notice 1; dot +0; +photo, ^easy
+  > They both stop talking and smile at your phone. Then number eleven goes back to her table.
+  # It's a really cute picture. But somebody had just asked her about the best part of her day, and she never got to tell it.
+* "Say good game, Dot." <lecture>
+  ~ tell her good game | what do we say, dot | shake hands, you two | tell her congratulations
+  = limits 1, empathy 1; dot -1; ^strict
+  DOT neutral: Good game.
+  > "Good game," the girl says, and she goes back to her table.
+  # That's good manners, and she should say it. But they were about to talk about the best part of her day, and now they're done.
+--
+{bomf} > She does the noise two more times. Number eleven tries it, too.
+{other} > Number eleven looks at you, and then she goes back to her table.
+{photo} > Dot looks at the picture. "I'm not even doing anything," she says.
+> You get two cones. Dot eats hers with the gloves on.
+[sound buzz]
+> It's your phone. It's the mom of Dot's best friend, Nora. They're on the same team. "hi!! dot asked if she can ride w us next sat? totally fine w me!"
+DOT nervous: I was gonna ask you.
+YOU: How come you don't wanna go with me?
+
+== yell
+DOT nervous: Cause you yell. Like the whole entire time. You go, spread out, spread out, spread out.
+GUT I was helping | fine | I'm sorry | was it bad
+?key "Cause you yell," Dot says. She's asking to go with Nora's mom next week. What do you say?
+* "I'm sorry, I won't say one word next time." <apologize>
+  ~ I'm sorry, I got carried away | I won't do that again | I was too loud, sorry | yeah that was too much, my bad
+  = repair 3, empathy 1; dot +1; +silent, ^easy
+  DOT confused: Like not even "go"?
+  # You said sorry, and there weren't any excuses in it. But she takes things exactly how you say them, and you just said not one word.
+* "But somebody has to tell you guys where to go." <defend>
+  ~ I was helping | your coach wasn't saying anything | that's what parents do | i was just trying to help
+  = empathy 0, repair 0; dot -2; +loud, ^strict
+  [DOT headdown]
+  DOT sad: But that's Coach's job.
+  # You really were trying to help. She's telling you it didn't, and you're telling her why it should have.
+* "Yeah, okay, you can go with Nora's mom." <comply>
+  ~ sure, that's fine | okay, I'll ask nora's mom | that's okay with me | you can ride with nora
+  = empathy 3, repair 3, courage 1; dot +2; +norasmom, ^away
+  DOT surprised: Really? You're not sad?
+  YOU: A little. It's okay.
+  # That one stung, and you didn't make her do anything about it. She asked for something hard and you said yes. You also won't be there.
+* "Wait, how many times did I say it?" <ask>
+  ~ was I really loud | did I embarrass you | was I really that bad | wait was it bad
+  = notice 2, repair 1; dot +0; +thatbad
+  DOT neutral: Um, a lot. Nora's mom moved her chair.
+  {!shop} > The light turns green, and you never really answer her.
+  {shop} > Her cone's dripping on the gloves, so you go get napkins, and you never really answer her.
+  # Well, you asked. But she had a question first, and now you're talking about whether you're embarrassing.
+* "Okay, so what am I allowed to yell?" <ask>
+  ~ what would you like me to say | give me some rules | tell me what's okay | what can I say from the sideline
+  = repair 3, empathy 3; dot +3; +allowed, ^steady
+  [DOT think]
+  DOT calm: You can yell go, and you can yell my name, and you can clap. But you can't do the whistle.
+  # She had that whole list ready. You don't have to leave. You just have to do it her way.
+--
+{loud} -> stomach
+{coached} -> stomach
+{norasmom & !pushed} -> home
+{silent} -> silence
+{thatbad} -> gloves
+{pushed} -> gloves
+
+== saturday
+[set field day]
+[music light]
+> Next Saturday. It's finally not raining. They lose six to nothing.
+> You yell "go" and you yell "Dot" and you clap until your hands hurt.
+{bomf} > She stops two. One of them hits her right in the tummy, and she looks over at you and cracks up.
+{!bomf} > She stops two, and she looks over at you both times.
+{love} DOT happy: Did you love watching me again?
+{!love} DOT happy: Did you see I stopped two? Like did you see both of them?
+[DOT wave]
+LATER: She plays till she's ten. Then one day in the car she tells you she'd rather do pottery.
+END She stopped two this time
+
+== home
+[set kitchen day]
+> Next Saturday, 9:15. You're home by yourself with your coffee, and you keep looking at the clock.
+{optional} > You told her she didn't have to go. She was in Nora's driveway by eight-thirty.
+> At ten-thirty Nora's mom drops her off.
+[DOT enter]
+DOT excited: I stopped TWO! And one of them I did with my hands, and Nora's mom saw it, and she said oh my gosh!
+> You missed it. You get the whole thing in the kitchen, though, with all the noises.
+LATER: On Wednesday she says you can come to the next one if you want. You can clap, and you can say go. She made you a list.
+END You heard all about it
+
+== silence
+[set field day]
+> Next Saturday. You don't say one word. You stand there for an hour with your mouth shut, and they lose six to nothing.
+> She looks over at you after every single goal.
+[DOT closer]
+DOT nervous: Are you mad at me? You didn't even say anything.
+{love} DOT sad: You said you love watching me.
+LATER: You tell her you were being quiet, like you said. She thinks about it. She says you can do some words.
+END She thought you were mad
+
+== gloves
+[set livingroom day]
+{three} > She plays the last three games. She crosses each one off on the calendar.
+{optional} > She goes to one more game.
+{!three & !optional} > She finishes the season. She doesn't really talk about it.
+{norasmom} > She goes with Nora's mom every Saturday. When you ask her how it was, she says, "Good."
+{thatbad} > You try not to yell. You yell "spread out" twice, and both times you see her look over.
+{allowed} > You only yell the stuff on her list.
+{optional} > The week after that it's raining again, and she asks if she can stay home, and you say okay.
+[DOT hugself]
+DOT neutral: Can I keep the gloves, though?
+LATER: The gloves go in the dress-up box. That night she's a doctor, and she does your whole checkup with them on. You ask her if she liked soccer. "I'm working," she says.
+END She kept the gloves
+
+== stomach
+[set kidroom morning]
+[DOT lie]
+> It's the next Saturday, 8:10 in the morning. The game's at nine. Dot says her tummy hurts.
+{coached} DOT sad: I don't wanna go. I'm always standing in the wrong spot anyway.
+{!coached} DOT sad: It hurts for real, though. Like right here.
+{allowed} > You tell her you'll only yell the stuff on her list. She says okay. She doesn't get up, though.
+{norasmom} > You tell her Nora's mom is on the way. She says okay. She doesn't get up, though.
+LATER: The next Saturday it hurts again. On Sunday she's fine, and she eats three waffles.
+END Her tummy hurts on Saturdays

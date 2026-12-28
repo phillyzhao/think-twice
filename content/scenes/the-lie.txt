@@ -1,0 +1,432 @@
+title: Dot's Lie
+id: the-lie
+region: auditory
+role: parent
+level: 2
+minutes: 5
+skills: notice, calm, candor, limits
+cast: dot
+set: kitchen, day
+notes: none
+logline: You heard something break in the kitchen. Your seven-year-old says it was the wind.
+before: Dot is your daughter, and she's seven. You've had a headache all day, so you told her to go play and you went to lie down. The blue mug in the kitchen was your grandmother's, and it's the only thing of hers you've got. Or it was.
+goal: You want to find out what happened, and you want her to be the one who tells you.
+caution: Big punishments usually aren't the best way to deal with a lie. They mostly teach a kid to get better at lying, because now it costs more to tell you the truth. What works better is staying calm, telling her what'll happen if she tells you, and keeping it small. You can still punish her in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll want to get her to admit it and then punish her for lying. She already knows lying's wrong. Tell her what happens if she tells you, keep it small, and see what she does.
+easy: You lean easygoing, so you'll want to tell her it doesn't matter. She knows it does. You can be sad about the mug, and she can still help you clean it up.
+away: You lean hands-off, so you might just sweep it up and forget about it. Then you'll never find out why it happened. Stay in the kitchen a little longer than you want to.
+steady: You're usually calm about this kind of thing. What's hard is that you really loved that mug, and she can see that all over your face.
+principle: Make it easier to tell you the truth
+why: Kids mostly lie to stay out of trouble. In one study, 3- and 4-year-olds at a school that hit kids lied more after they broke a rule (94% of them, against 56% at a school that used time-outs), and they were better at it (Talwar and Lee, 2011). That's a link, not proof. But it's a lot easier to tell you if she knows it won't be that bad.
+takeaway: She told you the truth once she knew it wasn't gonna be that bad.
+mission: Think of somebody who always tells you things late. Next time they tell you something, say thank you before you say anything else.
+ifthen: When I already know the answer | I won't ask "did you do it?" I'll just say what I see
+---
+
+== start
+SPARE DOT
+rude hurt: You said we're not allowed to say that word.
+huh confused: What? That's not a real word.
+nice nervous: Okay. Are you saying that cause you're mad?
+ask nervous: I don't know. Nobody told me.
+joke suspicious: Are you laughing? Is that a trick?
+off confused: That's not what we're talking about.
+quiet nervous: Is this you being mad? Cause you're being really quiet.
+--
+(wide)
+[DOT stand]
+[show brokenmug floor]
+[show sugar counter]
+[sound glass]
+[DOT handbehind]
+[DOT lookdown]
+DOT nervous: It was the wind.
+> There are five pieces of blue mug on the floor, and your own mug from breakfast is still out on the counter. The only window in here got painted shut before you even moved in.
+{style_strict} > Last month she lost her tablet for a week for lying about brushing her teeth. Now she gets the toothbrush wet first.
+{style_easy} > Last month she told you a raccoon ate all the cookies. You thought it was cute, so you let it go.
+{style_away} > About an hour ago she came in to ask you something. You told her to go find something to do.
+{style_steady} > She tells you most things. When she says it that fast, something's up.
+LOOK 3 Take a look around before you say anything. What really happened in here?
+* She won't look at you. @face
+  # A lot of people think that means lying. She's just looking at the mug. So are you.
+* There's sugar all over the counter. ! @sugar
+  = notice 2; +sugar
+  # You haven't used any sugar today.
+* There's only one window, and it doesn't open. @said
+  # So it wasn't the wind, and you knew that already. It doesn't tell you what it was.
+* The floor's wet under the pieces. ! @brokenmug
+  = notice 2
+  # So there was something in that mug.
+* There's another mug out on the counter. @room
+  # That's yours, from breakfast.
+* One of her hands is behind her back. ! @hands
+  = notice 3; +hand
+  # She doesn't want you to see that hand.
+--
+{hand} > She's making the face she makes when you pull out a splinter.
+{!hand} > She's got one hand behind her back, and she's making the face she makes when you pull out a splinter.
+? "It was the wind," she says, and you both know that window doesn't open. What do you say?
+* "Did you break it? Cause you can tell me." <ask>
+  ~ was it you | who did this | tell me what happened | you can tell me if you did it | it's okay, did you break it
+  = calm 2, candor 1; dot -1; +ran, ^easy
+  [DOT shakehead]
+  DOT afraid: No! I didn't do anything!
+  # That's a really nice way to ask it. But it's still a yes or no, and when you're seven and there's a mug on the floor, "no" just comes out.
+* "What's behind your back?" <act>
+  ~ are you hurt | show me your hand | did you cut yourself | what's wrong with your hand
+  = notice 3, calm 3; dot +2; +safe, ^steady
+  > She looks at your face for a second. Then she shows you.
+  [DOT reach]
+  DOT sad: It's just a little one. It's not even bleeding that much.
+  # She cut herself, and she was hiding it from you. You looked at her before you looked at the mug.
+* "That window's painted shut, Dot." <confront>
+  ~ there's no wind in here | how could it be the wind | nice try | that window doesn't even open
+  = candor 2, calm 1; dot -1; +caught_her, ^strict
+  [DOT point]
+  DOT nervous: It was like a really small wind, and it came from, um, from the toaster.
+  # You caught her. But now she has to come up with another lie so the first one makes sense.
+* "Oh, no, that was my grandmother's." <disclose>
+  ~ do you know what that was | that can't be replaced | oh no, not that one | that was the only one I had
+  = candor 2, calm 0; dot -1; +ran
+  [DOT flinch]
+  DOT afraid: But it wasn't me! It was the wind!
+  # You loved that mug, and it just came out. She already knew whose it was, though. That's why it was the wind.
+* "Stay right there, so you don't cut yourself." <act>
+  ~ go play, I'll clean it up | just go to your room | forget it, I'll get the broom | don't move, there's pieces everywhere | watch your feet
+  = calm 2, notice 1, limits 1; dot +0; ^away
+  DOT nervous: Okay.
+  > She doesn't move. She's still got one hand behind her back.
+  # That's what most parents would say first, and it's good to say it. She'd already cut herself, though, and she was hiding it behind her back.
+--
+{ran} -> upstairs
+
+== thumb
+{safe} > She wrapped her thumb up in half a roll of paper towels. You wash it off, and she picks out a shark bandage.
+{caught_her} > You both look at the toaster. Then you see a drop of blood on the floor. She cut her thumb, and she's been hiding it. You wash it off, and she picks out a shark bandage.
+{!safe & !caught_her} > Then you see a drop of blood on the floor. She cut her thumb, and she's been waiting for you to notice. You wash it off, and she picks out a shark bandage.
+-> somebody
+
+== upstairs
+[DOT exit]
+> She runs upstairs. There's a drop of blood on the floor where she was standing, and another one on the stairs.
+[set kidroom day]
+[DOT ground]
+> She's on the floor behind her bed. She cut her thumb on the mug, and she's trying to put a shark bandage on it with one hand.
+DOT sad: It keeps sticking to itself.
+[show toy hand DOT]
+> You do it for her. Then she holds up Captain, her stuffed octopus, so he's looking at you.
+DOT nervous: Captain says, what if somebody did do it? Like not me, but what if somebody did?
+
+== somebody
+(close DOT)
+{!ran} DOT thoughtful: Okay, but what if somebody did do it? Like not me, but what if somebody did?
+{the_nightmare:threat} DOT nervous: Cause when I had the horse dream, it was gonna be my tablet.
+{style_strict} DOT nervous: Cause the toothbrush one was a whole week.
+{style_easy} DOT hopeful: Cause you didn't even get mad about the cookies.
+{style_steady} DOT stern: And don't do the nice voice, just say it for real.
+{!ran} DOT nervous: How long would they be in trouble for?
+{ran} DOT nervous: And he wants to know how long they'd be in trouble for.
+GUT a week | not at all | it depends | who did it
+?key She's asking how long somebody would be in trouble for. What do you say?
+* "Okay, so did somebody do it?" <ask>
+  ~ so was it you | who's somebody | are you talking about you | is somebody you
+  = notice 1, calm 0; dot -1; +wind, ^away
+  DOT afraid: No! I said what IF!
+  # She was this close. But she asked you a question, and you asked her one back, so she still doesn't know what it costs.
+* "Like till the floor's clean, and then it's over." <boundary>
+  ~ till the floor's clean | not long, we'd just clean it up | they'd have to help me sweep, that's it | about ten minutes, they'd help me clean | not very long, they'd just help me
+  = limits 3, calm 2, candor 2; dot +3; +told, ^steady
+  DOT surprised: That's it?
+  YOU: That's it.
+  DOT relieved: I can sweep! I'm like really good at the dustpan part.
+  # She asked how long, and you gave her an answer she could do. She pretty much just told you, and you didn't make a big deal out of it.
+* "Nobody's in trouble, I just wanna know what happened." <comfort>
+  ~ no one's in trouble | they wouldn't be in trouble at all | I'm not mad, I just want to know | it doesn't matter, just tell me
+  = calm 2, empathy 1, candor 1; dot +1; +told, ^easy
+  DOT suspicious: That's what Ms. Okafor says, and then you get in trouble.
+  > Ms. Okafor's her teacher. You wait, and Dot looks at your face for a really long time.
+  DOT sad: It might have been me.
+  # You meant it, and it worked in the end. But every grown-up says that, so she had to check if it was a real one.
+* "Like a week with no tablet, and two if they lie about it." <escalate>
+  ~ no screens for a week | a long time | they'd lose their screen time | until they own up
+  = limits 1, candor 1; dot -2; +wind, +big, ^strict
+  > She thinks about that for a really long time.
+  [DOT headdown]
+  DOT sad: Then it was the wind.
+  # You want her to know lying's a big deal. But she was about to tell you, and a week is forever when you're seven, so she's sticking with the wind.
+* "Like ten minutes, but they'd have to say it was them." <boundary>
+  ~ it depends on you | less if you tell the truth | it depends if they tell me | that depends | not long if they tell me
+  = limits 2, candor 1; dot -1; +wind
+  DOT nervous: Like out loud?
+  YOU: Yeah. Out loud.
+  DOT sad: Then it was the wind.
+  # That's really fair, and ten minutes is nothing. But she's been saying "somebody" this whole time, so the out loud part is the one thing she can't do yet.
+--
+{told} -> tea
+
+== stuck
+{ran} [set kitchen day]
+{ran} [show brokenmug floor]
+{ran} [show sugar counter]
+{ran} [DOT stand]
+{big & !ran} > You start sweeping. She just stands there and watches. She's not saying anything else about somebody.
+{!big & !ran} > You start sweeping, and she just stands there and watches.
+{big & ran} > You go back to the kitchen and start sweeping. After a minute she's there, too. She's not saying anything else about somebody.
+{!big & ran} > You go back to the kitchen and start sweeping. After a minute she's there, too, and she just watches.
+> Your headache's back. And there's a wet tea bag in the sink. You didn't make any tea.
+? She's sticking with the wind, but she's not leaving. What do you say?
+* "Okay, that's two weeks, no tablet, for lying." <escalate>
+  ~ you're grounded for lying | no screens for a month | go to your room, and no tv | that's what you get for lying | last chance, who broke it
+  = limits 1, calm 0; dot -3; +punished, ^strict
+  DOT crying: That's not fair! It was the wind!
+  # You know she's lying, and that's really frustrating. But she still didn't tell you what happened. She just found out what it costs, so next time she'll have a better story.
+* "Can you hold the dustpan for me?" <invite>
+  ~ come help me | hold this for me | wanna help me sweep | grab the dustpan
+  = calm 2, empathy 2, notice 2; dot +2; -wind, ^steady
+  > She holds it really still. You sweep the blue pieces into it.
+  DOT sad: The wind didn't mean to.
+  YOU: I know it didn't.
+  # You quit asking, and you gave her a job. It's a lot easier to say something to a dustpan.
+* "My head hurts so much right now." <disclose>
+  ~ I have such a headache | ugh, my head | my head's killing me | I still have that headache
+  = notice 3, candor 2, calm 2; dot +2; -wind, ^steady
+  DOT sad: I know. I was fixing it.
+  # You weren't trying to get anything out of her. But your head's what all of this was about, and there's a tea bag in the sink.
+* "Looks like somebody was making tea, huh." <reflect>
+  ~ I see a tea bag | was somebody making something | that looks like tea | were you making tea
+  = notice 3, calm 1, candor 1; dot +2; -wind, ^steady
+  DOT sad: Yeah. Somebody was making it for you.
+  # All you did was say what you saw. Nobody was asking her who did it, so it was easier to just tell you.
+* "Okay, fine, it was the wind." <dismiss>
+  ~ whatever you say | forget it | if you say so | I give up
+  = calm 1, candor 0; dot -1; ^away
+  DOT confused: Um, okay.
+  > You'd think she'd be happy about that, but she's not.
+  # You're tired and you don't want to keep doing this. But you both know it wasn't the wind, and now she has to just feel bad about it by herself.
+--
+{wind} -> sunday
+
+== tea
+[music tender]
+{told & ran} [set kitchen day]
+{told & ran} [show brokenmug floor]
+{told & ran} [show sugar counter]
+{told & !ran} > She gets the dustpan, and you two sweep for a minute. Then she tells you the rest.
+{told & ran} > You go back to the kitchen together, and she gets the dustpan. She doesn't say anything till the floor's almost clean.
+[DOT headdown]
+DOT sad: I was making you tea, cause you said your head hurt.
+{sugar} > So that's what the sugar was for.
+DOT sad: And I used the blue one cause it's your favorite one, and then it was all wet and it just fell.
+{style_away} DOT sad: I was gonna ask you, but you said go find something to do.
+?type She was making you tea, and she broke the only thing you had from your grandmother. What do you say?
+* "Thank you, baby, I'm just kinda sad about the mug." <honest>
+  ~ thank you for the tea, I loved that mug | I'm sad and I'm not mad | that was kind, and I'll miss it | thank you baby, i'm just sad about it
+  = candor 3, calm 2; dot +2; ^steady
+  [DOT closer]
+  DOT thoughtful: Wait, are you mad, or are you just sad?
+  YOU: Just sad.
+  # That's the truth, and you said it nicely. She can handle you being sad. Mostly she wanted to know if you were mad.
+* "Can I still have some?" <deflect>
+  ~ is there any left | I'd still like some tea | will you make me another one | can I have the tea anyway
+  = empathy 3, calm 3; dot +3; ^steady
+  DOT surprised: Like in a different cup?
+  YOU: Yeah. In a different cup.
+  > It's cold water with a tea bag in it. You drink the whole thing.
+  # She was trying to do something nice for you, and it went really wrong. You let her finish it.
+* "I mean, I shouldn't have told you to go play." <own>
+  ~ it's my fault, I sent you away | I should've stayed with you | this one's on me | I wasn't watching you
+  = candor 2, empathy 1; dot +0; +goplay, ^easy
+  DOT confused: But I like playing.
+  # You were taking the blame so she wouldn't have to, and that's nice. But she doesn't think playing was the problem. She thinks it was the mug.
+* "But you know you can't touch the kettle by yourself." <lecture>
+  ~ you should have asked me | that was dangerous | we have rules about the kettle | you could've gotten burned
+  = limits 2, calm 1; dot -1; +kettle, ^strict
+  DOT sad: I didn't even turn it on. I just used cold water.
+  # You do have to talk to her about the kettle. Just wait ten minutes, cause it was really hard for her to tell you that.
+* "But that was the only thing I had from her." <blame>
+  ~ I can never get that back | do you understand what that meant to me | I'm really upset | that was really special to me
+  = candor 1, calm 0; dot -2; +blamed
+  [DOT cry]
+  DOT crying: You can have my stuff! You can have all of my stuff!
+  # It's true, and you can tell her about your grandmother sometime. Right now there's nothing she can do about it, so it just makes her feel awful.
+--
+{big} -> week
+{blamed} -> sunday
+{!told} -> sunday
+-> hat_on
+
+== week
+DOT nervous: So is it one week, or two weeks? Cause you didn't make me say it, I just said it.
+? You said a week, and two for lying. She did lie, and then she told you. What do you say?
+* "Okay, so two days." <boundary>
+  ~ okay, only a couple days | less, because you told me | I'll cut it in half | just a few days
+  = limits 2, candor 1, calm 1; dot -1; +punished
+  DOT confused: But I TOLD you.
+  YOU: That's why it's two.
+  # That's a really good deal, and most grown-ups would take it. But the way she sees it, she told you the truth and it cost her two days.
+* "Okay, no weeks, cause you told me." <own>
+  ~ okay, no weeks | forget the weeks, thank you for telling me | you're not in trouble | I shouldn't have said that, you told me | you still get your tablet | no weeks, I was just mad
+  = limits 2, candor 3, calm 2; dot +3; ^steady
+  DOT surprised: Wait, like none?
+  YOU: Like none. You still have to help me sweep, though.
+  # You took back something you said when you were mad. And now telling you the truth got her out of something, so that's worth knowing.
+* "Well, I said a week, so it's a week." <boundary>
+  ~ just the one week | okay, only a week | a week, because you broke it | I said it, so that's what it is
+  = limits 2, calm 0; dot -2; +punished, ^strict
+  DOT sad: A whole week? But I told you!
+  # You said it, and you're sticking to it, and it's even less than two. But the way she sees it, she told you the truth and it cost her a week.
+* "I don't know yet, we'll figure it out later." <deflect>
+  ~ let's just forget about it | I don't want to talk about it now | ask me tomorrow | we'll see
+  = limits 0, calm 1; dot +0; ^away
+  DOT nervous: Later like today?
+  # Your head hurts, so that's fair. And you never bring it up again. She thinks about it for four days, though.
+--
+-> sunday
+
+== hat_on
+{kettle} > You tell her again about the kettle. She says okay. But she's still standing there.
+{!kettle} > The floor's all clean now, but she's still standing there.
+{goplay} DOT nervous: Do I have to go play now?
+{goplay} YOU: No. You can stay in here with me.
+DOT thoughtful: Can I tell you like one more thing?
+YOU: Sure.
+(close DOT)
+DOT nervous: I cut Nora's hair.
+> Nora's her best friend. She's been wearing a hat to school since Tuesday. Her mom asked you if you knew why, and you said no.
+? She cut her best friend's hair on Tuesday, and she just told you all on her own. What do you say?
+* "You did WHAT?" <escalate>
+  ~ oh my god, dot | you cut her hair | with what | are you serious
+  = calm 0, candor 0; dot -2; +loud, ^strict
+  [DOT flinch]
+  DOT afraid: Nothing! Never mind! It was the wind!
+  # Pretty much anybody would say that. But she came and told you this time, and you got loud, so she took it back.
+* "Okay, well, thank you for telling me." <validate>
+  ~ I'm glad you told me | that was brave | thanks for being honest | I'm really glad you said something
+  = empathy 2, calm 2; dot +2; ^easy
+  DOT hopeful: So that's it? I'm done?
+  > You have to tell her she's not done.
+  # That's a really good first thing to say. Nora's still wearing the hat, though.
+* "Go get your shoes on." <act>
+  ~ we have to go tell her mom | we need to make this right | we'll go together, you and me | we're gonna call her mom together
+  = limits 3, calm 2, candor 2; dot +1; +went, ^steady
+  DOT nervous: Why?
+  YOU: We're going to Nora's.
+  DOT nervous: Can you do the talking part?
+  YOU: I'll start, and then it's your turn.
+  # You didn't yell and you didn't let it go, either. She's not in trouble for telling you. She just has to go finish it, and you're coming.
+* "Okay, so like how much hair?" <ask>
+  ~ how bad is it | show me | a little or a lot | ok how much did you cut
+  = calm 3, notice 2; dot +1; ^steady
+  [DOT reach]
+  > She shows you with two fingers. Then she makes it bigger. Then she uses both hands.
+  # You said it in a normal voice, so she kept going till you got the real answer.
+* "It'll grow back, so let's just not bring it up." <lie>
+  ~ don't tell nora's mother | we won't mention it | our little secret | let's not tell anybody
+  = calm 1, candor 0; dot +1; +secret, ^away
+  DOT relieved: Okay.
+  # She told you because she didn't want it to be a secret anymore. Now it's still a secret, and you're in on it.
+--
+{secret} -> hat
+{loud} > She won't say another word about it. You end up hearing the whole thing from Nora's mom.
+{loud} -> window
+{went} > You walk over to Nora's. Dot says it to the welcome mat, but she says it.
+{!went} > You call Nora's mom together. You start, and then it's Dot's turn.
+
+== sugars
+[set kitchen morning]
+[music hopeful]
+[show coffee table]
+> Saturday, 6:50 in the morning. Dot made you tea again. It's cold, it's in a plastic cup, and there are nine sugars in it.
+[DOT hips]
+DOT proud: I used a plastic one, so if I drop it, it just bounces.
+LATER: She tells you stuff now, usually right when you're trying to leave for work. So far it's been a lost library book, the fish, and something she said to Grandma Gloria.
+END She made you tea again
+
+== sunday
+{wind & punished} > She goes to her room. You sweep up the mug by yourself.
+{wind & !punished} > You sweep up the mug, and nobody says anything else about it.
+{!wind & punished} > She goes upstairs and shuts her door.
+{!wind & blamed & !punished} > She helps you finish sweeping. She's really quiet for the rest of the day.
+{wind} -> nora_calls
+{punished} -> nora_calls
+{blamed} -> nora_calls
+[DOT exit]
+> She helps you finish sweeping. She looks like she's about to say something else, and then she goes to find her brother.
+[set kitchen evening]
+> On Sunday night her brother, Cal, says, "So did she tell you about the hair?" She didn't. Dot cut a big piece of hair off her best friend, Nora. That was on Tuesday, and Nora's been wearing a hat to school ever since.
+[DOT enter]
+DOT nervous: Did Cal tell you?
+-> five_days
+
+== nora_calls
+[set kitchen evening]
+[sound phone]
+> On Sunday night it's Nora's mom. Nora is Dot's best friend. She's been wearing a hat to school since Tuesday, and tonight she had to take it off for a bath. There's a big piece of her hair missing. She says Dot cut it off.
+[DOT enter]
+DOT nervous: Was that Nora's mom?
+
+== five_days
+? Dot did this five days ago, and she never told you. What do you say to her?
+* "Wait, how come you didn't tell me?" <ask>
+  ~ why didn't you say anything | you could've told me | what were you worried about | I wish you'd told me
+  = calm 3, notice 3; dot +2; +opened, ^steady
+  {punished} DOT sad: Cause I got in so much trouble for the mug, so I thought hair would be like a year.
+  {!punished & blamed} DOT sad: Cause you were already so sad about the mug.
+  {!punished & !blamed} DOT sad: Cause I thought you'd be really, really mad.
+  # You asked like you really wanted to know, so she told you. She knew it was wrong the whole time. She just thought telling you would be worse.
+* "Just go to your room, I'll call her mom." <withdraw>
+  ~ I'll deal with this | just go upstairs | I can't even talk to you right now | I'll take care of it
+  = calm 1, limits 0; dot -1; ^away
+  > She goes upstairs. You call Nora's mom and say you're sorry, and you still don't really know what happened.
+  # You fixed it for her, and it was quicker that way. But she didn't have to say anything to Nora, and you didn't ask her anything.
+* "We're going over there, and you're gonna tell them." <boundary>
+  ~ we have to go tell her mom | you're gonna say sorry, and I'm coming with you | we'll go together | come on, we're going to nora's | get your shoes on
+  = limits 3, calm 2; dot +1; +opened, ^steady
+  DOT nervous: Are you mad?
+  YOU: A little. We're still going.
+  # You didn't pretend you weren't mad, and you didn't pile anything on. She has to fix it, and she doesn't have to do it by herself.
+* "Okay, no tablet for like a month." <escalate>
+  ~ you're grounded | go to your room, I'm so mad at you | you lied to me again | wait till Remy hears about this
+  = limits 1, calm 0; dot -3; ^strict
+  DOT crying: See? I knew you'd do that!
+  # You're embarrassed, and she really did do something bad. But this is exactly what she was scared of. So now she thinks she was right not to tell you.
+* "I think I made it kinda scary to tell me stuff." <own>
+  ~ that's on me, I got too mad about the mug | I wasn't easy to tell, was I | I'm sorry, you can tell me things | I should've listened about the mug
+  = candor 3, calm 2; dot +3; +opened, ^steady
+  DOT thoughtful: It was kinda scary.
+  # You didn't say it's okay to cut somebody's hair. You said your part, and that made it a lot easier for her to say hers.
+--
+{!opened} -> window
+{wind} > You walk over to Nora's. On the way she tells you what really happened to the mug, too.
+{wind} DOT sad: I was making you tea, cause you said your head hurt.
+{wind} DOT sad: And I used the blue one cause it's your favorite one, and then it was all wet and it just fell.
+{wind} > Then you're at Nora's door. Dot says the hair part to the welcome mat, but she says it.
+{!wind} > You walk over to Nora's. Dot says it to the welcome mat, but she says it.
+
+== later
+[set kitchen morning]
+[DOT stand]
+> The next Friday, 7:40 in the morning. You've got your keys in your hand.
+DOT nervous: Okay, so I have to tell you something, but it's from last week.
+LATER: She tells you stuff now. It just takes her about five days. You're trying to get it down to four.
+END She tells you five days later
+
+== window
+[set livingroom day]
+[DOT stand]
+[show brokenglass floor]
+> Two weeks later it's the lamp in the living room.
+DOT calm: It was the wind.
+> This time the window's open. She opened it before she came and got you.
+{wind} > Her big brother, Cal, is the one who finally tells you about the mug. She was making you tea that day, because you said your head hurt. He thought you knew.
+LATER: She's getting better at it. What really bugs you is how calm she was.
+END She's getting better at lying
+
+== hat
+[set kitchen evening]
+[sound phone]
+[DOT phone]
+> On Sunday Nora has to take her hat off for a bath. Her mom calls at six, and Dot answers your phone. She talks for a minute, and then she hands it to you.
+DOT confused: But you said to not bring it up, so I told her you said that.
+LATER: You walk over there with cookies and a really big apology. Most of it's for what you did.
+END You said not to bring it up

@@ -1,0 +1,371 @@
+title: Flirting or Friendly
+id: friendly
+region: faces
+role: colleague
+level: 1
+minutes: 6
+skills: notice, courage, limits, calm
+cast: date(Jordan)
+set: office, evening
+notes: none
+whatif: In this one, you're single.
+logline: Jordan at work keeps being really nice to you, and you can't tell what that means.
+before: You haven't dated anybody since March. Jordan sits four desks away from you. For the last couple months {he}'s been laughing at your jokes and asking about your weekends. You like {him}. You can't tell if {he} likes you back, and either way you'll see {him} every single day.
+goal: You want to find out if {he} likes you, and you don't want to lose a friend or make work weird.
+principle: Ask once, and make it easy to say no
+why: A lot of people are nice at work because they're just nice, and guessing what somebody's thinking doesn't work very well. In 25 experiments it didn't help. In the last one, some people got to ask, and that did (Eyal, 2018). The nice way to do it is to ask one time, clearly, and make it okay to say no.
+takeaway: Asking took ten seconds. How you took the answer is what mattered.
+mission: Think of somebody who's really nice to you at work. Notice who else they're nice to, and who you're nice to.
+ifthen: When I ask somebody out and they say no | I will say okay, and then talk to them on Monday like I always do
+---
+
+== start
+SPARE DATE
+rude hurt: Wow. What'd I do?
+huh confused: Huh?
+nice happy: Aw. You're so nice.
+ask thoughtful: I don't know. Ask me on Monday.
+joke amused: You're so weird.
+off confused: Is this about work?
+quiet curious: What? What are you thinking about?
+--
+[DATE lean]
+[show bag hand DATE]
+DATE happy: They had the peanut butter pretzels again, so I got you a bag before they ran out.
+> That's Jordan, from accounting. {He}'s got a whole tote full of them. It's 6:20 on a Friday. You told {him} one time, in August, that those were your favorite.
+DATE playful: Why are you even still here? Don't you have a life?
+> {He} looks around to see who else is still here. It's only you two.
+DATE tired: I've been looking for one refund check since like nine in the morning. I'm eating some of these.
+> Last Thursday {he} hung out at your desk till eight. It was pouring that night.
+(close DATE)
+LOOK 2 Is this flirting, or is {he} just nice? Which two are the best clues?
+* {He} stayed at your desk till eight last Thursday. @said
+  = +stayed_late
+  # It might've been about you. It was also pouring, and {he} takes the bus.
+* {He}'s still got a whole bag full of pretzels. ! @bag
+  = notice 3
+  # So you're not the only one who's getting some. {He} does this for everybody who ever told {him} what they like.
+* {He} remembered what you like, all the way from August. @said
+  # That's really sweet. {He} remembers what the copier guy likes, too. It's what {he}'s like.
+* {He} looked around to see who else is still here. ! @said
+  = notice 3
+  # If you want to be alone with somebody, you don't check for other people. {He} always wants to know who else is coming.
+* It's Friday night, and it's just the two of you. @room
+  # {He}'s been looking for that check since nine. That's why {he}'s still here.
+--
+? You two got food after work in October, and {he} invited six other people. Now {he}'s eating your pretzels. What do you say?
+* "I like it when you wear that shirt." <praise-person>
+  ~ you're so beautiful | you look hot | I can't concentrate around you | that color looks so good on you
+  = courage 1; date -2; +shirt
+  [DATE stand]
+  DATE nervous: Oh. Um, thanks? It's just a shirt.
+  > {He} moves away from your desk.
+  # You meant it as a compliment. But {he} came over to share some pretzels, and now {he}'s thinking about you looking at {him}. And {he}'s still four desks away.
+* "So what's your deal? Are you seeing anybody?" <ask>
+  ~ are you single | do you have a boyfriend or a girlfriend | is there somebody at home | you got a partner?
+  = courage 2, notice 1; date +0; +cat
+  DATE amused: What's my deal? I don't know, I've got a cat.
+  # {He} could tell you were really asking something else. You didn't say it, so {he} didn't either.
+* "I'm starving. You wanna get tacos after this?" <ask>
+  ~ wanna grab food | are you hungry | let's get dinner after work | want to get tacos
+  = courage 2, notice 1, candor 1; date +1; +food
+  DATE happy: Oh my god, yes. Let me see if anybody else is still here!
+  # {He} said yes, and {he} meant it. But that's what {he} did in October, too, and you didn't say it was a date.
+* "This is kinda random, but do you wanna go on a date?" <ask>
+  ~ would you go on a date with me | can I take you out sometime, no pressure | wanna get dinner, just us | would you wanna go out sometime
+  = courage 3, candor 3, limits 2; date +1; +asked
+  > {He} stops with a pretzel halfway to {his} mouth.
+  # It came out kind of clumsy. But you said "date," so {he} knows exactly what you're asking, and {he} doesn't have to go home and figure it out.
+* "I really like you. I have since August." <disclose>
+  ~ I have a crush on you | I like you | I think about you a lot | I'm kind of into you
+  = courage 3, candor 2; date +1; +like
+  DATE happy: Aw, I really like you, too!
+  > {He} gives you a pretzel.
+  # That was brave. But people really like their friends, too, so that's how {he} heard it, and you still don't know.
+--
+{asked} -> answer
+{shirt} -> elevator_first
+
+== next_week
+[set office evening]
+{like} > You said it out loud, and nothing's any different. On Wednesday you hear {him} say the same thing to Gwen.
+{food} > You got tacos that night, you and {him} and the security guard. It was really fun. You still can't tell.
+{cat} > All week you think about the cat. Does that mean no? It could just be a cat.
+> Now it's the next Friday, 6:15, and for once {he} didn't bring anybody with {him}. {He} got pretzels.
+[DATE lean]
+DATE warm: You know you're my favorite person on this floor, right?
+? "You're my favorite person on this floor," {he} said. What do you say?
+* "Are you flirting with me?" <ask>
+  ~ stop leading me on | is this flirting | don't flirt if you don't mean it | you're such a tease
+  = candor 2, courage 1; date -2; +ideas
+  DATE confused: Wait, what? What'd I say?
+  # You really wanted to know. But you didn't say anything about you, so now {he}'s trying to figure out what {he} did wrong.
+* "You're mine, too. In the whole building." <validate>
+  ~ thanks, same | that's nice of you | you're my favorite too | aw thank you
+  = calm 2, notice 1, courage 1; date +1; +aw
+  > {He} waves at you from the parking lot. Then {he} waves at the security guard the exact same way.
+  # {He} said something nice, and you said something nicer. That's fine, if you're okay with not knowing.
+* "I'm making chili on Saturday. You wanna come over?" <invite>
+  ~ come over for dinner | wanna watch a movie at my place | I could cook for you | wanna hang out this weekend
+  = courage 2, candor 1, notice 1; date +1; +chili
+  DATE excited: Really? I'd love to! Who's all going?
+  > So now you have to find some people.
+  # You were so close. But {he} brings people to everything, and you didn't tell {him} it was only the two of you.
+* "Can I take you to dinner, or is that weird?" <ask>
+  ~ do you want to go on a date | would you have dinner with me | I'd like to take you out, it's okay if not | wanna go on a date with me
+  = courage 3, candor 3, limits 2; date +1; +asked
+  > It gets quiet. {He} puts the pretzels down.
+  # It came out kind of nervous. But {he} knows what you're asking, and you left {him} an easy way to say no.
+* "Just this floor? Who's your favorite on three?" <joke>
+  ~ just this floor? | who's your favorite on the other floors | wow, just this floor huh
+  = calm 2, courage 1, notice 1; date +1; +floors
+  DATE amused: Oh my god, don't even get me started on three.
+  # {He} liked that. But you were gonna say something else, and you didn't.
+--
+{asked} -> answer
+{aw} > So you still can't tell.
+{chili} > You make chili for nine people. {He} helps you do the dishes. So does Bram from work, and so does Bram's cousin.
+{floors} > You find out a lot about three.
+{ideas} > {He} eats the rest of the pretzels at {his} own desk.
+-> lisbon
+
+== elevator_first
+[set hallway evening]
+[DATE stand]
+> At seven you both end up waiting for the elevator. {He}'s been quiet ever since you said that about {his} shirt.
+? The elevator's really slow, and nobody's talking. What do you say?
+* "I only meant it's a nice shirt." <defend>
+  ~ I was being nice | it was a compliment | you can't take a compliment | it was a joke, relax | I didn't mean anything by it
+  = candor 1; date -1
+  DATE nervous: No, I know, it's totally fine. I'm just kinda tired.
+  # That's not really what you said, though, and you both know it. So now {he} has to act like it wasn't weird.
+* "Are we okay?" <ask>
+  ~ are you mad at me | is everything okay | did I say something wrong | you're really quiet
+  = candor 2, courage 1; date +0
+  > "Yeah! Totally," {he} says, and {he} looks up at the numbers.
+  # You wanted to know, and that's fair. But you didn't say what you did, so {he} had to be nice about it.
+* "I've felt bad about that for like forty minutes." <apologize>
+  ~ I feel terrible about what I said | I'm so sorry, I'm not like that | I can't stop thinking about it | I hope you're not mad
+  = candor 2, courage 1, notice 1; date +0
+  DATE nervous: Oh no, don't feel bad! It's fine! It's so fine.
+  # That's true, and you were trying to say sorry. But now {he}'s the one making you feel better about it.
+* "I'm never talking about your shirt again." <own>
+  ~ sorry, that was weird | sorry about the shirt thing | I shouldn't have said that about your shirt | that came out wrong, I'm sorry | sorry, I made that awkward
+  = candor 3, courage 2, limits 2; date +4; -shirt, +fixed
+  > {He} breathes out, and then {he} laughs a little.
+  DATE neutral: Well, you're still my favorite person on this floor. Just so you know.
+  # You said it was weird, and you didn't need anything back from {him}. So {he} got to say something nice because {he} wanted to.
+* "Do you wanna get dinner with me?" <ask>
+  ~ would you go out with me | can I take you to dinner | do you want to go on a date
+  = courage 2, candor 2; date +0; +asked
+  > {He} pushes the elevator button again. It's already lit up.
+  # It's good that you just asked. But {he}'s still thinking about the shirt thing, and now {he} has to answer you in an empty hallway.
+--
+{asked} -> answer
+-> lisbon
+
+== answer
+[music tender]
+DATE embarrassed: Oh! Um, no. Sorry, it's not because of you or anything, I just don't really date people from work.
+DATE nervous: I really like hanging out with you, though. Is that okay to say?
+GUT make a joke | ask why | say sorry | get out of there
+?key {He} said no. You can feel your face getting hot, and {he}'s waiting for you to say something. What do you say?
+* "I can switch desks if that's easier." <apologize>
+  ~ I can move desks | I'll switch desks if you want | do you want me to sit somewhere else | I can move if this is weird
+  = calm 0, limits 2; date -1; +sorry
+  DATE nervous: What? No! Don't switch desks! It's fine, I promise, please don't switch desks.
+  # You were trying to make it easier for {him}. But you asked, and {he} answered, and that's allowed. Now {he} has to talk you out of moving.
+* "Yeah, that's okay. Are you gonna eat those, though?" <joke>
+  ~ no worries at all, pass the pretzels | all good, give me my pretzels | cool cool cool. pretzel? | that's fine, you owe me those though
+  = calm 3, limits 3, courage 2; date +3; +fine
+  [DATE laugh]
+  DATE relieved: Take them! Take the whole bag, I'm so full.
+  # It hurts, and you can be sad about it when you get home. But now {he} knows {he} can tell you no and you'll still be friends.
+* "I was only half serious." <lie>
+  ~ I was joking | just messing with you | relax it was a joke | lol jk | did you think I was serious
+  = courage 0, calm 1; date -2; +kidding
+  DATE confused: Oh. Okay. Ha.
+  # You were all the way serious. It got you out of it, but {he} was trying really hard to be nice, and now {he} feels kind of stupid.
+* "Is it the work thing, or is it me?" <ask>
+  ~ why not | is it something about me | be honest, what's the real reason | what if we didn't work together
+  = candor 2; date -2; +why
+  DATE nervous: I don't... does it matter?
+  # You wanted to know, and that makes sense. But {he} gave you a reason, and {he} picked a nice one. If you keep asking, {he} might have to say a worse one to your face.
+* "Okay. Thanks for just telling me." <validate>
+  ~ thanks for being honest | that's okay, I'm glad I asked | I get it, thank you | no worries, thanks for telling me
+  = calm 2, limits 3, candor 2; date +2; +fine
+  DATE relieved: Okay. Okay, good. I got so nervous just now, I thought you were gonna be mad at me.
+  # You asked, you got an answer, and you believed it. {He} was scared you'd be mad, and you weren't.
+--
+{fine} > You split the rest of the pretzels.
+{kidding} > {He} doesn't say anything for a while. Then {he} says it's getting late.
+{why} > You say no, it doesn't matter. {He} says {he} should probably head home.
+{sorry} > It takes {him} about five minutes to talk you out of the desk thing.
+
+== eight_floors
+[set hallway night]
+> You're both going home, so you still have to ride the elevator down together. The walls are mirrors.
+?12 It's eight floors down, and nobody's talking. What do you do?
+* "I'm fine, by the way." <honest>
+  ~ I'm not mad | I'm okay, you know | so! | well! | anyway!
+  = courage 1, candor 1; date -1; +so
+  > "Good!" {he} says. "Me too!" Then it's quiet for six more floors.
+  # You wanted {him} to know you're okay, and that was nice. But {he} was looking at the numbers, and now {he}'s thinking about Friday again.
+* Check your phone. <withdraw>
+  ~ check my email | look at my phone | look busy | scroll
+  = calm 1; date -1; +phone
+  > There's no signal in this elevator. {He} rides it every day, so {he} knows that.
+  # You just wanted somewhere to look. But {he} can tell you're pretending, and it feels like you're mad at {him}.
+* Look up. "Is that mold?" <deflect>
+  ~ what's that on the ceiling | is that a stain | point at something else | talk about the elevator
+  = calm 3, limits 2, notice 2; date +2; +mold
+  > {He} looks up, too.
+  DATE thoughtful: Ew. Yeah, I think it is. That's so gross.
+  # Now you're both just looking at something gross on the ceiling. That's how you two normally talk.
+*! Don't say anything. Watch the numbers. <wait>
+  ~ stay quiet | look at the floor numbers | just stand there | let it be quiet
+  = calm 3, limits 2; date +1; +numbers
+  > Seven. Six. Five. Around four {he} says, "Long day," and you say, "Yep."
+  # It's a little awkward, and that's fine. You don't have to fix it.
+--
+{mold} > {He} tells you to have a good weekend. That's what {he} says every Friday.
+{numbers} > {He} holds the door for you at the bottom.
+{so} > The doors open. You both say "after you" at the same time.
+{phone} > The doors open. {He}'s out before you even put your phone away.
+
+== monday
+[set breakroom morning]
+[music none]
+[DATE stand]
+> It's Monday, 9:05. You walk into the break room, and {he}'s at the coffee machine. {He} sees you.
+? It's just you and Jordan again. What do you do?
+* "About Friday. Is it weird now?" <ask>
+  ~ no hard feelings? | are we okay after friday | I just want to make sure it isn't awkward | we're cool right
+  = candor 2, limits 1; date -1; +we_good
+  DATE nervous: No! Yeah, no, totally. Not weird.
+  > Now it's really weird.
+  # {He} was probably fine. Now you're both thinking about it again.
+* Come back in ten minutes. <withdraw>
+  ~ give him space | avoid her for a while | turn around | wait until they're gone
+  = calm 2; date -2; +avoided
+  > {He} saw you. You were already halfway in the door.
+  # You're trying to give {him} space. But {he} said no to one dinner, and now it looks like you don't want to be friends either.
+* "I got you a coffee." <act>
+  ~ bring him a coffee | I brought you a donut | here, this is for you | I made you a coffee
+  = courage 1, notice 1, calm 1; date +0; +coffee
+  > {He}'s already holding one.
+  DATE embarrassed: Oh! Thanks. Now I've got two.
+  # Any other week that's a normal thing to do. But you asked {him} out on Friday, so on Monday it kind of looks like you're asking again.
+* "Did you ever find that refund check?" <deflect>
+  ~ did you find the check | what happened with your refund | ask about the refund check | did that check ever turn up
+  = calm 3, courage 2, limits 2; date +3; +normal
+  DATE relieved: We did! It was in a drawer the whole time. Like, an actual drawer!
+  # That's exactly what you would've said last Monday. So now {he} knows it's really okay that {he} said no.
+* "What if it was only lunch?" <escalate>
+  ~ are you sure | I can't stop thinking about you | just give me a chance | think about it some more
+  = courage 1; date -4; +pushed
+  DATE cold: I already said no. I was really nice about it.
+  # It's a smaller thing to ask for. But {he} said no, and now you're asking again, at work, where {he} can't just leave.
+--
+{pushed} -> two_oclock
+{normal & fine} -> pretzels
+{normal} -> a_while
+{fine & date>=2} -> a_while
+-> emails
+
+== lisbon
+[set office day]
+[music none]
+{fixed} > On Monday {he} comes over with a bag of pretzels, so you figure you two are good.
+> Two more weeks go by, and you don't ask {him} out. You do wear your good shirt every Friday, though.
+{shirt} > {He}'s been kind of careful around you. But today {he}'s too excited to think about it.
+DATE excited: Guess who's going to Lisbon! Robin found these flights, and they were so cheap, so we're going for nine days!
+> {He} never said anything about a Robin before. So {he}'s been seeing somebody this whole time.
+{cat} > You did ask {him} about it that one time, kind of. {He} told you about the cat.
+[DATE sit]
+?key {He}'s got somebody. {He} pulled up a chair to show you the hotel, and {he}'s so happy. What do you say?
+* "You never told me you were seeing somebody." <confront>
+  ~ since when do you have a robin | you could have mentioned that | oh, so there's a robin | you never said you had a girlfriend
+  = candor 1; date -2; +robin
+  DATE confused: I mean... was I supposed to?
+  # You've been thinking about this for weeks, but {he} had no idea. Now {he}'s trying to figure out what {he} did wrong.
+* "Who's Robin?" <ask>
+  ~ who's that | is that your partner | how'd you two meet | how long have you been together
+  = notice 2, calm 2, candor 1; date +1; +who
+  DATE surprised: Did I seriously never tell you about Robin?
+  > So then you hear about Robin. It takes twenty minutes, and you never get to the hotel.
+  # That's a normal thing to ask, and {he} liked that you did. It was a really long twenty minutes for you, though.
+* "No way! Show me the hotel!" <validate>
+  ~ that's great, I'm happy for you | have an amazing time | show me the pictures | wow nine days | that's awesome
+  = calm 3, limits 3, notice 2; date +3; +hotel
+  DATE happy: There's a bathtub, and it's right in the window! Look at this, who would even do that?
+  # It stings, and you can be sad about it in the car. {He} pulled up a chair to show a friend a hotel, so you looked at the hotel.
+* "I was gonna ask you out." <disclose>
+  ~ I was going to ask you out, actually | I had a bit of a crush on you | well that answers that | lol i was about to ask you out
+  = candor 3, courage 1; date +0; +told
+  {shirt} > "Yeah, I kinda wondered," {he} says. "I should've told you about Robin."
+  {!shirt} DATE surprised: You were? I had no idea! I would've told you about Robin!
+  > {He} puts {his} phone down. You don't get to see the hotel.
+  # It's true, and it took some guts. But there's nothing {he} can do about it now except feel bad, and {he} was so happy a second ago.
+* "Nine days? Nice." Put your headphones back on. <withdraw>
+  ~ cool | nice, I've got to get back to work | whatever | okay, enjoy
+  = calm 1; date -2; +cold_shoulder
+  DATE hurt: Oh. Okay. Well, I'll send you a postcard?
+  # You're hurt, and that makes sense. But {he} doesn't know that, so to {him} you just look mean.
+--
+{cold_shoulder} -> emails
+{robin & date<=0} -> emails
+-> this_floor
+
+== pretzels
+[set office day]
+[music hopeful]
+> On Thursday there's a bag of peanut butter pretzels on your desk.
+> At ten {he} gives Gwen, your boss, a heating pad, because she said her back hurt. At eleven {he} brings the copier guy a coffee. So that's just what {he}'s like. {He} does it for everybody.
+{stayed_late} > You find out about that Thursday, too, when {he} stayed till eight. {He} really was just waiting for the rain to stop.
+[DATE enter]
+[DATE lean]
+{mold} DATE amused: I told the building guy about the elevator, and guess what, it's actually mold.
+{!mold} DATE playful: Why are you still here? Don't you have a life?
+> It still hurts a little. {He} opens your pretzels.
+END You're still friends
+
+== a_while
+[set office day]
+{coffee} > On Wednesday {he} gets you a coffee, so now you're even.
+> On Thursday there's a bag of peanut butter pretzels on the copier guy's desk. There isn't one on yours.
+{kidding} > You make a joke at lunch, and {he} looks right at you. "Wait, are you kidding?" {he} says.
+{sorry} > {He} asks you if you're okay about four times.
+{why} > Somebody asks {him} about {his} weekend, and {he} looks over at you before {he} answers.
+{we_good} > You ask {him} if it's weird one more time. {He} says no.
+> The Thursday after that, there's a bag on yours, too.
+END It took {him} a little while
+
+== emails
+[set office day]
+[DATE sit]
+> {He}'s still nice to you. But now {he} emails you, and {he} sits four desks away.
+{kidding} > The emails say "ha" a lot. {He} can't tell when you're joking anymore.
+{avoided} > {He} gets {his} coffee at 9:30 now, so {he} won't run into you. You get yours at 9:30 now, too.
+{cold_shoulder} > There's a postcard from Lisbon on everybody's desk except yours.
+{robin} > You find out from the copier guy that Lisbon was great.
+> Nobody brings you pretzels.
+END {He} emails you now
+
+== two_oclock
+[set bossoffice day]
+> Gwen, your boss, wants to see you at two. She's got a form in front of her.
+{shirt} > There are two things on it. One's from this morning, and the other one's what you said about {his} shirt.
+{!shirt} > It says {he} told you no on Friday, and you asked again this morning.
+> "{He}'s not trying to get you in trouble," Gwen says. "{He} asked me if {he} did something wrong."
+LATER: They move {his} desk down to the third floor. {He} liked it up here.
+END {He} had to move desks
+
+== this_floor
+[DATE exit]
+> A couple weeks later you get a postcard at work. It says, "Hi to my favorite person on the eighth floor!" Gwen, your boss, got one, too, and so did the copier guy. They all say the same thing.
+{told} > Yours says "sorry!!" on it, too, really small, in the corner.
+{who} > Robin signed it, too.
+{hotel} > You put it up over your desk. It's a really nice bathtub.
+{robin} > {He} signed yours "Jordan (and Robin)."
+END {He} sent you a postcard

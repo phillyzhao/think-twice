@@ -1,0 +1,394 @@
+title: Double or Nothing
+id: double-or-nothing
+region: striatum
+role: child
+level: 1
+minutes: 6
+skills: notice, empathy, number, limits
+cast: dad
+set: livingroom, night
+notes: Gambling, and a father who is a widower.
+logline: Your dad's been alone in that house since your mom died. Tonight he's in the best mood you've seen in years, and you're about to find out what it's costing him.
+before: Your mom was sick for a long time, and your dad took care of her until she died a year and a half ago. Now he's by himself. When you call, he says he's fine, and then he asks how your car's running. Tonight you were driving by and saw a light on, so you stopped in.
+goal: You want him to stop losing money, and you want him to keep telling you things.
+whatif: In this one, it's a few years from now, and your mom's gone.
+principle: Find out what he's getting out of it
+why: Most people who bet too much can already do the math. Usually the betting is doing something else for them too, and it's easier to stop once you know what that is.
+takeaway: He already knew he was losing money. Nobody had asked him why he was up at four in the morning.
+mission: Ask somebody older than you what part of the day goes the slowest. Just listen. Don't suggest anything.
+ifthen: When somebody's got a habit that makes no sense to me | I'll ask what time of day they usually do it before I tell them it's bad
+help: gambling
+---
+
+== start
+SPARE DAD
+rude stern: Hey. Watch your mouth. I'm still your father.
+huh confused: What? Speak up, the TV's on.
+nice embarrassed: Yeah, okay. All right.
+ask neutral: I don't know. How should I know?
+joke amused: You're a riot.
+off confused: What's that got to do with anything?
+quiet neutral: You gonna say something, or you just gonna stand there?
+--
+[show tv back]
+[show phone hand DAD]
+[DAD stand]
+[sound tv]
+DAD excited: Sit down, sit down, it's the last set! You see number seven? Watch number seven, she's unbelievable.
+> It's women's volleyball, from Japan. He's never watched volleyball in his life. He put on a nice shirt for it, and he's got a betting app open.
+{far_dad} DAD neutral: I didn't think you were coming by anymore.
+{close_dad} DAD warm: I was just gonna call you. You gotta see this.
+DAD proud: Guess how much I'm up. Go ahead, guess.
+? It's 10:20 at night, and he's holding the phone against his chest so you can't see. What do you say?
+* "Okay, but how much are you down this year?" <confront>
+  ~ how much have you lost | what's the real number | you mean how much did you lose | how much are you actually losing
+  = candor 3, empathy 0; dad -1; +asked_down
+  DAD stern: No, I said up. I'm up.
+  # It's the right question. But he was having a good time, and it sounded like a trap, so now he's not going to tell you.
+* "Put ten on her for me." <appease>
+  ~ let me in on it | I want to play too | bet ten for me | I'm in, put me down for ten
+  = empathy 3, limits 0, notice 1; dad +3; +in_on_it
+  DAD happy: There you go! See, this is fun, right? Okay, you're in, you got ten bucks on number seven.
+  # That's the most fun you've had with him in two years. It feels really good, and that's a big part of what he's paying for.
+* "I don't know. Twenty bucks?" <comply>
+  ~ fifty? | a hundred? | I give up, how much | okay, um, thirty dollars
+  = empathy 3, notice 3; dad +2; +notebook
+  DAD proud: Sixty! Sixty bucks! Hang on, I'll show you.
+  [show phone table]
+  [show book hand DAD]
+  > He shows you his notebook. He writes down every single bet, with the date, all in capital letters. At the bottom of the page it says $4,180, in red, with a box around it. That's how much he's lost since he started.
+  # He asked you to guess, so you guessed. And then he went and got the notebook all by himself.
+* "You're not gonna lose the house, are you?" <confront>
+  ~ gambling is dangerous | you're going to lose everything | this is how people lose their house | is this the house money
+  = candor 1, empathy 0; dad -2; +preached
+  DAD annoyed: Oh, come on, I paid this house off in ninety-four. Don't tell me about my house.
+  # You're scared for him. But what he heard is that you think he's stupid with money, and he's been careful with money his whole life.
+--
+{asked_down} -> kitchen
+{preached} -> kitchen
+
+== the_sum
+[hide book]
+[show phone hand DAD]
+{in_on_it} > Number seven hits one into the net. He loses his bet, and you lose your ten bucks.
+{!in_on_it} > Number seven hits one into the net, and he loses that bet. The number on his phone goes down.
+DAD calm: That's all right, that's all right. See, you put up a hundred and ten to win a hundred, so it's pretty much a coin flip.
+CALC Every time he bets, he either wins 100 dollars or loses 110, and it's a coin flip. How much does that cost him per bet, on average? | 5 | dollars
+right:
+  = number 3
+  DAD amused: Yep, five bucks. Who do you think taught you math?
+wrong:
+  = number 1
+  DAD amused: It's five bucks, I figured it out on an envelope the first week. Who do you think taught you math?
+  # Half the time he wins 100, and half the time he loses 110. (100 - 110) / 2 = -5. So every bet costs him five dollars, on average, no matter who's playing.
+--
+DAD warm: So it costs me five bucks and I get two hours out of it. And the movies are sixteen dollars now, and nobody even talks to you.
+? So he's already done the math. What do you say?
+* "I'll go to the movies with you." <invite>
+  ~ let's go to the movies | come to the movies with me | I'll take you to a movie | we could go see something together
+  = empathy 2, notice 1; dad +1; +movies
+  DAD neutral: Nah. They're too loud now.
+  # You meant it, and he liked that you asked. But he just told you why he does this, sort of. Somebody on there talks to him, and you didn't ask who.
+* "How many did you do this week?" <interrogate>
+  ~ that's per bet not per night | multiply it by how many you do | and how many bets is that | it's five dollars a BET
+  = number 3, candor 1; dad -1; +counted
+  DAD embarrassed: I don't know, forty-three.
+  # It's five bucks a bet, and he can multiply. He knew that, and he still did it forty-three times. The math isn't going to be what stops him.
+* "It's your money, Dad." <withdraw>
+  ~ you're a grown man | you can afford it | I guess it's cheaper than golf | it's up to you
+  = limits 1, empathy 1; dad +1; +your_money
+  DAD stern: That's right, it is.
+  > He puts forty dollars on some basketball game in Australia. His hand's shaking a little.
+  # It is his money, and he's a grown man. But you saw his hand.
+* "Wait, so who talks to you on this?" <ask>
+  ~ what do you mean nobody talks to you | who's talking to you | is that why you like it | who talks to you?
+  = notice 3, empathy 3; dad +2; +voice
+  DAD confused: What? You know, the guy, the announcer.
+  DAD thoughtful: He says good evening. Every time, right when it starts, he goes, good evening, everybody, and I don't know, I like that.
+  # He said something kind of odd, and you asked him about that and let the five dollars go. Now you know a lot more about why he does this.
+--
+
+== chair
+{counted} > You do it in your head. Forty-three times five is two hundred and fifteen dollars. In a week.
+{your_money} > Ten minutes later he loses that one, too.
+{movies} > You tell him they've got the good seats now, the ones that lean back. He says he's got one of those right here.
+{voice} > He turns it up a little, so you can hear the guy.
+[DAD sit]
+[show newspaper right]
+> There's laundry all over the couch, so you go to sit in the other chair, the green one by the lamp.
+DAD stern: No, no, no, not that one, that one's broken.
+> It's not broken. It was your mom's. Her newspaper's still on it, folded to the crossword, from the week she died.
+> There's a blue sleeve sticking out of the laundry, too. That's her robe.
+? He's pointing at the couch, and the couch is full of laundry. What do you do?
+* "That's Mom's crossword." <reflect>
+  ~ that's mom's chair | that was hers | she was reading that | you kept her paper
+  = notice 3, candor 2; dad +2; +mom_named
+  > He turns the TV down.
+  DAD sad: Yeah. She was in the middle of it. She always did it in pen, you know, she never used a pencil.
+  # You just said it. He's been walking around that chair for a year and a half, and so does everybody else who comes over.
+* Start folding the laundry, so there's room for you. <act>
+  ~ fold the laundry | clear off the couch | I'll fold these | do his laundry for him
+  = empathy 2, notice 1; dad +0; +folded
+  > Undershirts, undershirts, a dish towel. Then you get to the robe. It's clean, and it's still warm from the dryer.
+  DAD embarrassed: Just, uh, just leave that one.
+  # You were being nice. But he'd just told you not to touch one of her things, and then you picked up the other one. He still washes that robe.
+* "I can fix it. Where's your little screwdriver?" <fix>
+  ~ let me take a look at it | what's wrong with it, I'll fix it | I can probably fix that | want me to look at the chair
+  = empathy 1, notice 0; dad -1; +fix_chair
+  DAD angry: No, no, leave it! Just leave it alone, nobody touches that chair.
+  # You wanted to help, and he fixes everything himself, so he could've fixed that. That should've told you something.
+* "Okay. I'll take the floor, then." <comply>
+  ~ I sit on the rug | I sit down by his feet | I'll just sit on the floor | okay, floor's fine
+  = empathy 3, notice 3; dad +3; +floor
+  > You haven't sat down there since you were about ten. He moves his foot over so you'll fit.
+  DAD warm: That's a pretty good spot, actually, you can see the whole thing from there.
+  # You both know it's not broken. You didn't sit in her chair, and you didn't make him talk about it. He noticed.
+--
+
+== four
+{fix_chair} > You sit on the arm of the couch. Neither of you says anything until the match is over.
+{floor} > He tells you who everybody is. He knows all their numbers.
+{folded} > You leave the robe on top and sit down next to it. You watch the end of the match, and neither of you looks at it.
+{mom_named} > You push the laundry over and sit down. He watches the end of the match with the sound off.
+> The app's already showing him the next game. It's baseball, in Korea, and it starts at four in the morning.
+{voice} DAD thoughtful: The four o'clock one's my favorite, because that guy says good morning.
+{!voice} DAD thoughtful: The four o'clock one, that's my favorite.
+YOU: Wait, you get up at four in the morning for baseball?
+DAD neutral: Well, I'm up anyway, because your mother had that pill at four, so I had to set the alarm for it. I did that for fourteen months.
+{mom_named} > He's looking at her chair when he says it. He hasn't said this much about her since the funeral.
+{!mom_named} > He's looking at the TV when he says it. He hasn't said this much about your mom since the funeral.
+-> clock
+
+== kitchen
+[remember eggs]
+> Number seven hits one into the net. He looks at his phone, and then he puts it in his pocket.
+[hide phone]
+DAD neutral: You eat? Come on, I'll make you an egg.
+[set kitchen night]
+[show dish counter]
+[show pills counter]
+[DAD turnaway]
+> There's one plate in the rack, and one fork. He left the TV on, and it's so loud you can hear every word of it in here.
+DAD annoyed: And don't open the fridge, it's all soup. It's Doreen, across the street. I gotta shut the lights off when I see her coming.
+YOU: Why?
+DAD annoyed: Because she wants to sit down! She sits there and she goes, so how are you doing? And I'm missing the game.
+> He cracks an egg, and he stops, and he looks over at the fridge.
+DAD thoughtful: You ever hear that thing? I lived in this house forty years and I never heard it once, and now I hear it all night long.
+? He's standing there with half an eggshell in his hand. What do you do?
+* "I'm gonna go turn that TV down." <fix>
+  ~ can I turn that down | that TV's too loud | the neighbors can hear that | let me turn it down a little
+  = notice 1, limits 1; dad +0; +tv_down
+  DAD stern: No, leave it. Then all you hear is the fridge.
+  # It really is too loud. But he'd just told you why it's on.
+* Don't say anything. Listen to it with him. <stay>
+  ~ listen to the fridge | stand there and listen | I listen for it too | wait, I can hear it
+  = notice 3, empathy 3; dad +3; +fridge
+  > It hums, and then it clicks, and then it shakes a little and stops. It's really quiet when it stops.
+  [DAD turnback]
+  DAD amused: See? You hear that?
+  # He asked if you ever hear it, so you listened. You didn't tell him what it means, and you didn't ask how he's doing. He's got Doreen for that.
+* "Let her sit down, Dad. She means well." <lecture>
+  ~ you should let doreen in | she's trying to help you | it'd be good for you to talk to somebody | eat the soup, dad
+  = empathy 1, limits 1; dad -1; +doreen
+  DAD annoyed: She talks about her feet. Forty-five minutes, on her feet.
+  # You're right, she does. But he told you what he can't stand, and it's somebody sitting there waiting for him to say how he feels.
+* "So it's not really about the volleyball." <confront>
+  ~ so it's the noise | you just want something on | that's why you've got the game on | you don't even like volleyball
+  = notice 3, candor 1; dad +0; +not_volleyball
+  DAD embarrassed: What? No. She's very good, number seven.
+  # You figured it out, and you were right. He wasn't ready to hear somebody say it out loud, though.
+--
+{tv_down} > So the TV stays on. He finishes the eggs.
+{fridge} > He finishes the eggs. You both keep listening for it to start up again.
+{doreen} > He finishes the eggs, and he bangs the pan around while he does it.
+{not_volleyball} > He finishes the eggs. He tells you her whole name, and what town she's from.
+> There's a pill box by the toaster, the big kind, with a lid for every time of day. It's your mom's. On one of the lids there's a piece of tape, and it says 4 AM in his capital letters.
+YOU: She had to take one at four in the morning?
+DAD neutral: Every night. I'd set the alarm, and I'd get up and I'd give it to her. Fourteen months. So now I'm up anyway, and there's this baseball they've got on from Korea.
+> He's looking at the eggs when he says it. He hasn't said this much about your mom since the funeral.
+
+== clock
+[music tender]
+DAD neutral: So, yeah. I never turned it off.
+? The alarm still goes off at four every morning, and she's been gone a year and a half. What do you say?
+* "I think you can turn it off now, Dad." <comfort>
+  ~ you should turn the alarm off | you don't have to get up anymore | delete the alarm | just turn it off
+  = empathy 1, notice 0; dad -2; +alarm_off
+  DAD neutral: Yeah. No, you're right.
+  [hide phone]
+  [show clock hand DAD]
+  > He goes and gets the clock, and he turns the little switch on the back.
+  # It sounds kind, and he does need to sleep. But getting up for that alarm was the last thing he still did for her, and you just had him turn it off.
+* "So what do you do when it goes off?" <ask>
+  ~ what happens then | tell me about four o'clock | what do you do at four | then what
+  = empathy 3, notice 2; dad +3; +ritual
+  DAD thoughtful: I get up and I get her a glass of water. I don't even think about it, I just get it, and I get all the way back to the bedroom with it.
+  DAD sad: And then I'm standing there with a glass of water. So I go see what's on.
+  # You didn't ask how he feels. You asked what he does, and he can tell you that. Now you know why he bets on the four o'clock game.
+* "You could call me. I'm up at four half the time anyway." <invite>
+  ~ you can call me at four | ring me when it goes off | I'll be up too | text me when it goes off
+  = empathy 3, courage 3; dad +2; +call_me
+  DAD embarrassed: And say what?
+  YOU: I don't know, just say good morning.
+  # He probably won't call this week. But now there's a real person he can call at four, and it's you.
+* "There's a group at the library for people who lost somebody. It's Thursdays at ten." <inform>
+  ~ you should talk to someone | have you thought about counseling | there's a helpline | there's groups for people who lost somebody
+  = candor 2, empathy 1; dad +0; +group
+  DAD neutral: Yeah, okay. I'll look into it.
+  > You write it down for him anyway. He puts it in his shirt pocket.
+  # That's real help, and he might want it in a week. But he was telling you about Mom, and it sounded like you wanted him to tell somebody else.
+--
+
+== favor
+{eggs} [set livingroom night]
+{eggs} [show tv back]
+{eggs} [DAD sit]
+{eggs} > You eat in front of the TV. You have to move a pile of laundry to sit down.
+{alarm_off} [show clock table]
+{alarm_off} > He puts the clock back down on the table. He keeps looking over at it.
+{ritual} > He goes in the kitchen and comes back with a glass of water. He sets it down next to you and doesn't say anything about it.
+{call_me} > He thinks about that through a whole commercial. "Good morning," he says, to nobody.
+{group} > He keeps patting the pocket, like he's making sure it's still in there.
+{!eggs} [show phone hand DAD]
+{!eggs} > Then his phone buzzes. He looks at it and makes a face.
+{eggs} [sound phone]
+{eggs} [show phone table]
+{eggs} > Then his phone rings, and it's your sister. He puts it face down and lets it ring. "She just wants to know what I ate," he says. When it stops he picks it up again, and he makes a face.
+{eggs} [show phone hand DAD]
+DAD nervous: It says my card's no good, I don't know, the bank does that sometimes. Listen, just put five hundred on yours, okay? I'll have it back to you by the fourth. I can get the whole thing back on this Korea game.
+{!eggs} > He says not to tell your sister.
+{eggs} > "And don't tell your sister," he says. "She thinks I'm in bed."
+{notebook} [show book table]
+{notebook} > The whole thing is $4,180. He's never asked you for money before. Not once in your life.
+{!notebook} [show book table]
+{!notebook} > There's a notebook open on the arm of his chair, where he writes down his bets. At the bottom it says $4,180, in red, with a box around it. That's how much he's lost. He's never asked you for money before. Not once in your life.
+{asked_down} > So that's what he's down. You asked him when you got here, and he said he was up.
+{in_on_it} DAD hopeful: Come on, you're in on it too, you put ten bucks on number seven.
+{your_money} DAD hopeful: You said it yourself, it's my money. I'm good for it.
+{movies} DAD hopeful: And then I'll take you to the movies, okay? I'll pay.
+{voice} DAD hopeful: It's the good morning guy. He does the Korea games.
+{counted} > Forty-three this week. This one makes forty-four.
+GUT give it to him | take his phone | say no | call Val
+?key He's holding the phone out to you. What do you say?
+* "Okay. But I'm writing it down." <boundary>
+  ~ fine, here's my card | just this once | alright, five hundred | okay dad, but it's a loan
+  = empathy 2, limits 0; dad +2; +lent
+  DAD relieved: By the fourth. You know I'm good for it. I'm writing it down, too, see? I'm writing it down.
+  # He never asks you for anything, and he's always paid people back. You were trying to let him keep his pride. But that's five hundred dollars on a baseball game.
+* "No. There's a button on there that locks you out for a year. Where is it?" <fix>
+  ~ you can ban yourself | let's block the app together | you can set a limit, I'll help | let's find the lockout thing
+  = limits 2, candor 2; dad +0
+  {dad>=2} [remember locked]
+  {dad<2} [remember not_locked]
+  {dad>=2} > It takes a while to find it. It's a tiny gray button, way at the bottom. You can pick one year or five years.
+  {dad>=2} DAD thoughtful: Oh, it's a lockout. We did that at work, you put your own lock on the breaker so nobody can turn it on while you're in there.
+  {dad>=2} DAD thoughtful: Okay, one year. Let's not go crazy.
+  {dad<2} DAD cold: I don't need you to lock me out of my own phone.
+  # It's real, betting apps have to let you do that. If he's had a good night with you, he'll do it. If he's been getting told what to do all night, it sounds like one more thing. And he'll still be up at four, all by himself.
+* "Can I ask Val first?" <deflect>
+  ~ I'm telling val | what does my sister say about this | we have to tell val | have you talked to val about this
+  = candor 1, empathy 0; dad -3; +told_on
+  DAD angry: No. Don't you tell your sister about this, I mean it. I shouldn't have said anything.
+  > He closes the notebook.
+  # Somebody else should probably know, and she's a good person to know it. But he just asked you for something for the first time in his life, and the one thing he said was not to tell her.
+* "No. Can I sleep on the couch, though?" <refuse>
+  ~ no, but I'll stay | I'm not giving you money, but I'll watch it with you | no dad. can I sleep on the couch | I'm not doing that. when does it start
+  = limits 3, empathy 3; dad +1
+  DAD annoyed: What for?
+  YOU: I wanna see the game.
+  DAD annoyed: It's four in the morning. Forget it, just go home, you don't even like baseball.
+  YOU: No, I don't.
+  # You said no, and you didn't explain it, and you didn't leave. He's embarrassed that he asked. He'll get over that faster if you're still here.
+--
+{told_on} -> hides
+{lent} -> fourth
+{not_locked} -> hides
+{locked} -> alarm
+{preached} -> alarm
+{alarm_off} -> quiet
+
+== korea
+[light night]
+[music hopeful]
+{!folded} > He doesn't say yes. But he moves the laundry off the couch, and he finds you a blanket.
+{folded} > He doesn't say yes. But he picks up the robe, and he comes back with a blanket.
+[DAD exit]
+> It's four in the morning, and his alarm goes off down the hall.
+[DAD enter]
+{call_me} DAD embarrassed: So, uh, good morning.
+{!call_me} DAD curious: Hey, you up?
+{ritual} > He's got the glass of water. He looks at it, and then he gives it to you.
+{!ritual} > He's got a glass of water. He used to bring one to your mom every night, with her pill. He looks at it, and then he gives it to you.
+{mom_named} > Her crossword's on the arm of his chair now, and there's a pen on top of it.
+{floor} > You sit down on the floor again, in your spot. He moves his foot over.
+> He turns on the game.
+{fridge} > When they go to a commercial you can hear the refrigerator. "There it is," he says.
+DAD warm: Look at this pitcher. Look at that haircut, what is that?
+> His card still doesn't work, so nobody has any money on it. He still yells at the TV.
+{group} > Around the fifth inning he gets out the thing you wrote down, about the library. He reads it. Then he puts it under the lamp, where he'll see it.
+END You stayed up with him
+
+== quiet
+[light night]
+{!folded} > He doesn't say yes. But he moves the laundry off the couch, and he finds you a blanket.
+{folded} > He doesn't say yes. But he picks up the robe, and he comes back with a blanket.
+[DAD exit]
+> You wake up at ten to five. No alarm went off. There's a light on in the kitchen.
+[DAD enter]
+DAD numb: Well, I woke up anyway, and I didn't know what I was supposed to do.
+> He's got a glass of water. He used to bring your mom one every night, with her pill. Now he's just kind of holding it. The game started almost an hour ago. Neither of you turns it on.
+DAD neutral: Go back to sleep.
+END He turned off the alarm
+
+== alarm
+{!locked} DAD cold: No. You're just gonna sit there and worry about my house.
+{!locked} > So you go home. At four in the morning you wake up for no reason, and you know he's up too.
+{locked} > You go home around midnight. At four in the morning you wake up for no reason, and you know he's up too.
+[hide phone]
+[DAD texts]
+{ritual} > He's probably standing there with that glass of water.
+{locked} > At 4:02 you get a text. "STILL LOCKED OUT. DAD."
+{locked} > You text him back. "good morning." Nothing for a while. Then he sends you the score.
+{!locked} > You text him. "you up?" Nothing for a while. Then he writes back, all in capitals. "GO TO SLEEP."
+[DAD exit]
+{locked} > He can't bet on it anymore. He still gets up for it, and now he's just a guy who watches baseball at four in the morning.
+LATER: You call him the next night and ask when number seven plays again. He hates the phone, and he talks for fourteen minutes. You don't bring up the money. You'll have to, but he'll pick up for that too.
+END You called him the next day
+
+== fourth
+[DAD exit]
+[show envelope hand]
+> He loses your five hundred that same night. He doesn't tell you that. He just pays you back by the fourth, in cash, in an envelope, and you feel better about it for about an hour.
+[set backyard day]
+> Then you go out back to his garage to borrow a screwdriver, and most of his tools are gone. He was an electrician for forty years, and he's had some of those since 1988.
+[DAD enter]
+DAD embarrassed: I wasn't using them.
+> He sold them so he could pay you back.
+{call_me} > You ask him if he still gets up at four. He says yeah, but he didn't want to bother you.
+{your_money} > You told him it's his money. This time it was yours, and he couldn't stand it.
+{mom_named} > Your mom's crossword's in there, on the workbench. He finished it. He used a pencil.
+{in_on_it} DAD neutral: Hey, number seven made the finals. You want ten on her?
+{eggs} > You ask him if he wants to get something to eat. He says he's got soup.
+END He sold his tools to pay you back
+
+== hides
+{not_locked} DAD cold: Well, it's late. You should probably get going.
+{told_on} DAD cold: Well, it's late. You should probably get going.
+[DAD turnaway]
+> From your car you can see him through the window, and he's already back on his phone.
+{voice} > You can't hear it from out there, but you know somebody's telling him good evening.
+[light evening]
+[DAD turnback]
+[show phone table]
+> The next time you come over, he tells you he quit. He says it before you even ask. His phone's face down on the table, and it keeps buzzing.
+DAD neutral: So how's the car running?
+> The notebook's not on the arm of his chair anymore. You look for it, and he sees you look.
+{folded} > There's laundry all over the couch again. The blue robe's not in it.
+{fridge} > Neither of you can think of anything else to say. You can both hear the refrigerator.
+{tv_down} [hide tv]
+{tv_down} > The TV's off, for once. You can hear the refrigerator from the couch.
+{doreen} > You ask him how Doreen is. He says who?
+{not_volleyball} > "I don't watch the volleyball anymore," he says. You didn't ask him that, either.
+{movies} > You ask him if he wants to go see something. He says maybe next month.
+{counted} > You try to do it in your head again. Forty-three times five, times however many weeks it's been.
+END He stopped telling you about it

@@ -1,0 +1,106 @@
+? {Parent}'s reading your texts right in front of you. What do you say?
+1 ~ Why are you going through my phone? | What are you looking for, Mom? | Why are you reading my texts? | Why are you going through my texts? What are you looking for? | what are you trying to find | why are you on my phone | what's going on
+2 ~ how long have you been reading | how much did you see | how far did you scroll
+3 ~ Mom, that's my phone, give it back right now | Mom, you can't read my texts, that's private | mom thats my phone give it back | Mom, I need you to give me my phone back. I know you're worried, but reading all my texts isn't okay, and I don't want you to see the stuff I talk about with my friends. | Um... can I have it back, please? | Mom, that's my phone. Give it back right now, please. | Hey! Stop reading my texts, that's private. | mom thats private omg. give it back pls. its not wat u think | give me my phone | that's my phone | those are private, give it back
+4 ~ did you go in my room too | what else did you look at | you went through my drawers too, didn't you
+5 ~ say nothing | just look at them | stay quiet
+AVATAR stern: I know you don't like it. I'm still not putting it down.
+~ That's not okay, Mom, I'm not a little kid | Yeah, great, read my stuff, that's really healthy, Mom. | mom wtf stop | You can't just go through my stuff. That's messed up. | Mom, come on, I was in the shower for like ten minutes. If you're worried about something you can just ask me, you don't have to read everything. | I know you're worried, but you can't read my messages without asking me. | you can't just do that | this is so messed up | that's not fair | stop reading my stuff
+AVATAR stern: We're gonna talk. Give me a second, I'm still reading.
+~ Say, Mom, that's private. Can we talk about it? | Sit down with her and say ask me whatever you want and I'll answer. | Mom, can we talk about it? I'm not in trouble, right? | can we just talk | just ask me whatever you want | am i in trouble
+* {Parent} leans away and holds on to it with both hands.
+AVATAR stern: Cal. No.
+~ Reach out and grab your phone back from her | grab the phone | i grab the phone out of her hand | take my phone back | snatch it | grab it and run to my room
+AVATAR anxious: Okay. So then it's fine if I read it, right?
+~ I get you're worried. I'm not doing anything bad, I promise. | i didn't do anything | there's nothing bad on there | i have nothing to hide
+AVATAR suspicious: Why? Which one don't you want me to read?
+~ Which thread are you reading? Is that from my friend Jonah? | who are you reading | which chat is that | whose texts are those
+AVATAR stern: You didn't change it. I'm in it right now.
+~ Tell her the passcode is changed, and she'd better not look at the next one. | i'm changing my passcode | i changed the code | you're never getting in there again
+
+? {Parent} thinks it's drugs, and you swore to Jonah you wouldn't tell. What do you say?
+1 ~ it's for a school project | it's just candy
+2 ~ I can't tell you, Mom. I promised someone, and I'm not going back on it. | You're wrong about J. I'm not allowed to say the rest, but it's not drugs. | It's not drugs, I swear on Dot. I promised somebody I wouldn't say, and it's not something that's gonna hurt anybody. It's honestly the most boring stuff ever. | i can't say, i promised | i swore i wouldn't tell | it's not my secret
+3 ~ i say it's granola bars, not drugs, and leave the room | mom its not drugs. its granola bars 4 my friend, ur gonna make it worse | granola bars | it's granola bars, i swear | literally just snacks
+4 ~ It's nothing, Mom, I'm just helping Jonah with something | it's jonah's thing | it's something for jonah
+5 ~ you won't believe me anyway | you already decided | why ask if you already know
+AVATAR suspicious: Food? Who calls food "stuff"? Come on, Cal.
+~ Mom, it's not what it sounds like. J is Jonah, and I bring him food when he needs it. It's not drugs, and I promised him I wouldn't tell anybody, so please don't make me break that. | It's not drugs. It's somebody else's business, and it's food, not anything bad. | It's not drugs, Mom. It's food, for Jonah. He's my friend and he's hungry. | it's just food | i'm bringing him food | it's food, not drugs
+AVATAR anxious: Okay, then what is it? Just tell me what it is.
+~ It's just a friend, Mom, I'm not doing anything | I'm not doing drugs, Mom, if that's what you think | its not drugs omg | Mom, it's not what you think. Can you just trust me for a day? | Jonah's my friend, we just talk about school | mom its nothing its just jonah from school | It's nothing... really. | it's not drugs | i don't do drugs | it's not what you think | just trust me | j is jonah
+AVATAR anxious: I don't know what to think! It says "stuff," Cal. What would you think?
+~ You think I'm dealing? Seriously? | What do you think it is? | Why do you think it's drugs? Did somebody say that? | you think i'm on drugs | you think i'm selling drugs | why would you think that
+AVATAR anxious: Okay. So help me out here, cause I'm really freaking out.
+~ I get why that sounds bad. I'd freak out too. | i know it looks bad | i know how that sounds | don't freak out
+AVATAR stern: I'm asking you. It's your phone.
+~ Who's J, Mom? Why are you asking about it? | who's j | what j | i don't know any j
+* You reach for the phone, and {Parent} pulls it in close.
+~ Stand up and try to take the phone out of her hands | grab the phone | give me that | try to get my phone back
+AVATAR anxious: I don't want to look in your backpack. I want you to tell me.
+~ Come check my backpack and my room, you won't find anything. | open my backpack and dump it out | search my room | check my bag | go ahead and look, you won't find anything
+AVATAR stern: I read enough. He asks you for it like every week.
+~ Did you read the whole thread, or just the one line? | how much did you read | did you read the rest of it | read the whole thing
+AVATAR annoyed: I'm not doing this for fun, Cal.
+~ Yeah, you're really good at finding stuff in my phone, Mom, impressive. | wow, nice detective work | having fun reading my texts | congrats, you found my texts
+
+? If Jonah's mom finds out he's been asking you for food, he's never going to talk to you again. It's ringing. What do you do?
+1 ~ Hang up, sit down, and I'll show you the pantry. | go look in the pantry | check the kitchen first | look at the granola bars, then call
+2 ~ No, Mom, Jonah's not on drugs, he's just hungry | Mom, please hang up. Jonah's not on drugs. His dad moved out and his family doesn't have much food, and he asked me for help. If you call his mom, she'll be humiliated and he won't trust me again. Please, just let me talk to him. | Mom, it's food. He doesn't have enough food since his dad left, and if his mom finds out I told you, he's done with me. Please hang up. | he's hungry | they don't have food at home | i've been giving him food
+3 ~ Mom, hang up, please. I'm not lying, it's for Jonah | Please don't call his mom, you'll make it worse | Mom, you can't call his mom, he'll never talk to me again | mom no dont call his mom pls | Please don't... please. | Stop! You're gonna ruin everything. | Mom, please don't call, you'll ruin everything for Jonah. | Mom, stop. Please don't call his mom. He'll be so embarrassed. | Please just wait, Mom, you don't know what's going on. | Are you calling his mom right now? Please tell me you're not. | mom hang up pls. dont call his mom. its not ur business, ur gonna ruin it | hang up, please | don't call her | he'll never talk to me again
+4 ~ Take the phone out of Mom's hand and hang up | grab the phone and hang up | i take the phone and hang up | take the phone and end the call | grab it | hang it up myself
+5 ~ freeze | say nothing | just watch
+AVATAR stern: No. You tell me first.
+~ Hang up and I'll tell you all of it. | If I tell you, will you promise not to call her? | Mom, can you hang up? I'll explain, but not on the phone. | if you hang up i'll tell you | i'll explain, just hang up | promise you won't call and i'll tell you
+AVATAR annoyed: Cal, I'm not talking about granola bars right now.
+~ mom hang up its granola bars | it's granola bars | it's just granola bars, hang up | i told you, it's snacks
+AVATAR anxious: I read that he wants "the stuff," Cal! That's what I read!
+~ Why do you think Jonah's on drugs? What did you read? | jonah's not on drugs | why do you think it's drugs | he doesn't do drugs
+AVATAR anxious: I don't know! I'm gonna ask her if she knows about this!
+~ What is she going to say to his mom? Is she going to tell her about the granola bars? | what are you gonna say to her | what are you gonna tell her | why are you calling her
+AVATAR stern: If it was you, I'd want somebody to call me.
+~ Yeah, call his mom, great, that's exactly what I need, thanks. | I know you wanna help him. Calling her right now won't do that. | fine, call her | go ahead and call | calling her won't help | this isn't helping
+
+? {Parent} wants to know why you kept this a secret. What do you say?
+1 ~ Mom, I didn't tell you because I promised Jonah | cause i promised jonah i wouldnt say | Because he made me swear. It wasn't my secret. | i promised him | I thought if I told you, you'd make it a big thing, and it wasn't mine to tell. | i say cause jonah asked me not to say, im sorry | it wasn't my secret | it's his business, not mine | i swore i wouldn't
+2 ~ Why didn't you ask me about what's going on with Jonah? | you didn't ask me | you could've asked | why didn't you just ask me
+3 ~ Cause you'd do exactly what you did, call his mom. | because you'd call his mom | you called his mom | look what you just did
+4 ~ i know you were worried | you got scared, it's ok | i get why you freaked out
+5 ~ can i have my phone | whatever, it's over | i don't wanna talk about it
+AVATAR sad: I wouldn't have embarrassed him. I would've just bought more food.
+~ He made me swear, Mom. He's embarrassed about it, with his dad gone and everything. I wasn't trying to lie to you, I just didn't want him to lose the one person who knew. | Because Jonah asked me not to tell anyone, Mom. He's embarrassed. | cause jonahs embarassed mom. he asked me not 2 tell. i didnt know wat 2 do | he's embarrassed | he didn't want anyone to know | he'd be so embarrassed
+AVATAR sad: I'm not mad at you. I just don't get why you couldn't tell me.
+~ I'm sorry I lied, I just didn't want anybody to find out | Give her a hug and say sorry, don't say anything else | I'm sorry I didn't tell you. Jonah made me swear I wouldn't say anything, and I thought I could handle it myself. I know I should've asked for help, and I'm really sorry I made you think something bad was going on. | I'm sorry, Mom. I didn't know how to say it without making it weird. | i'm sorry | sorry i didn't tell you | i didn't know how to tell you
+AVATAR sad: Nobody's in trouble, honey. Nobody's mad at him.
+~ I didn't want to get Jonah in trouble, Mom | I didn't wanna get him in trouble... | I didn't want you to be mad at Jonah. He's already having a hard time. | i didn't want him to get in trouble | i thought you'd be mad | i thought he'd get in trouble
+AVATAR ashamed: Okay, yeah. I kinda did make it a big thing.
+~ I didn't tell you because you'd make it a big thing | you always make everything a big deal | i knew you'd freak out | you'd overreact
+AVATAR sad: I know you don't tell me everything. But this one's kinda big.
+~ Because I'm fifteen and I don't tell my mom everything, that's why. | i don't have to tell you everything | i'm allowed to have secrets | i'm 15, i have a private life
+AVATAR thoughtful: Maybe, yeah. I just still don't get why you didn't tell me.
+~ I kept quiet for him, but maybe we can send food without him knowing. | can we send them food | can we help them now | can we give him more food
+AVATAR thoughtful: I don't know. Probably not, honestly.
+~ Would you have kept it to yourself if I did? | would you have told his mom | would you have kept the secret | what would you have done
+AVATAR sad: Yeah. I would've been scared for him, too.
+~ I know you would've. I was just scared for him. | i was worried about him | i was scared for jonah | i just felt bad for him
+AVATAR sad: It matters cause that's a lot to do all by yourself.
+~ Why does it matter, Mom? I was trying to help a friend. | why does it matter | i was just helping my friend | what's the big deal
+AVATAR ashamed: Honestly? I don't know. Something really bad.
+~ What did you think I was going to say, anyway? | what did you think it was | what did you think i was gonna say | did you really think it was drugs
+
+? {Parent}'s holding out your phone and really listening. You'll probably only get to ask for one thing. What do you say?
+1 ~ it's ok, i get it
+2 ~ Stop reading my stuff. Ask me first. | ask me before you look | just talk to me next time | knock first
+3 ~ Please don't tell anyone, but can we help Jonah's family? | Please don't call his mom. That's the one thing. | dont tell his mom pls | Just don't let Jonah know you know. You can buy extra stuff and I'll take it over, and he never has to feel weird about it. | Can you please not call Jonah's mom? That's the one thing I need. | Please don't tell Jonah's mom, and let me handle Jonah myself. | mom can u not call his mom. i'll talk to jonah tmrw, promise | don't tell anyone about jonah | swear you won't tell his mom | keep it a secret
+4 ~ never read my texts again | stay out of my phone | don't do that ever again
+AVATAR sad: I wanna help them. I just gotta think about how, so it's not weird.
+~ Mom, can you please help Jonah's family? That's the one thing I want | Can we get Jonah some food, Mom? That's the only thing I need | mom can u help jonahs fam pls | Mom, what do you think we should do to help? | Mom, please help Jonah's family. Don't tell his mom I asked, but if you could figure out a way to help them with food, that would be the biggest thing. I know I should've told you sooner, and I'm sorry I didn't. | Can Jonah come for dinner a few nights a week, no questions? | What are you gonna do about Jonah? | Can you just help Jonah without making him feel like he's in trouble? | Would you let me invite Jonah over for dinner, or would that be weird? | can we help jonah | can we buy them food | can he eat here | what are you gonna do about jonah
+AVATAR neutral: Okay. I'm not gonna do anything tonight.
+~ Can you just let me talk to Jonah tomorrow and then we can figure it out? | Okay, I want one thing. Please let me talk to Jonah before anybody does anything. | i say can u let me handle jonah pls and i take my phone | let me talk to jonah first | let me handle it | don't do anything until i talk to him
+* You don't take it. {Parent} keeps holding it out to you and waits.
+~ Hand her the phone back and say nothing for a minute | say nothing | don't take the phone | push the phone back
+AVATAR amused: You're not getting a new phone. What else?
+~ One thing? I'd like a new phone and a whole week without you reading it, thanks. | i want a new phone | can i get a better phone | twenty bucks
+AVATAR neutral: No, this one's yours. I'm the one who messed up.
+~ What's the one thing you want from me? I'll do it. | what do you want me to do | what do you want from me | what should i do
+AVATAR guilty: Yeah. Of course, it's yours. Is there anything else, though?
+~ Can I have my phone back... please? | hold out my hand for the phone | Thanks for saying sorry. I just need you to trust me and give it back. | Can I have my phone back and a pizza, and we'll talk about everything tomorrow. | just give me my phone | i just want my phone back | take my phone

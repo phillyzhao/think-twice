@@ -1,0 +1,43 @@
+? You've got about two minutes. What do you tell your mom?
+1 ~ Mom, I can't talk, just change the battery. | Mom, take the battery out or open a window, and I'll call you back in an hour. | Aw, Mom, I'm always happy to hear from you. I'm sure it's just the battery. | it's probably the battery | just change the battery mom | pull the battery out | is the battery dying
+2 ~ did you get any sleep | did it wake you up | how did you guys sleep with that
+3 ~ What kind of beeping is it? Is there a light on it, and how do you feel? | Put me on speaker and hold the phone up to it so I can hear the beeps. | what does it sound like | what kind of beeping is it | how does it beep | let me hear it
+4 ~ can dad fix it | where's dad | put dad on the phone | have dad look at it
+MOM confused: It's the white one in the hall, honey. I can't read it without my glasses.
+~ Mom, I've got like two minutes. Is it the smoke alarm? | What exactly is beeping? Is it the smoke detector or the carbon monoxide one? | Mom, I've got my biggest customer coming up, but it's been beeping since last night? Read me what's written on that thing in the hall. | Is that the smoke alarm or the carbon monoxide one? Read me what it says on the front. | is it the smoke alarm | which alarm is it | is it the carbon monoxide one | what does it say on it
+MOM neutral: Oh, okay, honey. I just wanna know how to turn it off.
+~ Can I call you right back after this meeting? | mom cant talk, call u back in 1 hr | I've got a meeting, can I call you right back? | can i call you back | mom i'm in a meeting | i can't talk right now | gotta go, call you later
+MOM confused: Outside? Right now? Honey, your father's still in bed. Let me go get him up.
+~ Mom, that's an alarm. You need to get out of the house and call 911. | Mom, that's your smoke or CO alarm. Go outside and call 911 now, then call me. | mom is that the smoke alarm?? get out | get out of the house | go outside and call 911 | mom that's an alarm, get out | call the fire department
+MOM neutral: Oh, Val's at work, honey. I don't want to bother her.
+~ Call Val and have her come over and look at it. | I'll text Val to run over and look at it right now. | mom gotta go rn, call val ok | call val | ask val to come over | val can come look at it | i'll send val | It's a little bad, mom. That's your smoke alarm, probably the battery. Call Val to come change it and I'll call you at lunch.
+* You text Val, and you stay on the phone. She writes back, "at work. I can go by after lunch."
+~ text Val to go over there right now | text Val to go check on Mom | i hang up and text val to go check on her | text val | text my sister to check on her | message val
+MOM neutral: No, no, there's no smoke. I don't smell anything.
+~ I'm really glad you called, but I've got a huge customer walking in. Tell me real quick, is there any smoke or a smell? | do you smell anything | is there any smoke | is something burning | do you smell gas | Mom is there smoke? Are you sure it's not going off for real
+MOM neutral: Since last night, honey. Maybe ten o'clock?
+~ How long has it been beeping? | how long has it been going | when did it start | since when
+MOM neutral: Um, there's a little red one. It's going on and off.
+~ Is there a light on it, and what color? | is there a light on it | what color is the light | is it blinking
+MOM amused: I did! I hit it with the broom twice!
+~ Have you tried hitting it with a broom? | hit it with a broom | whack it with something | smack it
+MOM warm: Oh, I won't keep you. It's just this beeping, I can't get it to stop.
+~ It's not nothing, Mom, I'm glad you called. Let's figure it out real quick. | No, it's a great time, tell me everything. | no it's fine, what's up | i've got a minute | i'm glad you called | tell me what's going on
+
+? Your customer's at the door, and she's about to hang up. What do you say?
+1 ~ hang up with the customer waiting and call 911 to their house | Stay on the phone, I'm calling 911 to your house from my desk phone. | i wave my customer to a chair and call 911 for my parents | i'm calling 911 for you | i'm sending an ambulance | stay there, i'm calling 911
+2 ~ wave the customer off and grab my keys | I tell Harlow to wait and drive over there. | i'm coming over | i'm leaving work right now | open a window, i'm on my way
+3 ~ Mom, wait. Is that the carbon monoxide alarm? Get out of the house right now. | dont sleep!! get outside NOW | Mom, listen to me. You both have headaches and Dad can't stay awake, so take him outside this second and I'll call the fire department. | Don't lie down. You've both got headaches, that could be carbon monoxide. Get Dad and get outside now. | mom NO dont sleep get out of the house | Mom, stop. You're not napping. Wake Dad up and walk out the door. | Mom, hold on, forget my meeting. You've both got a headache and Dad can't stay awake and that alarm's been going all night, so open the door and get out on the porch. | I know you hate to bother people, and you're not. Please go outside for me and I'll have Val there. | Mom, don't lie down. Get Dad and go outside right now, it might be carbon monoxide. | mom no dont sleep go outside pls | get dad and go outside | get out of the house right now | go stand in the yard | it's carbon monoxide, get out
+4 ~ don't hang up | sit down and keep talking to me | stay on the line, mom
+MOM tired: My head hurts, and I'm just so tired, honey.
+~ Are you guys both feeling sick? Don't lie down. | Um, Mom, wait, are you sure you're okay? | are you okay | do you feel sick | what's wrong mom | are you sure you're alright
+MOM tired: Okay, honey. Love you. Where's the button on this thing?
+~ Okay, love you, I'll call you after work. | Feel better, and maybe change that battery for real this time. | Okay, feel better, go take a nap, love you. | Take care of yourselves, and I'll check on you tonight. | ok feel better | love you, talk later | get some rest | i'll call you tonight
+MOM tired: Oh, don't bother Val, she's at work.
+~ Mom, I'm calling Val to come check on you. | i'm calling val | val's gonna come check on you | i'll send val over
+MOM tired: I don't know which one it is, honey. It's just the one in the hall.
+~ Was that the smoke alarm or the CO one? | Wait, you both have a headache? That worries me, was that the carbon monoxide alarm you just shut off? | is that the carbon monoxide alarm | was that the smoke alarm | what alarm was that | which alarm was going off
+MOM tired: I don't know what I did, honey. I can't think with this headache.
+~ Did you take the battery out, is that why it stopped? | did you take the battery out | why did it stop beeping | did you turn it off
+MOM tired: Since we got up, I think. Your father says his is worse.
+~ How long have you both had the headache? Is Dad acting weird? | Since when have you both had headaches? | how long have you had a headache | when did the headache start | is dad acting weird | how bad is the headache

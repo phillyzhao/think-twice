@@ -1,0 +1,421 @@
+title: Gloria Has Opinions
+id: glorias-visit
+region: cingulate
+role: partner
+level: 2
+minutes: 5
+skills: limits, calm, candor, perspective
+cast: gloria, remy
+set: kitchen, day
+story: Remy and Arthur | 1
+notes: none
+logline: Remy's mom has been staying with you since Friday. This morning she reorganized your whole kitchen.
+before: Gloria is your partner Remy's mom. She means well, and she's got a better way to do everything. She flew in on Friday, her husband Arthur's home by himself, and she's staying with you until Tuesday. Last night in bed, Remy whispered, "I love her, but she's driving me nuts." You've got two kids, Cal and Dot. Dot has asthma.
+goal: You want your house to still feel like yours, and you want everybody to still be talking to each other on Tuesday.
+principle: Say no yourself, nicely, one time
+why: If you send your partner to talk to their mom, they have to pick a side, and somebody's going to be mad either way. So say the small stuff yourself, right there. And then don't take it back when it gets quiet.
+takeaway: You could let her have the mugs. The inhaler was different.
+mission: Let somebody do one thing the wrong way today. Then pick one thing you actually care about, and say so.
+ifthen: When somebody's parent starts taking over | I will pick the one thing that matters and say it myself
+---
+
+== start
+[REMY sit]
+[show crackers hand REMY]
+[REMY read]
+[show hook wall]
+[show papers wall]
+[show trashbag floor]
+[show suitcase floor]
+[show dishes counter]
+GLORIA happy: There! Now the mugs are up here, where a person would actually look for a mug.
+> They used to be over the garbage can. Honestly, this is a better spot. It's ten in the morning. Remy's mom got up at five, and now there's a label on everything, even the hook by the back door for Dot's inhaler.
+> Remy's at the table, reading the back of a cracker box very carefully.
+SPARE GLORIA
+rude hurt: Well! Nobody's ever talked to me like that in my life.
+huh confused: What was that, honey?
+nice warm: Oh, aren't you sweet. Did you eat?
+ask confused: How should I know, honey? It's your house.
+joke amused: Very funny.
+off confused: What are you talking about?
+quiet curious: You're awfully quiet, honey.
+--
+[REMY read]
+LOOK 2 You look around your own kitchen. Which two things matter the most?
+* She's throwing out all your old spices. @trashbag
+  # That feels like the big one. But half of them expired in 2016. She's kind of right.
+* There's nothing on the middle hook by the back door. ! @hook
+  = notice 3; +saw_hook
+  # The inhaler hangs there so anybody can grab it fast. Dot's got asthma, and it's gone.
+* Remy hasn't looked up once. @face
+  # It feels like {he}'s mad at you. {He}'s just not going to say anything in front of {his} mom.
+* There's a new word on Dot's chore chart. ! @papers
+  = notice 2; +saw_chart
+  # Dot made that chart herself. "Make bed" now says "make bed properly."
+* Her suitcase is out here in the kitchen. @suitcase
+  # It looks like she's moving in. She's going home on Tuesday, and it had to go somewhere.
+* None of your mugs are where they used to be. @dishes
+  # It's annoying. But you used to keep them over the garbage can, and she's right about that one.
+--
+[show mug hand]
+> She hands you a coffee, in one of your own mugs.
+[show mug table]
+{take_nine:driveway_fight} GLORIA amused: I still have that picture up, you know. The one of you two in the driveway.
+{far_gloria} GLORIA cold: And don't tell me it's fine. You said that last time.
+GLORIA proud: So? What do you think?
+? "So? What do you think?" she says. It's your whole kitchen, and she didn't ask. What do you say?
+* "You didn't have to do all this. Sit down, I'll make you some eggs." <appease>
+  ~ oh wow, thank you so much | you shouldn't have | this is too much, please sit down | aw, you didn't have to do that | you should be relaxing
+  = calm 1; gloria +1; +closets
+  GLORIA happy: Oh, I know I didn't have to! And I'm gonna do your closets after lunch.
+  # You were trying to say "please stop," and you said it with eggs. She heard "thank you."
+* "We kinda liked the mugs where they were, though." <boundary>
+  ~ please put them back | i'd rather you didn't move things | they had a place already | we had them where we wanted them
+  = candor 2, limits 1; gloria -1; +mugs, +pushed
+  GLORIA hurt: What, over the garbage?
+  YOU: Yeah. Over the garbage.
+  # That's totally fair. But you only get to say no so many times in one weekend, and you just used one on the mugs.
+* "Okay, great! I guess that's where the mugs live now." <comply>
+  ~ it's gonna take me like a year to find anything | okay, mugs go up there | i'll get used to it | sure, that works | looks good
+  = calm 3, perspective 2; gloria +2; +let_her
+  GLORIA amused: Oh, you'll get used to it. When I moved the forks, Arthur almost cried.
+  # You let her have the mugs. They're mugs. That's going to help later, when there's something you can't let her have.
+* "Remy? You cook more than I do. What do you think?" <deflect>
+  ~ is this your doing, remy | remy, say something | remy, a little help | remy, did you know about this | ask remy, it's {his} kitchen too
+  = candor 1; gloria -1, remy -2; +threw_remy, +pushed
+  [REMY sit]
+  REMY nervous: What? No. I mean... I don't know, I'm just sitting here.
+  # It's true, {he} does cook more. But {he}'s been hiding behind a cracker box for a reason, and now {he} has to pick you or {his} mom, over some cupboards.
+{saw_hook} * "Hey, where'd the inhaler go? It was on that hook." <ask>
+  ~ where's dot's inhaler | what happened to the inhaler | did you move the inhaler | the hook's empty
+  = notice 3, candor 3; gloria +0; +knows_where
+  GLORIA proud: Oh, the inhaler? I put it up here, in the high cupboard, so Dot can't get at it.
+  [sound phone]
+  > It's her husband, Arthur. He can't find the olive oil. By the time she hangs up, she's in your closets.
+  # You asked about the one thing that matters. You didn't get to finish, but at least you know where it is now.
+--
+
+== lunch
+[REMY read]
+{closets} > By noon she's done two closets. You used to know where your coat was.
+{!pushed & !knows_where} [sound phone]
+{!pushed & !knows_where} [show phone hand GLORIA]
+{!pushed & !knows_where} GLORIA annoyed: That's Arthur. Hello? It's in the cupboard, Arthur. The cupboard! The same place it always is!
+{!pushed & !knows_where} [hide phone]
+{!pushed & !knows_where} > She hangs up. Arthur's her husband. He's home by himself.
+{!pushed & !knows_where} GLORIA neutral: He can't find the colander. I mean, it's been in the same spot since nineteen eighty-eight!
+{let_her} > By noon you've opened the wrong cupboard eleven times.
+{knows_where} > By noon there's a label on your vacuum.
+{!pushed} > Your daughter, Dot, runs in from the yard in her snow boots. She's 7. She grabs a cheese stick and a handful of crackers and runs back out.
+{!pushed} GLORIA neutral: So that's lunch?
+{!pushed} GLORIA neutral: I'm not saying anything. I'm just saying, in my house the kids ate what was on the table, and Remy turned out fine.
+{mugs} > She puts the label maker down. For the next hour she wipes a counter that's already clean.
+{threw_remy} > Nobody says anything for a while. Remy's on the third side of the cracker box.
+{pushed} GLORIA hurt: I'm not saying anything. I just thought it'd be a nice surprise, that's all.
+GLORIA neutral: Remy. Be honest with me. Am I being too much?
+> Remy looks at {his} mom, and then at you, and then back at the crackers.
+?12 "Am I being too much?" Gloria says. Remy's still looking at the crackers. What do you do?
+* "A little. It's mostly the labels." <honest>
+  ~ a little, but we love having you | a little, and i'm grateful too | honestly a little, but thank you | kind of, but we love you | a tiny bit
+  = candor 3, perspective 2; gloria -1, remy +2; +took_it, +a_little
+  GLORIA hurt: A little. Okay.
+  > She peels the label off the silverware drawer. She does it really slowly.
+  # You told her the truth, and you even told her which part. It still hurt. But Remy didn't have to be the one to say it.
+* "No. I haven't seen the back of that drawer in six years." <lie>
+  ~ of course not | not at all, we love it | don't be silly | no way, we love having you | you've been such a lifesaver
+  = calm 2; gloria +1; +lifesaver
+  GLORIA happy: See? I'm a lifesaver.
+  > She gets out more labels.
+  # You were being nice, and the drawer thing's even true. But she asked, and you told her no, so she's going to keep going.
+* "Go ahead, Remy. Tell her what you told me last night." <confront>
+  ~ remy, you said she was too much | tell your mother the truth | say what you said to me | remy was just complaining about this
+  = candor 1; remy -3, gloria -3; +outed
+  [REMY sit]
+  REMY afraid: I said I was tired! That's all I said! I said I was really, really tired!
+  > Gloria looks at Remy. She can tell that's not the whole story.
+  # You'd win this one. But Remy told you that in private, and next time {he} might not tell you.
+* "You got up at five to label our drawers, Gloria." <joke>
+  ~ you labeled everything at five in the morning | you're a lot, and you matched all our lids | yes, but the lids look amazing | you're a lot, and i love it | oh, you're a lot | you're too much, and the lids are incredible
+  = candor 3, calm 3; gloria +2, remy +3; +took_it
+  YOU: And you matched every single lid we own.
+  [show crackers table]
+  [REMY sit]
+  > Remy puts the crackers down.
+  GLORIA surprised: Well, okay! Thank you for being honest with me.
+  # That was a yes, and it was kind of a thank-you, too. She's smiling. And Remy didn't have to choose between you and {his} mom.
+*! Don't say anything. See what {he} does. <wait>
+  ~ i wait for remy | let {him} answer | i look at remy | stay out of it
+  = perspective 1, calm 1; remy -2; +froze
+  [REMY sit]
+  REMY nervous: You're... no, it's... you're both great. I'm gonna go check on Dot.
+  # So that's what Remy does when Gloria asks a question like that. {He}'s probably been doing it since {he} was a kid.
+--
+
+== crackers
+[REMY exit]
+[hide crackers]
+{!froze} > A minute later Remy's gone, and so are the crackers.
+[set hallway day]
+[REMY ground]
+[show crackers hand REMY]
+(close REMY)
+{!froze} > You find {him} sitting on the floor in the hallway with the box.
+{froze} > You find {him} sitting on the floor in the hallway with the crackers. {He} never did go check on Dot.
+{took_it} REMY relieved: Oh my god, thank you for answering her before. I never know what to say when she does that, I just like, freeze.
+{outed} REMY hurt: Why would you say that in front of her? I told you that in bed!
+{!took_it & !outed} REMY guilty: I know, I know, I was totally hiding. I'm sorry.
+SPARE REMY
+rude hurt: Okay. Wow.
+huh confused: What?
+nice tired: Thanks. Shh, though, she'll hear you.
+ask tired: I don't know. She's just always been like this.
+joke amused: Stop, she can hear everything.
+off confused: What? Are you okay?
+quiet nervous: What? Did she say something?
+--
+{!outed} ?type It's just you and Remy out here, and {his} mom's staying two more days. What do you say?
+* "She labeled the salt, Remy. The salt." <blame>
+  ~ your mom is out of control | she's driving me insane | you have to do something about her | she's impossible | your mother is a nightmare
+  = candor 1, calm 1; remy -2; +your_mom
+  REMY annoyed: She got up at five in the morning and cleaned our oven!
+  # You figured you'd laugh about it together. But {he}'s allowed to say that about {his} mom, and you're kind of not. Now {he} has to stick up for her.
+* "Was she always like this? Like, when you were a kid?" <ask>
+  ~ what was she like when you were little | has she always done this | where does this come from | did she do this when you were a kid
+  = perspective 3, calm 2; remy +2; +asked_why
+  REMY thoughtful: Kinda, yeah. Like when my dad had to work on Christmas, she'd be up all night cleaning out the garage.
+  # You asked about her instead of complaining about her, so {he} didn't have to stick up for her. So she cleans when somebody's not there.
+* "She leaves Tuesday. We can do Tuesday." <withdraw>
+  ~ it doesn't matter | let's just get through it | two more days | whatever, it's almost over | it's fine, she leaves tuesday
+  = calm 2; remy +0; +tuesday
+  REMY relieved: Yeah. She leaves Tuesday.
+  # That gets you to Tuesday. But she's coming back for Easter, and you'll both be out here in the hallway again.
+* "Are there any crackers left?" <stay>
+  ~ give me some crackers | scoot over | i sit down next to {him} | is there room for me | can i hide with you | i sit down and eat a cracker
+  = calm 3, perspective 3; remy +3; +looked_up
+  > You sit down next to {him}, and {he} hands you the box.
+  REMY ashamed: I read that whole box like twice. There's a maze on the back.
+  > You do the maze. It takes about a minute.
+  REMY tired: Okay. Okay, I'm going back in there with you.
+  # {He} knows {he} left you in there, and you didn't make {him} say it again. You did a maze, and {he} got up on {his} own.
+--
+{outed} ?type "I told you that in bed," {he} says. What do you say?
+* "Are there any crackers left?" <stay>
+  ~ give me some crackers | scoot over | i sit down next to {him} | is there room for me | can i hide with you | i sit down and eat a cracker
+  = calm 1; remy -1
+  > {He} holds the box out, and {he} doesn't look at you. It's empty.
+  # Any other day that would've worked. But you just told {his} mom something {he} told you in bed.
+* "She leaves Tuesday. We'll laugh about this on Wednesday." <minimize>
+  ~ it doesn't matter | let's just get through it | two more days | whatever, it's almost over | it's not that big a deal
+  = calm 1, candor 1; remy -1; +tuesday
+  REMY cold: Yeah. She leaves Tuesday.
+  # You might, someday. But {he}'s not mad about Tuesday. {He}'s wondering what else you'd tell people.
+* "I panicked. I didn't know what to say to her, so I gave her you." <defend>
+  ~ i didn't know what to say | she put me on the spot | i was nervous | i froze too, okay
+  = candor 3, perspective 1; remy +1
+  REMY hurt: Yeah. You did.
+  # That's what happened, and it's pretty honest. It's still mostly about you, though.
+* "I'm sorry she's mad. I'll go fix it with her." <fix>
+  ~ i'll go talk to her | i'll tell her it was my fault | let me go explain it to her | i'll go smooth it over
+  = calm 1, candor 1; remy +0
+  > "Please don't," {he} says, really fast.
+  # You'd mean well in there, too. But {he}'s not sitting out here because of {his} mom. {He}'s sitting out here because of what you told her.
+* "Oh my god. I'm so sorry. That was so shitty." <apologize>
+  ~ sorry, i shouldn't have said that in front of her | i shouldn't have outed you | that's on me, you told me that in private | i put you on the spot, i'm sorry
+  = candor 3, perspective 3; remy +3
+  REMY tired: Okay. Thank you. I'm gonna be hearing about it till like August.
+  # You said what it was, and you didn't explain it. {He} needs to know {he} can still tell you stuff.
+--
+
+== hook
+[set kitchen day]
+{looked_up} > You go back in together.
+{!looked_up} > You go back in by yourself.
+> The toaster's over by the window now. Before lunch you told her why it goes next to the stove. She had three reasons why it doesn't.
+{!pushed} [show phone hand GLORIA]
+{!pushed} > Gloria's on the phone. Arthur can't figure out which knob turns on the oven.
+{!pushed} GLORIA annoyed: It's the one on the left, Arthur. No, the left one. No, your other left!
+{pushed} [show pan hand GLORIA]
+{pushed} [show phone counter]
+{pushed} > Gloria's washing a pan that's already clean. Her phone rings, and she lets it ring. It's her husband, Arthur.
+{lifesaver} > There are six more labels in here than there were ten minutes ago.
+{a_little} > The silverware drawer doesn't have a label on it anymore.
+{outed} > Gloria sees you, and she turns around and faces the wall.
+> Out in the yard, your daughter, Dot, starts coughing, and she doesn't stop.
+{knows_where} [show inhaler hand]
+{knows_where} > You go straight to the high cupboard. You're out the door with her inhaler in ten seconds.
+{saw_hook & !knows_where} > You look at the hook by the door, where her inhaler goes. It's still empty. You meant to ask about that.
+{!saw_hook} > Dot has asthma. You go to grab her inhaler off the hook by the door, and it's not there.
+{!knows_where & !outed} GLORIA proud: Oh, the inhaler? I put it up here, in the high cupboard, so Dot can't get at it.
+{!knows_where & outed} GLORIA cold: It's in the high cupboard, so Dot can't get at it. I was only trying to help.
+{!knows_where} > It takes her almost a minute to find it.
+[hide phone]
+[hide pan]
+[show inhaler hand GLORIA]
+{!pushed} > Dot takes two puffs, and she's okay. Then Gloria takes the inhaler, gets up on the step stool, and starts to put it back in the high cupboard.
+{pushed} > Dot takes two puffs, and she's okay. Gloria doesn't say a word. She takes the inhaler, gets up on the step stool, and starts to put it back in the high cupboard.
+GUT yell | say it nicely | let it go | fix it later
+?key She's putting it back up high, where Dot can't reach it. What do you do?
+* "Dot has to be able to reach it, Gloria." <inform>
+  ~ she's got to be able to reach it herself | the doctor said to keep it where she can get it | it's low so anybody can get it fast | we keep it there for a reason
+  = calm 2, limits 2; gloria +0; +debate
+  GLORIA annoyed: She's seven! What does she need to be grabbing medicine for?
+  [hide inhaler]
+  > She shuts the cupboard.
+  # That's the reason, and it's a really good one. But it's like with the toaster. When you give Gloria a reason, she's got one, too.
+* "It has to stay on the hook, Gloria." <boundary>
+  ~ no, that stays by the door | the inhaler doesn't move | put it back on the hook please | that's the one thing you can't move | no, leave it on the hook
+  = limits 3, calm 2, candor 1; gloria -1; +on_hook, +limit_set
+  {looked_up} REMY calm: It stays on the hook, Mom.
+  GLORIA hurt: Well! I was only trying to help.
+  [show inhaler wall]
+  > She climbs down and hangs it back up. She doesn't look at you.
+  # That was one sentence, and you didn't say sorry before it or after it. She didn't like it. It's on the hook, though.
+* "Could you put that back on the hook, if it's no trouble?" <appease>
+  ~ sorry, it's just that we usually keep it there | whatever's easiest, but maybe the hook | no big deal, only if you don't mind | could you maybe put it back
+  = calm 1, candor 1; gloria +1; +asked_nice
+  GLORIA neutral: Oh, no, it's no trouble. It's fine up here.
+  [hide inhaler]
+  # You were so nice about it that she didn't even notice you were asking for something.
+* "What if this was two in the morning, Gloria?" <escalate>
+  ~ are you crazy, where is it | how could you move her inhaler | don't touch our stuff | she needs that to breathe | you can't just move stuff
+  = limits 2; gloria -3; +on_hook, +yelled
+  > It comes out really loud. You didn't know you were that scared.
+  GLORIA afraid: Well, I was trying to help! I put it up high so she'd be safe!
+  [show inhaler wall]
+  > She hangs it on the hook, and her hands are shaking.
+  # That's exactly the right question. But you yelled it, so what she's going to remember is the yelling.
+* Let her. Move it back to the hook after lunch. <withdraw>
+  ~ i fix it later when she's not looking | quietly put it back | wait until she leaves the room | just put it back myself
+  = calm 1; gloria +0; +sneaky
+  [hide inhaler]
+  > By three o'clock it's back in the high cupboard. Now it has a label.
+  # That worked for about two hours. She doesn't know it was you, so she thinks somebody keeps leaving it out.
+--
+{!on_hook} -> done
+
+== quiet
+{limit_set} > Then it gets really quiet. She folds a dish towel. She folds it again.
+{yelled} > Then it gets really quiet. You can hear Remy outside with Dot.
+GLORIA cold: Well. I just won't touch anything, then.
+{!yelled} ? "I just won't touch anything, then," she says. What do you say?
+* "I only said the hook, Gloria." <defend>
+  ~ you can touch whatever you want, it's only the inhaler | that's not what i said | i didn't say that | don't be like that | i only said the inhaler | that's not fair
+  = candor 2, calm 1; gloria -1; +not_what_i_said
+  GLORIA cold: Well, that's how it sounded.
+  # That's all you said, and it's fair. But she's not mad about the inhaler. She got up at five and nobody needed her to.
+* "Don't say that. I was hoping you'd get to the garage." <lie>
+  ~ you can touch everything else | i need you to do the garage | please keep going, just not the inhaler | the garage really needs you
+  = calm 3, limits 2, perspective 1; gloria +3; +garage_ok
+  GLORIA suspicious: I've seen that garage.
+  > She's still kind of mad. But she's already looking at the back door.
+  # You were not hoping that. But you didn't take back the hook, and you gave her something to be good at. She's never going to know.
+* "Okay. The cupboard's fine." <appease>
+  ~ never mind, leave it up there | it's not a big deal | forget it, wherever's easiest | put it wherever you want | you know what, whatever you think
+  = calm 1; gloria +1; -on_hook, -limit_set, +took_back
+  GLORIA proud: It's just safer up here, honey.
+  [hide inhaler]
+  > It goes back in the high cupboard.
+  # You had it. It got quiet for ten seconds, and you gave it back.
+* "I'm sorry. I'm so tired, that came out wrong." <apologize>
+  ~ sorry, i didn't mean anything by it | don't mind me, long week | i didn't mean to snap | sorry, i'm just really tired
+  = calm 2; gloria +1; +just_tired
+  GLORIA warm: Of course you're tired, honey. You don't have a system in here.
+  > She goes and gets the label maker.
+  # It came out fine. There was nothing to be sorry for, and now she's helping you again. At least it's still on the hook. For now.
+* "Will you show me how you did the lids?" <ask>
+  ~ how did you do the lids | teach me the lids | how'd you match them all up | you're so good at this, show me
+  = calm 3, perspective 2; gloria +2; +lids_lesson
+  GLORIA proud: Well. You have to start with the big ones.
+  # She got to be the one who knows something. It's going to be a long lesson, and you kind of have to stay for it.
+--
+{yelled} ? "I just won't touch anything, then," she says. Her hands are still shaking. What do you say?
+* "You're right, I'm sorry. Put it wherever you think." <appease>
+  ~ never mind, leave it up there | it's not a big deal | forget it, wherever's easiest | put it wherever you want | you know what, whatever you think
+  = calm 1; gloria +1; -on_hook, -limit_set, +took_back
+  GLORIA proud: It's just safer up here, honey.
+  [hide inhaler]
+  > It goes back in the high cupboard.
+  # You were sorry about the yelling, so you gave her the hook. Those were two different things.
+* "I'm sorry I yelled. I meant it, though." <apologize>
+  ~ i shouldn't have yelled, but it stays there | sorry i yelled at you, but it can't move | i'm sorry, and it stays on the hook
+  = candor 3, limits 2, calm 1; gloria +4; +limit_set
+  GLORIA hurt: You scared me.
+  YOU: I know. I got scared, too.
+  # You're sorry about the yelling, and not about the hook. You said them apart, so she could tell which was which.
+* "I didn't say that. I only said the hook." <defend>
+  ~ that's not what i said | i didn't say that | don't be like that | i only said the inhaler | that's not fair
+  = candor 2; gloria -1; +not_what_i_said
+  GLORIA cold: Well, that's how it sounded.
+  # It's not what you said. But it's how you said it, and you both know that.
+* "I got scared. I'm sorry, Gloria." <apologize>
+  ~ i got scared | i was scared, i'm sorry i yelled | i was so scared for her | that really scared me
+  = candor 3, calm 2; gloria +3; +just_scared
+  GLORIA hurt: You scared me.
+  # That's where the yelling came from, and now she knows. You didn't say anything about the hook, so you'll have to hope.
+--
+
+== done
+{outed} -> trash
+{on_hook & gloria>=1} -> leave_it
+{gloria>=0} -> better
+-> trash
+
+== leave_it
+[set kitchen evening]
+[remember talked_to_arthur]
+[REMY lean]
+[GLORIA enter]
+[music tender]
+[show phone hand GLORIA]
+> It's five o'clock, and Arthur's calling for the sixth time today.
+GLORIA warm: No, Tuesday, Arthur. I'm coming home Tuesday. I know. I know you do.
+GLORIA embarrassed: Forty-one years, and he's never called me this much. I should go away more often!
+{looked_up} REMY warm: Mom, come on, just sit down for a second. I'll do the counter.
+{garage_ok} > You can park in the garage now. You didn't know that was possible.
+{just_tired} > There's a label on the medicine cabinet now. There's a label on everything in the medicine cabinet.
+{lids_lesson} > You know a lot about lids now. You also know about her sister, her hip, and a man named Lou.
+{just_scared} > She's checked the hook four times. It's still on there.
+{asked_why} > You make her a cup of tea. She says it's terrible, and she drinks the whole thing.
+[hide phone]
+[show phone hand REMY]
+> She hands Remy the phone, and Remy walks around the yard with it for twenty minutes. It's all about a lawnmower.
+{saw_chart} > On Dot's chore chart, she's crossed out "properly" and drawn a star next to it.
+LATER: She goes home on Tuesday. After she's gone, you notice a new label on the hook by the door. It says, "leave it."
+END She left the hook alone
+
+== better
+[set porch day]
+[remember missed_arthur]
+[GLORIA exit]
+> Gloria goes home on Tuesday, with all your good knives in her suitcase. She's going to get them sharpened for you. She didn't ask.
+REMY tired: That went okay, right? I feel like that went okay.
+> {His} phone's ringing. It's {his} dad. {He} says {he}'ll call him back.
+{tuesday} > You two have been whispering "Tuesday" at each other for two days.
+{your_mom} > {He} doesn't look at you when {he} says it.
+{sneaky} > You moved the inhaler back to the hook four times. She moved it back to the cupboard four times. Nobody ever said a word about it.
+{asked_nice} > You asked her nicely about the inhaler two more times. She thinks it's sweet how much you worry.
+{debate} > "She's seven," Gloria kept saying, every time anybody went near that cupboard.
+{took_back} > You keep thinking about how you had that inhaler on the hook for about ten seconds.
+{!on_hook} [show inhaler hand]
+{!on_hook} > You go get it out of the high cupboard, and you hang it back up.
+{!on_hook} [hide inhaler]
+{on_hook} LATER: A week later a box comes in the mail. The knives are so sharp that Remy cuts {himself} on a tomato. There's a label on the box. It says, "careful."
+{!on_hook} LATER: On Thursday she calls to ask about Dot's cough. "And the inhaler's still up high?" she says. "Yep," you say. You're looking right at it, and it's on the hook.
+END It went okay
+
+== trash
+[set porch day]
+[remember missed_arthur]
+[GLORIA exit]
+> Gloria goes home a day early. She says Arthur can't figure out the oven.
+REMY sad: She was crying in the driveway, and I was like, are you okay? And she said it was allergies.
+> It's February. Nobody has allergies in February.
+{yelled} > You keep thinking about how her hands were shaking.
+{outed} > You keep thinking about how she looked at Remy when you said, "Tell her what you told me last night."
+{not_what_i_said & !yelled} > You keep thinking about how fast she folded that dish towel.
+{!on_hook} [show inhaler hand]
+{!on_hook} > The inhaler's still in the high cupboard. You put it back on the hook.
+{!on_hook} [hide inhaler]
+{mugs} LATER: A couple of days later you go to get a mug. She put them all back over the garbage before she left, because you said you liked them there.
+{!mugs} LATER: A couple of days later you go to get a mug. She put them all back over the garbage before she left, and she took the labels off everything.
+END She put the mugs back

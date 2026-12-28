@@ -1,0 +1,288 @@
+title: We Should Talk
+id: we-should-talk
+region: striatum
+role: date
+level: 1
+minutes: 5
+skills: candor, limits, courage, calm
+cast: date(Taylor: coat)
+set: kitchen, evening
+notes: Somebody you love breaks up with you.
+whatif: In this one, you've been with Taylor for a year.
+logline: You're making dinner. Taylor just got here, and {he} hasn't taken {his} coat off.
+before: You and Taylor have been together for a year. {He}'s got a key to your place and half of your closet. In October you bought two plane tickets to Denver, and you're leaving in two weeks. As far as you know, everything's good.
+goal: You want things to stay the way they are.
+principle: You can't talk somebody into it
+why: Right after somebody leaves, wanting them back works a lot like a craving. It's strongest in the first few days, and you'd say anything to make it stop. If you beg, or they feel bad enough, you might even get a yes. It just doesn't last, and then you have to do it all over again.
+takeaway: If {he}'s only staying because you're sad, {he}'s still leaving.
+mission: Is there somebody you keep looking up online? Don't check until tomorrow night.
+ifthen: When I want to text them in the middle of the night | I will put my phone in another room and text a friend in the morning
+help: 988
+---
+
+== start
+[DATE stand]
+DATE nervous: Hey. Um, can you turn the stove off for a second? We should talk.
+SPARE DATE
+rude hurt: Okay. I probably deserve that.
+huh confused: Sorry, what?
+nice sad: Don't be nice to me right now.
+ask sad: I don't know. I really don't.
+joke nervous: Please don't be funny right now.
+off confused: What? What are you talking about?
+quiet nervous: Can you say something? Please?
+--
+> Taylor let {himself} in with {his} key. {He} didn't kiss you hello. {He} keeps starting to say something, and then {he} doesn't. {His} coat's still on. The pasta needs four more minutes.
+{did_the_kind_exit} > You know that voice. It's the one you used on Sasha, at that coffee shop.
+? "We should talk," {he} says, and {he}'s still got {his} coat on. What do you say?
+* "Is it your mom?" <ask>
+  ~ is your mom okay | did something happen to your mom | is it about your mom | oh no, is it your mom
+  = empathy 3
+  DATE crying: No, no, she's fine, everybody's fine, it's just us. I don't think I can do this anymore.
+  # You were worried about {him}, and that was sweet. So now {he} has to tell you nobody's sick, and it's the two of you.
+* "Okay, stove's off. What's going on?" <ask>
+  ~ what's up | okay, I'm listening | sure, what do you want to talk about | tell me what's wrong
+  = calm 3, empathy 1; +circled
+  DATE nervous: Okay. So, um. You know how I've been kind of tired lately?
+  > {He} talks about being tired for eleven minutes. You ask {him} if {he}'s sick.
+  DATE crying: No, I'm... I'm trying to break up with you. I'm so bad at this.
+  # You turned off the stove and you listened. But {he} came in here with something {he} couldn't say, and you left {him} to say it alone.
+* "What, are you breaking up with me?" <joke>
+  ~ are you dumping me | is this a breakup | lol are you breaking up with me | just tell me, is it over | is it us
+  = courage 3, candor 2; +joked
+  > You're kidding. {He} doesn't laugh.
+  DATE crying: Yeah. I'm, um. Yeah. I'm so sorry.
+  # You were joking, and it was still the right question. {He} couldn't get it out, and you got it out for {him} in ten seconds.
+* "You didn't take your coat off." <honest>
+  ~ can you sit down first | take your coat off | you're kind of scaring me | let's sit down and talk
+  = candor 2, perspective 1; +sit
+  DATE crying: I can't. If I stay, I'm not gonna be able to say it. I can't do this anymore. Us.
+  # You saw the coat, and you knew something was up. But that's the part you said, so {he} still had to say the rest of it by {himself}.
+--
+{joked} > You're still kind of smiling. Your face hasn't caught up yet.
+{circled} > The pasta's one big lump now.
+{sit} > You're the one who sits down.
+DATE crying: I love you, I do, I just don't think I'm in love with you. And I've been trying to be for, like, a really long time.
+? "I've been trying for a really long time," {he} says. What do you say?
+* "Trying how?" <ask>
+  ~ what do you mean, trying | how were you trying | what did you have to try to do | trying to do what
+  = courage 2, candor 1; +trying
+  DATE ashamed: Like, you'd text me, and I'd be like, okay, be happy about this.
+  # You really wanted to know, and {he} told you. But you're going to hear that every time your phone buzzes, and it doesn't help you with one single thing.
+* "Thank you for telling me." <validate>
+  ~ thanks for being honest | I appreciate you telling me | okay, I get it | thank you for saying it to my face
+  = calm 2; +thanks
+  DATE relieved: You're being so nice about this.
+  # That's what you'd say to somebody at work. You're not okay, and you've got about a hundred questions. Now {he} thinks it's going fine.
+* "Since when?" <ask>
+  ~ since when | how long have you felt like this | when did this start | how long have you known
+  = courage 3, candor 2; +long
+  DATE ashamed: Since, like, July.
+  # You'd have been lying there for weeks trying to figure that out. It hurts, but now you know, and you heard it from {him}.
+* "We're going to Denver in two weeks." <deflect>
+  ~ what about denver | we have plane tickets | we just booked a trip | but we have plans
+  = candor 3
+  DATE sad: I know. You should still go, though, take Dev or somebody.
+  # Your head went right to the plane tickets, because the other thing was too big. That's what shock is like.
+--
+{thanks} > {He} looks like {he} can breathe again. You can't, really.
+{trying} > You think about every text you've sent {him} this year.
+{thanks} -> closet
+{trying} -> closet
+{!long} DATE ashamed: I think I've known since July.
+> You bought the tickets to Denver in October. {He} sat right next to you and picked the window seat. Your face is getting hot.
+DATE crying: I almost told you like ten times. And then you'd do something nice, and I'd be like, okay, one more week.
+? {He}'s known since July, and in October {he} let you buy two plane tickets. What do you say?
+* "How many weeks was that?" <ask>
+  ~ how many times did you do that | so how many of those were there | how many one more weeks was it | what do you mean, one more week
+  = candor 1; +counted
+  DATE ashamed: I don't know. All of them?
+  # Anybody would want to know. But now you're going to go back through every nice thing you did since July, and you'll wonder which ones bought you a week.
+* "You should've told me in July." <confront>
+  ~ you've known this whole time | why didn't you tell me sooner | when were you going to tell me | I'm so mad at you right now
+  = candor 2, courage 2
+  DATE hurt: I was trying to make it work! I didn't wanna hurt you if I didn't have to.
+  YOU: You still should've told me.
+  # You're mad, and you said what about. {He} had an answer for that one, though. {He}'s been working on it since July.
+* "Okay, then go." <withdraw>
+  ~ get out | leave, please | I can't look at you right now | I don't wanna hear the rest of it | I don't want to talk about this, go
+  = limits 0, candor 0; date -2; +threw_out
+  DATE crying: Okay. Okay, I'm going.
+  # It's your kitchen, and you get to stop listening. But {he} was finally telling you something real. Now the part you'll both remember is "then go."
+* "You picked the window seat." <honest>
+  ~ you let me buy the tickets | you sat there and picked a seat | you were gonna let me go to denver | you watched me buy them
+  = candor 3, courage 2
+  DATE crying: I know. I know I did.
+  # You didn't tell {him} what {he} should've done. You said one thing {he} did, and {he} sat right there and did it. There's no answer for that.
+--
+{threw_out} > {He} gets as far as the door. Then {he} turns around.
+{counted} > You're still trying to do the math.
+> {He} looks at your face, and {he} starts crying all over again.
+-> new_years
+
+== closet
+[remember closet]
+DATE nervous: I should get some of my stuff. Just, like, for tonight.
+[set bedroom evening]
+[DATE stand]
+> Half of your closet is {hisp}, so you follow {him} back there. {He} starts taking stuff off the hangers, and then {he} stops. There's a box in the back with {his} name on it.
+[show gift hand DATE]
+DATE sad: Is this for me?
+> It's {his} Christmas present, gloves and a hat for Denver. You tell {him} you got it in October, right after you bought the plane tickets and {he} picked the window seat.
+DATE ashamed: I already knew. In October. I've known since, like, July.
+? {He}'s known since July, and {he}'s holding the Christmas present you got {him} in October. What do you say?
+* "It's just gloves. It's not a big deal." <minimize>
+  ~ it's nothing | don't worry about it | they were on sale | it's just a hat and some gloves
+  = calm 2; +just_gloves
+  > {He} nods. {He}'s holding it with both hands, like it's a really big deal.
+  # It got you through the next ten seconds. It isn't true, though. You went to three stores.
+* "You let me buy you gloves." <honest>
+  ~ you let me buy all this | you were standing right there in october | you let me plan the whole trip | you let me get you a present
+  = candor 3, courage 2; +let_me
+  DATE crying: I know. I know I did.
+  # You didn't tell {him} what {he} should've done. You said one thing that happened, and {he}'s standing there holding it. There's no answer for that.
+* "Keep it. It's still gonna get cold." <comfort>
+  ~ take it, it's yours | you should have it | open it | it's for you, take it home
+  = calm 1, candor 1; date +1; +kept_it
+  DATE sad: Don't be nice to me right now.
+  # That's really generous, and you meant it. But {he} can't stand doing this to you, and you just made it harder. That's when people start saying maybe.
+* "Can you put it back, please?" <boundary>
+  ~ put that back | don't open it | leave it there | don't touch that
+  = limits 3, calm 1; +put_back
+  > {He} puts it back exactly where it was. {He} shuts the closet door really slowly.
+  # You get to say that. It's your closet, and you don't have to do that part tonight, too.
+--
+{put_back} [hide gift]
+{!put_back} [DATE sit]
+{just_gloves} > {He} sits down on your bed with the box on {his} lap. {He} doesn't open it.
+{let_me} > {He} tries to give it back to you, and you don't take it. So {he} sits down on your bed with it.
+{kept_it} > {He} sits down on your bed and puts the hat on. It still has the tag. {He} takes it off again.
+{put_back} > You both stand there and look at the closet door.
+
+== new_years
+DATE crying: I hate this, I hate doing this to you.
+DATE pleading: Maybe I'm wrong, I don't know. What if we just try till New Year's?
+GUT say yes | say no | hold on to {him} | walk out
+?key "What if we just try till New Year's?" {he} says. {He}'s crying. What do you say?
+* "Do you want that, or do you just feel bad?" <ask>
+  ~ are you only saying that because I'm sad | do you really mean that | is that what you actually want | are you just saying that
+  = candor 3, courage 2
+  > {He} opens {his} mouth, and then {he} closes it.
+  DATE ashamed: I just feel so bad.
+  # You asked, and {he} told you the truth, even if it took {him} a second. That's not a yes, and now you've both heard it.
+* "Go home and sleep on it, and call me tomorrow if you still mean it." <boundary>
+  ~ think about it and tell me tomorrow | let's talk tomorrow | don't decide tonight | take a day and call me
+  = calm 2, limits 2; +wait
+  DATE relieved: Okay, yeah, that's smart. I'll call you tomorrow.
+  # It sounds so grown-up. But {he}'s been putting this off since July, and you gave {him} one more day. And you're the one who's going to be watching the phone.
+* "Okay. Till New Year's." <comply>
+  ~ yes please | okay, let's try | I want to try | please stay | yes, but you have to be honest with me
+  = limits 0, candor 0; date +2; +stay
+  DATE relieved: Okay. Okay, good.
+  > {He} puts {his} head on your shoulder. {He} never took {his} coat off.
+  # It's the only thing you wanted to hear all night. But {he} just told you how that works. It's one more week, and then one more week.
+* "No, cause then we're just doing this again on New Year's." <refuse>
+  ~ no, I don't want that | no, you've made up your mind | I can't do that | that'll just make it worse | no, just go
+  = limits 3, courage 3, candor 2
+  DATE hurt: So you don't even wanna try?
+  YOU: I do. You don't.
+  # You wanted to say yes so bad. But {he}'s been trying since July, and three more weeks wasn't going to do it.
+--
+{stay} -> newyears
+{wait} -> phone
+
+== door
+{closet} [set kitchen evening]
+[DATE stand]
+[show keys counter]
+{!closet} > {He} takes your key off of {his} key ring. {He} puts it down on the counter.
+{closet} > {He}'s got a bag full of clothes over {his} shoulder. {He} takes your key off of {his} key ring, and {he} puts it down on the counter.
+DATE sad: Are you gonna be okay?
+? {He}'s got {his} hand on the door, and {he}'s waiting for you to say something. What do you say?
+* "No, not really. But you should go." <honest>
+  ~ no, but go anyway | not really, please just go | no I won't be, but you have to leave | I'm a mess, but go
+  = candor 3, limits 1
+  DATE crying: Okay. Yeah. Okay.
+  # You told {him} the truth, and you didn't make it {his} job to fix. {He}'s going to think about it all the way home, though.
+* "Keep your ticket to Denver. It's yours." <invite>
+  ~ you should still go to denver | your ticket's yours, use it | come to denver anyway, as friends | you can still have your seat
+  = empathy 1, limits 0; date +1; +ticket
+  DATE surprised: Really? Are you sure?
+  # That was really generous. But {he} picked the window seat, and you've got the one right next to it.
+* Go open the door for {him}. Don't say anything. <withdraw>
+  ~ I hold the door open | I open the door and wait | walk {him} out without a word | I don't answer, I get the door
+  = calm 2
+  > {He} stands there a little longer than {he} needs to. Then {he} goes.
+  # You didn't have anything left to say, and that's allowed. But {he} asked you a question. {He}'s going to think you hate {him}.
+* "Yeah, I'll be okay. You can go." <lie>
+  ~ I'll be fine | go, it's okay | I'm okay, just go | don't worry about me
+  = calm 3, limits 2; date +1
+  > {He} nods. {He} looks around your kitchen one more time.
+  # It isn't true yet. But {he} couldn't leave until you said it, and you really needed {him} to leave.
+--
+[DATE exit]
+[set bedroom night]
+{!closet} > It's 1:14 in the morning. You typed, "i miss you," and your thumb's right on top of the button.
+{closet} > It's 1:14 in the morning. Half of your closet's just hangers. You typed, "i miss you," and your thumb's right on top of the button.
+HOLD 9 Can you not send it? | You put the phone down. | You sent it. | Send it
+held:
+  = calm 3, limits 1
+  > You put the phone in the kitchen drawer and get back in bed.
+  # It doesn't feel like you won anything. But the first night's the worst one, and you didn't make it start over.
+left:
+  = calm 1; +sent
+  [sound buzz]
+  > Three dots. Then nothing. Then, at 1:40: "please don't. i'm sorry."
+  # Pretty much everybody's done it. It just means you got told no twice, and tomorrow night you'll want to do it again.
+--
+{ticket} -> plane
+{threw_out} -> last
+
+== denver
+[light morning]
+> In the morning you text Dev, your oldest friend. He's at your door in twenty minutes with donuts, and he doesn't ask you anything.
+{sent} > Then he takes your phone and puts it in his back pocket.
+{!closet} LATER: On the twentieth, you and Dev fly to Denver. He gets the window seat, and he's asleep before you take off.
+{closet & !kept_it} LATER: On the twentieth, you and Dev fly to Denver. He gets the window seat, and the hat and the gloves. He looks great in the hat.
+{kept_it} LATER: On the twentieth, you and Dev fly to Denver. He gets the window seat. It's freezing, and neither of you brought any gloves.
+END Dev got the window seat
+
+== plane
+[set waitingroom morning]
+{!kept_it} > It's the twentieth. You're at the gate, and the first thing you see is the coat.
+{kept_it} > It's the twentieth. You're at the gate, and the first thing you see is the hat.
+[DATE enter]
+DATE nervous: Hey. Um, so I guess I've got the window.
+> It's two hours and forty minutes to Denver. You've got the middle.
+END You both went to Denver
+
+== last
+[light morning]
+> You didn't sleep. {He} was in the middle of telling you something, and you said, "Then go." You keep wondering what the rest of it was.
+[sound buzz]
+> It's Taylor. You grab the phone so fast that you drop it. It says, "left your sweater w the guy downstairs." That's all it says.
+END It ended on that
+
+== phone
+[DATE exit]
+[set livingroom night]
+> {He} doesn't call the next day. {He} doesn't call the day after that, either. You take your phone into the bathroom with you.
+[sound buzz]
+> On the third night it buzzes. "i'm so sorry. i think you know."
+> You did know. You've known for three days.
+END You waited by the phone
+
+== newyears
+[DATE exit]
+> {He}'s really, really nice to you for three weeks. {He} does the dishes. {He} laughs at everything. You quit asking {him} if {he}'s okay, because you don't want to know.
+{!closet} > Denver was pretty. {He} slept the whole way there and the whole way back.
+{closet} > Denver was pretty. {He} wore the gloves the whole time, even in the airport. {He} told you they were perfect about ten times.
+[set livingroom night]
+[show crowd back]
+[show balloons right]
+[DATE stand]
+[sound crowd]
+> It's New Year's Eve, at Dev's place. Everybody's yelling at the TV. "Ten! Nine! Eight!"
+> You look at {him}, and {he}'s already looking at you. You're the only two people in the room who aren't counting.
+DATE crying: Happy New Year.
+END You got till New Year's

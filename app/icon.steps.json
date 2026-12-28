@@ -1,0 +1,1 @@
+[{"size": [1024, 1024, 1]}, {"js": "S.seen.intro=S.seen.open=S.seen.adult=true;S.set.voice=false;unlock();engine.auto=false;engine.setQuality('high');seedSave(60);app.hub();1", "wait": 3200}, {"js": "document.getElementById('ui').style.display='none';getBrain().autoSpin=false;engine.view.setShift(0);engine.view.tDist=9.1;engine.view.tRise=0.3;1", "wait": 2500, "shot": "icon1"}]

@@ -1,0 +1,303 @@
+title: The Nightmare
+id: the-nightmare
+region: brainstem
+role: parent
+level: 2
+minutes: 5
+skills: calm, empathy, notice, limits
+cast: dot
+set: kidroom, night
+notes: none
+logline: It's 1:20 in the morning, and your daughter's screaming. She says there's a horse in her closet, and it has hands.
+before: Dot is your daughter, and she's seven. She gets nightmares sometimes, but as far as you know she hasn't had one in a few weeks. It's a school night, and you've got a big meeting at nine in the morning.
+goal: You want her to stop being scared, and you want everybody to get some sleep.
+caution: Threatening or punishing a kid for waking you up usually isn't the best way to handle a nightmare. She was asleep, so she couldn't help it, and next time she might be too scared to come get you. What works better is calming yourself down first, and then listening for a minute. You can still get tough with her in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll want to tell her it's not real and she needs to go back to sleep. She can't yet. Get her calm first, and then you can still say goodnight and mean it.
+easy: You lean easygoing, so you'll probably end up in her bed until morning. That's fine sometimes. But see if you can stay with her for a little while and still sleep in your own bed.
+away: You lean hands-off, so you'll want to say "it was just a dream" and go back to bed. Sit down for five minutes first. It'll go faster than you think.
+steady: You're good at this part. Just remember it's one in the morning and you're scared too, so slow your own breathing down before you try to help with hers.
+principle: Get calm first, then talk about the monster
+why: A scared kid can't really listen until her body settles down, and she gets a lot of that from you. In one study, five minutes of long, slow breaths out every day put people in a better mood (Balban, 2023). One bad night isn't a study, but breathing's free.
+takeaway: Nothing you said worked till you slowed down. Then she did too.
+mission: Tonight, sit next to somebody you love and breathe out longer than you breathe in, ten times. You don't have to explain it.
+ifthen: When someone wakes up scared | I'll slow my own breathing down before I say anything
+---
+
+== start
+SPARE DOT
+rude hurt: Don't be mean, it's the middle of the night.
+huh afraid: What? Was that you?
+nice nervous: Okay. But can you look at the closet?
+ask confused: I don't know! I was asleep!
+joke annoyed: It's not funny! It had hands!
+off confused: That's not about the horse.
+quiet nervous: {Parent}? Are you still there?
+--
+(wide)
+[DOT onbed]
+DOT afraid: There's a horse in the closet! It's got hands! It's got like people hands!
+> You're in her room before you're even awake. She's standing on her bed with her back to the wall, shaking, and the closet door's open a little.
+{style_strict} > A month ago you told her big girls stay in their own beds. You thought the nightmares stopped.
+{style_easy} > Last time it was a dream about a bee, and she slept in your bed for two weeks.
+{style_away} > Your partner, Remy, usually gets up with her. Remy's out of town, so it's you.
+{style_steady} > You've done this a bunch of times. It's never been a horse before.
+?9 She's screaming, and she won't take her eyes off that closet. What do you do?
+* Get up there and wrap the blanket around both of you. <comfort>
+  ~ I hug her | I hold her tight | come here | I pick her up | I get up there and hold her
+  = empathy 3, calm 2; dot +2; +held, ^easy
+  [DOT hug]
+  > She grabs onto you so hard it kind of hurts. She's looking right over your shoulder.
+  DOT afraid: It's still open! The door's still open!
+  # That helped, and she really needed it. She just can't stop looking at that door.
+* Go push the closet door shut. <fix>
+  ~ close the closet | I shut the closet door | I slam the closet | close it
+  = notice 3, calm 3, empathy 1; dot +2; ^steady
+  [sound door]
+  > It clicks.
+  DOT afraid: Is it closed? Like closed closed?
+  YOU: It's closed closed.
+  # That's the thing she was looking at. You didn't argue about the horse, you just shut the door on it.
+* "It was just a dream, you're in your room." <inform>
+  ~ you were just dreaming | there's no such thing | it was a bad dream | it's not real, sweetheart | it was just a dream, I'm right here
+  = calm 2, empathy 1; dot -1; +not_real, ^away
+  DOT crying: I know it was a dream! But it's in the closet!
+  # You're right, and she even knows you're right. She's still just as scared.
+* Turn on the big light. <act>
+  ~ I check the closet | look, it's empty | turn on the lights | I'll show you there's nothing there | I open the closet
+  = notice 1, calm 1; dot -2; +biglight, ^strict
+  > Now you can both see into the closet. There's a bathrobe on a hook, and for a second it scares you too.
+  DOT afraid: Close it! Close it, close it, close it!
+  # Most of the time that works great. But the closet was open, and you just showed her there really is something in there.
+*! Stand there and look at the closet. <wait>
+  ~ I just stand there | I look at the closet door | um | wait what
+  = calm 1, notice 1; dot -1; +stood
+  DOT afraid: You're looking at it! You see it too!
+  # It's one in the morning and she said there's a horse, so you looked. Anybody would. But now she thinks you see it.
+--
+
+== ribs
+(close DOT)
+{held} > You push it shut with your foot.
+{biglight} > You slam it and turn the light back off. Now you're both looking at the door.
+{not_real} > So you go push it shut.
+{stood} > You don't see anything. You push it shut anyway.
+{!held} [DOT hug]
+{!held} > She jumps at you and grabs on, and you end up sitting on the bed with her.
+{style_steady} DOT afraid: Do the breathing! Do the breathing!
+[sound heartbeat]
+> Her heart's going so fast. Yours is too.
+HOLD 10 She's got her head on your chest, and she can feel you breathing. Can you breathe out really slow for a minute? | You slowed down. | You're still breathing fast. | Stop
+held:
+  = calm 3, empathy 2; dot +2; +slow
+  > You do it about six times, and then she's doing it too. She doesn't even know she's doing it.
+  # You never told her to calm down. You just did it yourself, and she kind of followed you.
+left:
+  = calm 1, empathy 1; dot +0
+  > You keep telling her, "You're okay, you're okay, you're okay."
+  DOT anxious: Why are you breathing like that?
+  # It's a nice thing to say. But she can feel you breathing really fast, so she figures there's still something to be scared of.
+--
+[DOT sit]
+[music tender]
+{slow} > After a while she lets go of your shirt and sits up.
+{!slow} > It takes a long time, but she stops shaking.
+{far_dot} DOT sad: I didn't know if you were gonna come.
+{style_strict} DOT nervous: I know big girls stay in their own beds.
+> When you ran in here you tripped on something, right outside your bedroom door. It was her pillow.
+DOT nervous: Are you mad I woke you up?
+? It's 1:35, and you have to be up at six. What do you say?
+* "You can come get me any time, that's what I'm here for." <invite>
+  ~ never, you can always come get me | you can wake me up any time | that's my job | I want you to wake me up | no, you can always come wake me up
+  = empathy 3, calm 3; dot +2; +always, ^easy
+  DOT hopeful: Like even at four?
+  YOU: Even at four.
+  # That's a really good thing to hear at one in the morning. It's also kind of a big thing to say, and she's going to remember the "any time" part.
+* "Don't worry, I was kinda up anyway." <lie>
+  ~ no, I was already awake | I wasn't even asleep | nah, I was up | you didn't wake me up
+  = empathy 3, calm 3; dot +3; +upanyway, ^steady
+  DOT suspicious: But you have pillow on your face.
+  YOU: That's just my face.
+  # It's not true, and she kind of knows. But that pillow means she's been out there before, and she didn't knock. Now she knows she can.
+* "No, but I'm up at six, so can you tell it kinda quick?" <honest>
+  ~ no, but I have work tomorrow | I'm just really tired | no, but you need to go back to sleep | not mad, but it's late | no, but let's be quick
+  = candor 3, empathy 1; dot +0; +quick, ^away
+  DOT nervous: I can do it quick.
+  # That's fair, and you weren't mean about it. But she heard "quick," so she's going to skip the parts that scared her.
+* "I mean, a little, you kinda scared me." <disclose>
+  ~ kind of, yeah | you really scared me | yes, it's the middle of the night | a little bit, I was asleep
+  = candor 3, empathy 0; dot -2; +quieter, ^strict
+  DOT sad: Sorry. I'll do it quieter next time.
+  # You were scared, so that's honest. But she was asleep, she can't help it. And now she's got a plan for next time.
+--
+{quick} DOT nervous: Okay, so it was a horse and it had hands and a watch and it did the light switch, the end.
+{!quick} DOT nervous: So it was a horse, but it had like grown-up hands, and it had a watch on. And it knew how to do the light switch.
+
+== horse
+{not_real} DOT stern: And don't say it's not real.
+{biglight} DOT stern: And I saw its bathrobe.
+{style_away} DOT stern: And you have to stay till I'm not scared anymore. That's how you do it.
+? She's not screaming anymore. She's telling you about a horse with hands and a watch. What do you say?
+* "Yeah, that must have been so scary." <validate>
+  ~ oh baby, that sounds so scary | poor baby, that's awful | I'd be scared too | wow, that's really scary
+  = empathy 3, notice 0; dot +0; +scarier, ^easy
+  DOT anxious: It was so, so scary. And it's still in there.
+  # That's kind, and a lot of the time it's the right thing to say. But she just got done shaking, and now she's back in the scary part.
+* "Wait, how many fingers did it have?" <ask>
+  ~ what did the hands look like | how many fingers | did it have thumbs | did it have a lot of fingers
+  = calm 3, notice 2, empathy 1; dot +3; +fingers, ^steady
+  DOT thoughtful: Um, like nine. I counted them.
+  YOU: Nine? That's weird.
+  DOT stern: {Parent}, it's a horse with hands. All of it's weird.
+  # You asked about it like it was a normal question. So now she's explaining it to you, and she's not yelling anymore.
+* "But horses don't have hands, Dot." <joke>
+  ~ that's so silly | haha, a horse with hands | that doesn't even make sense | lol horses don't have hands
+  = calm 1, notice 1; dot -2; +silly, ^strict
+  DOT cold: I know they don't! That's why it's scary!
+  # You're right, and she knows it. The hands are the part that scared her, and you just told her there weren't any.
+* "But what did it want?" <ask>
+  ~ what was it doing | why was it there | did it say anything | what happened next
+  = empathy 3, notice 3, calm 1; dot +3; +wanted, ^steady
+  DOT confused: I don't know, I ran away!
+  DOT thoughtful: I think it was trying to turn the light on, cause it couldn't see anything in there.
+  # She got to think about it again with you right there. And now it's a horse that doesn't like the dark, same as her.
+* "What kind of cake do you want for your birthday?" <deflect>
+  ~ think happy thoughts | let's talk about something else | just forget about it | think about something happy | think about your birthday
+  = empathy 1, calm 1; dot -1; +birthday, ^away
+  DOT anxious: Carrot. But now it's at my birthday!
+  # It's a nice thing to think about, and she tried. But she wasn't done with the horse yet, so she brought it along.
+--
+{scarier} > She pulls the blanket up to her chin.
+{silly} > She scoots over to the other side of the bed.
+{birthday} > She's really upset about the cake now.
+{fingers} > She holds up nine fingers and looks at them.
+
+== rule
+> The closet door rattles a little. It always does that when the heat comes on. You both look at it anyway.
+[DOT hugself]
+DOT afraid: It's gonna come back when you leave.
+?type "It's gonna come back when you leave," she says. What do you say?
+* "I'll leave the hall light on all night." <fix>
+  ~ I'll leave the light on | do you want your night light | I'll keep the door open so I can hear you | let's leave a light on
+  = calm 2, empathy 1; dot -1; +light, ^away
+  DOT anxious: But it knows how to do the light switch.
+  # That's what most people would do. But she already told you about the light switch, and she thought you were listening.
+* "Okay, but if it comes back, I'm gonna fight it." <confront>
+  ~ I'll protect you | I'll beat it up | I won't let it get you | I'll scare it away
+  = empathy 1, limits 1; dot +0; +fight, ^strict
+  DOT thoughtful: But it has hands. I think you'd lose.
+  # You want her to feel safe. But now she's picturing you fighting a horse in her bedroom, and that's not helping her sleep.
+* "Okay, new rule, it has to knock first." <boundary>
+  ~ horses have to knock first | nobody comes in without asking | it needs your permission | it has to knock or it can't come in
+  = limits 3, calm 3, empathy 1; dot +3; +knock, +rule, ^steady
+  DOT curious: Like with its hands?
+  YOU: Yep. With its hands.
+  # Now there's a rule, and it can't come in unless she says so. She likes rules a lot better than she likes promises.
+* "I think I've got some monster spray in the bathroom." <lie>
+  ~ let's spray the closet | this magic blanket keeps monsters away | I have a special flashlight | monster spray!
+  = calm 2, empathy 1; dot +0; +spray, ^easy
+  DOT suspicious: But if it was just a dream, how come there's a spray?
+  # That works on some kids. But if you have to spray for it, that means there's something in there, and she figured that out pretty fast.
+* "It's your room, so what's the rule for horses?" <ask>
+  ~ what should we tell it | you're the boss in here | what are the rules | you decide
+  = limits 3, empathy 3; dot +3; +her_law, +rule, ^steady
+  DOT thoughtful: Um, no horses after eight o'clock. And it has to wear mittens.
+  # She came up with that by herself. You can't stay up with her all night, but she'll still have her rule.
+--
+{spray} > You run and grab a bottle from the bathroom, and you spray the closet anyway. She watches you do it.
+{light} > You turn on the hall light. She looks at the light, and then she looks at the switch.
+{fight} > She looks at your arms for a while.
+{knock} > She says there has to be a sign on the door, or it doesn't count. You find her a marker, and she writes HORSES HAVE TO NOCK. She tapes it up really high, so a horse can see it.
+{her_law} > She says there has to be a sign on the door, or it doesn't count. You find her a marker, and she writes NO HORSES AFTER 8. WEAR MITENS. She tapes it up really high, so a horse can see it.
+{!rule} > Then she says there should be a sign. You find her a marker, and she writes HORSES HAVE TO ASK DOT. She tapes it up really high, so a horse can see it.
+[show papers wall]
+
+== writing
+> You close your eyes for one second, standing up, and you almost fall over.
+DOT hopeful: Okay, and now you have to sleep in here.
+{style_easy} DOT hopeful: Or I can go in your bed, like with the bee.
+GUT fine | no way | five minutes | go to sleep
+?key It's 1:50, and you've got that meeting at nine. "Now you have to sleep in here," she says. What do you say?
+* "No, and if you get up again, you don't get your tablet tomorrow." <escalate>
+  ~ this better be the last time | no tv tomorrow if you get up again | no more nightmares, I mean it | one more peep and you're in trouble
+  = limits 1, empathy 0; dot -3; +threat, ^strict
+  DOT anxious: But what if I can't help it?
+  # You need to sleep, and she has to know you mean it. But she can't help it, she was asleep. Now she's worried about the horse, and she's worried about waking you up.
+* "Yeah, okay, but only till you're asleep." <comply>
+  ~ okay, I'll sleep here | move over | just for tonight | alright, scooch | fine, scoot over
+  = empathy 3, calm 2; dot +3; +shelf, ^easy
+  > You get in her bed. She gets right in the middle of it, and you get about six inches. You're asleep before she is.
+  # Lots of families do this, and kids grow out of it. But you were never gonna stay awake lying down, and your back's really gonna hurt at nine.
+* "I'm gonna come check on you in like ten minutes." <invite>
+  ~ I'll be back in ten minutes | I'll check on you in a little bit | lie down and I'll come back | ten minutes, okay?
+  = limits 2, empathy 1; dot +0; +ten, ^away
+  DOT hopeful: Like ten for real?
+  > You go lie down, just till it's been ten minutes.
+  # It's a really good trick, and it works great at eight o'clock. It's almost two now, and you just lay down.
+{rule} * "You've got your sign now, so I'm just gonna be down the hall." <boundary>
+  ~ you've got your rule, you'll be okay | goodnight, I'm down the hall | you've got this, I'm close by | the sign will do it, go to sleep
+  = limits 3, calm 2, empathy 1; dot +1; +left, ^steady
+  DOT nervous: What if it can't read?
+  YOU: Then you tell it.
+  # She made the rule, so she's allowed to be the one who says it. You're not saying she's not scared. You're saying she can handle this one.
+{!rule} * "You've got your sign now, so I'm just gonna be down the hall." <boundary>
+  ~ you'll be okay | goodnight, I'm down the hall | you've got this, I'm close by | go to sleep, I'm right there
+  = limits 2, calm 1; dot -1; +left, ^strict
+  DOT nervous: What if it can't read?
+  YOU: Goodnight, Dot.
+  # You're allowed to go back to bed. But the sign was her idea, and nobody ever told her what happens when the horse comes back.
+* "No, but I can sit on the floor for like ten minutes." <stay>
+  ~ no, honey, but I'll sit right there till you're asleep | I'll stay for a little while | I'm right here until you fall asleep | ten minutes, in the chair | i'll sit here till you're asleep
+  = limits 3, empathy 3, calm 1; dot +2; ^steady
+  DOT playful: And then ten more minutes after that.
+  YOU: Five.
+  DOT stern: Eight.
+  # She knows you're staying, and she knows for how long. And nobody falls asleep sitting on that floor.
+--
+{threat} -> hallway
+{ten} -> hallway
+{quieter} -> hallway
+{left & !rule} -> hallway
+{left} -> no_thank_you
+{shelf} -> no_thank_you
+{!rule} -> no_thank_you
+
+== mittens
+[music tender]
+[DOT lie]
+> A few minutes later she's almost asleep.
+{her_law} DOT tired: {Parent}? What if it doesn't have any mittens, though?
+{!her_law} DOT tired: {Parent}? What if its hands get really cold?
+{her_law} YOU: I'll leave some out for it.
+{!her_law} YOU: I'll leave it some mittens.
+{wanted} DOT tired: And it can use the light, but it has to ask me first.
+{upanyway} DOT tired: Are you gonna be up anyway tomorrow, too?
+{upanyway} YOU: Probably.
+> You do the whole eight minutes. Then you stay a little longer, just in case.
+LATER: On Friday she leaves half a granola bar in the closet for the horse, right next to the mittens. On Saturday it's gone, and she's so happy. You ate it.
+END You left it some mittens
+
+== no_thank_you
+[set kitchen morning]
+[DOT sit]
+> In the morning she's eating cereal like nothing happened.
+{knock} DOT neutral: It came back, but it knocked, so I just said no thank you.
+{!knock} DOT neutral: It came back, but then it read the sign, so I just said no thank you.
+{spray} DOT thoughtful: Also, that's not monster spray. That's the stuff for the windows.
+{shelf} DOT neutral: And you talk when you're asleep. You said, um, attachment.
+{always & !shelf} DOT calm: So I didn't have to wake you up. But I could've.
+LATER: She still gets bad dreams sometimes. You hear her yell "No thank you!" and then she goes right back to sleep.
+END She told it no thank you
+
+== hallway
+[set hallway morning]
+[DOT floor]
+[show pillow floor]
+> You open your door at six and almost step on her. She's asleep on the hallway floor with her pillow.
+{threat} > She got up in the middle of the night, but she didn't knock. You said no tablet if she got up again.
+{quieter & !threat} > She got up again in the middle of the night. She said she'd do it quieter, so she did.
+{ten & !quieter} > You fell asleep. She came to see if it was ten minutes yet, and you were snoring, so she waited.
+{left & always & !quieter} > The horse came back, and she came to get you, cause you said any time. But your door was closed, so she lay down and waited.
+{left & !always & !quieter} > The horse came back, and she came to tell you. Then she didn't know if she was allowed to knock.
+{slow} > You kneel down, and she rolls over and puts her head on your chest. She doesn't even wake up.
+LATER: The next night she's standing next to your bed at one in the morning. She doesn't say anything. You just lift up the blanket and she gets in.
+END She slept outside your door

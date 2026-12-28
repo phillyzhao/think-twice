@@ -1,0 +1,422 @@
+title: Second Day on the Register
+id: second-day
+region: cerebellum
+role: boss
+level: 2
+minutes: 6
+skills: calm, notice, limits, empathy
+cast: teen(Wendell), customer(A man in a hurry: coat), woman(Wendell's grandma: old)
+set: store, day
+notes: none
+whatif: In this one, you run an office supply store.
+logline: The new kid lost you a hundred dollars on his first day. Now he's back on the register, and you're his boss.
+before: The last two people you hired quit in their first week, so you've been doing everything by yourself. Wendell's nineteen. On his first day he gave a guy way too much change, and then he hid in the stockroom.
+goal: You want to get this customer out the door, and you want Wendell to still work here next week.
+principle: Stay close and let them do it
+why: People learn a job by doing it themselves with a little bit of help nearby. If you take over, they learn that you're fast. If you leave them alone with it, they learn to hide. And when somebody tells you about a mistake, what you say next decides if they'll tell you about the next one.
+takeaway: Now he knows what gets him fired, and it isn't a mistake.
+mission: Let somebody finish something slowly today, and keep your hands in your pockets while they do it.
+ifthen: When somebody tells me they messed up | I'll tell them what happens next before I ask them why
+---
+== start
+SPARE TEEN
+rude hurt: Okay. Sorry.
+huh confused: Sorry, what?
+nice embarrassed: Oh. Um, thanks.
+ask nervous: I don't know. Sorry.
+joke nervous: Was that a joke? Sorry.
+off confused: Um, is that about the register?
+quiet nervous: Did I do something wrong?
+--
+(wide)
+[TEEN headdown]
+[sound register]
+TEEN nervous: It wants me to put in a... hang on. Sorry, I did this one yesterday, I swear.
+CUSTOMER annoyed: Is this gonna take long? Cause I'm double-parked.
+> That's Wendell, your new cashier, and his hands are shaking. You're over by the staplers with the drawer from yesterday. He told you he was a hundred short. You just counted it again, and it's a hundred and fifty.
+? Wendell's stuck, there's a guy waiting, and there's another fifty missing that he didn't tell you about. What do you do?
+* Go stand by the register. <stay>
+  ~ walk over and stand next to him, don't say anything | I go stand beside him | move closer and say nothing | just be there next to him | I walk over there
+  = calm 3, notice 3; teen +2; +there
+  > He looks over at you. You don't say anything, and you don't touch anything.
+  TEEN relieved: Okay. Okay, yeah, I think I got it.
+  # You're right there if he needs you, and it's still his to do. The fifty can wait ten minutes.
+* Stay by the staplers and let him work it out. <wait>
+  ~ I give him space | he can do it, I stay back | let him figure it out | don't go over there
+  = calm 2, limits 1; teen -1; +back_there
+  > He looks over at you about five times. He doesn't hit anything.
+  # You wanted to show him you trust him, and on most days that'd be right. But yesterday he hid in the stockroom. From over there he can't tell if you trust him or if you're watching him mess up.
+* "Sir, can I get you a bag for that while you wait?" <deflect>
+  ~ can I help you with anything else, sir | did you find everything okay | let me get that bagged up for you | is it still raining out there
+  = notice 2, calm 2; teen +1; +there
+  CUSTOMER annoyed: I don't need a bag. I need to go.
+  > But he's looking at you now, and not at Wendell.
+  # That bought him about ten seconds with nobody staring at him. He still doesn't know if you think he can do it.
+* "Wendell, was it just a hundred yesterday, or was it more?" <ask>
+  ~ how much was it yesterday | is there more money missing | there's another fifty missing | what happened to the other fifty
+  = limits 1; teen -2; +asked_now
+  TEEN afraid: Um. What? I don't, um. Can I just finish this first?
+  CUSTOMER annoyed: Oh, for God's sake.
+  # You just found out, so of course it's on your mind. But there's a guy standing there, and now Wendell's got two things going wrong at the register.
+* Take over. "Here, scoot over. I'll get this one." <fix>
+  ~ here, scoot over | I'll do it | move over, I've got it | let me show you quickly | here, let me do it, you just watch
+  = calm 1, notice 1; teen -1; +there, +took
+  > You do the first two screens in about four seconds. Then it asks for his code, so you have to give it back.
+  TEEN embarrassed: Sorry, I'll put it in. It's just my birthday.
+  # It was way faster. But when people keep doing it for him, he never finds out if he can do it himself.
+--
+{back_there} > After a minute you go over there anyway.
+{took} > He looks at you now before he hits anything.
+{asked_now} > He hits the wrong button, and then he hits it again.
+
+== man
+[show phone hand CUSTOMER]
+> When the guy looks at his phone, Wendell's fine. When the guy looks at Wendell's hands, he freezes up.
+[hide phone]
+CUSTOMER annoyed: Is there somebody here who actually knows how to do this?
+{!there} > He says it to you, and then he looks around like there might be somebody else. Wendell stops typing.
+{there & !took} > He says it to you, right over Wendell's head. Wendell stops typing.
+{took} > He's asking you, because you did the first two screens. Wendell stops typing.
+?9 The guy's asking you, and he's staring at Wendell's hands again. What do you say?
+* "You're double-parked? They tow out there." <deflect>
+  ~ your car's gonna get towed | is that your car out there | they give tickets out front | which car is yours
+  = notice 3, calm 3; teen +3; +towed
+  CUSTOMER sarcastic: Great.
+  > He goes over to the window to look for his car. Wendell gets through the next three screens in about ten seconds.
+  # You didn't argue with the guy, and you didn't explain anything. You got him to look at something else for a minute, and that's all Wendell needed.
+* "Yep. You're looking at him." <boundary>
+  ~ yeah, he does, it'll just be a minute | wendell knows, just give him a moment | yes, him | he knows, he just needs a minute
+  = limits 2, calm 2; teen +2
+  CUSTOMER sarcastic: Great.
+  > He looks at his watch. Then he looks at Wendell's hands, and he keeps looking.
+  # That's a really nice thing to hear from your boss. But now the guy's staring at him even harder, and that's when he freezes up.
+* "It's only his second day. He's still learning." <honest>
+  ~ he's new, please bear with us | he's new here | he just started yesterday | go easy on him, he's new
+  = empathy 1, calm 1; teen -2; +newguy, +stuck
+  CUSTOMER smug: Oh, it's his second day. That explains a lot.
+  # It's true, and a lot of people would've been nicer about it. But you made Wendell the reason, and he's standing right there.
+* "Hey, don't talk to him like that." <confront>
+  ~ there's no need for that | be polite to my staff | that's rude | you don't have to be rude to him | he's doing his best
+  = limits 2; teen -1; +argued, +stuck
+  CUSTOMER angry: Talk to him like what? All I did was ask a question!
+  > Now the two of you are arguing, and Wendell's stuck in the middle of it.
+  # You stuck up for him, and that's nice. But now it's a whole thing, and all he wanted was another minute.
+*! Look over at Wendell. Wait for him to answer. <wait>
+  ~ I don't say anything | say nothing | let wendell respond | I look at him | let him speak for himself
+  = notice 1; teen -1; +hung, +stuck
+  TEEN embarrassed: Sorry, sir. Sorry, I'm almost... I'm sorry.
+  # You wanted him to get to speak for himself. But the guy was asking you, and you let the nineteen-year-old take that one.
+--
+{towed} > The guy comes back from the window. He says his car's still there.
+{!stuck} -> change
+
+== redbox
+{newguy} > Wendell goes back to typing. His ears are red.
+{!newguy} > Wendell goes back to typing.
+[sound buzz]
+> The register beeps, and a red box pops up on the screen. It says OVERRIDE PRICE? Y/N.
+TEEN afraid: I broke it. Oh my god, I think I broke it.
+[show keys hand CUSTOMER]
+[TEEN armsup]
+? It won't stop beeping. The guy's jingling his keys, and Wendell's got both hands up in the air. What do you say?
+* "Hit N." <inform>
+  ~ you didn't break it, hit N | hit no | just press the N key | it's fine, press no | it does that, just hit no
+  = calm 3, notice 3; teen +2; +fixed
+  > He hits N, and the box goes away.
+  TEEN relieved: That's it?
+  YOU: That's it.
+  # There's a guy staring at him, so this isn't the time for a lesson. You got the beeping to stop. You can tell him what it means later.
+* "You didn't break it, Wendell." <comfort>
+  ~ don't panic, you're fine | it's just a box | calm down | relax | nothing to worry about | it's not broken
+  = empathy 2, calm 1; teen +0
+  TEEN afraid: Then why's it beeping?
+  > You tell him to hit N, and the box goes away.
+  # That's nice, and it's true. But it was still beeping, and he still had his hands up in the air.
+* "I broke it twice last week." <disclose>
+  ~ I do that all the time | everybody breaks it | it hates me too | I broke it my first day
+  = empathy 2, calm 1; teen +1
+  > He looks at you like he's not sure if that's good. The box is still beeping, so you tell him to hit N.
+  CUSTOMER annoyed: Oh, for God's sake.
+  # He's going to like hearing that when the guy's gone. Right now he needed to know which button.
+* "What's it say?" <ask>
+  ~ okay, so what's it say | what's it asking you | read it to me | what does the box say | what does it want
+  = calm 2, notice 1; teen -1
+  TEEN anxious: It says override price. I don't know what that means. What does that mean?
+  > You tell him to hit N, and the box goes away.
+  # On a slow day that's a great question. With a guy jingling his keys, it's a quiz, and he had to take it out loud.
+* Reach over and hit N. <act>
+  ~ I just press it | hit it for him | I take care of it | press no
+  = calm 1; teen -1
+  > The box goes away. It takes you half a second.
+  TEEN embarrassed: What'd you do? What was it?
+  # It worked, and it was fast. But the next time it pops up, you'd better be standing there.
+--
+
+== change
+[hide keys]
+[TEEN stand]
+[show money counter]
+[sound register]
+{fixed} > His hands aren't shaking as much now.
+> The guy pays in cash. This is the part that went wrong yesterday. Wendell opens the drawer, and then he stops.
+GUT say something | count it for him | wait | ask about it
+{teen>=1} -> tells
+-> frozen
+
+== tells
+[TEEN closer]
+> He leans over and says it really quietly, so the guy can't hear.
+TEEN nervous: My last job was this smoothie place, and I was only there for like three days. So like, if I mess up the money again, am I gonna get fired?
+TEEN ashamed: Cause I kinda already did. Yesterday there was this lady, too. I gave her like fifty too much, and I didn't tell you.
+?key The guy's holding out his hand for his change, and Wendell just told you about the other fifty. "Am I gonna get fired?" What do you tell him?
+* "Not for that. For hiding it, maybe. And you just told me." <boundary>
+  ~ not for that, I'd fire you for hiding it | not for that, I'd fire you if I found it and you didn't say anything | you won't get fired for mistakes, only for hiding them | tell me when it happens and we'll fix it | mistakes are fine, hiding them isn't
+  = limits 3, calm 3, notice 2; teen +3; +knows
+  TEEN nervous: Okay. So, um, I also broke the label gun.
+  CUSTOMER annoyed: Oh, for God's sake.
+  # Now he knows the rule. He can mess up, he just can't hide it. And he told you, so he's fine. And now you know about the label gun.
+* "Thank you for telling me. I know that wasn't easy." <validate>
+  ~ I'm glad you told me | thanks for being honest | that took guts, thank you | I appreciate you telling me
+  = empathy 3, calm 2; teen +1; +thanks
+  TEEN nervous: So, um. Is that a no?
+  YOU: That's a no.
+  # He'll remember that you said that. He asked you a yes or no question, though, and he had to ask it twice.
+* "I know. I counted it this morning." <honest>
+  ~ yeah, I saw that | I already knew | I found it earlier | I noticed it was fifty short
+  = notice 2, calm 1; teen -1; +knew
+  TEEN ashamed: Oh. So you were just, like, waiting?
+  # It's true, and you didn't want to act surprised. But that was really hard for him to say, and now it sounds like you were waiting to see if he would.
+* "It's fifty bucks. Count his change." <minimize>
+  ~ it's only fifty bucks | it's only money | no, forget it, it's fifty bucks | don't even worry about it, just count it right
+  = calm 3, empathy 1; teen +1; +fine
+  TEEN neutral: That's what they said at the smoothie place, too.
+  # You got him counting again, and that's good. But he knows fifty bucks is fifty bucks, and he still doesn't know what does get you fired.
+* "Let's talk about it when he's gone." <deflect>
+  ~ not now | we'll talk about it later | let's take it one day at a time | not in front of the customer | let's see how the week goes | I can't promise anything
+  = calm 1; teen -2; +maybe, +he_told
+  TEEN numb: Okay. Yeah. Sure.
+  # That's good manners, and most bosses would say it. But he asked you if he's getting fired, and you didn't say no. So he's going to count money for the next five minutes and think it's yes.
+--
+-> count
+
+== frozen
+[show money hand TEEN]
+{!asked_now} > He's got a twenty in each hand, and he's not counting. He keeps looking at the fifties. You know why. He doesn't know that you know.
+{asked_now} > He's got a twenty in each hand, and he's not counting. He looks at the fifties, and then he looks at you. He never did answer your question.
+?key The guy's holding out his hand for his change, and Wendell can't move. What do you say to Wendell?
+* "I know about the fifty. Count his change." <honest>
+  ~ I know about the fifty, you're not fired | I already know about the other fifty | it's okay, I know about yesterday | I counted it, you're not in trouble | I know there's another fifty
+  = limits 3, calm 3, notice 2; teen +3; +knows
+  TEEN ashamed: That one was me, too. There was this lady, and I gave her too much, and I didn't tell you.
+  YOU: I know. You're not fired. Next time, come tell me.
+  # That's the thing he couldn't stop thinking about. Now it's out, and he's still got a job, so he can count.
+* "Is there something you wanna tell me?" <ask>
+  ~ what's wrong | is something on your mind | is there anything else about yesterday | you can tell me anything
+  = notice 1, calm 1; teen -2; +fished
+  TEEN nervous: Um. No? I don't think so.
+  # It sounds like you're giving him a chance. But you already know the answer, so it's a test, and he got scared and said no. Now he's got two things to hide.
+* "I'm not mad about yesterday, Wendell." <comfort>
+  ~ nobody's mad about yesterday | yesterday's over | forget about yesterday | it's okay, everybody messes up on day one
+  = empathy 2, calm 2; teen +1; +notmad
+  TEEN nervous: You mean the hundred?
+  > You say yeah. He looks at the fifties again, and then he starts to count.
+  # That was nice, and he needed to hear it. But there's two things from yesterday, and now he thinks you only know about one of them.
+* "Take your time, Wendell." <comfort>
+  ~ no rush, buddy | you got this, wendell | you can do it | you're doing fine | he can wait
+  = empathy 2, calm 1; teen +0
+  CUSTOMER annoyed: No, don't take your time. I'm double-parked.
+  # You were being nice. But he doesn't need more time. He needs to stop thinking about the fifty, and you're the only one who can help him with that.
+* "We'll talk about yesterday when he's gone." <deflect>
+  ~ we'll talk later | see me after this | let's talk about it after | come see me in the back when you're done
+  = calm 1; teen -3; +maybe
+  TEEN numb: Okay. Yeah. Sure.
+  # You didn't want to do it in front of a customer, and that's good manners. But now he knows that you know, and he doesn't know what happens next. So he's sure he does.
+--
+
+== count
+[TEEN stand]
+[show money hand TEEN]
+HOLD 8 He starts counting, really slowly. You already know how much it is. Can you keep quiet and let him do it? | You kept quiet and let him count it. | You told him how much it was. | Tell him how much
+held:
+  = calm 3, limits 2; teen +2; +counted
+  > He counts it out, and then he counts it again to make sure. It's right.
+  TEEN proud: It's forty-one sixty. Your change is forty-one sixty, sir.
+  # You knew it way before he did. He doesn't know that, and he got there by himself.
+left:
+  = calm 1; teen -1
+  > "Forty-one sixty," you say. He was just about to say it.
+  TEEN neutral: Yeah. No, yeah, forty-one sixty.
+  # You were trying to help. But he had it, and now he doesn't get to know that he had it.
+--
+[hide money]
+[show money hand CUSTOMER]
+{!argued} CUSTOMER neutral: All right, thanks, man.
+{argued} > The guy takes his money. He doesn't say anything to either of you.
+[CUSTOMER exit]
+> You watch him walk out to his car. He wasn't even double-parked.
+{maybe} -> break_time
+{fished} -> break_time
+
+== after
+[TEEN slump]
+TEEN embarrassed: Oh my god, that was so bad.
+{newguy} > He's still thinking about what that guy said when you told him it's his second day. "That explains a lot."
+{argued} > He keeps looking at the door, like the guy might come back and start yelling again.
+? The customer's gone. "That was so bad," Wendell says. What do you say?
+* "I charged a guy forty thousand dollars for a stapler once." <disclose>
+  ~ I've done way worse | when I started I messed up all the time | everybody breaks it once, I broke it twice | you should've seen what I did my first week
+  = empathy 3, calm 3; teen +2; +forty
+  [TEEN laugh]
+  TEEN amused: Are you serious? What'd he do?
+  YOU: He asked if it came with staples.
+  # He's been wondering what happens to people who mess up here. You messed up, and now you run the place.
+* "I hid in that stockroom for two hours once." <disclose>
+  ~ I've hidden in there too | that stockroom's a good place to hide | I used to hide back there | everybody hides in the stockroom
+  = empathy 2, calm 1; teen +1; +hid
+  TEEN amused: Wait, really? Behind the printer paper?
+  # He likes you a lot right now, and that's good. But messing up wasn't the problem yesterday. Hiding was, and you just told him you do it, too.
+* "It was slow. It was right, though." <honest>
+  ~ kinda slow, but you got the money right | you got it right, that's what matters | slow's fine, you didn't mess up the change | the change was right
+  = notice 3, limits 1, calm 1; teen +2
+  TEEN thoughtful: I mean, yeah. It was right.
+  > He's kind of smiling.
+  # You didn't tell him it was great, cause it wasn't, and he was there. The money's the part he's scared of, and he got the money right.
+* "You'll get faster." <comfort>
+  ~ everybody's slow at first | it takes everybody a while | speed comes later | don't worry, you'll speed up | nobody's fast on day two
+  = empathy 1, calm 1; teen -1
+  TEEN embarrassed: I know. I know, I was trying to go faster.
+  # That's true, and you meant it nicely. But he never said it was slow. You did.
+{stuck} * "So what do you think that red box was asking you?" <ask>
+  ~ do you know what the red box meant | let's go over the red box | what did it say again, the red box | what would you do different next time
+  = notice 2, limits 1; teen +0; +read
+  TEEN thoughtful: Um, it said override price. So, like, did I wanna change the price?
+  TEEN surprised: Oh. No! No, I didn't!
+  # He figured it out in about two seconds, so that box won't scare him again. He still thinks he did terrible, though.
+--
+{forty} > "With staples," he says to himself.
+{hid} > He goes back to the stockroom to look for the spot.
+{read} > He looks at the screen again. It's just a screen.
+
+== grandma
+> It's a slow afternoon. After every customer he counts the drawer, and then he counts it again.
+[sound shopbell]
+[WOMAN enter]
+[show bag hand WOMAN]
+{!saved} > At 4:50 his grandma comes in. She dropped him off at nine this morning, and she's been across the street in her car the whole day. She says she needs a stapler.
+{saved} > At 4:50 his grandma gets out of the green car and comes in. She says she needs a stapler.
+[TEEN stand]
+TEEN embarrassed: Grandma, you already have a stapler. You have like two of them.
+{forty} > "Okay, that'll be forty thousand dollars," he tells her, and she gets her wallet out.
+{!forty} TEEN happy: It's five twenty-nine, and do you want a receipt, Grandma? I have to ask everybody.
+> He counts out her change, and he gives her ten dollars too much. She puts it in her purse. You saw it.
+? Wendell just gave his own grandma ten dollars too much. What do you do?
+* Don't say anything yet. <wait>
+  ~ wait and see if he notices | I give him a minute | say nothing | see what he does | let him catch it himself
+  = calm 3, notice 2, limits 1; teen +1; +waited
+  > He always counts it twice. So he counts the drawer, and he stops.
+  {knows} TEEN nervous: Um. I just gave her ten too much. Like, just now.
+  {!knows} > He looks at you. Then he looks at his grandma, and he closes the drawer. He doesn't say anything about it.
+  # You didn't have to catch it for him. He always counts it twice, so he was going to find it. If he tells you about it depends on what you told him this morning.
+* "Count that one more time, Wendell." <inform>
+  ~ check that again | you might want to count that again | I think that's too much | look at the drawer
+  = notice 2, limits 2; teen -1; +recount
+  TEEN embarrassed: Right. Yeah. Sorry.
+  > He finds it in about two seconds, and she gives him the ten back.
+  # That's a nice way to say it. He was about to count it again anyway, though. He does that every time.
+* Put ten dollars of your own in the drawer after he leaves. <fix>
+  ~ cover it myself | I'll just make up the difference | pay it out of my own pocket | fix it quietly later
+  = empathy 2; teen +0; +covered
+  > You do it at five-thirty, after he goes home. The drawer's perfect.
+  # That's really generous. But he always counts it twice, so he already knows he's ten short. Tomorrow he won't be, and nobody's going to tell him why.
+* "Ma'am, can I see that change for a second?" <act>
+  ~ excuse me, he gave you too much | ma'am, I think there's ten extra in there | ask her for the money back | sorry, there was a mistake
+  = limits 1; teen -2; +called_out
+  [show money counter]
+  > She gets it all out again, and she counts it on the counter. Wendell's looking at the floor.
+  # You got the ten back. But he'd rather lose ten dollars than have you check him in front of his grandma.
+--
+{knows & waited & !saved & !took & !hung & !newguy} -> ruth
+{knows & recount & !saved & !took & !hung & !newguy} -> ruth
+-> stapler
+
+== ruth
+[music hopeful]
+{waited} > His grandma gets the ten back out of her purse. She tells you he was always good with numbers.
+{recount} > On her way out his grandma tells you he was always good with numbers.
+LATER: He messes up the money two more times that winter, and he comes and tells you both times. In April you hire a girl named Ruth. On her second day, Wendell's standing right next to her while she counts out the change. He already knows how much it is, and he doesn't say anything.
+END Now he's training somebody
+
+== stapler
+{waited & knows} > His grandma gets the ten back out of her purse.
+[WOMAN exit]
+{!counted} > He still looks over at you every time he has to count out change.
+{took & counted} > He still looks over at you before he hits total.
+{fine} > He never brings up the fifty dollars again. You don't either.
+{thanks} > He comes and tells you stuff now. Mostly it's about his grandma.
+{knew} > He asks you to count everything with him now, even when it's just quarters.
+{waited & !knows} > The drawer's ten dollars short when you close up. You wait for him to bring it up. He asks you if you want him to take the trash out.
+{covered} > For a week he counts the drawer four times every morning. He can't figure out where that ten came from.
+{called_out} > His grandma waits in the car now. She doesn't come in anymore.
+{saved & !coffee} > He asks you if he's fired about twice a day. He's mostly kidding.
+{coffee} > He keeps his backpack under the register, right by his feet.
+{notmad} > The fifty never comes up. You both know there's something you're not saying.
+{hid} > Some days you can't find him for ten minutes. You know where he is.
+{read} LATER: It's Friday, and he's still here. The last two didn't make it that long. A red box pops up, and he reads it out loud, and then he answers it.
+{!stuck & knows} LATER: It's Friday, and he's still here. The last two didn't make it that long. Around three o'clock he comes and finds you. "Okay, don't be mad," he says.
+{!stuck & !knows} LATER: It's Friday, and he's still here. The last two didn't make it that long. Way in the back of the stockroom you find the label gun, and it's broken. He never said anything about it.
+{stuck & !read} LATER: It's Friday, and he's still here. The last two didn't make it that long. There's a sticky note on the register in his handwriting. It says PRESS N. He still doesn't know what the red box is asking him.
+END He made it to Friday
+
+== break_time
+> There's an older lady parked across the street in a green car. She dropped Wendell off at nine this morning, and she never left.
+TEEN embarrassed: That's my grandma. She thinks I can't see her.
+[TEEN headdown]
+[show backpack hand TEEN]
+> He doesn't say one word for two hours. At noon he comes over to you. He's got his backpack on, and he already took his name tag off.
+TEEN nervous: Um, can I take my break now?
+? He's asking for his break, and his name tag's on the counter. What do you say?
+* "You're not fired, Wendell." <honest>
+  ~ I'm not firing you | you still work here | you're not getting fired | nobody's firing you, put your name tag back on
+  = notice 3, calm 2, limits 1; teen +3; +saved, +knows
+  TEEN shocked: Wait, I'm not?
+  YOU: No. I'd fire you for hiding it. So quit hiding it.
+  [hide backpack]
+  > He puts the name tag back on. It's upside down.
+  # He asked you two hours ago, sort of, and he's been waiting for the answer this whole time.
+* "Sure. Take as long as you need." <comply>
+  ~ yeah, go ahead | of course, enjoy your break | sure, see you in thirty | take your time
+  = empathy 1, calm 1; teen -1
+  > He says thanks, and he shakes your hand.
+  # You were being nice about it. But nobody shakes your hand before a break.
+  -> sorry
+* "Here's a twenty. Get us both a coffee." <invite>
+  ~ bring me back a coffee | can you grab me a coffee | get yourself something, it's on me | will you get me a coffee while you're out
+  = empathy 2, notice 2; teen +2; +saved, +coffee
+  [hide backpack]
+  [show coffee counter]
+  > He looks at the twenty for a while. Forty minutes later he comes back with two coffees, and he counts the change out into your hand. It's right.
+  # You gave money to a kid who's scared of money, and he noticed that. He still doesn't know if he's fired, though, and he's not going to ask you again.
+* "Are you coming back?" <ask>
+  ~ is this your break, or are you quitting | you're coming back, right | are you quitting on me | why'd you take your name tag off
+  = notice 2, limits 1; teen +0; +saved, +coffee
+  TEEN nervous: I don't know. Sorry.
+  [hide backpack]
+  > He goes out and sits in the green car for an hour. Then he comes back in and puts his name tag on.
+  # You saw the name tag, and you asked him straight out. But he's been waiting two hours for you to tell him if he's fired. He needed you to say it, not ask it.
+* "We've gotta talk about the fifty first." <boundary>
+  ~ sit down for a second | not yet, we have to talk | can I see you in the back first | hang on, about yesterday
+  = limits 2; teen -2
+  {!he_told} TEEN ashamed: That one was me, too. There was this lady, and I gave her too much, and I didn't tell you.
+  > You start telling him how to count a drawer. He nods the whole time. Then he goes on his break.
+  # You do have to talk about it. But he had his backpack on already, and you told him about the drawer, and not about his job.
+  -> sorry
+--
+-> grandma
+
+== sorry
+[TEEN exit]
+> At three o'clock he's still not back from his break. The green car's gone. His name tag's on the counter.
+{maybe} > You told him you'd talk about it later. He figured that meant you were going to fire him.
+{fished} > You asked him if there was something he wanted to tell you. He figured that meant you knew.
+LATER: He texts you that night. It just says "sorry." On Thursday you find a broken label gun in the stockroom, way in the back. He never told you about it. And you're back on the register by yourself.
+END He quit on his second day

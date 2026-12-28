@@ -1,0 +1,367 @@
+title: You Hurt Me
+id: you-hurt-me
+region: broca
+role: friend
+level: 1
+minutes: 5
+skills: candor, courage, calm, limits
+cast: dev
+set: park, day
+story: Dev | 2
+notes: none
+logline: At a party on Saturday, your best friend Dev told everybody about the worst night of your life, and he made it funny. He doesn't know you're upset.
+before: Dev's been your best friend since eighth grade. A long time ago, when you and Remy were broken up for a few months, you had one really awful night, and Dev's the person you told. You didn't even tell Remy. On Saturday he got up and told a whole party. It's Monday, and you're meeting him for lunch.
+goal: You want Dev to understand what he did, and you want to still be best friends after.
+principle: Say what it was like for you
+why: If you say "you're selfish," he can argue with that. If you say what he did and what it was like for you, there's nothing to argue with, so he has to think about it. Then let him feel bad for a minute. He'll be okay.
+takeaway: Say what he did and what it was like for you. Then let him feel bad about it for a minute.
+mission: Think of something that's been bugging you and finish this sentence, out loud or on paper. "When you did that, here's what it was like for me."
+ifthen: When a friend hurts me | I'll tell them what they did and what it was like for me, and then I'll stop talking
+---
+
+== start
+SPARE DEV
+rude hurt: Whoa. Okay. What did I do?
+huh confused: What?
+nice nervous: I'm good. Are you good?
+ask confused: Um, I don't know. Why?
+joke amused: Ha. Okay, that's pretty good.
+off confused: Wait, what are we talking about?
+quiet nervous: What? Why are you looking at me like that?
+--
+[DEV sit]
+[show coffee hand DEV]
+(close DEV)
+DEV happy: I'm still getting texts about Saturday, it's crazy. People will not stop talking about it.
+{last_call:banned} DEV amused: And I did the bar one first, the one where I got banned, so they were already dying.
+{last_call:sick & !last_call:banned} DEV amused: And I did the bar one first, the one where I carry you out, so they were already dying.
+{last_call:dog & !last_call:banned} DEV amused: And I did the bar one first, with the beagle, so they were already dying.
+DEV excited: So you're crying in this super fancy restaurant, all by yourself, and the waiter thinks it's your BIRTHDAY, and they bring you a CAKE!
+> That was Lisbon, right after you got dumped. You called Dev from the hotel bathroom at 4 a.m. Till Saturday nobody else knew.
+(wide)
+> He blows out his straw like it's the candle. He's telling it like you missed it. You were four feet away.
+? He's cracking up all over again. What do you say?
+* "Can we talk about Saturday?" <invite>
+  ~ I wanted to talk to you about saturday | can we talk about the party | there's something I wanna talk about | can I say something about saturday
+  = candor 2, calm 2; dev +0; +opened
+  DEV excited: That's what I'm doing! I've been talking about it for two days!
+  # It's how you're supposed to start one of these. But he thinks this IS the conversation about Saturday, and he's having a great time.
+* "I was standing right there, you know." <honest>
+  ~ you told my story on saturday | you told everyone about lisbon | I heard you telling them | I was in the room, dev
+  = candor 3, courage 2, calm 2; dev +0; +said
+  > He's still smiling, but now he looks kind of confused.
+  DEV nervous: Yeah, but did you see everybody? They were dying. They loved it.
+  YOU: Yeah, I saw them.
+  # He was telling it like you'd missed it, and now he knows you didn't. You didn't call him anything, either, so there's not much he can argue with.
+* "What did you use for the candle on Saturday?" <ask>
+  ~ haha yeah | how'd you do the candle | it was funny I guess | glad people liked it | what was the candle
+  = calm 1; dev +1
+  DEV proud: I didn't even plan the candle part, I just saw the breadsticks and I went for it!
+  # You asked about his part, so he told you about his part. He thinks you liked it, and he's gonna tell it again.
+* "You swore you wouldn't tell that one." <confront>
+  ~ you promised me | you said you wouldn't tell | that was a secret and you told everyone | I made you swear
+  = candor 2, courage 2; dev -2; +said, +swore
+  DEV confused: When did I swear?
+  YOU: On the phone! From the bathroom!
+  DEV annoyed: That was like a hundred years ago!
+  # He did swear, and he should've remembered. But now you two are arguing about a phone call, and nobody's talking about Saturday.
+--
+{said} -> defense
+
+== lisbon
+[DEV text]
+[show coffee table]
+[show phone hand DEV]
+{opened} > He's already getting his phone out, so he can show you.
+{!opened} > He gets his phone out, because it gets better.
+DEV happy: Look what this guy sent me. "Is Lisbon coming on Friday?" That's you! You're Lisbon!
+? There's another party on Friday, and it looks like you've got a nickname. What do you say?
+* "I still can't eat cake." <joke>
+  ~ haha I like it | lol that's funny | I can't even look at a cake | that cake was so bad
+  = candor 1; dev +1; +folded, +cake
+  > He laughs so hard that he has to put his phone down. "I'm using that," he says.
+  # It's true, and it's kind of awful. But you said it like a joke. That's how he got the story in the first place.
+* "I haven't slept since Saturday." <disclose>
+  ~ I can't sleep | I've been up every night | I keep thinking about saturday | I've barely slept
+  = candor 2; dev +0; +folded, +awake
+  > "Me neither," says Dev. "I'm way too hyped."
+  # It's true, and it's a big thing to tell him. But he's having the best week of his life. You told him you can't sleep, and you didn't tell him why.
+* "That was the worst night of my life, Dev." <honest>
+  ~ that story was private | that night was awful for me | I only told you that | it wasn't funny to me
+  = candor 3, courage 3, calm 1; dev +1; +said
+  > He's still holding his phone up.
+  DEV confused: Wait, are you mad? I thought you'd think it was funny.
+  # That was hard to say, because he's being so nice about it.
+* "I don't think I can make it Friday." <withdraw>
+  ~ I'm busy friday | I might skip that one | I can't come | I've got a thing on friday
+  = calm 1, limits 1; dev -1; +folded, +skipped
+  DEV sad: What? No, you have to come! You're the best part!
+  # You got out of one party. He still has no idea why you'd want to.
+* "Tell them to stop calling me that." <boundary>
+  ~ tell them not to call me that | I hate that nickname | make them stop | please don't call me that
+  = candor 2, courage 2, limits 2; dev +0; +said
+  DEV confused: But they love you! They think you're hilarious. Is it... are you not okay with it?
+  YOU: No. I'm really not.
+  # You told him what you want. He doesn't know why yet, so now he's trying to guess.
+--
+{folded} -> wednesday
+
+== defense
+(close DEV)
+[hide phone]
+{swore} DEV nervous: Okay, maybe I swore. But it's a funny story!
+{!swore} DEV nervous: But it's a funny story! You tell it like it's funny, so I just told it the way you told it.
+{last_call:mocked} DEV annoyed: And you make fun of ME all the time! You told me I'd be in an ambulance!
+{!swore} > You did tell it funny. One time, on the phone, at four in the morning.
+{swore} > You made it sound funny when you told him, too. One time, on the phone, at four in the morning.
+> You know a story about him, too, from the spelling bee in eighth grade. You've never told anybody.
+GUT let it go | tell him | get mad | leave
+?key "It's a funny story," he says again. What do you tell him?
+* "I told YOU, though. I didn't tell the whole party." <boundary>
+  ~ I told it to you, not to everybody | that was between us | it wasn't yours to tell | I trusted you with that
+  = limits 3, candor 2; dev +0; +said, +rule
+  DEV nervous: It wasn't the WHOLE party. It was like fifteen people.
+  YOU: Dev.
+  DEV embarrassed: Okay. Okay, sorry. I didn't know it was like a secret.
+  # You're right, and he knows it. But he's sorry he broke a rule. He still doesn't know what it was like for you to stand there.
+* "It's a funny story. I wish you'd asked me first." <minimize>
+  ~ it is a funny story, but ask me first | you should've asked me | next time just check with me | I mean it's funny, I just wasn't ready for it
+  = candor 1, calm 1; dev +1; +folded
+  DEV relieved: Okay, so it IS funny! Oh my god, you scared me. I'll ask next time, I swear.
+  # It sounds fair, and you said it nicely. So he heard the nice part. He thinks there's gonna be a next time.
+* "I was laughing, too. I stood there and laughed the whole time." <own>
+  ~ I laughed at it too | I was laughing on saturday | I didn't stop you, I laughed | I laughed along with everybody
+  = candor 1; dev +1; +folded, +laughed
+  > "See?" says Dev. "You were laughing!"
+  DEV relieved: Okay, good. So are we good?
+  YOU: Yeah. We're good.
+  # That was hard to admit. But you laughed because fifteen people were looking at you, and you left that part out. So he thinks it was funny.
+* "So can I tell everybody about the spelling bee?" <ask>
+  ~ what if I told your story | how about I tell them about the spelling bee | you want me to tell yours | should I tell the one about you in eighth grade
+  = candor 2, courage 3, calm 2; dev +1; +said, +got_it, +bee
+  DEV shocked: What? No! Dude, you can't tell people about that!
+  > Then he looks at you.
+  DEV sad: Oh.
+  # You didn't have to explain it. He's got one too, and he's been scared for years that somebody would tell it.
+* "I made it funny so you wouldn't hang up." <disclose>
+  ~ I was joking so I wouldn't cry | it was the only way I could say it | I made it funny because it wasn't | I was trying not to cry
+  = candor 3, courage 3, calm 2; dev +2; +said, +got_it
+  [show coffee table]
+  > He puts his coffee down.
+  DEV sad: Oh.
+  # He knew the whole story except for that part. Now he knows.
+--
+{folded} -> wednesday
+{rule} > He keeps saying sorry. He looks pretty confused, though.
+{rule} -> fix
+
+== sorry
+[music tender]
+[DEV headdown]
+(close DEV)
+> For a while he doesn't say anything.
+DEV ashamed: Oh my god. I'm such a piece of shit. I'm literally the worst. I don't even know why you're friends with me.
+HOLD 10 Now he's looking at you, and it's really quiet. Can you not say anything for a minute?
+held:
+  = calm 3, limits 3, courage 1; dev +2; +tap
+  > He starts to say something, and then he doesn't.
+  DEV ashamed: You had the sink running when you called me, cause you didn't want anybody to hear you crying.
+  DEV ashamed: And I did that on Saturday. Like I put the sink in there, I did the sound and everything.
+  # If you'd told him he's not a piece of shit, he would've stopped right there. He needed a minute to quit thinking about himself and think about you.
+left:
+  = calm 1, limits 0, empathy 1; dev +1
+  > You tell him he's not a piece of shit. He says he kind of is. You tell him he's really not. So now you're making him feel better about the thing he did to you.
+  DEV relieved: Okay, good. So are we good?
+  YOU: I mean, not really.
+  # He felt bad and you couldn't stand it, because you love him. But he wasn't done thinking about it.
+--
+
+== fix
+DEV anxious: What do I do? I can text everybody right now and say I made it up. Like I can say you've never even been to Portugal.
+[show coffee table]
+[show phone hand DEV]
+? He's got his phone out, and he's ready to do it. What do you tell him?
+* "Yeah. Say you made it up." <comply>
+  ~ yes, tell them you made it up | go ahead and text them | say it never happened | good, do it now
+  = limits 1, courage 1; dev +0; +texted
+  > So he texts all of them at once.
+  [sound buzz]
+  DEV nervous: Okay, now they all wanna know if it's real.
+  # He offered, and it sounds like that'd be the end of it. But now they've all got a new question, so everybody's talking about it again.
+* "I'm starving. Can we go eat?" <deflect>
+  ~ can you just buy me lunch | let's just go eat | forget about it, I'm hungry | let's move on | don't do anything, buy me tacos
+  = calm 2; dev +1; +dropped
+  DEV relieved: Do you want tacos? I'll buy you tacos. I'll buy you like ten tacos.
+  # You're allowed to be done for today. But he asked you what to do, and you didn't tell him, so he's not gonna do anything.
+* "I don't know. I'm still kinda mad at you." <honest>
+  ~ I'm still mad | I need a while | I'm not ready to be ok with it | nothing yet, I'm still mad
+  = candor 3, limits 2, calm 1; dev +2; +mad
+  DEV nervous: That's fair. Can I still sit here, though?
+  YOU: Yeah.
+  # You didn't act like it was fixed, and he didn't leave. That's pretty good.
+* "You don't get to tell that one again. And nobody calls me Lisbon." <boundary>
+  ~ don't ever tell that story again | tell them to drop the nickname | keep it to yourself from now on | stop telling it
+  = limits 3, candor 3, calm 1; dev +2; +asked
+  DEV thoughtful: Never again, I swear. And I'll tell them to cut it out, and I won't make it a whole thing.
+  # That's two things, and he can actually go do both of them.
+--
+{mad} > You sit there for a while. He doesn't try to make you laugh, and that's hard for him.
+-> friday
+
+== wednesday
+[set kitchen evening]
+[sound buzz]
+[show phone hand]
+{skipped} > It's Wednesday night, and it's Dev. "EVERYBODY is asking if lisbon's coming friday. you have to come"
+{!skipped} > It's Wednesday night, and it's Dev. "everybody keeps asking if lisbon's coming friday lol"
+{cake} > Then there's another one. "i put in the part about how you still can't eat cake"
+{awake} > You told him you can't sleep. He thinks it's because you had such a good time.
+{!said & skipped} > You never told him why you don't want to go.
+{said & !laughed} > You told him it's a funny story, so he thinks it's fine. It isn't.
+{said & laughed} > You told him you were laughing, too, so he thinks it's fine. It isn't.
+> Remy sees the text, too. "Who's Lisbon?" {he} says.
+? Dev's waiting for an answer, and now so is Remy. What do you do?
+* Text him back. "it's not okay, dev" <honest>
+  ~ call him and tell him the truth | I text him that I'm actually upset | tell him it really bothered me | hey can you come over, I'm not ok with it
+  = candor 3, courage 3, calm 2; dev +1; +late, -folded
+  > You tell Remy it's a long story. Dev's at your door in fifteen minutes.
+  [DEV enter]
+  [hide phone]
+  {!said} DEV anxious: Not okay with what? What did I do?
+  {said} DEV anxious: Is this about Lisbon? I knew it. I knew you were mad.
+  {!said} YOU: Lisbon. That was the worst night of my life, and you used a breadstick for the candle.
+  {said} YOU: Yeah. That was the worst night of my life, and you used a breadstick for the candle.
+  DEV sad: Oh.
+  # You took back an "it's fine," and that's hard to do. It was two days late, and it still counts.
+  -> sorry
+* Text him back. "do one about you this time" <deflect>
+  ~ maybe we do a different one this time | maybe not this time | let's do something else friday | not sure I'm in the mood for that | eh maybe skip that one
+  = candor 1, courage 1, calm 1; dev +0; +hinted
+  > He writes back, "haha we'll see." You tell Remy it's nobody.
+  # You kind of said it. But it sounds like you're kidding around, so he has no idea that it hurts.
+* Don't text him back. Tell him in person on Friday, before the party. <withdraw>
+  ~ ignore the text | leave him on read | wait and tell him to his face | I just don't respond
+  = calm 1, judgment 1; dev +0; +in_person
+  > You tell Remy it's nobody. An hour later Dev sends you a picture of a breadstick. That was the candle, on Saturday.
+  # In person sounds a lot better than a text. But that gives him two more days to practice, and you're the only one who knows it's bothering you.
+* Text him back. "tell them I'll be there" <appease>
+  ~ haha yeah | sure lol | can't wait | I send a thumbs up
+  = calm 1; dev +1
+  > He sends you a picture of a breadstick. That was the candle, on Saturday. You tell Remy it's nobody.
+  # Now you've told him it's fine more than once. He believes you, because why wouldn't he?
+--
+
+== friday
+[set livingroom night]
+[DEV stand]
+[show crowd back]
+[sound crowd]
+[music none]
+(wide)
+{skipped} > You said you couldn't come. You came anyway.
+{in_person} > You were going to tell Dev before the party. He's been here since five, and he brought breadsticks.
+{!texted} > It's Friday night, and the party's packed. Some guy you've never met sees you and yells, "LISBON! Do the crying face!"
+{texted} > It's Friday night, and the party's packed. Some guy you've never met sees you and yells, "LISBON! Dev says he made it up! So did you cry or not?"
+{asked} > Dev did text everybody to cut it out. This guy didn't get the message, or he didn't care.
+{!folded} ? Everybody turns around and looks at you. Dev's across the room, and he heard it, too. What do you do?
+* "That's Dev's story. Ask him." <deflect>
+  ~ let dev handle it | dev, you wanna take this one | I look at dev | make dev do it
+  = calm 3, limits 3, courage 1; dev +1; +handed
+  > So now everybody's looking at Dev.
+  DEV stern: We're not doing that one. I shouldn't have even told you guys that one.
+  # He's the one who told it, so he can be the one who stops it. He already knows how you feel, so all you had to do was hand it to him.
+* "That one's not really funny to me." <refuse>
+  ~ don't call me that please | I don't do that one | that's not my name | can you not | no thanks
+  = candor 3, courage 1, limits 1; dev +0; +spoke
+  > "Oh," the guy says. "Oh, shit. Sorry." Then he goes to get a drink. It's really quiet in there for a second.
+  # It took one sentence, and the party's still going. Dev was about to say something, though. He's been waiting all week to fix this, and you did it for him.
+* "It was a cupcake, actually." <joke>
+  ~ go along with it | it wasn't even a cake | I make the crying face | give them what they want
+  = calm 1; dev +0; +cupcake
+  > Everybody laughs except Dev. "Wait, there's MORE?" says the guy.
+  # It's a good line, and it got you out of doing the face. But Dev finally quit telling that story, and now you're telling it.
+* Hold up one finger, and go get your coat. <withdraw>
+  ~ leave | I walk out | go home | I pretend I didn't hear | I get my coat
+  = calm 1, limits 1; dev +0; +gone
+  > You've got one arm in your coat already.
+  # You're allowed to leave, and you don't owe that guy anything. But you wanted to be here, and you've been here for four minutes.
+--
+{folded} ? Everybody turns around and looks at you. Dev's across the room, and he heard it, too. What do you do?
+* "That's Dev's story. Ask him." <deflect>
+  ~ let dev handle it | dev, you wanna take this one | I look at dev | make dev do it
+  = calm 1; dev +1; +handed
+  DEV excited: Wait, hold on, hold on, let me do the candle part!
+  # That would work if he knew. He thinks you love this, so you just gave him the microphone.
+* "That one's not really funny to me." <refuse>
+  ~ don't call me that please | I don't do that one | that's not my name | can you not | no thanks
+  = candor 3, courage 2, limits 2; dev +0; +spoke
+  > "Oh," the guy says. "Oh, shit. Sorry." Then he goes to get a drink. It's really quiet in there for a second.
+  # It took one sentence. It got weird for about four seconds, and the party's still going. And Dev heard it, too, so now he knows.
+* "It was a cupcake, actually." <joke>
+  ~ go along with it | it wasn't even a cake | I make the crying face | give them what they want
+  = calm 1, courage 1; dev +0; +cupcake
+  > Everybody laughs. "Wait, there's MORE?" says the guy.
+  # It's a good line, and it got you out of doing the face. But now they want the rest, and there's a guy across the room who'd love to tell it.
+* Hold up one finger, and go get your coat. <withdraw>
+  ~ leave | I walk out | go home | I pretend I didn't hear | I get my coat
+  = calm 1, limits 1; dev +0; +gone
+  > You've got one arm in your coat already.
+  # You're allowed to leave, and you don't owe that guy anything. But nobody in there knows why you left, and that includes Dev.
+--
+{folded & spoke} -> ducks
+{folded} -> accordion
+{cupcake} -> ducks
+{gone} -> ducks
+{late} -> fine
+{got_it & asked} -> bee
+{got_it & mad} -> bee
+-> ducks
+
+== bee
+[music hopeful]
+{handed} > Then he gets up on a chair, so everybody's looking at him and not at you.
+{spoke} > Then Dev gets up on a chair, so everybody's looking at him and not at you.
+[DEV clap]
+DEV embarrassed: Listen, I've got a way better one. So in eighth grade I was in the spelling bee, and I peed my pants in front of the whole school.
+{bee} > On Monday he said you could never, ever tell people about that.
+{!bee} > You were there for it, and in all these years he's never let you bring it up.
+> He tells the entire thing. He does all the voices.
+{tap} > He keeps looking over at you while he's telling it.
+LATER: Nobody calls you Lisbon after that. They've got a new name for Dev, and it's a lot worse, and he answers to it.
+END He told one about himself
+
+== fine
+[set porch night]
+[DEV stand]
+> Later you're both out on the porch. You can hear the party through the wall.
+{!skipped & !awake & !cake} DEV nervous: You said it was fine, though. On Monday. Like, you said it to my face.
+{cake} DEV nervous: You made a cake joke, though. On Monday. Like, you made ME laugh.
+{awake} DEV nervous: You told me you couldn't sleep, though. I thought you meant like, in a good way.
+{skipped} DEV nervous: You just said you couldn't come, though. On Monday. You didn't say why.
+YOU: Yeah. I know.
+DEV thoughtful: So how am I supposed to know when it's not fine?
+> That's a fair question, and you don't have a great answer.
+LATER: Now every time you tell him something's fine, he goes, "Fine fine? Or Lisbon fine?" It's so annoying. He's usually right.
+END He double-checks when you say it's fine
+
+== ducks
+{folded} > Dev heard you say that. He was about to do the whole story, and now he's just standing there.
+{!folded & cupcake} > Dev hears you do the rest of it. He doesn't come over.
+{gone} [DEV exit]
+{gone} > You go home. Dev texts you, "im sorry," and then he texts it again.
+{texted & !gone} > For the rest of the night people keep coming up to you to ask if it's true.
+{dropped & !gone} > "You didn't tell me to do anything," Dev says later. He's right.
+[show pizza table]
+> After that he's way too nice to you. He carries your stuff, and he laughs at everything you say. One night you guys get pizza.
+{!gone} DEV nervous: You want the last slice? You can have it. I don't even want it.
+{gone} > He gives you the last slice. He says he doesn't even want it.
+LATER: He never tells that story again. But you guys never really finish talking about it, and it's kind of weird between you for a while.
+END It's a little weird now
+
+== accordion
+{hinted} > You did tell him to do one about him. He thought you were kidding.
+{gone} > You can hear him all the way down the stairs. He even does the part where you turned the sink on so nobody would hear you crying.
+{!gone} > Dev does the whole thing, with all the voices. He even does the part where you turned the sink on so nobody would hear you crying. Then he holds up a breadstick, and he wants you to blow it out like it's the candle.
+{!gone} DEV happy: To Lisbon!
+LATER: He tells it again at Thanksgiving. There's a whole part now that never even happened. He still thinks you love it.
+END He's still telling it

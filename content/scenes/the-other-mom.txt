@@ -1,0 +1,334 @@
+title: The Other Mom
+id: the-other-mom
+region: motor
+role: parent
+level: 2
+minutes: 6
+skills: courage, notice, calm, perspective
+cast: woman(Brooke: she blond long), dot, kid(Ainsley: she red)
+set: street, day
+notes: A child who's getting picked on at school.
+logline: A girl in second grade has been picking on your daughter. You're at pickup, and that girl's mom just walked up to say hi.
+before: Your daughter's seven, and lately she's been asking to stay home on Mondays. Last night in the bath she finally told you why, and then she made you promise not to tell anybody. It's been going on for three weeks.
+goal: You want it to stop, and you want her to keep telling you things.
+caution: When somebody's mean to your kid, it's really tempting to lay down the law. Stay away from her. Stand up for yourself. It usually isn't the best way to go, because now it's one more thing Dot can get wrong. What works better is doing the grown-up part yourself and keeping her out of the middle. You can still do it your way in here, and you'll see where it goes.
+strict: You lean strict, so you'll want to give somebody orders today, and Dot's the one who'll be standing closest. She didn't do anything. Make sure it doesn't sound like she did.
+easy: You lean easygoing, and Brooke's really nice, so it'll be easy to just laugh along. You can be nice to her and still not laugh.
+away: You lean hands-off, so you might figure the kids will work it out. It's been three weeks, and they haven't.
+steady: You'll want to be honest with everybody, and that's usually right. Before you say anything, think about who's going to hear about it on Monday.
+principle: Keep her out of the middle
+why: A kid who tells on somebody has to go back to school with that person the next day. So it's a lot safer for her if it comes from a grown-up who saw something. And showing somebody works better than telling them, because it's really hard to argue with something you just saw.
+takeaway: Dot didn't have to say it. You let Brooke see it.
+mission: Ask a kid what they'd want you to do if somebody was being mean to them. Ask what they wouldn't want you to do, too.
+ifthen: When my kid tells me something and says "don't tell" | I'll figure out what she's scared of before I do anything
+---
+
+== start
+[sound bell]
+[WOMAN enter]
+WOMAN happy: Hi! Oh my god, you're Dot's {parent}, right? I'm Brooke, I'm Ainsley's mom!
+> You're waiting in front of the market, across from the school. Ainsley came up with the germs thing. If Dot touches you at recess, you've got Dot germs, and you have to wipe them off on somebody. Dot told you last night, and you promised not to tell.
+{did_nobody_came} WOMAN embarrassed: And I still feel so bad about her birthday, I swear I thought it was the next Saturday.
+SPARE WOMAN
+rude hurt: Whoa. Okay. I was just saying hi.
+huh confused: Sorry, what?
+nice happy: Aw, you're so sweet!
+ask confused: I don't know, honestly. Why?
+joke amused: Oh my god, stop.
+off confused: Wait, what are we talking about?
+quiet nervous: Um. Are you okay?
+--
+{style_strict} > Last night you told Dot to tell those kids to knock it off. She put her head under the water.
+{style_easy} > Last night you told Dot they were just jealous, and you let her stay up late.
+{style_away} > Last night you were on your phone when Dot told you. You had to ask her to say it again.
+{style_steady} > Last night you asked Dot how long it's been going on, and she counted it out on her fingers.
+WOMAN excited: Ainsley talks about her constantly. We have to get them together!
+? That's Ainsley's mom, and she just asked you for a playdate. What do you say?
+* "Oh yeah? What does she say about recess?" <ask>
+  ~ does she ever tell you about recess | have you asked her about recess | what happens at recess, though | has she said anything about recess
+  = courage 2, notice 1, calm 1; +public, ^steady
+  WOMAN nervous: Recess? Why, what happened at recess?
+  > She says it really loud. A couple of other parents turn around.
+  # That's where it happens, so you went right for it. But now she knows there's something, and five people are listening, and you promised Dot.
+* "Yeah, okay. How's next Saturday?" <appease>
+  ~ yeah, that'd be fun | yeah, let's set something up | we'd love that | okay, text me
+  = calm 1; +playdate, +clip, ^easy
+  [show phone hand WOMAN]
+  > "Yay!" she says. She's already getting her phone out.
+  # You're polite, and she's really friendly. Now there's a playdate, and Dot's going to hear about it from Ainsley.
+* "Aw, she does? Like what?" <ask>
+  ~ aw, that's so sweet | aw, she does? | oh yeah, like what | really, what does she say | what does she tell you
+  = notice 3, calm 3, ^steady
+  WOMAN amused: Oh, it's Dot this, Dot that. She does the whole thing at dinner.
+  # That's not how you feel about it. But you didn't say yes, and you didn't say anything's wrong, so she'll keep talking. Now you'll find out what she knows.
+* "Huh. Dot mostly talks about Nora." <deflect>
+  ~ oh, I haven't heard about ainsley | dot didn't say anything about her | I don't think I know who that is | that's funny, dot hasn't mentioned it
+  = calm 1, notice 1; +nora, +clip, ^away
+  WOMAN hurt: Oh. Um, who's Nora?
+  # You were being careful, and you kept your promise. But that hurt her feelings a little, and she doesn't know why you said it.
+--
+{clip} -> clip
+
+== germs
+{public} WOMAN relieved: Wait, is this about the germs thing? "Dot germs"? Oh my god, no, that's just a game they do! It's so funny!
+{!public} WOMAN amused: And have you heard about the germs thing? "Dot germs!" It's so funny!
+?9 She's laughing. What do you do?
+* "I don't think it's that funny to Dot." <honest>
+  ~ it's not funny to my daughter | dot doesn't think it's a game | I don't think dot likes it | it's not a game to her
+  = courage 3, perspective 1, calm 1, ^steady
+  WOMAN annoyed: No, they both do it, it's their thing.
+  # You said it, and you didn't yell. But it's your word against Ainsley's now, and she's only ever heard Ainsley's.
+* "So who else has them?" <ask>
+  ~ does anybody else ever have germs | who else gets to be it | is it ever anybody besides dot | wait, does anybody else have germs
+  = notice 3, calm 3, courage 1; +who_else, ^steady
+  WOMAN confused: Who else has what?
+  > "Germs," you say. "Like, is it ever anybody else?"
+  > She starts to say something, and then she stops.
+  # You didn't tell her anything. You asked one little question, and now she has to think about it.
+* "So who came up with that?" <ask>
+  ~ whose idea was it | who started it | did ainsley make that up | who thinks of this stuff
+  = calm 2, courage 1; +proud, ^strict
+  WOMAN proud: Oh, that was all Ainsley! She's always coming up with something.
+  # You wanted her to hear it herself. But you already knew who came up with it, and she's proud of her, so that's all she heard.
+*! Smile a little, and let her finish. <wait>
+  ~ I just smile | I wait till she's done laughing | ha, yeah, kids | don't say anything
+  = calm 2; +smiled, ^easy
+  WOMAN happy: Right? They're just so weird!
+  # You were being polite, and you needed a second. But she thinks you're laughing too.
+--
+
+-> promise
+
+== clip
+{nora} YOU: Her best friend.
+WOMAN excited: Okay, you have to see this. It's from the picnic.
+[show phone hand WOMAN]
+> It's a video, and it's eleven seconds long. Everybody's running away from Dot and screaming, "Dot germs! Dot germs!" Dot runs after them for a second, and then she just stands there.
+WOMAN amused: It's this germs game they do! It's so funny!
+?9 Brooke's laughing at the video, and she's looking at you. What do you do?
+* "I don't think Dot's having fun in that." <honest>
+  ~ she's not laughing | it doesn't look like a game to me | look at dot, she stopped running | that's not funny to her
+  = courage 3, perspective 1, calm 1, ^steady
+  WOMAN annoyed: No, look, she's smiling!
+  # You said what you saw, and you didn't yell. But she is smiling in it, so Brooke's sure she's right.
+* "Wait, can you play it again?" <ask>
+  ~ can I see that again | play that one more time | hold on, go back | can we watch it again
+  = notice 3, calm 3, courage 1; +who_else, ^steady
+  > She plays it again. About halfway through, she stops laughing.
+  # You didn't tell her anything. You let her watch it one more time, and this time she was watching Dot.
+* "Can you send me that?" <act>
+  ~ could you text me that video | I want that one, send it to me | send it to my phone | can I have that
+  = notice 2, calm 2; +video, ^away
+  WOMAN happy: Oh my god, yes! Hold on, what's your number?
+  # Now you've got it, and you might need it. But she thinks you want it because it's cute.
+*! Smile a little, and give her the phone back. <wait>
+  ~ I just smile | ha, yeah, cute | say it's cute | don't say anything
+  = calm 2; +smiled, ^easy
+  WOMAN happy: Right? They're just so weird!
+  # You were being polite, and you needed a second. But she thinks you're laughing too.
+--
+
+== promise
+{who_else & !clip} WOMAN thoughtful: Um. No, I guess it's always Dot.
+{who_else & clip} WOMAN thoughtful: Huh. They're all running away from her.
+{proud} > She's still smiling. Then she looks at your face.
+{!who_else & !proud & !clip} > She's looking at your face now.
+{clip & smiled} > Then she looks at your face again, and she stops smiling.
+{video} > She sends it, and then she looks at your face.
+{!clip} WOMAN nervous: Wait, did Dot say something to you?
+{clip} WOMAN nervous: Wait, did Dot tell you she doesn't like it?
+? You promised Dot you wouldn't tell anybody. What do you say to Brooke?
+* "Yeah. She asked me not to tell you." <honest>
+  ~ yes, she told me last night | she did, but she made me promise | yeah, she's really upset about it | she told me everything
+  = courage 3, calm 1; dot -2; +told, ^steady
+  WOMAN shocked: Oh no. Okay, I'm gonna ask her. I'm just gonna go ask her right now.
+  # It's the truth, and Brooke's really listening. But Dot asked you for one thing, and Brooke's about to walk right up to her with it.
+* "That's between me and Dot." <boundary>
+  ~ I can't really say | I'd rather not say | that's private | you'd have to ask her
+  = courage 2, calm 1; dot -1; +told, ^strict
+  WOMAN nervous: Okay, so that's a yes. Oh my god. I'm gonna ask her.
+  # You didn't tell her, and you tried really hard not to. But nobody says that when the answer's no.
+* "No. You did, just now." <lie>
+  ~ no, you just told me | dot didn't say anything, you did | I'm just going by what you said | nope, I heard it from you
+  = perspective 3, calm 2, courage 1; dot +2, ^steady
+  WOMAN annoyed: Okay, well, it's just a game, and they both play it, so you can ask her.
+  # That's not the whole truth. But now nobody can say Dot told, and she's the one who has to go in there on Monday.
+* "No. Her teacher did." <lie>
+  ~ ms. okafor told me | her teacher mentioned it | it was her teacher | the school called me
+  = calm 1, perspective 1; dot +0; +teacher, ^away
+  WOMAN shocked: Wait, Ms. Okafor said something? What'd she say?
+  > You say you don't really remember.
+  # You kept Dot out of it, and that's what she asked you for. But it isn't true, and all Brooke has to do is ask Ms. Okafor.
+--
+
+== hands
+{playdate & !told} > Brooke's got next Saturday open on her phone.
+{nora & !told} > Brooke's looking around for a kid named Nora.
+{told} > Brooke's already looking around for Ainsley.
+[hide phone]
+[set street day]
+[WOMAN stand]
+[KID stand]
+[KID face amused]
+[DOT stand]
+[DOT face excited]
+[DOT sleeves]
+> It's really warm out, and all of second grade comes across the street at once. You can hear Ainsley laughing before you see her.
+[KID laugh]
+LOOK 2 Dot just saw who you're talking to. How's she really doing?
+* She's smiling at both of you. @face
+  # That's the one she does for the school picture. It doesn't tell you anything.
+* Her sleeves are pulled down over her hands. ! @hands
+  = notice 3; +saw_hands
+  # It's really warm out. She's not cold.
+* Her hair's sticking out all over the place. @body
+  # It's three o'clock on a Friday. It looks like that every day at three.
+* She's keeping Brooke between her and Ainsley. ! @body
+  = notice 2
+  # She walked all the way around Brooke to get there.
+* Ainsley's laughing about something. @sound
+  # You can hear her from here. It's about a hamster. It's not always about Dot.
+--
+{told} WOMAN nervous: Dot? Honey? Ainsley's not being mean to you, is she? You guys are just playing, right?
+{!told} WOMAN warm: Hey, Dot! We were talking about your germs game! You like that game, right?
+DOT neutral: Yeah.
+{!told} WOMAN relieved: See? They're just playing around!
+{told} WOMAN relieved: Oh, thank god. Okay.
+{!saw_hands} > Dot's smiling. It's really warm out, and her hands are all the way up in her sleeves.
+GUT tell Dot to talk | yell at Ainsley | show her | go home
+?key Dot looked at Ainsley before she said it. She's still looking at her. What do you say?
+* "Dot, do you like that game?" <ask>
+  ~ look at me, dot | dot, it's okay, you can tell her | go ahead, sweetie, tell her the truth | do you really like it | you can say it, I'm right here
+  = courage 2, calm 2, perspective 1; dot -2, ^steady
+  DOT nervous: I said yeah! I already said yeah!
+  # You wanted to give her one more chance to say it. But she can't say it with Ainsley standing right there, and now she's had to lie about it twice.
+* "Look at her hands." <reflect>
+  ~ look at her sleeves | why do you think her hands are up her sleeves | see what she's doing with her hands | her hands are in her sleeves and it's hot out
+  = notice 3, courage 3, calm 2; dot +2; +showed, ^steady
+  WOMAN confused: What about them? Dot, are you cold, honey?
+  DOT neutral: No, it's so nobody gets them.
+  > The germs. She's doing it so nobody gets the germs.
+  # You didn't tell on anybody, and you didn't make Dot do it either. Brooke got to see it for herself, and she can't argue with it.
+* "Look at her face." <reflect>
+  ~ look how she's smiling | does she look happy to you | that's not her real smile | look at that smile
+  = notice 1, courage 2; dot -1, ^steady
+  WOMAN relieved: Aw, she's smiling! See?
+  # You know that's the one she does for the school picture. But Brooke doesn't know that, so all she saw was a happy kid.
+* "Who's she looking at right now?" <confront>
+  ~ she's only saying that cause ainsley's standing there | look at ainsley | she won't say it in front of ainsley | she keeps checking with ainsley
+  = courage 3, notice 1; dot -3; +pointed, ^strict
+  KID angry: What? I didn't even do anything!
+  DOT nervous: No, she didn't do anything!
+  # You're right about it, and Brooke could've seen it, too. But now everybody's looking at Ainsley, so Dot has to stick up for her.
+* "Can I call you tonight, around eight?" <withdraw>
+  ~ let's talk about it later | we should get going, I'll text you | come on, dot, let's go home | can we talk some other time
+  = calm 2, perspective 2; dot -1; +left, ^away
+  WOMAN happy: Yeah, for sure! Have a good weekend!
+  # Talking later, without the kids there, sounds really smart. But she just heard Dot say she likes it. By tonight, that's all she'll remember.
+--
+{showed} WOMAN shocked: Oh my god.
+{showed & smiled} > "You were smiling," she says, really quietly.
+{showed & proud} > "She made it up," she says, really quietly.
+{showed & clip & !smiled} [show phone hand WOMAN]
+{showed & clip & !smiled} > She looks at her phone. "I sent that to my mom," she says, really quietly.
+{showed} > Her whole face goes red. She doesn't say sorry. She says, "Ainsley. Car," and she walks her there really fast.
+
+== car
+[set car day]
+[DOT sit]
+{showed & !told} DOT nervous: So is Ainsley in trouble? Like, do I have to say something to her?
+{!showed & !left & !told} DOT angry: Why'd you say that in front of everybody? Now she's gonna be so mad at me!
+{left & !told} DOT nervous: You didn't say anything to them, right?
+{style_strict} DOT nervous: Are you gonna go yell at the principal?
+{style_easy & !told} DOT hopeful: Can I just stay home on Monday?
+{style_away} DOT surprised: I didn't think you were listening. Like, last night.
+{told} DOT sad: You promised, though. You said "I promise."
+SPARE DOT
+rude hurt: Why are you being mean?
+huh confused: What?
+nice relieved: Okay.
+ask confused: I don't know.
+joke annoyed: That's not funny.
+off confused: What are you even talking about?
+quiet nervous: {Parent}? It's green.
+--
+? You're at a red light, and she's looking at you in the mirror. What do you say?
+{told} * "I know. I'm sorry. I couldn't keep that one." <own>
+  ~ I broke my promise and I'm sorry | I should've told you first | you're right, I promised | I'm sorry, I had to
+  = perspective 3, courage 3, calm 2; dot +3; +owned, ^steady
+  DOT sad: You could've told me first, though.
+  # You said it straight, and you didn't explain it away. She told you what to do next time, too. That's a pretty good sign.
+* "How about you play with Nora for a while?" <boundary>
+  ~ stay away from her for a while | I don't want you near that girl | you're not playing with ainsley anymore | find somebody else to play with
+  = calm 1; dot -3; +rule, ^strict
+  DOT crying: But Ainsley used to be my best friend!
+  # You said it nicely, and Nora's great. But it's still a new rule, and it's for Dot, and she's not the one who did something wrong.
+* "Do you want me to talk to your teacher on Monday?" <ask>
+  ~ should I tell your teacher | want me to call the school | do you want your teacher to help | I could talk to ms. okafor, would that be okay
+  = perspective 2, calm 1, courage 1; dot +1; +ask_teacher, ^steady
+  DOT thoughtful: Um. Can you do it when nobody's in there?
+  # That's a good idea, and you asked her first. But it's one more thing she has to decide, and she's seven, and she's tired of it.
+* "I got it from here. You don't have to do anything." <fix>
+  ~ I'm taking care of it | this is my job now | you don't have to fix this, I will | let me handle this one
+  = courage 3, perspective 3, calm 1; dot +3, ^steady
+  DOT suspicious: Like not anything?
+  YOU: Not anything. You just go play.
+  # She's been running this by herself for three weeks. You took it off her, so now she can just go to recess.
+* "What do you wanna say to her on Monday?" <ask>
+  ~ let's practice what you can say | you could tell her to stop | next time you gotta stand up for yourself | what if you told her how you feel
+  = perspective 1, courage 1; dot -2, ^steady
+  DOT tired: I already said it, though, like a hundred times.
+  # That's good for a lot of things, and it sounds like you believe in her. But she's been doing this by herself for three weeks, and you just handed it back to her.
+--
+{left} -> sleeves
+{pointed} -> nobody
+{!showed} -> school
+{rule} -> apart
+{teacher} -> apart
+{told & owned} -> first
+{told} -> fine
+
+== old
+DOT hopeful: Can she still come over, though? Like if there's no germs?
+> You look at her in the mirror. They used to be best friends. You kind of forgot that part.
+LATER: On Monday somebody yells "Dot germs," and Ainsley says that's so old. And that's it. That's the end of it. Brooke doesn't say hi to you at pickup anymore. The girls don't notice.
+END Now it's old
+
+== first
+> She's mad at you all weekend.
+LATER: The game's over by Tuesday. On Wednesday Dot comes up with a new rule. You're allowed to tell somebody, but you have to tell her first. She makes you say it back to her.
+END You have to tell her first
+
+== fine
+> She looks out the window the rest of the way home.
+LATER: The game's over by Tuesday, and Ainsley makes her a card. Every day you ask Dot how recess was, and she says it was fine. She used to tell you who said what.
+END She says recess is fine
+
+== apart
+{rule} > She doesn't say anything else till you're home.
+{rule} LATER: The game's over by Tuesday. Ainsley asks if she wants to play horses, and Dot says she has to play with Nora. She tells you that at dinner, like it's nothing.
+{!rule} LATER: That night Brooke texts you. "ok so ms okafor has no idea what you're talking about?? honestly I think the girls need a break from each other." The game's over by Tuesday. Dot plays on the other side of the yard now.
+END They're not allowed to play together
+
+== school
+{video} LATER: That night Brooke texts you. "hey! talked to A, she says D is totally fine with it." So on Monday you show Ms. Okafor, Dot's teacher, the video. She watches it twice. She moves some seats that same day, and by Thursday it's over.
+{!video} LATER: That night Brooke texts you. "hey! talked to A, she says D is totally fine with it." So on Monday you go see Ms. Okafor, Dot's teacher, before school. She didn't know, and she moves some seats. It takes about two more weeks to stop.
+END They both said it was a game
+
+== nobody
+LATER: That night Brooke texts you. "A cried the whole way home. she says she didn't even do anything." On Monday nobody yells "Dot germs." Nobody says anything to Dot at all. "I didn't even have any germs today," she tells you at pickup. You go back in to find Ms. Okafor, her teacher.
+END Now nobody talks to her
+
+== sleeves
+[set street day]
+[DOT enter]
+[DOT hugself]
+> You called Brooke that night. "I asked them both, though," she said. "They both said they like it."
+> It's Monday, and you're back at pickup. It's seventy-five degrees out, and Dot's hands are up in her sleeves.
+DOT neutral: It was good. Recess was good.
+{playdate} > Brooke waves at you from across the street. She wants to know if Saturday still works.
+{video} [show phone hand]
+{video} > You've still got the video on your phone. You've watched it about ten times.
+{!ask_teacher} LATER: You find out the rest from Ms. Okafor, Dot's teacher. She calls you in two weeks, because Dot won't hold anybody's hand in line.
+{ask_teacher} LATER: Dot's teacher, Ms. Okafor, was out sick that Monday, and you never went back. She's the one who calls you, two weeks later, because Dot won't hold anybody's hand in line.
+END Her hands are still in her sleeves

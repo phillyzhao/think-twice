@@ -1,0 +1,111 @@
+title: Take Off the Candles
+id: quick-candles
+region: parietal
+role: citizen
+level: 1
+minutes: 2
+quick: yes
+skills: notice, empathy, judgment
+cast: woman(The woman ahead of you: brown bun), clerk(Marisol: she young apron)
+set: store, evening
+notes: none
+logline: A woman at the register is a few dollars short. The line's long, and nobody's being nice about it.
+before: It's six-thirty, and you stopped for soup on the way home. There's one register open. You don't know her, and she doesn't know you.
+goal: You want to help her out, and you don't want to make her feel worse.
+principle: Help where nobody has to watch
+why: When somebody's embarrassed, everybody looking at them is most of the problem, and that includes the nice people. So help the quiet way. If you can, give everybody something else to look at.
+takeaway: She could take five dollars from you. She just couldn't do it in front of the whole line.
+mission: Next time somebody's stuck at a register, find something else to look at, and keep your face friendly.
+ifthen: When somebody's having a hard time in public | I'll help in a way nobody else has to see
+---
+
+== start
+SPARE WOMAN
+rude hurt: I'm going as fast as I can!
+huh confused: Sorry, are you talking to me?
+nice embarrassed: Thank you, that's nice.
+ask embarrassed: I don't know, I'm sorry, I'm just trying to pay.
+joke confused: Um, okay.
+off confused: I'm sorry, I can't talk right now.
+quiet embarrassed: Sorry, I'm sorry, just one second.
+--
+[show candle counter]
+CLERK neutral: That's gonna be twenty-three sixty.
+WOMAN embarrassed: Hang on, I've got it, I think I've got it.
+[show money counter]
+> She's got milk, eggs and birthday candles, and she's counting out change, one coin at a time. Marisol, the cashier, can't talk quietly. It's dark out, and the line's long. Behind you a guy goes, "Oh, come on," and now the whole line's looking at her.
+? You're next. What do you do?
+* Point at her milk. "Is that one any good?" <invite>
+  ~ make small talk with her | is that milk any good | ask her about the milk | talk to her about her groceries
+  = notice 0, empathy 2, judgment 0; woman -1; +seen
+  WOMAN embarrassed: What? Oh, um, sorry, now I lost count.
+  # You were trying to make it feel normal. But she was counting, and now she has to start over, with the whole line watching.
+* Hold up your soup. "Is this on sale?" <deflect>
+  ~ ask the cashier something | excuse me, how much is this | do you guys have a bathroom | say something so they look at me
+  = notice 3, empathy 2, judgment 2; woman +2
+  CLERK confused: Um, let me look. No, I think it's just regular soup.
+  # The whole line looked at you and your soup for a minute. Nobody looked at her, so she got to finish counting.
+* Read the back of a pack of gum. <withdraw>
+  ~ look away | mind my own business | look at my phone | act like nothing's happening
+  = notice 1, empathy 1, judgment 2; woman +0
+  > It's got four calories. Everybody else is still looking at her.
+  # You gave her some room, and that's more than anybody else did. It doesn't do much about the guy behind you, though.
+* Turn around. "Give her two minutes." <confront>
+  ~ hey, back off | leave her alone | relax, dude, she's counting | be patient, she's almost done
+  = notice 1, empathy 2, judgment 0; woman -1; +seen
+  > He puts his hands up. Now the people behind him are leaning over to see what's going on.
+  # He had it coming. But you also told the whole line what the holdup was.
+--
+{seen} > She's going fast now. A quarter rolls off the counter, and nobody picks it up.
+> She comes out $3.60 short.
+WOMAN neutral: Can you just take off the candles?
+?key You've got a five in your pocket. What do you do?
+* Pay for them, and run them out to her car. <fix>
+  ~ get them for her and catch up with her | give them to her outside | buy them after she leaves | bring them to her in the parking lot
+  = empathy 2, judgment 1, notice 0; woman -1; +outside
+  > It takes Marisol a minute to ring them up, so you have to run.
+  # You had the right idea: no crowd. But it's dark out, and she's never seen you before, and you're running at her.
+* Whisper to Marisol. "Put them on mine." <fix>
+  ~ I've got it, it's four bucks | add them to my stuff | I'll pay for the candles | it's on me
+  = empathy 2, judgment 1, notice 1; woman -1
+  CLERK happy: Aw, hon, you hear that? Somebody's getting your candles!
+  WOMAN embarrassed: Oh, no, no, that's okay, I don't need them.
+  # You were trying to keep it quiet, and that was a good idea. But Marisol can't, so now the whole line knows.
+* Put the five down. "You dropped this." <lie>
+  ~ I think this is yours | hey, this fell out of your pocket | I slide the five over to her | is this your five dollars
+  = empathy 3, judgment 3, notice 2; woman +2; +five
+  > She looks at the five, and then she looks at you.
+  # It's a tiny lie, and she knows it's a lie. It means she can take it and nobody has to say thank you.
+* Let her put them back. <withdraw>
+  ~ mind my own business | look at my phone | say nothing | don't get involved
+  = empathy 1, judgment 2, notice 1; woman +0
+  > Marisol takes them off. "Twenty even," she says.
+  # You didn't make it any worse, and that counts for something. But you had a five in your pocket.
+--
+{outside} -> lot
+{five & seen} -> back
+{five} -> took
+
+== left
+[hide candle]
+> The candles go in the basket under the register, with the other stuff people put back.
+END The candles stayed at the store
+
+== lot
+[set carpark evening]
+[show keys floor]
+> She hears somebody running up behind her in the dark, and she drops her keys.
+WOMAN afraid: What do you want?
+[show candle hand]
+> You hold out the candles. She takes them. Then she gets in her car, and you can hear the doors lock.
+END She locked her doors
+
+== back
+WOMAN cold: That's not mine.
+> She pushes it back to you. The whole line's watching her do it.
+END She pushed it back
+
+== took
+WOMAN warm: Yeah, thanks, I'm always dropping stuff.
+> She slides the candles back over to Marisol herself.
+END She got the candles

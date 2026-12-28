@@ -1,0 +1,417 @@
+title: Night Shift
+id: night-shift
+region: insula
+role: partner
+level: 3
+minutes: 6
+skills: courage, empathy, calm, notice
+cast: remy, baby
+set: bedroom, night
+notes: A new parent with postpartum depression who is having suicidal thoughts. No method is described. You can always skip this one.
+whatif: In this one, it's seven years ago, and Dot's a baby.
+logline: It's almost three in the morning and the baby's finally asleep. Remy hasn't been okay for weeks, and tonight you find out how bad it is.
+before: You and Remy are so tired that you figured this is just what it's like, having a six-week-old. But Remy used to be funny when {he} was tired, and there hasn't been a joke in weeks. {He}'s got a checkup on Monday. It's Friday night, and your son, Cal, is at your mom's for the weekend.
+goal: You want to know how bad it really is, and you want {him} to be okay.
+principle: Ask straight out, stay close, call tonight
+why: Any parent can get postpartum depression, even if they didn't give birth. It's common, and it gets better with treatment. Asking somebody about suicide doesn't put the idea in their head (Dazzi, 2014). If they say yes, call or text 988. The Maternal Mental Health Hotline, 1-833-852-6262, is open all night too.
+takeaway: It's an illness. You can call somebody about it at three in the morning, and they'll pick up.
+mission: Put 988 and 1-833-852-6262 in your phone. Then ask a new parent how they're sleeping, and if they just say "fine," ask again.
+ifthen: When someone I love says we'd be better off without them | I will ask if they're thinking about suicide, and I won't leave them alone
+help: maternal, 988
+---
+
+== start
+[REMY sit]
+[show crib right]
+[show sleeper right]
+[show openbook table]
+[show mail floor]
+REMY numb: She stops crying when you pick her up, did you ever notice that? She doesn't stop for me.
+SPARE REMY
+rude numb: Yeah. I know. I'm sorry.
+huh confused: What? Sorry. I'm so tired.
+nice ashamed: You don't have to be nice to me.
+ask numb: I don't know. I can't think.
+joke numb: Yeah. Ha.
+off confused: What? I don't, um. What?
+quiet ashamed: You can go to sleep. I'm okay.
+--
+(wide)
+> It's 2:50, and Dot's been asleep for nine minutes. Remy, your partner, is sitting on the edge of the bed, folding the same baby sock over and over. {He}'s talking so quietly that you almost miss it.
+> You're both still in yesterday's clothes, and nobody's opened the mail in two weeks. There's a notebook open on the table, on a page that says "How she likes things."
+LOOK 3 You've been telling yourself {he}'s just tired. What here isn't just being tired?
+* {He}'s still in yesterday's clothes. @clothes
+  # So are you.
+* {He} isn't sleeping, and Dot is. ! @body
+  = notice 2
+  # Every new parent's tired. But if you can't sleep even when the baby's sleeping, that's different, and a doctor's going to want to know about it.
+* There's two weeks of mail on the floor. @mail
+  # You have a newborn. That's pretty normal.
+* The notebook's got a page called "How she likes things." ! @openbook
+  = notice 3; +saw_page
+  # It's in {his} handwriting, it's got fourteen steps, and it's written to you. Sometimes people do that when they're planning not to be here.
+* {He} said Dot doesn't stop crying for {him}. ! @said
+  = notice 2
+  # Dot does, all the time. {He}'s only counting the times she didn't.
+* {He}'s talking so quietly that you can hardly hear {him}. @said
+  # You both are. Dot's been asleep for nine minutes.
+--
+(close REMY)
+[REMY headdown]
+REMY numb: You guys would be better off without me.
+> {He} says it in a totally normal voice.
+?type "You guys would be better off without me," {he} says. What do you say?
+* "What do you mean, better off?" <ask>
+  ~ what do you mean without you | better off how | without you where | say that again
+  = notice 3, courage 2; remy +1; +meant
+  REMY ashamed: I don't know. Like if I just wasn't here, it'd be easier for everybody.
+  # You stayed calm and you asked. Now there's one more question, and it's the really direct one.
+* "You're not thinking about killing yourself, are you? We need you." <ask>
+  ~ what, no, don't say that | that's not true | how can you say that | you're a great parent | we love you | you wouldn't do anything, right
+  = empathy 2, courage 2; remy -1; +dont_say
+  REMY numb: Okay. Sorry. Just forget I said anything, okay?
+  # You asked, and that takes guts. But "you're not, are you?" only has one right answer, so {he} gave it to you. Ask it flat out, like any other question: "Are you thinking about killing yourself?"
+* "You mean, like, if you were dead?" <ask>
+  ~ are you thinking about killing yourself | are you thinking about suicide | do you want to die | are you having thoughts of ending your life | are you suicidal
+  = courage 3, candor 3; remy +2; +asked
+  > {He} stops folding.
+  REMY numb: I think about not being here. Like when I'm heating up the bottles, I'm like, she's so little, she wouldn't even remember me.
+  # You asked it straight out, in a normal voice, and that doesn't put the idea in somebody's head. You can use the word "suicide," too. For weeks nobody knew but {him}, and now you do.
+* "You haven't slept in weeks. I've got her tonight, and we'll talk in the morning." <fix>
+  ~ you're just exhausted, you'll feel better in the morning | you just need sleep | get some rest | you're just tired | I'll do the feeds
+  = empathy 3; remy +0; +sleep
+  REMY numb: Sure. Yeah. In the morning.
+  # You're right, {he} needs sleep, and you really would do it. But {he} said something scary, and now it has to wait till the morning.
+--
+{asked} -> babysitting
+
+== second
+{dont_say} > {He} picks the sock back up. For a minute you both act like nobody said anything.
+{sleep} > {He} doesn't lie down. {He} picks the sock back up.
+{meant} > "Easier for everybody," {he} says again, really quiet.
+> Dot makes a little noise. You both freeze until she stops.
+{saw_page} REMY numb: Anyway, it's all in the notebook, like which bottle, and how she likes to be held and everything. If you ever need it.
+{!saw_page} REMY numb: Anyway, I wrote it all down for you in the notebook, like which bottle, and how she likes to be held and everything. If you ever need it.
+? "If you ever need it," {he} says. {He} wrote you fourteen steps for taking care of Dot. What do you say?
+* "Put that down and come to bed, babe. We'll call somebody on Monday." <comfort>
+  ~ come to bed, please | let's sleep on it | we'll talk about it tomorrow | we'll deal with this after the weekend | let's just get some sleep
+  = empathy 2; remy -1
+  REMY numb: I've got that checkup on Monday, so I'll just tell them then.
+  # You could tell it was bad enough to call somebody. You're so tired that Monday sounded soon.
+* "I'm just gonna ask you. Are you thinking about suicide?" <ask>
+  ~ babe, do you want to die | are you thinking about killing yourself | are you suicidal | are you thinking about ending your life
+  = courage 3, candor 3; remy +2; +asked
+  [REMY cry]
+  REMY crying: I don't want to. I don't want to, I just keep thinking it, and I can't make it stop.
+  # It's okay that you didn't ask right away. You asked now, and that counts just as much. {He} doesn't want to die, and {he}'s still in danger. For a lot of people that's what suicidal thoughts are like.
+* "I'll only need it when you finally get some sleep." <minimize>
+  ~ a year from now we're gonna laugh about this | it gets easier | everyone finds it hard at first | this is the hardest bit | it's gonna get better
+  = empathy 2, calm 1; remy -1
+  REMY numb: Yeah. Probably.
+  # That's a nice way to hear it, and you wanted it to be true. But {he} wasn't talking about a nap, and now {he} knows you didn't catch it.
+* "Why would I need it?" <reflect>
+  ~ when would I need it | why would I need that | where are you going to be | need it for what
+  = notice 3, courage 2; remy +1; +asked
+  > {He} looks at the notebook, and then {he} looks at you.
+  REMY numb: If I wasn't here. I think about that a lot. Like, not being here.
+  # You heard what {he} said and you asked about it, and {he} told you. You can also just use the word suicide. It's okay to say it, and it gets you there faster.
+--
+{!asked} -> four_forty
+
+== babysitting
+[music tender]
+(close REMY)
+> {He} looks over at the crib, where Dot's sleeping.
+REMY ashamed: I look at her and I don't feel anything. Like, nothing. It's like I'm babysitting, and I keep waiting for her parents to come get her.
+> {He} says it like {he} did something awful.
+?type "It's like I'm babysitting," {he} says. {He} can't look at you. What do you say?
+* "How long have you been feeling like that?" <ask>
+  ~ since when | when did it start | how long has it been like that | how long have you felt this way
+  = empathy 3, notice 2; remy +2; +since
+  [REMY coverface]
+  REMY crying: Since like the second week. Everybody said it might take a few days to feel it, so I just kept waiting.
+  # So it started at some point. That means {he} wasn't always like this, and {he} doesn't have to stay like this.
+* "My cousin didn't even like her kid till he was like two." <comfort>
+  ~ everybody feels like that at first | it's normal | every new parent feels that | it's the lack of sleep | everybody goes through that
+  = empathy 2, candor 1; remy -1; +cousin
+  REMY numb: Did she think he'd be better off without her, though?
+  # A lot of people do need time to love their baby. You wanted {him} to feel less alone, and that part's kind. It's the other part that's scary.
+* "That's not you, babe. That's a sickness. It's got a name." <inform>
+  ~ that's an illness, it's called postpartum depression | it's not you, it's an illness | that's postpartum depression | it's a medical thing and it's treatable | this is really common and there's help for it | you're sick, and there's treatment
+  = candor 3, calm 3; remy +2; +named
+  REMY confused: It is? I thought it was just me. I thought I was just, like, bad at this.
+  # It came out kind of blunt. But any parent can get it, even if they didn't give birth, and {he} thought this was just who {he} is.
+* "You're good with her, though. You can tell which cry is which." <praise-person>
+  ~ but you're so good with her, she loves you
+  ~ you're doing amazing | you're so good with her | you're a wonderful parent | you're a great parent | she loves you so much
+  = empathy 3; remy -1; +good_with
+  REMY tired: No, I'm not. That's what I'm trying to tell you. I'm not!
+  # You believe that, and you're probably right. But {he} was telling you something's wrong, and it's hard to do that while somebody's telling you you're great.
+--
+
+== now
+[REMY sit]
+{since} > The second week. That was a month ago.
+{named} > "Postpartum depression," you tell {him}. {He} says it back to you, really quiet.
+{cousin} > You don't have an answer for that one.
+{good_with} > You stop talking for a while, and {he} calms down a little.
+REMY nervous: I mean, I've got the checkup on Monday, so I'll just tell them Monday.
+> It's Saturday now, at three in the morning. Monday's two days away.
+GUT call somebody | wait | hold {him} | check on Dot
+?key "I'll just tell them Monday," {he} says. Monday's two days away. What do you do?
+* "I'm calling your mom. She can be here by noon." <invite>
+  ~ let's get Gloria | I'm calling Gloria | your mom would know what to do | let's call your mother
+  = empathy 2, courage 1; remy -1; +instead
+  REMY afraid: Please don't call my mom. Please. She'll come over and she'll cry and I'll have to make her feel better.
+  # {His} mom's going to be a big help this week, and it was good to think of her. Tonight you want somebody who does this for a living.
+* "I'm calling somebody right now. You can be mad at me." <act>
+  ~ no, right now, I'll call and you just sit here with me | we're calling tonight | no, right now | let's call someone now, I'll start | I'm calling with you
+  = courage 3, calm 3; remy +2; +now
+  REMY annoyed: It's three in the morning. You're not calling anybody.
+  YOU: They're up. I'll do the talking, okay? You don't have to do anything.
+  > {He} doesn't say yes. {He} doesn't say no again, either.
+  # {He} didn't want you to, and you did it anyway. There are people whose whole job is to be awake right now. And {he} didn't have to decide if it was bad enough.
+* "Okay. Monday. I'll come with you, and we'll tell them together." <comply>
+  ~ alright we'll go together Monday | it can wait until Monday | I'll be there with you | okay, we'll do it Monday
+  = empathy 2; remy +1; +waited
+  REMY relieved: Okay. Yeah. Monday.
+  > You turn off the light. {He} says good night. You're asleep in about a minute.
+  # Going with {him} is a really good idea. Waiting isn't. If somebody tells you they're thinking about suicide, you call that night, and you stay awake with them.
+* "I'm calling 911. I'm not gonna sit here and hope." <escalate>
+  ~ I'm calling an ambulance | we're going to the emergency room | I'm taking you to the hospital | I'm calling 911 right now
+  = courage 3; remy -1; +instead, +nine
+  [REMY shakehead]
+  REMY afraid: No! No, no, no, please. They'll take her. They're gonna take her away from us!
+  > So that's why {he} didn't want to tell anybody. You put your phone down on the bed, where {he} can see it.
+  # That's the right call if {he}'s about to hurt {himself}, or if Dot isn't safe. Right now {he}'s sitting here talking to you, and there's a number for that, too.
+--
+{waited} -> four_forty
+
+== call
+[show phone bed]
+{instead} > So you call 988 instead, and you put it on speaker, on the bed between you.
+{!instead} > You call 988, and you put it on speaker, on the bed between you.
+> A woman named Renata answers. She asks Remy straight out if {he}'s thinking about suicide, and this time {he} says yes right away.
+{nine} > "Is somebody gonna take our baby?" {he} says. "No," Renata says. "You're allowed to need help."
+{named} > Renata says it sounds like it could be postpartum depression, like you said, and that a doctor can treat it.
+{!named} > Renata says it sounds like it could be postpartum depression. It's an illness, and a doctor can treat it.
+> Then she gives you another number that's just for new parents, and it's open all night too. It's the Maternal Mental Health Hotline, 1-833-852-6262.
+REMY anxious: It says maternal, though. What if it's not for me? Like, what if I'm not who it's for?
+> "It's for any parent," Renata says. "Any parent at all." Then she's talking to you. "And don't leave {him} alone tonight, okay? Not even to go get a glass of water."
+[sound baby]
+[hide sleeper]
+[show baby right]
+?10 Dot just woke up screaming, and Remy's still on the phone with Renata. What do you do?
+* Take Dot downstairs, so {he} can talk. <withdraw>
+  ~ I take the baby out of the room | I'll give you some privacy | I'll take her, you talk | I'll take her downstairs
+  = calm 2, empathy 1; remy -1; +left_room
+  > You're at the top of the stairs when you hear Renata on the speaker. "Can you come back in? I want somebody in the room with {him}." So you go back in.
+  # You were trying to give {him} some privacy, and most nights that's right. But she'd just told you not to leave {him} tonight, not even for a glass of water.
+* Hold Dot out to {him}. "Here. She wants you." <invite>
+  ~ give her to Remy | you take her | she needs you, hold her | here, you hold her
+  = empathy 2, courage 1; remy -2; +handed
+  [REMY flinch]
+  REMY pleading: I can't. I can't right now. Please.
+  > You take Dot back, and you hold her yourself.
+  # You were trying to show {him} that Dot needs {him}. {He}'s too scared to hold her right now, and that's okay. There's going to be time for that.
+* Pick Dot up, and walk her around the room. <stay>
+  ~ I get the baby and stay | I hold her right here | I've got her, keep talking | I pick her up and stay with you
+  = calm 3, empathy 2, notice 1; remy +3; +stayed
+  > You walk around the bed with Dot, over and over. Remy watches you two and keeps talking.
+  # You took care of Dot, and you didn't leave {him}. Those were the only two things you had to do.
+*! Let Dot yell for a minute. <wait>
+  ~ do nothing | leave her in the bassinet for now | she's fine, keep talking | let her cry
+  = calm 3, notice 2; remy +1; +yelling
+  > Dot screams. "Well, she's got good lungs," Renata says.
+  # Dot's on her back in her crib, and she's safe, and she's mad. She can wait a minute. This couldn't.
+--
+
+== plan
+> You're on the phone for about forty minutes, and at the end you've got a plan. There's a clinic that opens at nine, even on Saturdays. You're staying up with {him} until then. And Renata has you lock up a couple of things, just in case.
+{left_room} REMY tired: You left. She was crying, and you just left.
+{left_room} YOU: I know. But I came back.
+{handed} > You've still got Dot. Remy hasn't looked at her since you held her out.
+{stayed} > Dot fell asleep on your shoulder around the hundredth time around the bed.
+{yelling} > Dot got mad, and then Dot got bored, and she went back to sleep.
+[REMY hugself]
+{!handed} > {He}'s looking at the top of Dot's head.
+{handed} > Now {he}'s looking at the top of Dot's head.
+REMY ashamed: Are you scared of me? Like, with her?
+? "Are you scared of me? Like, with her?" {he} says. What do you say?
+* "I'll do the nights and the bottles for a while. You sleep till noon." <fix>
+  ~ I'll do everything for a while, you just rest | I'll take over | you don't need to do any of it | I'll handle the baby | I'll do all of it | you don't have to do anything
+  = empathy 2, candor 1; remy -1; +rest
+  REMY hurt: So what do I do? Just, like, live here?
+  # You wanted to make it easier on {him}, and you'd really do it. But {he} thinks you two don't need {him}, and that kind of sounded like you agree.
+* "Come here. You don't have to hold her." <invite>
+  ~ sit next to us | come sit with us, no pressure | come here, smell her head | come smell her head
+  = empathy 3, calm 3; remy +2; +toast
+  [REMY closer]
+  > {He} leans over, and {he} stays there for a while.
+  REMY confused: Why does she smell like toast?
+  # You didn't really answer, and {he} got it anyway. If you were scared of {him}, you wouldn't have said come here.
+* "No. No, no. You check on her like nine times a night." <comfort>
+  ~ no, of course not, not even a little bit | don't be silly | never | of course not | no, why would I be
+  = empathy 3; remy -1; +fast
+  REMY tired: You said that really fast.
+  # It's true about the nine times, and you wanted {him} to feel safe. But {he} could see your face, and you've been scared all night.
+* "I'm scared. But I'm not scared of you." <honest>
+  ~ I'm scared for you, not of you | a bit scared, but not of you | I'm frightened of this, not you | I'm scared, not of you
+  = candor 3, empathy 2; remy +3
+  REMY crying: Yeah, me too. I'm really scared.
+  # You told {him} the truth, and you told {him} it's not {him} you're scared of. Now neither of you has to hide it.
+--
+{remy>=9} -> yes
+-> together
+
+== yes
+[set waitingroom morning]
+[music hopeful]
+[show papers hand REMY]
+[REMY write]
+> At nine o'clock the three of you are at the clinic, and {he}'s filling out a form. Question ten is the one about suicide.
+REMY numb: I put yes.
+YOU: Good. That's good.
+{now} REMY tired: I don't think I could've waited till Monday.
+{!now} REMY tired: What if we'd waited till Monday?
+{!now} YOU: We didn't, though.
+{toast} > {He} leans over to smell Dot's head again.
+> You called your friend Thandi at five, and she's at your house right now, in her slippers, cleaning your oven. Nobody asked her to.
+LATER: {He} gets a doctor, and medication, and a group that meets on Tuesdays. It's slow. There's one more really bad week, and you call the number again, and somebody picks up again. It gets better. One day Dot laughs at a spoon, and Remy starts laughing before you do.
+END {He} told them the truth
+
+== together
+[set waitingroom morning]
+[music hopeful]
+[show papers hand REMY]
+[REMY write]
+> At nine o'clock the three of you are at the clinic, and {he}'s filling out a form. Question ten is the one about suicide. {He} skips it. Then {he} holds the pen out to you.
+REMY numb: Can you do that one?
+YOU: You want me to put yes?
+> {He} nods. So you put yes.
+{fast} REMY tired: And you can tell them you're scared. I know you are.
+{rest} REMY tired: And I wanna carry the diaper bag, okay? Let me do something.
+{handed} REMY ashamed: Can you keep holding her, though? Just for today?
+{handed} YOU: Yeah. As long as you want.
+{left_room} REMY tired: Just don't go anywhere, okay? When they call my name?
+{left_room} YOU: I won't. I'm coming in with you.
+LATER: {He} gets a doctor, and medication, and a group that meets on Tuesdays. It's slow. There's one more really bad week, and you call the number again, and somebody picks up again. It gets better. After a while {he}'s the one telling you how Dot likes her bottle.
+END You filled it out together
+
+== four_forty
+{!waited} > {He} says okay, and you both lie down. You don't remember falling asleep.
+[REMY exit]
+> You wake up at 4:40 and {he}'s not in bed. You run downstairs.
+[set kitchen night]
+[REMY ground]
+[show book hand REMY]
+> {He}'s okay. {He}'s sitting on the kitchen floor with the fridge open, writing in the feeding notebook. It's a page of instructions for taking care of Dot, and it's written to you.
+REMY numb: Go back to bed. I'm just fixing the page.
+? For about ten seconds you thought {he} was gone, and your heart's still pounding. What do you do?
+* Get {him} a blanket, and sit there till {he}'s finished. <stay>
+  ~ sit with {him} | put a blanket on {him} | I sit down and wait | keep {him} company till {he}'s finished | come on, you're gonna freeze down here
+  = empathy 2, calm 1; remy +0; +blanket
+  > {He} crosses out a word. {He} writes it again, neater.
+  # That was gentle, and {he} wasn't alone. But it took you a minute to see what you were helping {him} finish.
+* "Babe. You're not okay." <honest>
+  ~ something's wrong | you need help | this isn't just being tired | you're not okay
+  = candor 3, courage 2; remy +1; +not_okay
+  REMY ashamed: No. I'm not.
+  # You said it so {he} didn't have to. All {he} had to do was agree with you.
+* "What's that page for?" <ask>
+  ~ who's that page for | why are you writing that | who is going to need the instructions | I sit on the floor and ask about the notebook | who are you writing it for
+  = courage 3, notice 3; remy +2; +sat_down
+  REMY crying: It's for you. For, like, after.
+  # You didn't ask how {he} was. You asked about the thing in {his} hands. {He} started that page two weeks ago, and nobody asked about it till now.
+* "You scared the hell out of me. How long have you been down here?" <blame>
+  ~ what are you doing down here | don't do that to me | why didn't you wake me | I was terrified | you scared me
+  = candor 3; remy -1; +loud
+  REMY ashamed: Sorry. I'm sorry. I didn't wanna wake anybody up.
+  # You were scared, and it came out loud. That happens. {He} thinks everything's {his} fault right now, though, so {he} took that one, too.
+--
+{blanket} > After a while {he} holds the notebook out to you.
+{not_okay} > You sit down on the floor with {him}.
+{loud} > You sit down on the floor with {him}, and you tell {him} you're not mad.
+{sat_down} > You sit down on the floor with {him}, and {he} lets you take the notebook.
+> You look at the page. There are fourteen steps. The last one says, "Tell her about me."
+{waited} -> not_monday
+
+== page
+? "Tell her about me." {He}'s watching you read it. What do you say?
+* "Promise me you'll wake me up first. I don't care what time it is." <appease>
+  ~ promise me you won't do anything | promise me you'll be okay | swear you won't hurt yourself | promise you won't do anything stupid | tell me you'd never do that
+  = empathy 2, courage 1; remy +0; +promise
+  REMY numb: I don't know if I can promise that.
+  # Anybody would want to hear that. But a promise can't keep {him} safe, and {he} was honest enough to tell you {he} can't make one.
+* Put your arms around {him}, and don't say anything. <comfort>
+  ~ i hug {him} | i just hold {him} | i sit down and hold {him} | hug
+  = empathy 3, courage 1; remy +2; +held_him
+  [REMY cry]
+  REMY crying: I don't want to. I don't want to, I just keep thinking it, and I can't make it stop.
+  # {He} really needed that. It worked this time because {he} told you anyway. Next time, hold on to {him} and ask, too.
+* "You can tell her yourself. You're gonna be right here." <minimize>
+  ~ you're not going anywhere, okay | don't talk like that | you're just exhausted | nobody's going anywhere | you'll feel better after some sleep
+  = empathy 2, calm 1; remy -1; +just_tired
+  [REMY shakehead]
+  REMY numb: If I wasn't here. I think about that a lot. Like, not being here.
+  # You want that so badly, and it's a good thing to want. But you told {him} how it's gonna be, and you didn't ask. {He} had to say it for you, and {he} did.
+* "Are you thinking about suicide?" <ask>
+  ~ do you want to die | are you thinking about killing yourself | are you suicidal | are you thinking about ending your life
+  = courage 3, candor 3; remy +2; +asked
+  > {He} pushes the fridge closed, and it gets dark in there.
+  [REMY cry]
+  REMY crying: Yeah. I think so. Yeah, I am.
+  # It's five in the morning, and you asked. It's not too late. {He} needed somebody to just say the word.
+--
+{promise} > So now you know. You get your phone out.
+{held_him} > You hold on to {him} with one arm, and you get your phone out with the other one.
+{just_tired} > So now you know. You get your phone out.
+{asked} > You get your phone out. Your hands are shaking.
+[show phone hand]
+REMY afraid: Don't call anybody, okay? I'm a teacher, they'll put it in my file. They're gonna put it in my file.
+?key "Don't call anybody, okay?" {he} says. You've got the phone in your hand. What do you say?
+* "It's private, babe. It doesn't go to your school." <inform>
+  ~ they can't put that in your file, that's the law | they won't put it in your file | nobody will find out | it's completely secret | don't worry about that | nobody's writing it down
+  = calm 2, empathy 2; remy +0; +nobody
+  REMY suspicious: You don't know that.
+  YOU: I'm pretty sure. And I'm calling either way.
+  # You heard what {he}'s scared of, and you're right about it. What {he} tells them on the phone doesn't go to the school. {He} could tell you weren't totally sure, though, and that's a lot to think about at five in the morning.
+* "I care about you a lot more than that file. I'm calling." <act>
+  ~ I don't care if they do, I'm calling | I'm calling 988 | I'm calling them right now | let them write it down | then they'll write it down
+  = courage 3, calm 2; remy +1; +dont_care
+  REMY numb: Okay.
+  # That's true, and calling is the right thing to do. But {he}'s still scared of that phone, and nobody's told {him} what's going to happen on it.
+* "It's just a phone call. You can hang up whenever you want." <inform>
+  ~ you can hang up any time | you can hang up whenever | it's just a call | it's just talking
+  = calm 3, empathy 3; remy +2; +hang_up
+  REMY thoughtful: Like, anytime? I can just hang up?
+  YOU: Yeah. And I'm staying right here.
+  # {He} hasn't felt in charge of anything for weeks. This is one thing {he} gets to be in charge of, and it's true.
+* "Okay. I won't tell anybody. We'll keep an eye on it, you and me." <comply>
+  ~ I won't tell anyone | it's our secret | let's see how you feel tomorrow | okay, it stays between us
+  = empathy 2; remy +0; +secret
+  REMY relieved: Thank you.
+  > You sit there in the dark. It's quiet for about four minutes.
+  REMY crying: No. Can you call them? I'm scared. Can you just call somebody?
+  # You wanted {him} to be able to trust you, and {he} does. But if it's a secret, you're the only thing keeping {him} safe, and you were asleep an hour ago. It's a good thing {he} asked.
+--
+-> five
+
+== not_monday
+YOU: You still wanna wait till Monday?
+REMY crying: No. Can you call them? I'm scared. Can you just call somebody?
+
+== five
+[show phone floor]
+> You call 988. The guy who picks up is named Marvin, and the first thing he asks is if Remy's safe right now. Remy says yeah.
+{hang_up} > {He} keeps one finger over the red button the whole time. {He} doesn't press it.
+{dont_care} > Remy asks Marvin about the file. He says he's talked to a lot of teachers.
+{nobody} > Remy asks Marvin about the file. He says he's talked to a lot of teachers.
+> You put your robe around {him}, and you put the phone on the floor, and the three of you talk for a long time.
+> Before you hang up, Marvin gives you the number that's just for new parents, 1-833-852-6262. It's open all night, too. He has you lock up a couple of things, just in case, and you stay up with {him} till it's light out.
+{waited} LATER: You didn't wait till Monday. By nine o'clock you're all at a clinic. It takes a few months, and {he} gets better. You leave the stair light on at night the whole time, and {he} lets you.
+{!waited & asked} LATER: It took you all night to ask, and it still counted. By nine o'clock you're all at a clinic. It takes a few months, and {he} gets better. You leave the stair light on at night the whole time, and {he} lets you.
+{!waited & !asked} LATER: By nine o'clock you're all at a clinic, and a doctor asks {him} straight out if {he}'s thinking about suicide, and {he} says yes. It takes a few months, and {he} gets better. You leave the stair light on at night the whole time, and {he} lets you.
+{secret} END {He} asked you to call
+{waited} END {He} asked you to call
+END You called at five in the morning

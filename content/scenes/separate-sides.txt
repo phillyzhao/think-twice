@@ -1,0 +1,281 @@
+title: Separate Sides of the Bed
+id: separate-sides
+region: cingulate
+role: partner
+level: 2
+minutes: 6
+skills: candor, courage, empathy, calm
+cast: remy
+set: bedroom, night
+notes: Frank talk about sex in a long relationship. Nothing explicit.
+logline: You and Remy haven't had sex in four months, and nobody's said anything about it. Tonight somebody does.
+before: You and Remy have been together a long time, and you still really like each other. But you haven't had sex since June, and it's October now. Neither of you has said one word about it. You've both just gotten really polite.
+goal: You want to feel close to {him} again, and you want to be able to talk about it without a fight.
+principle: Say what you miss
+why: If you push for it, being close starts to feel like a chore. If nobody says anything, it starts to feel like you're not wanted. Asking works better than guessing. In 25 experiments, trying to imagine what somebody else wanted didn't help. In the last one, some people got to ask, and that did (Eyal, 2018).
+takeaway: Sometimes a back rub has to just be a back rub.
+mission: Give somebody you love a hug today that's just a hug. Then go do something else.
+ifthen: When I want to be close and I can't tell if they do | I will ask out loud, and be okay with a no
+---
+
+== start
+[show mess bed]
+[REMY lie]
+REMY thoughtful: It was the smoke detector.
+YOU: What was?
+REMY embarrassed: The last time we, you know. It started beeping, and you went to go get the ladder, and then it was like this whole thing with the ladder.
+> It's 11:20. There's a big pile of clean laundry down the middle of the bed, and you've slept around it since Sunday. You figured {he} was asleep.
+SPARE REMY
+rude hurt: Okay. Never mind, then.
+huh confused: What?
+nice warm: I love you, too. That's not really the problem, though.
+ask embarrassed: I don't know. This is so weird to talk about.
+joke amused: Shh. You'll wake up the kids.
+off confused: What are you talking about?
+quiet nervous: Are you asleep?
+--
+?type "The last time we, you know," {he} says. That was in June, and it's October now. What do you say?
+* "I did come back, though. You were asleep." <defend>
+  ~ i came back and you were sleeping | when i got back you were out | i put the ladder away and you were asleep | i thought you fell asleep
+  = candor 3, courage 3, empathy 1; remy +3; +came_back
+  REMY surprised: I wasn't asleep! I was waiting for you!
+  YOU: Your eyes were closed.
+  REMY embarrassed: I was trying to look nice.
+  # You were just explaining yourself, and that usually doesn't help. But for four months you've each been thinking the other one didn't want to.
+* "I think it's pretty normal. We've been so tired." <minimize>
+  ~ everybody goes through this | it's normal | it's just a phase | we've been busy | don't worry about it | we're just tired
+  = empathy 1, calm 1; remy -1; +just_tired
+  REMY neutral: Yeah. No, yeah, everybody's tired.
+  # You were trying to make {him} feel better. But {he} finally brought it up, and you kind of said there's nothing to talk about.
+* "It's been a hundred and twenty-six days." <honest>
+  ~ i've been counting too | i know exactly when it was | four months and four days | i know, it was june | a hundred and twenty-six days
+  = candor 3, courage 3; remy +2; +counted
+  [REMY laugh]
+  REMY surprised: Wait, you've been counting?
+  YOU: I wrote the date on the smoke detector battery.
+  # That could've sounded like you were mad about it. But now {he} knows it's been bugging you, too, and {he}'s not the only one lying there.
+* "I mean, I stopped asking cause you kept saying no." <blame>
+  ~ you're never in the mood | you turned me down every time | you didn't want to | you're the one who always says no
+  = candor 2; remy -2; +blamed, +guarded
+  REMY hurt: Three times! I said no like three times!
+  YOU: It felt like a lot more than three.
+  # That's how it felt, and you should tell {him} that at some point. But now you're fighting about how many times {he} said no.
+* "Well, we're both awake right now." <invite>
+  ~ we could fix that right now | do you want to | come here then | i'm not tired
+  = courage 1; remy -1; +right_now, +guarded
+  > {He} doesn't move at all.
+  REMY nervous: Um, I have to be up at like six.
+  # It's a fair try. But {he} was trying to talk about it, and you skipped right to asking for it.
+--
+
+== form
+{blamed} > {He} looks at the ceiling for a long time.
+{just_tired} > {He} reaches over to turn off the lamp, and then {he} doesn't.
+{counted} > {He}'s still kind of smiling at the ceiling. Then {he} isn't.
+{came_back} > You both lie there and do the math on that. It's a lot of days.
+{right_now} REMY embarrassed: See, that's kinda the thing, though.
+{right_now} YOU: What is?
+{blamed} REMY hurt: You wanna know why, though?
+{blamed} YOU: I mean, yeah.
+{guarded} REMY embarrassed: It's like when you rub my back. I can feel it when it turns into something else. It's always right here.
+{!guarded} REMY nervous: Can I say something, and you won't get mad?
+{!guarded} YOU: I don't know. Maybe. Just say it.
+{!guarded} REMY embarrassed: So when you rub my back, I can like, feel it when it turns into something else. Like right around here.
+> {He} points to a spot on {his} back, under the shoulder blade.
+{guarded} REMY tired: And then it's not a back rub anymore. It's like a question, and I've gotta come up with an answer.
+{!guarded} REMY embarrassed: And then I can't relax, cause I'm just lying there trying to figure out if I want to or not.
+? "I can feel it when it turns into something else," {he} says. What do you say?
+* "Okay. Then I won't do the back rubs for a while." <comply>
+  ~ i'll stop | i'll leave you alone then | sorry, i won't do it again | fine, forget the back rubs | no more back rubs, then
+  = calm 1; remy -2; +no_more
+  REMY hurt: But I like the back rubs.
+  # You were trying to do the right thing. But {he} told you something hard, and now {he} loses the back rubs for it. {He} never asked you to stop.
+* "So how do I do it so it's just a back rub?" <ask>
+  ~ how could it just be a back rub | what would make it feel different | how do i do it without it being a question | what should i do instead
+  = empathy 3, courage 2; remy +2; +plumber
+  REMY thoughtful: I don't know, like, do it and then leave? Like, rub my back and then just go watch TV.
+  # You asked, and {he} told you exactly what to do. That doesn't happen a lot with this stuff.
+* "So is it just the back rubs, or is it when I touch you at all?" <defend>
+  ~ so i can never touch you | fine, i'll keep my hands to myself | so everything i do is wrong | wow, okay, sorry for touching you
+  = candor 1; remy -2; +not_allowed
+  REMY sad: That's not what I said! That's like the opposite of what I said.
+  # You got scared, and you made it way bigger than what {he} said. {He} said one spot, on one back, and now {he} has to talk you down.
+* "I mean, yeah. It usually is something else." <honest>
+  ~ yeah, i guess i am asking | you're right, it is | it is, most of the time | okay, guilty
+  = candor 3, calm 3; remy +3; +thumb
+  REMY amused: I know it is! You do this thing with your thumb!
+  # You could've gotten offended. You just admitted it, and now {he}'s making fun of your thumb.
+--
+
+== next
+{thumb} > {He} does the thumb thing on your arm, to show you. It's embarrassing how good it is.
+{plumber} > You both think about that. It kind of makes sense.
+{no_more} > Nobody says anything. A car goes by outside.
+{not_allowed} > Nobody says anything. A car goes by outside.
+? {He}'s rolled over, and {he}'s trying to reach that spot on {his} back {himself}. What do you say?
+* "Is it me? Like, are you still attracted to me?" <ask>
+  ~ do you still want me | have i let myself go | don't you find me attractive anymore | is it cause of how i look
+  = courage 2, candor 1; remy +0; +is_it_me
+  REMY sad: Yes! Of course I am. It's not that.
+  # You've probably wanted to ask that for months, and it took guts. But now you know about you, and you still don't know what's going on with {him}.
+* "Stay there. Let me try that again." <act>
+  ~ this is just a back rub, i'm not asking | here, let me get it | i rub {his} back | can i rub your back, that's all | just a back rub, nothing else | let me try it again | hold still, it's only a back rub
+  = empathy 3, courage 3; remy +2; +rub
+  REMY suspicious: Really?
+  YOU: Really. Then I'm gonna go get a glass of water.
+  # {He} told you what's wrong two minutes ago, and you're already trying it. {He} doesn't believe you yet, and that's fair.
+* "What if we just picked a night? Like, every Saturday." <fix>
+  ~ let's schedule it | we could plan a night | put it in the calendar | what about saturdays
+  = candor 1, courage 1; remy -1; +picked_night
+  REMY tired: What, like between the dump and calling my mom?
+  # That works for some couples. But {he} just told you {he} can't relax when {he} feels like {he} has to decide, and this has a date on it.
+* "When was the last time you felt like, close to me?" <ask>
+  ~ what makes you feel close | when did you last feel near me | what does close feel like for you now | when do you feel close to me
+  = empathy 3, courage 2; remy +2; +yogurt
+  REMY thoughtful: Um, Thursday? I was yelling at the printer, and you came up behind me and put your chin on my head.
+  YOU: That's it?
+  REMY warm: And then you just went and got a yogurt. Like, you didn't want anything. I thought about it for like two days.
+  # You never would've guessed that. You would've gone out and bought candles.
+--
+{!rub} -> your_turn
+
+== rub
+HOLD 10 You've got your hands on {his} back. Can you just rub it, and not turn it into anything? | You just rubbed {his} back. | You did the thumb thing. | Move your thumb
+held:
+  = calm 3, empathy 2; remy +2; +just_a_rub, +yogurt
+  > {His} shoulders come down about an inch. You didn't know they were up.
+  REMY relieved: Thanks.
+  > You get up and get your glass of water. When you come back, {he}'s turned around to face you.
+  REMY warm: On Thursday I was yelling at the printer, and you put your chin on my head. And then you just went and got a yogurt. I thought about it for like two days.
+  # You said it was just a back rub, and it was. So {he} told you something you never would've guessed.
+left:
+  = calm 1; remy -1; +thumb_again
+  > You're doing really well. And then there's your thumb, right under the shoulder blade.
+  REMY tired: Babe.
+  YOU: I know. I felt it, too.
+  # It's a hard habit to break, and you got about halfway. At least now you can both feel it.
+--
+
+== your_turn
+{is_it_me} > You feel a little better. {He} doesn't look like {he} does.
+{picked_night} > {He} pulls the blanket up. A few minutes go by.
+{yogurt & !just_a_rub} > You think about the yogurt. You don't even remember it.
+{thumb_again} > You go get the water anyway. When you come back, {he}'s turned around to face you.
+{yogurt} > {He} looks at you over the laundry.
+{yogurt} REMY curious: What about you?
+{yogurt} YOU: What about me?
+{yogurt} REMY curious: You never say anything about it. You just get really quiet, and then you go reorganize the garage.
+{yogurt} > It's true. The garage looks great.
+{!yogurt} REMY tired: You know you've reorganized the garage like four times since June?
+{!yogurt} YOU: It needed it.
+{!yogurt} REMY curious: Okay, but what about you, though? Like, how are you with all this?
+GUT "I'm fine" | say it | make a joke | get mad
+?key "What about you?" {he} says. You've never said one word to {him} about it. What do you tell {him}?
+* "I figured you'd say something when you were ready." <wait>
+  ~ i didn't want to push | i was waiting for you | i wanted to give you space | i didn't want to pressure you
+  = empathy 1, calm 1; remy +0; +waiting
+  REMY hurt: I was waiting for you!
+  # It sounds patient. But {he} was doing the exact same thing, so nobody said anything for four months.
+* "I just miss you wanting to." <disclose>
+  ~ i miss being wanted | i miss us | it's not the sex, i miss you wanting me | i miss when you wanted me | i miss you
+  = candor 3, courage 3; remy +3; +said_it, +opened
+  > {He} doesn't say anything for a second.
+  REMY sad: Yeah. I miss that too.
+  # You told {him} what you miss, and you didn't ask {him} to do anything about it. And {he} misses the same thing.
+* "I'm okay. I don't want you to feel bad about it." <comfort>
+  ~ i'm fine | it's not a big deal for me | don't worry about me | i don't mind | i'm good, really
+  = calm 1; remy -1; +im_okay
+  REMY sad: Okay.
+  # That was kind, and it isn't true. {He} asked you a real question, and {he} still doesn't know the answer.
+* "I mean, four months is a long time, you know? It's been hard." <blame>
+  ~ i have needs | it's not fair to me | you can't expect me to just wait | it's been really hard for me | i've got needs too
+  = candor 2; remy -2; +needs
+  REMY guilty: I know. I know you do.
+  # You're not wrong. But the way you said it, it sounds like {he} owes you, and now {he}'s lying there feeling bad about it.
+* "I feel like your roommate. Like, a really good roommate." <joke>
+  ~ i feel like your roommate | like we just share a house | i feel like your tenant | we're basically roommates
+  = candor 3, courage 2, empathy 2; remy +3; +roommate, +opened
+  {the_dishes:heard} REMY guilty: That's what I said about you. With the dishes.
+  {!the_dishes:heard} [REMY laugh]
+  {!the_dishes:heard} REMY guilty: I mean, you are a really good roommate.
+  # You made it kind of funny, but you meant it, and {he} could tell.
+--
+
+== wall
+{said_it} > {His} foot touches yours under the blanket. It's freezing. It's always freezing.
+{roommate} > {His} foot touches yours under the blanket. It's freezing. It's always freezing.
+{waiting} > You both start laughing at the same time, and then it's not that funny.
+{im_okay} > {He} waits a little longer, in case there's more.
+{needs} > {He} says {he}'s sorry. You say you're sorry. You're both being really polite again.
+? It's midnight, and there's still a big pile of laundry between you two. What do you do?
+* "So... you wanna try for Saturday?" <invite>
+  ~ so... saturday? | tomorrow night then | does this mean we can | so are we good for this weekend | so this weekend?
+  = courage 1; remy -2; +saturday
+  {opened} REMY tired: Oh my god. You were doing so good.
+  {!opened} REMY tired: I'm gonna go to sleep, okay?
+  # You've been wanting to ask that all night. But {he} told you {he} can't relax when {he} has to figure out if {he} wants to or not, and now {he}'s got till Saturday.
+* Climb over the pile, and lie down on {his} side. <invite>
+  ~ i move over next to {him} | i get closer | i cuddle up to {him} | i put my arm around {him}
+  = courage 2, empathy 1; remy -1; +climbed
+  > {He} moves over to make room. Then you can feel {him} lying there really, really still.
+  # That was sweet, and you only meant it one way. {He} can't tell that, though. {He} told you {he} lies there trying to figure out if you're asking.
+* "From now on, if I'm asking, I'll just ask. Out loud." <honest>
+  ~ i'll say it in words when i want to | no more hidden questions | i'll tell you when i'm asking | i'll just say it from now on
+  = candor 3, empathy 3; remy +2; +out_loud, +moved
+  REMY playful: What, like with words?
+  # Now {he} doesn't have to wonder what it means every time you touch {him}. And {he} can just say no out loud, and that's easier on both of you.
+* Push the whole pile onto the floor. <act>
+  ~ i shove the laundry off the bed | kick the pile off | clear the bed | throw the laundry on the floor
+  = courage 3, calm 2, empathy 2; remy +3; +floor, +moved
+  [hide mess]
+  [show mess floor]
+  [REMY laugh]
+  REMY amused: Oh my god, I folded those!
+  # That's a whole week of shirts. But it's been sitting there since Sunday, and neither of you wanted to be the one to move it.
+* "Get some sleep. We can talk about it more tomorrow." <withdraw>
+  ~ good night | it's late | let's leave it there for now | let's just go to sleep
+  = calm 2, empathy 1; remy +0; +tomorrow
+  REMY tired: Yeah. Okay. Night.
+  # That's fair, it's late. But you've both been saying "tomorrow" since June.
+--
+{opened & moved & yogurt} -> november
+{opened & remy>=1} -> pat
+{moved & remy>=1} -> pat
+-> new_load
+
+== november
+[light morning]
+[music hopeful]
+{floor} > In the morning there are shirts all over the floor, and {he}'s asleep on your side of the bed.
+{!floor} > In the morning the laundry's on the chair. You didn't move it, so {he} must have.
+[light night]
+> A few nights later you're rubbing {his} back.
+{out_loud} REMY playful: Wait, is this just a back rub, or are you asking?
+{out_loud} YOU: It's just a back rub.
+{!out_loud} > You get up and get a glass of water. When you come back, {he}'s out cold, with {his} mouth open. {He} hasn't done that in months.
+LATER: On Tuesday you put your chin on {his} head while {he}'s doing the dishes, and then you go get a yogurt. {He} follows you to the fridge, and this time it's not about the yogurt.
+END You two stopped being so polite
+
+== pat
+{!floor & !climbed} > {He} turns off the lamp. A minute later {his} hand comes over the laundry and pats you on the forehead, twice. {He} was going for your shoulder.
+{climbed} > {He} turns off the lamp. After a while you feel a hand pat you on the forehead, twice. {He} was going for your shoulder. It helps.
+{floor} > {He} turns off the lamp. A minute later {his} hand comes over and pats you on the forehead, twice. {He} was going for your shoulder.
+REMY tired: Night. I'm glad I said something.
+{saturday} REMY playful: Not Saturday, though.
+{counted} REMY tired: Also it's after midnight, so it's a hundred and twenty-seven now.
+{came_back} REMY tired: And I'm awake, by the way. If anybody was wondering.
+LATER: Somebody finally puts the laundry away on Friday. Nothing else really changes for a while, but it's not as weird in there anymore.
+END At least you're talking about it
+
+== new_load
+[REMY turnaway]
+> {He} turns off the lamp. You both lie there pretending to be asleep.
+{thumb} REMY tired: It really is just the thumb thing.
+{plumber} REMY tired: You don't have to like, actually leave the room after a back rub. I was kinda kidding.
+{im_okay} REMY sad: You don't have to say you're okay if you're not.
+{im_okay} > You say you know. You say you're okay.
+{climbed} > You're on {his} side of the bed. Neither of you wants to be the one who moves.
+{tomorrow} > You both said tomorrow. Tomorrow there's soccer, and then the dishwasher breaks.
+{floor} LATER: By Sunday there's a new pile of laundry in the middle of the bed. One of you is going to have to bring it up again.
+{!floor} LATER: By Sunday the pile of laundry's even bigger. One of you is going to have to bring it up again.
+END Somebody's going to have to bring it up again

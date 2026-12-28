@@ -1,0 +1,342 @@
+title: The Keys
+id: the-keys
+region: hippocampus
+role: child
+level: 2
+minutes: 6
+skills: perspective, candor, empathy, limits
+cast: dad
+set: kitchen, day
+notes: An aging parent who is no longer a safe driver.
+logline: Your dad hit the neighbor's mailbox with his truck. Somebody has to talk to him about driving, and it's you.
+before: Your dad's 72, and he's been driving since he was sixteen. Yesterday he hit the mailbox across the street. Nobody got hurt. Last night your sister Val called and said somebody has to talk to him before it's a person, and he won't listen to her.
+goal: You want him to stop driving before somebody gets hurt, and you want him to still have a life.
+principle: Find out what he'd be giving up, and let him do some of the deciding
+why: People fight harder when a decision about them gets made without them. If you know what the truck is for, and you leave him some real choices, he keeps his dignity. It also works a lot better than hiding the keys.
+takeaway: What he'd really miss was the guys at the hardware store.
+mission: Ask an older person you love what their favorite errand is, and who they see when they go.
+ifthen: When I have to take something away from somebody | I'll find out what they use it for first
+---
+
+== start
+SPARE DAD
+rude angry: Hey. This is my kitchen.
+huh confused: What? What are you mumbling about?
+nice embarrassed: Yeah, yeah. I'm fine.
+ask neutral: I don't know. Ask your sister, she knows everything.
+joke annoyed: You think this is funny?
+off confused: What's that got to do with the truck?
+quiet suspicious: What? Just say it.
+--
+[DAD sit]
+[show mailbox table]
+[show envelope wall]
+DAD suspicious: You know your mother gets her hair done on Fridays, right? It's Wednesday.
+> You never come by on a Wednesday, and he knows it. There's a mailbox on the kitchen table, in four pieces. He backed into it with his truck, at ten in the morning. Now he's fixing it.
+{before_you_were_born:photo} DAD amused: Oh, man, Dennis would've loved this, me and a mailbox.
+DAD suspicious: So your sister sent you.
+? He's working on the little red flag, and he's not looking at you. What do you say?
+* "No, I had the day off, so I brought you lunch." <lie>
+  ~ nobody sent me | I came by to see how you're doing | I was in the neighborhood | can't I visit my own dad
+  = empathy 1; dad -2; +lied
+  [show bag counter]
+  DAD sarcastic: On a Wednesday? What, you don't have a job now?
+  # It's a nice lunch, too. But he knew before you sat down, and now he also knows you'll make something up.
+* "Yeah. How's it coming?" <honest>
+  ~ yeah, she did | yeah val called me | she did, how's the mailbox | yep, need some help with it
+  = candor 3, perspective 2; dad +2; +helped
+  DAD neutral: It's better than it was. Here, hold this for me, just hold it right there.
+  # One word for Val, and then you asked about the mailbox. He doesn't feel ganged up on yet.
+* "Yeah. We talked about it last night." <honest>
+  ~ we're all a little worried about you | everybody's worried | we had a call about it | the family's concerned
+  = empathy 1, candor 1; dad -1; +meeting
+  DAD cold: Who's "we"? Oh, so you all got together and talked about me.
+  # That's honest. But "we" means there was a meeting, and nobody told him about it.
+* "She did. She said it was a mailbox. That's firewood." <joke>
+  ~ that's not a mailbox, that's a pile | wow, you really got it | is that a mailbox or a puzzle | lol what's left of it
+  = candor 2, perspective 2; dad +2; +teased
+  DAD neutral: I mean, it was already loose. She had maybe two nails in the whole thing.
+  DAD annoyed: I looked at a new one, and it's eighty bucks! For a box!
+  # You didn't pretend, and you didn't make a speech. He'd rather be teased than handled.
+--
+{lied} > He doesn't ask you to sit down.
+{helped} > You hold it, and he gets the hinge on in one try. He's still got good hands.
+{meeting} > He wants to know whose idea it was. You say it wasn't anybody's idea.
+{teased} > You pull up a chair, and he slides you a piece of the post like it's your turn.
+[DAD exit]
+[show papers wall]
+[show map wall]
+[show pills counter]
+[show newspaper floor]
+[show dishes counter]
+[show pillow table]
+> Your mom's stuff is all over the counter, her pills and her coupons and her reading glasses.
+LOOK 3 He went to find a smaller screwdriver. You've got about a minute. What tells you he's been worried about his driving, too?
+* The calendar says "Lenny" on every Tuesday. @papers
+  = +saw_tuesday
+  # That's the guy who owns the hardware store. It tells you where he goes. It doesn't tell you he's worried.
+* There's a map on the cupboard, and it's all right turns. ! @map
+  = notice 3; +saw_map
+  # It's to the hardware store. That's two miles away, and his way is nine. He's been going around every left.
+* There are five pill bottles by the sink. @pills
+  # Those are your mom's, and three of them are vitamins.
+* There's a pillow on the kitchen table. ! @pillow
+  = notice 2
+  # He never went to bed. He's been sitting there with that mailbox since last night.
+* There's a newspaper in the middle of the floor. @newspaper
+  # He's going to paint that little red flag, and he always puts one down first.
+* There's a letter from the car insurance on the wall, still sealed. ! @envelope
+  = notice 3; +saw_letter
+  # Your mom put it up there so he'd see it. You can read part of it through the little window. It's about a dumpster, back in March, and he won't open it.
+[DAD enter]
+[DAD sit]
+[show keys wall]
+
+== years
+DAD neutral: You know I've been driving for fifty-six years? And I got one ticket. One! And you know what that was for?
+YOU: Going too slow.
+DAD annoyed: For going too slow!
+> He keeps looking over at the calendar while he says it.
+{saw_letter} > You think about that letter from the insurance company. He hit a dumpster in March, and he doesn't mention that.
+{sunday_lunch:peas} DAD sarcastic: Your mother leaves a freezer open for two days, and nobody takes away her freezer.
+? He's telling you what a good driver he is, and there's a mailbox on his table. What do you say?
+* "I mean, you taught all three of us how to drive in that truck." <disclose>
+  ~ you taught me how to drive | you were always a good driver | nobody's saying you're a bad driver | you were the best driver I knew
+  = empathy 2; dad -1; +goodbye
+  DAD suspicious: Yeah, and I'm still driving it.
+  # You meant it as a nice thing. To him it sounded like somebody's goodbye speech for the truck.
+* "How fast were you going?" <interrogate>
+  ~ what happened out there | so what happened | how'd you hit it | was the sun in your eyes | did you see it
+  = candor 1; dad -1; +cop
+  DAD sarcastic: What are you, a cop?
+  # Somebody should ask him that. But he's been asking himself since yesterday, and he doesn't like the answer either.
+* "What do you still need the truck for?" <ask>
+  ~ what do you use the truck for | where do you go, mostly | where do you go in it | what's on tuesdays | where do you drive to
+  = perspective 3, empathy 3; dad +3; +tuesday
+  DAD annoyed: What do you mean, what do I need it for?
+  DAD neutral: The hardware store. I go on Tuesdays.
+  DAD thoughtful: Lenny's got a coffee maker back there by the paint. And these guys come in, you know, they did something stupid to a light switch, and Lenny tells them, wait till Tuesday, he'll be here Tuesday.
+  # It sounded like you were building a case. But you really didn't know, and now you do. There's a bunch of guys over there who wait for him to show up.
+* "What if that was a kid, Dad?" <confront>
+  ~ what if somebody was standing there | it could've been a child | next time it's gonna be a person | you could have hit a kid
+  = candor 3; dad -2; +kid
+  [DAD headdown]
+  > He puts the screwdriver down.
+  DAD ashamed: You think I don't know that? I was up all night. I've been sitting here all night thinking about that.
+  # You're right, and he got there before you did. Now he's scared, and you're mad at him, too.
+--
+{goodbye} > He tightens a screw that's already tight.
+{cop} > He puts his hands up like you caught him. Then he goes back to the flag.
+{tuesday} > Lenny owns the place. Your dad tells you about a guy who wired his doorbell to his garage door, and he laughs so hard he has to stop and wipe his glasses.
+{kid} > He doesn't pick the screwdriver back up. Neither of you says anything for a minute.
+
+== lefts
+{saw_map} > You look over at that map on the cupboard, the one that's all right turns.
+{!saw_map} > There's a map on the cupboard. He drew it himself. It's how he gets to the hardware store, and it's all right turns.
+> Next to it there's a picture your daughter Dot drew for him. She's seven. It's the two of them in his truck, and they're both waving.
+YOU: Dad, that store's like two miles away. This way's nine.
+(close DAD)
+DAD embarrassed: I just don't like that left by the bank. They come flying down there, and nobody lets you in. So I don't take it, I go around. It's fine, I got it all worked out.
+? He's been driving seven extra miles so he doesn't have to turn left. What do you say?
+* "I hate that left, too. It's a terrible corner." <comfort>
+  ~ that corner's awful | nobody likes that left | I don't blame you | yeah everybody speeds there
+  = empathy 2; dad +2; +corner
+  DAD relieved: Thank you! It is, it's a terrible corner!
+  # He loved that. And now it's the corner's fault.
+* "So you kinda know already." <honest>
+  ~ you've noticed it too | so you know then | you've been working around it | you know it's getting harder, right
+  = candor 3, empathy 2; dad +2; +knows
+  DAD tired: Everybody's going so fast now, and I don't know if it's them or if it's me.
+  # You said it quietly, and you didn't say it like you'd won. He's known for a while.
+* "What if you only drove in the daytime, when it's quiet?" <fix>
+  ~ only drive during the day | just drive around here | what if you only went to the store | stay close to home
+  = limits 1, perspective 1; dad +0; +daytime
+  DAD neutral: It was ten in the morning. And she's right across the street.
+  > He means the mailbox.
+  # That would've been easier on everybody, you too. But he hit that mailbox at ten in the morning. That was the daytime.
+* "That's actually a pretty smart way to do it." <praise-person>
+  ~ that's clever | good thinking | that's a good system | honestly that's smart
+  = perspective 3, empathy 3; dad +2; +smart
+  DAD suspicious: Come on, it's not smart, it takes me half an hour.
+  # He was all ready to stick up for his map, and you didn't make him. So he told you himself what's wrong with it.
+--
+{corner} > He tells you about every person who's ever cut him off there. It takes a while.
+{knows} > He's looking at his hands. Then he looks at the hook by the door, where his keys are.
+{daytime} > You're out of ideas. So is he.
+{smart} > He gets up and turns the map around, so the blank side's showing.
+
+== hook
+[DAD stand]
+[show keys hand DAD]
+> Then he takes his keys off the hook by the door, and he holds them out to you.
+{lied} DAD cold: Well, go ahead, you came to bring me lunch.
+{!lied} DAD stern: Well, go ahead. That's what you came for.
+GUT take them | don't take them | hug him | call Val
+?key Your dad's holding out the keys to his truck. What do you do?
+* "Can I hang on to them till you get your eyes checked?" <fix>
+  ~ I take the keys | okay, give them to me | thank you for doing this | I'll hang on to them for you | let me keep them for now
+  = limits 3, empathy 1; dad -3; +took
+  DAD cold: Fine. You want them? Take them.
+  [hide keys]
+  # You asked as nicely as anybody could. But he held them out so that you'd have to be the one to do it, and you did. He never said he'd stop driving.
+* "Would you put Dot in the truck with you? Like today?" <ask>
+  ~ would you let dot ride with you | would you drive the grandkids | would you take dot to school in it | would you feel okay with dot in the car
+  = candor 3, perspective 3, courage 1; dad +2; +dot
+  > He looks over at the picture Dot drew him. He starts to say yes, and then he doesn't.
+  DAD ashamed: Well. I mean, not on the highway.
+  [show keys table]
+  > He looks at the keys for a while. Then he puts them down on the table himself.
+  # You didn't tell him he's a bad driver. You asked him one thing, and he didn't like his own answer.
+* "Keep them, and go take a road test, and if you pass, I'll leave you alone." <boundary>
+  ~ go take a driving test | let an expert decide | get tested and I'll drop it | if you pass the test you keep the truck
+  = limits 3, candor 2; dad +2; +test
+  DAD suspicious: And what if I don't pass?
+  YOU: Then you stop, and you decide who gets the truck.
+  # Rehab clinics do these. Now it's not you against him, it's a guy with a clipboard. The bad part is that he's still driving till then.
+* "Put those away, Dad, we're not doing this on an empty stomach." <withdraw>
+  ~ hang them back up | not today | I don't wanna fight about it | let's talk about it some other time
+  = empathy 1; dad +1; +dropped
+  DAD relieved: Good. You want some coffee? Did you eat? I got that cake you like.
+  # You couldn't do it, and most people couldn't. But he was standing there with the keys in his hand, and that doesn't happen twice.
+  -> cake
+--
+
+== rides
+{took} > The keys are in your pocket. He sits back down with the mailbox.
+{test} [show keys wall]
+{test} > He hangs the keys back up. You can tell he's thinking about not passing.
+{dot} > The keys are lying there next to the mailbox, and neither of you touches them.
+{tuesday} DAD neutral: So how am I supposed to get to Lenny's?
+{!tuesday} DAD neutral: So how am I supposed to get to the hardware store?
+{went} > Now you know what he means. Five guys, one coffee maker, and somebody always saves him the chair.
+{!went & !tuesday & saw_tuesday} > You think about the calendar. Lenny, Lenny, Lenny, every Tuesday till Christmas.
+{!went & !tuesday & !saw_tuesday} > He goes every Tuesday. He says it like you knew that.
+? He's asking what he does without the truck. What do you tell him?
+* "I can order it for you, it'll be here Tuesday." <fix>
+  ~ order it online | they bring it to your door | you can get all that stuff delivered now | you don't have to go to the store
+  = empathy 1; dad -3; +stuff
+  DAD tired: I don't need any stuff. I've got a whole garage full of stuff.
+  # He's got plenty of screws. He goes there to see those guys.
+* "I can take you Tuesday." <fix>
+  ~ I'll drive you | I'll come get you on tuesday | I'll go with you | let me take you next week
+  = empathy 3, perspective 3; dad +3; +ride_me
+  DAD embarrassed: You can't do that, you've got work.
+  YOU: I can do it this Tuesday.
+  DAD warm: We don't do anything, though. We just sit there.
+  # He asked you how he's going to get there, and you told him how. It's one Tuesday. That's enough for today.
+* "Does anybody else go from around here?" <ask>
+  ~ does anybody live near here | could one of the guys pick you up | who could you ride with | does anyone drive by here
+  = perspective 3, empathy 2; dad +3; +ride
+  DAD thoughtful: Well, Gus does, he comes right by here. He drives about ten miles an hour, though.
+  YOU: Could you ask him?
+  DAD thoughtful: I mean, he owes me. I put a ceiling fan in for him and he never gave me a dime.
+  # Now he's the one setting it up, and he doesn't have to feel like he's begging for a ride.
+* "I can put one of those ride apps on your phone, and the first one's on me." <fix>
+  ~ get a taxi | use a ride service | I'll set up an app for you | I can get you a car on my phone
+  = perspective 1, limits 1; dad -1; +app
+  DAD contempt: I'm not getting in the car with some guy I don't know.
+  # It would get him there. But he'd be in the back seat with a stranger, on his way to see his friends.
+--
+{took} -> paint
+{dot & dad>=9} -> gear
+{test & dad>=9} -> points
+{went} -> level
+{dad<=-2} -> paint
+-> level
+
+== cake
+[hide keys]
+[hide pillow]
+[show coffee table]
+[show cake table]
+[DAD sit]
+> So you have coffee and cake, and it's really nice, and nobody says anything about the truck. Then he gets up and takes his keys off the hook.
+[DAD stand]
+[show keys hand DAD]
+DAD neutral: I'm just gonna run over to the hardware store real quick. You need anything?
+? You said not on an empty stomach. Now he's eaten, and he's about to go drive. What do you do?
+* "Yeah, some lightbulbs, sixty watts. And go slow." <withdraw>
+  ~ no, I'm good, just be careful | I'm fine, drive safe | okay, bye dad | nope, see you later | take it slow
+  = empathy 1; dad +1
+  DAD happy: I'm always careful.
+  # You didn't want to ruin a nice morning, and you gave him a reason to go. But you came here because he hit something yesterday, and he just left in the truck.
+  -> paint
+* "Wait, Dad, I don't want you driving." <honest>
+  ~ please don't drive | I need to say something | put the keys down for a second | I don't think you should be driving
+  = candor 3, limits 2; dad -1; -dropped
+  DAD annoyed: I knew it. I knew that's why you came over here.
+  [show keys table]
+  > But he puts the keys down on the table.
+  # He's mad, and you still said it. It would've been easier an hour ago.
+  -> rides
+* "I'll drive, I need lightbulbs anyway." <lie>
+  ~ let me take you | I'll come with you, I'll drive | give me the keys, I'll drive us | can I come | come on, show me this place
+  = empathy 3, limits 3; dad +3; +went, -dropped
+  DAD surprised: You wanna come to the hardware store?
+  > You drive him there. He tells you everything you're doing wrong. On the way home he's quiet for a long time, and then he's the one who brings it up.
+  # You don't need lightbulbs. But he didn't drive, and nobody had to win, and you got to see where he goes.
+  -> rides
+* "Dad, you hit a mailbox yesterday, like, at ten in the morning." <confront>
+  ~ and you're gonna go drive around? | are you kidding me | you just hit something | seriously, dad?
+  = candor 2; dad -3
+  DAD angry: Oh, so now we're doing this? You said we weren't doing this!
+  # Every word of that's true. But an hour ago you told him to put the keys away and eat, so now he feels tricked.
+  -> paint
+--
+
+== gear
+[set street day]
+[music hopeful]
+[DAD stand]
+> It's three weeks later, and there's a kid in your dad's driveway with a check in his hand.
+DAD neutral: Okay, so third gear sticks. Don't force it, you just gotta give it a second.
+> Nobody made him do it. He drove it around the block one night, and then he hung up the keys and said that was enough. He even tells the kid about the dent from the dumpster.
+DAD thoughtful: You know, I wouldn't have put Dot in there. You were right about that. Don't tell your sister I said that.
+> The kid drives off. Your dad stands there till he can't hear it anymore.
+{ride_me} > It's Tuesday, so you've got your car running. He goes in to get his coffee mug.
+{ride} > It's Tuesday. Gus is already out front, honking, and your dad's telling him to hold on.
+END He sold the truck himself
+
+== points
+[set carpark day]
+[DAD enter]
+> It took nine days to get him an appointment, and he drove the whole nine days. You didn't sleep very well. Now he comes out of the building with a piece of paper.
+DAD annoyed: Four points! I missed it by like four points.
+YOU: What'd they get you on?
+DAD embarrassed: The left.
+[show keys hand DAD]
+> He looks at the truck. Then he gives you the keys, and he goes around to the other side and gets in.
+[show keys hand]
+{smart} DAD tired: Go around by the school, it's nicer that way.
+{!smart} DAD tired: And take the left by the bank, cause I wanna see how you do it.
+END He failed by four points, and he gave you the keys
+
+== level
+[set street day]
+[DAD stand]
+> You help him carry the mailbox back across the street. The neighbor, Mrs. Petrakis, comes out in her slippers and says it looks better than it did before.
+{lied} DAD cold: And next time your sister sends you, just say so.
+{kid} DAD ashamed: You know that thing's about as tall as Dot? I came out here last night and I looked at it.
+{kid} > You asked him what if it was a kid, and he'd already been out here measuring.
+{!kid & !lied} DAD neutral: All right, there we go. That's not going anywhere.
+{stuff} > You ask if he needs anything from the store. He says no, he hears it all comes to your door now.
+{app} > You put the app on his phone anyway. He says he can't find his phone.
+{test} > He says he'll take that test. He doesn't say when.
+{dot} > He never said he'd stop. But the keys are still on the kitchen table, and he walks home without looking at the truck.
+{!test & !dot} > He doesn't say he'll stop driving. He says, "We'll see," and he looks both ways before he crosses back.
+END He fixed the mailbox
+
+== paint
+[set store day]
+[DAD stand]
+[show coffee hand DAD]
+{!dropped} > You go home. At two o'clock Val calls you. The truck is parked outside the hardware store, so you drive over there.
+{dropped} > He's not back in an hour, so you go looking for him. The truck's outside the hardware store, and it's kind of up on the curb.
+{took} > You've got his keys in your pocket. But he was an electrician for forty years, and he got it started without them.
+{took} DAD smug: Took me about four minutes. You can't do that with the new ones.
+{!took} DAD smug: And I took the left by the bank, too. You can tell your sister that.
+> He's in the back by the paint, telling some guy what he did wrong with his light switch. There are five people standing around listening. Somebody got him a chair.
+{tuesday} > It's not even Tuesday.
+{!tuesday} > So this is where he goes. You never asked.
+> You could yell at him in front of everybody. You get a coffee and wait till he's done.
+END He drove there anyway

@@ -1,0 +1,99 @@
+title: Notice Anything Different?
+id: quick-notice-anything
+region: occipital
+role: partner
+level: 1
+minutes: 2
+quick: yes
+skills: notice, candor, repair
+cast: remy
+set: livingroom, evening
+notes: none
+logline: Remy wants to know if you notice anything different. Take a good look around before you answer.
+before: You've been glued to your laptop all week. Remy's your partner, and {he}'s been in a weirdly good mood for a few days. You haven't asked why.
+goal: You want to get this one right.
+principle: Look up before you say "sure"
+why: Most people aren't bad at noticing. They're busy, and they say "sure" so they can get back to what they were doing. When you get caught, saying so is faster than pretending, and your partner can usually tell anyway.
+takeaway: "Sure" is an answer. It helps to know what the question was.
+mission: Tonight, when somebody at home asks you something, look up and say it back to them before you answer.
+ifthen: When somebody asks me something and I'm on a screen | I'll look up before I answer
+---
+
+== start
+SPARE REMY
+rude hurt: Wow. Okay.
+huh confused: What?
+nice amused: Aw. Okay, but you're not answering me.
+ask amused: Babe, I asked you first.
+joke amused: Okay, funny. So?
+off confused: What does that have to do with anything?
+quiet amused: You have to say something, babe.
+--
+[show cat floor]
+[REMY hips]
+REMY hopeful: Okay, so do you notice anything different?
+> You just walked in the door. On Tuesday {he} asked you something while you were writing an email, and you said "sure." You still don't know what it was. Remy isn't the only one who's looking at you.
+? {He}'s got {his} hands on {his} hips, and {he}'s smiling. What do you say?
+* "You got a haircut." <inform>
+  ~ your hair looks so good | I love your hair | did you do something with your hair | you look amazing
+  = notice 0, candor 0; remy -1; +hair
+  REMY confused: My hair? Babe, I haven't washed it since Sunday.
+  # You went for the safe guess. {He} asked you to look, and you didn't look.
+* "Is that rug new?" <ask>
+  ~ did you move the couch | is that a new lamp | you moved the furniture | did you get a new couch
+  = notice 2, candor 1; remy +0
+  REMY amused: Babe, that's been there for, like, six years.
+  # Good try. At least you looked at the room. You just looked at the wrong part of it.
+* "I've got no idea. Tell me." <honest>
+  ~ no idea | I give up | I don't know, what is it | you're gonna have to tell me
+  = notice 0, candor 2; remy -1
+  REMY annoyed: You didn't even look around!
+  # It's honest. But {he}'s really excited about something, and you didn't even turn your head.
+* "Um. Who's that?" <ask>
+  ~ is that a cat | why is there a cat | there's a cat in here | whose cat is that
+  = notice 3, candor 2; remy +1; +saw
+  REMY excited: Good, you see him!
+  # You looked before you talked. That's harder than it sounds when you just walked in the door.
+--
+{!saw} > Something rubs up against your leg. It's a cat.
+REMY happy: His name's Carl, and he's fourteen pounds.
+> You don't have a cat. You didn't this morning, anyway.
+?key {He}'s still smiling at you. What do you say?
+* "I wish you'd asked me first." <honest>
+  ~ why didn't you ask me first | you can't just get a cat | we should've talked about this | were you gonna ask me
+  = candor 2, repair 0, notice 0; remy -3
+  REMY hurt: I did ask you! I asked you on Tuesday, and you were like, "sure!"
+  # That's a fair thing to want, and you said it nicely. But {he} did ask. You were there, writing an email.
+* "Oh no! What did I say yes to?" <own>
+  ~ is this what I said 'sure' to | is this the tuesday thing | what did I agree to on tuesday | wait, was this the thing you asked me
+  = candor 3, repair 3, notice 2; remy +1; +own
+  REMY annoyed: Oh my god, you weren't even listening to me!
+  # {He}'s right, and you said it before {he} had to find out.
+* "Is this just for the weekend?" <ask>
+  ~ how long is he staying | whose cat is he | are we cat-sitting | when does he go home
+  = candor 0, repair 0, notice 1; remy -1
+  REMY suspicious: You have no idea what's going on, do you?
+  # You were being careful. But {he} thinks you two already decided this, so that was a pretty strange thing to ask.
+* "Wow. Fourteen pounds." <deflect>
+  ~ that's a big cat | he's huge | aw, he's so cute | hi, carl
+  = candor 1, repair 2, notice 2; remy +1; +dodged
+  REMY happy: I know, he's so big, I love him so much!
+  # Nobody's mad, and Carl's pretty great. But {he} still thinks you said yes to a cat, and you still don't know what you said yes to.
+--
+{own & hair} -> fourteen
+{own} -> again
+
+== sure
+{dodged} > So that's how you got a cat. On Friday you find out you also said "sure" to a camping trip. It's tomorrow.
+{!dodged} REMY tired: Come on, Carl, let's go upstairs.
+{!dodged} [hide cat]
+{!dodged} [REMY exit]
+END You said "sure"
+
+== again
+REMY amused: I'm gonna ask you again, and you have to actually listen this time. Do you want a cat?
+END This time you heard the question
+
+== fourteen
+REMY tired: So you didn't hear me, and then you didn't even see him. Babe, he's fourteen pounds!
+END Fourteen pounds of cat

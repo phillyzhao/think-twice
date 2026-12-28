@@ -1,0 +1,360 @@
+title: The Kid You Were
+id: the-kid-you-were
+region: precuneus
+role: self
+level: 1
+minutes: 5
+skills: empathy, perspective, candor
+cast: kid(You at nine: me)
+set: hallway, day
+notes: Shame, and a child who has been laughed at.
+whatif: In this one, you get to go back and sit next to yourself at nine.
+logline: You still beat yourself up about one bad day in fourth grade. Today you get to say something to the kid it happened to.
+before: You're a grown-up with a job and a mortgage, and you still think about that spelling bee. Usually it's right after you mess something up at work. You've never told anybody that.
+goal: You want that kid to feel better about today. You wouldn't mind feeling better about it, either.
+principle: Talk to yourself like you'd talk to a kid
+why: People who coach themselves as "you" tend to stay steadier under stress than people who say "I" (Kross, 2014). It seems to help to step back and look at yourself from the outside. When you do that here, you can see how little you were.
+takeaway: You'd never talk to any other nine-year-old like that.
+mission: Next time you call yourself a name today, picture saying it to a nine-year-old. Then say it again the way you'd really say it to them.
+ifthen: When I start beating myself up about something old | I'll ask how I'd say it to a nine-year-old
+---
+
+== start
+[KID sit]
+[show papers hand KID]
+[sound applause]
+KID suspicious: Are you a sub?
+SPARE KID
+rude hurt: Wow. That's so mean.
+huh confused: Huh? I don't get it.
+nice embarrassed: Thanks. I guess.
+ask confused: I don't know. I'm nine.
+joke suspicious: You're kinda weird.
+off confused: What does that have to do with anything?
+quiet suspicious: Are you just gonna stand there?
+--
+(wide)
+> They're clapping for somebody else in the gym. The kid on the step has a paper number 14 on a string.
+KID suspicious: You kinda look like me.
+> That's you. You're nine. You just put two c's in "necessary," and then you cried into the microphone in front of the whole school.
+?type The kid's nose is running, and they're looking up at you. What do you say?
+* "That was brave. That's like four hundred people in there." <praise-work>
+  ~ that was really brave, getting up there
+  ~ you were so brave | I'm proud of you for trying | good job getting up there | at least you tried | it takes guts to go up there
+  = empathy 3; kid +0; +brave
+  KID annoyed: No it wasn't. I was crying.
+  # It's a nice thing to say to a kid. But this kid was there, and brave isn't what it felt like.
+* "By Friday it's gonna be some other kid who threw up on the bus." <minimize>
+  ~ nobody's even gonna remember this
+  ~ it wasn't that bad | no one cares | it's just a spelling bee | they'll all forget | it's not a big deal | nobody even remembers that
+  = empathy 2; kid -1; +nobody
+  KID hurt: I'm gonna remember it.
+  # You're right about everybody else. But you do remember it. You remember every second.
+* "You knew that one. You practiced it like fifty times." <blame>
+  ~ everybody knows how to spell necessary | how could you be so stupid | you embarrassed yourself | you should have known that one | how do you not know how to spell necessary | idiot
+  = candor 1; kid -3; +mean
+  [KID hugself]
+  KID ashamed: I do know! I practiced it and everything.
+  # That's pretty much what you tell yourself every time. It sounds a lot meaner when there's a kid sitting right there.
+* "That microphone was so loud, though!" <joke>
+  ~ well, that was loud | they heard you in the parking lot | at least the sound system worked | that mic was so loud | okay, that microphone was really, really loud
+  = empathy 2, perspective 2, candor 2; kid +3; +mic
+  [KID laugh]
+  KID crying: Everybody could hear me SNIFF! Like in the whole entire gym!
+  # You were there, so you get to joke about it. Now it's two of you who know how bad it was.
+* "What happened in there?" <ask>
+  ~ you wanna tell me about it | what happened | do you want to talk about it | are you okay | what's wrong | why are you crying
+  = empathy 3, perspective 2; kid -1; +what_happened
+  KID suspicious: Weren't you listening? Everybody heard it.
+  # That's what you'd ask any kid, and it's a good question. But the whole school heard it, so now it has to be said out loud one more time.
+--
+
+== me
+{mean} -> pay_phone
+{what_happened} -> pay_phone
+{mic} > The kid's kind of laughing and kind of crying, and scoots over so you can sit down.
+{brave} > You sit down on the step. The kid doesn't move over, but doesn't leave, either.
+{nobody} > You sit down on the step. The kid picks at the string on the paper number.
+{nobody} KID angry: Well, did YOU ever do the spelling bee?
+{mic} KID curious: Did you ever do this when you were little? Like the spelling bee?
+{brave} KID curious: Did you ever do this when you were little? Like the spelling bee?
+YOU: Yeah. This one, actually.
+{mic} > The kid stops laughing and looks at you. You'd have to have been there to know how loud it was.
+{!mic} > The kid looks at you for a really long time.
+[KID stand]
+KID shocked: Wait. Wait, are you ME?
+KID excited: Oh my gosh, did we get to be a vet?
+? "Did we get to be a vet?" You didn't. What do you tell the kid?
+* "No. I'm sorry. I kinda let you down on that one." <apologize>
+  ~ I didn't make it | I failed us | I'm sorry I'm not what you wanted | I messed it up | sorry, kid
+  = candor 2; kid -1; +let_down
+  KID sad: Is it cause I messed up the word?
+  YOU: What? No. No, it had nothing to do with that.
+  # You just said sorry to a nine-year-old for your job. And the kid went right to the spelling bee, because that's what you've always blamed.
+* "No. But last night I had cereal for dinner, at midnight, and nobody stopped me." <joke>
+  ~ we can eat whatever we want | we stay up as late as we like | we have our own key | no bedtime | I have cereal for dinner all the time
+  = empathy 3, perspective 2; kid +2; +cereal
+  KID shocked: Are you serious? What kind?
+  # When you were nine, that was pretty much the dream. The kid asked about being a vet, though, and you got out of that one really fast.
+* "No. I work in an office. It's mostly spreadsheets." <honest>
+  ~ not a vet, no | I work in an office | it turned out differently | no, but it's okay | nope, I do spreadsheets
+  = candor 3, perspective 3; kid +3; +dog
+  KID thoughtful: Oh. Do we at least have a dog?
+  YOU: No. We should, though.
+  # You told the truth, and the kid's fine. You're the only one who's disappointed about it.
+* "We turned out great. We've got a house, and a really nice couch." <comfort>
+  ~ we turned out great, don't worry about anything | everything works out perfectly | you're going to be so happy | our life is great | it's all gonna be fine | we turned out amazing
+  = empathy 2; kid -1; +great
+  KID suspicious: Then why do you look so sad?
+  > You don't know what to say to that.
+  # You wanted to give the kid something good to hold on to. Kids can tell when you're leaving stuff out, though. You could always tell, too.
+--
+-> number
+
+== pay_phone
+[show phone wall]
+{mean} > The kid scoots all the way over to the other end of the step, away from you. For a minute nobody says anything.
+{what_happened} > You sit down on the step. For a minute nobody says anything.
+KID crying: Can you call my mom? I wanna go home.
+> There's a pay phone by the gym doors, and you've got a quarter. You dial the number without even thinking about it.
+KID suspicious: How do you know my phone number?
+YOU: It used to be mine.
+[KID stand]
+> The kid looks at your shoes, and then all the way up to your face.
+KID shocked: Oh my gosh. You're me. You're like, OLD me.
+[sound calling]
+> It rings twice. "Hello?" It's your mom. She sounds so young.
+? It's your mom, twenty-five years ago, and she has no idea who you are. The kid's pulling on your sleeve. What do you do?
+* "When you get here, don't ask about it. Go get fries." <fix>
+  ~ take the kid for ice cream | don't make a big deal about it | don't talk about it in the car | go get something to eat, and don't bring it up
+  = perspective 3, candor 2; kid +2; +fries, +mom_coming
+  > It's quiet for a second. "Who is this?" your mom says.
+  KID surprised: We're getting FRIES?
+  # That day she asked you about it the whole way home. She was being nice. You always kind of wished she hadn't, and now you told her.
+* Give the phone to the kid. <invite>
+  ~ here, you talk to her | let the kid talk to mom | hand it over | you tell her
+  = empathy 3, perspective 2; kid +3; +kid_called, +mom_coming
+  KID crying: Mom? Can you come get me?
+  > You can hear her all the way from here. "I'm on my way, honey," she says.
+  # The kid wanted Mom, so you gave them Mom. You kind of wanted to talk to her, too.
+* Don't say anything. Listen to her say hello again. <wait>
+  ~ i can't talk | i just listen | stay quiet | i don't know what to say
+  = empathy 1; kid -2; +listened
+  > "Hello?" she says. "Hello?" She waits a really long time. Then she hangs up.
+  KID annoyed: Why didn't you SAY anything?
+  # You haven't heard her sound like that in twenty-five years. Anybody would've wanted to listen. But the kid asked you for one thing, and that was your only quarter.
+* "Hi, I'm calling from the school. Somebody here wants to go home." <inform>
+  ~ your kid's not feeling well | can you come pick up your kid | it's the school, everything's fine | hello, this is the school
+  = candor 2, empathy 1; kid +1; +from_school, +mom_coming
+  > "Oh, no," she says. "Is it the spelling bee?" You can hear her looking for her keys.
+  # That's how a school would say it, and it worked. She's coming.
+--
+{fries} > The kid's thinking about fries now. You can tell.
+{kid_called} > The kid wipes their nose, and keeps holding on to the phone for a while.
+{listened} > You both sit back down on the step.
+{from_school} > It takes her about fifteen minutes to get here. It always did.
+
+== number
+(close KID)
+[music tender]
+{let_down} > The kid doesn't look like that helped.
+{cereal} > The kid needs a minute to think about that.
+{dog} > The kid wants to know what a spreadsheet is, and you explain it, and the kid's really sorry they asked.
+{great} > The kid keeps looking at your face.
+> Then the kid flips over the paper number. On the back it says STUPID, over and over, in tiny little pen.
+KID ashamed: Don't look at that, it's nothing.
+GUT "you're so smart" | teach the word | rip it up | ask who wrote it
+?key It says STUPID on there about twenty times, and the kid's covering it up with one hand. What do you do?
+* "You read the whole encyclopedia up to M. You're not stupid." <praise-person>
+  ~ you're one of the smartest kids in this whole school
+  ~ you're so smart | that's not true, you're brilliant | don't say that about yourself | no you're not, you're super smart | you are not stupid
+  = empathy 3, candor 1; kid -1; +smart
+  KID angry: Then how come I got it wrong?
+  # It's nice, and it's true. But now the kid thinks smart kids don't get stuff wrong, so that one word is an even bigger deal.
+* "Whoa. Who wrote that about you?" <ask>
+  ~ who's being mean to you | who wrote that | who told you that | did somebody say that to you | who said you're stupid | who did that
+  = empathy 3, perspective 3; kid +2; +who
+  > The kid looks at the pen.
+  KID embarrassed: Um, me, I guess. I wrote it.
+  # You'd ask any kid that. You've just never asked it about yourself.
+* "Okay, so next year you start in September. I'll make you a list." <fix>
+  ~ flash cards, no excuses | you need to work harder | practice more next time | you should have studied | here's what you do next year
+  = candor 1; kid -2; +september
+  KID numb: I'm not even doing it next year. I'm never doing it again, ever.
+  # That's you trying to help. And you never did do it again. You haven't gotten up in front of a microphone since, and it's not because you didn't study enough.
+* "There's a trick for that word, you know. A shirt's got one collar, two sleeves." <fix>
+  ~ one c two s's | it's a hard word, here's a trick | everyone gets that one wrong | let me show you | there's a trick to that word | one collar, two sleeves
+  = empathy 2, perspective 3, candor 3; kid +3; +collar
+  > The kid looks at your shirt.
+  KID angry: Are you kidding me? Why didn't anybody TELL me that?
+  # You got a word wrong, and that's all that happened. You treated it like a spelling mistake, so the kid could too.
+* Take it and rip it up. "You don't need that." <act>
+  ~ rip it up | throw it away | take the paper | I tear it in half | give me that
+  = courage 2, empathy 2; kid +0; +ripped
+  KID shocked: Hey! I have to turn that in!
+  # It felt really good for about one second. You got rid of the paper. The word's still in there, though.
+--
+
+== tuesday
+{collar} > The kid writes "1 collar 2 sleeves" on the back in giant letters, right over all the other stuff.
+{who} > You both look at it for a while. It looks different when you know who wrote it.
+{smart} > The kid folds the paper up really, really small.
+{september} > The kid folds the paper up really, really small.
+{ripped} > You give the pieces back. The kid tries to put them back together on the step.
+{who} KID curious: Do you still do that? Like, call yourself stuff?
+{!who} KID curious: So what do you do now? Like when you mess something up?
+? You messed something up at work on Tuesday, and you remember exactly what you did after. What do you tell the kid?
+* "Mostly I just don't raise my hand anymore." <disclose>
+  ~ I keep quiet now | I don't speak in meetings | I stopped trying things in public | I don't raise my hand anymore | then I can't get anything wrong
+  = candor 3, perspective 2; kid +1; +hand
+  KID sad: Since today? You mean this whole time?
+  > You've never told anybody that before.
+  # You got embarrassed one time when you were nine, and you've been careful ever since. That's a long time to be careful.
+* "I say 'oops,' and I fix it, and I go get a coffee." <lie>
+  ~ I'm pretty good about it now | I learn from it and move on | I don't make many mistakes anymore | I'm fine with it | I just let it go | oh, I'm over that stuff
+  = empathy 1; kid -1; +pretty_good
+  KID curious: Really? Every time?
+  > You don't say anything. It's never once gone like that.
+  # That's how it should go, and it'd be a great thing to teach a kid. But you remember exactly what you did on Tuesday, and there wasn't any coffee.
+* "I stay till like nine and fix everything, so nobody can tell." <honest>
+  ~ I work twice as hard | I make sure nobody finds out | I redo it until it's perfect | I fix it till nobody can tell
+  = candor 3, perspective 1; kid +0; +homework
+  KID thoughtful: That sounds like so much homework.
+  # Your boss probably loves that about you. But when you say it out loud to a kid, it just sounds really tiring.
+* "I sit in my car and call myself an idiot." <disclose>
+  ~ I call myself names in the car | I'm pretty mean to myself | yes, I still do it | I say worse things than that | honestly, I'm really hard on myself
+  = candor 3, perspective 2, empathy 1; kid +2; +names
+  > The kid wants to know what else you say. So you tell them.
+  KID shocked: That's literally bullying! You're supposed to tell a grown-up!
+  # You told the truth, and the kid got mad for you, right away. You've never once gotten mad about it yourself.
+--
+
+== doors
+{homework} -> picture
+{pretty_good} -> picture
+{hand} > The kid puts one hand up a little bit, and looks at it, and puts it back down.
+{names} > The kid's still mad about it. It's kind of nice.
+[sound schoolbell]
+{hand} > Then the bell rings. In about a minute the whole school's going to come out into this hallway.
+{names} > Then the bell rings, and you both jump. In about a minute the whole school's going to come out into this hallway.
+[KID stand]
+KID afraid: They're all gonna look at me.
+{collar} KID afraid: And Seth Doyle's gonna do like a big fake sniff. I just know it.
+{who} KID afraid: And Seth Doyle's gonna do like a big fake sniff. I just know it.
+{!collar & !who} > You remember this part, too. It felt like everybody was staring at you. It was mostly just one kid, Seth Doyle.
+? "They're all gonna look at me," the kid says. The doors are about to open. What do you say?
+* "They won't look. It's pizza day." <comfort>
+  ~ they're all thinking about lunch | everybody's got their own stuff going on | nobody's going to look | no one will care | it'll be fine | they won't even notice
+  = empathy 2; kid -1; +alone
+  KID stern: Seth Doyle's gonna look.
+  # That's what pretty much any grown-up would say, and it's mostly true. But the kid's right about Seth.
+* "You wanna hide in the coats?" <withdraw>
+  ~ let's hide | quick, in here | we could wait until they've gone | let's sneak out the side door | come on, get behind the coats
+  = empathy 3, perspective 3, candor 1; kid +3; +coats
+  > You both get in behind the coats. It smells like wet dog in there. Everybody walks right by you.
+  KID happy: Okay, this is a really good spot. They can't even see us.
+  # You hid in the coats last time too, all by yourself. It's a lot better with somebody.
+* "Yeah, some of them will. I'll walk next to you." <stay>
+  ~ I'll walk with you | I'll be right next to you | let them look, I'm here | come on, together | I'll go with you
+  = empathy 3, candor 3; kid +3; +walked
+  > The kid thinks about it, and then grabs on to your sleeve.
+  # You didn't pretend it wasn't going to happen. You just said you'd be there.
+* "Chin up. Don't let them see you crying." <inform>
+  ~ be brave | act like you don't care | toughen up | don't cry | just act normal
+  = candor 1; kid -2; +alone, +face
+  > The kid sniffs, and makes a face like nothing's wrong. You know that face. You still do it.
+  # It works. That's the sad part. Nobody at your job ever knows when you're upset.
+--
+{walked} > You walk right down the middle of the hallway together. Some kids look. Seth Doyle looks. It takes about forty seconds, and then you're at the front doors.
+{coats} > When it's quiet again, you both climb back out. There's nobody left in the hallway.
+{alone} > Everybody comes out. Most of them don't even look over. Seth Doyle does. He does this big fake sniff, and a couple of kids laugh.
+-> how_it_went
+
+== picture
+{pretty_good} > The kid waits a little longer, just in case there's more.
+{homework} > The kid looks really tired for a second. You know that look.
+[door open]
+> Then the gym door opens. It's a lady with a clipboard. "There you are," she says. "We need everybody back up on the stage. It's for the picture."
+KID afraid: I don't wanna go back in there.
+> You know that picture. It's at your mom's house, on the wall by the stairs. You're in the back row, on the end.
+? The kid's supposed to go back up on that stage, in front of everybody. What do you say?
+* "It's one picture. It'll take like ten seconds." <minimize>
+  ~ it'll be over before you know it | just go smile, it's fine | it's quick, you'll be okay | you can do anything for ten seconds
+  = empathy 1, candor 1; kid -1; +alone
+  KID sad: You have to go up all the stairs, though. And everybody's just SITTING there.
+  # It's true, and pretty much any grown-up would say it. But the kid isn't scared of the picture. It's all the walking.
+* "Tell her you're gonna throw up." <lie>
+  ~ say you're sick | tell her your stomach hurts | let's get out of it | say you can't, you feel sick
+  = empathy 3, perspective 3; kid +3; +skipped
+  > The kid puts a hand over their mouth. The lady backs up really fast. "Okay!" she says. "Okay, we'll do it without you!"
+  KID amused: Oh my gosh, that was so EASY.
+  # It's a lie, and nobody got hurt. You weren't mad about the picture, anyway. You were mad that nobody ever let you out of it.
+* "I'll be right next to the camera. Look at me the whole time." <stay>
+  ~ i'll stand where you can see me | don't look at them, look at me | i'll go in with you | i'll be right there next to the camera
+  = empathy 3, candor 3; kid +3; +camera
+  > The kid thinks about it. Then the kid goes in, up all the stairs, and stands in the back row on the end. Everybody says cheese. The kid's looking at you.
+  # You've walked past that picture about a thousand times. You're the only one who isn't looking at the camera. You always wondered what you were looking at.
+* "Okay. Chin up. Don't let them see you were crying." <inform>
+  ~ be brave | act like you don't care | toughen up | wipe your nose and smile | just act normal
+  = candor 1; kid -2; +alone, +face
+  > The kid sniffs, and makes a face like nothing's wrong. You know that face. You still do it.
+  # It works. That's the sad part. Nobody at your job ever knows when you're upset.
+--
+[door close]
+{alone} > The kid goes in. You can hear somebody do this big fake sniff, all the way from out here, and a couple of kids laugh. That's Seth Doyle. You still know his name. Then you hear the camera, and a minute later the kid comes back out.
+{camera} > When it's over, the kid comes running back out to you.
+
+== how_it_went
+{collar & kid>=10} -> fourteen
+{who & kid>=10} -> fourteen
+{!alone} -> next_time
+{kid>=4} -> next_time
+-> step
+
+== fourteen
+(wide)
+[music hopeful]
+{alone} > The kid doesn't even look over at him. The kid's reading the back of that paper.
+{coats} > So the two of you walk right down the middle of it, all the way to the front doors.
+{camera} > You two walk down the hallway together, all the way to the front doors.
+{skipped} > You two walk down the hallway together, all the way to the front doors. The kid does the throwing-up thing one more time, for fun.
+{collar} KID proud: One collar, two sleeves. One collar, two sleeves. I'm never gonna forget that now.
+{cereal} KID curious: You never said what kind of cereal it was.
+{cereal} YOU: The one with the marshmallows.
+{mom_coming} > Your mom's car is right out front. She waves at you, like you're one of the other parents.
+{names} KID stern: And you have to stop calling yourself that. In the car. Okay?
+{names} YOU: Okay. I'll try.
+{hand} KID thoughtful: You could just put your hand up a little bit, like this. And then if they look at you weird, you just say you were stretching.
+{who} > The kid scribbles out everything on the back of the paper number, and then hangs it around your neck. It's your turn now.
+{!who} > The kid takes off the paper number and hangs it around your neck. It's your turn now.
+{dog} [KID exit]
+{dog} > On Saturday you go to the shelter, just to look. You come home with a dog.
+LATER: The next week you're in a meeting, and there's a question somebody should ask, and nobody's asking it. You haven't raised your hand in front of people since fourth grade. You raise it. Your voice shakes a little bit, and nobody cares.
+END You raised your hand
+
+== next_time
+{!mom_coming} > The school called home, and there's a car waiting out front. Somebody's here to pick the kid up early.
+{mom_coming & !fries} > There's a car waiting out front, with the window down. It's your mom. She doesn't have any gray hair.
+{fries} > There's a car waiting out front, with the window down. It's your mom. She doesn't ask about it. "You wanna get fries?" she yells.
+KID curious: Are you gonna come back?
+YOU: Yeah, probably. I usually do.
+{mic} KID amused: Can you tell them to turn the microphone off next time?
+{ripped} KID annoyed: And don't rip my stuff.
+{smart} KID thoughtful: And you don't have to say I'm smart. It's okay.
+{hand} KID thoughtful: You could just put your hand up a little bit, like this. And then if they look at you weird, you just say you were stretching.
+{coats} KID hopeful: If I'm not right here, I'm in the coats, okay?
+{skipped} > "You can just say you're gonna throw up, you know," the kid tells you. "It works on anybody."
+{camera} > The kid wants to know if it's a good picture. You say it's your favorite one.
+LATER: A while after that you're in the shower, and you start thinking about that day again. This time you don't call yourself anything.
+END You were nicer about it this time
+
+== step
+[KID exit]
+{face & !mom_coming} > The school called home, and there's a car waiting out front. The kid walks out to it with that nothing's-wrong face on.
+{!face & !mom_coming} > The school called home, and there's a car waiting out front. The kid walks out to it and doesn't look back at you.
+{face & mom_coming} > Your mom's car is out front. The kid walks out to it with that nothing's-wrong face on. "How'd it go?" she says. "Fine," the kid says.
+{!face & mom_coming} > Your mom's car is out front. The kid gets in and doesn't look back at you.
+{mean} > You sit there for a while. You keep hearing the first thing you said.
+{!mean} > You sit there for a while. They're putting away the chairs in the gym.
+LATER: You're going to think about this day again. You always do. Next time you can try saying something else.
+END The kid walked out alone

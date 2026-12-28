@@ -1,0 +1,146 @@
+? She's holding out the charger. What do you say?
+1 ~ Wow, I'm really sorry, Livia. Do you want help carrying the box? | Take the box and start carrying it to the elevator for her | Livia, I'm so sorry. You don't need to give me that back, and I'm going to help you pack and carry the stuff downstairs. If there's anything I can do to help you find a new job, I'm going to try. | want help with the box | i'll carry that for you | let me take that downstairs
+2 ~ Livia, keep the charger. I'm so sorry about your job | omg livia i'm so sorry, keep the charger | Keep it. And I'm sorry, honey. What can I do? | keep it. this sucks so bad | Keep the charger, and let's get dinner tonight and look at jobs. | Keep it, please, it's basically yours since March. I'm so sorry, Livia. We're still doing lunch this week, and I'm buying. | It's fine, keep it. Are you going to be okay, though? | Take my charger too, you're gonna need two of them at the new place. | keep the charger | it's yours | nah keep it | i have a bunch of those
+3 ~ lunch thursday? | we still on for lunch | i'm taking you to lunch
+4 ~ you should take a vacation | take a break | at least you get some time off
+WOMAN tired: Thanks. Yeah, no, it's been a really weird day.
+~ Don't worry about the charger, I'm sorry you lost your job | This is total crap. You didn't deserve this. | Thanks for holding on to it. I'm really sorry about today, I don't know what to say. | i take the charger and say im so sorry | i'm so sorry | i'm sorry about your job | this sucks | this is so unfair
+WOMAN neutral: I'm okay. I think? I don't know, I haven't really sat down yet.
+~ Are you okay? What are you going to do next? | Thanks, Livia. And I'm so sorry about the job. Are you okay? | liv im so sry. u ok? is there anything i can do | are you ok | how are you doing | what are you gonna do now | you holding up?
+WOMAN tired: They just said it's not about me. And then they gave me a folder.
+~ Are you okay? What did they tell you? | Wait, what happened with your job? Did they say why? | what happened | what did they say | did they say why | why you
+WOMAN neutral: Today. They turned off my email at like noon.
+~ Did they say when you have to leave? | Is the desk going to be cleared out by the end of the day? | when's your last day | do you have to go today | how long do you have to pack up
+WOMAN neutral: Yeah. That's what everybody keeps telling me.
+~ Eh, you'll find something, everybody's getting laid off right now. | Hey, I'm so sorry, Liv. You're going to be fine, I promise. | you'll be fine | you'll find something else | it's gonna be ok | you'll get a new job in no time
+* She hugs you back, really fast. She's still got the charger in her hand.
+~ push the charger back and hug her | hug her | give her a hug | can i hug you
+WOMAN sad: Don't, I'm gonna cry, and everybody's right there.
+~ This place is gonna miss you so much. I will. | i'm gonna miss you | it won't be the same without you | i can't believe you're leaving
+
+? "I'm not telling you so you'll do something," she says. What do you say?
+1 ~ i tell her i'll call my friend who does visas | i know a visa lawyer | talk to a lawyer | my friend's an immigration lawyer
+2 ~ Sixty days is not much time, do you want me to look at your resume? | Livia, I'm really sorry. Sixty days is terrible, and I know the visa thing is a whole other stress. Let's look at your resume together tonight, and I'll help you find companies that actually sponsor visas. | can i look at your resume | send me your resume | let's fix your resume
+3 ~ Then what would help, Liv? Just listening? | What do you need, exactly? Is it the paperwork or the job? | what can i do | what do you need | how can i help you
+4 ~ ok no vacation talk. promise | Sixty days, okay. No vacation talk. You don't have to ask me for anything, but I'm not gonna pretend I didn't hear it, so tell me how you're doing. | no vacation, got it | ok i won't say vacation | sorry, no more vacation talk
+WOMAN tired: No, I know. You don't have to, though. I'm serious.
+~ Well, I'm gonna do something anyway. | Okay, I hear you. I'm not going to make it about me, but I want to help. | That sounds really scary, Liv. I'm going to do what I can. | I know you're not asking, but I'm going to think about how I can help you with this. | liv i got u. i'll find someone, dont worry, 60 days is enough | i want to help | i'm helping you anyway | i'll figure something out | i've got you
+WOMAN tired: Yeah, I know. I started a list in the bathroom at like ten.
+~ You should email the job boards today and see who's hiring | Tonight we make a list of places that file visas. | have you started looking | let's find places that sponsor visas | you should start applying today
+WOMAN tired: They gave me a phone number. It goes to a recording.
+~ Does your company have to help you with the visa? | Did your company offer you any help with the visa? | is the company helping with your visa | can hr help you | did they offer you anything
+WOMAN neutral: Today. Today's day one.
+~ When does the sixty days start? | when does it start | sixty days from when | is today day one
+WOMAN neutral: It's okay. I don't really tell people. It gets kinda weird.
+~ I'm so sorry... I didn't know. | That's a really scary thing to carry. I'm glad you told me. | Oh my god, Liv. That's a lot, and I'm sorry. Let's get through this. | i'm so sorry | i had no idea | that's so scary | thanks for telling me
+WOMAN embarrassed: Oh my god, don't read that. Everybody writes that.
+~ Livia, I'm so sorry, you really are a hard worker | lol the resume says hard worker, ur gonna be fine | hard worker, huh | you are a hard worker | your resume says hard worker
+* You pick up the box. She says it's really not that heavy, and you put it back down.
+~ Walk over to the box and help her carry it to the car | carry the box | take her box to the car | grab the box
+* You pull a chair over and sit down. She sits on the edge of her desk.
+~ pull up a chair and sit down with her | sit down with her | sit next to her | pull up a chair
+WOMAN amused: That's so nice. I've got an apartment, though. I need the job.
+~ Tell her she can stay on my couch until she finds something. | you can stay with me | you can sleep on my couch | move in with me
+
+? She asks if you need a lamp. What do you say?
+1 ~ buy the lamp and give her double | here's forty bucks | i'll pay you more for it | take forty for it
+2 ~ how many days left | what day are you on | how long do you have
+3 ~ Let me fix the first line of your resume while I'm here. | I'll hang on to the lamp for you, how about that? You get it back when you get the job. Now hand me that resume. | let me fix your resume | give me your resume | that first line's gotta go
+4 ~ nah. dont sell stuff yet | Stop selling your stuff. You're not done yet. | don't sell your stuff | you're not leaving | take the stickers off, you're staying
+WOMAN amused: Are you sure? It flickers. You have to like, hit it.
+~ Yeah, I'll take the lamp, thanks | Yeah, I'll take the lamp, I'm going to help you sell the stuff | ya sure ill take the lamp | Livia, I'd like the lamp, but honestly I don't know if I need one. Can I get the couch and the lamp together for a little bit less? Let's talk about what else you need to sell so you can pay for the lawyer, too. | Um, sure, I'll take it. | Sure, I'll take the lamp. Thanks for thinking of me, Liv. | I don't really need a lamp, but if you're trying to clear stuff out, I'll take it. | i say yes, and i pick up the lamp on the way out | sure i'll take it | yeah i need a lamp | ok i'll take the lamp | i could use a lamp
+WOMAN nervous: Five? Is five too much? I looked up lamps, and I don't know.
+~ Sure, I'd love the lamp, how much is it? | What's the lamp's price? Is that the only thing you're selling? | That's so generous, Liv. Let me know what I owe you. | How much is the lamp, and is that the one with the sticker? | yes plz, the lamp is cute. how much u want for it lol | how much | how much do you want for it | what do i owe you | what's it cost
+WOMAN neutral: Yeah, no, that's fine, nobody needs a lamp. It's gotta go, though.
+~ No thanks, I don't really need a lamp right now | No, I'm good on lamps, but thanks. Are you sure you want to sell it? | no thanks | i'm good on lamps | i don't need a lamp | i already have one
+WOMAN sad: Don't say that. I'm gonna cry, and I just got done with the stickers.
+~ I don't need a lamp. I need you to still be here. | i don't want you to go | i need you here | i'm gonna miss you
+WOMAN annoyed: Hey, no, put that back. It took me like an hour to do those.
+~ Walk over and start taking the stickers off the toaster | take a sticker off | peel off the stickers | rip off the stickers
+WOMAN tired: I've sent like thirty. Mostly they don't even write back.
+~ How are the applications going? | how's the job search | any interviews | any luck with jobs | have you heard from anybody
+WOMAN neutral: I mean, all of it. If it's got a sticker, it's for sale.
+~ Which things are you actually selling, the couch and the toaster? | what are you selling | what else is for sale | are you selling everything
+WOMAN relieved: Thank you. My neighbor thinks I'm being so dramatic.
+~ I get wanting to be ready. That's smart, it doesn't mean you're giving up. | it's smart to be ready | makes sense | good idea to plan ahead
+WOMAN embarrassed: No, don't tell work. I don't want it to be a whole thing.
+~ Let's post the plant on the bulletin board at work, I'll help you sell it. | i'll ask at work if anyone wants it | i'll post it for you | i'll help you sell it
+WOMAN amused: I mean, make me an offer.
+~ Sure, you can sell me the whole apartment while you're at it. | is the whole apartment for sale | what's next, the sink | how much for everything
+
+? "So how bad is it?" she says. It's almost midnight. What do you tell her?
+1 ~ you are a hard worker though | i like it | it's good, don't change it
+2 ~ I'll look at it tonight, don't worry | start typing a new first line for her | i'll fix it, go to sleep | let me rewrite it | i'll do it tonight
+3 ~ It needs work. Lose hard worker and put what you built. | What's the best thing you ever built at work? | what did you build there | what are you most proud of | say what you actually did
+4 ~ Livia, it's not great, but it's fixable. Your first line says hard worker, which doesn't say what you actually did. Let's go through it together and write down your projects, and I'll help you rewrite it this weekend. | It's not terrible, but the top's selling you short. You've got nine years here and you lead with hard worker. Let's sit down Saturday and put real stuff in there. | The top is the only problem, so let's fix it on Saturday. | let's do it saturday | we can work on it this weekend | saturday, you and me
+WOMAN embarrassed: Okay. How bad, though? Like, start over bad?
+~ It's pretty bad, Livia, but we can fix it | Honestly, it's rough, but you have good stuff in there | It needs work, but it's not hopeless | its kinda bad but we can fix it | its mid. we can fix it | It's a bit rough, but it's a good start. We can fix the top part together. | It's kind of bad, Liv, but we can fix it. Don't worry. | it's pretty bad | it's bad but we can fix it | it needs work | not great
+WOMAN tired: I can't sleep, though. That's kinda why I called.
+~ Take the phone and turn it off so you both can sleep | It's midnight, Livia, I can't do this right now. Go to bed. | It's fine, Liv. You'll be okay, and it's late, so go to bed. | i say go to bed, we'll do it tmrw | its kinda bad liv but its fixable. go to sleep we do it tmrw | go to bed | go to sleep, it's late | we'll do it tomorrow | it's midnight
+WOMAN amused: You're being nice. Just tell me.
+~ It's not that bad... | You wrote it in an elevator on the worst day. It's a fine start. | it's not that bad | it's fine | it's a good start | it's not bad at all
+WOMAN embarrassed: It says "hard worker," and then it's just like, the job and the years.
+~ What did you write? What's the problem with it? | What exactly did you put at the top? Was it the job you had? | Did you put the numbers in, or just what you did at the job? | what did you write | what does it say | what's on it | did you put numbers in
+WOMAN embarrassed: I know. I couldn't think of anything else to put.
+~ It's bad. Hard worker is the first thing they see. | hard worker is bad | the first line is terrible | everybody writes hard worker
+WOMAN tired: Now? It's midnight. What would I even put?
+~ Get your laptop, we'll redo the top right now, ten minutes. | let's fix it right now | open your laptop | let's do it now
+WOMAN tired: I wrote to one today, and she's like, what kind of visa? And then nothing.
+~ Honestly, just send it to a recruiter. They'll fix it for you. | send it to a recruiter | get a recruiter | have somebody professional do it
+
+? "Could you call Pam?" she says. "Like, just tell her about me?" What do you say?
+1 ~ i'll write you a recommendation | i can be a reference | i can write her something
+2 ~ yes i'll call her | sure, i'll call pam | of course
+3 ~ Let me think about it, but I can't promise anything | Um, let me think about it... | let me ask gwen | maybe, let me think | i'll see what i can do | i have to check first
+4 ~ i tell her no and i feel terrible | no, and leave me out of it | no, don't mention me | i can't, you have to do it without me
+WOMAN confused: Wait, what? You'd get in trouble for one phone call?
+~ Livia, I can't call Pam, it's against my contract | No, I can't call Pam. I'm not allowed to talk about this | I'm sorry, Livia, I can't do it, it's my job on the line | livia i cant call pam sorry, its in the contract | I can't. There's something in the contract and I'm not supposed to talk about it. | I can't, Liv. Gwen told me I'm not allowed to say anything about Harlow. | No, I can't do that. There's a contract thing, and I'd get in trouble. | liv i cant, there's a thing w the contract. im so sry, i wish i could | i can't, it's in the contract | i'm not allowed to | i could lose my job | there's a rule, i can't
+WOMAN confused: I can apply, but it goes in a pile with like everybody. That's why I'm asking you.
+~ What exactly does the contract say? Can you apply on your own? | Livia, I'm really sorry, but I can't call Pam. There's a clause in the contract that says Harlow can't hire anybody we send them, and if I break that I could lose my job. But you can apply on your own through their website, and I'll help you make your resume stronger for it. | Apply directly on their site tonight, and I'll help you nail it. | shake my head and open the Harlow job page for her | Liv, I have to say no on calling Pam, and it's not about you. Send it in yourself, don't have anybody from our company pass it along. I'll prep you for the interview all weekend. | I want you to get it so bad. It'd actually go better if you apply on your own. | Why can't Harlow just hire you on their own? Do they need a contract? | Hang up and tell her to apply through the website | I can't call, there's a rule I can't get into. Apply on your own. | i cant but apply urself, today | you should apply on your own | just apply on their site | it's better if you apply yourself | can't you just apply
+WOMAN nervous: Not yet. I wanted to ask you first, cause you know her.
+~ Have you applied there yet? | did you apply already | have you sent them anything | do they have your resume
+WOMAN nervous: I mean, there isn't really anything else right now. This is the one.
+~ I want to help you, but I can't talk to Pam about hiring. Can I help another way? | I'm so sorry, Liv, but I can't. Let's find you someone else. | can i help some other way | let's find you something else | what about other companies
+WOMAN neutral: They have to file it. I can't do it by myself. So it has to be a place like that.
+~ What's the visa paperwork, do they have to file it or can you? | how does the visa work | who files the papers | can you do the paperwork yourself
+WOMAN embarrassed: Okay, no, I know. I know it's a lot to ask.
+~ Sure, Livia, call the biggest client in the world, what could go wrong. | that's a big ask | she's our biggest customer | that's kind of a lot
+WOMAN confused: What? I don't even go to a gym.
+~ Just tell Pam you're my friend from the gym, that's not a contract thing. | say we know each other from the gym | pretend you're my friend from the gym
+
+? She's about to go. What do you say?
+1 ~ let's talk tomorrow | it's late, i'll call you tomorrow | can we do this tomorrow
+2 ~ call me later | not here, call me tonight | i'll tell you tonight
+3 ~ Livia, please don't leave angry. I want to help you, but I'm not allowed to call Pam because of the contract, and I'd be fired. You can still apply on your own, and I can help you with the resume and look for other companies that sponsor visas. I'm really sorry. | no wait. it helps u if i dont | Calm down, I'm saying no because a call would wreck your shot. | Livia, hang on, I want you to get this job. If anybody from my company sends you over, Harlow can't hire you. So it has to be just you, and I shouldn't even be telling you that much. | if i call they can't hire you | there's a reason and i can't say it | it's in our contract
+4 ~ i'll pay for your lawyer | let me get you a lawyer | can i pay for the lawyer
+5 ~ Apply on your own tonight, and I'll go through the questions with you. | just apply | apply on their website tonight | send it in yourself
+WOMAN hurt: Yeah, no, I got that part. You said it really fast.
+~ Livia, wait, I'm sorry, I just can't do it | It's not that I don't want to, it's my job | I'm really sorry, but I can't put my job on the line | livia wait pls, i cant do the pam thing | I'm sorry. I didn't mean it like that, I just can't. | I know that sounded cold. I'm not trying to hurt you, I just can't risk my job right now. | i can't do it | i can't risk my job | i just can't, i'm sorry | it's my job
+WOMAN hurt: I'm not mad. I just thought you'd at least think about it.
+~ Please don't go, I'm sorry, I'm trying to help you | I'm sorry... please don't go. | I know that sounded awful. I believe in you, I do. | Liv, wait. I'm sorry, I know it's not what you wanted. Please stay. | Please don't go like this, Liv. We're still friends. | liv pls dont go. i didnt mean it like that. i rlly am sorry | please don't go | i'm sorry | don't be mad | i didn't mean it like that
+WOMAN cold: Okay. What.
+~ Wait. That came out wrong. Sit down, let me explain. | Will you give me two minutes? | let me explain | wait, hear me out | give me a minute | wait
+* She stops. She looks at you, and she doesn't say anything.
+~ stand up and stop her at the door | i grab her arm and say wait | grab her arm | stop her | stand in front of the door
+* You walk to the door with her. Nobody says anything. She stops there to look for her keys.
+~ Stand up and walk her to the door | walk her out | get up and go with her | open the door for her
+WOMAN tired: I don't know. I tried everything else. That's why I asked you.
+~ Can I help you figure out another way? What else can we try? | can i help some other way | what else can we do | there's gotta be something else
+WOMAN cold: Just home. I'm good.
+~ Where are you going, back home? Is it to your place or somewhere else? | Do you want me to walk you to the train, or is it too late? | where are you going | want me to walk you home | need a ride | how are you getting home
+
+? It's day thirty-eight, and it's over, and you're the reason. What do you tell her?
+1 ~ they hired somebody else | the job's filled | they gave it to someone
+2 ~ there's a rule in the contract, i forgot | i forgot about our contract | turns out they can't hire people from us
+3 ~ Harlow's out because of me, so let's line up three more places tonight. | i'll find you something else | it's a no but i've got other places | i'll make more calls
+4 ~ Livia, I'm sorry, I shouldn't have called Pam | Livia, I told Pam about you, but I didn't mean for it to backfire | livia i messed up, i called pam and she hates it | Livia, I'm so sorry, I called Pam because I wanted to help you, and it went really badly. She was upset that I brought her a candidate. I shouldn't have done it, and I'm going to figure out another way to get you a job, I promise. | I messed up. My call killed Harlow. I'm sorry. | i fucked up. its bc i called | They can't hire you, and it's my fault. I knew the rule. | sit down with her and tell her the truth | Livia, there's a clause in our contract, they can't take anybody we send, and I called Pam anyway. I thought I was helping and I blew it for you. I've got till day sixty to help fix this and I'm using it. | I'm so sorry, Liv. I called Pam, and she said no. I messed this up. | Liv, I did try, but it went wrong, and I should have said no in the first place. | i tell her i made it worse and i'm sorry | liv i rlly messed up. pam wont look at u now. im so sorry | it's my fault | i ruined it | i shouldn't have contacted pam | i blew it for you
+WOMAN nervous: Wait, what? What happened?
+~ I'm really sorry, I didn't mean to make it worse | Oh no. I'm sorry, I thought she'd help | Hug her and tell her you're going to fix it | I don't think it's gonna work out... I'm sorry. | Can we sit down? I have to tell you something. | You did everything right. This one's on me, not you. | Pam said she can't look at you now, Liv. I think it's bad. I'm sorry. | Hey, I'm so sorry. Honestly I don't know what to say. I screwed it up. | i'm so sorry | i have bad news | i need to tell you something | it's bad
+WOMAN confused: I don't know, that's why I'm calling you. I didn't hear anything.
+~ What did Pam say exactly? What happened? | what did pam say | did pam call you | did you hear from them
+WOMAN neutral: Nothing yet. I'm kinda waiting on this one.
+~ What did you hear from the other interviews? Is there anything left? | what about the other places | any other interviews | do you have anything else
+WOMAN tired: Twenty-two. And no, there's not really another way. I looked.
+~ How many days are left now? Is there another way to stay? | how many days left | how long do you have | can you stay some other way
+WOMAN confused: A lawyer? Why, what happened with Harlow?
+~ Let's go talk to a lawyer together, I'll pay for it. | let's get a lawyer | i'll pay for a lawyer | you should talk to a lawyer

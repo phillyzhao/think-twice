@@ -1,0 +1,103 @@
+title: Defendants Wait Over There
+id: quick-other-side
+region: motor
+role: friend
+level: 2
+minutes: 2
+quick: yes
+skills: notice, calm, perspective
+cast: thandi, guard(Deputy Kline)
+set: waitingroom, day
+notes: A Black lawyer gets taken for a defendant.
+logline: You came to have lunch with Thandi on her break. The guard says she's in the wrong seat.
+before: Thandi's been one of your best friends for nine years. She's a public defender, and she's in this building five days a week. You've got the day off.
+goal: You want to have her back, and you want her to get to eat.
+principle: Let her pick what you talk about
+why: When something like this happens to a friend, you want to do something, and a lot of it is for you. Watch what they do first. If they've got it, let them have it. If they change the subject, go with them.
+takeaway: She handled him. Then she wanted a sandwich.
+mission: Next time something lousy happens to a friend, see what they bring up first, and talk about that.
+ifthen: When a friend changes the subject | I'll go with them
+---
+
+== start
+SPARE THANDI
+rude stern: Hey! Not in here.
+huh confused: What?
+nice calm: Thanks. I'm good.
+ask neutral: I don't know. Ask me later.
+joke amused: Don't make me laugh in here.
+off confused: What are you talking about?
+quiet calm: Okay, you're being weird.
+--
+GUARD neutral: Ma'am, defendants have to wait over on the other side.
+> You're at the courthouse, and you brought your friend Thandi a sandwich. There are two guys in suits across from her. He didn't ask them.
+THANDI calm: I'm the lawyer.
+GUARD neutral: Do you have something that says that?
+[THANDI shakehead]
+> She looks over at you and shakes her head, just a little.
+[GUARD reach]
+? He's holding out his hand for her card. What do you do?
+* "She's here five days a week." <inform>
+  ~ she's a lawyer here | she's a public defender | I'm her friend, she works here | she already told you she's the lawyer
+  = notice 1, calm 2, perspective 0; thandi -1
+  > "And who are you?" he says.
+  # It's true, and you said it nicely. But she shook her head at you, and now he's got two people to check.
+* "Did you ask those two guys?" <confront>
+  ~ this is ridiculous | what is your problem | would you ask a guy in a suit that | why'd you pick her
+  = notice 1, calm 0, perspective 0; thandi -2; +loud
+  THANDI stern: Hey, sit down, I've got it.
+  # It's a really good question. But it's her job and her building, and she'd already told you no.
+* Stay in your chair. <wait>
+  ~ do nothing | let her handle it | stay quiet | keep my mouth shut
+  = notice 3, calm 3, perspective 2; thandi +2; +trusted
+  > She gets her card out. She doesn't hurry.
+  # It's hard to just sit there. But she told you what she needed, and you saw it.
+* "He might be new." <minimize>
+  ~ he doesn't know you | he's just doing his job | it's an honest mistake | don't let it get to you
+  = notice 0, calm 1, perspective 0; thandi -1
+  THANDI neutral: He's not new.
+  # You were trying to keep it calm. She was already calm.
+--
+{loud} > The two guys in suits are both looking at you now.
+THANDI calm: This is the same card I showed you on Monday.
+GUARD embarrassed: Right, right, sorry about that, you have a good one.
+[GUARD exit]
+THANDI neutral: So what'd you bring me?
+?key He's gone, and she's got ten minutes to eat. What do you say?
+* "Does he do that every time?" <ask>
+  ~ does that happen a lot | how often does that happen | has he done that before | is it always like that
+  = perspective 1, calm 2, notice 0; thandi -1
+  THANDI tired: Yeah, and I've got ten minutes, so do you wanna spend it on him?
+  # You really do want to know. But she just finished dealing with him, and you're asking her to do it again.
+* "Turkey, and they had the good pickles." <deflect>
+  ~ it's turkey | I got your favorite | a sandwich and chips | open it and see
+  = perspective 3, calm 2, notice 2; thandi +2; +lunch
+  THANDI happy: Oh my god, give me that.
+  # She asked about lunch, so you told her about lunch. She'll bring up the other thing if she feels like it.
+* "I'm gonna go talk to his boss." <act>
+  ~ I'm reporting him | who's his supervisor | somebody should complain | we should file something
+  = perspective 0, calm 1, notice 0; thandi -2
+  THANDI stern: No, you're not, cause you get to go home and I have to work here.
+  # You'd feel better. She'd have to walk past him tomorrow.
+* "Do you keep a suit here?" <fix>
+  ~ what if you wore a suit | maybe dress up more | put your card on a lanyard | get a name tag
+  = perspective 0, calm 1, notice 0; thandi -2
+  THANDI cold: I wore a suit on Monday, and he still asked me.
+  # You were looking for something she could fix. She already tried the suit.
+--
+{lunch & trusted} -> told
+{lunch} -> sister
+
+== gotta
+[THANDI stand]
+> She eats half of it standing up. "I gotta go," she says.
+END She took the other half with her
+
+== told
+> She eats the whole thing. With about a minute left, she starts laughing.
+THANDI amused: Every single time! And he looks at it like it's gonna say something different!
+END She brought it up when she felt like it
+
+== sister
+> She eats the whole thing, and you two talk about her sister. She doesn't bring him up.
+END You talked about her sister

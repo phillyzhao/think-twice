@@ -1,0 +1,121 @@
+? "We should talk," {he} says, and {he}'s still got {his} coat on. What do you say?
+1 ~ is your mom okay | did something happen to your mom | is it your family
+2 ~ Okay. What's wrong? | ok whats up | Yeah, of course. Stove's off. Take your coat off and tell me what's going on. | Okay. Stove's off. Sit down and tell me. | uh ok. whats up | Sure. Take your time, I'm listening. | Okay, it's off. What's going on? | I turn it off and sit down. I'm listening, take your time. | uh oh ok whats up | ok what's going on | yeah sure, what is it | i turned it off, talk to me
+3 ~ If you're breaking up with me, just say it. | are you leaving me | oh god is this a breakup | are we breaking up
+4 ~ You've got your coat on and you didn't even kiss me, so now I'm freaking out. The pasta can die, just talk to me. | Why do you still have your coat on? | why's your coat still on | take off your coat first
+DATE nervous: Yeah. I mean, no. Like, nobody's hurt or anything.
+~ Is everything okay with you? Did something happen? | Is everything okay? Did something happen? | Is everything okay? | are you okay | did something happen | is something wrong
+DATE sad: No! No, you didn't do anything. It's not like that.
+~ Sure. Did I do something? | Okay. Did I do something? | are you mad at me | what did i do | is this about me
+DATE nervous: I can't wait, I'm sorry. I've been practicing this in the car.
+~ Can you give me four minutes for the pasta? | That's never a good sentence. Should I drain the pasta first? | Let me drain this and we'll sit on the couch. | Can it wait till after we eat? | can we eat first | the pasta's almost done | let me finish dinner | hang on, four minutes
+* You turn off the stove and pull out a chair. {He} looks at it, and {he} doesn't sit down.
+~ turn off the stove and sit down at the table | Turn off the burner and pull out a chair for her. | I shut off the stove and pull out a chair for her. | sit down at the table | get {him} a chair | turn the stove off and sit
+DATE sad: Please don't say that. Can I just say it?
+~ Whatever it is, we can get through it together. | we'll figure it out | it's gonna be okay | we can fix it
+DATE nervous: What? No. It's not about the tickets.
+~ I say if this is about Denver, the tickets are nonrefundable. | is this about denver | is it the trip | do you not wanna go to denver
+DATE nervous: Okay. Okay, I'm trying. Hang on.
+~ You're scaring me. Just say it. | just say it | just tell me | you're scaring me | you're freaking me out
+
+? "I've been trying for a really long time," {he} says. What do you say?
+1 ~ Trying how? You never said anything. | what do you mean you've been trying | how do you try to love somebody | trying to what
+2 ~ i'm glad you told me | thanks for being honest with me | ok, thanks for saying it
+3 ~ How long have you known? | since when?? | I thought we were good. We've got tickets to Denver in two weeks. How long have you actually felt like this? | A long time? So what's this whole year been? | What changed? When did you know? | I don't get it. You've got half my closet and we're going to Denver in two weeks. How long is a really long time? | I had no idea. Can you tell me when this started? | how long | how long is a long time | since when tho
+4 ~ what about denver | So what about Denver? | but we're going to denver | what about our trip | we have tickets
+DATE sad: Okay. Yeah. Take your time.
+~ Okay. I hear you. Give me a second. | wow. ok | I don't know what to say yet. Give me a second. | give me a minute | i don't know what to say | wow | i need a second
+DATE ashamed: I know. I tried really hard so you wouldn't.
+~ I didn't know. | i had no idea | i didn't see this coming | i thought we were good
+DATE ashamed: I kept thinking it'd get better. Like, any day now.
+~ Why didn't you tell me? | why didn't you say anything | you should've told me | why are you only telling me now
+DATE crying: Yeah. I'm breaking up with you. I'm sorry, I keep saying it wrong.
+~ I don't understand. Are you breaking up with me? | wait what | so this is it | are we breaking up | wait, are you serious | what are you saying
+DATE crying: I did work on it, though. That's what I'm trying to say.
+~ I love you. Can we please work on it? | Can we see somebody together before we decide this? | can we fix this | let's go to couples therapy | please don't give up on us | give me another chance
+DATE crying: No! No, there's nobody. I swear.
+~ Is there somebody else? | are you seeing someone | is there someone else | did you cheat on me
+* You sit down on the kitchen floor. {He} takes a step toward you, and then {he} stops.
+~ sit down on the floor | Sit down on the kitchen floor. | I sit down on the floor. | sit on the floor | i have to sit down | slide down to the floor
+DATE crying: Why are you being so nice? You should be mad at me.
+~ That sounds like it was really hard to carry around. | I just want you to be happy. | that must've been hard for you | i want you to be happy | that sounds really hard for you
+DATE crying: Can I just finish? Please? And then I'll go.
+~ Fine, then leave. | get out | just go then | leave
+DATE sad: I can't eat right now. I feel kind of sick.
+~ I ask her to stay and eat the pasta first. | stay for dinner | let's just eat | eat something first
+
+? {He}'s known since July, and in October {he} let you buy two plane tickets. What do you say?
+1 ~ how many times did you almost tell me | how many one more weeks | so how many weeks is that
+2 ~ You should've told me back then. | Were you ever gonna tell me? | I would've rather heard it in July. I've been planning a trip with somebody who was already halfway gone. Do you get how that feels? | You should've told me then. I had a right to know. | I wish I'd known. | I wish you'd told me then. It would've hurt, but not like this. | july?? r u kidding me | you should've said something | you knew since july?? | why didn't you tell me in july
+3 ~ get out of my house | just leave | i want you to go
+4 ~ You picked the window seat. | Well, enjoy your window seat. Oh wait. | u let me buy tickets?? | That's really messed up, Taylor. You picked the window seat. | You sat right next to me and picked your seat. Was that one of the one-more-weeks? Cause I've been walking around thinking we were great. | you picked your seat | you sat right there while i bought them | you let me book the whole trip
+DATE ashamed: You were so excited. And I thought maybe if we had a trip, I'd feel different.
+~ Why did you let me buy the tickets? | why did u let me buy them | Why'd you let me buy them? | Why would you let me buy those tickets? | why did you let me do that | why'd you let me book it | why not stop me
+DATE ashamed: I don't know. You asked me which one I wanted, and I just said it.
+~ Why'd you pick the window seat? | why did you pick a seat | why the window | why would you pick a seat if you knew
+DATE crying: No! It wasn't fake. I had fun with you. I did.
+~ So the last few months were fake? | was any of it real | so it was all a lie | were you faking it
+* You look out the window for a while. Behind you, {he}'s blowing {his} nose.
+~ walk to the window so she can't see my face | turn around so {he} can't see me | look out the window | go stand by the window
+* The whole pot goes in the trash. {He} watches you do it, and {he} doesn't say anything.
+~ Turn my back and dump the pasta in the trash. | I dump the pasta in the trash. | throw out the pasta | dump dinner in the trash | throw the pasta away
+DATE sad: I can't even think about Denver right now. I'm sorry.
+~ We need to figure out the tickets. And your stuff. | I ask if she still wants to go to Denver as friends. | what do we do about the tickets | are you still coming to denver | can we get a refund
+DATE crying: I should've done it way sooner. I know that.
+~ I know you didn't wanna hurt me. It still hurts. | That's okay, I understand, thank you for trying. | I just appreciate you finally being honest with me. | i know you didn't mean to hurt me | it's ok, i get it | thanks for finally telling me
+
+? {He}'s known since July, and {he}'s holding the Christmas present you got {him} in October. What do you say?
+1 ~ it's just a hat and gloves | it's no big deal | it was cheap, whatever
+2 ~ I can't believe you let me do all this. | I bought those because I thought we'd be freezing together in Denver. You knew and you just let me. I don't know what to say to that. | So you watched me plan a whole trip while you were already gone. | It's gloves and a hat, cause you're always cold. I was picturing you in them in Denver, and you already knew you weren't gonna be there with me. | I'm not gonna act like that doesn't hurt. You let me wrap that. | you let me buy you a present | you let me do all that | you knew and you let me get it anyway
+3 ~ Keep it. It's yours. | just take it | They're nonrefundable, so merry Christmas. | keep it i guess | It's yours. I bought it for you, and you can still be warm. | You should still take them, I got them for you. | It's okay, I just wanted you to have something warm. | ya it was. merry xmas i guess | yeah it's for you, take it | it's still yours | have it, it's cold out
+4 ~ take the box and put it back on the shelf | Just shut the closet. | I can return it. Take your stuff and leave the box. | Take the box out of her hands and put it up on the shelf. | No, it was, give it back, I'm returning it. | I take the box and put it back on the shelf. | give me that | put it down | i'm returning it
+DATE ashamed: I really thought I'd feel better by now. I did.
+~ I wish you'd told me back then. | What were you thinking when you picked that seat? | why didn't you tell me then | what were you thinking | you should've told me in october
+DATE crying: Yeah! A lot of it was. I wasn't lying the whole time.
+~ Was any of it real after July? | So was any of it real after July? | was any of it real | was it all fake | did you even like me after july
+DATE sad: Okay. Sorry. I'm just gonna get a couple more things.
+~ I think you should get your stuff and go. | Take it, honey, or leave it. I can't look at it. | hurry up and go | just get your stuff | i can't look at this
+* You put the hat on. {He} almost laughs, and then {he} starts crying again.
+~ I put the hat on and ask if it looks good on me. | wear the hat | put on the hat | try on the gloves
+
+? "What if we just try till New Year's?" {he} says. {He}'s crying. What do you say?
+1 ~ Do you want to, or do you just feel bad? | You're only saying that cause you feel bad. | Do you actually think you're wrong, or do you just feel bad? | idk tay. do u even want to | do you even want that | is that cause you feel bad | do you mean it
+2 ~ I want to say yes so bad. Can we both sleep on it before we decide? | let's sleep on it | ask me again tomorrow | go home and think about it
+3 ~ Okay. Let's try. | Sure, a free trial. Why not. | Okay. If you want to. | Yes, please, let's try, I'll do anything. | ok let's try | yes, till new year's | yes please stay
+4 ~ No. I don't want you to stay if you don't love me. | i cant do that | I want to say yes so bad. But I'd be watching your face every day to see if it's working, and I can't live like that. | No. Trying on a deadline isn't trying. | no. i cant | I want to say yes so bad. But I'd spend every day till New Year's checking your face to see if it's working, and I can't do that. | I know you're not trying to hurt me. Don't stay just to be nice. | No. You already tried. I think we're done. | no | no, i don't want you to stay cause you're sad | i can't do that to myself
+DATE pleading: I don't know. I'd try harder. I'd, like, be here more.
+~ What would be different this time? | Trying how? What would be different? | What would be different? | what's gonna change | how would it be different | try how
+DATE crying: Yeah. No, I don't know, either.
+~ I don't know. I need to think. | i don't know | i'm not sure | i need a minute
+DATE sad: Maybe? I don't know if that would fix it, though.
+~ What if we see a counselor and give it a real shot? | let's go to therapy | what about couples counseling | can we see somebody
+* {He} takes it, and {he} blows {his} nose. "Sorry," {he} says.
+~ hand her a tissue | give {him} a tissue | get {him} a napkin | hand {him} a paper towel
+* Now you're both crying. {He} wipes {his} face with {his} sleeve and waits.
+~ Sit on the floor and put my face in my hands. | I sit down and cry too. | start crying | cry | put my head in my hands
+DATE crying: But what do you want, though?
+~ I don't want you to be sad, whatever happens is okay. | whatever you want | it's up to you | i just want you to be ok
+DATE crying: What? I don't care about the tickets.
+~ I ask who gets the Denver tickets if it doesn't work. | what about denver | what happens to the tickets | so are we going to denver
+
+? {He}'s got {his} hand on the door, and {he}'s waiting for you to say something. What do you say?
+1 ~ No, not really. | I don't know yet. Probably not tonight. But you should go, cause if you stand there any longer I'm gonna ask you to stay. | No, I'm not, and you know it. | Not tonight, but I will be. Don't check on me for a while. | no but go | no i'm not okay, just go | not really, you should leave though
+2 ~ you can still come to denver | keep the window seat | you should still use your ticket
+3 ~ just nod and not say anything | Pick up the key and don't say anything. | I open the door for her and don't say anything. | say nothing and open the door | hold the door | just let {him} out
+4 ~ I'll be okay. Go ahead. | I will be. Drive safe. | ya. bye taylor | I'll be okay. I hope you are too. | I'll be okay. Take care of yourself. | ya. bye tay | i'll be ok | yeah i'm fine, go | i'll be alright
+DATE sad: Okay. Maybe call Dev? I don't want you to be by yourself tonight.
+~ I don't know yet, but I'll call somebody tonight. I hope you're okay too. I really did love this year. | I don't know. | i don't know | i have no idea | i guess we'll see
+DATE crying: Okay. Bye. I just, I don't wanna leave you like this.
+~ Drive safe. | bye taylor | I hope you find what you're looking for. | bye | goodbye | get home safe | good luck with everything
+DATE crying: I love you, too. I'm so sorry.
+~ I love you. | i still love you | i love you so much | love you
+DATE sad: I don't know. Keep them. Take somebody with you.
+~ What do you want me to do about the Denver tickets? | what about the tickets | what do i do with denver | who gets the tickets
+DATE sad: I know there's still a bunch of it here. I'll text you, okay?
+~ Text me about getting the rest of your stuff. | What about the rest of your stuff? | come get your stuff | when are you getting your stuff | what about your things
+DATE hurt: I still care about you! I didn't just stop.
+~ Don't ask me that. You don't get to be the one checking on me. | Do you care? | why do you care | like you care | don't act like you care | that's not your problem anymore
+DATE crying: Yeah. At the beginning, I did. I really did.
+~ Did you ever love me like that? | did you ever love me | were you ever in love with me | did you love me at all
+DATE sad: No, you eat it. You should eat something.
+~ I've got a whole pot of glue pasta. I'm living large. | I hand her the pot of pasta to take with her. | take the pasta | want some pasta to go | i've got a whole pot of pasta

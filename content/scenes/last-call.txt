@@ -1,0 +1,435 @@
+title: Last Call
+id: last-call
+region: amygdala
+role: friend
+level: 1
+minutes: 5
+skills: calm, judgment, courage, notice
+cast: dev, man(Guy in the jersey: cap heavy)
+set: bar, night
+story: Dev | 1
+notes: A bar argument. One shove at the most, and nobody is hurt.
+logline: Your friend Dev just spilled a beer all over some guy at a bar, and the guy has three friends with him. Dev's never been in a fight in his life.
+before: Dev's been your best friend since eighth grade. He's funny, he's kind of clumsy, and he can't stand looking stupid in front of people. You two are out at a bar on a Friday night, and it's almost closing time.
+goal: You want to get Dev out of there without anybody getting hit.
+principle: Give him a reason to leave
+why: A lot of people in a bar argument would love to stop. They can't, because leaving looks like losing when other people are watching. So get them away from the people watching, or give your friend a reason to go that he won't be embarrassed about later.
+takeaway: He didn't need to win. He needed a way to leave that didn't look like losing.
+mission: Come up with one boring excuse to leave, and remember it. "I gotta let the dog out" works even if you don't have a dog.
+ifthen: When a friend's about to get into it with somebody | I'll talk to my friend, not the other guy, and give them a reason to go
+---
+
+== start
+SPARE DEV
+rude hurt: Dude. What the hell?
+huh confused: What? Say that again?
+nice nervous: I'm good, I'm good. Are you good?
+ask confused: I don't know, man. I'm not really thinking right now.
+joke annoyed: Okay, that's funny, but like, not right now.
+off confused: What does that have to do with anything?
+quiet anxious: Dude. Say something.
+--
+(wide)
+[show crowd back]
+[sound crowd]
+[sound glass]
+[show spill floor]
+[MAN stand]
+[MAN wet]
+[DEV stand]
+MAN angry: What the hell, man? Watch where you're going!
+DEV annoyed: I was watching where I was going, you're the one who backed up into me!
+> That's your friend Dev. He was bringing you a drink, and now it's all over some stranger's jersey. The guy keeps peeling it off his chest.
+[show jacket right]
+> Then he takes his own jacket off. It's his good one, for an interview on Monday. He folds it and puts it on the bar.
+LOOK 2 You've got a few seconds before somebody does something stupid. What could help you here?
+* The guy's jersey is stuck to him. ! @clothes
+  = notice 2, judgment 1
+  # It's soaked, and it's freezing. Right now he needs a napkin more than he needs a fight.
+* The guy's bigger than Dev. @body
+  # He is, and that's scary. But he hasn't moved.
+* Dev folded his jacket before he put it down. ! @jacket
+  = notice 3; +door
+  # Nobody folds a jacket when they really want to fight. He's stalling. He keeps looking at the door, too.
+* Dev isn't backing up at all. @body
+  # He can't. The bar's right behind him.
+* The guy just swore at him, really loud. @said
+  # He got a cold beer down his shirt. Anybody would.
+?8 The guy takes a step toward Dev, and Dev takes a step toward him. What do you do?
+* "Hey, my bad. What are you drinking?" <own>
+  ~ let me buy you a drink | my friend spilled, next one's on us | sorry about the shirt, what can I get you | my bad man, I'll get you a beer
+  = calm 2, judgment 1, courage 2; man +2, dev -1; +beer
+  > The guy was all ready to yell at somebody. Now he's looking at you, and he doesn't know what to do.
+  DEV annoyed: No, not your bad! He backed into ME!
+  # It worked on the guy. But you said sorry for Dev, out loud, in front of everybody, so now Dev's arguing with you too.
+* Grab a bunch of napkins and hand them to the guy. <fix>
+  ~ get him some napkins | hand him a towel | help him clean it up | here, let me get you some napkins
+  = calm 3, judgment 2, courage 2; man +2; +napkins
+  MAN suspicious: What?
+  > He takes them, because you're holding them out.
+  # You didn't say whose fault it was. You just gave him something to do with his hands.
+* "It's not worth it, Dev. It's a shirt." <dismiss>
+  ~ leave it, it's not worth it | dev, forget it | let it go, it's a wet shirt | dev don't, it's only a shirt
+  = courage 1; man -2; +lit, +worth
+  MAN furious: Who's not worth it? You talking about me?
+  # You were talking to Dev, and you meant the shirt. But there's a guy in the shirt. He heard it, and so did his friends.
+* Grab Dev's jacket and start putting it back on him. <act>
+  ~ I pull him away | grab his arm | get his jacket back on him | I hold him back
+  = courage 2, calm 1; dev -2; +lit, +grabbed
+  DEV angry: Get off me! I'm fine, I'm fine!
+  > He pulls his arm out again, and the jacket goes back on the bar.
+  # You wanted him to leave, and that makes sense. But everybody just watched you dress him like a little kid. Now he's gotta act like he was really gonna do something.
+*! Just stand there. <wait>
+  ~ do nothing | freeze | just watch | I don't know what to do
+  = calm 1; dev -1; +lit
+  > Everybody's watching, and nobody's doing anything. That includes you.
+  # Most people freeze. They were both kind of hoping somebody would step in, though.
+--
+
+== mouth
+[music tense]
+{napkins} > He's wiping off his sleeves, and he isn't looking at Dev anymore. This could be over right here.
+{beer} > The guy looks over at the taps. This could be over right here.
+{lit} > One of the guy's friends stands up.
+DEV sarcastic: Nice jersey, by the way. Did your mom buy you that?
+> Somebody laughs.
+[MAN closer]
+MAN stern: Your friend's got a big mouth.
+{door} > Dev looks at the door again. It's like twenty feet away.
+{!door} > The door's like twenty feet away. The bartender's all the way at the other end, counting money.
+{door} > The bartender's all the way at the other end, counting money.
+GUT say sorry | get Dev out | get the bartender | pay the guy
+?key20 The guy's right up in Dev's face, and the whole place is watching. What do you do?
+* "Dev, say you're sorry, and we can go home." <fix>
+  ~ apologize to him | tell him you're sorry | you spilled it, just say sorry | say sorry so we can leave
+  = candor 2, calm 1; dev -2; +shoved
+  DEV angry: I'll say it when he says it!
+  MAN angry: Say what? You spilled it on me!
+  # Dev does owe him one. But nobody says sorry because a friend told them to, with the whole bar watching.
+* "Dev, your mom's called you four times." <lie>
+  ~ your mom's calling | it's your mom, she needs you | your sister's on the phone | somebody's calling you, it's important
+  = judgment 1, courage 1; dev -3; +shoved
+  > Now they're laughing at Dev. "Tell her I said hi," says the guy.
+  DEV hurt: Dude. What the hell?
+  # You gave him an excuse, and that part's smart. But he just made a joke about the guy's mom, and he can't stand looking stupid in front of people. He can't walk out of here on that one.
+* "Dev, we gotta let the dog out." <lie>
+  ~ the dog's been alone all night | I gotta get home to the dog | come on, we have to feed the dog | we're late, remember?
+  = calm 3, judgment 3, courage 2; dev +3, man +1; +dog
+  DEV confused: The what? Oh. Oh, shit, the dog.
+  > There's no dog.
+  MAN suspicious: What kind of dog?
+  DEV nervous: Um. Like a beagle?
+  MAN sad: Aw, man. I used to have a beagle.
+  # You gave him a boring reason to leave, so it didn't look like he was scared. And nobody's gonna fight you about a dog.
+* "Here's twenty bucks for the shirt." <apologize>
+  ~ let me pay for the shirt | here's some money for the cleaning | I'm sorry about my friend | sorry, my friend's an idiot
+  = calm 2, judgment 2, courage 1; man +2, dev -2; +paid
+  [show money hand]
+  MAN stern: It's not about the money, man.
+  [show money hand MAN]
+  > He takes the money.
+  # It worked, and nobody got hit. But Dev just watched you pay a guy to leave him alone.
+* "Dev, I'm gonna throw up. Take me outside." <lie>
+  ~ I don't feel good, take me home | I need to go now, please | help me get outside | I'm gonna be sick
+  = calm 2, judgment 3, courage 2; dev +3; +sick
+  > You've never seen anybody look so happy to hear that.
+  DEV stern: You're really lucky my friend's sick right now!
+  MAN angry: No, you're lucky!
+  # You made it about you. So Dev's not backing down, he's just helping his friend. He still had to yell something on the way out, though, and the guy yelled something back.
+*! Wave at the bartender till he looks up. <wait>
+  ~ get the bartender | look for somebody who works here | let the bartender handle it | wait for security
+  = calm 1, judgment 1; dev -1; +shoved
+  > The bartender's coming over. He's not going to get here in time.
+  # It's his job, and a lot of nights that's the smart move. Tonight he was too far away.
+--
+{!shoved} -> sidewalk
+
+== thrown
+[sound slam]
+[DEV ground]
+> The guy shoves Dev, and Dev falls on his butt. It's not even a hard shove. The bartender throws you both out, and he tells Dev he can't come back till April.
+
+== sidewalk
+[MAN exit]
+[set street night]
+[DEV pace]
+(wide)
+{sick} > Dev's got his arm around you the whole way out, and nobody stops you.
+{dog} > You and Dev walk right out the door, and nobody stops you.
+{paid} > You and Dev walk right out the door. He doesn't say anything till you're outside.
+> It's cold out here. Dev can't stand still, and his hands are shaking.
+{shoved} DEV excited: Did you see that? He pushed me! Like he actually pushed me!
+{paid} DEV annoyed: Why'd you pay him? He was about to leave! I totally had him!
+{grabbed} DEV annoyed: And can you not grab me like that? I'm not five.
+{!shoved & !paid} DEV excited: I had him. Did you see his face? Like he was about to leave, I totally had him.
+? He stops walking and looks at you. What do you say?
+* "Good call not swinging at him." <comfort>
+  ~ smart to walk away | you did the right thing not hitting him | glad you didn't hit him | you handled that
+  = judgment 3, empathy 2, calm 2; dev +3; +credit
+  DEV thoughtful: Yeah. I mean, I could've. But what's the point, you know?
+  > He's never hit anybody in his life.
+  # He didn't really decide that, but now he feels like he did. Next time he might actually leave on his own.
+* "You totally had him." <lie>
+  ~ yeah you had him | you would've won | he was scared of you | you were winning
+  = empathy 1; dev +2; +hyped
+  {!shoved} DEV excited: Right? That's what I'm saying! He was so scared!
+  {shoved} DEV excited: Right? I was about to get up, too! Like I was literally about to get up!
+  # It was a nice thing to say, and that's the problem, cause he believed you. Those guys are still in there.
+* "I was really scared in there." <disclose>
+  ~ you scared me | that was scary | my heart's still going | don't do that to me again
+  = candor 3, courage 2, empathy 1; dev +2; +scared
+  DEV guilty: Me too. I wasn't gonna say anything, but like, me too.
+  DEV embarrassed: I don't know. He looked at me like I was some little kid who spilled his juice.
+  # He was never gonna say it first. You did, so now he can.
+* "You'd be in an ambulance right now." <honest>
+  ~ he would've destroyed you | you would've lost | you've never been in a fight in your life | you're lucky you're alive lol
+  = candor 2, calm 1; dev -2; +mocked
+  DEV hurt: You don't know that.
+  # He does know that. He knew it when he was folding his jacket. He didn't need you to say it.
+--
+{hyped} -> again
+
+== jacket
+{credit} > He's standing still now. He looks pretty happy with himself.
+{scared} > You both laugh a little, and he's breathing slower now.
+{mocked} > He goes and stands over by the wall. He's not talking to you.
+> He goes to put his hands in his pockets, and he's not wearing his jacket.
+DEV anxious: Oh, no. Where's my jacket?
+> It's still inside, on the bar where he put it.
+[DEV turnaway]
+DEV stern: Okay. I'm going back in there.
+{shoved} > He just got thrown out of there.
+> There's a sign on the door that says they close at one thirty. It's ten after one.
+? Dev's got one hand on the door. The guy's still in there, and so are his friends. What do you do?
+* "I'll go get it. You find us a ride." <act>
+  ~ stay here, I'll go in | you get the car, I'll get the jacket | wait here for me
+  = judgment 2, calm 2; dev +1
+  DEV relieved: Okay, yeah. Yeah, somebody should probably do that.
+  # Nobody's getting hit over a jacket, and that's good. He does have to stand out here while you go get his coat for him.
+* "I'll call them and ask if they can bring it out." <fix>
+  ~ call the bar | ask the bartender to bring it | I'll call and ask for the jacket | let's call them
+  = judgment 1, calm 2; dev +0; +called
+  > You can see the phone ringing through the window. The bartender's looking right at it. So you go in yourself.
+  # It was worth a try. But he's got twenty minutes to close a whole bar, and he's not answering the phone.
+* "It's one in the morning, let's get it tomorrow." <deflect>
+  ~ just leave it | forget the jacket | it'll still be there tomorrow | get it tomorrow
+  = calm 1, judgment 1; dev -1
+  DEV sad: It's my only nice jacket, and I've got an interview on Monday.
+  > He's not leaving without it. So you tell him to stay put, and you go in and get it.
+  # You're tired, and it sounds reasonable. But he folded that jacket before a fight. That's how much he needs it on Monday.
+* "Okay, but let's give it like ten minutes." <wait>
+  ~ wait for them to leave | let them get bored | wait it out | give it some time | let's just wait out here
+  = calm 3, judgment 3; dev +1; +waited
+  > So you sit on the curb. After a while the guy's friends come out, one at a time, and go home.
+  # They were about to close, so everybody had to leave anyway. It only got that bad because people were watching, and now they're gone.
+{!shoved} * "Okay, but we both go in, and you tell him you're sorry." <invite>
+  ~ let's go in together | go in and apologize | only if you apologize | we go in and you say sorry
+  = candor 2, judgment 1; dev -1
+  DEV annoyed: Fine. Yeah. Fine.
+  > He gets as far as the window. The guy's friends wave at him.
+  DEV nervous: You know what? You go.
+  # He does owe him one. But all the same people are still in there, watching.
+--
+{waited & !shoved} -> together
+
+== inside
+[DEV exit]
+[set bar night]
+[show jacket right]
+[MAN sit]
+SPARE MAN
+rude angry: Seriously? You wanna start this up again?
+huh confused: What?
+nice tired: Yeah, I'm fine. I'm just really wet.
+ask tired: I don't know, man. I just wanna go home.
+joke amused: Ha. Okay.
+off confused: Are you talking to me?
+quiet suspicious: You need something?
+--
+(close MAN)
+[music none]
+{shoved} > The bartender sees you and holds up one finger. You've got one minute.
+{called} > The bartender points at the phone. "Was that you?" he says.
+{!waited} > The guy's friends are all over by the pool table now. They forgot about it already.
+> The guy's by himself, trying to get the beer out of his jersey with a napkin. Dev's jacket is right next to him.
+{worth} MAN cold: Oh, hey. You're the one who said I'm not worth it.
+{dog} MAN neutral: How's your dog?
+{sick} MAN neutral: I thought you were throwing up.
+{beer & !dog & !sick} MAN neutral: You never got me that beer.
+{!dog & !sick & !beer & !worth} MAN tired: Oh, great. You again.
+? You need that jacket. What do you say to him?
+* "Hey, sorry about your shirt." <apologize>
+  ~ I'm sorry about earlier | sorry about the beer | that was our fault | my friend's sorry too
+  = candor 2, empathy 2, calm 2; man +3
+  MAN tired: It's not even mine, it's my brother's. He's gonna kill me.
+  # Nobody's watching now. So you can just say sorry, and he can just be a guy with a wet shirt.
+* "I'm just here for the jacket." <inform>
+  ~ just getting the jacket | I don't want any trouble | that's ours, thanks
+  = calm 2, judgment 2; man +1
+  MAN neutral: Yeah, it's right there. Nobody touched it or anything.
+  # Short and polite, and it worked. You don't have to make friends with everybody.
+{sick} * "I wasn't really sick. I just had to get him out of here." <honest>
+  ~ I made that up | I was faking it | I lied so he'd leave | that was just an excuse
+  = candor 3, courage 2, judgment 2; man +3; +told_guy
+  MAN relieved: Oh, thank god. Dude, I didn't wanna fight that guy. I've never even been in a fight.
+  # He needed a way out as much as Dev did. You gave it to both of them.
+{dog} * "There's no dog. I just had to get him out of here." <honest>
+  ~ I made up the dog | I don't have a dog | I lied about the dog | that was just an excuse
+  = candor 2; man -2; +no_dog
+  MAN hurt: There's no dog?
+  > He was fine till right now.
+  MAN sad: My dog's name was Duchess. She was so scared of the stairs, I had to carry her.
+  # It's true, and nobody needed it. He asked about your dog because he misses his.
+* "He didn't mean the thing about your mom." <defend>
+  ~ sorry about the mom joke | he was only kidding about your mom | the mom thing was a joke | he didn't mean what he said
+  = candor 1, courage 1; man -4; +accused
+  MAN angry: Are you really gonna start this again?
+  # It's true, and it's a nice thing to say. But he was working on the shirt. He'd kind of forgotten about his mom, and then you brought her up.
+* "Can I get you a beer? I feel bad." <invite>
+  ~ can I buy you a drink | what are you having | I owe you one | let me get you that beer
+  = calm 2, empathy 2, courage 1; man +2
+  MAN surprised: Yeah. Okay, sure. That'd be good.
+  > Dev knocks on the window. You hold up one finger.
+  # He's actually kind of a nice guy. He just couldn't be one in front of his friends.
+--
+{!accused} [show jacket hand MAN]
+{!accused} > He hands you the jacket.
+{!accused & !no_dog} MAN amused: He folded his jacket. Like before a fight. Who does that?
+{accused} [show jacket hand MAN]
+{accused} > He holds the jacket out, and he won't even look at you.
+{shoved} -> april
+{mocked} -> sleeves
+{paid} -> sleeves
+-> version
+
+== together
+[set bar night]
+[show jacket right]
+[MAN sit]
+[DEV stand]
+(wide)
+[music none]
+> The guy's by himself now, and he's still trying to get the beer out of his jersey. There's a whole pile of wet napkins in front of him. Dev's jacket is right next to it.
+{worth} MAN cold: Oh, hey. You're the one who said I'm not worth it.
+{sick} MAN neutral: I thought you were throwing up.
+{dog} MAN neutral: How's your dog?
+{paid} MAN neutral: I'm not giving you the twenty back.
+DEV nervous: Okay. Um. What do I say?
+? Dev's standing right behind you. He's whispering, and the guy can totally hear him. What do you tell him?
+* "Nothing. Grab it, and let's go." <minimize>
+  ~ don't say anything | just take the jacket | you don't have to say anything | get it and we'll leave
+  = calm 2, judgment 2; man +0; +went_in
+  [show jacket hand DEV]
+  > So he grabs it. The guy watches him do it.
+  MAN neutral: Yeah, it's right there. Nobody touched it or anything.
+  # It's quick, and nobody got hurt. He did ask you what to say, though, and there was something to say.
+* "I got this. Go wait by the door." <act>
+  ~ let me do it | I'll talk to him | stay there, I'll get it | leave it to me
+  = courage 1, judgment 1; dev -2; +went_in, +took_over
+  DEV embarrassed: Yeah, okay. Okay.
+  > It takes you like ten seconds. You're good at this.
+  # That's true, you are. But he walked all the way back in here, and then you did it for him.
+* "Say you're sorry about the mom thing." <fix>
+  ~ apologize for the mom joke | say you didn't mean the thing about his mom | say sorry about what you said | take back the mom joke
+  = candor 2, judgment 2; dev +0, man -1; +went_in, +mom_thing
+  > So Dev says it. The guy stops wiping. He'd kind of forgotten about that part.
+  # It was rude, and Dev does owe him one for it. But the guy's been working on that shirt for half an hour, and nobody's said sorry about the shirt.
+* "Say you're sorry about the shirt." <fix>
+  ~ tell him you're sorry | just apologize | say you feel bad about his jersey | say sorry about the beer
+  = judgment 3, calm 2, candor 2; dev +2, man +3; +went_in, +said_sorry
+  DEV embarrassed: Hey, um. Sorry about your shirt.
+  MAN tired: It's not even mine, it's my brother's. He's gonna kill me.
+  # He asked you what to say, and there's a guy right there with a wet shirt. He couldn't have said it before, with everybody watching.
+* "Tell him it's a nice jersey." <joke>
+  ~ say you like the jersey | compliment his shirt | say it looks good on him | tell him his mom has good taste
+  = candor 1, courage 1, calm 1; man -2; +went_in, +jersey
+  DEV nervous: So, um. That's a nice jersey.
+  MAN stern: Are you messing with me right now?
+  > You have to explain it, and it takes a while.
+  # It's a nice thing to say, except Dev already made fun of that jersey once. The guy still remembers the thing about his mom.
+--
+{took_over} -> sleeves
+{paid & !said_sorry} -> sleeves
+{!said_sorry} -> version
+
+== round
+[music hopeful]
+MAN amused: He folded his jacket. Like before a fight. Who does that?
+DEV proud: Cause it's a nice jacket!
+{dog} MAN sad: My dog's name was Duchess. She was so scared of the stairs, I had to carry her.
+{dog} DEV nervous: Mine's, um. Mine's scared of the stairs, too.
+{mocked} DEV proud: See? No ambulance.
+[sound bell]
+> The bartender yells last call. Dev goes up and gets three beers.
+{did_the_check} DEV playful: These are on me. It all evens out, right?
+[show beer hand DEV]
+LATER: He carries them back really, really slowly, and he looks at the floor the whole way. He doesn't spill any of it.
+END Dev went back in and said sorry
+
+== again
+> He goes to put his hands in his pockets, and he's not wearing his jacket. It's still inside, on the bar.
+[remember banned]
+DEV excited: Good! Cause I've got like three more things to say to him!
+[DEV exit]
+> He only gets to say one of them.
+[sound slam]
+{!shoved} > The guy shoves him, and it's not even a hard shove. Then the bartender walks Dev back out by the shirt and tells him he can't come back till April.
+{shoved} > The bartender walks him right back out. It's not till April anymore. Now it's never.
+[DEV enter]
+> The door opens one more time, and his jacket comes flying out.
+[show jacket hand DEV]
+DEV amused: I got banned from a bar! I never even got detention, and I got banned from a bar!
+LATER: He's proud of it for about an hour. Then he smells the jacket. He's gotta wear it on Monday, and it landed in something.
+END Dev got banned
+
+== april
+[remember banned]
+[MAN exit]
+[set street night]
+[DEV stand]
+[show jacket hand DEV]
+> You give Dev his jacket. He's not allowed back in there till April, and by the time you get to the corner, he's kind of proud of it.
+{mocked} DEV stern: And I didn't need an ambulance, by the way.
+DEV amused: I got banned from a bar! I never even got detention, and I got banned from a bar!
+LATER: He puts it in his phone for April first, so he won't forget. He says he's gonna walk in there and order a milk.
+END He's not allowed back till April
+
+== version
+[MAN exit]
+[set street night]
+[DEV stand]
+[music hopeful]
+{!went_in} [show jacket hand DEV]
+{!went_in} > You give Dev his jacket. He puts it on and checks to make sure it's okay.
+{!went_in} [hide jacket]
+{went_in} > Dev's got his jacket on before you're even out the door.
+{!went_in & !accused & !no_dog} YOU: He wants to know why you folded it.
+{!went_in & !accused & !no_dog} DEV proud: Cause it's a nice jacket!
+{told_guy} YOU: And he said thank god. He's never been in a fight either.
+{told_guy} DEV shocked: Shut up. Really?
+{no_dog} YOU: He got really sad about the dog.
+{no_dog} DEV shocked: You TOLD him?
+{jersey} DEV annoyed: Nice jersey? Why would you tell me to say that?
+{mom_thing} > "He'd forgotten about it," says Dev. "He'd totally forgotten about it."
+{sick} LATER: Dev tells this story at parties now. In his version you had food poisoning and he carried you out. You let him tell it like that.
+{!sick} LATER: Dev keeps a picture of a beagle on his phone now, in case he ever runs into that guy again.
+{sick} END He says he carried you out
+END You don't even have a dog
+
+== sleeves
+[MAN exit]
+[set street night]
+[DEV stand]
+{!went_in} [show jacket hand DEV]
+{!went_in} > Dev takes the jacket and doesn't look at you. Then he goes and stands at the other end of the sidewalk.
+{took_over} [show jacket hand DEV]
+{took_over} > You hand Dev his jacket. He doesn't look at you. Then he goes and stands at the other end of the sidewalk.
+{went_in & !took_over} > Dev's got his jacket on. He goes and stands at the other end of the sidewalk.
+{mocked} > He's been really quiet ever since you said he'd be in an ambulance.
+{!mocked & paid & !went_in} > You paid the guy, and then you got the jacket. Dev didn't get to do any of it.
+{!mocked & paid & took_over} > You paid the guy, and then you did all the talking. Dev didn't get to do any of it.
+{!mocked & paid & went_in & !took_over} > He keeps bringing up the twenty bucks.
+{!mocked & !paid} > He went all the way back in there, and then he had to stand by the door.
+DEV embarrassed: I was fine in there, you know. Like, I was handling it.
+LATER: It takes him about two weeks to laugh about it. After that he does an impression of himself folding the jacket.
+END It took him two weeks to laugh about it

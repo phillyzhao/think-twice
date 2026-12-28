@@ -1,0 +1,155 @@
+? He's already looking over your shoulder to see who else is here. What do you say?
+1 ~ I'm in strategic operations. | Oh, I'm running a whole operations department now, it's pretty big. | i'm an executive | i run a department | i've got a big team
+2 ~ Didn't you pass out during the frog thing? | I answer emails. Didn't you faint in biology? | I do operations over at a company you've never heard of, mostly email, pretty glamorous. Hey, remember that frog? | Didn't you faint in biology? | I tell him I dissect frogs for a living now. | hey, frog guy | you're the one who fainted | remember when you passed out in biology
+3 ~ What've you been up to? That's some watch. | nice watch | is that a real one | that's an expensive watch
+4 ~ Preston! Hey, good to see you. I do mostly email stuff. | I work in operations. What about you? | Not much, just work. How've you been? | hey preston, same old lol | I've got a pretty normal office job, and I like it fine. What are you up to these days? | I'm a professional emailer. Nice watch. | Same job I've had for years. Mostly email. How about you? | not much u | Oh, just office stuff. | Hey Preston! I mostly do emails, honestly. How about you? | Good to see you. Nothing fancy, but it pays the bills and I like the people. | not much lol u | just an office job | nothing much, you | same old thing, how about you
+MAN proud: Thanks, man! Yeah, things are good. Things are really good.
+~ Preston! Good to see you, you look great. | Good things, staying busy. You look like you're doing great. | you look great | good to see you | looks like you're doing well
+* He looks at your name tag, and then he's looking over your shoulder again.
+~ shake his hand and point at my name tag | wave and point at my name tag | shake his hand | wave | point at my name tag
+MAN nervous: Yeah, yeah, totally. The line's insane, though. So what do you do?
+~ We should grab a drink at the bar and catch up. | i shake his hand and head for the drinks | let's get a drink | i'm going to the bar | wanna grab a beer
+MAN nervous: Nobody! Just, you know, seeing who came.
+~ Who are you looking for over there? | who are you looking for | am i boring you | what are you looking at
+
+? She's standing there smiling at you. What do you say?
+1 ~ Of course I do! How've you been? | Leigh! It's been a while. | Of course I do. Hi. | Of course I do, Leigh! It's been forever. | of course i remember you | leigh, hi | yeah, i remember
+2 ~ I'm so sorry, I don't. Remind me? | sorry who | I'm gonna be honest, I'm blanking, and it's me, not you. Where would I know you from? | No, I'm sorry. Remind me. | ngl i dont. help me out | Not even a little. Who are you? | Let's get a drink and you can jog my memory. | Leigh, I'm so bad at this, and your picture's all bangs. Give me one hint and I bet it comes back. | You remember me, that's really nice. Tell me how we knew each other. | I'm so sorry, I don't. Can you remind me? | Your name tag says Leigh, but I need more than that. Help me out. | ngl i got nothin, who r u | i don't, i'm sorry | no idea | remind me who you are
+3 ~ Were you the bangs? You were the bangs. | Is that you with all the bangs? | you had bangs | i remember your hair | the girl with the bangs
+4 ~ were you on the soccer team | were you in drama club | did you date a friend of mine
+WOMAN amused: Thank you. You still don't know who I am, though.
+~ You look great, what are you doing now? | It's so nice to see you, you look really happy. | you look great | it's good to see you | how have you been
+WOMAN amused: Kind of! You're gonna have to do better than that.
+~ Did we have a class together? | did we have a class together | did we go to school together | were you in my grade
+* You try to read her name tag without her noticing. She notices.
+~ squint at her name tag and smile | i squint at her name tag and smile | look at her name tag | read her name tag | check her name tag
+
+? You don't remember that at all. What do you say?
+1 ~ Did I really? I was so shy back then. | thats crazy i forgot | Wow. I really don't remember that. | that wasn't me | i don't remember that | are you sure it was me
+2 ~ I honestly don't remember, but it sounds like it mattered a lot to you. Thank you for telling me. | thank you | thanks for telling me | that's really nice to hear
+3 ~ what was it about | what did you write about | tell me about the essay
+4 ~ I was probably just trying to take a nap. | i just wanted class to be over | i was being a smartass | i was probably just bored
+WOMAN happy: You did! I couldn't believe it. Nobody ever said anything to him.
+~ I don't remember that, but I'm glad I said it. | I don't remember it, but I'm glad I said it. | damn i did that? go me | I don't remember it, but I'm really glad I did that. | wow i said that?? good for past me | i did that | i'm glad i said it | wow, good for me
+WOMAN warm: He really was awful. And then they threw him a party when he retired.
+~ Wow. That guy sounds like a jerk. | I'm sorry he did that to you. | That guy sounds like a jerk. Somebody had to. | I honestly have zero memory of that, I barely remember tenth grade. But a teacher doing a silly voice with your essays is awful, I'm glad somebody said something. | Oh yeah, I totally remember that. He was such a jerk. | Nobody deserves to be treated like that. | what a jerk | i'm sorry he did that | that's so mean | he sounds terrible
+WOMAN amused: He got so red. And then he just gave me my paper back.
+~ Did he ever stop after that? | What happened after? Did he stop? | What did Mr. Dorsey do when I said it? | what did he do | did he stop | what happened after that
+WOMAN warm: A little. Mostly angry emails to my landlord.
+~ I honestly don't remember it. It's kind of amazing you've held on to that all this time. Are you still writing? | Please tell me you still write. | Did you keep writing after that? | do you still write | did you keep writing | are you a writer now
+WOMAN amused: They were not good. I used the word "tragic" like nine times.
+~ I bet the essays were good. That's why he had so many to read. | i bet they were good | you must've been a good writer | he was probably jealous
+WOMAN embarrassed: Oh god, no. I mean, maybe my mom does.
+~ I ask if she still has any of the essays, because I want to hear one in a normal voice. | do you still have it | can i read it | i want to hear one
+* You don't say anything for a second. "You really don't remember," she says, and she laughs.
+~ put my drink down and just listen | just look at her for a second, surprised | just look at her | listen | say nothing
+* You hug her, and she hugs you back.
+~ i give her a hug | hug her | give her a hug
+
+? That wasn't his team, and you were standing right there. What do you do?
+1 ~ Ask if he's okay. | Hey, sorry, I wasn't trying to listen. You doing all right? We don't have to talk about it. | you good man? | hey man u good? | are you okay | you good | what's wrong
+2 ~ "cool, have a good night man" and get my coat | Act like I didn't hear and just grab my coat. | Say sorry and leave him alone. | just get my coat | Grab my coat and act like I didn't hear. | I pretend I didn't hear anything, grab my coat, and say have a good night. | I give him a kind smile and take my time finding my coat. | i say sorry and back out of the room | sorry, didn't mean to bother you | leave him alone
+3 ~ Sit down next to him. "Kid not picking up? Mine neither." | Sit down next to him on the floor. | sit on the floor by the coat rack | Sit down on the floor by him. Rough night? | sit down next to him under the coats | I'd say hey, I was just sneaking out, this thing's a lot. I've got a few minutes if you wanna sit and not network. | I sit down on the floor next to him and ask if he's okay. | sit down next to him | sit on the floor too | sit with him
+4 ~ Hey man, was that your kid? | Was that your kid? | was that your son | how old's your kid | you've got a kid
+MAN embarrassed: Yeah, no. It's, uh. It's a small team.
+~ Cool team. Do they all call you Dad? | That didn't sound like your team. | I ask him how his team's doing, with a little smirk. | that wasn't your team | how's your team | your team calls you dad
+MAN embarrassed: Nah, I'm good. I had like forty shrimp.
+~ Ask him if he wants to get some food away from here. | Did you get anybody to eat with you tonight? | wanna get some food | are you hungry | let's go eat something
+MAN sad: You think? I don't know if he listens to those.
+~ It's nice you called him. He'll like hearing that. | he'll be happy you called | that was a nice message | you sound like a good dad
+MAN amused: What? I said hi to you.
+~ I tell him nobody said hi to me either. | nobody said hi to me | nobody's talking to me either | i don't know anybody here
+
+? He's still holding his phone. What do you say?
+1 ~ No, I'm not gonna tell anybody. | Your secret's safe. I've been faking it all night too. | nah ur good | pretend to zip my lips | I won't say a word. Honestly, calling your kid is the best thing I've seen anybody do tonight. | No. It's none of anybody's business. | Of course not. I promise. | I won't. Want to get out of here and grab fries? | shake my head and sit down with him | I'm not telling anybody, I've been lying about my job all night so we're even. I've got strategic operations, and I answer email. | Not a word. You sounded like a good dad on there. | No, I won't tell anybody. That's between you and me. | I won't. And for the record, it sounds like you really miss him. | i zip my lips and sit down next to him | nah ur good, promise | i won't tell anybody | no, i promise | your secret's safe
+2 ~ There's nothing to tell, you called your kid. | Tell what? That you love your kid? | Don't worry about it, everybody's got stuff going on. | tell them what | there's nothing to tell | it's not a big deal
+3 ~ you were looking for something | i'll say you lost your phone | i'll make something up
+4 ~ only if you come get shrimp | come back out with me | let's go back in there
+MAN sad: Next Saturday, if he doesn't have a soccer thing. It's been like three weeks.
+~ When do you get to see him next? | How long has it been since you saw him? | when do you see him next | how long since you saw him | how often do you get him
+MAN embarrassed: I don't know, man. Everybody in there's talking.
+~ Who would I tell? I don't know anybody's name. | Who would I even tell? | who would i tell | i don't know anybody here | nobody even knows me
+MAN embarrassed: I'm fine. I just don't want it to be a whole thing.
+~ Are you okay, though? | are you okay | do you want to talk about it | you sure you're all right
+MAN sad: Come on, man. Please.
+~ I might, it's a pretty good story. | maybe | i might | it's a pretty good story
+MAN amused: Ha. Okay, that does help a little.
+~ I tell him my job's just emails, so now we've both got something. | i lied about my job too | i've been faking it too | i just answer emails
+
+? He's still trying to get it in there with one hand. What do you do?
+1 ~ i thought you were rich | aren't you doing really well | what happened
+2 ~ Hold the strap so he can get it in. | help him tuck it | hold my hand out and help him with it | Here, hold still, you're never gonna get it with one hand. I almost turned my car around twice tonight, so I get it. | Here, give me your wrist. | want help w that | Tuck it in for him. | hold the watch band so he can tuck it | No judgment, I've worn a dress shirt back to the store with deodorant on it. Hold still and I'll get it under there. | I offer to hold it while he tucks the tag in. | Want a hand with that? | i hold the strap for him | help him | let me get that | tuck it in for him
+3 ~ I laugh and ask how much the watch was. | how much was it | what did it cost | can i see the price
+4 ~ mine's cheap too | look at mine, it's from a gas station | show him my watch
+* You look at the coats for a while. You can hear him drop the tag, and he says "damn it," really quietly.
+~ Pretend I didn't see it and grab my coat. | Look away and get my coat. | I turn around and act like I didn't see so he can fix it. | look away | act like i didn't see | just get my coat
+MAN embarrassed: Thanks. God, this is so dumb.
+~ Tell him I won't say anything. | Nice watch. Great price, too. | It's a nice watch on you. Your secret's good. | I tell him it's a really nice watch no matter what. | dude its ok lol i got a rental shirt basically | nice watch | i won't say anything | don't worry about it | it looks good on you
+MAN sad: That's my kid. He's not gonna pick up, it's late.
+~ Is somebody supposed to be calling you back? | Who's the kid with the fish? | I tell him his phone's still calling and he might want to say hi. | who's that on your phone | who are you calling | is that your son
+MAN afraid: No, no, no, then they won't take it back!
+~ Just pull the tag off for him. | pull the tag off | just rip it off | cut the tag off
+MAN embarrassed: I can't, everybody already saw it!
+~ Just take the watch off, man, nobody cares. | just take it off | put it in your pocket | don't wear it
+
+? He's pulling his sleeve down over it. What do you say?
+1 ~ Nobody cares, honestly. Everybody's faking something. | everybody does that | it's not a big deal | nobody cares
+2 ~ No. I'm not telling anybody. | Not a soul. I made my job sound bigger too. | nope ur good | I'm not gonna say anything. I told you I had eleven people under me, and it's zero, so we're even. | Not a soul. Who would I tell? | nah ur secret is safe | I won't. I promise. | I won't, but you don't need that thing. | zip my lips and pat his shoulder | No way. You're just trying to have a good night. | I won't tell a soul. You've got my word. | Not a word. You don't need the watch in there anyway, for what it's worth. | Your secret's safe, we all try to look good at these things. | i hand him a shrimp and nod | my lips r sealed | i won't tell anybody | no, i promise | your secret's safe with me
+3 ~ say it's too big | tell them you're getting it fixed | i'll say it's getting sized
+4 ~ only if you come get shrimp | come back out there with me | let's go back in
+MAN embarrassed: Oh my god, yeah. They totally saw it.
+~ I won't, but those two might. | those two saw it | they might tell people | what about those two
+MAN embarrassed: Come on, man. I'm serious.
+~ Only if the shrimp runs out. | Depends, are you gonna keep bragging? | maybe | it depends | i might
+MAN sad: It's been like a year. It's fine. It's mostly fine.
+~ How long have you been divorced? | Was it a rough divorce? | Are you doing okay with the divorce? | you're divorced | how long have you been divorced | how's the divorce going
+MAN amused: Really? Okay. That makes me feel a little better.
+~ Preston, I practiced my job title in the car on the way here. We're all wearing some kind of price tag tonight. | I tell him I practiced how to make my email job sound big the whole drive here. | i practiced my job on the way here | i've been faking it too | i lied about my job
+MAN embarrassed: I mean, like four people asked me about it already.
+~ Did you really think people would care about the watch? | why'd you need the watch | nobody was gonna look at it | did you think people would care
+
+? He's peeling his name tag off his jacket, really slowly. What do you say?
+1 ~ so you're rich | how much did you get | what'd you do with all the money
+2 ~ That's a huge deal, and you should've had somebody ask. | I've never even sold a couch. | that's really impressive | congratulations | two companies is a lot
+3 ~ i practiced what to say too | i've been faking it all night | i was nervous about tonight too
+4 ~ What did your companies do? | That does stink. I'll ask. What were they? | what were they lol | Okay, I'm asking. What did they do? I was too busy trying to remember my fake job to listen to anybody. | So what'd the companies do? | ok what did they do tho | Tell me now. I've got time. | I didn't ask either, and I was too busy being strategic. So go ahead, what'd they make? | What did the companies do? I'm asking for real. | what did they do | what kind of companies | okay, i'm asking
+MAN tired: Yeah, well. I didn't ask anybody what they do, either.
+~ I didn't ask either. I'm sorry. | Nobody here's really listening to anybody. | That's kind of sad. I'm sorry. | That is sad. I didn't ask either, and I'm sorry about that. | i'm sorry | that is sad | i didn't ask either | nobody listens at these things
+MAN embarrassed: I don't know. I probably said it like a jerk.
+~ Twelve people? You're really working the room. | Maybe because you said it like a brag. | Why do you think nobody asked? | why didn't they ask | you were kind of bragging | maybe you told too many people
+MAN annoyed: Yeah! I really did. That part's true.
+~ Did you really sell two companies? | Two companies, huh? Is that even true? | did you really sell two companies | is that true | did you make that up
+MAN tired: Thanks, man. Tell that to my lawyer.
+~ I think you're doing better than you think you are. | you're doing fine | you're doing better than you think | don't be so hard on yourself
+MAN embarrassed: I mean, both. Is that bad?
+~ Did you want them to ask, or just to be impressed? | did you want them to be impressed | what did you want them to say | were you showing off
+* He rolls his name tag up into a little ball, and he looks around for a trash can.
+~ take my name tag off too | sit back down and wait for him to go on | i take off my name tag too | take mine off too | say nothing | wait for him to talk
+
+? Four or five people stop talking, and they all look at you. What do you say?
+1 ~ he's having a rough night | be nice to him | leave him alone, he's sad
+2 ~ Yeah, the tag's still on it, and he's totally faking. | the tag's still on his watch | he's returning it on monday | it's all fake
+3 ~ he was sitting on the floor | he was on the phone with his kid | it was so sad
+4 ~ it's too big for him | he's getting it sized | the watch doesn't fit yet
+5 ~ he dropped his phone | he was looking for something | he lost something
+6 ~ He made parking lot software and sold it, twice. It's actually pretty interesting, go ask him. I didn't see any tag. | His deal is he made software for parking lots and sold two of those companies, which beats anything I did. I didn't look at his watch. | He's a nice guy. He's in parking software, ask him about it. | ask him about parking | he made parking software | talk to him about parking lots
+CUSTOMER curious: Okay, but like, what kind of companies?
+~ He sold two software companies. That's his deal. | He's a really good guy. You should go ask him about his companies. | I wasn't looking at his watch. Go ask him what his companies made, it's interesting. | he sold two companies | ask him about his companies | he's in software
+CUSTOMER annoyed: I don't wanna ask him, I'm asking you!
+~ I don't know, you should ask him what he did. | He's a guy I had biology with. Ask him yourself. | idk man ask him | ask him yourself | why don't you ask him | go talk to him
+CUSTOMER suspicious: But you were just back there!
+~ No idea. I wasn't really looking. | idk hes cool | idk hes chill | I don't really know. | i don't know | no idea | i didn't see anything | he's cool
+CUSTOMER surprised: Wait, so he's NOT a millionaire?
+~ He's just a guy, same as all of us. | I think everybody here's just doing their best to look good. | he's just a normal guy | he's like everybody else | everybody's trying to look good
+CUSTOMER embarrassed: I don't care! I'm just curious!
+~ Why do you care if he's a millionaire? | That's none of your business, Greg. | Why do you care so much about his watch? | why do you care | it's none of your business | mind your own business | leave it alone, greg
+CUSTOMER happy: Trombone! But come on, what's his deal?
+~ Greg, you were in band. Go play something. | Change the subject and ask Greg what he played in band. | what did you play | how's the band | change the subject
+CUSTOMER confused: I mean, he told everybody he sold some companies.
+~ Did anybody actually ask him about his work tonight? | did you ask him what he does | did anybody talk to him | what did he tell you
+CUSTOMER confused: Oh. Okay. I sell insurance. But what about Preston?
+~ I'm not strategic operations either, I answer emails. | i just answer emails | i lied about my job | i'm not that important either
+* You look around for Preston, but he isn't coming over. They're all still looking at you.
+~ shrug and wave Preston over | i wave preston over to join us | wave preston over | get preston | call him over here
+* There are five of them, and they're all in between you and the door. Nobody moves.
+~ grab my coat and walk past them | walk away | leave | go get my coat | go to the bathroom

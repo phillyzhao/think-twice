@@ -1,0 +1,287 @@
+title: Five More Minutes
+id: five-more-minutes
+region: striatum
+role: self
+level: 1
+minutes: 5
+skills: focus, candor, judgment
+cast: avatar(You, Tomorrow: home)
+set: bedroom, night
+notes: none
+whatif: In this one, you've wanted to be a nurse for six years.
+logline: You've got one page to write, you've been putting it off for eight days, and somebody who really needs it done just walked in.
+before: One of the nurses sat up all night with your grandma once, and you never forgot it. Now you're finally applying to school for it. The whole application is one question. You keep finding other things to do.
+goal: You want to get something on that page before you go to bed, even if it's bad.
+principle: Start really small
+why: Putting something off is mostly about not wanting to feel something, so a better schedule usually doesn't fix it. What does help people start is deciding ahead of time exactly when and how they'll do it (Gollwitzer and Sheeran, 2006).
+takeaway: It doesn't have to be good. It has to be gone.
+mission: Pick the thing you've been putting off. Set a timer for two minutes and do it badly on purpose. When it goes off, you're allowed to stop.
+ifthen: When I catch myself cleaning something nobody asked me to clean | I'll do two bad minutes of the real thing
+---
+
+== start
+SPARE AVATAR
+rude annoyed: Okay, well, you're talking to yourself, so.
+huh confused: What? I'm really tired. Say it again.
+nice warm: Aw. Thanks. Now type something.
+ask tired: I don't know. I only know about tomorrow.
+joke amused: Ha. Okay. It's still due at nine, though.
+off suspicious: That's not about the application.
+quiet tired: I can wait. You can't, though.
+--
+(wide)
+[show laptop bed]
+[AVATAR shades]
+[sound door]
+[AVATAR enter]
+AVATAR tired: Don't get up. I need to sit down for a second.
+[AVATAR sit]
+AVATAR annoyed: It's eight-forty where I am, and it's still not done. You haven't even started it.
+> It's 10:41 p.m., and that's you. It's you from tomorrow morning, wearing sunglasses inside. Your nursing school application's due at nine, and so far you've typed your name.
+> You felt really bad about it last night, too. Then you went to bed.
+? They look terrible. What do you say?
+* "I actually work better under pressure." <defend>
+  ~ I always get it done | I do my best work last minute | I need a deadline
+  = judgment 1, candor 0, focus 0; avatar -1; +pressure
+  [AVATAR lean]
+  AVATAR sarcastic: Do you, though? Cause I'm the one who's under the pressure, and it sucks.
+  # There might be something to that. But you've never tried it any other way, so you don't really know.
+* "How bad is it?" <ask>
+  ~ what happens tomorrow | how'd it go | do we finish it | just tell me
+  = judgment 3, candor 2, focus 1; avatar +2; +asked_how
+  AVATAR tired: It's bad. I've got twenty minutes left and the page is blank. I haven't even showered.
+  # Most of the time, tomorrow morning feels like somebody else's problem. You just asked what it's really going to be like for you.
+* "I'm sorry I keep doing this to you." <apologize>
+  ~ I'm sorry I do this to you | sorry about tomorrow | I'll try to be nicer to you | I'm the worst
+  = candor 2, judgment 1; avatar +1; +sorry
+  AVATAR warm: It's fine. I mean, I'm probably gonna do it to the next one too.
+  > By the next one, they mean you from the day after tomorrow.
+  # You both feel a little better now, and that's kind of the problem. You said sorry, and there's still nothing on the page.
+* "I was just about to start." <lie>
+  ~ I'm starting now | I was literally about to do it | give me five minutes | five more minutes
+  = candor 0, focus 0, judgment 0; avatar -1; +fibbed
+  AVATAR annoyed: No you weren't. You were about to watch some guy fix up a cheese grater. It's forty-four minutes long. I was there.
+  # You say this so much that it doesn't even feel like lying anymore. But they already lived through tonight, so they know.
+--
+{asked_how} > They rub their eyes under the sunglasses. You look at the clock for the first time in an hour.
+{fibbed} > There's a video open on your phone. It's paused on a guy holding a cheese grater.
+{sorry} > They lie back on your clean laundry. It's been on the bed for six days.
+{pressure} > Your hands are a little sweaty. That's the pressure, you guess.
+
+== the_drawer
+[AVATAR stand]
+[AVATAR pace]
+AVATAR curious: So what's the deal with the spice drawer?
+> You put everything in alphabetical order tonight, and you made labels. It took you an hour.
+AVATAR annoyed: You don't even care about that drawer. You haven't touched it in like three years. And then this is due, and all of a sudden you're making labels!
+? You had one question to answer, and you labeled spices instead. What do you tell them?
+* "I can't think when it's messy in here, so I have to clean first." <defend>
+  ~ it's part of my process | I needed a clean space | cleaning helps me focus | that's just how I work
+  = candor 0, judgment 1; avatar -1; +messy
+  AVATAR sarcastic: Okay, but you only work like that when something's due.
+  # It sounds like a system. But the only time you need a clean kitchen is when something scary is due.
+* "I think I'm just scared of it. The drawer's easy." <honest>
+  ~ it's easier than the application | I'm scared of it | I'm avoiding it | the drawer can't tell me no
+  = candor 3, judgment 2; avatar +2; +said_scared
+  AVATAR surprised: Oh. You never told me that. I thought we were just lazy.
+  # That's the real reason, and you said it out loud. You're not lazy. Lazy people don't make labels.
+* "I mean, it does look really good, though." <joke>
+  ~ you gotta admit it looks nice | but look at the labels | we needed that
+  = focus 3, candor 2, judgment 1; avatar +3; +joked
+  [AVATAR laugh]
+  AVATAR amused: It looks so good. I opened it this morning and I almost cried.
+  # You could've explained yourself, or felt bad about it some more. Now you're both laughing, and it's a lot easier to look at something scary when you're laughing.
+* "I was gonna do it in the morning. I'll just set my alarm for five." <deflect>
+  ~ I'll get up early | I'll do it in the morning | I'm too tired now, tomorrow's better
+  = candor 1, judgment 0; avatar -2; +five_am
+  AVATAR annoyed: You're not gonna do it at five. You never do it at five. You hit snooze for an hour.
+  # You're counting on a version of you who loves getting up at five. You've never met that person.
+--
+{joked} > You go get the paprika, so they can see the label up close. Then you come back and sit down.
+{messy} > There's laundry all over the bed. You decide not to bring it up.
+
+== the_question
+[AVATAR stand]
+(close AVATAR)
+> They turn your laptop around so you can both see it. The question at the top is, "Why do you want to be a nurse?" Under that it says, "About 300 words."
+AVATAR nervous: What's so bad about it? It's one question.
+{said_scared} AVATAR thoughtful: You can say it. You already told me you're scared.
+?type The box under that question's been empty for eight days. What do you tell them?
+* "They get like four hundred of these." <dismiss>
+  ~ it's a dumb question | nobody reads these | it doesn't matter anyway | it's rigged
+  = candor 1, judgment 0; avatar -1; +stupid
+  AVATAR sarcastic: Okay, so then it should be really easy.
+  # If it doesn't matter, it can't hurt your feelings. But you still want to be a nurse.
+* "I've got four first lines, and they're all bad." <deflect>
+  ~ I can't think of how to start | I need the right first sentence | I have writer's block | I don't know how to start it
+  = candor 2, judgment 1; avatar +0; +first_line
+  AVATAR amused: You don't need a good one. Just put a bad one and fix it later.
+  # That's fair, first lines are hard. But you've been waiting on a good one for eight days now.
+* "What if they say no?" <disclose>
+  ~ I'm scared I'm not good enough | what if I really try and they still say no | if I write it and it's bad then I'll know | I want it too much
+  = candor 3, judgment 2, focus 1; avatar +3; +told_truth
+  AVATAR sad: Yeah. But if it's blank, they're gonna say no anyway. And I'm the one who has to sit there and look at it.
+  # If you don't write it, you never have to find out. But at nine o'clock it's a no either way.
+* "I wanna read two good ones first." <deflect>
+  ~ I should read more about it first | I'm not ready | I need to look some stuff up | I just need to do a little more research first
+  = candor 0, judgment 1; avatar -1; +research
+  AVATAR tired: You have thirty tabs open. Two of them are shoes.
+  # It feels like working, and that's why it's so easy to keep doing it. You don't need to look up why you want this.
+--
+{research} > They start closing your tabs, one at a time. They leave the shoes.
+{stupid} > They read the question again, out loud. It takes about four seconds.
+{first_line} > They put the cursor in the box for you. It just sits there, blinking.
+
+== ugly
+[AVATAR sit]
+{avatar<=-3} AVATAR tired: Okay, look. I didn't come here to fight with you.
+{fibbed & avatar>-3} AVATAR annoyed: And don't tell me you're just about to start.
+AVATAR hopeful: Just do two minutes. That's all I want. It can be so bad. Nobody's gonna see it except me.
+GUT type something bad | make it sound smart | make a new folder | go to bed
+? They set a timer on your phone, for two minutes. What do you do first?
+* Make a new folder, so you know where everything is. "application FINAL." <act>
+  ~ organize my files first | rename the document | set everything up first | find a better font
+  = focus 1, judgment 0; avatar -2; +folder
+  AVATAR annoyed: Oh my god, stop. You don't need a folder.
+  > They click back to the empty box for you.
+  # That's what you did with the spice drawer too. It feels like getting ready, but you're already ready.
+* Type, "Hi, it's 11:02 at night and I would like to be a nurse." <joke>
+  ~ just start typing | write anything | write one bad sentence | I'm writing it
+  = focus 3, candor 2, judgment 2; avatar +2; +line, +hi
+  [AVATAR laugh]
+  AVATAR happy: Oh my god, that's so bad. Okay, keep going.
+  # It's bad, and it's true, and it's one more sentence than you had at 10:41.
+* Type, "Since the beginning of time, human beings have taken care of one another." <act>
+  ~ write something impressive | start with a big idea | use a famous quote | make it sound smart
+  = focus 2, judgment 1; avatar +0; +line, +fancy
+  AVATAR sarcastic: You don't talk like that, though.
+  # It's words on the page, and that counts. But it doesn't sound like you, so the next line's going to be even harder.
+* Type, "I've wanted this for six years and I'm scared I'm gonna be bad at it." <honest>
+  ~ write the truth | tell them I'm scared | say how much I want it
+  = candor 3, focus 2, judgment 1; avatar +3; +line, +told_truth, +scared_line
+  AVATAR warm: Wait, that's actually good. Don't touch that one.
+  # You were just trying to get something down, and that might be your first line.
+--
+{folder} > You're down to a minute and a half, so they add thirty seconds back.
+{fancy} > You read it again. You've never said "human beings" out loud in your life.
+{hi} > You're both still laughing. The next line comes out by itself.
+HOLD 10 The timer's running. Can you type for two whole minutes without going back to fix anything? | You kept typing the whole time. | You stopped to fix it. | Stop and fix it
+held:
+  = focus 3, candor 1; avatar +2; +typed
+  > You wrote "really" like five times. But then you look up, and the timer's been going off for a while.
+  {told_truth} > You've got fourteen lines about the nurse who sat with your grandma. You wrote down what she was humming.
+  {!told_truth} > You've got fourteen lines. Most of them are about how health care is important.
+  # You've been dreading this for eight days. The bad part was the first two minutes, and that's over now.
+left:
+  = focus 1; avatar +0
+  > You stop to fix how you spelled "nurse." You'd spelled it right the first time.
+  AVATAR amused: It's fine. You did forty seconds. That's more than yesterday.
+  > So you do forty more seconds, and then forty more. By midnight you've got six lines.
+  # Going back to fix stuff is just another way to stop writing. Forty seconds still counts, though.
+--
+
+== midnight
+[AVATAR stand]
+> It's ten after twelve. They look at the clock and get up.
+{joked} > They've still got the paprika in their hand.
+{messy} > They folded about half of your laundry while you were typing.
+{said_scared} > They bump your shoulder with theirs on the way past.
+{five_am} > They pick up your phone and look at the alarm. "Five," they say. "Okay."
+AVATAR neutral: Okay, I gotta go. I have to be you in like nine hours.
+{typed} AVATAR nervous: So, is that it? Like, is that what we're sending them?
+{!typed} AVATAR nervous: So what are you gonna do with it? It's only like six lines.
+{three_twelve:draft} AVATAR suspicious: And don't say you'll decide in the morning. That's for four a.m. stuff. This isn't that.
+?key It's messy, and it's due at nine. What do you do with it?
+* Sleep on it. Read it one more time in the morning. <wait>
+  ~ I'll finish it in the morning | go to bed and do it tomorrow | I'll get up early and fix it | leave it till morning
+  = judgment 2, focus 1; avatar -2; +morning
+  AVATAR suspicious: What time in the morning?
+  {five_am} > You already told them five. They already told you about five.
+  {!five_am} > You don't say anything. You both know what time.
+  # With almost anything else, that'd be smart. But tomorrow morning just walked in here and told you how it goes.
+* Make some coffee, and get it really good tonight. <act>
+  ~ I'll do it all tonight | I promise I'll finish | I'll stay up until it's perfect | stay up as late as it takes
+  = focus 1, judgment 0; avatar -1; +promise
+  AVATAR suspicious: No, don't do that. Every time you say that, I end up with nothing.
+  # You want to do it right, because it matters to you. But "really good" is the thing you've been scared of for eight days, and now it's twelve-ten.
+* Send it like it is, typos and all. <act>
+  ~ send it | just send it now | it's done, submit it | fix the spelling and hit send
+  = focus 3, judgment 3, candor 2; avatar +3; +sent
+  AVATAR shocked: Wait, now? Just like that?
+  > You hit it before you can think about it. It makes a little whoosh.
+  # It could've been better, and it always could. You had one thing they needed from you, and now they've got it.
+* Cut it down to the one good line, and send that. <act>
+  ~ keep only the best part | make it shorter | delete everything but the first line | short is better
+  = focus 2, judgment 1; avatar +1; +sent, +one_line
+  AVATAR shocked: Wait, now? Just like that?
+  > You hit it before you can think about it. It makes a little whoosh. It's one line.
+  # You sent it, and that was the hard part. But they asked for about three hundred words, and you gave them maybe fifteen. The rest was messy, and it was yours.
+* Send it to your friend Thandi first. She can spell. <ask>
+  ~ ask somebody to read it | get a second opinion | text it to a friend | see what somebody else thinks
+  = judgment 2, candor 1; avatar +0; +asked_thandi
+  > You text it to her. It's twelve-ten at night. You watch your phone for a while, and nothing happens.
+  AVATAR tired: She's asleep. Everybody's asleep. It's just us.
+  # She'd be a really good person to ask, on any other night. But she can't answer you now, and you knew that when you sent it.
+--
+{sent} [AVATAR noshades]
+{sent} > They take the sunglasses off. Their eyes look fine.
+{sent} AVATAR surprised: Huh. That's weird. I think I had breakfast today.
+{!sent} > They push the sunglasses back up on their nose.
+{told_truth} AVATAR warm: And you're not gonna be a bad nurse, okay? I just wanted to tell you that.
+[sound door]
+[AVATAR exit]
+> They go back to tomorrow. Now it's just you and the laptop.
+{sent & typed & told_truth & line & !fancy & !one_line} -> good_eyes
+{sent} -> they_said_no
+{promise} -> grater
+{typed} -> in_the_morning
+{morning} -> grater
+-> in_the_morning
+
+== good_eyes
+[light morning]
+[music hopeful]
+> It's 8:40 in the morning. You slept. You make toast, and you sit down to eat it, and you never get to do that.
+{asked_how} > You even had time to shower.
+> Then you read it again, and there's a typo in the second line. You wrote "nuse."
+{hi} LATER: They call you in for an interview. The first thing the lady asks you is what happened at 11:02 at night. She's still got it circled.
+{scared_line} LATER: They call you in for an interview. The lady's got your first line circled. "Everybody's scared," she says. "You're the only one who put it on the form."
+END You sent it in
+
+== they_said_no
+[light morning]
+> It's 8:40 in the morning. You slept. You make toast, and you sit down to eat it.
+{one_line} > You read it again. It's a really good line. There's a whole lot of white under it.
+{!typed & !one_line} > Six lines. You keep thinking of things you should've put in there. It's too late, and that's kind of nice.
+{typed & !told_truth & !one_line} > You read it again. It's fine. It sounds like anybody could've written it.
+{typed & told_truth & !fancy & !one_line} > You read it again. It's pretty good. But it starts right in the middle, because you spent your first two minutes on a folder.
+{fancy & !one_line} > You can hear somebody reading "since the beginning of time" out loud, and you put your toast down.
+LATER: They say no. It's a nice email, and it hurts for about a week, and then you're okay. There's another school, and it's the same question. You set the timer on your phone for two minutes, and you start typing.
+END They said no, and you were okay
+
+== in_the_morning
+[light morning]
+{morning} > It's 7:50. You really did set an alarm for five. You don't remember turning it off.
+{asked_thandi & told_truth} > It's 7:50, and your phone wakes you up. It's Thandi. "I cried," it says. "Why'd you send me this at midnight. Did you turn it in??"
+{asked_thandi & !told_truth} > It's 7:50, and your phone wakes you up. It's Thandi. "It's fine," it says. "It doesn't sound like you, though. Did you turn it in??"
+> You finish it half asleep, with your heart going really fast. But you're not starting from nothing this time, and you keep most of what you wrote.
+{asked_how} > There's no time to shower.
+> You hit send at 8:51.
+{told_truth} LATER: They put you on the waiting list. You're number six. You read that email about nine times.
+{!told_truth} LATER: They say no. It's a nice email, and it hurts for about a week, and then you're okay. There's another school, and it's the same question. You write one line that night. It's pretty bad.
+END You finished it in the morning
+
+== grater
+[light night]
+[sound tv]
+{promise} > You want to do it right. That's a lot, so you decide to take a little break first.
+{!promise} > You're going to bed. You just want to watch one thing first, till you fall asleep.
+> You watch a forty-four-minute video of a guy fixing up a rusty old cheese grater. He does a really good job on it.
+{fibbed} > The whole time, you're just about to start.
+{folder} > Your new folder's still open on the screen. There's one thing in it.
+[light morning]
+> Then it's 8:40 in the morning, and you can't find your sunglasses, and it's exactly what they told you it would be.
+{typed} > It's right there, fourteen lines. You keep changing the first one. At 9:02 the button turns gray.
+{!typed} > You've got six lines. You're still on the first one when the button turns gray.
+LATER: You write and ask if you can still send it in. Somebody answers in ten minutes, and she's really nice about it. It's closed. The next deadline's five months away, and it's the same question.
+END You watched the whole video

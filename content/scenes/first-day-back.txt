@@ -1,0 +1,322 @@
+title: First Day Back
+id: first-day-back
+region: insula
+role: colleague
+level: 3
+minutes: 6
+skills: empathy, courage, notice, calm
+cast: luis, woman(Rosalia: apron bun)
+set: breakroom, morning
+prop: peeledeyes
+notes: A colleague whose young son has died. How it happened is not described. Skipping this one is always allowed.
+story: Luis | 4
+logline: It's Luis's first day back at work. His son Elias died three weeks ago, and everybody's staying out of the break room because he's in there.
+before: You've worked with Luis for six years. Three weeks ago his youngest, Elias, died. He was six. You met him one time, when Luis brought him in for the day. Today Luis is back. Nobody knows what to say to him, and you don't, either.
+goal: You want to do something that helps, even a little, and you're scared of making it worse.
+principle: Say his name
+why: People go quiet because they're afraid they'll remind him. But parents who've lost a child mostly say they'd rather hear the name. And one small offer for today is a lot easier to say yes to than "let me know if you need anything."
+takeaway: You weren't going to remind him. He was already thinking about it.
+mission: Think of somebody who's lost a person. Say that person's name to them this week, just in a normal conversation.
+ifthen: When someone comes back to work after a death | I'll go in, say the name, and offer one small thing I can do that day
+---
+
+== start
+[show coffee hand LUIS]
+[show letter counter]
+[LUIS turnaway]
+LUIS neutral: No, it's fine. You can get your coffee.
+SPARE LUIS
+rude cold: Okay. I can't do this today.
+huh confused: Sorry, what?
+nice tired: Thanks. I appreciate that.
+ask tired: I don't know. I really don't know.
+joke neutral: Yeah.
+off confused: Sorry, I'm not really following.
+quiet tired: It's okay. You don't have to say anything.
+--
+[LUIS turnaway]
+> It's ten-thirty. Luis is at the coffee machine with a full cup. It's Bram's birthday, so there's a card, and a box of donuts.
+> In August his son Elias stuck googly eyes on everything in here. Elias's funeral was two weeks ago, and you sat in the back. On Friday you took two of them off that machine, so Luis wouldn't have to see them. They're in your pocket.
+LOOK 2 You're in the doorway, and he's got his back to you. What tells you how his morning's going?
+* The donuts are all still in the box. ! @room
+  = notice 3
+  # It's ten-thirty, and they're usually gone by ten. People saw him in here, and they went back to their desks.
+* He's got his coffee, and he's still at the machine. ! @body
+  = notice 3; +saw_glue
+  # His thumb's on two little circles of glue, right where the eyes were. So he's already noticed.
+* There's a card on the counter. @letter
+  # It looks like it's for him. It's Bram's birthday card.
+* He's dressed just like any other day. @clothes
+  # He put on a work shirt and came to work. It doesn't tell you what kind of morning he's had.
+* He sounds pretty normal. @said
+  # Everybody sounds normal for one sentence. It doesn't tell you anything yet.
+--
+? He knows somebody's standing here. What do you do?
+* "Harlow keeps asking for you." <deflect>
+  ~ harlow's been asking for you | harlow called for you again | harlow misses you | harlow won't stop asking about you
+  = empathy 1, courage 1, calm 1; luis +1; +worktalk
+  [LUIS turnback]
+  LUIS relieved: Yeah? What do they want now?
+  YOU: They want to move the delivery date. Again.
+  # Part of him probably wanted exactly that, just normal work stuff. But now he knows you're not going to say anything about Elias.
+* "I was at the funeral. I sat in the back." <disclose>
+  ~ I was there | I came to the funeral | I went to the funeral | I was in the back at the funeral | I don't know if you saw me at the funeral
+  = empathy 1, courage 1; luis +0; +funeral
+  [LUIS turnback]
+  LUIS tired: Oh. Sorry, I didn't really see who was there.
+  YOU: No, no. That's okay.
+  # You wanted him to know that you came. But now he's the one saying sorry, and you're the one telling him it's okay.
+* "I'm really sorry about Elias." <comfort>
+  ~ I'm sorry about your son | I've been thinking about elias | I heard about elias, I'm so sorry | I miss elias | I'm so sorry for your loss
+  = empathy 3, courage 2; luis +3; +named
+  [LUIS turnback]
+  > He turns around. He doesn't say anything for a second.
+  LUIS pained: Thanks. He, uh... he had this loose tooth, and he was so mad that it wouldn't come out. I keep thinking about that.
+  # You said his name. He's been here for an hour, and nobody else has.
+* Get a mug, and go stand next to him. <stay>
+  ~ pour a coffee and stay | just stand with him | get my coffee and don't leave | go in and stand there with him
+  = courage 2, calm 2; luis +2; +stayed
+  [LUIS turnback]
+  > You pour yourself a cup. You don't leave.
+  LUIS tired: You're the first one who actually came in.
+  # You didn't know what to say, so you didn't say it. You're still the only other person in this room.
+* Let him have the room, and close the door so nobody bothers him. <withdraw>
+  ~ leave him alone | go back to my desk | give him some space | come back later | back out quietly
+  = empathy 1; luis -1; +backed_out
+  [LUIS turnback]
+  > You reach for the door, and it squeaks.
+  LUIS numb: You don't have to leave.
+  > So you go in and get a mug.
+  # You were giving him space. Everybody's been giving him space since nine-thirty, and to him it just looks like people leaving.
+--
+
+== book
+{did_the_nine_oclock_rule} LUIS numb: I was late, by the way. I was gonna tell you there was a truck.
+{did_the_nine_oclock_rule} > The truck was always Elias's idea.
+[LUIS lean]
+{stayed} > You both lean on the counter and look at the floor. It's kind of nice, actually.
+{backed_out} > You stir your coffee for way too long. He leans on the counter, and he's not really looking at you.
+{worktalk} > He nods for a while, like he's still thinking about the delivery date. Then he leans on the counter.
+{named} > He wipes his face with his sleeve, and he leans on the counter. He's not really looking at you.
+{funeral} > "There were a lot of people," he says. He leans on the counter, and you both look at the coffee machine.
+LUIS numb: There's this library book.
+LUIS numb: It was in his backpack, and it's due on Thursday.
+> He means Elias's backpack.
+LUIS confused: I keep looking at it, and I don't know what you're supposed to do. Like, do I just take it back?
+?type "Do I just take it back?" he says. What do you tell him?
+* "Keep it. Nobody's gonna ask you for it." <comfort>
+  ~ do whatever you need to do | there's no right answer | take your time with it | whatever you're comfortable with | you'll know when you're ready | just keep it | don't take it back | it's just a library book, keep it | hold on to it, nobody cares
+  = empathy 2; luis +0; +keep_it
+  LUIS confused: Okay, but like, it's due Thursday.
+  # You're probably right. But he already told you it's due on Thursday, and now he's told you again. He's going to be looking at that date all week.
+* "Wait, I can just renew it. Hang on, I'll do it right now." <fix>
+  ~ we can renew it | let me extend it for you | I'll call the library and renew it | you can keep it longer, I'll do it on my phone
+  = empathy 3, notice 2; luis +3; +renewed
+  LUIS surprised: Wait, you can do that?
+  YOU: Yeah, it gives you three more weeks. And then we can just do it again.
+  > He knows the number on Elias's library card by heart.
+  # He wasn't ready to give it back, and now he doesn't have to figure that out yet.
+* "What book is it?" <ask>
+  ~ which one is it | what's it about | tell me about it | did he like it
+  = empathy 3, notice 1; luis +3; +cranes
+  LUIS warm: It's about cranes. Like the construction kind. He's read it like thirty times, and he likes to have it in the car, so if we see one he can...
+  > He stops.
+  LUIS sad: He liked to have it in the car.
+  # He got to talk about Elias for a minute. He's going to mix up "likes" and "liked" for a long time. You don't have to say anything about it.
+* "I go right by there. I can drop it off Thursday." <act>
+  ~ I can return it for you | I'll drop it off | I could do that for you | let me take it back | you can give it to me if you want
+  = empathy 2, courage 1; luis +0; +offered
+  LUIS afraid: No!
+  > It comes out really loud.
+  LUIS embarrassed: Sorry. No, thank you. I'm just not ready to do that yet.
+  # That's more than most people offered him. He just can't hand it to anybody yet.
+--
+
+== quiet
+[music tender]
+{keep_it} > You don't have an answer for that. He looks at the floor.
+{renewed} [show coffee counter]
+{renewed} [show phone hand LUIS]
+{renewed} [hide phone]
+{renewed} > He puts his phone away. Then he looks at the floor, and he doesn't say anything else.
+{cranes} > He looks out the window for a second. There aren't any cranes. Then he looks at the floor.
+{offered} > He looks at the floor. You can hear the refrigerator.
+HOLD 10 He's gone quiet. Can you just stand here with him?
+held:
+  = calm 3, empathy 3; luis +2
+  > Somebody comes to the door with a mug, sees the two of you, and leaves.
+  LUIS tired: That's like the fourth person.
+  LUIS amused: Nobody's had any coffee today. They all come in, and they see me, and they just leave.
+  {backed_out} > You were almost number five. He knows that, and he doesn't say it.
+  {renewed} [show phone hand LUIS]
+  {renewed} > He gets his phone back out. Elias's library card is still up on the screen.
+  {renewed} LUIS amused: And he already owes them like four dollars, cause there was this whole thing with a shark book and some juice.
+  {renewed} [hide phone]
+  {cranes} LUIS thoughtful: There's a crane up by the bank right now, so I've been, like, driving the long way around.
+  {!renewed & !cranes} LUIS tired: I took Diego to school, and he just got right out of the car. And then I couldn't leave. I just sat there for like an hour.
+  {!renewed & !cranes} > Diego's his other son. He's ten.
+  # It was really quiet, and you let it be quiet. So he's the one who ended up talking.
+left:
+  = calm 1; luis -1
+  > You tell him to just take it one day at a time. He nods.
+  LUIS neutral: Yeah. That's what everybody says.
+  # It's a nice thing to say, and he's heard it for three weeks. You could've just stood there.
+--
+{credit:elias_has_it} LUIS warm: He's got that Harlow trophy on his shelf, you know. He won't let anybody touch it.
+{credit:got_raise} LUIS warm: The lady we got for my mother-in-law, she made him pancakes, like, every single day.
+
+== eleven
+{named} > He looks at the clock. It's ten to eleven, and he puts his hand flat on his shirt like he's checking that it's still there.
+{stayed} > He looks at the clock, and so do you. It's ten to eleven.
+{worktalk} > He looks at the clock. It's ten to eleven, and he gets his work face on. You've seen it a hundred times.
+{!named & !stayed & !worktalk} > He looks at the clock. It's ten to eleven.
+LUIS nervous: I've got the Harlow meeting at eleven. It's like eight people, and I haven't been in a room with that many people since, you know.
+LUIS cold: I don't wanna go home. It's really quiet there.
+? You're going to be in that meeting, too. What do you say to him?
+* "You've done a hundred of these. And I'll be right there." <minimize>
+  ~ it's just an hour | work will help | it's good to keep busy | a distraction will be good for you | you'll feel better once you're in there | maybe it'll be good for you, to get your mind off it | you can do this
+  = calm 1, empathy 1; luis -1; +distract
+  LUIS neutral: Yeah. Maybe.
+  # You meant that he can do it, and that you're with him. But he hasn't done one since Elias died, and that's what he was telling you.
+* "I can move Harlow to Monday." <fix>
+  ~ we can do it another day | let's move the meeting | I'll push it to next week | I'll reschedule harlow | let's do it monday
+  = empathy 3; luis -1; +covered
+  LUIS cold: And do what? Stand here?
+  # You'd do anything to make today easier. But he came in so he'd have something to do, and now it's on Monday.
+* "I'll do the talking. You just sit by the door." <fix>
+  ~ if you gotta walk out, I'll keep talking | I'll sit next to you, you can leave whenever | go if you need to, I've got it | you can walk out any time, I'll cover | just get up and leave if you have to | just sit by the door, and if you gotta go, go
+  = empathy 2, courage 1, notice 2; luis +3; +door
+  LUIS thoughtful: What are you gonna talk about?
+  YOU: I don't know. Shipping.
+  LUIS amused: Okay. Yeah, okay. Thank you.
+  # Now he knows he can walk out any time and nobody's going to make it weird. That's probably what gets him in there.
+* "You want me to say something to everybody first?" <ask>
+  ~ do you want me to talk to them before you go in | should I tell them to be normal | want me to warn everyone | do you want them to mention it or not | should I talk to them first
+  = empathy 2, notice 2; luis +2; +told_them
+  LUIS thoughtful: Just tell them they can talk to me like normal. Everybody keeps doing this face.
+  > He tilts his head and does the face. You've seen people do it all morning.
+  # Most of them want to get it right, and they don't know what he wants. Now you do, so you can go tell them.
+--
+
+== eyes
+[music none]
+{covered} > He doesn't say anything else about the meeting. He pours his coffee down the sink, and he never drank any of it. Then he stops in front of the machine.
+{told_them} > "But not the face," he says. He pours his coffee down the sink. He never drank any of it. Then he stops in front of the machine.
+{door} > He pours his coffee down the sink. He never drank any of it. He's almost out the door, and then he stops in front of the machine.
+{distract} > He looks at the clock again, and he pours his coffee down the sink. He never drank any of it. Then he stops in front of the machine.
+[hide coffee]
+LUIS numb: Somebody took the eyes off.
+{saw_glue} > His thumb goes right back to the glue. You saw it there when you walked in, and you didn't say anything.
+{!saw_glue} > He puts his thumb on one of the little circles of glue.
+LUIS sad: Do you know who did that?
+GUT say it was you | say you don't know | blame somebody else | buy new ones
+?key It was you, and they're in your pocket. What do you say?
+* "The cleaning people were in here on Friday." <lie>
+  ~ facilities probably did it | it was probably an accident | they clean it on fridays | must have been the cleaners | maybe the cleaners did it | it was probably the cleaning people | maybe housekeeping did it
+  = calm 1; luis +0; +lied
+  LUIS neutral: Yeah. Yeah, probably.
+  # It's true, they were. So were you. Now he thinks the eyes are in a trash bag somewhere.
+* "I've got them at my desk." <deflect>
+  ~ I know where they are | they're not gone, I'll get them | I'll bring them to you later | I can find them for you | they're in my desk
+  = candor 2, calm 1; luis +0; +at_desk
+  LUIS surprised: Wait, you do? Can I have them?
+  > You say you'll get them at lunch. They're in your pocket the whole time.
+  # That's most of the truth. Now he has to wait till lunch for something that's two feet away from him.
+* "He did the fire extinguisher, too. Come look." <deflect>
+  ~ there's still one on the stapler | he put some on other things, they're still there | look at the fire extinguisher | I know where there's another one
+  = empathy 3, notice 1; luis +3; +extinguisher
+  > He goes over and bends down to look. They're still there.
+  [LUIS laugh]
+  LUIS amused: Oh my god. I asked him if he did that one, and he looked right at me and he said no.
+  # That's something about Elias he didn't know for sure until right now. It's also how you got out of answering him.
+* "They're in my pocket." <honest>
+  ~ I did, I've got them | it was me, here | I took them off, they're right here | I have them | that was me, I'm sorry, here they are | I took them, I thought it would hurt to see them | I did it | me, I have them | sorry, that was me, I kept them
+  = candor 3, courage 3; luis +1; +gave_back
+  [show envelope hand LUIS]
+  LUIS hurt: That was you?
+  YOU: I thought it'd be easier if you didn't have to see them.
+  LUIS hurt: Everybody keeps putting his stuff away. I don't want it put away.
+  > He doesn't yell. He looks in the envelope for a long time.
+  # He's mad at you, and he gets to be. He's also got them back.
+* "I can get new ones at lunch." <fix>
+  ~ I could buy new ones | should we put some back on | I can fix that | I'll get a whole bag of them | we can put new ones back on | let me get you some more of them
+  = empathy 2; luis +0; +new_ones
+  LUIS thoughtful: No, that's okay. I mean, he's the one who did it, you know?
+  # You could buy a hundred of them. The two that he stuck on there are in your pocket, and you didn't say so.
+--
+{lied} -> cleaner
+{gave_back & !backed_out & door} -> back_on
+{gave_back & !backed_out & told_them} -> back_on
+{gave_back} -> took_them
+{at_desk} -> desk
+-> pocket
+
+== back_on
+[set breakroom day]
+[show coffee counter]
+[LUIS stand]
+{door} > Halfway through the meeting he got up and went out in the hall. You kept talking about shipping, and nobody looked at the door. He came back.
+{told_them} > He got through the whole meeting. The guy from Harlow said, "Luis, I'm really sorry about Elias," and he didn't do the face.
+[show envelope hand LUIS]
+> Now it's lunch. He's in front of the coffee machine with the envelope, and he's sticking them back on.
+LUIS thoughtful: No. He had them way closer together.
+> He moves one over.
+{cranes} > He tells you how they get those cranes all the way up there. Elias used to ask him that, and he finally looked it up.
+{renewed} > His phone buzzes. It's the library. The book's his for three more weeks.
+{offered} > He says he called the library. They told him to keep the book as long as he wants.
+{keep_it} > He says he called the library about the book. They told him to keep it as long as he wants, so you were right.
+> Somebody comes in with a mug and stops in the door. Then they come in and get their coffee.
+END He put them back on
+
+== took_them
+[set hallway day]
+[show coat hand LUIS]
+{covered} > Harlow said Monday was fine. So at eleven he's got nowhere to be, and you find him standing in the hall with his coat.
+{distract} > Twenty minutes into the meeting he got up, and everybody stopped talking and watched him go. You find him in the hall with his coat.
+{door} > Halfway through the meeting he got up and went out in the hall. You kept talking about shipping. He didn't come back in, so you go look for him.
+{told_them} > He got through the whole meeting, and nobody did the face. Now he's standing in the hall with his coat.
+LUIS tired: I'm gonna go pick up Diego early. He's gonna want these.
+> Diego's his other son. He means the googly eyes. The envelope's in his pocket.
+{cranes} > He says they'll probably put one on the crane book.
+{backed_out} LUIS neutral: Hey, thanks for coming in. This morning. I know you were gonna leave.
+END He took them home
+
+== desk
+[set office day]
+[LUIS enter]
+{door} > He got through the whole meeting. He sat by the door, and he didn't need it. At twelve on the dot he's at your desk.
+{told_them} > He got through the whole meeting, and nobody did the face. At twelve on the dot he's at your desk.
+{distract} > He left the meeting after twenty minutes. At twelve on the dot he's at your desk.
+{covered} > There's no meeting till Monday, so he's been watching the clock. At twelve on the dot he's at your desk.
+[show envelope hand]
+> You reach into your pocket, because that's where they are, and he watches you do it.
+LUIS hurt: They were in your pocket?
+YOU: I took them off on Friday. I didn't know how to tell you.
+[show envelope hand LUIS]
+> He holds out his hand, and you put them in it.
+LUIS numb: I asked you, though. Like, I just asked you.
+[hide envelope]
+{cranes} > He puts them in his shirt pocket, behind his pen. On his way back to his desk he stops at the window. There still aren't any cranes.
+{!cranes} > He puts them in his shirt pocket, behind his pen, and he keeps his hand there all the way back to his desk.
+END He had to ask you twice
+
+== pocket
+[set breakroom day]
+[LUIS stand]
+{extinguisher} [show phone hand LUIS]
+{extinguisher} > At lunch he goes back in there and takes a picture of the fire extinguisher with his phone.
+{extinguisher} [hide phone]
+{new_ones} > At lunch you buy a whole bag of googly eyes anyway. So now the new ones are in your desk, and the old ones are in your pocket.
+LUIS neutral: Hey! You doing anything fun this weekend?
+> He's been asking everybody that all afternoon. He smiles and everything.
+> On his way out, you hear him ask Bram if it was him. He says he isn't mad, he'd just really like them back. Bram says no.
+> You've still got them. You could tell him tomorrow. It won't be too late tomorrow.
+END They're still in your pocket
+
+== cleaner
+[set hallway evening]
+> It's six o'clock. That's Rosalia. She cleans the office at night, and Luis just stopped her in the hall.
+LUIS to WOMAN nervous: Hey, sorry. Did you maybe throw out some little, like, googly eyes? They were on the coffee machine.
+WOMAN to LUIS sad: No, no, I never touched those.
+> He says thank you. Then he looks down the hall at you.
+END He asked the cleaning lady

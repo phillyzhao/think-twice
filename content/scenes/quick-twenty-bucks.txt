@@ -1,0 +1,130 @@
+title: Twenty Bucks
+id: quick-twenty-bucks
+region: parietal
+role: boss
+level: 1
+minutes: 2
+quick: yes
+skills: perspective, judgment, notice
+cast: luis
+set: breakroom, day
+notes: none
+logline: Luis wants the money he lent you for pizza. You already gave it back.
+before: Luis works for you, and he's been here six years. He covered you at a team lunch when you were out of cash. You make a lot more than he does, and you both know it.
+goal: You want to do right by him, and you don't want it to get weird.
+principle: Let people pay you back
+why: When somebody's short on money, the money is only half of it. The other half is how they look to you, and that counts double when you're their boss. A favor they didn't ask for can feel like one more thing they owe.
+takeaway: Sometimes the nicest thing you can do with twenty dollars is take it.
+mission: Next time somebody pays you back, don't say "keep it." Say thanks, and take it.
+ifthen: When somebody tries to pay me back | I'll take it and say thanks
+---
+
+== start
+SPARE LUIS
+rude hurt: Wow, okay.
+huh confused: What?
+nice embarrassed: Thanks. Um, so about the money.
+ask confused: I don't know, man.
+joke amused: That's funny. But seriously, though.
+off confused: What's that got to do with the twenty?
+quiet nervous: Sorry, is this weird? This is weird.
+--
+[LUIS sit]
+[show coat right]
+LUIS embarrassed: Hey, um, this is so awkward, but do you still have that twenty from the pizza?
+> You handed it to him on Thursday, out in the parking lot. He stuck it in his coat. Now it's Wednesday, everybody gets paid on Friday, and he's having crackers for lunch.
+{far_luis} > He hasn't really been talking to you lately, so you know this was hard.
+? You're his boss, and you don't owe him anything. What do you tell him?
+* "I'll Venmo you tonight." <deflect>
+  ~ I'll get it to you tomorrow | can I pay you later | remind me on friday | I'll send it to you
+  = perspective 1, notice 0, judgment 1; luis -1; +flat
+  LUIS nervous: Oh, um, yeah, no, that's fine.
+  # You were being nice about it, and you don't even owe him. But he's eating crackers right now, and now he has to wait for it.
+* "It's in your coat, from Thursday." <inform>
+  ~ check your coat | I gave it to you in the parking lot, remember | look in your pockets | didn't you put it in your pocket
+  = perspective 2, notice 1, judgment 1; luis +0
+  > He thinks about it for a second.
+  # It's true, and you told him where to look. He still has to find out in front of his boss that he asked for nothing.
+* "Oh my god, yes. Here." <lie>
+  ~ oh yeah, here you go | sorry, I totally forgot | here's your twenty | right, hang on
+  = perspective 3, notice 2; luis +1; +gave
+  LUIS relieved: Thanks. Sorry, I really hate asking people for money.
+  # That's twenty dollars you didn't owe. But he got to ask one time and be done with it.
+* "How much do you need?" <ask>
+  ~ do you need money | do you need a loan | are you short this month | how much do you want
+  = perspective 0, notice 1; luis -1; +flat
+  LUIS embarrassed: No, no, just the twenty.
+  # You'd really give it to him, and you could be right about why he's asking. But he asked for his own money, and now he has to tell his boss he's not broke.
+--
+{gave} -> both
+
+== coat
+> He puts his hand in his coat, and there it is, all folded up.
+LUIS embarrassed: Oh my god, I'm so sorry, I forgot I even had this.
+[show money hand LUIS]
+?key His face is red, and he's got the money in his hand. What do you say?
+* "Cool, you can buy me a coffee." <joke>
+  ~ great, lunch is on you | hey, you're rich, coffee's on you | nice, free money | okay, you're buying
+  = perspective 0, judgment 1; luis -1
+  LUIS nervous: Oh. Um, yeah, okay, sure.
+  # You were kidding, and with a friend it would be funny. But you're his boss, and he's having crackers for lunch. Now he thinks he has to buy you a coffee.
+* "I do that all the time." <comfort>
+  ~ happens to me, too | I lose money in coats all winter | hey, now you're rich | everybody does that
+  = perspective 3, judgment 3; luis +2; +even
+  LUIS amused: Right? Okay, well, I guess I'm getting a real lunch.
+  # He was going to feel dumb about this all week. Now he's just a guy who found twenty bucks.
+* "Take mine, too. Get a sandwich." <fix>
+  ~ here's another twenty | let me buy you lunch | lunch is on me | here, take this, too
+  = perspective 1, judgment 0; luis -1
+  LUIS cold: I'm good, I've already got lunch.
+  # You meant it, and twenty bucks is nothing to you. That's kind of what he heard.
+* "I saw the crackers." <honest>
+  ~ I know money's tight | you don't have to explain | is everything okay at home | I know it's been a hard month
+  = perspective 0, judgment 0, notice 1; luis -2
+  LUIS embarrassed: What? No, I just like crackers.
+  # You did see them, and you're probably right. But he never told you that, and now he knows his boss is watching what he eats.
+--
+{even & flat} -> change
+{even} -> even
+-> desk
+
+== both
+> He goes to put it in his coat, and he stops. There's already a twenty in there.
+LUIS confused: Did you already pay me back?
+[show money hand LUIS]
+?key His face is red, and he's got a twenty in each hand. What do you say?
+* "Yeah, Thursday, in the parking lot." <honest>
+  ~ yeah, I gave you that on thursday | I paid you last week | I was just being nice | I figured you forgot
+  = perspective 1, judgment 1; luis -1
+  LUIS confused: Then why'd you give me another one?
+  # He asked you, and you told him the truth. But now he knows you paid him twice on purpose, and he can guess why.
+* "Did I? I don't remember." <lie>
+  ~ I don't think so | huh, that's weird | no idea, maybe | it must be yours
+  = perspective 1, judgment 1, notice 1; luis +0
+  LUIS confused: Then whose is this?
+  # You were trying to let him keep it without making a big thing of it. But now he's got twenty dollars that isn't his, and he knows it.
+* Take one back. "I thought I was going nuts." <comply>
+  ~ phew, I wasn't sure | ha, okay, thanks | oh good, I'll take that one back | I take it back and say thanks
+  = perspective 3, judgment 3; luis +2; +even
+  LUIS relieved: That was me, I forgot you gave it to me.
+  # You took it. So he doesn't owe you anything, and nobody did anybody a favor.
+* "Keep it. Lunch is on me." <fix>
+  ~ just keep it | it's yours, don't worry about it | buy yourself lunch | I don't need it back
+  = perspective 1, judgment 0; luis -1
+  LUIS cold: I'm good, I've already got lunch.
+  # You meant it, and twenty bucks is nothing to you. That's kind of what he heard.
+--
+{even} -> even
+
+== desk
+[LUIS exit]
+> He takes his crackers and goes to eat at his desk.
+END He won't ask you again
+
+== even
+{gave} LUIS warm: I guess we're even, then.
+END You're even
+
+== change
+> The next time there's pizza, he's got exact change in his hand before the box is open.
+END He brings exact change now

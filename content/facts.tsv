@@ -1,0 +1,826 @@
+# What people say about themselves and each other in all the simulations. docs/12-one-life.md says how it has to add up.
+# node scripts/facts.mjs checks it. node scripts/facts.mjs dev lists everything about Dev. When you change a simulation, change its lines here too.
+# life: main, other (the simulation says "In this one, ..." up front), or someone else (you play another person, in the same world).
+# words: they have to be in that simulation, word for word. "12-one-life" is docs/12-one-life.md.
+person	what about them	what's true	simulation	life	words
+you	after a meeting in the city	you take the train home	platform-two	main	You had a meeting in the city
+you	age	34	the-favorite	main	seven years older than you
+you	age	34	slow-down	other	both in your thirties
+you	broke your arm	in August, and the cast came off in October	every-tuesday	main	You broke your arm in August
+you	car	gray, eleven years old, and the back window won't stay up	row-f	main	It's gray.
+you	car	gray, eleven years old, and the back window won't stay up	the-dealership	main	eleven years old
+you	drink	tea	nine-years	other	What do you drink
+you	drinking	quit 140 days ago	one-drink	other	140 days
+you	eat lunch with	Farah and Bram, most days	the-new-guy	main	Farah and Bram pretty much every day
+you	eat lunch with	Livia, every week	sixty-days	other	every week
+you	family	a sister, close enough for the kids to sleep over	dont-fix-it	main	at your sister's tonight
+you	get to work	by car	exit-interview	main	car door
+you	go to your parents'	most Sundays	quick-gas-money	main	your parents' most Sundays
+you	have till Friday	$131	quick-tip-screen	other	$131
+you	high school	fifteen years ago	the-reunion	main	in fifteen years
+you	how far from your parents	half an hour	quick-bad-time	main	half an hour away
+you	how far from your parents	half an hour	quick-must-be-nice	main	half an hour away
+you	how far from your parents	half an hour	moving-mom	other	half an hour away
+you	how far from your parents	half an hour	the-house-on-alder	other	You're half an hour away
+you	how far from your parents	half an hour	the-voicemail	other	and you're thirty
+you	how you're doing	not okay since March	i-need-help	other	since March
+you	how you're doing	working till nine or ten since March, throwing up on Sundays	burnout	other	working till nine or ten since March
+you	in third grade	you drew a horse, and the teacher talked about the legs	the-compliment	main	You drew a horse
+you	in this one	it's two years ago, and you work someplace else	laid-off	other	your boss, Donna
+you	in this one	you and Sasha kept seeing each other	slow-down	other	It's your fifth date with Sasha
+you	in this one	you buy the boxes for a company	the-envelope	other	You buy supplies for your company
+you	in this one	you got laid off two years ago	the-joint-account	other	A couple of years ago you got laid off
+you	in this one	you haven't been okay for a while	i-need-help	other	it's been like this since March
+you	in this one	you just got a new job	twelve-weeks	other	I got the job!
+you	in this one	you just moved in with Jamie, who's got a nine-year-old	not-my-mom	other	You and Jamie moved in together twelve days ago
+you	in this one	you live alone in an apartment	mold	other	There's black mold growing on your bedroom ceiling
+you	in this one	you live in an apartment	upstairs	other	I'm 3B. I live right under you.
+you	in this one	you quit drinking 140 days ago	one-drink	other	you don't drink anymore
+you	in this one	you run a store, and Tunde works for you	someone-who-speaks-english	other	You run a store that sells cash registers
+you	in this one	you run an office supply store	second-day	other	by the staplers
+you	in this one	you sit next to yourself at nine	the-kid-you-were	other	That's you. You're nine.
+you	in this one	you test emergency buttons	round-it-up	other	You test the emergency buttons older people wear around their necks
+you	in this one	you work at a customer service desk	the-complaint	other	customer service desk in a big department store
+you	in this one	you work at a food pantry	two-weeks	other	You've been at the pantry for six years
+you	in this one	you work till nine or ten, and you're sick every Sunday	burnout	other	You haven't told anybody
+you	in this one	you're broke till Friday	quick-tip-screen	other	payday's Friday
+you	in this one	you're inside the simulation	opening-night	other	people who aren't real
+you	in this one	you're single	friendly	other	You haven't dated anybody since March
+you	in this one	you're single, and Sasha stopped texting	three-grey-dots	other	hasn't written back in nineteen days
+you	in this one	you're single, and you just met Sasha	second-drink	other	This is your first date
+you	in this one	you've been dating Sasha for two months	the-kind-exit	other	You came here to break up with
+you	in this one	you've been with Taylor for a year	we-should-talk	other	You and Taylor have been together for a year
+you	in this one	you've got a four-year-old, Teddy	aisle-seven	other	He's four, he's flat on his back in aisle seven
+you	in this one	you've got a temper	the-flinch	other	you slammed a door so hard that it broke
+you	in this one	you've got an old dog named Biscuit	biscuit	other	Biscuit's fourteen
+you	in this one	you've wanted to be a nurse for six years	five-more-minutes	other	I've wanted this for six years
+you	job	customer service desk in a big department store	the-complaint	other	customer service desk in a big department store
+you	job	you buy the boxes for a company	the-envelope	other	You buy supplies for your company
+you	job	you just got a new one	twelve-weeks	other	I got the job!
+you	job	you run a store that sells cash registers	someone-who-speaks-english	other	You run a store that sells cash registers
+you	job	you run an office supply store	second-day	other	you're his boss
+you	job	you test emergency buttons for older people	round-it-up	other	test the emergency buttons older people
+you	job	you want to be a nurse, for six years	five-more-minutes	other	six years
+you	job	you work at a food pantry	two-weeks	other	You've been at the pantry for six years
+you	kids	two, Cal and Dot	glorias-visit	main	two kids, Cal and Dot
+you	kids	two, Cal and Dot	hotel-bar	main	two kids, Cal and Dot
+you	kids	two, Cal and Dot	the-dishes	main	two kids, Cal and Dot
+you	kids	none	do-we-want-one	other	A kid, I mean
+you	kids	none, trying for twenty-six months	month-twenty-six	other	trying to have a baby for twenty-six months
+you	kids	Teddy, four	aisle-seven	other	He's four
+you	lives	in a house, number 47	suspicious-person	main	You live at 47
+you	lives	in an apartment	mold	other	You've been sleeping on the couch for weeks
+you	lives	in an apartment	upstairs	other	I'm 3B. I live right under you.
+you	lost a baby	in January	the-fourteenth	other	You two lost the baby in January
+you	make	$78,000	splitting-it	other	$78,000
+you	make before the bonus	$81,000	ask-for-the-money	main	You make $81,000
+you	make with the bonus	$95,000	two-offers	main	$95,000
+you	married	yes	hotel-bar	main	your wedding ring
+you	married	yes	the-favorite	main	at your wedding
+you	money	broke till Friday	quick-tip-screen	other	adding up what's left
+you	moved	twice, to Dayton and then here, both for your job	two-offers	main	We moved to Dayton for me
+you	moved here	nine years ago, when Cal was six	two-offers	main	He was six
+you	moved here	nine years ago, when Cal was six	the-dishes	main	You've lived here for nine years
+you	on Fridays	dinner at Oscar's with Dev and Thandi	the-check	main	restaurant most Fridays
+you	on Thursdays	lunch with Paige	long-sleeves	main	lunch together every Thursday
+you	on Tuesdays	you work downtown, and you take the 14 home	every-tuesday	main	work downtown
+you	on Tuesdays	you work downtown, and you take the 14 home	the-fourteen	main	You work downtown on Tuesdays, and you take the 14 home
+you	pets	none, till Remy brings home a cat	last-call	main	There's no dog
+you	pets	none, till Remy brings home a cat	quick-notice-anything	main	You don't have a cat
+you	pets	an old dog named Biscuit	biscuit	other	Biscuit's fourteen
+you	smoked	for twelve years, and quit	the-vape	main	twelve years
+you	temper	broke a door in March	the-flinch	other	you broke the door
+you	the boat	you built one when you were eighteen, before you met Remy	hotel-bar	main	when you were eighteen
+you	the check at Oscar's	okay, you don't look at the check anymore	the-check	main	don't really look at the check anymore
+you	the emergency fund	$312, and it's supposed to be $852	twenty-minutes	main	It's supposed to say $852
+you	the guitar	haven't played in ten years	before-them	main	haven't really played in ten years
+you	the house	has a mortgage	the-notification	main	You two have a mortgage
+you	the house	has a mortgage	the-kid-you-were	other	a job and a mortgage
+you	the kids' college money	$19,000	plan-b	main	nineteen thousand dollars put away for the kids' college
+you	the money for a new car	$4,000	the-loan	main	four thousand dollars put away for a new car
+you	the piano	played till you were fourteen	the-piano	main	You quit at fourteen
+you	the spelling bee	fourth grade, and you cried into the microphone	the-kid-you-were	other	necessary
+you	the train	for years, and you used to take it to work	man-on-the-train	main	You've been riding this train for years
+you	the train	for years, and you used to take it to work	room-14	main	on the train, back when you took it to work
+you	two years ago	working for Gwen, with Luis on your team	ask-for-the-money	main	your manager for three years
+you	two years ago	got laid off, and looked for a job for six months	the-joint-account	other	A couple of years ago you got laid off
+you	two years ago	got laid off, and your boss was Donna	laid-off	other	You lost your job today
+you	when your car's in the shop	you take the bus	quick-bus-stop	main	Your car's in the shop, so you've been taking the bus to work
+you	with	Jamie, who has Ivy	not-my-mom	other	You and Jamie moved in together
+you	with	nobody since March	friendly	other	since March
+you	with	nobody, Sasha stopped texting	three-grey-dots	other	You went on five dates
+you	with	Taylor, for a year	we-should-talk	other	together for a year
+you	with	Sasha	second-drink	other	This is your first date
+you	with	Sasha	slow-down	other	It's your fifth date with Sasha
+you	with	Sasha	the-kind-exit	other	You came here to break up with
+you	your left blinker	was out	red-light	main	your left blinker's out
+you	your side	hurts since August, and it's gallstones	its-probably-stress	main	You say August
+you	your train stop	the last one on the line	man-on-the-train	main	at the very end of the line
+you	first week there	ate in your car	the-new-guy	main	You ate in your car
+you and Remy	first	you asked {him} outside a laundromat	the-talk	main	outside a laundromat
+you and Remy	how it's going	Remy had an affair	after	other	having an affair
+you and Remy	how it's going	splitting up	telling-the-kids	other	We're splitting up
+you and Remy	how it's going	you fight a lot	through-the-wall	other	your parents are having a fight
+you and Remy	in this one	no kids, and you're trying for one	month-twenty-six	other	trying to have a baby for twenty-six months
+you and Remy	in this one	Remy had an affair, and told you ten days ago	after	other	been having an affair
+you and Remy	in this one	you don't have kids, and you don't talk about it	do-we-want-one	other	one of you changes the subject
+you and Remy	in this one	you fight a lot	through-the-wall	other	They always turn it on at night
+you and Remy	in this one	you lost a baby in January	the-fourteenth	other	You two lost the baby in January
+you and Remy	in this one	you're just moving in together	splitting-it	other	It's moving day for you and Remy
+you and Remy	in this one	you're splitting up	telling-the-kids	other	We're splitting up
+you and Remy	together for	a long time	hotel-bar	main	together a long time
+you and Remy	together for	a long time	separate-sides	main	together a long time
+you and Remy	together for	a long time	the-notification	main	together a long time
+you and Remy	together for	six years	do-we-want-one	other	together six years
+you and Remy	together for	two years	splitting-it	other	together for two years
+Ainsley	who she is	a girl in Dot's grade, who used to be her best friend	the-other-mom	main	used to be my best friend
+Amina	who she is	from Toledo, with the fish	the-fourteen	main	I'm from Toledo
+Anselm	started	that Monday	the-new-guy	main	Anselm started on Monday
+Arthur	age	seventy-four	the-call	main	seventy-four
+Arthur	alive	yes, till "The Call"	glorias-visit	main	Arthur's home by himself
+Arthur	alive	yes, till "The Call"	the-call	main	My dad died
+Arthur	alive	died two years ago, in the hospital	what-you-said	other	Two years ago
+Arthur	alive	yes, till "The Call"	laid-off	other	Is it my dad?
+Arthur	died	in the garage, with the radio on	the-call	main	The radio was still on
+Arthur	died	in the garage, with the radio on	week-five	main	died five weeks ago
+Arthur	in this one	he died two years ago	what-you-said	other	when {his} dad was dying
+Arthur	made	the worst pickles in Ohio	week-five	main	the worst pickles in Ohio
+Arthur	was	a mailman for thirty-one years	the-call	main	used to be a mailman
+Arthur	was	a mailman for thirty-one years	parent-teacher-night	someone else	Your dad was a mailman
+Arthur	was	a mailman for thirty-one years	splitting-it	other	mailman for thirty-one years
+Arthur	you all went to see him	two weeks before he died	the-call	main	two weeks ago
+Aunt Carol	alive	yes	the-eulogy	other	Your Aunt Carol's
+Aunt Carol	turned	sixty	table-six	main	aunt Carol's sixtieth birthday
+Aunt Carol	who she is	Ray's wife	pass-the-potatoes	main	Carol's his wife
+Aunt Carol	who she is	Ray's wife	the-form	other	Ray's wife
+Bell's	what they do	a grocery chain with three hundred stores	farah-resigns	main	a grocery chain with three hundred stores
+Bettina	did his books for	eleven years	between-them	main	eleven years
+Bettina	lives	in her own place, after her sister's	you-know-no-one	main	lived at her sister's since the divorce
+Bettina	fish	named after Oscar	you-know-no-one	main	a fish named Oscar
+Bram	did it to Luis	in March	bram-did-it-again	main	to Luis in March
+Bram	from	Belgium	where-are-you-from	main	from Belgium
+Bram	from	Belgium	the-only-one	someone else	Bram's from Belgium
+Bram	gets to work	at 7:40	the-nine-oclock-rule	main	I'm here at seven-forty
+Bram	in this one	he works for you	letting-someone-go	other	Bram's worked for you for five years
+Bram	in this one	he works for you, at a small office	the-resumes	other	you and Bram picked
+Bram	makes	$94,000	ask-for-the-money	main	Bram makes $94,000
+Bram	married	divorced, and his ex has the kids during the week	the-nine-oclock-rule	main	My ex has the kids during the week now
+Bram	on Tuesdays	leaves at four, says it's the dentist, and it's hockey	the-prayer-room	main	He goes to the dentist every Tuesday
+Bram	son	Lukas, nine, a goalie	letting-someone-go	other	Lukas is his son
+Bram	the blue boxes	September second	you-were-wrong	main	September second
+Bram	to you	has the same job as you, and his team sits next to yours	ask-for-the-money	main	for the same job
+Bram	to you	has the same job as you, and his team sits next to yours	bram-did-it-again	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	culture-fit	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	farah-resigns	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	luis-is-slipping	main	team next to yours
+Bram	to you	has the same job as you, and his team sits next to yours	reply-all	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	the-nine-oclock-rule	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	the-prayer-room	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	the-quiet-one	main	same job
+Bram	to you	has the same job as you, and his team sits next to yours	the-town-hall	other	team next to yours
+Bram	to you	works for you	letting-someone-go	other	Bram's worked for you for five years
+Bram	to you	works for you	the-resumes	other	you and Bram picked
+Bram	to you	has the same job as you, and his team sits next to yours	burnout	other	He's got the same job as me
+Bram	to you	has the same job as you, and his team sits next to yours	one-drink	other	got the same job as you
+Cal	age	15	before-them	main	Cal, who's 15
+Cal	age	15	cal-tells-you	main	He's 15
+Cal	age	15	i-hate-you	main	He's 15
+Cal	age	15	i-told-you-already	main	he's 15
+Cal	age	15	its-me-grandma	main	is 15
+Cal	age	15	phone-at-dinner	main	He's fifteen
+Cal	age	15	quick-heres-fine	main	He's 15 now
+Cal	age	15	robin	main	He's 15
+Cal	age	15	the-call	main	fifteen-year-old
+Cal	age	15	the-chores-strike	main	he's fifteen
+Cal	age	15	the-drive-home	main	He's 15
+Cal	age	15	the-group-chat	main	He's 15
+Cal	age	15	the-piano	main	He's 15
+Cal	age	15	the-talk	main	He's 15
+Cal	age	15	the-vape	main	He's 15
+Cal	age	15	two-offers	main	He's fifteen
+Cal	age	15	where-did-you-hear-that	main	He's 15
+Cal	age	15	cal-fifteen	someone else	You're 15
+Cal	age	13	laid-off	other	Cal, who's 13
+Cal	age	15	after	other	Cal, who's 15
+Cal	age	15	nine-years	other	he's fifteen
+Cal	age	15	telling-the-kids	other	Cal's 15
+Cal	age	15	the-scale	other	He's 15
+Cal	age	15	through-the-wall	other	he's fifteen
+Cal	age	starts college in August	the-house-on-alder	other	Cal starts college in August
+Cal	age	15	nico-2am	main	He's fifteen
+Cal	birthday	March third	denied	main	I have March third
+Cal	broke his wrist	in September	denied	main	Cal broke his wrist at practice in September
+Cal	calls Mom	Linda, since he was four	its-me-grandma	main	since he was four
+Cal	coach	you emailed him in sixth grade, four years ago	the-drive-home	main	sixth grade
+Cal	friends at your house	Mateo, a bunch of times, and nobody new all year	cal-tells-you	main	bunch of times
+Cal	friends at your house	Mateo, a bunch of times, and nobody new all year	robin	main	new home all year
+Cal	how he's doing	skipping lunch for weeks	the-scale	other	skipping lunch for weeks
+Cal	in this one	he's been skipping lunch	the-scale	other	he hasn't bought lunch since the first week of school
+Cal	lunch	by himself by the wrestling room	the-drive-home	main	Cal doesn't wrestle
+Cal	piano	every Thursday with Mrs. Abelard since he was seven	the-piano	main	every Thursday since he was seven
+Cal	sport	cross-country	cal-tells-you	main	From cross-country
+Cal	sport	cross-country	i-told-you-already	main	He runs cross-country
+Captain	who he is	Dot's stuffed octopus	bedtime-round-four	main	Captain, her stuffed octopus
+Captain	who he is	Dot's stuffed octopus	dot-hit-someone	main	Captain's her stuffed octopus
+Captain	who he is	Dot's stuffed octopus	the-lie	main	Captain, her stuffed octopus
+Colin	job	a programmer	the-raise-pool	main	Emiko and Colin are your two programmers
+Colin	makes	$94,000	the-raise-pool	main	Colin makes $94,000
+Corey	who he is	Thandi's client, nineteen, got six years	shes-fine	main	six years
+Curtis	who he is	the man on the train who was number nine	man-on-the-train	main	says CURTIS
+Dad	age	72	bedtime-round-four	main	He's seventy-two
+Dad	age	72	before-you-were-born	main	Your dad's 72
+Dad	age	72	the-keys	main	Your dad's 72
+Dad	alive	dead	clearing-the-house	other	Your dad died a few years ago
+Dad	alive	dead	mom-asks-who-you-are	other	Your dad's gone
+Dad	alive	dead	moving-mom	other	Your father's gonna do those
+Dad	alive	dead	the-eulogy	other	Your dad died last week
+Dad	alive	dead	the-house-on-alder	other	Your dad died last month
+Dad	alive	dead	the-voicemail	other	He died two years ago
+Dad	brother	Dennis, who died at fourteen, and nobody ever talked about him	before-you-were-born	main	he's never said he had a brother
+Dad	coffee	two sugars, no milk	visiting-hours	other	Two sugars, no milk
+Dad	drank	three beers every night when you were kids	nico-drinks	main	three beers every single night
+Dad	drank	a lot	nine-years	other	Your dad used to drink a lot
+Dad	drives	a truck	the-keys	main	the keys to his truck
+Dad	driving	for fifty-six years, since he was sixteen	the-keys	main	driving for fifty-six years
+Dad	eyes	has to go to the eye doctor	quick-must-be-nice	main	eye doctor
+Dad	in this one	both your parents are gone	the-house-on-alder	other	Your dad died last month
+Dad	in this one	he died two years ago	the-voicemail	other	He died two years ago
+Dad	in this one	he walked out nine years ago	nine-years	other	Nine years ago he walked out on your mom
+Dad	in this one	he was cruel to all of you, and he just died	the-eulogy	other	He was cruel to you and your brother and sister
+Dad	in this one	he's gone, and Mom's got pneumonia	the-form	other	Your mom has dementia, and now she's got pneumonia
+Dad	in this one	he's gone, and Mom's in a home	mom-asks-who-you-are	other	Your dad's gone
+Dad	in this one	he's gone, and Mom's in a home	visiting-hours	other	You're Mom, and you have dementia
+Dad	in this one	he's gone, and Mom's memory is bad	moving-mom	other	your father's gonna do those
+Dad	lives	he walked out nine years ago	nine-years	other	Nine years ago he walked out
+Dad	on Tuesdays	the hardware store, Lenny's	the-keys	main	I go on Tuesdays
+Dad	the house	paid off in ninety-four	double-or-nothing	other	paid this house off in ninety-four
+Dad	was	an electrician for forty years	before-you-were-born	main	an electrician for forty years
+Dad	was	an electrician for forty years	quick-gas-money	main	an electrician for forty years
+Dad	was	an electrician for forty years	the-keys	main	an electrician for forty years
+Dad	was	an electrician for forty years	double-or-nothing	other	an electrician for forty years
+Dad	was	an electrician for forty years	the-eulogy	other	an electrician for forty years
+Dale	sells you boxes for	four years	the-envelope	other	four years
+Wendy	who she is	works in the office at Remy's school	week-five	main	Wendy at the front desk
+Wendy	who she is	works in the office at Remy's school	the-lump	other	not Wendy from the office
+Dennis	would be	sixty-nine	before-you-were-born	main	He'd be sixty-nine
+Desmond	age	twelve	the-dishes	main	He's twelve
+Desmond	age	twelve	the-dishes-again	someone else	He's twelve
+Desmond	who he is	a boy in Remy's science club	the-dishes	main	science club
+Dev	family	a sister with three kids, his mom, and an uncle	before-them	main	My sister's got three kids
+Dev	family	a sister with three kids, his mom, and an uncle	plan-b	main	my mom and my uncle
+Dev	his mom and his uncle	hadn't talked in six years, till he made them open a padlock	plan-b	main	hadn't talked in six years
+Dev	fights	never been in one	last-call	main	never been in a fight
+Dev	just the two of you	for the first time in months	before-them	main	first time in months
+Dev	out of work	since the spring	quick-haircut	main	since the spring
+Dev	pets	a cat, now at his sister's	dev-isnt-joking	main	My sister's got the cat now
+Dev	has	the spare key to your house, since you moved in	dev-isnt-joking	main	the spare key to your house
+Dev	the guitar	had it since high school	dev-isnt-joking	main	since high school
+Dev	to you	your oldest friend, since eighth grade	bedtime-round-four	main	Dev's your oldest friend
+Dev	to you	your oldest friend, since eighth grade	before-them	main	Dev, your oldest friend
+Dev	to you	your oldest friend, since eighth grade	dev-isnt-joking	main	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	highlight-reel	main	oldest friend
+Dev	to you	your oldest friend, since eighth grade	last-call	main	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	plan-b	main	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	quick-haircut	main	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	you-hurt-me	main	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	four-a-m	other	Dev's your oldest friend
+Dev	to you	your oldest friend, since eighth grade	nobody-came	other	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	opening-night	other	oldest friend
+Dev	to you	your oldest friend, since eighth grade	splitting-it	other	Dev's your oldest friend
+Dev	to you	your oldest friend, since eighth grade	the-flinch	other	Dev's your oldest friend
+Dev	to you	your oldest friend, since eighth grade	three-grey-dots	other	since eighth grade
+Dev	to you	your oldest friend, since eighth grade	we-should-talk	other	Dev, your oldest friend
+Dev	went to	your high school	the-reunion	main	Your friend Dev went here too
+Dev	worked at that place for	nine years	plan-b	main	nine years
+Dev	you see him	most Fridays, at Oscar's	the-check	main	restaurant most Fridays
+Diego	age	ten	first-day-back	main	He's ten
+Diego	age	ten	the-nine-oclock-rule	main	His son's ten
+Dolores	who she is	accounting, twenty-six years	gwens-door	other	twenty-six years
+Dot	age	seven	bedtime-round-four	main	she's seven
+Dot	age	seven	before-them	main	Dot, who's 7
+Dot	age	seven	dot-hit-someone	main	She's seven
+Dot	age	seven	fourth-of-july	main	She's seven
+Dot	age	seven	glorias-visit	main	She's seven!
+Dot	age	seven	highlight-reel	main	I eat dinner with a seven-year-old
+Dot	age	seven	homework-war	main	she's seven
+Dot	age	seven	its-probably-stress	main	She's seven
+Dot	age	seven	nine-nothing	main	she's seven
+Dot	age	seven	phone-at-dinner	main	is seven
+Dot	age	seven	public-comment	main	She's seven
+Dot	age	seven	she-didnt-tell-you	main	she's seven
+Dot	age	seven	the-call	main	She's seven
+Dot	age	seven	the-cartwheel	main	she's seven
+Dot	age	seven	the-chores-strike	main	she's seven
+Dot	age	seven	the-dealership	main	Dot's seven
+Dot	age	seven	the-dishes	main	She's seven
+Dot	age	seven	the-dose	main	She's seven
+Dot	age	seven	the-keys	main	She's seven
+Dot	age	seven	the-lie	main	she's seven
+Dot	age	seven	the-nightmare	main	she's seven
+Dot	age	seven	the-other-mom	main	Your daughter's seven
+Dot	age	seven	the-rest-of-the-week	main	she's seven
+Dot	age	seven	the-street	main	she's seven
+Dot	age	seven	three-twelve	main	She's seven
+Dot	age	seven	you-said-maybe	main	she's seven
+Dot	age	seven	cal-fifteen	someone else	Dot, who's seven
+Dot	age	eleven weeks	four-a-m	other	Dot's eleven weeks old
+Dot	age	five	laid-off	other	Dot, who's 5
+Dot	age	seven	after	other	Dot, who's 7
+Dot	age	seven	biscuit	other	she's seven now
+Dot	age	seven	her-other-mother	other	your seven-year-old
+Dot	age	seven	nine-years	other	She's seven
+Dot	age	seven	telling-the-kids	other	Dot's 7
+Dot	age	seven	the-flinch	other	She's seven
+Dot	age	seven	through-the-wall	other	You're seven
+Dot	age	six weeks	night-shift	other	having a six-week-old
+Dot	asthma	yes, she's got an inhaler	glorias-visit	main	Dot has asthma
+Dot	born to	Jolene, who was nineteen, and you adopted her	her-other-mother	other	she's always known she's adopted
+Dot	grade	second	dot-hit-someone	main	she's in second grade
+Dot	grade	second	fidget	other	Dot's in second grade
+Dot	in this one	it's last May, and she's turning seven	nobody-came	other	It's your daughter's birthday party
+Dot	in this one	she gets in trouble at school all the time	fidget	other	hers has been on red seven times this month
+Dot	in this one	she's a baby	four-a-m	other	Dot's eleven weeks old
+Dot	in this one	she's a baby	night-shift	other	having a six-week-old
+Dot	in this one	you adopted her	her-other-mother	other	she's always known she's adopted
+Dot	shoes	a one	the-dishes	main	It's a one
+Dot	sitting still	can't sit still, and only her doctor can find out why	fidget	other	got up twenty-two times before lunch
+Dot	spelling tests	every Friday, and under eight means no tablet since September	she-didnt-tell-you	main	under eight
+Dot	sport	soccer, her first year	nine-nothing	main	her first year playing soccer
+Dot	the fish	she got it last year, and you feed it	the-chores-strike	main	She's already got a fish
+Dot	the fish	she got it last year, and you feed it	the-lie	main	the fish, and something she said
+Dot	the fish	she got it last year, and you feed it	you-said-maybe	main	begged you for a fish
+Dot	washed	your phone, and Cal's	quick-are-you-mad	main	so, um, I washed it
+Dot	weighs	44 pounds	the-dose	main	44 pounds
+Dot	weighs	44 pounds	the-street	main	you weigh forty-four pounds
+Dr. Amsel	who she is	a doctor at the hospital	the-interpreter	someone else	Dr. Amsel
+Dr. Amsel	who she is	a doctor at the hospital	the-form	other	Dr. Amsel's smiling
+Doreen	who she is	the lady across the street from your dad	double-or-nothing	other	It's Doreen, across the street
+Elias	age	six	credit	main	He's six
+Elias	age	six	first-day-back	main	He was six
+Elias	age	six	luis-is-slipping	main	Elias, who's six
+Elias	age	six	the-nine-oclock-rule	main	He's six
+Elias	alive	yes, till "First Day Back"	first-day-back	main	his youngest, Elias, died
+Elias	the googly eyes	August	first-day-back	main	In August his son Elias stuck googly eyes
+Elias	the googly eyes	August	the-nine-oclock-rule	main	In August his youngest, Elias
+Emiko	age	25	quick-can-we-talk	main	She's twenty-five
+Emiko	age	25	weekend-four	main	Emiko's 25
+Emiko	age	25	where-are-you-from	main	She's 25
+Emiko	age	25	the-hand	someone else	You're 25
+Emiko	age when she started	24	the-raise-pool	main	She was twenty-four
+Emiko	before this job	had another job	quick-can-we-talk	main	this is only her second job
+Emiko	before this job	had another job	the-raise-pool	main	her last job
+Emiko	family	a sister	the-hand	someone else	Call your sister
+Emiko	from	Columbus	exit-interview	main	Um, Columbus
+Emiko	from	Columbus	where-are-you-from	main	I'm from Columbus
+Emiko	grandparents	from Japan	where-are-you-from	main	my grandparents are from Japan
+Emiko	job	a programmer	the-raise-pool	main	Emiko and Colin are your two programmers
+Emiko	makes	$82,000	the-raise-pool	main	Emiko makes $82,000
+Emiko	makes more than you	yes, all the programmers do	the-raise-pool	main	they both make more than you do
+Emiko	on Thursdays	bowling with five retired guys	where-are-you-from	main	It's on Thursdays
+Emiko	on your team	the youngest and the newest	exit-interview	main	Emiko's the youngest one on your team
+Emiko	on your team	the youngest and the newest	quick-can-we-talk	main	the newest person on your team
+Emiko	on your team	the youngest and the newest	the-quiet-one	main	the newest person on your team
+Emiko	parents	met at Ohio State, and still live in Columbus, eight hours away	where-are-you-from	main	eight hours
+Emiko	pays for	her grandma's nursing home	the-reorg	other	her grandma's nursing home
+Emiko	started	last fall, a couple of months before she says "Columbus"	everyone-saw	main	about eight months
+Emiko	started	last fall, a couple of months before she says "Columbus"	the-raise-pool	main	fourteen months ago
+Emiko	started	last fall, a couple of months before she says "Columbus"	weekend-four	main	months ago
+Emiko	started	last fall, a couple of months before she says "Columbus"	where-are-you-from	main	a couple of months ago
+Emiko	started	last fall, a couple of months before she says "Columbus"	the-hand	someone else	at this company for a year
+Emiko	started	last fall, a couple of months before she says "Columbus"	the-reorg	other	Emiko's been here for one
+Emiko	the dog	Murray, her parents' dog	where-are-you-from	main	That's Murray
+Emiko	the old notes	read them when she started	you-were-wrong	main	I read all the old notes when I started
+Farah	age	29	the-only-one	someone else	You're 29
+Farah	drinks	no, ginger ale	the-only-one	someone else	she doesn't drink
+Farah	family	a sister	the-only-one	someone else	call your sister
+Farah	family	a sister	the-town-hall	other	Can I tell my sister?
+Farah	on Fridays at one	at the mosque	the-only-one	someone else	Fridays at one, I'm at the mosque
+Farah	on your team	the best one	your-review	main	Farah's the best person on it
+Farah	on your team	the best one	the-town-hall	other	She's the best person you've got
+Farah	prays at work	at one, upstairs on four before she got the room	the-prayer-room	main	using the stairwell up on four
+Farah	religion	Muslim, the only one at the company	the-only-one	someone else	the only Muslim person at your company
+Farah	takes care of	Bell's	farah-resigns	main	She takes care of Bell's
+Farah	the card reader	pitched it in July, on slide five you said "Who even loses their internet?"	farah-resigns	main	that card reader she built last summer
+Farah	the card reader	pitched it in July, on slide five you said "Who even loses their internet?"	you-were-wrong	main	pitched you that in July
+Farah	the man at the trade show	last May	exit-interview	main	It was last May
+Farah	the new card reader	she's got till the summer	you-were-wrong	main	she gets until the summer
+Farah	the other job	they emailed her in April, after the offsite	farah-resigns	main	They emailed me in April
+Farah	with you for	three years in part 1, four years in part 4	farah-resigns	main	four years
+Farah	with you for	three years in part 1, four years in part 4	quick-coffee-name	main	three years
+Farah	with you for	three years in part 1, four years in part 4	the-prayer-room	main	three years
+Farah	works for you	yes, till "Farah Resigns"	exit-interview	main	Farah used to be on your team
+Garrett	at the bar with you for	twenty-two years	the-old-friend	main	twenty-two years
+Garrett	kids	Josie, eight, with asthma	the-old-friend	main	Josie's his daughter, and she's eight
+Garrett	known you for	twenty-two years	the-old-friend	main	twenty-two years
+Garrett	who he is	an old friend, and you meet the first Saturday of the month	the-old-friend	main	first Saturday of the month
+Gloria	calls	every Sunday	cal-tells-you	main	calls every Sunday
+Gloria	lives	a flight away, eight hours by car	glorias-visit	main	She flew in on Friday
+Gloria	lives	a flight away, eight hours by car	the-call	main	It's like eight hours
+Gloria	lives	a flight away, eight hours by car	you-said-maybe	main	Grandma Gloria flies in
+Gloria	married to Arthur for	forty-one years	glorias-visit	main	Forty-one years
+Gloria	visited	in February, before Arthur died	glorias-visit	main	It's February
+Gloria	when you're working hard	sends soup	the-tab-you-left-open	main	she's making you soup
+Gus	who he is	Dad's friend from the hardware store	the-keys	main	Gus is already out front
+Gwen	age	52	quick-can-we-talk	main	turns fifty-three on Friday
+Gwen	age	52	gwens-door	other	You're 52
+Gwen	family	a sister	eleven-minutes	main	My sister's stuck
+Gwen	mom	alive, and has one of the buttons	round-it-up	other	My mom actually has one of these
+Gwen	people say	she's cold	the-compliment	main	people find her cold
+Gwen	the elevator	Hollis, when she was thirty-four	the-hand	someone else	I was thirty-four
+Gwen	to you	your boss	bram-did-it-again	main	Gwen's your boss, and Bram's
+Gwen	to you	your boss	culture-fit	main	Gwen, your boss
+Gwen	to you	your boss	good-news	main	your boss, Gwen
+Gwen	to you	your boss	highlight-reel	main	Text Gwen, your boss
+Gwen	to you	your boss	luis-is-slipping	main	Your boss, Gwen
+Gwen	to you	your boss	phone-at-dinner	main	Gwen, your boss
+Gwen	to you	your boss	quick-wrong-chat	main	Gwen's your manager
+Gwen	to you	your boss	the-compliment	main	You work for Gwen
+Gwen	to you	your boss	the-nine-oclock-rule	main	Gwen's your boss
+Gwen	to you	your boss	the-quiet-one	main	your boss, Gwen
+Gwen	to you	your boss	the-raise-pool	main	Gwen, your boss
+Gwen	to you	your boss	the-rest-of-the-week	main	It's Gwen, your boss
+Gwen	to you	your boss	three-twelve	main	your boss, Gwen
+Gwen	to you	your boss	you-were-wrong	main	Gwen's your boss
+Gwen	to you	your boss	the-hand	someone else	She's your boss's boss
+Gwen	to you	your boss	the-only-one	someone else	Gwen, your boss's boss
+Gwen	to you	your boss	burnout	other	Your boss, Gwen
+Gwen	to you	your boss	the-town-hall	other	She's your boss
+Gwen	to you	your boss	the-dishes	main	Gwen, your boss
+Gwen	with the company for	twenty-one years	the-raise-pool	main	This was back in two thousand nine
+Gwen	with the company for	twenty-one years	the-hand	someone else	twenty-one years
+Gwen	with the company for	twenty-one years	gwens-door	other	twenty-one years
+Gwen	your boss for	three years	ask-for-the-money	main	three years
+Gwen	your boss for	four years	round-it-up	other	four years
+Gwen	mom's surgery	you remembered it	the-compliment	main	her mom's surgery
+Gwen	people say	she's cold	your-review	main	It said I'm cold
+Harlow	how far	four hours each way	credit	main	four hours each way
+Harlow	spends a year	four million dollars	the-prayer-room	main	four million dollars
+Harlow	the meetings	you run them alone from May	ask-for-the-money	main	by yourself since May
+Harlow	to your company	the biggest customer	credit	main	They're your biggest customer
+Harlow	to your company	the biggest customer	culture-fit	main	Harlow's your biggest customer
+Harlow	to your company	the biggest customer	luis-is-slipping	main	your biggest customer
+Harlow	to your company	the biggest customer	quick-bad-time	main	biggest customer
+Harlow	to your company	the biggest customer	reply-all	main	biggest customer
+Harlow	to your company	the biggest customer	the-compliment	main	biggest customer
+Harlow	to your company	the biggest customer	the-prayer-room	main	Harlow's your biggest customer
+Harlow	to your company	the biggest customer	weekend-four	main	Harlow's your biggest customer
+Harlow	to your company	the biggest customer	where-are-you-from	main	your biggest customer
+Harlow	to your company	the biggest customer	the-hand	someone else	your biggest customer, Harlow
+Harlow	to your company	the biggest customer	letting-someone-go	other	Harlow, your biggest customer
+Harlow	to your company	the biggest customer	one-drink	other	Harlow's your biggest customer
+Harlow	to your company	the biggest customer	sixty-days	other	Harlow's your biggest customer
+Harlow	to your company	the biggest customer	the-hotline	other	Harlow, your biggest customer
+Harlow	to your company	the biggest customer	the-reorg	other	That's your biggest customer
+Harlow	what they do	build warehouses	luis-is-slipping	main	They build warehouses
+Harlow	what they do	run apartments for older people	round-it-up	other	They run apartments for older people
+Hollis	assistant	Marjorie	the-hotline	other	His assistant, Marjorie
+Hollis	calls Luis	Louie	credit	main	Hollis has called him Louie for six years
+Hollis	fired somebody	last year, the same night	eleven-minutes	main	same night
+Hollis	granddaughter	six	everyone-saw	main	She's six
+Hollis	has	a boat	the-new-guy	main	talked about his boat
+Hollis	has	a boat	the-hand	someone else	about his boat
+Hollis	has	a boat	the-hotline	other	tells you about the boat
+Hollis	job	runs the whole department	bram-did-it-again	main	Hollis runs the whole department
+Hollis	job	runs the whole department	reply-all	main	runs the department
+Hollis	job	runs the whole department	the-town-hall	other	runs the whole place
+Hollis	kids	a daughter who got married	the-hotline	other	his daughter's wedding
+Hollis	married	has a wife, and an ex-wife	quick-hot-mic	main	My ex-wife bought me this tie
+Hollis	married	has a wife, and an ex-wife	one-drink	other	My wife does it all the time
+Hollis	to Gwen	her boss	farah-resigns	main	Hollis is Gwen's boss
+Hollis	to Gwen	her boss	luis-is-slipping	main	Hollis is her boss
+Hollis	to Gwen	her boss	weekend-four	main	Hollis is her boss
+Hollis	to Gwen	her boss	you-were-wrong	main	Hollis is hers
+Hollis	to Gwen	her boss	gwens-door	other	your boss, Hollis
+Hollis	to Gwen	her boss	round-it-up	other	It says HOLLIS. That's her boss.
+Hollis	to you	your boss's boss	credit	main	He's your boss's boss
+Hollis	to you	your boss's boss	eleven-minutes	main	Hollis, your boss's boss
+Hollis	to you	your boss's boss	everyone-saw	main	boss's boss
+Hollis	to you	your boss's boss	quick-coffee-name	main	Hollis, your boss's boss
+Hollis	to you	your boss's boss	quick-hot-mic	main	boss's boss
+Hollis	to you	your boss's boss	the-new-guy	main	boss's boss
+Hollis	to you	your boss's boss	one-drink	other	He's your boss's boss
+Hollis	to you	your boss's boss	the-hotline	other	boss's boss
+Ines	job	plans routes for four hundred trucks	elevator-out	someone else	four hundred delivery trucks
+Jess	who she is	Remy's best friend since college	month-twenty-six	other	Remy's best friend since college
+Jo	last Fourth of July	went to three movies in a row, because you can't hear anything in there	fourth-of-july	main	I went to the movies
+Jo	who she is	a friend from college, nine years in the army, home for two	fourth-of-july	main	nine years
+Jonah	parents	split up during Cal 2	i-hate-you	main	His dad's packing right now
+Jonah	parents	split up during Cal 2	cal-fifteen	someone else	dad moved out last month
+Jonah	who he is	Cal's friend since second grade	i-hate-you	main	friend since second grade
+Jonah	who he is	Cal's friend since second grade	the-piano	main	Jonah's his friend
+Joy	who she is	Mom's nurse at the home	mom-asks-who-you-are	other	mom's nurse
+Joy	who she is	Mom's nurse at the home	visiting-hours	other	Joy's your nurse
+Kayla	age	22, five years later, and she's moving in with her boyfriend	visiting-hours	other	She's twenty-two
+June	who she is	you met on the train you used to take to work	room-14	main	You met June on the train
+Kit	who it is	the art teacher at Remy's school	the-notification	main	the art teacher
+Leonard	who he is	table nine, every Thursday for nine years	table-nine	main	every Thursday for like nine years
+Linh	age	14	the-interpreter	someone else	You're 14
+Lisbon	when	years ago, when you and Remy were broken up for a few months	you-hurt-me	main	when you and Remy were broken up
+Livia	from	Brazil, here nine years	sixty-days	other	here nine years
+Livia	job	an engineer on Bram's team	sixty-days	other	Bram's team
+Livia	made	the printers stop jamming in the cold	sixty-days	other	the printers used to jam every time it got cold
+Luis	allergies	takes pills for them in June	luis-is-slipping	main	for his allergies
+Luis	car	a minivan	credit	main	in his minivan
+Luis	kids	three: a daughter, Diego, Elias	luis-is-slipping	main	his daughter, his son Diego, and Elias
+Luis	kids	three: a daughter, Diego, Elias	the-nine-oclock-rule	main	It's my middle kid
+Luis	kids	three: a daughter, Diego, Elias	the-reorg	other	their three kids
+Luis	makes	a lot less than you	quick-twenty-bucks	main	You make a lot more than he does
+Luis	mother-in-law	has dementia, lives with them since March	credit	main	since March
+Luis	mother-in-law	has dementia, lives with them since March	first-day-back	main	The lady we got for my mother-in-law
+Luis	mother-in-law	has dementia, lives with them since March	luis-is-slipping	main	moved in with us in March
+Luis	mother-in-law	has dementia, lives with them since March	the-nine-oclock-rule	main	She got out of the house
+Luis	takes care of	Harlow	luis-is-slipping	main	takes care of Harlow
+Luis	takes care of	Harlow	the-reorg	other	Luis has run Harlow by himself for six years
+Luis	the invoices	by hand since April	luis-is-slipping	main	by hand since April
+Luis	the raise	he's been asking for a year	credit	main	asking for a raise for a year
+Luis	to you	works for you	the-reorg	other	he's one of your best friends
+Luis	wife	Ana	the-reorg	other	his wife, Ana
+Luis	wife's job	starts at seven	the-nine-oclock-rule	main	She starts at seven
+Luis	with you for	six years	ask-for-the-money	main	six years
+Luis	with you for	six years	credit	main	Louie for six years
+Luis	with you for	six years	first-day-back	main	six years
+Luis	with you for	six years	luis-is-slipping	main	six years
+Luis	with you for	six years	quick-twenty-bucks	main	six years
+Luis	with you for	six years	the-nine-oclock-rule	main	six years
+Luis	with you for	six years	the-reorg	other	six years
+Luis	works for you	yes	exit-interview	main	Luis still works for you
+Marisa and Joel	married for	six years	what-you-saw	main	six years ago
+Marisol	who she is	a cashier, maybe nineteen	forty-dollars-over	main	maybe nineteen
+Marisol	who she is	a cashier, maybe nineteen	quick-candles	main	Marisol takes them off
+Mateo	who he is	the boy Cal likes	cal-tells-you	main	you know Mateo, right?
+Mateo	who he is	the boy Cal likes	opening-night	other	Mateo's the boy he told you about
+Mirela	age	78	mirelas-story	main	She's 78
+Mirela	age	78	quick-fish-jelly	main	She's 78
+Mirela	age	78	nobody-came	other	She's seventy-eight
+Mirela	came here	from Romania in 1981. She walked out with a baby, and got here with two suitcases	pass-the-potatoes	main	from Romania in '81 with two suitcases
+Mirela	came here	from Romania in 1981. She walked out with a baby, and got here with two suitcases	quick-fish-jelly	main	from Romania in 1981
+Mirela	came here	from Romania in 1981. She walked out with a baby, and got here with two suitcases	the-old-friend	main	walked out of Romania with a baby
+Mirela	husband	dead eleven years	quick-fish-jelly	main	he's dead eleven years
+Mirela	lives	next door	mirelas-story	main	Mirela lives next door
+Mirela	lives	next door	the-call	main	Mirela from next door
+Mirela	son	Radu, in Phoenix	mirelas-story	main	He lives in Phoenix
+Mirela	when she was nine	1957, in Romania	mirelas-story	main	nineteen fifty-seven
+Mirela	her son calls	on Thursdays	mirelas-story	main	he calls on Thursday
+Mirela	worked	cleaned offices at night for nineteen years	pass-the-potatoes	main	cleaned offices at night for nineteen years
+Mom	age	68	its-me-grandma	main	Your mom's 68
+Mom	alive	dead	double-or-nothing	other	until she died a year and a half ago
+Mom	alive	dead	the-house-on-alder	other	your mom's been gone a while
+Mom	before Dad	engaged to Howard	the-recipe	main	I was gonna marry him. Howard.
+Mom	best friend	Carol, Ray's wife	the-form	other	and your mom's best friend
+Mom	Dennis	Dad never told her about him	before-you-were-born	main	She doesn't know about him
+Mom	dies	in January, after the pneumonia	clearing-the-house	other	your mom died in January
+Mom	dies	in January, after the pneumonia	the-form	other	She lives until January
+Mom	eye surgery	a few days before Nico 1	nico-drinks	main	after her eye surgery
+Mom	family	a brother, Ray, and a sister	sunday-lunch	main	it was my sister
+Mom	first name	Linda	its-me-grandma	main	he calls me Linda
+Mom	her doctor	Dr. Feldman	sunday-lunch	main	Dr. Feldman, Mom
+Mom	in the home for	a couple of years by Mom's memory 4	visiting-hours	other	a couple of years
+Mom	in this one	both your parents are gone	clearing-the-house	other	your mom died in January
+Mom	in this one	she died a year and a half ago	double-or-nothing	other	until she died a year and a half ago
+Mom	kids	three	visiting-hours	other	You raised three kids
+Mom	lives	in a nursing home	mom-asks-who-you-are	other	nursing home
+Mom	married to Dad for	forty-four years	before-you-were-born	main	married forty-four years
+Mom	married to Dad for	forty-four years	the-recipe	main	Forty-four years, Mom
+Mom	memory	she's been forgetting things	sunday-lunch	main	I've been forgetting things
+Mom	memory	dementia	mom-asks-who-you-are	other	Your mom has dementia
+Mom	memory	dementia	moving-mom	other	fell and broke her hip
+Mom	memory	dementia	the-form	other	Your mom has dementia
+Mom	memory	dementia	the-voicemail	other	what day it is like six times
+Mom	memory	dementia	visiting-hours	other	you have dementia
+Mom	on Fridays	gets her hair done	the-keys	main	gets her hair done
+Mom	on Sundays	chicken almost every Sunday, and now and then a pot roast	its-me-grandma	main	pot roast
+Mom	on Sundays	chicken almost every Sunday, and now and then a pot roast	the-recipe	main	chicken almost every Sunday
+Mom	the chicken	onions, burner off, paprika, chicken	the-recipe	main	Onions, butter, burner off, paprika, chicken
+Mom	the house	locked up, not sold till she dies	clearing-the-house	other	not to sell the house while she was alive
+Mom	the house	locked up, not sold till she dies	moving-mom	other	don't you sell my house
+Mom	the house	locked up, not sold till she dies	visiting-hours	other	Your house is still there, all locked up
+Mom	the piano	sold in 1994	mom-asks-who-you-are	other	She sold hers in 1994
+Mom	when you were eight	in bed that whole year	the-favorite	main	bed, like, that whole year
+Mom	when you were seven	late once, and then doughnuts every Friday	mom-asks-who-you-are	other	every Friday
+Mom	worked	did the books at a lumberyard for thirty years	its-me-grandma	main	She did the books at a lumberyard for thirty years
+Mom	worked	did the books at a lumberyard for thirty years	clearing-the-house	other	both worked late back then
+Mrs. Pruitt	who she is	your mom's next-door neighbor	moving-mom	other	Mrs. Pruitt next door
+Mrs. Pruitt	who she is	your mom's next-door neighbor	the-voicemail	other	Mom's neighbor
+Ms. Okafor	who she is	Dot's teacher	dot-hit-someone	main	her teacher, Ms. Okafor
+Ms. Okafor	who she is	Dot's teacher	homework-war	main	Ms. Okafor
+Ms. Okafor	who she is	Dot's teacher	she-didnt-tell-you	main	Her teacher, Ms. Okafor
+Ms. Okafor	who she is	Dot's teacher	the-other-mom	main	Ms. Okafor, Dot's teacher
+Ms. Okafor	who she is	Dot's teacher	biscuit	other	her teacher, Ms. Okafor
+Ms. Okafor	who she is	Dot's teacher	fidget	other	Ms. Okafor
+Ms. Okafor	who she is	Dot's teacher	the-flinch	other	That's her teacher
+Ms. Varela	who she is	the nurse at Dot's school	she-didnt-tell-you	main	Ms. Varela is the nurse
+Neil	who he is	sat across from you for two years, four years ago	quick-hang-out	main	sat across from each other for two years
+Nico	age	27	nico-2am	main	He's 27
+Nico	age	27	nico-drinks	main	He's 27
+Nico	age	27	sunday-lunch	main	Nico's 27
+Nico	age	27	the-favorite	main	turned twenty-seven
+Nico	age	27	day-three	someone else	You're 27
+Nico	how far from your house	ten minutes by car	nico-drinks	main	it's like ten minutes!
+Nico	how far from your parents	three miles	sunday-lunch	main	it's only three miles
+Nico	job	worked at a restaurant, and lost it three weeks before Nico 2	nico-drinks	main	he works at a restaurant
+Nico	job	worked at a restaurant, and lost it three weeks before Nico 2	sunday-lunch	main	lost his job at the restaurant three weeks ago
+Nico	lives	in an apartment on his own	nico-drinks	main	in front of his building
+Nico	the longest without a drink	seventy-one days, this spring	nico-2am	main	seventy-one days
+Nico	the longest without a drink	seventy-one days, this spring	day-three	someone else	seventy-one days
+Nico	to you	seven years younger	the-eulogy	other	You were thirteen
+Nora	grandpa	died at seventy	bedtime-round-four	main	Nora's grandpa was seventy
+Nora	parents	divorced	telling-the-kids	other	Like Nora's mom and dad
+Nora	parents	divorced	through-the-wall	other	her parents got divorced
+Nora	who she is	Dot's best friend	bedtime-round-four	main	her best friend Nora
+Nora	who she is	Dot's best friend	nine-nothing	main	Nora's her best friend
+Nora	who she is	Dot's best friend	phone-at-dinner	main	Nora's always my partner
+Nora	who she is	Dot's best friend	the-cartwheel	main	Nora's her best friend
+Nora	who she is	Dot's best friend	the-lie	main	Nora's her best friend
+Nora	who she is	Dot's best friend	the-rest-of-the-week	main	Nora, her best friend
+Nora	who she is	Dot's best friend	biscuit	other	Nora's her best friend
+Nora	who she is	Dot's best friend	her-other-mother	other	Nora's her best friend
+Officer Reyes	who he is	the cop who asks what you saw	witness	main	Reyes stops writing
+Oscar	divorced	two years ago	between-them	main	two years ago
+Oscar	has	a restaurant	the-check	main	your friend Oscar's restaurant
+Oscar	has	a restaurant	the-group-text	main	Your friend Oscar owns a restaurant
+Oscar	has	a restaurant	week-five	main	over to his restaurant
+Oscar	known you for	fifteen years	the-toast	main	fifteen years
+Oscar	lives	at his mom's	give-me-the-keys	main	living at his mom's
+Oscar	lives	at his mom's	you-know-no-one	main	his mom's kitchen counter
+Oscar	lives	at his mom's	the-loan	main	His mother's at home
+Oscar	marries	Pilar, the health inspector	the-toast	main	He's marrying Pilar
+Oscar	marries	Pilar, the health inspector	the-wedding	main	He's marrying Pilar
+Oscar	mom	seventy-one	give-me-the-keys	main	She's seventy-one
+Oscar	dad	drove home drunk every night, and hit a mailbox once	give-me-the-keys	main	he hit a mailbox once
+Oscar	owes you	six hundred dollars since April	the-loan	main	six hundred dollars
+Oscar	the restaurant	named after Bettina till the wedding	between-them	main	still named after her
+Oscar	the restaurant	named after Bettina till the wedding	the-toast	main	It still says BETTINA'S
+Bettina	threw the turkey	because Oscar was at the restaurant all day on Thanksgiving	the-toast	main	why I threw that turkey
+Oscar	was married to	Bettina	you-know-no-one	main	ex-wife, Bettina
+Oscar	was married to Bettina for	nine years	the-toast	main	nine years
+Oscar	was married to Bettina for	nine years	the-wedding	main	married for nine years
+Henry (Cal's friend)	who he is	Cal's friend since T-ball, who sent the picture	the-group-chat	main	since like, T-ball
+Henry (Cal's friend)	you've known his mom for	nine years	the-group-chat	main	nine years
+Owen (from Dot's class)	who he is	a boy in Dot's class	dot-hit-someone	main	His name's Owen
+Owen (from Dot's class)	who he is	a boy in Dot's class	nobody-came	other	Owen's mom forgot
+Adam Dunleavy	who he is	a boy in Remy's class	parent-teacher-night	someone else	One of your kids is Adam Dunleavy
+Paige	known you for	nine years	long-sleeves	main	nine years
+Paige	married	to Grant	long-sleeves	main	when she married Grant
+Pam	who she is	runs things at Harlow	sixty-days	other	runs things
+Pam	who she is	runs things at Harlow	letting-someone-go	other	Pam at Harlow
+Peg	who she is	works at the pharmacy	quick-some-id	main	pharmacy counter
+Pete	who he is	works at Harlow	where-are-you-from	main	Pete's here from Harlow
+Pete	who he is	works at Harlow	the-hand	someone else	Pete from Harlow
+Anjali (from accounting)	who she is	left because of Hollis, and Gwen wrote her a reference	the-hand	someone else	this girl in accounting. Anjali
+Priya (from Dot's class)	who she is	a girl in Dot's class	nobody-came	other	girl in her class
+Nadia (from the airport)	who she is	a woman Dev went on three dates with	three-grey-dots	other	Her name's Nadia
+Jordan (from accounting)	who it is	sits four desks away from you	friendly	other	from accounting
+Quinn (from Tampa)	who it is	somebody you met at a conference	hotel-bar	main	from the Tampa office
+Ray	has	a boat	pass-the-potatoes	main	ask him about the boat
+Ray	has	a boat	table-six	main	Don't get me started on the boat
+Ray	knee	bad	pass-the-potatoes	main	I'm talking about my knee
+Ray	married	to Carol	pass-the-potatoes	main	Carol's his wife
+Ray	taught you	to ride a bike	pass-the-potatoes	main	ride a bike
+Ray	taught you	to ride a bike	table-six	main	ride a bike
+Ray	to Mom	her brother	pass-the-potatoes	main	He's your mom's brother
+Ray	who he is	your mom's brother	pass-the-potatoes	main	He's your mom's brother
+Ray	worked	drywall for eleven years, for Kessler, till ninety-eight	pass-the-potatoes	main	drywall for eleven years
+Ray	said yes for Carol	to the machines, about four times in nineteen days	the-form	other	asked me like four times
+Remy	family	a brother	take-nine	main	Remy's brother's house
+Remy	family	a brother	the-call	main	call my brother
+Remy	family	a brother	the-flinch	other	We're at my brother's
+Remy	family	a brother	the-fourteenth	other	telling {his} brother
+Remy	family	a brother	what-you-said	other	on the phone with {his} brother
+Remy	family	a brother	telling-the-kids	other	Remy's got {his} brother
+Remy	health	cancer, small and caught early	the-lump	other	So it's cancer
+Remy	how he's doing	postpartum depression	night-shift	other	postpartum depression
+Remy	in this one	{he} found a lump two weeks ago	the-lump	other	found a lump
+Remy	job	seventh-grade science teacher	dont-fix-it	main	teaches seventh-grade science
+Remy	job	seventh-grade science teacher	quick-episode-eight	main	teaches seventh grade
+Remy	job	seventh-grade science teacher	the-dishes	main	teaches seventh-grade science
+Remy	job	seventh-grade science teacher	the-notification	main	teaches seventh grade
+Remy	job	seventh-grade science teacher	twenty-minutes	main	teaches seventh grade
+Remy	job	seventh-grade science teacher	two-offers	main	teaches seventh-grade science
+Remy	job	seventh-grade science teacher	parent-teacher-night	someone else	You teach seventh-grade science
+Remy	job	seventh-grade science teacher	the-dishes-again	someone else	You teach seventh-grade science
+Remy	job	seventh-grade science teacher	the-fourteenth	other	teaches seventh grade
+Remy	makes	$42,000	splitting-it	other	{he} makes $42,000
+Remy	the credit cards	$14,900 you didn't know about	the-joint-account	other	So it's $14,900
+Remy	thinking of	quitting teaching	the-notification	main	might not go back next year
+Remy	thinking of	quitting teaching	the-wedding	main	thinking about quitting teaching
+Rosalia	job	cleans the office at night	first-day-back	main	She cleans the office at night
+Rosalia	job	cleans the office at night	the-cleaner	main	cleans the office
+Rosalia	there for	two years	the-cleaner	main	two years
+Saoirse	age	seventeen	platform-two	main	maybe seventeen
+Sasha	family	a sister who's a dentist	the-kind-exit	other	who's a dentist
+Sasha	job	car insurance claims	second-drink	other	I do car insurance
+Lukas	age	nine	letting-someone-go	other	He's nine!
+Lukas	age	nine	the-resumes	other	He's nine
+Teo	who he is	quit almost twenty years ago, helps Nico	day-three	someone else	almost twenty years ago
+Terrence	who he is	a friend of yours, years ago	where-did-you-hear-that	main	My friend Terrence was right there
+Thandi	age	34	aisle-nine	main	She's 34
+Thandi	birthday	May	burnout	other	that was in May
+Thandi	family	a sister	aisle-nine	main	Thandi's sister
+Thandi	family	a sister	quick-other-side	main	talk about her sister
+Thandi	job	public defender	aisle-nine	main	she's a public defender
+Thandi	job	public defender	quick-other-side	main	She's a public defender
+Thandi	job	public defender	shes-fine	main	She's a public defender
+Thandi	job	public defender	i-need-help	other	She's a public defender
+Thandi	job	public defender	twelve-weeks	other	She's a public defender
+Thandi	known you for	nine years	quick-other-side	main	nine years
+Thandi	known you for	nine years	the-check	main	nine years
+Thandi	known you for	nine years	burnout	other	known you for nine years
+Thandi	married	to Marcus	twelve-weeks	other	her husband, Marcus
+Thandi	on Saturdays	breakfast with you	shes-fine	main	breakfast here every Saturday
+Thandi	to you	one of your best friends	the-dealership	main	your friend Thandi
+Thandi	to you	one of your best friends	burnout	other	Thandi's your best friend
+Theo	who he is	Cal's friend, on the cross-country team	i-told-you-already	main	Theo's on the same team as your kid
+Theo	who he is	Cal's friend, on the cross-country team	the-vape	main	Theo's his friend from school
+Tunde	age	35	the-traffic-stop	someone else	You're 35
+Tunde	age	35	the-hotline	other	thirty-five years old
+Tunde	at your house	never been there before that dinner	suspicious-person	main	never been to your house before
+Tunde	cousin	reported her own boss, and kept her job	the-hotline	other	Tunde's cousin reported her own boss
+Tunde	dad	passed away	good-news	main	passed away
+Tunde	family	all in Baltimore	table-six	main	all his family's back in Baltimore
+Tunde	from	Baltimore	table-six	main	Still Baltimore, sir
+Tunde	from	Baltimore	someone-who-speaks-english	other	He's from Baltimore
+Tunde	house	buying their first one	gwens-door	other	It's their first house
+Tunde	job	sales	good-news	main	Tunde's in sales
+Tunde	job	sales	reply-all	main	a call with Singapore
+Tunde	job	sales	the-compliment	main	Tunde's in sales
+Tunde	job	sales	the-quiet-one	main	Tunde's here from sales
+Tunde	job	sales	the-traffic-stop	someone else	you work in sales
+Tunde	job	sales	gwens-door	other	Tunde, from sales
+Tunde	job	sales	one-drink	other	Tunde, from sales
+Tunde	job	sales	the-hotline	other	He's your friend, from sales
+Tunde	married	yes	gwens-door	other	he and his wife
+Tunde	mom	calls him at lunch, makes jollof rice	good-news	main	She calls him every day at lunch
+Tunde	mom	calls him at lunch, makes jollof rice	suspicious-person	main	It's my mom's recipe
+Tunde	mom	calls him at lunch, makes jollof rice	gwens-door	other	my mom's jollof rice
+Tunde	mom	calls him at lunch, makes jollof rice	someone-who-speaks-english	other	my mom's gonna lose her mind
+Tunde	parents	from Nigeria	pass-the-potatoes	main	came here from Nigeria
+Tunde	parents	from Nigeria	table-six	main	My parents are from Nigeria
+Tunde	pulled over	ten times before, eleven now	the-traffic-stop	someone else	ten times before tonight
+Tunde	to you	works in sales, and he's your friend	suspicious-person	main	Your friend Tunde from work
+Tunde	to you	works in sales, and he's your friend	where-did-you-hear-that	main	Tunde's a good friend of yours
+Tunde	to you	works for you, and he's your friend	someone-who-speaks-english	other	Tunde works for you, and he's also your friend
+Tunde	to you	works in sales, and he's your friend	opening-night	other	There's Tunde and Emiko, from work
+Tunde	works there	laid off, or saved at the last minute	gwens-door	other	Number six is Tunde
+Tunde	you eat lunch together	every week	good-news	main	get lunch every week
+Tunde	you eat lunch together	every week	table-six	main	every week
+Tunde	his angry email	six years ago, and the guy was at his dad's funeral	reply-all	main	he was at his dad's funeral
+Val	age	41	the-favorite	main	She's 41
+Val	age	46	visiting-hours	other	I'm forty-six
+Val	at four o'clock	making dinner, and everybody's yelling	day-three	someone else	everybody's yelling
+Val	how far from you	twenty minutes from your store	forty-dollars-over	main	dinner's at seven
+Val	how far from your parents	ten minutes	quick-bad-time	main	your sister Val lives close to them
+Val	how far from your parents	ten minutes	quick-must-be-nice	main	ten minutes
+Val	how far from your parents	ten minutes	sunday-lunch	main	ten minutes
+Val	how far from your parents	ten minutes	the-house-on-alder	other	ten minutes
+Val	how far from your parents	ten minutes	the-voicemail	other	ten minutes
+Val	job	payroll	the-house-on-alder	other	Val does payroll for a living
+Val	kids	two, and Kayla's seventeen	forty-dollars-over	main	She's seventeen
+Val	kids	two, and Kayla's seventeen	moving-mom	other	two kids
+Val	lived in	Cleveland, fifteen years ago	sunday-lunch	main	I was living in Cleveland!
+Val	lives	in an apartment	the-house-on-alder	other	gave notice on my apartment
+Val	married	yes	forty-dollars-over	main	your brother-in-law says
+Val	played	the clarinet	the-favorite	main	On the clarinet
+Val	the diary	Dad read it out loud at Thanksgiving when she was fourteen	the-eulogy	other	He read my diary out loud
+Val	to you	seven years older	the-favorite	main	seven years older
+Roy (from the school)	who he is	your softball buddy, who runs the school buildings	dont-fix-it	main	Your buddy Roy from softball runs the school buildings
+Walt (from the vending machine)	who he is	fills up the vending machine at work	the-prayer-room	main	The vending machine guy
+Walter	who he is	painted signs for thirty-one years, and sits by the bank	every-tuesday	main	painted signs for thirty-one years
+Wendell	age	nineteen	second-day	other	Wendell's nineteen
+Wes	who he is	Cal's best friend since they were six	the-drive-home	main	since they were six
+Milo (from the coffee place)	who he is	works at the coffee place	quick-tip-screen	other	Milo knows your order
+Milo (from the coffee place)	who he is	works at the coffee place	twelve-weeks	other	here comes Milo
+Wojcik	who he is	a butcher who bought one of your scales	the-nine-oclock-rule	main	butcher, he bought one of our scales
+the blue mug	whose	your grandmother's, the only thing you had of hers	the-lie	main	was your grandmother's
+the company	in this one	it's laying people off	sixty-days	other	your company let forty-one people go
+the company	in this one	it's running out of money	gwens-door	other	All nine are getting laid off
+the company	in this one	it's running out of money	the-reorg	other	every team has to cut one person
+the company	in this one	it's running out of money	the-town-hall	other	let forty-one people go
+the company	in this one	they laid off eleven people in March	the-hotline	other	In March the company laid off eleven people
+the company	laying people off	no	12-one-life	main	Nobody's getting laid off
+the company	laying people off	yes	gwens-door	other	All nine are getting laid off
+the company	laying people off	yes	sixty-days	other	your company let forty-one people go
+the company	laying people off	yes	the-hotline	other	In March the company laid off eleven people
+the company	laying people off	yes	the-reorg	other	every team has to cut one person
+the company	laying people off	yes	the-town-hall	other	let forty-one people go
+the company	people left	350	the-town-hall	other	Three hundred and fifty are left
+the freezer	when	fifteen years ago	sunday-lunch	main	Fifteen years ago
+the library	where	on Alder Street	public-comment	main	Alder Street
+the phones	where at night	in the kitchen at ten, since September	i-hate-you	main	kitchen at ten
+the readers went down	for how long	eleven minutes	eleven-minutes	main	eleven minutes
+the trade show	when	May	exit-interview	main	It's May
+your boss	sent you	a bad email at five o'clock	quick-are-you-mad	main	bad email
+your company	makes	card readers, label printers, scales	culture-fit	main	makes card readers, label printers and scales
+your company	makes	card readers, label printers, scales	eleven-minutes	main	card reader
+your company	makes	card readers, label printers, scales	farah-resigns	main	card readers, label printers and scales
+your company	makes	card readers, label printers, scales	reply-all	main	makes card readers, label printers and scales
+your company	makes	card readers, label printers, scales	the-compliment	main	card readers and scales
+your company	makes	card readers, label printers, scales	the-nine-oclock-rule	main	he bought one of our scales
+your company	makes	card readers, label printers, scales	the-prayer-room	main	like card readers and scales
+your company	makes	card readers, label printers, scales	the-quiet-one	main	label printers
+your company	makes	card readers, label printers, scales	you-were-wrong	main	the little machines you tap your card on
+your dad	knee	the left one, and he gets it done in the fall	the-envelope	other	It was the left one, right?
+your dad	surgery	Denise covered for you for three weeks	two-weeks	other	when your dad had his surgery
+Denise	retires	in June, and she told the board you're taking over	two-weeks	other	I'm retiring in June
+Lorraine	who she is	lives across the hall from your dad at the shore, and her granddaughter calls him Pop	nine-years	other	Lorraine, across the hall
+your team	who's on it	Luis, Farah and Emiko, and Colin, who helps out Bram's team	ask-for-the-money	main	Luis, Farah and Emiko
+your team	who's on it	Luis, Farah and Emiko, and Colin, who helps out Bram's team	the-raise-pool	main	Luis, Farah, Emiko, and Colin, who's been helping out Bram's team

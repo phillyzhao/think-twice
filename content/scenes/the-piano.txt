@@ -1,0 +1,313 @@
+title: Quit
+id: the-piano
+region: cerebellum
+role: parent
+level: 2
+minutes: 6
+skills: perspective, candor, empathy, limits
+cast: cal
+set: livingroom, evening
+notes: none
+logline: Your son's been taking piano for eight years. Tonight he told you he wants to quit.
+before: Cal is your son. He's 15, and he's had piano with Mrs. Abelard every Thursday since he was seven. You took piano too, when you were a kid. You quit at fourteen, and you've always kind of wished you hadn't. You love hearing him play.
+goal: You want to do what's right for him, even though you really don't want him to quit.
+strict: You lean strict, so "you finish what you start" is probably the first thing in your head. Ask him how long he's felt like this before you say it. Eight years is already a lot of finishing.
+easy: You lean easygoing, so you'll probably say "sure, whatever you want" and hide that you're sad. He can tell anyway. Say it out loud, and then let him go.
+away: You lean hands-off, so you could say okay and go back to making dinner. He's been doing this for more than half his life. Take five minutes with him first.
+steady: You'll probably hear him out. Watch the part at the end, when he offers you one more recital and it sounds really nice.
+principle: Figure out who wanted it
+why: The money and the years are already gone, whatever you decide, but they still feel like a reason to keep going. It helps to say out loud whose idea it was. You're allowed to be sad about it. He just shouldn't have to keep playing so you won't be.
+takeaway: It was always more your thing than his. He kept doing it for you.
+mission: Think of something you wanted for somebody that they never asked for. Go ask them how they feel about it.
+ifthen: When someone I love wants to quit something I love | I will ask "since when?" before I say what I think
+---
+
+== start
+SPARE CAL
+rude hurt: Wow. Okay. This is why I didn't wanna tell you.
+huh confused: What?
+nice nervous: Okay. Are you sad, though? You sound kinda sad.
+ask neutral: I don't know. I just don't wanna do it anymore.
+joke nervous: I'm serious, though.
+off confused: What does that have to do with piano?
+quiet nervous: Can you say something? Your face is freaking me out.
+--
+(wide)
+[show piano left]
+[CAL sit]
+CAL nervous: So, um. I think I wanna stop doing piano.
+{far_cal} CAL nervous: Don't get mad.
+> He says it fast, like he's practiced it. There's a recital in two weeks. You're standing in the doorway with a dish towel on your shoulder, and there's rice on the stove.
+{style_strict} > He does thirty minutes a day. That's your rule, and there's a timer on top of the piano.
+{style_easy} > You always tell him he only has to practice if he feels like it. He always says he feels like it.
+{style_away} > You miss a lot of his stuff. But you're almost always home for this.
+{style_steady} > He asked if he could stop when he was thirteen. You asked him to give it one more year, and nobody's brought it up since.
+?type He's looking at the keys, not at you. What do you say?
+* "You're gonna regret that, bud." <lecture>
+  ~ I'm telling you, everybody does | you'll be sorry when you're older | everyone who quits regrets it | don't throw it away | every adult I know wishes they'd stuck with it
+  = candor 1; cal -1; +regret, ^strict
+  CAL tired: I literally told Jonah you were gonna say that.
+  > Jonah's his friend. So they've talked about this.
+  # You could be right. You'd know. But he already knew you'd say it, so he's not really listening.
+* "Take a couple of weeks off." <fix>
+  ~ do you wanna take a little break | why don't you take a few weeks off | let's not decide tonight | maybe just a break | try skipping a month
+  = empathy 2, limits 1; cal -1; +break, ^easy
+  CAL cold: You're just gonna say that again after.
+  # That's a kind way to put it, and it's what most people would say. But he didn't ask for a break. He practiced saying "stop."
+* "Wait, since when?" <ask>
+  ~ how long have you felt like that | when did you decide | how long have you been thinking about it | since when
+  = perspective 3, empathy 3; cal +2; +since, ^steady
+  CAL nervous: I don't know. Like two years?
+  # It came out kind of short. But he'd clearly been getting ready to say that for a while, and now you know how long.
+* "Okay." <comply>
+  ~ okay, if that's what you want | sure | fine by me | alright then | fine | it's up to you
+  = perspective 2, limits 1; cal +0; +justokay, ^away
+  [CAL turnback]
+  CAL suspicious: Wait, okay? That's it?
+  # You didn't fight him, and that counts for a lot. But he's looking at your face, and your face isn't okay.
+* "Is this about the recital?" <ask>
+  ~ are you nervous about the recital | is it stage fright | is it the recital | are you scared of the recital
+  = empathy 2, perspective 1; cal +0; +wrongguess
+  CAL tired: No. It's not about the recital.
+  # It's a caring guess, and it's coming up. But you were looking for one bad thing to fix, and it isn't one thing.
+--
+{since} > Two years. That's about eighty lessons. You start doing math in your head, and you don't even want to.
+{justokay} > You nod. In your head you're doing math, and you don't even want to.
+{regret} > Neither of you says anything. You start doing math in your head.
+{break} > He's right, you probably would. You start doing math in your head, and you don't even want to.
+{wrongguess} > Then you don't know what it is. You start doing math in your head, and you don't even want to.
+CALC Eight years, forty lessons a year, forty-five dollars a lesson. How much is that? | 14,400 | dollars
+right:
+  = number 3
+  > Fourteen thousand four hundred dollars. And that's not counting the piano.
+wrong:
+  = number 0
+  > Not quite. It's fourteen thousand four hundred dollars. And that's not counting the piano.
+  # 8 x 40 = 320 lessons, and 320 x 45 = 14,400. That money's gone whether he quits or not. The only thing you're still deciding is next Thursday.
+--
+? The rice is boiling, and he hasn't moved. What do you do?
+* "You wanna hear something funny? I just did the math." <joke>
+  ~ do you have any idea how much we've spent on this | do you know what this cost us | that's fourteen thousand dollars | that's a lot of money, bud
+  = candor 1; cal -3; +bill
+  > You tell him the number.
+  CAL ashamed: Wait, that's how much it was?
+  > You say you're kidding. He just kind of nods.
+  # You meant it to be funny, and the number's right. He's going to remember it for a really long time, and he still doesn't want to play.
+* Sit down on the couch, and wait for him to say more. <wait>
+  ~ I don't say anything | I give him time | sit and listen | I just wait
+  = empathy 2, perspective 1; cal +0; +couch, ^steady
+  > You sit. He doesn't say more. The rice starts hissing.
+  CAL nervous: Can you like, say something?
+  # Waiting works a lot of the time. But he already said the hard part, and now it's really quiet, and all he can do is watch your face.
+* "Is it Mrs. Abelard? Cause we could find you somebody else." <fix>
+  ~ maybe a different teacher | what about another style | we could try a different instrument | you could do jazz
+  = empathy 1, perspective 1; cal -1; +newteacher, ^easy
+  CAL tired: No, it's not her. She's like the only good part.
+  # He said he wants to stop, and you went right to finding a way for him to keep going.
+* Go turn down the rice, and come back. <withdraw>
+  ~ I don't say it | I take a second | I keep the number to myself | I go check the stove
+  = empathy 3, perspective 2; cal +1; +rice, ^away
+  > When you come back, he's scooted over to make room for you on the bench.
+  # It looks like walking away. But you had fourteen thousand dollars in your head, and it was about to come out of your mouth. Now it won't.
+* "What would you do on Thursdays?" <ask>
+  ~ what do you want to do instead | is there something else you want to try | what would you do with the time
+  = perspective 3, empathy 1; cal +2; +thursdays, ^steady
+  CAL thoughtful: Nothing. That's kinda the whole point.
+  # You figured he'd say guitar or something. He just wants one afternoon where he doesn't have to do anything.
+--
+
+== towel
+[music tender]
+{bill} > He plays one note, over and over, really quietly.
+{rice} > You sit down next to him. Your shoulders touch. Nobody says anything for a minute.
+{couch} > You get up and turn off the rice. When you sit back down, it's next to him.
+{newteacher} > He puts his hands in his lap.
+{thursdays} > He plays a couple of notes. Then he puts his hands in his lap.
+(close CAL)
+CAL nervous: I pretty much only practice when you're in the kitchen.
+CAL nervous: Cause you come and stand right there with the towel, and you close your eyes, and you do like, this face. And you look so happy, so I just keep going.
+> He does the face. It's pretty accurate. You didn't know he could see you.
+{style_strict} CAL sad: Like, even after the timer goes off.
+{style_easy} CAL sad: And you're always like, only if you feel like it. But then if I don't, you look all sad.
+{style_away} CAL sad: And it's like the only thing we do. So.
+{style_steady} CAL sad: And you said one more year. That was like two years ago.
+?type You used to play, too, till you were fourteen. You've never told him that. What do you say?
+* "Did you ever like it? Like, even one song?" <ask>
+  ~ was any of it ever for you | did you ever like it | is there anything you'd miss | was it ever yours
+  = perspective 3, empathy 3, candor 1; cal +3; +song, ^steady
+  CAL thoughtful: I like the sad one. There's this one note in it that sounds wrong, but it's supposed to be like that. I don't know, I like that one.
+  # He told you what it's been for you, so you asked if any of it was for him. Eight years, and there's one song in there he actually likes. You never would've guessed which one.
+{!style_strict} * "I never made you play, though. Not once." <defend>
+  ~ I didn't force you | that's not my fault | you could have said something | you always wanted to
+  = candor 1; cal -2; +notme, ^strict
+  [CAL turnaway]
+  CAL tired: I didn't say you made me.
+  # That's true, and it's not what he said. He was telling you he's been doing it for you.
+{style_strict} * "It was thirty minutes a day, that's all I ever asked." <defend>
+  ~ it was only thirty minutes | I didn't force you | that's not my fault | you could have said something
+  = candor 1; cal -2; +notme, ^strict
+  [CAL turnaway]
+  CAL tired: I didn't say you made me.
+  # That's true, and it's not what he said. He was telling you he's been doing it for you.
+* "I had no idea. I feel awful." <honest>
+  ~ oh bud, I'm so sorry | I'm sorry I put that on you | I feel terrible | I didn't know I was doing that | that's so sad, I'm sorry
+  = empathy 2, candor 1; cal +0; +sosorry, ^easy
+  CAL nervous: No, it's fine! It's fine, I didn't mind.
+  # You meant all of it. And look what happened. He's been playing so you won't be sad, and now you're sad, so he's taking it back.
+* "I quit when I was fourteen." <disclose>
+  ~ you know I used to play | I used to play, too | I wanted to be a pianist | I stopped when I was your age and I've missed it ever since | I quit too
+  = candor 3, perspective 3; cal +2; +fourteen, ^steady
+  CAL surprised: Wait, you played piano?
+  YOU: For like seven years. I kinda wish I hadn't stopped.
+  CAL thoughtful: Oh. Okay. So that's why you do the face.
+  # He had no idea, and it explains the towel. But he's telling you it's too much about you, and now it's a little more about you.
+* "I'll stay in the kitchen from now on." <appease>
+  ~ then I'll stay in the kitchen, you won't even know I'm here | I'll leave you alone when you practice | I won't listen anymore | I can wear headphones | I'll go for a walk
+  = empathy 1, perspective 1; cal -1; +kitchen, ^easy
+  CAL annoyed: No, that's not... I like when you're there. I just don't like piano.
+  # You thought you were the problem. You're actually the part he likes.
+--
+{song} > He plays the note. It does sound wrong. It's kind of great.
+{fourteen} > He looks at your hands for a second, like he's never seen them before.
+{notme} > He starts putting his music in a pile.
+{kitchen} > Neither of you says anything for a while.
+{sosorry} > He plays something quick and cheerful, and he looks over to see if it helped.
+
+== recital
+CAL nervous: So are you mad? Cause I could do the recital. It's in two weeks, and my name's already in the program. I could do that one, for you, and then stop.
+GUT "yes, please" | "no" | hug him | cry
+?key He's offering to play one more recital, for you. What do you say?
+* "Finish out the year." <boundary>
+  ~ finish the year and then we'll talk | you finish what you start | you're not quitting in the middle | you made a commitment | not until june
+  = limits 2; cal -3; +year, ^strict
+  [CAL turnaway]
+  CAL numb: Okay.
+  > He turns back around and starts the metronome.
+  # A lot of parents would say the same thing. And he'll do it, every single week. He just told you why he does it, and now he's got one more year of that.
+* "Do you want to?" <ask>
+  ~ what do you want | is that what you want | only if you want to | it's up to you
+  = perspective 2, empathy 1; cal +0; +backtohim, ^away
+  CAL nervous: I mean, if you want me to.
+  YOU: I'm asking what you want.
+  CAL nervous: I want you to not be sad.
+  # That's the right question for almost everything else. But he'll say whatever you want to hear, and he just told you he's been doing that for eight years. This one you have to answer.
+* "You're done, bud. I'll live." <refuse>
+  ~ no, you're done | no, you don't have to | you're off the hook | nope, no more recitals | you can stop now | you've done enough
+  = limits 3, empathy 3, candor 2; cal +3; +released, ^steady
+  CAL suspicious: Are you sure? Cause you're doing a different face now.
+  YOU: I'm sure. This is just my face.
+  # You really wanted to say yes, and he would've done it. You said no for him. That's the nicest thing you did all night.
+* "Okay. That one, and then you're done." <comply>
+  ~ that'd mean a lot to me | one more would be nice | okay, just the recital | would you? for me? | do the recital, and then you can take a break
+  = candor 1; cal -2; +onemore, ^easy
+  CAL neutral: Okay. Yeah. No, that's fine.
+  > He opens the book back up to the recital piece.
+  # He offered, and it's only two weeks, and then he's free. But he just told you he plays so you won't be sad. And you said yes.
+* "I'm gonna be sad for a while, but that's not your job." <honest>
+  ~ I'm sad, and it isn't your job to fix it | I'll miss it, and it's still okay | a little heartbroken, and you should stop | I'm not mad, I'm just sad
+  = candor 3, empathy 2, limits 2; cal +3; +released, +saidsad, ^steady
+  [CAL nod]
+  CAL sad: I'm kinda sad, too.
+  # You told him the truth, and you didn't make it his job to fix it. So he could be a little sad about it too.
+--
+{year} -> mail
+{onemore} -> mail
+{backtohim} CAL nervous: Can I just be done, though? Like, now?
+{backtohim} > You nod. It takes you longer than it should.
+{saidsad} > The two of you just sit there being sad for a minute. It's not that bad.
+{released & !saidsad} > He closes the book. He does it really carefully.
+
+== abelard
+CAL nervous: Can you tell Mrs. Abelard? Please?
+> His hands are shaking a little. That took everything he had.
+? He's had a lesson with her every Thursday since he was seven. What do you say?
+* "That one's yours, bud. I'll drive you over." <boundary>
+  ~ you should be the one to tell her | that one's yours to do | you should tell her yourself, I'll come with you | she deserves to hear it from you
+  = limits 3, empathy 1; cal +1; +toldher, ^steady
+  CAL nervous: Do I have to go in?
+  YOU: Yeah, bud. You have to go in.
+  # You're right, and he'll be glad later that he did it himself. It's a lot to ask of him tonight, though. He was already shaking.
+* "Yeah, I'll call her." <fix>
+  ~ leave it to me | sure, I'll tell her | I'll send her a message | don't worry, I'll handle it
+  = empathy 3, limits 2, perspective 1; cal +2; +called, ^easy
+  [CAL hug]
+  CAL relieved: Oh my god, thank you. Thank you so much.
+  YOU: You still have to go say bye. Whenever you're ready.
+  # Usually you'd make him do it himself. But he did one really hard thing tonight, and you let that be enough. The goodbye can wait a week.
+* "Text her tonight. It doesn't have to be long." <minimize>
+  ~ you can just text her | send her an email | you can just stop going | she'll figure it out | it's fine, just message her
+  = limits 1; cal -1; +texted, ^away
+  CAL anxious: What do I even say, though?
+  > He types for twenty minutes, and then he doesn't send it.
+  # You wanted to make it smaller. But she's been part of his week for eight years, and he knows a text isn't right.
+* "After eight years? That's gotta come from you." <lecture>
+  ~ you owe her that | grow up, tell her yourself | you made the decision, you tell her | that's on you
+  = limits 2; cal -1; +alone, ^strict
+  CAL ashamed: Yeah. I know.
+  # You're right, and he knew it already. That's why he asked you for help.
+--
+{texted} -> quiet
+{fourteen} -> slot
+{song} -> porch
+-> quiet
+
+== slot
+[music hopeful]
+> He looks at the piano, and then he looks at you.
+CAL playful: You should take my spot. Like, on Thursdays.
+YOU: What? No.
+CAL amused: I'm serious. You're the one who likes it.
+> So now you've got a lesson with Mrs. Abelard every Thursday at 5:15.
+{toldher} > She tells you Cal came in and told her himself. Then he stayed and talked to her for like an hour.
+{called} > She tells you Cal came by last week with a plant. He stayed and talked to her for like an hour.
+{alone} > She tells you he stood on her porch for ten minutes before he rang the bell. She could see him through the curtain.
+[CAL stand]
+[CAL lean]
+> You practice at home when everybody's upstairs. One night you look up, and Cal's in the doorway with the dish towel on his shoulder and his eyes closed. He's doing your face.
+CAL amused: Um, that was a wrong note.
+YOU: I know. I know it was.
+{bill} > There's forty-five dollars on the kitchen counter every Thursday. He says somebody has to pay for your lessons.
+LATER: When he's back upstairs you play it again. It's still wrong. He hasn't touched the piano since he quit, and you miss hearing him more than you thought you would.
+END You took his Thursday lesson
+
+== porch
+[set porch evening snow]
+[music tender]
+> It's three weeks later. You get home early, and you can hear the piano from outside. It's the sad one, with the wrong note in it. Nobody asked him to play.
+> You stand on the porch with your keys in your hand till he's done. It's twelve degrees out. Then you make a lot of noise with the door.
+[CAL enter]
+{thursdays} > It's a Thursday. That's the day he said he wanted to do nothing.
+{thursdays} CAL neutral: What? I'm not doing anything. It's Thursday.
+{!thursdays} CAL neutral: Oh. You're home early.
+{called} > He did go say bye to Mrs. Abelard. He brought her a plant.
+{bill} > There's forty-five dollars on the kitchen counter again. He keeps trying to pay you back for the lessons.
+{toldher} > Mrs. Abelard mailed him a card last week. He won't tell you what it says.
+{alone} > He went to tell Mrs. Abelard by himself, on the bus. He never told you how it went.
+LATER: You don't say anything about it at dinner, and neither does he. The next day you leave work early again. You bring a warmer hat.
+END He still plays when nobody asks him to
+
+== mail
+{year} > He goes back to Mrs. Abelard that Thursday, and he plays every note exactly the way it's written. He doesn't play at home anymore, not even when you're in the kitchen.
+{onemore} > He does the recital. He gets every note right. The woman next to you is crying. Cal isn't. When you get home, he closes the lid.
+{bill} > One morning there's forty-five dollars on the kitchen counter. He says he's paying you back.
+[CAL shrug]
+CAL neutral: Is it okay if I put stuff on the piano? Like, if nobody's using it?
+LATER: By Friday there's a backpack on there, and a bike helmet, and about three days of mail.
+END The mail goes on the piano
+
+== quiet
+[set kitchen evening]
+> It's Thursday, 5:15. You're making rice. It's really quiet in here.
+{toldher} > You drove him over to Mrs. Abelard's last night, and he told her himself. It took him about two minutes. She hugged him on the porch.
+{called} > You called Mrs. Abelard. She said she'd wondered when that was coming.
+{texted} > He never did send that text. Mrs. Abelard called tonight, to see if he's sick. You were the one who had to tell her.
+{alone} > He took the bus and told Mrs. Abelard himself. He won't say how it went.
+{bill} > There's forty-five dollars on the counter, next to the stove. It's a lesson. He's paying you back.
+[CAL enter]
+CAL neutral: What? Why are you looking at me?
+{notme} YOU: Nothing. I just miss it.
+{notme} CAL tired: Yeah. I know you do.
+{!notme} YOU: Nothing. It's just quiet.
+{!notme} CAL thoughtful: You can put the radio on, you know.
+> He leans on the counter, and he stays until the rice is done. He doesn't have anywhere to be.
+END It's quiet on Thursdays now

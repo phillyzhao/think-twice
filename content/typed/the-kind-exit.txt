@@ -1,0 +1,140 @@
+? "Open it!" {he} says. What do you do?
+1 ~ Open it. | ok ok opening it | open it and smile | You did not have to do this, especially after the soup last week. Okay, I'm opening it, but then I wanna talk about something. | I open it, because she's so excited and I can't say no right now. | open it | okay, opening it | tear the paper off | fine, let's see it
+2 ~ Sasha, wait. We need to talk first. | That's really sweet of you. I feel bad, though, because there's something I gotta tell you before I open it. | Honey, before I open it, we need to talk. | I can't take this. I didn't come here for presents. | I push it back and tell her I can't take it, we need to talk. | Before I open it, I want to be honest with you about something. | wait, we need to talk | i have to tell you something first | i can't take this | hold on, not yet
+3 ~ did you wrap it | nice wrapping | who wrapped this
+4 ~ i didn't bring you anything | now i feel bad | i didn't get you a present
+5 ~ Let me get our coffees first. | I ask if we can get the coffees first and stall for two minutes. | let me get coffee first | i'll go order | one sec, coffee | want anything?
+DATE excited: What? No, open it now! I wanna see your face!
+~ Can I open it later? | set it down on the table without opening it | set it on the table without opening it | i take a breath and set the present down on the table unopened | put it down | can i open it later | i'll open it at home | set it on the table
+DATE happy: It's not for anything! I just wanted to get you something.
+~ What is it? What's the occasion? | Aw, what's the occasion? | What's this for? Did I forget something? | what's the occasion | what's this for | is it our anniversary | did i forget something
+DATE playful: I know, right? I went all out. Open it!
+~ Eleven dollars? Big spender. | wow, eleven whole dollars | eleven bucks, fancy | big money
+DATE happy: I wanted to! You don't even know what it is yet!
+~ That's really sweet of you. You're always thinking about people. | Aw, you didn't have to get me anything. | omg u didnt have to | Aw, you're so sweet, you didn't have to get me anything. | omg u shouldnt have lol | you're so sweet | that's so nice of you | you're so thoughtful | you didn't have to | aw you didn't have to do that | you shouldn't have
+DATE embarrassed: Like twenty minutes? I got here kinda early.
+~ Is that a muffin over there too? How long have you been waiting? | how long have you been here | am i late | when did you get here
+
+? This is what you came here for. {He}'s looking right at you. What do you say?
+1 ~ i'm not ready for something serious | i like you but it's bad timing | i can't do a relationship right now | i just need to slow down
+2 ~ I came here to tell you something, and now I feel awful. | I can't believe you remembered that. I also need to be honest with you about where I'm at. | i need to tell you something | there's something i have to say | this is hard to say | i've been putting this off
+3 ~ we both know this isn't working | you feel it too, right | this isn't going anywhere and you know it
+4 ~ Sasha, this is so sweet, but I think we need to break up. | This is the nicest thing anybody's done for me in a long time. That's why I gotta be honest with you. I don't think this is gonna work between us. | It's beautiful. And I can't keep it, because I don't think this is working. | Sasha, this is really thoughtful, but I came here to tell you I don't think this is working. | i want to break up | i'm ending it | we need to break up | this is over
+5 ~ Sasha, this is the nicest thing anybody's done for me in forever, six weeks for one book. And that's why I feel awful, because I came here to tell you I want to stop seeing each other. | i don't want to date you anymore, sorry | i want to stop seeing you | i'm sorry, i don't wanna do this anymore
+DATE happy: You like it? Okay, good. I was so nervous about it.
+~ Thank you. I can't believe you remembered this. | this is so sweet idk what to say | wow. uh. thats so nice | Thank you. I don't know what to say. | I love it. It's not weird at all. | Nobody's ever done anything like this for me, you're a really good person. | thank you so much | i love it | this is so sweet | that's so nice
+DATE confused: What? No, it's yours. I got it for you.
+~ I can't take this. It's not fair to you. | close the book and hand it back to her | close the book and slide it back gently | i close the book and hand it back to her | give it back | i can't keep this | hand it back | push it back to them
+DATE proud: Some lady in Ohio was selling it, and I made her send me like ten pictures first!
+~ Where did you even find it? | How did you even find the right one? | Is that the same cover, the one I told you about? | where'd you find it | how did you find this | is it the same one
+DATE warm: Of course I remember! You talked about it for like an hour.
+~ How'd you even remember that? | how did you remember | you remembered that | i only told you once
+DATE surprised: Wait, are you crying? Is it a good cry?
+~ I've got something in my eye. Is that a muffin? | start crying | i'm tearing up | wipe my eyes
+DATE confused: What do you mean? The same as what?
+~ I need to be honest, I don't feel the same way. | i don't feel the same | i don't feel how you feel | we don't feel the same
+DATE nervous: Outside? Why? You can just tell me here.
+~ Can we step outside and talk for a minute? | can we go outside | can we go for a walk | can we talk somewhere else
+DATE surprised: Wait, really? Oh my god. Okay.
+~ I love it. I love you too. | i love you | i love you too | love you
+DATE nervous: You don't? Okay, now I'm kinda nervous.
+~ idk what to say rn | i don't know what to say | idk how to put this | i don't know how to start
+* You read the first page out loud. {He}'s got {his} chin on {his} hand, and {he} listens to the whole thing.
+~ I read her the first page out loud, like my grandpa did. | read it | flip through the book | look at the pictures
+
+? You still haven't said it, and now {he}'s holding your hand. What do you do?
+1 ~ let go of her hand | take my hand back and put it in my lap | gently pull my hand back | take my hand back and fold my arms | i slide my hand away and pick up my coffee so it looks normal | pull my hand back | let go | move my hand away | lean back
+2 ~ I don't feel the same way you do. | i don't like you the way you like me | i don't feel the same | you like me more than i like you
+3 ~ Pull my hand back and say I mean I want to break up. | Sasha, I'm not saying slow down. I'm saying I wanna stop seeing each other. | Let her hold it for a second, then tell her the truth. | I said that really badly and I'm sorry. I like you, but it's not gonna work, and I don't wanna string you along. | Sweetie, I mean I don't want to keep seeing each other. At all. | no like i think we should break up | You're not hearing me. This is over. | I'm saying it badly, so here it is. It's not about serious or not serious, I don't see this going anywhere and I don't wanna keep dating you. | I take my hand back and tell her I think we should break up. | sasha no i mean i wanna stop seeing each other | i'm breaking up with you | we're done | i don't want to see you anymore | it's over
+4 ~ it's not working | this isn't working out | it's just a lot | this isn't right
+DATE warm: That you need some time, right? And that's fine. I'm not in a hurry.
+~ Sasha, do you get what I'm trying to say? | What did you think I meant just now? | Were you hearing the part where I said I can't? | do you get what i'm saying | what do you think i mean | what do you think i'm saying
+DATE nervous: Okay. Yeah, no, go ahead.
+~ Let's put the book down and I'll explain the whole thing, start to finish. | I squeeze once, then let go and say I don't think I explained that right. | Can I be really clear with you for a second? | can i be honest | let me explain | i didn't say that right | let me start over
+DATE warm: Okay, but I like you. I don't want somebody else.
+~ You've been so good to me, and that's why you should have somebody who's all in. | You're really great, and you deserve somebody who's all in. | you deserve better | you deserve somebody who's all in | you should be with somebody else
+* You take a really long drink of your coffee. {He}'s still got your other hand.
+~ Eat the muffin and figure it out later. | drink my coffee | take a sip | pick up my coffee
+* You squeeze {his} hand. {He} smiles at you, and {he} doesn't say anything.
+~ I hold her hand and let it go, maybe it'll work out. | hold hands | squeeze back | hold their hand and say nothing
+* You go wash your hands, and you look in the mirror for a while. When you come back, {he} takes your hand again.
+~ I tell her my hands are sweaty and go wash them so I can think. | go to the bathroom | i need a minute | my hands are sweaty
+
+? "Are you free on Friday?" {he} says. What do you say?
+1 ~ No, I'm sorry. I don't think we should meet your sister. | I don't think that's a good idea. | i shouldn't meet your sister | that's not a good idea | i'd rather not meet her | it's too soon
+2 ~ can we talk in my car | come sit in my car for a sec | let's go to the car | can we talk in private
+3 ~ Yeah, Friday works. What time? | sure, friday's good | yeah i'm free | okay, what time | i'd love to
+4 ~ Sasha, I can't. I came here to break up with you. | hug her and then tell her we're done | I'm not free Friday, and I don't wanna pretend I will be later. I should've said it straight. This is over for me. | No. I can't, and I don't think we should keep doing this. | nah. sasha i think we're done | I'm not meeting your sister. I've been trying to break up with you for an hour. | Sasha, your sister sounds great, but I'm not gonna be around Friday or after that. I want to stop seeing you, and I should've said it in one sentence an hour ago. | That's really sweet that you want me to meet her, but I can't, because I'm ending this. | No, I don't think I should meet her. I don't want to keep doing this, Sasha. | no, i'm breaking up with you | i don't want to meet her, we're done | i want to stop seeing you | i don't want to do this anymore
+DATE happy: Okay! I'm just gonna tell her probably.
+~ Um, I don't know. Let me check and text you. | idk ill let u know | Um, let me check and text you. | uh idk ill text u | maybe | let me check | i'll text you | i'm not sure yet
+DATE warm: Yeah, you've got a lot going on right now. And I said it's fine! Why?
+~ Did you hear what I said earlier, that I don't feel the same? | What did you hear me say in there? | did you hear what i said | what did you think i meant | did you listen to me in there
+DATE amused: Oh my god, she's gonna love you.
+~ Your dentist sister? I'm good, I flossed. | Friday's bad, I've got a dentist appointment. Sorry, bad joke. | i already flossed | will she check my teeth | is she gonna look at my teeth
+DATE nervous: Wait, why? Is everything okay?
+~ Let's sit back down for five minutes. I need to finish what I started. | I don't want to say yes and then cancel on you. Can we step outside for a minute? | can we sit back down | i'm not done talking | can we step outside
+DATE confused: No? Like, you're busy? We can do Saturday.
+~ shake my head and hold the door for her | shake my head | no | i can't friday | i'm busy
+DATE amused: What? No, you're coming too! That's the whole point.
+~ Your sister sounds great, and I hope you two have a really nice time. | have fun with your sister | tell her i said hi | you two have a good time
+DATE embarrassed: I mean, kinda? I might've told her a lot about you.
+~ Does she know we're not serious? | what did you tell her | does she know about me | we're not that serious
+DATE happy: Yeah! I've only got the one. She's really nice, I swear.
+~ Is this the dentist sister? | which sister | what's she like | is she the dentist
+* You hug {him}. {He} holds on for a while.
+DATE happy: So, is that a yes?
+~ i give her a hug and say goodbye without answering | hug them goodbye | say bye | give them a hug
+
+? "Can I ask why?" {he} says. What do you tell {him}?
+1 ~ You're really sweet, and that book is the nicest thing. I just don't feel what you're feeling, and I'm not going to. | I don't love you the way you love me. | I don't feel what you feel, and I won't ever get there. | Because you love me and I don't love you. Sorry. | I like you, but I don't feel what you feel, and it's not fair to keep going. | i don't love you | i'm not in love with you | i don't have those feelings for you | i'll never feel what you feel
+2 ~ It's not anything you did. I just don't feel it. | You're great. I just don't see a future with us. | You didn't do anything wrong. You're sweet and funny, and I kept waiting to feel more and it didn't happen. I don't want you guessing. | idk im just not feeling it | You're sweet and funny, and I kept waiting for it to turn into more, and it just didn't. That's not something you could've fixed, not with soup and not with the book. | You didn't do anything wrong. It just isn't there for me, and I kept waiting for it to be. | idk i just dont feel it, im rly sry | i just don't feel it | there's no spark | i kept hoping i'd feel more | something's missing
+3 ~ it's not you, I'm just not ready for something serious | its not u its me fr | It's nothing you did. I promise. | You're great. I want you to have somebody who's as excited as you are. | You're amazing, it's really not you, it's me. | it's not you | you didn't do anything wrong | you're great | it's nothing you did
+4 ~ you talk during movies | it's a lot of little things | some stuff bugs me | you're kind of a lot
+5 ~ I'm just not in a place for a relationship. | i want to be alone | i'm better off single | i can't be in a relationship | i'm a mess
+DATE sad: Yeah. I'd rather just know.
+~ Do you really wanna hear it? Even if it hurts? | I can tell you the real reason now so you don't go home guessing. | Do you want the honest answer or the gentle one? | do you really wanna know | can i be honest | it's gonna hurt | you want the truth
+* You look right at {him}. {He} looks back at you, and {he} waits.
+~ take her hand and look her in the eye | look her in the eye and take a breath | take a breath | look at them | take their hand
+DATE sad: There's gotta be something, though. Right?
+~ If I knew how to explain it I wouldn't have been stalling this long. | I'm honestly not sure why, and I feel bad that I don't have a better reason for you. | i don't know why | i can't explain it | i don't have a reason
+DATE sad: I don't know. We laughed all the time.
+~ What do you think was going good? I wanna understand. | what did you think was going well | why did you think it was good | were you happy
+DATE sad: Kinda? I don't know. I thought you were just tired.
+~ Did you feel like something was off at all this month? | didn't you notice | did you feel it too | did something feel off to you
+DATE hurt: What? Wait, are you serious?
+~ There's somebody else. | i met somebody | there's someone else | i'm seeing somebody else
+* You push it across the table. {He} doesn't even look at it.
+DATE sad: That's not what I asked.
+~ i give the book back and tell her she should keep it | give the book back | here, take this back | hand back the present
+
+? "What if I texted you this summer?" {he} says. What do you say?
+1 ~ Sure, text me in the summer and we'll see. | sure, you can text me | okay but nothing's gonna change
+2 ~ I don't even know what I'm eating tonight, let alone this summer. | I don't know. Maybe. I'm sorry. | Maybe, I don't know. Let's see. | maybe idk we'll see | can we not talk about that now | i can't think about summer yet | not today | i don't know | maybe | we'll see
+3 ~ I don't think so. I don't want you waiting on me. | Please don't. It's not gonna change. | nah dont wait up | shake my head, gently | I don't wanna give you something to hang on to when it's not there. It's not a timing thing. You deserve somebody who's all in. | No, hon. Don't wait on me. | i dont think so | It's not timing. It's not gonna change by summer. | Let's agree no texting, so you're not stuck checking your phone. | shake my head slowly | If I say maybe, you're gonna spend the whole spring waiting, and I like you too much to do that to you. So no, please don't. | You're easy to be around, but I don't want you holding a spot for me. | I don't think you should. I'm not going to feel different this summer. | I don't want you waiting on me, because I don't think it's going to change. | i shake my head no and look down at my coffee | no, please don't | don't text me | don't wait for me | it's not gonna change
+4 ~ You can, but just as friends. | we can be friends | text me as a friend | i still want you in my life | let's stay friends
+DATE sad: I mean, no. But I'd be okay at some point.
+~ Would you really be okay if I said no? | what if i said no | would you be okay with a no | can you take a no
+DATE hopeful: I don't know. It's warm out. Everybody's in a better mood.
+~ Why do you think it'd be different then? | What do you think would be different by then? | what would be different | why summer | what changes by then
+DATE sad: Thanks. That's not really an answer, though.
+~ I hope this summer's really good for you, whatever happens. | have a good summer | i hope you have a great summer | i want you to be happy
+DATE tired: Yeah. I've got my car. I'm fine.
+~ Are you going to be okay getting home today? | are you okay to get home | are you gonna be okay | do you need a ride
+DATE hopeful: Okay, but what if I read like a lot of books?
+~ You can text me if it's about books, but that's it. | only about books | only if it's important | just for book stuff
+
+? {He} looked for six weeks to find you your grandpa's book, and you just broke up with {him}. What do you do about it?
+1 ~ I can't keep it. You should have it back. | u should keep it | slide it gently across the table to her | u should probably take it back | I can't keep it. It'd feel wrong. | I can't keep it, Sasha. It's too much, and you should have it. | i push the book gently back across the table | u should keep it tbh or return it | you should take it | give it back | i can't keep it | you keep it
+2 ~ Let me pay you back for it. | It was eleven bucks, I'll Venmo you. | Can I pay you for it? I know it wasn't just eleven dollars' worth of work. | i'll pay you for it | let me give you the money | here's eleven bucks | i'll venmo you
+3 ~ I wanna keep it, if that's okay with you. | You found it for me, and it means a lot that you did. I'd love to have it, but only if that doesn't make this harder for you. | I want to keep it, because my grandpa read it to me and you went and found it. But only if that doesn't hurt you or make you think something. | It means a lot to me. Is it okay if I keep it, or would that hurt you? | can i keep it | i'd really like to have it | i want to keep it if that's okay | would you mind if i kept it
+4 ~ say nothing | leave it there | just look at it
+DATE sad: I don't know. It kinda sucks either way.
+~ Would it hurt worse if I kept it or if I gave it back? | what would hurt less | which one is worse for you | would it be easier if i gave it back
+DATE sad: I don't know. That's why I asked you.
+~ What do you want to happen to it? | What do you want to happen with it? | Whatever you want. It's up to you. | Keep it if you want. If it's too much, I understand you taking it back. | Is it okay if I leave that up to you? | what do you want to do with it | what do you think | what should we do with it | it's up to you | you decide | whatever you want
+* You pull it a little closer to you. {He} looks at it, and {he} doesn't say anything.
+~ pick it up and hold it to my chest | I keep it. It was a gift and it's from my grandpa's book. | pick up the book | hold the book | take the book | it was a gift, i'm keeping it
+DATE sad: You're welcome. Can you not be so nice right now, though?
+~ That's the best present I've gotten in years. Thank you for finding him for me. | I'll always be grateful you did that for me. | thank you for finding it | it's the best present ever | nobody's ever done that for me
+DATE confused: Like, give it away? No. I don't want some random kid to have it.
+~ Let's donate it to a kids' library so somebody gets read to. | donate it | give it to a library | let's give it away

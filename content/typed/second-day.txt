@@ -1,0 +1,179 @@
+? Wendell's stuck, there's a guy waiting, and there's another fifty missing that he didn't tell you about. What do you do?
+1 ~ go help him, ask about the money later | Walk over quietly and stand next to Wendell. | set the drawer down and go stand by the register | go over to the register | i walk over to him | stand next to wendell
+2 ~ stay where i am | i don't go over, he's got it | let him do it himself
+3 ~ want a bag for that | anything else i can get you, sir | find everything okay today
+4 ~ Wendell, we need to talk about that drawer, like now. | Did you count the drawer before you started, or after the last guy? | how much was missing yesterday | was it really just a hundred | wendell, the drawer's off by more than that
+5 ~ Okay, Wendell, take a breath. Let me take it from here | Walk over and stand next to him, and tap the screen yourself | I'll ring the guy up myself and have Wendell bag. | Sorry, sir, just one second. Wendell, go stand by the register and let me finish. | i walk over and take the mouse out of his hand | i'll ring him up | let me do this one | i do it for him
+TEEN nervous: If I cancel it I have to do the whole thing over, though.
+~ Wendell, just hit cancel and start over. It's fine | wendell just cancel it and try again | just hit cancel | start over | cancel it and try again | clear it out
+CUSTOMER annoyed: Yeah, I can see that. I've really gotta go, though.
+~ Sorry, sir, one second, we're having a little trouble | Sorry for the wait, sir. Wendell's new and he's getting the hang of it, so give us just a minute. Wendell, cancel that transaction and read me the screen, and we'll get through it together. | Sir, we'll have you out of here in a second, he's new. Wendell, take a breath, what's the screen asking for? The hundred fifty can wait till we're alone. | sorry about the wait, sir | he's new, one second | one minute, sir | we're having some trouble
+CUSTOMER annoyed: There's nobody else in here!
+~ Sir, I'm sure your car is fine, you're gonna have to wait like everybody else. | you can wait like everybody else | you'll have to wait your turn | be patient, sir
+TEEN nervous: Okay. Yeah. Sorry, my hands won't stop.
+~ Wendell, you're doing fine, just take your time | Step in. Sir, one moment. Wendell, you're fine, I'm right here. | You did it yesterday, you'll get it. Take your time. | It's okay, buddy, we've all been there. You're doing fine. | you're doing fine | take your time | you got this | it's okay, wendell
+TEEN nervous: Um, it's the one with all the numbers on it. I don't know what it's called.
+~ Wendell, what screen are you on? What did it ask you? | Wendell, what step are you stuck on? | Wendell, take a breath. Tell me which screen you're on and I'll take it from there. | What did the screen just ask you? Did it say override? | wendell its ok breathe. tell me wat screen ur on | what screen are you on | what's it asking for | where are you stuck | what does it say
+TEEN afraid: Okay. Wait, we're counting it again?
+~ Let's get the customer out of here first, and then we can count the drawer. | we'll count the drawer after this | let's do the drawer later | finish him, then we'll do the drawer
+CUSTOMER annoyed: I don't want a coffee. I want to pay for this.
+~ Tell the guy his coffee's on the house if he waits two minutes. | want a coffee while you wait | i'll give you a discount | it's on the house
+
+? The guy's asking you, and he's staring at Wendell's hands again. What do you say?
+1 ~ sir, they tow out there | is that your car they're ticketing | you might wanna check on your car
+2 ~ He does. He's doing it, sir. Give him a minute. | he knows. chill | Yep, he's right here. That's Wendell, and he's got it, and I'm standing right next to him if he needs me. You'll be out in a minute. | he knows how | yeah, wendell does | he's got it
+3 ~ he's new | it's his second day, sir | he's still learning the register
+4 ~ watch how you talk to him | don't be rude | hey, that's not okay
+5 ~ wendell? | i wait for wendell to say something | i look at wendell
+CUSTOMER annoyed: I don't care who does it. I just wanna go.
+TEEN nervous: I'm already halfway through it. Sorry.
+~ Yeah, I'm here, I'll take the next one | I can do it, Wendell, let me handle this guy | Sir, I'll help you, one second | yeah im here i got u | Sir, I'm right here, and I'll finish this for you. Wendell's doing a good job. He's only been here two days, and I need him to keep going, so I'll step in and take this one. | Sorry, I can help if you want... | I can ring you up at the other end so you can get going. | I'm the one who knows how to do this. Wendell's doing fine, give him a sec. | He's learning, and he's doing okay. If you want, I can take over the screen. | Do you want me to take over, or do you want to wait for him to finish? | i say i got it and i walk to the register | im the manager, he's new, i got it, ur fine sir | i can do it | i'm the manager | let me help you, sir | i'll take care of it
+TEEN nervous: Okay. Yeah. I'm going, I'm going.
+~ Wendell, you got this, just breathe | look at Wendell and give him a nod | you got this, wendell | keep going, wendell | i give him a nod | just breathe
+TEEN confused: The drawer? Like, now?
+~ Wendell, did you count the drawer yet? | is the drawer right | how's the drawer look | did you count it
+TEEN confused: Where are we going? I'm in the middle of it.
+~ Put your hand on Wendell's shoulder and walk him to the back | come with me, wendell | take him to the back | wendell, go take a minute in the back
+CUSTOMER annoyed: Well, it feels like an hour.
+~ Sir, you've been here for like thirty seconds. Relax. | it's been like a minute | relax, you just got here | calm down, sir
+CUSTOMER annoyed: Where am I supposed to look?
+~ You staring at his hands isn't making it go faster. | stop staring at him | quit looking at his hands | you're making him nervous
+CUSTOMER annoyed: Yeah. I'm double-parked. I said that already.
+~ Are you in a rush to get somewhere? | are you in a hurry | do you have somewhere to be | what's the rush
+CUSTOMER annoyed: Okay, well, quick would be great.
+~ I get it, you're double-parked. We'll be quick, I promise. | Sorry about the wait. We appreciate you being patient with us today. | sorry about the wait | we'll be quick | thanks for being patient | almost done, sir
+CUSTOMER sarcastic: Fantastic. Good to know.
+~ No, nobody here knows, we're all figuring it out. Please be patient. | nope | nobody here knows what they're doing | not really, no
+CUSTOMER annoyed: I need to pay for this and go. That's it.
+~ What exactly do you need? Is it the price or the payment? | what do you need | what's the problem, sir | how can i help you
+CUSTOMER annoyed: I haven't even paid yet.
+~ Tell the guy to go wait by his car, and we'll bring the change out to him. | go wait in your car | we'll bring it out to you | go move your car and come back
+
+? It won't stop beeping. The guy's jingling his keys, and Wendell's got both hands up in the air. What do you say?
+1 ~ Hit N, it's just a price override box, don't panic | Wendell, just press no and it'll go away | wendell just hit n lol its ok | Hit N, Wendell. It's just asking a question. | its fine hit no | Sir, the keys aren't helping. Wendell, hit N. | You didn't break anything, I've seen that red box a thousand times. It's asking if you want to change the price, and you don't. Tap N. | Wendell, put your hands down, you didn't break anything. Hit N for me. | Hit N, Wendell. It's just a question. Don't touch anything else. | wendell its ok dont panic. hit n, i got it | press n | hit the n key | say no
+2 ~ Hey, you're okay. Nothing's broken, I promise. | nothing's broken | you didn't break anything | you're okay, it's not broken
+3 ~ i've broken it before | it does that to me too | i did that last week
+4 ~ What does the box say? Did you press something? | read it to me | what does the screen say | what's the box say
+5 ~ Reach over and hit no yourself | Sir, I'm sorry, Wendell's been on the register for two days and it's just a price override question. I'm going to take over and fix it. Wendell, you're doing fine, just put your hands down and let me see the screen. | Here, I'll clear it and you finish him out. | reach over and press N | i reach over and hit N and step between wendell and the guy | i hit n myself | i reach over and press it | let me get that
+* You lean over to look. It's still beeping.
+TEEN afraid: What'd I do? Is it bad?
+~ Hang on, sir, I'm gonna look at this one real quick | It's okay... let me look. | Okay, the screen's asking about the price. Let me look at it before you do anything. | let me see | let me look at it | hang on, i'm coming | let me take a look
+TEEN afraid: I'm not touching it. I'm not touching anything.
+~ Wendell, put your hands down and take a breath | Hey, it's alright. Take a breath, buddy, I've got it. | put your hands down | take a breath | i got it, wendell | breathe
+TEEN afraid: I don't know! The green one? I just hit the green one.
+~ What did you press right before that? | What did you hit before it popped up? Walk me through it. | what did you press | what'd you do | what happened | which button did you hit
+CUSTOMER annoyed: I've been patient.
+~ Sir, it's a screen, not a bomb. Everybody breaks something on their second day, can you be patient? | sir, be patient | can you stop with the keys | sir, please | give him a break
+TEEN afraid: I don't know. I can't see the price, the box is on top of it.
+~ Did the price change on his receipt yet, or is it still the old one? | did the price change | is the price right | what's the price say
+
+? The guy's holding out his hand for his change, and Wendell just told you about the other fifty. "Am I gonna get fired?" What do you tell him?
+1 ~ not for messing up, for hiding it | you'd only get fired if you didn't tell me | no, cause you told me
+2 ~ Thanks for telling me. That took guts, and I'm not letting you go over it. | thanks for telling me | i'm really glad you said something | that was brave, thank you
+3 ~ I already knew about it. What bugs me is you didn't tell me. | i already knew | yeah, i know about the fifty | i saw it when i counted
+4 ~ you're fine, just count it | don't worry about it | it's only fifty bucks | just give him his change
+5 ~ Let's finish this guy first, and then we can talk about the lady and the fifty. It's going to be okay. | we'll talk after | later, wendell | finish this first and then we'll talk
+TEEN ashamed: It was fifty, I think. I counted it wrong, and she was already gone.
+~ Wendell, I need you to tell me what happened with that fifty | Did you tell me about the lady yesterday? How much was it? | How much did you give the lady? Was it exactly fifty? | what happened with the fifty | how much was it | how did that happen | tell me about the lady
+TEEN ashamed: I don't know her name. She had, like, a purple coat.
+~ Wait, which lady? Do you have her name or card? | who was she | what lady | do you know who she is | would you recognize her
+TEEN embarrassed: Just you. Well, and my grandma.
+~ Did you tell anybody else about the fifty, or just me? | who else knows | did you tell anybody | does anybody else know
+TEEN embarrassed: No, that was, um. That was a blender.
+~ Is that what happened at the smoothie place? | why'd you leave the smoothie place | did they fire you | what happened at your last job
+* You reach for the money.
+TEEN nervous: No, I can do it. I just wanna know.
+~ Take the change out of the drawer and count it out to the guy yourself | count the change with him | i count the change and hand it to the guy | i count it for him | let me do the change | i take the money and count it
+TEEN nervous: Okay. So there is a from now on?
+~ Count it out loud with me, and from now on we check the drawer together. | from now on we'll count it together | from now on, double check | next time count it out loud
+TEEN ashamed: Oh. Okay. Um, can I give him his change first?
+~ Yes, you're getting fired, don't even ask. Get out of my sight. | yes | yeah, you're fired | probably | you should be fired
+TEEN nervous: Okay. Like, for sure? Cause I really need this job.
+~ No, you're not getting fired. We'll figure it out | Don't worry, you're not in trouble. Just finish with him first | wendell ur not getting fired lol chill | Hang on. Finish this guy's change first, then we'll talk about the fifty. You're not getting fired for one mistake, but I need to know exactly what happened so we can fix it, and I need you to count the drawer with me after this. | Not for a mistake. Give him his change and we'll talk after. | nah ur good. count it w me | No, you're not... it's okay. Just do the change. | You're not getting fired, Wendell. I made a guy wait more than once when I was new. Count it slow, say the numbers out loud, and we'll talk about the fifty when he's gone. | Nobody's getting fired for a mistake on their second day. We'll fix the lady's money. | You're not in trouble for being new, Wendell. We'll figure it out. | wendell u r not getting fired. just finish the guy rn, we talk after | no, you're not getting fired | nobody's getting fired | you're not in trouble
+
+? The guy's holding out his hand for his change, and Wendell can't move. What do you say to Wendell?
+1 ~ I know about yesterday, and it's okay. Just do this one. | i know about the other fifty | i know what happened, just count it | you're not fired, count his change
+2 ~ What's going on, Wendell? | what's wrong, wendell | do you need to tell me something | are you okay, what is it
+3 ~ yesterday's fine | i'm not mad about the money | don't worry about yesterday
+4 ~ Hey, you're gonna be fine, just breathe and count it out | wendell just count it slow, u got this | Wendell, it's okay, you can take your time. Slow down, look at the screen, count the change out loud with me, and give him exactly what the register says. We'll fix the other stuff after he leaves. | u got this, count it slow | It's okay... take your time. | Wendell, count it out slow. The fifties are fine, you're doing okay. | It's okay to take a second, the guy can wait a bit more. Start with the twenties. | You've got this, buddy. Just go one bill at a time. | you got this | count it slow | no rush, wendell
+5 ~ we'll talk after he leaves | let's talk about yesterday later | see me when you're done
+TEEN nervous: Twenty, forty, um. Sorry. I lost it.
+~ Count the change out with me, slow and steady | Stand beside Wendell and start counting the change out loud with him | Put the fifties down, hon. Count it out loud. | Wendell, just count the money, he's waiting. | stand next to him and count the bills with him | Those two twenties are a good start, you just need one sixty more. Say each one out loud as you lay it down. I'm right here and I'm not mad. | Look at me, not the money. Just count it out in your head and say it. | Which bill are you stuck on? Show me. | i put my hand on his shoulder and count the change out with him | wendell ur ok. just count the twenties first, then the fifties, then say it | Tell him to count out loud, like a kid learning to count change. | count it out loud | count it with me | start with the twenties | just count it
+TEEN nervous: I know what it says. I just don't wanna mess it up again.
+~ Wendell, look at the screen and tell me what it says | Read me the change on the screen and I'll count with you. | Do you know what the change should be, or do you need the register to tell you? | what does the screen say | how much is his change | read me the number | look at the register
+TEEN confused: Just the twenty? That's not enough, though.
+~ Wendell, just give him the twenty and do the change after | just give him the twenty | give him what you've got | hand him the money
+TEEN nervous: I didn't give him anything yet.
+~ Did you give him the right amount? Are you sure? | is that right | did you give him the right change | is that the right amount
+
+? The customer's gone. "That was so bad," Wendell says. What do you say?
+1 ~ i messed up way worse than that | i overcharged a guy by like forty thousand | wait till you hear what i did once
+2 ~ i've hidden in the stockroom before | i used to hide back there too | i hid in the back once
+3 ~ It was bad, but it wasn't the worst thing that could happen. You got the change right, and you handled the guy. We'll go over the fifty together when it's slow, but for now you did a good job. | But you got through it, and the money was right. | you got the change right | it was slow, but it was right | the money was right
+4 ~ Being fast is the trick. You'll get it, and I'll teach you. | wendell that was ok. ur fine. just be fast n tell me stuff | you'll get quicker | it gets faster | you'll pick up speed
+5 ~ what was the red box | do you know what override means | what did the red box want
+TEEN embarrassed: Really? What'd you do?
+~ You did better than I did on my first day | Dude, a guy was jingling keys in your face and the box was beeping and you still got him his change. My first week was way worse. Go get some water. | my first day was worse | i was way worse than you | you're doing better than i did
+TEEN embarrassed: I guess. I was shaking the whole time, though.
+~ Wendell, that wasn't so bad. You did fine | Hey, I'm proud of you. You got through it | That was rough, but you did it | wendell that was rough but u got thru it | nah u did fine | It wasn't that bad... really. | It was rough. But you didn't quit, so there's that. | You did good. That guy was just being a jerk. | It wasn't that bad. You did fine, and you told me, which is what matters. | You're doing good, Wendell, honestly. We all mess up sometimes. | i say you did good and i pat his back | it wasn't that bad | you did fine | i'm proud of you | you got through it
+TEEN nervous: Not yet. I'm gonna. I'm gonna do it like right now.
+~ Did you count the drawer again? Is it right? | is the drawer right | count the drawer | did you check the drawer
+TEEN ashamed: No. I didn't fix anything yet.
+~ How much was the lady's change, did you ever fix that? | did you fix the drawer | what about the missing money | did you fix that
+* You hand him a water. He drinks like half of it.
+~ Pat him on the back and grab him a water | get him some water | take five | go sit down for a minute | here, have some water
+* You put your hand up, and he gives you a high five. He kind of misses.
+~ give him a high five | high five | fist bump | i hold my hand up
+TEEN hopeful: Okay. Yeah. I can come in early. My grandma's up at like five.
+~ Next time we practice on the register before we open. | let's practice | i'll show you how it works | we'll practice tomorrow | want to go over it
+TEEN embarrassed: When he was looking at my hands.
+~ What part felt the worst? | what was the worst part | what was so bad | which part | what freaked you out
+TEEN embarrassed: I don't know. I always think that.
+~ Why did you think you'd get in trouble, what did the other guy say? | why are you so nervous | why were you so scared | why'd you think you were in trouble
+TEEN nervous: Like, now? Can I count the drawer first?
+~ Go get us both a coffee, we're both gonna need it. | get us a coffee | want a coffee | let's take a break | go take your break
+
+? Wendell just gave his own grandma ten dollars too much. What do you do?
+1 ~ Don't say anything in front of her. | wait | i don't say anything | let him find it
+2 ~ Wait, check her change again before she leaves | You gave your grandma ten too much? Are you sure? | Count it again, Wendell, before she walks out | wendell ur grandma got 10 extra lol | Wendell, you gave her ten dollars too much. I know it's your grandma, and I know she's not going to make a big deal about it, but it's still money out of the drawer. Can you ask her to give it back, and then we'll go over it together? | Tell him to count it again. Grandma too. | bro u gave her 10 extra lol | Wendell, you overpaid her ten bucks. | Ask him to do one more count of the drawer and let him catch it. | Wendell, go get the ten back from Grandma. Right now, before she leaves. | count it again | you gave her too much | wendell, check her change
+3 ~ Let it go for now and put ten of my own in the drawer. He's had such a good day. | i'll put in the ten myself | i cover the ten | pay for it later
+4 ~ Grandma, did you happen to notice your change? | Ma'am, before you go, I think you got an extra ten in there, we're just double checking. Wendell, you're doing fine, this is why we count. | Grandma, you got ten too much, can you give it back, please? | Okay, let's not make a thing of it. Grandma, hand back the ten, and we'll call it even. | Your grandma's sweet, so let's just ask her for the ten back nicely. | grandma u got 10 too much. can u give it back plz, its ok | ma'am, he gave you too much | could i see your change | i think you got an extra ten
+* You reach for her purse.
+WOMAN surprised: Excuse me! That's my purse.
+~ Walk over and take the money out of her purse | i take the ten out of her purse and give it to wendell | take the ten back | grab the money from her | i take it out of her purse
+TEEN neutral: Yeah, I gave it to her. And the receipt.
+~ Wendell, grandma's at the door. Did you give her the change? | Did she ask for a receipt? Is it all there? | did you give her the change | did she get her receipt | is she all set
+WOMAN warm: I'm right here, honey.
+~ Grandma, did you already go to your car? Is she still outside? | is she still here | where's your grandma | did she leave
+WOMAN warm: Oh, you can never have too many staplers.
+~ Did she say what the stapler's for, or is she just here to check on you? | why does she need a stapler | what's the stapler for | did you come to check on him
+
+? He's asking for his break, and his name tag's on the counter. What do you say?
+1 ~ you know you're not fired, right | you still have a job | i'm not gonna fire you
+2 ~ Okay... yeah, go ahead. | Take it, get something to eat, and after that I'll show you the register stuff when it's quiet. | sure, go ahead | yeah, take your break | go get some lunch
+3 ~ grab us a coffee, here's a twenty | here's some money, get us both something | can you go get coffee for us
+4 ~ Yeah, go take your break. But first I want you to explain why your grandma was across the street all day, and why you took your name tag off. I'm not mad, I just need to know what's going on so I can help you next week. | Sure. Take your thirty. Are you coming back? | u coming back tho? | You took your name tag off. Are you quitting? | Why'd you take the name tag off? Did something happen? | are you quitting | you coming back after | why'd you take your name tag off
+5 ~ Let's talk about this first, and then you can go on break. Sit with me for a minute. | we need to talk first | let's talk about the money first | sit down, i wanna talk about yesterday
+TEEN embarrassed: She drove me. She's been out there since nine. She says she's just reading.
+~ Wendell, I need you to tell me everything about the grandma | Hang on, why is your grandma out there? Did she drive you? | wendell ur grandma was sitting outside all day?? | How long has your grandma been sitting out there? | is that your grandma | why is your grandma out there | has she been there all day | what's with your grandma
+TEEN embarrassed: No. She doesn't know I'm, um. No.
+~ Did your grandma tell you to go, or did you decide that on your own? | did your grandma say something | does your grandma know | is this about your grandma
+TEEN nervous: Sorry. It's on the counter. I didn't wanna lose it.
+~ Yeah, you can take your break. Where's your name tag? | Wow, you took your name tag off on your own break. Real professional, Wendell. | where's your name tag | you forgot your name tag | what's with the name tag
+TEEN nervous: Talk about, like, what?
+~ You can take your break, but come back and talk to me first | wendell u can go. take ur break. ur doin good. tlk to me after | come talk to me after | we'll talk when you get back | let's talk after your break
+* You hold out the name tag. He looks at it, and he doesn't take it.
+TEEN nervous: Oh. You can hang on to that.
+~ Pick up the name tag and hand it back to him | pick up his name tag and hold it out to him | i say yes go take ur break and i pick up the name tag | hand him his name tag | i pick up the name tag | here, don't forget this
+TEEN numb: Nothing. I'm good. I just wanna take my break.
+~ What's going on? You've been quiet for two hours. | what's wrong | are you okay | what's going on | you've been really quiet
+TEEN nervous: Number three? No, I thought, um. Never mind.
+~ Yeah, go ahead, but you got that last guy's change right and I want you to know I saw it. I've had two people quit on me this month and I'd really like you not to be number three. | i've had two people quit already | please don't quit | don't be number three
+TEEN embarrassed: You don't have to say that.
+~ Sure. You did better this morning than you think you did. | Hey, you did great today. Take your break, and we'll see how you feel after. | you did good today | you're doing great | you're better than you think
+TEEN embarrassed: She's right there. I could just wave.
+~ Yeah, take your break. Do you want to call your grandma first? | do you want to call your grandma | go see your grandma | go say hi to your grandma
+TEEN confused: Like the whole afternoon? Like, today?
+~ Not yet, buddy. Put the name tag back on and finish the afternoon, okay? | not yet | can you wait a little | finish the afternoon first | later, i need you here
+TEEN numb: Oh. Like, for good?
+~ Tell him to take the rest of the day off and go home with his grandma. | go home | take the day off | you can go home early | take the rest of the day

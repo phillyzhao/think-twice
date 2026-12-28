@@ -1,0 +1,3294 @@
+// Quick Cues. One line somebody says to you, four replies. See docs/07-pack-format.md
+// Partners, dates, exes and the player are never given a gender, because the player chooses.
+// ---------- NOTICE ----------
+== the-hall-mirror | 4 | notice
+> Your daughter is 15. She's still standing in front of the hall mirror, and the party started twenty minutes ago.
+> "I literally look disgusting."
+? What do you say?
+* "Is it the outfit, or is it just a bad day?" [3]
+* "What? No you don't! You're beautiful! Stop it." [1]
+  # She figures you have to say that. It doesn't count when it comes from you.
+* "You don't have to go. You want to stay home and watch something with me?" [1]
+  # She's still at that mirror, so part of her wants to go. You just made it really easy not to.
+* "I would've killed to look like you when I was your age." [0]
+  # Now it's about you at fifteen, and she's still in front of the mirror.
+# She's late and she still hasn't left, so it might not be about how she looks. Ask what's going on, and she can pick which one it is.
+
+== a-hand-on-the-blanket | 3 | notice
+> You're visiting your dad in the hospital. He just turned the TV off, and he's got one hand out on top of the blanket.
+> "We don't have to talk or anything."
+? What do you say?
+* "Oh, good. Scoot over." [3]
+* "Okay. You rest, and I'll be down in the cafeteria if you need me." [0]
+  # He turned the TV off so you'd stay, and you just left.
+* "Why, is there something you wanna talk about?" [1]
+  # He said no talking, and you're asking him for a talk.
+* "So the Hendersons finally sold their house..." [1]
+  # He gets to listen to you, and that's not bad. His hand's still lying there, though.
+# If he wanted to sleep, he'd be asleep. He turned off the TV and put his hand out, so he wants you there. He just doesn't want a big talk.
+
+== a-b | 1 | notice
+> Your daughter is 11. She's hiding her test behind her back, and then she shows it to you.
+> "Guess what? I got a B!"
+? What do you say?
+* "That's great. What did everybody else get?" [0]
+  # Now she's thinking about the kid who got an A.
+* "Oh my gosh, you're so smart! I knew it!" [1]
+  # It's nice. But if a B means she's smart, what does a C mean?
+* "Look at you! Which one was the hardest?" [3]
+* "Great. Go put it on the fridge." [2]
+  # She'd like that. You could also hear the whole story first.
+# She wants to tell you all about it, so ask her something. She's holding a whole test, and nobody's asked about it yet.
+
+== the-dishwasher | 1 | notice | test
+> Your partner is loading the dishwasher, and the plates are getting really loud.
+> "No, it's fine."
+? What do you say?
+* "Oh, good, I was worried for a second." [0]
+  # It looks like you didn't notice, or you noticed and you don't care.
+* "Well, you don't sound fine. What's going on?" [3]
+* "Okay, what'd I do now?" [1]
+  # "Now" makes it sound like this happens all the time, and you're tired of it.
+* "Sit down, I'll finish that. You want some tea?" [1]
+  # It's really nice, and now the dishwasher's quiet. Whatever it was is still there.
+# It's not fine, and you both know it. So ask, and then wait for the answer.
+
+== notice-anything | 2 | notice
+> Your partner is standing in the doorway, turning a little to the left and then a little to the right.
+> "So? Do you notice anything?"
+? What do you say?
+* "You look really good. Is that new?" [1]
+  # Is what new? You're guessing, and that's the next question.
+* "I was up at five, and I'm so tired. Can you just tell me?" [0]
+  # That's a no, and it sounds like it's their fault for asking.
+* "No, but now I want to. Turn around again." [3]
+* "Your hair. No, wait, the shirt. Is it your hair?" [2]
+  # You're trying, and it's pretty funny. You'd be better off looking than guessing.
+# It's okay to say you missed it, as long as you really look this time.
+
+== tired-like-what | 3 | notice
+> Your friend Kofi just canceled on you for the third time this month. Last winter he got really down and stopped answering everybody for weeks.
+> "Sorry. I'm just really tired."
+? What do you say?
+* "Okay, go get some rest. What about next Thursday?" [1]
+  # He'd say "sure," and then he'd cancel Thursday, too. And you still don't know if it's like last winter.
+* "Like, just tired, or tired like last winter?" [3]
+* "Are you sleeping, or eating, or talking to anybody?" [1]
+  # That's three questions, and he can hardly handle one.
+* "Same, and I was up till two again." [0]
+  # Now you're both tired, and he's the only one who might be in trouble.
+# He can say "like last winter" without having to bring it up himself. And now he knows that you remember.
+
+== wont-keep-you | 2 | notice
+> You're on the phone with your mom on a Sunday. She's said this three times now, and she still hasn't hung up.
+> "Well, I won't keep you."
+? What do you say?
+* "Okay, Mom. I'll call you next Sunday, all right?" [0]
+  # She said it three times, and you finally took it. She was hoping you wouldn't.
+* "Do you miss me, Mom? You can say it." [1]
+  # She probably does. Now she has to admit it, though, when all she wanted was ten more minutes of chatting.
+* "Why, is something wrong?" [1]
+  # She'd say "no, no, nothing's wrong," and then she'd really hang up.
+* "Oh, you're not keeping me! What'd you have for lunch?" [3]
+# She wants to stay on, and she's worried she's bothering you. A normal question about lunch tells her she's not.
+
+== its-doable | 2 | notice | test
+> You ask Soledad, who works for you, if she can get something done by Friday. She looks up at the ceiling before she answers.
+> "No, no, yeah. It's doable."
+? What do you say?
+* "What would you have to drop to get it done?" [3]
+* "Great, and I'll tell them it's coming on Friday." [0]
+  # She'll get it done, and you'll never hear what it cost her.
+* "You don't sound that sure." [2]
+  # Good catch. She'd probably say "no, I'm sure," though, so ask her what else is on her plate.
+* "That's great. Do you need anything from me?" [1]
+  # It's a nice offer. She'd say "no, no, I'm good," and she'd look at the ceiling again.
+# She had to look at the ceiling first, so it's probably too much. If you ask what she'd have to drop, she can tell you without saying no.
+
+== coffee-for-two | 2 | notice
+> Your neighbor Mr. Haddad lost his wife seven months ago. He's standing at his door with a cup of coffee.
+> "I still make enough for two. It's stupid."
+? What do you say?
+* "No, it's not stupid. It just takes time." [1]
+  # It's kind. It also kind of ends the talk, and he's the one who brought her up.
+* "I'll take the other cup. Did you see they're digging up the street again?" [1]
+  # He'd like the company. But he was talking about her, and now it's about the street.
+* "How did she like hers?" [3]
+* "My grandpa was like that too, and it got better." [1]
+  # Now he's hearing about your grandpa.
+# He's talking about her, so ask about her. Most people get nervous and change the subject, and he probably misses just getting to talk about her.
+
+== sick-for-tomorrow | 2 | notice | test
+> It's Sunday night. Your daughter is 9 and she's holding her stomach. You took her temperature and it's normal.
+> "I think I'm gonna be sick tomorrow."
+? What do you say?
+* "Okay, come here. You want some tea for your stomach?" [1]
+  # It's warm, and it's kind. She'd drink it, and she'd still have whatever's happening tomorrow.
+* "Is somebody being mean to you? Who is it? You can tell me." [1]
+  # It might just be a spelling test. You went right to the scary thing, and she'd probably just say no.
+* "Is something happening tomorrow?" [3]
+* "Okay, well, let's see how you feel in the morning." [2]
+  # It's not bad. She'd be lying there with it all night, though.
+# She said tomorrow, so ask about tomorrow. Her stomach probably really does hurt, and it's probably about something at school.
+
+== reading-the-shelves | 2 | notice
+> You're at a loud party with your friend Ines. She's been standing by the bookshelf reading the backs of books for twenty minutes.
+> "No, no, I'm good! I'm having a great time."
+? What do you say?
+* "Good! Come on, I'll introduce you to everybody!" [0]
+  # She's hiding from everybody, and you're bringing her everybody.
+* "Anything good? I kinda wanna hide too." [3]
+* "You don't have to stay. You want me to call you a ride?" [1]
+  # She told you she's having a great time. Now she feels like a problem.
+* "You should go talk to people. They're all really nice." [1]
+  # She knows they're nice. She just ran out of nice for a minute.
+# She's over there because she needed a break, so go hide with her for a minute.
+
+== interesting | 3 | notice | test
+> You just walked your boss through your plan. She stopped taking notes on slide three.
+> "Hm. Interesting."
+? What do you say?
+* "Good. You want me to send you the whole thing?" [1]
+  # She'd say sure. It'd sit in her inbox, with slide three still in it.
+* "I can go through it again, and I'll go slower." [0]
+  # She didn't need it twice. She needed slide three to make sense.
+* "Oh no. You hate it." [1]
+  # Now she has to say "no, no, I don't hate it," and that's all you'd get.
+* "Did I kinda lose you on slide three?" [3]
+# She stopped writing on slide three, so something bugged her. Ask about that exact slide and she'll probably tell you.
+
+== i-like-the-couch | 3 | notice
+> You're at your dad's house. He's moved his slippers, his radio and a blanket down to the living room, and it looks like he's sleeping there.
+> "There's nothing wrong with the stairs. I just like the couch."
+? What do you say?
+* "You can't live like this, Dad, and I'm ordering you a stairlift." [0]
+  # Start talking about stairlifts tonight and he won't tell you anything next time.
+* "It's a good couch, Dad. Is it your knee or your hip?" [3]
+* "It is a nice couch. You want me to bring your pillow down?" [1]
+  # He'd say thanks. And you just helped him hide it.
+* "Did you fall on the stairs, Dad, or what happened?" [1]
+  # He'd say "no!" really fast, and from now on he'd watch what he says.
+# You both know it's the stairs. Asking if it's his knee or his hip lets him tell you without it being a big deal.
+
+== train-to-fairview | 2 | notice
+> You're waiting for a train. An older man has asked you this twice in the last four minutes.
+> "Sorry, excuse me. Is this the train to Fairview?"
+? What do you say?
+* "Yep. I'm on it too, so I'll tell you when it's your stop." [3]
+* "Yes, and I was pretty clear the first time." [0]
+  # He's nervous he'll miss his stop, or he forgot he asked. Either way, now he's embarrassed, too.
+* "Yeah, it is." [2]
+  # True, and nice enough. He'll ask you again in two minutes.
+* "Yes, sir. Is there somebody I can call for you?" [1]
+  # He asked about a train. Now it sounds like you think something's wrong with him.
+# He's worried he's going to miss it. Now he can stop worrying.
+
+== slowing-down | 1 | notice
+> You've been in the car for three hours. Your partner's driving, and slows down right before an exit with a bunch of restaurants.
+> "Are you hungry at all?"
+? What do you say?
+* "Nah, I'm good." [0]
+  # Your partner's the one who's hungry. Now you're both driving right past the food.
+* "Not really. You want me to look up something for later?" [1]
+  # That's helpful, and there's a bunch of restaurants right there.
+* "Well, I could eat." [3]
+* "If you wanna stop, just say you wanna stop." [1]
+  # You got it, so you could just say yes to it.
+# When somebody asks if you're hungry right next to a bunch of restaurants, they're hungry.
+
+== closed-the-door | 2 | notice | test
+> It's 4:50 in the afternoon. Obinna's the best person on your team, and he just came into your office and shut the door. He's never done that.
+> "Hey, do you have like five minutes? It's nothing big."
+? What do you say?
+* "I'm buried, but I can do tomorrow." [0]
+  # He finally got himself to shut the door. He might not do it again.
+* "Uh-oh. Please tell me you're not quitting." [1]
+  # He'd say no, even if that's why he came in.
+* "Of course. Walk with me, I'm just getting coffee." [1]
+  # He shut the door, and you just opened it.
+* "Of course. Sit down, I've got twenty." [3]
+# People don't shut the door for something small, so give him real time. He said five minutes because he didn't want to ask for twenty.
+
+== mostly-brass | 3 | notice | test
+> Your daughter is 16 and she plays the violin. Her concert's on Thursday. She's picking at the tape on her case and not looking at you.
+> "You don't have to come. It's gonna be so boring. It's mostly brass."
+? What do you say?
+* "Okay, I mean, if you don't want me there." [0]
+  # You'd be hurt, and she'd have to fix it, right before her concert.
+* "What? Of course I'm coming! I wouldn't miss it for anything!" [2]
+  # She did need to hear that you're coming. It also makes it a really big deal.
+* "I like brass. Where should I sit so you can't see me?" [3]
+* "Okay. What time should I pick you up after?" [0]
+  # She gave you a way out, and you took it. She'd look for you from the stage.
+# She does want you there. She just doesn't want to see your face while she's playing.
+
+== four-covered-dishes | 3 | notice | test
+> Your neighbor Lidia cooked all weekend because her son was coming over on Sunday, and he didn't show up. It's Monday, and she's at your door with four big dishes of food.
+> "He had a work thing. You know how they are, they're so busy."
+? What do you say?
+* "He should've called you before you did all that cooking." [0]
+  # She'd spend the next ten minutes sticking up for him.
+* "Oh wow, is that the rice? Come in, come eat with me!" [3]
+* "Aw, that's too bad. Well, there's always Christmas." [1]
+  # Now she's wondering if he'll even come for Christmas, and she's still standing there with four dishes.
+* "Thank you, that's so nice of you. I'll bring the dishes back on Friday, okay?" [1]
+  # You got dinner, and she goes home by herself again.
+# She cooked all that so she could eat with somebody, so eat with her.
+
+== the-shrimp | 1 | notice
+> You're on a first date and you picked the place. Your date's been pushing the same shrimp around the plate for a while now.
+> "No, no, it's really good!"
+? What do you say?
+* "Right? I come here all the time." [0]
+  # Now your date has to eat it.
+* "I'm glad. You want some more of the sauce?" [1]
+  # Now there's sauce on it, and your date still has to eat it.
+* "Do you wanna trade with me?" [3]
+* "You hate it. It's okay! You wanna go get pizza?" [3]
+# Let your date stop pretending, and don't make it a big deal. Trading works, and so does pizza.
+
+== coat-still-on | 4 | notice | test
+> It's Marisol's first day back at work after having a baby. It's 9:40 and she's still got her coat on.
+> "It's so good to be back!"
+? What do you say?
+* "Aw, you must miss her so much." [0]
+  # She does. And now she's crying at her desk.
+* "Come get coffee with me before you open your email." [3]
+* "We missed you! It was a mess, nobody could find anything." [2]
+  # It's good to hear. It also means there's a mess waiting for her.
+* "I saved you a seat. The big meeting's in ten minutes." [1]
+  # She's not ready for the big meeting. She's still wearing her coat.
+# Her coat's still on, so she's not really ready to be there yet. Coffee gives her ten minutes, and nobody has to talk about it.
+
+== hows-your-kitchen | 3 | notice
+> Your friend Tobias just told you, really fast, that his brother got arrested. Then he laughed.
+> "So anyway! How's your kitchen coming?"
+? What do you say?
+* "Oh my god, the kitchen. They sent the wrong tiles." [0]
+  # He gave you the easy way out, and you took it. He'll think you didn't want to hear about it.
+* "Wow. Okay. That's a lot. I don't even know what to say." [1]
+  # That's honest. Now he feels like he said too much.
+* "Oh, forget the kitchen. When did this happen?" [3]
+* "It's coming along. Let me know if you need anything, okay?" [1]
+  # He changed the subject, and you let him. He'd just say "sure, thanks."
+# He told you, and then he got nervous and changed the subject. Go back to it.
+
+== any-big-plans | 3 | notice
+> It's Friday at 5:30. Ellis from accounting is walking past your desk with a coat on and one earbud in, already halfway to the elevator. You kind of have a crush.
+> "Any big plans this weekend?"
+? What do you say?
+* "Not really. How about you?" [3]
+* "Not yet! I've been meaning to ask you out, actually." [1]
+  # Ellis has one earbud in, so you'd have to say it twice. Across the whole office.
+* "Sleeping, mostly. You look really nice today, by the way." [1]
+  # You'd get a "thanks," and then the elevator. And you still don't know what Ellis is doing this weekend.
+* "Oh, so on Saturday my sister's moving, so I have to get the van..." [1]
+  # The elevator's here, and you're still getting the van.
+# It's probably just something to say on the way out, so keep it short and ask back. If Ellis stops walking, now you're talking.
+
+== red-eyes-lettuce | 4 | notice
+> You're at the grocery store. The cashier's eyes are all red, and he won't look up from your lettuce. There are six people behind you.
+> "Hi, did you find everything okay?"
+? What do you say?
+* "Are you okay? Have you been crying?" [1]
+  # There are six people behind you, and they all heard that.
+* "I did. You want me to go get somebody for you?" [1]
+  # Now the whole line knows that something's wrong.
+* "I did. And hey, no rush." [3]
+* "Yep, thanks." [1]
+  # It's what everybody says, so he'd keep rushing through the line with his eyes all red.
+# He's just trying to get through his shift. You can be nice about it without making him talk about it.
+
+== a-good-week | 2 | notice
+> Your friend Lorraine's husband has Parkinson's, and she takes care of him. You just asked her how she's doing.
+> "Oh, you know, he's having a good week."
+? What do you say?
+* "Good. And how are his walks going?" [1]
+  # You asked about her, and you're both talking about him again.
+* "You're so strong. I seriously couldn't do it." [0]
+  # Now she can't tell you that she's not.
+* "Well, let me know if I can do anything, okay? Like, anything." [1]
+  # She'd have to think of something first, and she's got no thinking left.
+* "Good. And how are you?" [3]
+# You asked about her and she told you about him. So ask again. Everybody asks her about him, and hardly anybody asks about her.
+
+== dont-know-why-i-called | 4 | notice
+> It's nine at night. Your brother Anton never calls. He barely even texts. And he just called you.
+> "Hey. I don't really know why I called."
+? What do you say?
+* "Ha, well, I'm here, and you can call me back when you remember." [0]
+  # He never calls, and he just did. He won't be calling back.
+* "That's okay. I'm just folding laundry. Hang out for a minute." [3]
+* "What's wrong? Something's wrong, right? What happened?" [1]
+  # He'd say "nothing" and hang up.
+* "Okay. Is it about Mom?" [1]
+  # You're guessing, and now he has to say yes or no to something.
+# He probably does know why, and he's not ready to say it. Just keep him on the phone.
+
+== shes-not-hungry | 5 | notice
+> Your friend Meera's been really quiet since she got married. You're all at dinner, and you ask her if she wants the last dumpling. Her husband answers for her.
+> "No, she's good. She's not hungry."
+? What do you say?
+* "No worries. Does anybody else want it?" [0]
+  # She's sitting right there, and now two people have decided what she wants.
+* "Okay, you know she can talk, right?" [1]
+  # It'd feel really good to say. She's the one who has to go home with him, though.
+* "Meera? Do you want it? It's yours." [3]
+* "Do you always answer for her? Cause I've noticed you do that a lot." [0]
+  # He'd be embarrassed in front of everybody, and she'd hear about it later.
+# Ask Meera again and let her answer. He'll hear you do it, and nobody had to fight.
+
+// ---------- EMPATHY ----------
+== in-charge-of-the-peas | 1 | empathy | test
+> You're making dinner and it's already late. Your son is 4, and he just dragged a chair over to the counter.
+> "I wanna help!"
+? What do you say?
+* "Sure! You're in charge of the peas." [3]
+* "Not now, sweetie. I was almost done, and it's faster if I do it." [1]
+  # You'd save ten minutes. If he hears it often enough, he's going to stop asking.
+* "Go see what your sister's doing." [0]
+  # He wanted to help so badly that he brought a chair, and you sent him out of the kitchen.
+* "I'd love that. You want to pick the movie for after?" [1]
+  # He wanted to help with dinner. He's got a chair and everything.
+# It'll take longer, and there'll be peas on the floor. That's what it costs, and it's worth it.
+
+== the-handshake | 4 | empathy | test
+> You just got promoted. Vikram, who works with you, comes over and shakes your hand.
+> "Congratulations. I applied for it too, actually. I guess nobody told you."
+? What do you say?
+* "Oh. No, nobody did. Thanks for telling me yourself." [3]
+* "Oh no! You would've been so much better at it!" [0]
+  # It sounds nice, and now he has to make you feel okay about getting it.
+* "I'm sorry. You want me to ask them why?" [1]
+  # He came over to shake your hand. He didn't ask you to look into it.
+* "I hope that's not gonna be a problem." [0]
+  # He just congratulated you, and that sounds like a warning.
+# That was hard for him to say, so thank him for it.
+
+== the-front-door | 1 | empathy
+> It's midnight and the lights are off. Your partner asks you this like twice a week.
+> "Did you lock the door?"
+? What do you say?
+* "Yep." [2]
+  # It's true, and your partner's still lying there thinking about it.
+* "Pretty sure, but I'll go check." [3]
+* "It's locked. You checked it last night, too." [1]
+  # Now your partner feels dumb, and still isn't sure.
+* "If somebody really wants to get in, a lock's not gonna stop them." [0]
+  # Good luck sleeping now, both of you.
+# Checking takes you ten seconds, and then your partner can sleep.
+
+== i-passed | 1 | empathy
+> Your son is 16. He just got back from his driving test, and he's trying really hard not to smile.
+> "So, um. I passed."
+? What do you say?
+* "You passed! Keys are right there. Go get me a coffee." [3]
+* "Finally! And now you have to be so careful out there." [1]
+  # He was happy for about four seconds.
+* "Nice! How many points did they take off?" [1]
+  # He was trying so hard not to smile. Now he has to tell you what he got wrong.
+* "Okay. So let's sit down and go over some rules." [0]
+  # You're right about the rules. They can wait till tomorrow.
+# Sending him for coffee shows him you trust him, and that's all he wants right now.
+
+== how-many-kids | 5 | empathy
+> Your friend Rukmini's son died two years ago. You're at a party with her, and somebody just asked her if she has kids. She turns to you.
+> "What do I even say to that?"
+? What do you say?
+* "Honestly, just say no. It's easier." [0]
+  # It's easier for the person who asked. It isn't easier for her.
+* "Whatever you want. I'll back you up either way." [3]
+* "Who was that? You want me to go say something to her?" [1]
+  # She doesn't want anybody in trouble. She just wants to know what to say.
+* "You'll always be a mom, Rukmini." [1]
+  # It's true, and she knows that. She asked you what to say.
+# Some nights she'll want to talk about him and some nights she won't, and both are okay. She gets to pick tonight.
+
+== which-month | 1 | empathy
+> Your partner takes pictures of pigeons. The city's making a calendar, and they just emailed.
+> "They picked one of mine!"
+? What do you say?
+* "Aw, that's great, honey." [1]
+  # You'd say the same thing about a good parking spot.
+* "No way. What do they pay for one?" [0]
+  # You went straight to the money. They're still at the part where somebody picked their pigeon.
+* "I told you you were good. Didn't I tell you?" [2]
+  # It's sweet. It's also kind of about how right you were.
+* "Wait, what month are you?" [3]
+# That's the fun question, and your partner's dying to tell you.
+
+== from-a-stairwell | 1 | empathy
+> Your friend Amara just called you from the stairs at work. She's whispering.
+> "I got it. They just told me. I got the job!"
+? What do you say?
+* "That's amazing! When do you start? Is it more money? Do you have to move?" [2]
+  # You're excited, and she can tell. That's a lot to answer from the stairs, though.
+* "Oh my god! Say it again!" [3]
+* "See? You were all worried about nothing." [1]
+  # She was worried, and now she feels silly about it on her best day.
+* "I'm so happy for you. When are you gonna tell your boss?" [1]
+  # She's standing on the stairs at her old job. You just reminded her.
+# She's so happy right now, so just let her say it again. You can ask about the money later.
+
+== duchess | 2 | empathy
+> Your coworker Hal is just standing at the copier. He's not copying anything.
+> "We had to put Duchess down last night. I know, I know, she's just a dog."
+? What do you say?
+* "I'm sorry, Hal. Is that the one who ate the remote?" [3]
+* "Are you gonna get another one?" [0]
+  # It was last night.
+* "I'm sorry, Hal. How old was she?" [2]
+  # Everybody's going to ask him that one. You're the one who remembers the remote.
+* "I'm so sorry for your loss. Please let me know if there's anything I can do." [1]
+  # It's polite. It's also what they print on a card.
+# He said "she's just a dog" so nobody else would say it first. Bring up something you remember about her, and he gets to talk about her.
+
+== next-to-the-microwave | 1 | empathy
+> Your partner just got home from work and is lying on the hallway floor, shoes and backpack still on.
+> "They moved my desk. I'm right next to the microwave now."
+? What do you say?
+* "That sucks. Can you ask them to move it back?" [1]
+  # Your partner's probably thought of that. Nobody lies down on the floor to get a to-do list.
+* "At least you still have a job. They're laying people off at my work." [0]
+  # Now your partner isn't even allowed to be annoyed.
+* "Oh no. Who's the fish guy?" [3]
+* "Ugh, that's annoying. So what do you want for dinner?" [1]
+  # Half a second of ugh, and then it's about dinner.
+# Just be annoyed about it together for a minute. You can fix it tomorrow, if it even needs fixing.
+
+== you-like-her-more | 2 | empathy
+> Your son is 5. He's watching you change his baby sister's diaper, again.
+> "You like her more than me."
+? What do you say?
+* "That's not true! I love you both exactly the same." [1]
+  # "Exactly the same" doesn't mean much when you're five and you've been waiting all day.
+* "I know, I've been with her all day. Come here, you." [3]
+* "Oh, stop, don't be silly. You're my big boy!" [0]
+  # He told you something big, and you told him he's silly.
+* "She's little, so she needs me more. You want to hand me the wipes?" [1]
+  # He'd get to be close to you, and that's nice. He also just heard that she comes first.
+# He's right that she gets more of your time, so tell him that. Then pull him onto your lap.
+
+== results-day | 2 | empathy | test
+> Your cousin Joaquin took the bar exam for the second time this summer. The results came out two minutes ago, and he's calling you.
+> "Nope. Didn't pass."
+? What do you say?
+* "You'll get it next time, I know you will." [1]
+  # You don't know that, and he's got to get through this one first.
+* "I'm so sorry. When can you take it again?" [1]
+  # He found out two minutes ago. He can't think about next time yet.
+* "I mean, maybe it's a sign. You never even liked law." [0]
+  # He studied for this all year.
+* "Damn. I'm just gonna come over with food." [3]
+# He doesn't have to talk, and he doesn't have to decide anything. All he has to do is open the door.
+
+== toothbrush | 2 | empathy
+> It's eleven o'clock on a Sunday night. Your partner's brushing teeth and looking in the mirror.
+> "I think I kinda hate my job."
+? What do you say?
+* "Everybody feels like that on Sunday night." [1]
+  # Could be that. You just decided it without asking.
+* "Oh wow. Since when?" [3]
+* "Okay, but we can't really afford for you to quit right now." [0]
+  # Nobody said quit. Now your partner's got the job to worry about, and the money.
+* "That sucks. You want to look for something new together?" [1]
+  # It might be a good idea later. You don't even know what's wrong yet.
+# This could be nothing or it could be really big, so find out.
+
+== not-even-serious | 2 | empathy | test
+> Your son is 17. He just came out of the bathroom after a fifty-minute shower.
+> "We broke up. It's whatever. It wasn't even that serious."
+? What do you say?
+* "There's plenty of other fish, trust me." [0]
+  # He wanted that fish.
+* "Did you end it, or did they?" [1]
+  # You want to know. That's for you, though, and he just spent fifty minutes in the shower.
+* "I'm sorry. I'm making grilled cheese, you want one?" [3]
+* "I'm sorry, buddy. You want me to talk to their mom?" [0]
+  # He'd never come out of that bathroom again.
+# He was in there for fifty minutes, so it's not "whatever." Tell him it sucks and make him a sandwich, and he'll talk if he wants to.
+
+== twins | 1 | empathy
+> It's five in the morning and you're outside the hospital. A guy in a paper gown walks out by himself. He looks at you like he can't believe it.
+> "Twins. We had twins."
+? What do you say?
+* "No way! Did you know?" [3]
+* "Congratulations! Get some sleep while you can." [2]
+  # It's nice. He's going to hear the sleep joke from everybody else all week.
+* "That's huge. You need some help calling people?" [1]
+  # He's got all day for that. Right now he just wants to say it to somebody.
+* "My sister had twins, and the first year almost killed her." [0]
+  # He'd carry that one all the way back upstairs.
+# He's got the biggest news of his life and there's nobody awake to tell. So let him tell you.
+
+== three-legged-cat | 2 | empathy
+> Your friend Anders got dumped three weeks ago. He's sitting there looking at his phone.
+> "I saw a cat with three legs today, and I was like, I have nobody to tell."
+? What do you say?
+* "I'm sorry. You want to come over and get your mind off it?" [1]
+  # It's a good offer. He just told you about a cat, though, and you didn't hear it.
+* "Don't text her. Give me your phone." [1]
+  # Maybe he was going to. But he just told you about a cat, and you asked for his phone.
+* "But you've got tons of people, and you've got me!" [2]
+  # He does have you. So show him, and ask about the cat.
+* "Tell me! Was it fast?" [3]
+# That's what he misses, having somebody to tell the dumb little stuff to. So be that person tonight.
+
+== someone-external | 3 | empathy
+> Nkechi, who works with you, has been running her team for eight months without the title. They finally picked somebody for the job.
+> "They hired somebody from outside."
+? What do you say?
+* "That's so messed up. After eight months?" [3]
+* "Did they say why? I'd ask them for some feedback." [1]
+  # It makes it sound like she did something wrong.
+* "Really? Who'd they pick?" [1]
+  # Now you're talking about the new person, and not about her eight months.
+* "It's their loss. You're gonna find something better." [1]
+  # She didn't say she's leaving. You kind of just packed her stuff.
+# She's been thinking about those eight months all day, so say it for her.
+
+== id-like-to-work | 4 | empathy | test
+> Piotr works for you. He's standing at your office door with his laptop.
+> "My wife moved out on Sunday. I'd kinda like to just work, if that's okay."
+? What do you say?
+* "Take some time off. Seriously, go home." [0]
+  # Home's the apartment she just moved out of.
+* "Oh no. Do you want to talk about it?" [1]
+  # He just told you what he wants, and it's not talking.
+* "Of course. And you know my door's always open." [2]
+  # That's kind. He'll spend all day wondering who knows, though.
+* "That's totally fine. What do you want me to tell people?" [3]
+# He told you what he needs, so let him have it, and let him pick who knows.
+
+== miss-being-bored | 1 | empathy | test
+> Your friend Leilani has a three-week-old baby. She's holding the baby in one arm and a piece of cold toast in the other hand.
+> "I love her. I really do. I just, like, miss being bored."
+? What do you say?
+* "I bet. You want me to bring you dinner tonight?" [2]
+  # That's a good offer, and she'd take it. She's still got the baby on her arm, though.
+* "Give her to me. Go be bored for an hour." [3]
+* "I can help, and I mean it. Just tell me when." [1]
+  # You do mean it. She's never going to call you, though.
+* "Just wait till she's walking." [0]
+  # She's barely getting through today, and you just told her it gets worse.
+# Take the baby right now and she doesn't have to set anything up.
+
+== its-back | 4 | empathy
+> Your friend Ruth had cancer, and she's been okay for four years. She just called you from the parking lot at the clinic.
+> "So, it's back."
+? What do you say?
+* "You beat it before, and you'll beat it again." [1]
+  # Now she has to act brave for you, and she just found out.
+* "I'm so sorry. You want me to look up some doctors?" [1]
+  # She's got a doctor. She's sitting in the parking lot, and she needs a minute.
+* "Oh no. I'm so sorry, Ruth." [3]
+* "Just stay positive. That's half of it." [0]
+  # If it gets worse, that makes it her fault.
+# There's nothing you can fix in the first minute, so don't try. Just stay on the phone with her.
+
+== she-lands-friday | 1 | empathy
+> Your neighbor Mr. Baptiste is washing his car for the second time today. His daughter's in the navy and he hasn't seen her in eight months.
+> "She gets in Friday!"
+? What do you say?
+* "Oh, nice! When does she have to go back?" [2]
+  # She's not even here yet, and now he's thinking about the day she leaves.
+* "My cousin was gone for two years, and it went by so fast." [0]
+  # Eight months didn't go by fast for him. And now you're talking about your cousin, and not about Friday.
+* "That's great. You want a hand with the other side?" [1]
+  # The car was clean the first time. He just can't sit still, and he'd love it if you asked about her.
+* "What are you gonna cook her?" [3]
+# Friday's all he's been thinking about, so ask him about Friday.
+
+== sixty-days | 3 | empathy | test
+> You're out to dinner with your dad. He's had a drinking problem for a long time. He orders a club soda, and then he's quiet for a minute.
+> "It's sixty days today."
+? What do you say?
+* "Sixty! What are we doing for ninety?" [1]
+  # He's got today. You just handed him thirty more.
+* "I never thought you had a problem, honestly." [0]
+  # He did, and he knows it, and he's working really hard on it.
+* "Sixty, Dad! How's day sixty going?" [3]
+* "Dad, I'm so proud of you. I knew you could do it." [2]
+  # That makes it sound like he's done. He's on day sixty, and tomorrow he has to do it again.
+# He's just trying to get through today, so ask him about today.
+
+== told-my-dad | 3 | empathy
+> Your friend Emre's been trying to work up to this for about a year. He just called you.
+> "So I told my dad I'm gay."
+? What do you say?
+* "Oh my god, you did it! How are you?" [3]
+* "What'd he say?" [2]
+  # You'll want to know that. Ask about him first, and about his dad second.
+* "Finally! I mean, we all knew." [0]
+  # It took him a year, and you just told him it wasn't news.
+* "Wow. Who's next, your grandma?" [0]
+  # He just did the hardest one. Let him sit down first.
+# The big news is that he said it. So ask about him.
+
+== over-it-by-now | 3 | empathy | test
+> Your friend Benedikt's husband died a year ago. You're at the grocery store together, and he's holding the cereal his husband used to eat.
+> "It's been a year. Like, I should be over it by now."
+? What do you say?
+* "I know it's hard. You want to have dinner with us on Sunday?" [1]
+  # It's a warm thing to say. He'd still go home thinking he should be over it by now.
+* "You know he'd want you to be happy." [0]
+  # Now he's letting his husband down, too.
+* "Have you thought about meeting somebody?" [0]
+  # He's still holding his husband's cereal. A date's a long way off.
+* "Says who?" [3]
+# There's no deadline, and nobody gets to give him one.
+
+== eleven-years-and-a-blender | 3 | empathy
+> Your friend Paulo signed his divorce papers today. He just showed up at your door holding a blender.
+> "Eleven years, and this is what I got. A blender."
+? What do you say?
+* "Okay, but how are you really doing?" [1]
+  # He brought a joke so that nobody would ask him that yet.
+* "Oh, Paulo. You want to sit down and talk about it?" [1]
+  # He will, later. Right now he's got a blender and a joke, and he'd like to start with those.
+* "Get in here. What are we making?" [3]
+* "Trust me, you're so much better off." [1]
+  # Maybe he is. He signed it today, though.
+# He showed up with a joke because he can't do the sad part yet, so go along with it. He'll tell you how he's really doing once he's been there a while.
+
+== laugh-like-that | 5 | empathy | test
+> You were at a dinner, and you spent the whole night laughing with an old friend from college. Now you're in the car and your partner's driving.
+> "You haven't laughed like that with me in, like, a really long time."
+? What do you say?
+* "It was just one dinner, and we're just friends." [0]
+  # That's not what your partner was asking. It is now.
+* "Yeah, I know. I miss it." [3]
+* "I'm sorry. I'll try to be more fun with you." [1]
+  # Your partner didn't ask you to try harder. They just miss you.
+* "Aw, do you miss me? That's kinda cute." [0]
+  # Your partner told you something sad, and you made it cute.
+# Your partner misses you, and you miss it too, so say that.
+
+== no-heartbeat | 5 | empathy
+> Your friend Paloma was eleven weeks pregnant, and you're the only person she told. She just texted you.
+> "They couldn't find a heartbeat."
+? What do you write back?
+* "I'm so sorry. Do you want to tell me what happened?" [1]
+  # She'd have to type out the worst hour of her life.
+* "I'm here for you. If you need anything at all, just tell me." [1]
+  # You mean it. She'd have to think of something and then ask you for it, though, and she can't do that tonight.
+* "I'm so sorry. I can be there in twenty minutes, yes or no?" [3]
+* "It's nobody's fault. These things usually happen for a reason." [0]
+  # She's not ready for reasons.
+# All she has to do is say yes or no.
+
+== never-guess-who | 1 | empathy | test
+> Your partner just walked in with the groceries, coat still on.
+> "You're never gonna guess who I just saw."
+? What do you say?
+* "Hold that thought. Did you get the eggs?" [0]
+  # There goes the story.
+* "Okay, who?" [2]
+  # You'll hear who it was. It's just way more fun if you play along.
+* "Your dentist. No, wait. Your dentist on a date." [3]
+* "Hang on, I just gotta finish this." [1]
+  # By the time you're done, it's not a story anymore.
+# You're supposed to guess, and you're supposed to get it wrong.
+
+== the-yellow-kitchen | 1 | empathy
+> Your sister and her husband made an offer on a house. She'd already picked out yellow paint for the kitchen.
+> "So, we didn't get the house."
+? What do you say?
+* "I'm so sorry about your yellow kitchen." [3]
+* "I'm sorry. Are there any others you like?" [1]
+  # She doesn't want to hear about some other house tonight.
+* "How much did you guys offer?" [0]
+  # Now she's wondering if they should've offered more.
+* "It's a crazy market, and everybody's going through it." [1]
+  # It's true, and it makes her one of a thousand people who didn't get a house.
+# She'd already pictured herself living there, and remembering the color tells her you get it.
+
+== geraldene | 2 | empathy
+> Geraldine, who works with you, is retiring today. They got her a cake, and they spelled her name wrong on it.
+> "Thirty-one years I've worked here."
+? What do you say?
+* "Well, it's the thought that counts." [0]
+  # Nobody put any thought into it, and that's the problem.
+* "Oh no. I'll go find the lady who ordered it." [1]
+  # Then the rest of her party's about the cake.
+* "Give me the piece with the wrong letter." [3]
+* "Well, at least it's chocolate." [1]
+  # They got her name wrong after thirty-one years. Chocolate doesn't fix that, and she'd just say "yeah."
+# You both know it's bad, so get her to laugh about it.
+
+== the-armrest | 1 | empathy
+> Your plane's taking off. The stranger next to you is holding on to the armrest with both hands.
+> "Sorry, I'm not great with flying."
+? What do you say?
+* "You know, the drive here was way more dangerous." [1]
+  # Everybody who's scared of flying already knows that. It doesn't help.
+* "You want me to talk or leave you alone?" [3]
+* "I fly every week, and I'm still here!" [0]
+  # It sounds like there's nothing to be scared of. The stranger's still scared, and now a little embarrassed, too.
+* "No worries. I'll ask them for some water." [1]
+  # You're taking off. Nobody's getting up for twenty minutes.
+# Some people want to talk and some people want quiet, so just ask.
+
+== shes-four | 2 | empathy
+> You're on a second date. Your date keeps moving the fork around and looks kind of nervous.
+> "Okay, so before this goes any further. I have a kid. She's four."
+? What do you say?
+* "Oh! Wow. Okay. No, that's fine. That's totally fine." [1]
+  # It sounds like you're trying to talk yourself into it.
+* "Okay. Do you have her every weekend?" [0]
+  # It sounds like you're checking your calendar.
+* "Oh my god, I love kids!" [1]
+  # That's about kids. Your date's talking about one kid.
+* "Aw, what's her name?" [3]
+# Ask about her like you'd ask about anybody. That's what your date was hoping for.
+
+== the-cardboard-box | 2 | empathy
+> Your brother just showed up at your door. He's holding a cardboard box with a plant in it.
+> "I quit. I just, like, stood up and quit."
+? What do you say?
+* "Wait, without another job lined up? What about insurance?" [0]
+  # He's probably been asking himself that the whole way over, with the plant. He wants to tell you how it went.
+* "Good for you! You deserve way better than that place." [2]
+  # It's nice to hear. He's still holding the best story he's had all year, though.
+* "You did NOT. What did you say to them?" [3]
+* "Okay. You want to sit down and figure out what's next?" [1]
+  # He'll need that tomorrow. Tonight he's got a plant and a story.
+# He's dying to tell you the story, so let him. You can both freak out about it tomorrow.
+
+// ---------- CALM ----------
+== that-babys-hat | 1 | calm
+> It's cold out. A woman you don't know stops you on the sidewalk and leans over your stroller.
+> "That baby needs a hat."
+? What do you say?
+* "He had one. He threw it." [3]
+* "Thanks, we're good." [3]
+* "You're right. Do you know a store around here that sells them?" [1]
+  # Now she's coming with you.
+* "Oh my god, I know, I'm so sorry, I had one, I must have left it at home." [1]
+  # A big apology just gives her more to say.
+# Tell her what happened and keep walking. There's nothing left for her to say.
+
+== his-other-boat | 2 | calm
+> You're at a work dinner. The guy next to you has been talking for an hour about his boat, his other boat, and his divorce.
+> "You don't really talk much, do you?"
+? What do you say?
+* "Sorry, I had a long day. So what kind of boat is it?" [0]
+  # You just bought yourself another hour.
+* "I was going to, but you never stopped talking." [1]
+  # You're right, and the rest of dinner's going to be very quiet.
+* "I was waiting to hear if there's a third boat." [3]
+* "No, no, keep going! It's so interesting!" [0]
+  # He would, for another hour. And he'd just asked you something for the first time.
+# The third boat will make him laugh, and then maybe he'll ask you something.
+
+== snacks-mostly | 3 | calm
+> You're at the playground. Your son's autistic, and he's putting rocks in a line from smallest to biggest. A mom you don't know looks at him, and then at you.
+> "Honestly, I don't know how you do it."
+? What do you say?
+* "Mostly snacks." [3]
+* "Okay, what's that supposed to mean?" [1]
+  # She'd feel terrible, and you'd spend the next five minutes on her.
+* "It can be really hard. You just have to get to know him." [1]
+  # Your son's right there with his rocks, and he just heard two grown-ups talk about how hard he is.
+* "Oh, he's such a blessing. He's our little angel." [1]
+  # She'd say "aww," and she'd feel even more sorry for you.
+# She was trying to be nice, and it came out like she feels sorry for you. Keep it light and move on. Your son's right there, and he can hear whatever you say about him.
+
+== over-the-soup | 5 | calm | test
+> You're having lunch with your mom. She's 81, and lately she's been saying things she never used to say.
+> "I never really wanted kids, you know."
+? What do you say?
+* "That's okay, Mom. You want some more bread?" [1]
+  # You were so nice about it, and you closed the door. She won't bring it up again.
+* "Wow. I was there, you know." [1]
+  # That hurt, and you're allowed to say so. She'd say sorry, and you'd never hear the rest.
+* "Yeah, we could tell." [0]
+  # You'd think about that one for years.
+* "What did you wanna do instead?" [3]
+# That hurts, and you can be hurt about it later. But she might've waited fifty years for somebody to ask her.
+
+== come-get-me | 2 | calm
+> It's 11:40 at night. Your son is 16, and he told you he was sleeping over at Owen's. He just texted you.
+> "can u come get me pls"
+? What do you write back?
+* "Where are you?? I thought you were sleeping at Owen's" [1]
+  # He'd have to explain himself before he gets a ride.
+* "On my way. Send me the address" [3]
+* "wait have you been drinking?" [0]
+  # He might have been. That's exactly when you want him to text you.
+* "Ok, give me ten minutes. What happened at Owen's?" [1]
+  # You're on your way, and that's great. He'd have to type out the whole thing on somebody's porch, though.
+# He asked you for help, and that's exactly what you want him to do. Save the questions for breakfast, or next time he'll text somebody else.
+
+== one-wheel | 2 | calm
+> You work at a store that sells luggage. A guy just slammed a suitcase down on the counter. One of the wheels is gone.
+> "This thing's a piece of crap. Are you people stupid or what?"
+? What do you say?
+* "Sir, I'm gonna need you to calm down." [0]
+  # Nobody's ever calmed down because of that sentence.
+* "Okay, when did the wheel come off?" [3]
+* "I just got here, and you're already yelling at me." [1]
+  # You're right. Now you're fighting about the yelling, though, and the wheel's still gone.
+* "Oh wow. I'll get you a brand-new one, for free." [1]
+  # You don't even know if he bought it here. He might've thrown it down the stairs.
+# He came in looking for a fight, so ask him about the suitcase.
+
+== why-we-got-divorced | 3 | calm
+> You're picking your daughter up from your ex's place, and you're eleven minutes late. Your ex is waiting on the porch with her backpack.
+> "See, this is exactly why we got divorced."
+? What do you say?
+* "No, we got divorced because of a lot more than that, actually." [0]
+  # Now you're going through the whole marriage on a porch.
+* "There was an accident on the bridge. How was she today?" [1]
+  # It's a good reason. You still didn't say sorry, and that's what your ex is waiting for.
+* "I'm late, and I'm sorry." [3]
+* "Can we not do this in front of her, please?" [1]
+  # You're right. It's also kind of a shot, so you'd get one back.
+# You are late, so say sorry for that and leave the rest alone.
+
+== going-quiet | 3 | calm | test
+> You and your partner are fighting about your mom. About halfway through, you just stopped answering.
+> "Oh, great. So now you're not talking to me."
+? What do you say?
+* "Every time I say anything, you twist it around." [0]
+  # That's a new fight on top of the old one.
+* "Fine, you're right, whatever. Whatever you want." [0]
+  # Nobody ever felt right after hearing that.
+* "I just need some space. I'm gonna go for a drive." [1]
+  # A break's a good idea. Your partner doesn't know if you'll be back in an hour or tomorrow, though.
+* "I'm too mad to talk. Give me twenty minutes and I'll come back." [3]
+# When you just go quiet, it feels like you're done with the whole thing. Say when you'll be back and it's just a break. You do have to come back, though.
+
+== higher-than-that | 2 | calm | test
+> You're interviewing for a job. The recruiter asked what salary you want, and you told her. Now she's looking at her screen.
+> "Hm. That's a little higher than we were thinking."
+? What do you say?
+* "I'm flexible! I could come down a little." [0]
+  # You just gave yourself a pay cut, and she hadn't even asked for one.
+* "I understand. Can I think about it till tomorrow?" [1]
+  # Think about what? She didn't tell you a number.
+* "Well, that's what I'm worth." [1]
+  # Maybe so. She was only talking about a number, though, and now it's about you.
+* "Okay, what were you thinking?" [3]
+# They've got a number too, so ask for it.
+
+== by-one-corner | 2 | calm | test
+> It's 8:05 in the morning. Your boss comes over to your desk with the report you turned in last night.
+> "I'm gonna be honest, this is a disaster."
+? What do you say?
+* "I was up till two working on that." [1]
+  # It's probably true. It doesn't fix the report, though.
+* "Okay. Which part?" [3]
+* "Okay. I'll have a new one on your desk by noon." [1]
+  # You don't know what's wrong with this one, so the new one might be a disaster too.
+* "Dana said it was fine." [0]
+  # Now Dana's in trouble too.
+# It's probably not the whole thing, so find out which part.
+
+== nice-parking | 1 | calm
+> You parked way over the line. A woman with a stroller can't get her car door open.
+> "Wow. Nice parking, genius."
+? What do you say?
+* "There's like ten other spots over there." [0]
+  # She's already in this one, with a stroller.
+* "Oh no. Can you get in on the other side?" [1]
+  # She's got a stroller. You've got a car that moves.
+* "Oh wow, yeah, that's really bad. I'll move it." [3]
+* "I'm so sorry, I was in a rush, it's been the worst week, my mom's been sick..." [1]
+  # She doesn't want the whole story, she wants to get in her car.
+# She's right, and she's also being rude. You only have to deal with the part where she's right.
+
+== the-expert | 1 | calm
+> It's Thanksgiving. Your sister's cutting up the turkey, and you gave her one little tip.
+> "Oh, great. The expert's here."
+? What do you say?
+* "The expert would like a drumstick, please." [3]
+* "I was just trying to help." [1]
+  # She was only teasing. That sounds like she hurt your feelings, and now it's a whole thing.
+* "Okay, fine. Do it your way." [0]
+  # She was going to. Now you're both mad at a turkey.
+* "Sorry. You want me to do the potatoes?" [3]
+# She's giving you a hard time, so just go with it.
+
+== already-folded | 4 | calm | test
+> Your partner went to the doctor today. Now your partner's folding a bunch of towels that were already folded.
+> "They wanna do another scan. It's probably nothing."
+? What do you say?
+* "It's probably nothing. You want me to order dinner?" [1]
+  # That's sweet, and you just agreed not to talk about it.
+* "Did they see something, or are they just being careful?" [1]
+  # Your partner's folding towels to not think about that. Now they have to say it out loud.
+* "Oh my god. Oh my god, what if it's something?" [0]
+  # Now there's two of you, and somebody has to calm you down.
+* "When is it? I'm going with you." [3]
+# Nobody folds towels twice if they really think it's nothing. So say you're going too.
+
+== as-per-my-last | 2 | calm
+> You get an email from Gordon in finance. He copied your manager on it.
+> "Per my last two emails."
+? What do you write back?
+* "Per MY out-of-office, I was on vacation." [0]
+  # You might be right, and that's four more emails, with your manager on all of them.
+* "You're right, I missed both of those. You'll have it by three." [3]
+* "So sorry!! It's been a crazy week!!" [1]
+  # He can't do anything with your week. He still doesn't know when he's getting what he asked for.
+* "Sorry about that, Gordon. Can we talk on Thursday?" [1]
+  # He already wrote you twice. Now he has to wait till Thursday, and that's just to talk about it.
+# He wants the file, and he wants your boss to see that he asked. Give him a time and it's over.
+
+== ten-past-four | 2 | calm
+> It's seven in the morning and you've got a new baby. Your downstairs neighbor's at your door in her robe.
+> "Do you know what time that baby stopped crying?"
+? What do you say?
+* "It's a baby! What do you want me to do?" [0]
+  # There's nothing you can do, and she knows that. She just wanted somebody to be sorry about it.
+* "I'm so sorry. I'm so, so sorry. We're trying everything, I swear." [2]
+  # It's okay, and she'd feel better. If you're this sorry today, though, what are you going to say on Thursday?
+* "I'm so sorry. We were up till ten after four, too." [3]
+* "I'm sorry. You want me to get you some earplugs?" [1]
+  # You mean it well. It kind of makes it her job to fix it, though.
+# She forgot that you were up all night too, so remind her, and say sorry once.
+
+== really-defensive | 3 | calm | test
+> You paid the gas bill late. You just explained why to your partner, for the second time.
+> "You're being so defensive right now."
+? What do you say?
+* "I'm not being defensive!" [0]
+  # There's no way to say that without sounding defensive.
+* "Yeah, I am. Sorry, say it again." [3]
+* "I'm just telling you what happened." [1]
+  # You've told it twice now. The third time won't help.
+* "Okay. We can talk about it tomorrow, then." [1]
+  # It sounds calm. It also looks like you're walking out over a gas bill.
+# Just say yeah, and you can both go back to talking about the bill.
+
+== at-your-age | 2 | calm
+> Your dad's at your apartment for the first time. You rent it. He's checking out everything, even the ceiling.
+> "When I was your age I owned a house."
+? What do you say?
+* "Do you have any idea what a house costs now?" [1]
+  # You're right, and you'd be arguing about it till midnight.
+* "Well, you also had that mustache." [3]
+* "I know, Dad. You want to see the kitchen?" [3]
+* "When you were my age, Mom did everything for you." [0]
+  # He was worried about you. Now he has to defend his whole marriage.
+# He's worried about you, and that's how it came out. Tease him back, and then show him the kitchen.
+
+== within-the-hour | 2 | calm
+> You get a phone call. The guy says he's from the IRS and you owe them money.
+> "If you don't pay this in the next hour, we're sending an officer to your house."
+? What do you say?
+* "Okay, okay. How do I pay it?" [0]
+  # He'd say gift cards. The real IRS sends you a letter, and it doesn't give you an hour.
+* "Okay. Can you give me a number to call you back?" [1]
+  # He'd give you one, and his friend would pick up.
+* "You should be ashamed. You know how many old people you've robbed?" [1]
+  # It feels good, and he doesn't care. Now he also knows that somebody picks up at your number.
+* "I'll call the IRS myself. Bye." [3]
+# He's rushing you so you don't have time to think. Hang up and call the real number.
+
+== not-usually-like-this | 4 | calm
+> You're giving Callum his performance review. You're only on the second thing, and he starts crying.
+> "Sorry. I'm so sorry. I'm never like this."
+? What do you say?
+* "No, no, don't cry! You're doing great, seriously!" [0]
+  # You just told him the opposite, and he knows that. Now he doesn't know what to believe.
+* "Let's just stop, and we'll pretend this didn't happen." [1]
+  # He'd go home without hearing the rest, and he'd think that crying was the worst part.
+* "You're okay. You wanna take five, or just keep going?" [3]
+* "Oh no. What's going on at home?" [1]
+  # It might be about the review. You're the one who's giving it to him.
+# Let him pick, and don't take back the review. He can cry and still hear it.
+
+== bumpy-air | 1 | calm
+> You're on a plane and it's getting really bumpy. Your daughter is 7. She stopped coloring and grabbed your sleeve.
+> "Are we gonna crash?"
+? What do you say?
+* "What? No, don't be silly!" [1]
+  # Her stomach's dropping, and that part's real.
+* "Nope. It's just bumpy air, like when a road's bumpy." [3]
+* "I hope not, but I'm not the pilot!" [0]
+  # Now she's looking at your face to see if you're kidding.
+* "It's okay. You want to watch the one about the dog?" [1]
+  # She asked you a yes-or-no question, and she noticed that you didn't answer it.
+# Tell her no, and tell her what it is.
+
+== need-to-talk | 2 | calm
+> It's two in the afternoon. You've got meetings till five, and your partner just texted you.
+> "we need to talk when u get home"
+? What do you write back?
+* "uh oh what did i do" [1]
+  # It might not be about you at all, and now your partner has to calm you down first.
+* "ok home by 6. can you tell me what it's about so i don't freak out" [3]
+* "about WHAT. just tell me" [1]
+  # You'd get "later." And now you're both a little mad.
+* "ok. can we do it tomorrow? tonight's bad" [0]
+  # Now you're both going to think about it till tomorrow.
+# Say yes, and say you're going to worry about it all day, because you are. It might just be about the gutters.
+
+== this-is-my-face | 3 | calm
+> Your friend Samir's been doing chemo for five weeks. He just took his hat off in front of you.
+> "Okay, don't look at me like that."
+? What do you say?
+* "Sorry, sorry. No, you look great, honestly." [1]
+  # He's got a mirror, so he knows you're just being nice. He wants you to be normal with him.
+* "I was up all night worrying about you." [0]
+  # Now he has to take care of you.
+* "Like what? This is just my face." [3]
+* "Okay. I'll go get you a blanket." [1]
+  # He came to hang out, and you just made him a patient again.
+# He just wants to hang out with a friend for a while.
+
+== please-say-something | 5 | calm
+> Your partner just told you all your savings are gone. A friend had some investment idea, and your partner put everything into it and lost it.
+> "Can you please say something?"
+? What do you say?
+* "How could you do this? How could you do this to us?" [0]
+  # You get to be that mad. There's no answer to it tonight, though.
+* "It's okay. It's just money." [0]
+  # It's really nice of you, and you're going to take it back by morning.
+* "Okay. Can we get any of it back?" [1]
+  # You'll need to know that. Right now your partner can't tell if you're staying.
+* "I'm too mad to talk right now. But I'm not leaving." [3]
+# You're mad and you're staying, and your partner needs to hear both.
+
+== brave-enough | 2 | calm
+> You're at a wedding and you're wearing bright yellow. Your cousin's wife looks you up and down.
+> "Oh wow, I could never wear that. You're so brave."
+? What do you say?
+* "Thank you! It has pockets!" [3]
+* "Really? I think you'd look great in it." [2]
+  # You're a lot nicer than she was. She'd tell you why she can't, though, for ten minutes.
+* "Is it too much, or do you just not like yellow?" [1]
+  # That's what she was going for. And you've got seven more hours in that outfit.
+* "You couldn't, but I can." [0]
+  # It'd feel great. You're also sitting at her table till ten.
+# Just take it as a compliment, and there's nothing she can do about it.
+
+== part-of-an-eyebrow | 1 | calm
+> Your mom's trying a video call for the first time. All you can see is her ceiling and one of her eyebrows.
+> "Hello? Hello? Can you see me?"
+? What do you say?
+* "Turn the phone around. No, the other way. The OTHER way." [1]
+  # There are a lot of other ways. You'd be there till dinner.
+* "I can see your eyebrow! It looks great!" [3]
+* "Just call me the old way next time, Mom, and I'll pick up." [0]
+  # She'll never try this again.
+* "Hi, Mom. Can you press the little button on the bottom?" [1]
+  # There are three little buttons. You just got hung up on.
+# Get her laughing and she'll figure it out.
+
+== an-unusual-color | 2 | calm | test
+> Hamid works for you. He just walked up to your desk, and he looks like he's going to throw up.
+> "So I sent the client the wrong file. Like, the one with our costs in it."
+? What do you say?
+* "Wait, you did WHAT?" [0]
+  # The next time he messes up, you'll hear about it from the client.
+* "How does that even happen? Didn't you check it?" [0]
+  # He didn't, and he knows it. Meanwhile the client might be reading your costs right now.
+* "It's okay. Can you just send them the right one?" [1]
+  # They've got your costs now, and a second file won't take that back.
+* "Okay. Thanks for telling me right away. When did it go out?" [3]
+# He came straight to you, and you want him to do that next time too. And you need to know how much time you've got.
+
+== hear-it-from-me | 4 | calm
+> You're at school picking up your daughter, Lucy, and your ex is there too. Lucy's still inside, looking for her boots.
+> "I'm seeing somebody. I wanted you to hear it from me."
+? What do you say?
+* "Wow. That was fast." [0]
+  # Your ex did it the nice way, and you just made them sorry for it.
+* "Okay, that's good to know. Did you say something to Lucy yet?" [3]
+* "Who is it? Wait, is it serious?" [1]
+  # That's two questions about the new person and none about Lucy, and she'll be out with her boots any second.
+* "I'm happy for you. Is it somebody I know?" [1]
+  # That's for you. Lucy's about to come around the corner, and nobody's talked about her yet.
+# Your ex is trying to do this the right way, so let it go that way. Lucy's the one who matters here.
+
+== happening-again | 4 | calm
+> Your partner gets panic attacks. You just got a call, and your partner's hiding in the supply room at work.
+> "It's happening again. I can't breathe."
+? What do you say?
+* "Okay, calm down. Just breathe." [0]
+  # Breathing's the thing that isn't working.
+* "I'm coming to get you. Don't move, okay?" [1]
+  # That's a nice thing to hear. The next five minutes are still really long, and there's nothing to hold on to.
+* "I'm here. It's gonna pass. Tell me what you can see." [3]
+* "Should I call 911? I'm calling 911." [1]
+  # Your partner's had these before. You just made it sound like something new.
+# Sound calm, say it's going to end, and give your partner one easy thing to do.
+
+== so-youre-alive | 1 | calm | test
+> You call your grandma, and she picks up on the first ring.
+> "Oh, look who's alive!"
+? What do you say?
+* "Grandma, I called you last week." [1]
+  # Now you're counting, and she's got a calendar.
+* "Barely! What'd I miss?" [3]
+* "You know, you can call me too." [0]
+  # She was only teasing, and she picked up on the first ring. Now you're arguing about who calls who.
+* "I know, I'm sorry. How's your knee?" [2]
+  # It's sweet that you ask. She was only teasing, though, so you don't have to start with sorry.
+# She's happy you called, and that's how she says it.
+
+== a-better-place | 3 | calm
+> You're at your mom's funeral, and people are lined up to talk to you. A cousin you've met maybe twice takes both your hands.
+> "She's in a better place now."
+? What do you say?
+* "She liked it here, though." [2]
+  # That's a great answer, and it's true. Now your cousin has to think of something to say to it, though, and there's a line.
+* "Please don't say that to me right now." [1]
+  # You're allowed to say that today. Your cousin would feel awful, though, and you'd end up taking care of that, too.
+* "Thank you so much for coming." [3]
+* "Thank you. Do you really think so?" [1]
+  # Now you're both talking about heaven, and there's a whole line of people waiting.
+# He didn't know what to say, so he said that. You don't have to agree with it and you don't have to correct him.
+
+== not-like-that | 2 | calm | test
+> You've had a crush on a friend since the spring. You finally said something, and your friend puts down a french fry.
+> "I really like you, just, like, not like that."
+? What do you say?
+* "Okay. Thanks for being honest with me." [3]
+* "Ha, no, I was just kidding anyway." [0]
+  # You both know you weren't. And it took you since the spring to say it.
+* "Okay. We'll just see what happens." [1]
+  # That was a no. Every time you hang out now, your friend has to wonder if you're still waiting.
+* "Oh god, I feel so stupid. I'm so stupid." [1]
+  # Now your friend has to make you feel better.
+# It sucks, and it took a lot of guts to say it. This way you two can still get fries next week.
+
+== whats-the-catch | 1 | calm
+> You're on a first date, and the drinks just got there.
+> "So what's wrong with you? There's gotta be something."
+? What do you say?
+* "I work too much, I guess. What about you?" [1]
+  # That's what people say in job interviews.
+* "I clap when the plane lands." [3]
+* "My ex would say I'm controlling. And honestly..." [0]
+  # That's a lot for the first drink.
+* "I don't know, what's wrong with YOU?" [1]
+  # It's fair. Now your date has to do all the work, though.
+# Your date's joking around, so joke back. You can talk about the real stuff some other time.
+
+== juice-box | 3 | calm | test
+> Your daughter's friend is over at your house. She's 7, and she's sitting at your kitchen table with a juice box.
+> "My dad said you're gonna go to hell."
+? What do you say?
+* "That's a really mean thing to say!" [0]
+  # She doesn't know it's mean. She's seven, and she's just telling you something she heard.
+* "Well, your dad's wrong." [1]
+  # Now she has to pick between you and her dad.
+* "Oh, did he? Let's call him and ask him why." [0]
+  # Now she's in trouble with her dad, and all she did was tell you what she heard.
+* "Well, we're having pancakes first." [3]
+# She's just passing on something she heard at home. Talk to her dad about it, and let her eat her pancakes.
+
+== mute-that | 3 | calm
+> You're watching TV with your son. He's 18. He says this during a commercial, and he doesn't look at you.
+> "I don't think I'm gonna go to college."
+? What do you say?
+* "You're gonna regret it. I'm telling you right now." [0]
+  # He'd nod, and you wouldn't hear another word about it till August.
+* "Okay. We can talk about it after the show." [1]
+  # He finally said it, and the show's got forty minutes left. By then it'll be "never mind."
+* "Okay. Mute that for a sec and tell me." [3]
+* "We'll talk about it when you've really thought about it." [0]
+  # He has thought about it. That's why he couldn't look at you.
+# He said it during a commercial so it wouldn't be a big deal. Don't freak out, just ask him to tell you more.
+
+== nine-days-ago | 3 | calm
+> You're at your mom's, and she's got a cast on her wrist. She broke it nine days ago and she never told you.
+> "I didn't want you to worry."
+? What do you say?
+* "Next time I want you to worry me! How'd it happen?" [3]
+* "Mom, I'm worried NOW! It's been nine days!" [1]
+  # If she gets yelled at for telling you late, next time she'll wait even longer.
+* "What else aren't you telling me, Mom?" [0]
+  # Now she's a suspect, with a cast.
+* "I'm just glad you're okay. You need anything from the store?" [1]
+  # You were so nice about it that she'll do it the exact same way next time.
+# Let her know she can always call you, and then ask about her wrist.
+
+== your-hair | 1 | calm
+> You got a haircut. Your mom's looked at it twice, and now she's just looking at her tea.
+> "I'm not gonna say anything."
+? What do you say?
+* "Thank you. Is there any more tea?" [2]
+  # That's polite, and she'd be proud of herself. She'd still be looking at it, though.
+* "Is it too short, or is it the color?" [1]
+  # You asked, so now you're going to hear it.
+* "I'm an adult, Mom, and I like it." [0]
+  # You're right, and she was really trying.
+* "I can hear you not saying it, Mom." [3]
+# She's really trying not to say it, and for her that's a lot. So you get to laugh about it together.
+
+// ---------- CANDOR ----------
+== the-part-about-bridges | 1 | candor
+> You just gave a talk at work. A woman from another department stops you in the hallway.
+> "That was really good! I liked the part about the bridges."
+? What do you say?
+* "Thank you! I almost cut that part." [3]
+* "I was so bad, and I totally lost my place." [1]
+  # She didn't notice. Now that's what she'll remember.
+* "Thank you. My team did most of the work, though." [2]
+  # That's generous, and she'll like you for it. She was talking to you, though.
+* "Really? Nobody else said anything." [0]
+  # Now she has to make you feel better, in a hallway.
+# Just say thank you, and tell her something real.
+
+== can-you-tell | 3 | candor
+> Your coworker Shreya stops you outside the conference room. The meeting starts in two minutes.
+> "I just cried in the bathroom. Can you tell? Be honest."
+? What do you say?
+* "No! Not at all! You look totally fine!" [1]
+  # That's nice until she walks past a mirror.
+* "A little. Sit next to me, I'll go first." [3]
+* "Wait, what happened? Was it Martin?" [1]
+  # She'd start crying again, and you've got two minutes.
+* "A little. You want me to tell them you're sick?" [1]
+  # She's asking because she wants to go in. Now she thinks she looks too bad for it.
+# She asked, so tell her the truth, and then help her out.
+
+== i-saw-the-pictures | 4 | candor | test
+> You had eight people over on Saturday, and you didn't invite your friend Priscilla.
+> "I saw the pictures. It looked fun."
+? What do you say?
+* "Oh, it was like super last-minute!" [0]
+  # Maybe it was. You still had time to ask eight people, and she'd wonder why she wasn't one of them.
+* "I was gonna call you, but I thought you were busy." [0]
+  # She'd say "I wasn't." And then what?
+* "I know. I'm sorry, it was only eight people." [1]
+  # It's a real sorry, and then it's an excuse. She can count.
+* "It was fun, and I should've told you about it myself." [3]
+# She already knows, so just be honest with her. If she asks you why, you can tell her that too.
+
+== a-large-bicycle | 2 | candor
+> You bought a really nice bike without telling your partner. Your partner just got home, and it's sitting in the hallway.
+> "Okay. How much was that?"
+? What do you say?
+* "Well, it was on sale." [0]
+  # That's not a number, and your partner's going to notice that.
+* "It was less than your guitar, and you never even play it." [0]
+  # Now you're fighting about a guitar.
+* "Nine hundred. I should've asked you first." [3]
+* "It was a lot. I'll sell my old one." [1]
+  # That's a nice offer. "A lot" isn't a number, though.
+# Say the number, and say what you did wrong. It's a bad minute, and then it's over.
+
+== six-hundred-pages | 3 | candor | test
+> Your friend Basil wrote a novel. It's 612 pages, and he sent it to you back in March.
+> "So? Did you finish it yet?"
+? What do you say?
+* "I loved it! It was so good!" [0]
+  # That works until he asks you about the ending.
+* "Honestly, I stopped around page ninety." [3]
+* "Not yet. Can you give me till the end of the month?" [1]
+  # That's 612 pages in a few weeks, and you've had it since March. He'd be asking again next month.
+* "It's so ambitious. There's so much in it. There's just, like, so much." [1]
+  # He'd look at you for a second, and then he'd know.
+# It's going to sting, but it's probably the most helpful thing anybody's told him. Tell him what lost you there, and he can go fix page ninety.
+
+== same-time-next-week | 2 | candor | test
+> It's the end of a second date. Your date's really nice and you had a good time, but you're just not feeling it.
+> "So, same time next week?"
+? What do you say?
+* "Yeah, sure! I'll text you!" [0]
+  # Somebody's going to be checking their phone for two weeks.
+* "Let me look at my week. Can I text you tomorrow?" [1]
+  # Tomorrow it's the same no, and now they've been hoping for a day.
+* "You're gonna make somebody so happy. It's me, I'm kind of a mess right now." [1]
+  # They'd tell you that you're not a mess, and that they don't mind.
+* "I really liked meeting you, but I don't think so." [3]
+# Saying no is awkward for about ten seconds, and then it's over.
+
+== just-tell-me | 3 | candor
+> Ximena works for you, and she's been waiting to hear about a promotion. They decided this morning. She didn't get it.
+> "Just tell me. Did I get it?"
+? What do you say?
+* "Not this time, and I'll tell you exactly why." [3]
+* "Well, nothing's final yet." [0]
+  # It is final. She'd spend the whole week hoping.
+* "I mean, you know how much I value you, right?" [0]
+  # She'd know from that. She'd just have to find it inside a compliment.
+* "I can't talk about it yet. Can we sit down on Thursday?" [0]
+  # You know, and she can see that you know.
+# She asked you yes or no, so tell her, and tell her why.
+
+== spinach | 1 | candor
+> Your coworker Tomasz has a big presentation in two minutes. He's got a huge piece of spinach in his teeth.
+> "Okay, do I look okay?"
+? What do you say?
+* "You look great! Go get them!" [0]
+  # He'd go get them, with spinach.
+* "Maybe go check a mirror first?" [1]
+  # Now he's got two minutes to find a mirror and figure out what's wrong. You already know what it is.
+* "You've got spinach in your teeth!" [3]
+* "You look good. I'll sit in the front row." [0]
+  # That's so nice of you. You'd have the best view of the spinach.
+# Nobody's ever mad at the person who tells them.
+
+== made-of-glass | 5 | candor | test
+> You and your partner have been trying to have a baby for two years. Your sister knows that, so she called you instead of texting.
+> "I wanted to tell you myself. So, um, I'm pregnant."
+? What do you say?
+* "Oh my god, that's amazing!! I'm so, SO happy for you!!" [1]
+  # She knows about the two years. That much happy at once would have her worried about you all week.
+* "I'm happy for you, and I have to go cry. Can I call you tomorrow?" [3]
+* "Wow. Okay. That was fast." [0]
+  # She was so careful with you, and that one's going to hurt her.
+* "I'm so happy for you. When are you due?" [1]
+  # She knows you. She'd hear you holding your breath.
+# You're happy for her and you're sad, so say both.
+
+== the-cereal | 2 | candor
+> You're at the store with your son. He's 10, and he just saw you put the good cereal back.
+> "Wait, are we, like, poor?"
+? What do you say?
+* "Of course not! You don't have to worry about that." [0]
+  # When you tell a kid not to worry, they mostly just worry.
+* "We're fine, buddy. You want to pick out another one?" [1]
+  # You were nice about it, and he still saw you put it back. He'll keep wondering.
+* "Well, money's a little tight this month, but we're okay." [3]
+* "We're rich in the stuff that really matters." [0]
+  # To a kid, that sounds like a yes. And he still doesn't know how bad it is.
+# He already saw it, so he knows something's going on. Tell him what it is and that he's okay.
+
+== same-job | 4 | candor
+> Simone has the same job as you, and you two started the same year. She checks that nobody else is listening.
+> "This is awkward, but what do they pay you?"
+? What do you say?
+* "Oh, you know. Not enough, that's for sure!" [1]
+  # She got up the nerve to ask, and she got a joke. Now neither of you knows if somebody's getting paid less.
+* "I don't think we're supposed to talk about that." [0]
+  # Most people who work in the U.S. are legally allowed to. Keeping it a secret mostly helps the company.
+* "I'd rather not say. What do they pay you?" [0]
+  # You want hers, and you're not giving her yours.
+* "You know what? Eighty-four. What about you?" [3]
+# It was hard for her to ask, so tell her. If your numbers are different, you'll both want to know why.
+
+== the-fringe | 1 | candor
+> You're out shopping with your partner, who's holding up a jacket. It has a lot of fringe on it.
+> "Okay, be honest."
+? What do you say?
+* "It's... I mean, it's fun!" [1]
+  # Your partner knows that "fun" means no, and now has to get the rest out of you.
+* "Honestly, the green one's better." [3]
+* "It's nice. You want to think about it over lunch?" [1]
+  # That's a no that takes two hours.
+* "Babe, you'd look good in anything." [0]
+  # That's not about the jacket. And now you're both going home with fringe.
+# Your partner asked you to be honest, so be honest, and say which one's better.
+
+== that-was-fine-right | 3 | candor
+> Your friend Delphine made a joke at dinner about how much her husband makes. He laughed, but he was the last one. Now it's just you and her, walking to the car.
+> "That was fine, right? Like, what I said?"
+? What do you say?
+* "Oh, totally fine. He laughed." [0]
+  # He was the last one to laugh. She saw that too, and that's why she's asking.
+* "I think so. You could ask him in the car." [0]
+  # You saw it too. She'd get in that car thinking she's okay.
+* "I mean, he got really quiet after that." [3]
+* "You do that a lot, and you did it at Karim's, too." [1]
+  # Now she's in trouble for everything she's ever said.
+# She's asking because she saw it too, so tell her. Just stick to tonight.
+
+== ten-feet | 1 | candor
+> Your mother-in-law knitted you a scarf. It's about ten feet long.
+> "I never see you wear the scarf."
+? What do you say?
+* "Honestly, it goes around me like four times! Could you make it shorter?" [3]
+* "No, I do! I wear it all the time!" [0]
+  # She's going to ask you where it is.
+* "I love it. I just keep forgetting it at home." [0]
+  # Next time she'd remind you, at the door, with the scarf.
+* "I'm just saving it for something special." [0]
+  # She'd check, at every wedding.
+# She'd be happy to fix it for you, and then you'd really wear it.
+
+== never-liked-him | 3 | candor | test
+> Your friend Wanjiru broke up with Gareth on Tuesday. It's Thursday.
+> "You never liked him, did you?"
+? What do you say?
+* "I mean, honestly? None of us did." [0]
+  # Now she knows you've all been talking about it behind her back.
+* "What? No! I thought he was great!" [0]
+  # She's seen your face around him.
+* "I don't know. Do you still like him?" [1]
+  # She asked you something, and you tossed it back. She knows what that means.
+* "I mean, not really, but I like you." [3]
+# That's honest, and it's still okay if they're back together by Saturday.
+
+== drinks-per-week | 2 | candor
+> You're at the doctor for your yearly checkup. She's typing while she asks you stuff.
+> "And how many drinks do you have in a typical week?"
+? What do you say?
+* "Oh, you know, just socially." [0]
+  # That could mean two or it could mean twenty.
+* "Like twelve, I guess, and more around the holidays." [3]
+* "What's normal?" [1]
+  # She'd tell you, and then she'd ask you again.
+* "A few. Is that a problem?" [1]
+  # She can't tell yet, because "a few" isn't a number.
+# She can't help you without a real number. She's heard a lot bigger ones than yours.
+
+== asking-the-fridge | 3 | candor
+> Your son is 15. He's looking in the fridge, and he asks you this like it's nothing. The answer's yes, a few times, when you were nineteen.
+> "Did you ever, like, smoke weed?"
+? What do you say?
+* "Wait, why? Are YOU smoking weed?" [0]
+  # He'd say no either way. And he won't open that fridge again with you in the room.
+* "No, I never did, and you won't either." [0]
+  # He's going to find out one day, from one of your old friends, at a wedding.
+* "I mean, yeah, a few times, when I was nineteen. Why?" [3]
+* "Everybody tries stuff. Did somebody offer you some?" [1]
+  # That's a yes that doesn't say yes, and he noticed. Now he's answering questions, and you're not.
+# Tell him the truth and he might tell you the truth. You want to ask if he's doing it, and that can wait till he's done looking in the fridge.
+
+== phone-face-down | 2 | candor
+> It's your first month at a new job. Your boss bought you a coffee, and she put her phone face down on the table.
+> "So how's it going? Like, really."
+? What do you say?
+* "Great! Everybody's so nice!" [1]
+  # It's nice to hear, and it doesn't tell her anything.
+* "It's great, I just don't know who decides stuff around here." [3]
+* "Honestly? It's kind of a mess in here." [1]
+  # She asked for it. Now she's got a mess to think about, and she doesn't know which one.
+* "It's going well. Is there anything you think I should do better?" [1]
+  # You gave her question right back to her. She already did her part when she bought you a coffee.
+# She put her phone down, so she's really asking. Give her one good thing and one thing she can actually fix.
+
+== dinner-for-two | 4 | candor
+> Your friend Rosalind found a receipt in her husband's coat. It's dinner for two, on a Tuesday, and it wasn't with her.
+> "Okay, do you think he's cheating?"
+? What do you say?
+* "No! No way, he adores you." [0]
+  # If you're wrong, she's going to remember that you said it.
+* "Yes. I'd leave him, like, tonight." [0]
+  # You've got one receipt, and you just ended her marriage.
+* "I'm so sorry. You want to stay at my place tonight?" [1]
+  # She'd hear a yes and start packing a bag. All she's got so far is one receipt.
+* "I'm not sure. Do you wanna find out?" [3]
+# You really don't know, so say that. It's her marriage, so she decides if she wants to look.
+
+== one-word-answers | 2 | candor
+> You told your friend Zsofia something private about your job, and she told Erik. You two are walking home now, and you've barely said anything to her since lunch.
+> "Wait, are you mad at me?"
+? What do you say?
+* "No, why would I be mad?" [0]
+  # She knows. Now she also knows that you won't tell her.
+* "Well, a little. You told Erik about my job." [3]
+* "I don't know, should I be?" [0]
+  # That makes her guess, and she's already guessing.
+* "I just need a minute. Can we talk tomorrow?" [1]
+  # It's fair to want a minute. She'd be up all night going through everything she said since Monday.
+# Just tell her what it is, and then you can actually talk about it.
+
+== give-it-to-me-straight | 5 | candor
+> You're with your dad in the hospital. The doctor talked to both of you this morning, but your dad slept through some of it.
+> "Just give it to me straight. Is this it?"
+? What do you say?
+* "Dad, come on, don't talk like that." [0]
+  # Then he doesn't have anybody to talk to about it.
+* "You're a fighter, Dad. You've always been a fighter." [0]
+  # He asked you a question, and you gave him a job.
+* "They think so, Dad. Weeks. I'm staying here tonight." [3]
+* "I don't know, Dad. You want me to get the doctor back in here?" [1]
+  # You do know. He can see it on your face.
+# He asked you because he trusts you. Tell him, and then stay with him.
+
+== whos-elena | 2 | candor
+> You're eating dinner with your partner. A text pops up on your phone, and your partner can see the name.
+> "Wait, who's Elena?"
+? What do you say?
+* "She's new at work. She's got a lizard. Look." [3]
+* "Oh, nobody. It's just work." [0]
+  # When people say "nobody," it usually sounds like somebody.
+* "Why are you even reading my phone?" [0]
+  # That's a different fight, and now there's definitely something to wonder about.
+* "Somebody from work. You want some more salad?" [1]
+  # It's true, and you changed the subject really fast. That's the part your partner's going to think about.
+# Say who she is and show the text, and there's nothing to wonder about.
+
+== still-dead | 2 | candor | test
+> You're having breakfast. Your dad's funeral was last week. Your son is 4, and he's got a mouth full of banana.
+> "Is Grandpa still dead today?"
+? What do you say?
+* "Grandpa's just sleeping now, sweetheart." [0]
+  # He could get scared of going to sleep.
+* "Hey, we don't say it like that." [0]
+  # He doesn't know another way to say it. He's four.
+* "Yeah, buddy. You want some more banana?" [1]
+  # You told him the truth, and that's good. Then you ran away from it, and he noticed.
+* "Yeah, buddy. He can't come back, and I miss him." [3]
+# He's just trying to figure out how it works, and he might ask you every day for a while. Say it plainly, and let him see that you miss him too.
+
+== a-terrible-mother | 5 | candor
+> You finally told your mom it hurt that she never came to your games. You were really careful about how you said it. She puts her napkin down.
+> "Well, I guess I was just a terrible mother."
+? What do you say?
+* "No! Mom, no, you were great. Forget I said anything." [1]
+  # She'd feel better, and nothing would change. You'd be right here again next year.
+* "I didn't say that! Why do you always do this?" [0]
+  # Now you're fighting about how she fights.
+* "I think you were a good mom, and you missed the games." [3]
+* "You missed the games, and there were some other things, too." [0]
+  # You worked really hard on one thing. Now it's a list.
+# She was a good mom, and she missed the games. Both of those are true, so say both.
+
+== the-worst | 2 | candor
+> You're at a restaurant waiting for your friend Tilda. She was supposed to be there twenty minutes ago. This is the fourth time she's done this, and she just texted you.
+> "omg im the WORST!! raincheck??"
+? What do you write back?
+* "haha no worries!! it's fine!!" [0]
+  # She'd do it a fifth time.
+* "I'm already here. That's four times now" [3]
+* "k" [1]
+  # She'd get that you're mad. She'd also get to feel sorry for herself about it.
+* "ok. do you want to try again next week?" [1]
+  # That's very nice of you. You'd be sitting there alone next week, too.
+# She called herself the worst so you'd say "no you're not!" Just tell her what happened.
+
+== table-nine | 3 | candor
+> You're at a wedding, sitting with people you've never met. You got laid off five weeks ago.
+> "So what do you do?"
+? What do you say?
+* "Oh, I'm in consulting." [0]
+  # They're going to ask you what kind.
+* "Oh, long story! What about you?" [2]
+  # That's a good move, and it's fine. You'd get the same question again at dessert, though.
+* "I got laid off, and it's been awful." [1]
+  # It's true, and now nobody at the table knows what to do with their face.
+* "I just got laid off, so I'm mostly here for the cake." [3]
+# Say it like it's no big deal and they won't make it a big deal.
+
+== backpack-on | 3 | candor
+> You and your partner had a really loud fight last night. You're not splitting up. Your son is 8, and he's standing there with his backpack on, not leaving for school.
+> "Are you guys getting divorced?"
+? What do you say?
+* "No. We had a really loud fight. It wasn't about you." [3]
+* "What? Where'd you get that idea?" [1]
+  # He heard you through the wall. You didn't say no, so now he thinks it might be true.
+* "Don't worry about grown-up stuff." [0]
+  # He's standing there with his backpack on, worrying about it.
+* "No, buddy. You want me to drive you today?" [1]
+  # He'd like the ride. But kids usually think it's about them, and he'd be sitting in the back thinking that.
+# Answer him right away, and then tell him it's not about him, because kids usually think it is.
+
+== two-cells | 3 | candor | test
+> Rory's new at work and you're helping him out. He hands you a spreadsheet. It had two mistakes in it, and he already found both of them.
+> "Sorry. I'm so stupid. I'm so bad at this."
+? What do you say?
+* "What? You're not stupid! You're amazing!" [1]
+  # He's not going to believe that right now. Nobody's amazing over a spreadsheet.
+* "It's two cells. And you caught them both." [3]
+* "It's okay. I can just check them for you from now on." [0]
+  # You were nice about it, and now he knows you think he can't do it.
+* "You really need to work on your confidence." [0]
+  # Now he's bad at spreadsheets and at being confident.
+# He thinks it's a huge deal, so show him how small it is. And he's the one who found them.
+
+== good-weekend | 1 | candor
+> It's Monday morning. You and Dell from work are waiting for the coffee machine.
+> "Hey. Good weekend?"
+? What do you say?
+* "Yeah, it was good. You?" [2]
+  # It's fine. You can say that to somebody every Monday for six years and still not know them.
+* "Ugh, too short!" [1]
+  # Dell would say "tell me about it," and then you'd both go back to watching the coffee machine.
+* "Don't ask. And this week's gonna be even worse." [0]
+  # It's Monday morning, and now you're both already tired.
+* "You know what, I lost at chess to a nine-year-old. How about you?" [3]
+# Tell him one real thing, and he's got something to ask you about.
+
+== youre-the-boss | 4 | candor
+> You got promoted on Monday, so now you're in charge of your friends at work. You just asked your friend Duc to redo a chart.
+> "Hey, you're the boss."
+? What do you say?
+* "Oh, come on, it's still me! Nothing's changed!" [1]
+  # It's nice that you want that. You also just told him to redo his work.
+* "Yep, that's right, I am." [0]
+  # He's kind of checking if you've changed. That sounds like a yes.
+* "I know, and it's weird. Is it a dumb idea, though?" [3]
+* "I know. You want to get lunch, just us?" [1]
+  # He'd like lunch. It's still weird, though, and neither of you said it.
+# It's weird for both of you, so just say it. And then really ask him about the chart.
+
+// ---------- LIMITS ----------
+== one-of-those-places | 5 | limits | test
+> You're driving your mom somewhere and you go past a nursing home. She's looking straight ahead.
+> "You'd never put me in one of those places, right?"
+? What do you say?
+* "Never, Mom. I promise." [0]
+  # It'd feel so good to say. You might not be able to keep it, though, and she'd remember.
+* "Mom, stop. You're gonna outlive all of us." [1]
+  # She was serious, and you made it a joke.
+* "I don't know, Mom. Can we talk about it another time?" [1]
+  # She'd hear that as "I probably will," and she'd be thinking about it all the way home.
+* "I can't promise that. But I'd be there so much you'd get sick of me." [3]
+# "I can't promise that" is hard to say, but it's true, and you can keep the other part.
+
+== at-your-place | 4 | limits | test
+> Your friend Desmond walks you to your car. He won't really look at you.
+> "Hey, so if my wife asks, I was at your place on Saturday."
+? What do you say?
+* "I'm not gonna say that. What's going on?" [3]
+* "Okay, sure. Don't worry about it." [0]
+  # Now you've got to lie to her every time you see her.
+* "Wait, are you cheating on her?" [1]
+  # You'll probably get there. If it's the first thing you say, though, he'll say no and walk off.
+* "Okay. I'm here when you wanna talk about it." [0]
+  # You were being a good friend to him. You just said yes to lying to his wife.
+# Say no first, and then ask what's going on, so he can still talk to you.
+
+== are-they-yours | 3 | limits
+> You're in line at the store with your two kids. They're adopted, and they don't look much like you. The woman behind you is smiling at them.
+> "Oh my gosh, they're adorable! Are they yours?"
+? What do you say?
+* "They are. Thank you!" [3]
+* "Yeah, we adopted them when they were two and four. Their mom was..." [0]
+  # That's their story, and it's not for some lady in line.
+* "Why, what do you mean?" [1]
+  # She'd explain what she means, in front of them.
+* "They're adopted, but yeah. They're great, aren't they?" [1]
+  # You were nice about it. They heard the "but," though.
+# Your kids are standing right there, and they want to hear you say yes like it's an easy question.
+
+== quick-one | 2 | limits
+> It's 5:40 on a Friday. Your boss stops at your door, and she's already got her coat on.
+> "Quick thing before you go. It shouldn't take you long."
+? What do you say?
+* "Yeah, sure, no problem." [0]
+  # You'd be there till eight, and next Friday she'd ask you again.
+* "I'm heading out, but I can start on it Monday." [3]
+* "Ugh. Okay, what is it?" [1]
+  # You said yes, and you sounded like a no. That's the worst of both.
+* "I'm on my way out. Can you send it to me, and I'll look at it tonight?" [1]
+  # You left, and you took it with you.
+# Just say when you'll do it. You don't need an excuse, and you don't have to say sorry.
+
+== till-march | 3 | limits | test
+> Your brother borrowed two thousand dollars from you two years ago and never paid it back. Today he brought you a coffee. He never brings you coffee.
+> "Hey, so could you lend me two thousand? Just till March."
+? What do you say?
+* "What happened to the last two thousand, though?" [1]
+  # Fair question. He'd have an answer, and then he'd ask you again.
+* "Okay, but this is the last time. I'm serious." [0]
+  # The first two thousand never came back. In March you'd be waiting for four thousand.
+* "I'd have to ask at home. Can I tell you on Friday?" [1]
+  # He'd count on it till Friday. And if it's a no, somebody at home gets to be the bad guy.
+* "No. I can give you two hundred, and you can keep it." [3]
+# Give him what you can really afford to lose, and mean it when you say no to the rest.
+
+== six-ways | 1 | limits | test
+> You're out to dinner with five friends. They got steaks and a bunch of wine. You got soup and water.
+> "It's easiest if we just split it six ways, right?"
+? What do you say?
+* "I just had the soup. I'll put in twenty." [3]
+* "Yeah, sure." [1]
+  # That's steak and wine money for a bowl of soup. They'd probably say "oh, right" if you told them.
+* "Yeah. I'll get the next one, when it's cheaper." [0]
+  # You'd pay for most of a steak you didn't eat, and then for everybody's dinner next time.
+* "I had soup, and some of us had steak." [0]
+  # They heard that as a dig, and you're still paying for a steak.
+# It's not rude to say what you had and what you're paying.
+
+== the-clipboard | 1 | limits
+> You're in the parking lot at your kid's school. Another parent comes up to you with a clipboard and a big smile.
+> "We're desperate for somebody to run the bake sale, and you're so organized!"
+? What do you say?
+* "Let me look at my calendar and I'll get back to you." [1]
+  # Now you owe her an answer, and it's going to be harder next week.
+* "I'd love to, but I've got work, and my mom, and now the dog has a knee thing." [1]
+  # When you start giving reasons, people try to help you fix the reasons.
+* "Oh, I really can't this year, sorry!" [3]
+* "I wish I could. I mean, I guess I could do something smaller?" [1]
+  # You'd get something smaller. It'd be forty cupcakes, and you didn't want to do any.
+# You can just say no and stop there. She'll go ask the next person, and that's her job today.
+
+== coat-half-on | 2 | limits
+> You're trying to leave a bar. A guy's already asked to buy you a drink twice, and you've got your coat half on.
+> "Oh, come on, one drink. Don't be boring."
+? What do you say?
+* "Sorry, I'm with somebody." [2]
+  # That works, if it gets you out the door. You don't owe him a reason, though.
+* "No, thank you." [3]
+* "Maybe next time, okay?" [1]
+  # He's going to remember that you said next time.
+* "I'm not boring! You don't even know me." [1]
+  # He called you boring so you'd stay and argue about it.
+# That's the whole answer. Say it, put the other arm in your coat, and go.
+
+== the-impression | 2 | limits
+> You're at lunch with a bunch of people from work. Brent just did an impression of how you answer the phone, and everybody laughed.
+> "Oh, relax. It was just a joke."
+? What do you say?
+* "Ha, no, I know! I'm fine, I'm fine!" [0]
+  # You're not fine, and now he's got a new bit.
+* "Okay, but it wasn't funny." [1]
+  # Now it's a fight about whether it was funny, and everybody just laughed.
+* "You wanna hear some jokes about you?" [1]
+  # It'd be fun for a minute. Then you're the one who can't take a joke.
+* "I'm sure it was. I didn't like it." [3]
+# He can't really argue with "I didn't like it." You don't have to say anything else.
+
+== dont-tell-your-father | 4 | limits
+> You're on the phone with your mom. She's home by herself, and she's whispering anyway.
+> "So I gave your brother the money again. Don't tell your dad."
+? What do you say?
+* "Mom, you gotta stop doing this." [1]
+  # She knows. That's why she's whispering with nobody home. Next time she just won't tell you.
+* "Oh my god, how much this time?" [1]
+  # You'd want to know. She'd tell you, and now you've got a number to keep quiet about, too.
+* "I won't bring it up. But if he asks me, I'm not gonna lie." [3]
+* "Okay, Mom. Are you all right, though?" [1]
+  # It's kind of you to ask. You also just said yes, and now you're in the middle of their marriage.
+# Tell her exactly what you'll do and what you won't.
+
+== but-why-not | 2 | limits
+> Your cousin Ramona's planning a big weekend at the lake house. You already told her you're not coming.
+> "Wait, why not?"
+? What do you say?
+* "I just don't feel like it this year. Have fun, though!" [3]
+* "It's kinda complicated." [1]
+  # She'd want to hear all about it.
+* "I've got this work thing that weekend." [0]
+  # She'd move the weekend for you.
+* "I'm just so tired lately. Can I come for lunch on Sunday?" [1]
+  # You didn't want to go, and now you're driving out to the lake on Sunday for a sandwich.
+# It's the truth, and there's nothing in it for her to fix.
+
+== back-by-three | 2 | limits
+> It's Saturday, and your neighbor just dropped her two kids off at your house. It's the fourth week in a row. She never asked, and she's already walking to her car.
+> "You're a lifesaver! I'll be back by three!"
+? What do you say?
+* "Oh, okay! No problem!" [0]
+  # See you next Saturday.
+* "I was gonna go to the gym, but okay." [1]
+  # It's true. She'd say "oh my god, sorry!" and she'd leave anyway.
+* "Oh, wait, I can't today!" [3]
+* "Okay. Give me a call first next time, though." [1]
+  # She'd say "totally," and she'd drive off. You'd still have her two kids till three.
+# Say it while she can still hear you. You don't need a reason, and she can still take them with her.
+
+== hey-stranger | 2 | limits | test
+> It's 12:50 in the morning. Somebody you used to go out with just texted you, five months after they stopped answering you.
+> "heyyy stranger :)"
+? What do you write back?
+* "omg hiii!! how ARE you" [0]
+  # Five months of nothing, and it took two words.
+* "sorry who is this" [1]
+  # They'd know you're kidding. Now you're texting.
+* "hi. i don't want to start this again. take care" [3]
+* "it's late. can we talk tomorrow?" [0]
+  # You just made a plan with somebody who disappeared on you for five months.
+# Keep it short and nice, and it's over. You can still be sad about it, just not with them.
+
+== didnt-hear-it-from-me | 1 | limits | test
+> Your coworker Corey pulls a chair up to your desk and looks around to see who's there.
+> "Okay, so you didn't hear this from me, but Janine and the new guy."
+? What do you say?
+* "Then I didn't hear it. How was your trip?" [3]
+* "No! Shut up. Tell me everything." [0]
+  # He'd tell you everything. And next week he'd tell somebody about you.
+* "I don't think we should be gossiping, Corey." [1]
+  # You're right. You also have to work with him every day.
+* "Aw, good for them. How long has that been going on?" [0]
+  # It sounds friendly, and now you're the second person who's talking about it.
+# Joke about it and change the subject, and he doesn't feel bad. And he knows that you're not the one to bring it to.
+
+== the-ninth-call | 4 | limits | test
+> It's 11:30 at night. Your friend Casimir has called you about his ex nine nights in a row.
+> "You're the only person I can talk to about this."
+? What do you say?
+* "Of course. Call me anytime, you know that." [1]
+  # Keep saying that and pretty soon you'll hate seeing his name on your phone.
+* "It's been four months, and I've got work tomorrow." [0]
+  # It's true, and he knows how long it's been. Better than you do.
+* "Have you thought about seeing somebody? Like a therapist? My cousin loves hers." [1]
+  # It might be a really good idea. At 11:30 it sounds like you're trying to get rid of him.
+* "I've got fifteen minutes tonight. Is there somebody else you can call, too?" [3]
+# Give him fifteen real minutes. He needs more than one person anyway, and so do you.
+
+== the-goat-joke | 4 | limits
+> You're on a work trip. It's late, and you're sitting in the hotel lobby with Stefan from work. He just moved his chair closer to you.
+> "My wife never laughs at my jokes like you do."
+? What do you say?
+* "Aw, I'm sure that's not true." [1]
+  # You're being nice, and he heard "tell me more."
+* "Tell her the goat one. Okay, I'm going to bed. Night!" [3]
+* "Well, you're really funny." [0]
+  # You might mean it. That's not how he's going to take it.
+* "Well, she's heard them all. You want another drink?" [0]
+  # That was a good comeback, and then you bought him another hour.
+# Keep it friendly, and then go to bed. Nothing happened, and tomorrow you can still have breakfast with the others.
+
+== the-boiler | 2 | limits | test
+> You rent your apartment, and your landlord has a key. He just texted you.
+> "ill let myself in thurs to look at the boiler ok"
+? What do you write back?
+* "ok sounds good" [0]
+  # He'd walk in while you're in the shower.
+* "wait you can't just DO that!!" [1]
+  # You're probably right about the rules. But now he's mad, and he still thinks he's coming on Thursday.
+* "I guess that's fine. Can you text me before you come in?" [1]
+  # You'd get a text from inside your kitchen.
+* "Thursday doesn't work. Friday after 5 does, I'll be here" [3]
+# Say no to Thursday and give him a time when you'll be home.
+
+== no-kiss | 2 | limits
+> Your aunt's bending down with her arms out for a hug. Your son is 4, and he's hiding behind your leg.
+> "What, your auntie doesn't get a kiss?"
+? What do you say?
+* "Go on, sweetie, don't be rude. Give her a kiss." [0]
+  # He's hiding behind your leg, and you just stepped to the side.
+* "Sorry, he's just tired. You want to give her a hug, at least?" [0]
+  # You got him out of the kiss, and then you asked him for a hug. He's still hiding behind your leg.
+* "He's just waving today. You wanna wave to Auntie?" [3]
+* "We actually don't force physical affection in our family." [1]
+  # You're right. Now she feels like a bad person, and there's still lunch.
+# He needs to see that you've got his back, and she can still get a wave.
+
+== the-picnic | 3 | limits
+> Your partner's work is having a picnic. It's the third one this summer, your back hurts, and you don't want to go.
+> "If you loved me, you'd just come."
+? What do you say?
+* "I do love you, and I don't want to go." [3]
+* "Wow, that is so manipulative." [0]
+  # You might be right. Now you're fighting about that word, and nobody's talking about the picnic.
+* "Fine. I'll come, and I'll be in a great mood." [0]
+  # You'd go, and you'd be miserable, and everybody there would be able to tell.
+* "I'm sorry. I'll come for an hour, okay?" [1]
+  # An hour's still an hour, with your back. And next time you'd hear the same sentence.
+# You can love somebody and still skip a picnic. Say both in one breath.
+
+== seen-by-all | 2 | limits
+> You've planned your mom's birthday six years in a row. Your dad just texted the family group chat. Both your brothers saw it, and neither one said anything.
+> "so who's doing moms birthday this year"
+? What do you write back?
+* "me i guess lol" [0]
+  # You guess, and they both put a thumbs-up on it.
+* "funny how nobody ever answers this" [1]
+  # They'd laugh, or they'd be quiet. Mom still doesn't have a party.
+* "Not me this year. I'll bring the cake tho" [3]
+* "happy to, if you two could help a little this time" [1]
+  # You'd get two thumbs-up, and you'd still be the one who does all of it.
+# Say no to the big job and yes to a small one. Then put your phone down, and let it be quiet in there for a while.
+
+== new-sunglasses | 2 | limits
+> Your friend Mitch has owed you six hundred dollars since the spring. He just showed up in brand-new sunglasses.
+> "No, I got you. You know I'm good for it."
+? What do you say?
+* "Oh, no rush!" [0]
+  # There's a lot of rush. It's been since the spring.
+* "I know you are. So what day?" [3]
+* "Wow, nice sunglasses." [1]
+  # You're right about the sunglasses. Now the whole night's about sunglasses, and you still don't have your money.
+* "Okay. Whenever you can, just let me know." [0]
+  # He can. He bought sunglasses.
+# Don't fight with him, just get a day. Then write it down in front of him.
+
+== the-gravy | 2 | limits
+> You're at a big Sunday lunch with your partner's family. Your partner's grandma is holding the gravy, and she says this in front of everybody.
+> "So when are you two giving me a great-grandchild?"
+? What do you say?
+* "You'll be the first to know. Is there more gravy?" [3]
+* "Well, I mean, we've been talking about it, maybe in a year or two, it kinda depends on work..." [1]
+  # Now the whole table's got an opinion.
+* "That's kind of a personal question." [1]
+  # It is. It also gets really quiet, and everybody's looking at the gravy.
+* "We're working on it. You want to help me clear the table?" [1]
+  # She'd tell everybody that you're working on it.
+# You don't have to answer her, and nobody has to get mad.
+
+== from-you | 2 | limits
+> Your little sister is 26. She dropped out of nursing school on Friday, and your mom doesn't know yet.
+> "Can you just tell Mom for me? She takes stuff better from you."
+? What do you say?
+* "Ugh, okay, but you owe me." [0]
+  # You're the one who gets yelled at now. And your mom would know she was scared.
+* "Wait, why would you drop out?" [0]
+  # You can ask that later. She's got a mom to call.
+* "You're twenty-six. You want to practice it on me first?" [2]
+  # That's a nice offer, and it might be enough. She'd still be by herself when it counts.
+* "No. But I'll sit there with you while you do it." [3]
+# Don't do it for her, but don't make her do it alone.
+
+== everyone-else | 1 | limits
+> Your daughter is 13. She wants to go to a concert on a school night, and you said no.
+> "Literally everybody else is allowed to go."
+? What do you say?
+* "If everybody else jumped off a bridge, would you?" [1]
+  # She's heard that one. Nobody's ever answered it.
+* "I'm sure they are. It's still no." [3]
+* "Who's everybody? Give me names." [1]
+  # She's going to have names.
+* "I know it feels like that. You want to do something fun on Friday?" [1]
+  # That sounds a little like a maybe, so she'd ask you again tomorrow.
+# You don't have to prove her wrong about everybody else. It can be true, and the answer can still be no.
+
+== for-one-day | 4 | limits
+> It's the day before Thanksgiving. You and your dad haven't talked since March, and he's going to be there. Your sister's helping you make a pie.
+> "Can't you just be nice to him for, like, one day?"
+? What do you say?
+* "Okay, fine. For you." [1]
+  # That's a promise for the whole day, and you two haven't talked since March. It'd be gone before the pie.
+* "Why is it always on me?" [1]
+  # It's a fair question. She's got flour on her hands, and it's not her fault either.
+* "I can be polite for like two hours." [3]
+* "You weren't there, and you have no idea what he's like." [1]
+  # You might be right. Now you're fighting with your sister about your dad.
+# Two hours is something you can really do. Put it on the clock, and go for a walk when it's over.
+
+== a-community | 1 | limits
+> Trudy from high school asked you to get coffee. Twenty minutes in, she pulls out a brochure.
+> "It's not a pyramid scheme. It's a community."
+? What do you say?
+* "I don't think I'd be any good at selling stuff." [1]
+  # They teach people what to say to that.
+* "Trudy. It's a pyramid scheme." [1]
+  # You're right, and she might cry into her coffee.
+* "It sounds interesting. Can I think about it?" [0]
+  # She'd call you on Monday. And on Tuesday.
+* "It's a no from me. How's your mom doing?" [3]
+# Say no to the brochure, and you can still have coffee with her.
+
+== the-middle-seat | 1 | limits
+> You're on a plane, and you paid extra for the aisle. A woman walks up to you with a ticket for a middle seat four rows back.
+> "Hi, sorry, would you mind switching so I can sit with my husband?"
+? What do you say?
+* "Sorry, no, I picked this one on purpose." [3]
+* "Oh... um, sure. Okay. I guess." [1]
+  # You'd be mad about it the whole flight, in the middle seat.
+* "You should've booked together." [0]
+  # She knows. She's still standing there.
+* "I'm so sorry. Did you ask the flight attendant?" [1]
+  # You sent her somewhere else, so you didn't have to say no. She'd come back with the flight attendant.
+# She's allowed to ask, and you're allowed to say no.
+
+== like-a-coat | 1 | limits
+> It's Saturday morning. Your son is 8, and he's lying upside down on the couch.
+> "I'm so bored."
+? What do you say?
+* "What about all the toys in your room?" [1]
+  # He knows about those. He'd tell you what's wrong with every single one.
+* "Okay. Tell me what you come up with." [3]
+* "Well, only boring people get bored." [0]
+  # He told you he's bored, and you pretty much called him boring. He's eight, so he'd remember that.
+* "Come here. You want to watch something with me?" [1]
+  # That's a nice morning. He'd be right back on that couch when it's over, though.
+# Being bored isn't an emergency. Give him like fifteen minutes and he'll think of something.
+
+== nothing-serious | 3 | limits | test
+> You were out sick for two days. Your boss asks you about it in the office kitchen, and there are four people waiting for the toaster.
+> "I hope it wasn't anything serious! What was it?"
+? What do you say?
+* "That's kind of none of your business." [1]
+  # You're right. She was just being nice, though, and now it's weird at the toaster.
+* "Well, so they're running some tests. It actually started back in October..." [0]
+  # Now four people from work know about October.
+* "I'm feeling better, thanks. What'd I miss?" [3]
+* "Oh, just a stomach thing." [2]
+  # That works. Now four people waiting for toast are thinking about your stomach, though.
+# She's being nice, so be nice back. You don't owe anybody your medical stuff, and definitely not in line for the toaster.
+
+== party-hat | 1 | limits
+> It's 11 p.m. and your wall's shaking. You go next door, and your neighbor Cosmo opens the door in a party hat.
+> "Heyyy! Are we being too loud?"
+? What do you say?
+* "No, no, you're fine! Have fun!" [0]
+  # You'd be lying in bed getting madder and madder till two.
+* "I've got work tomorrow, and it's eleven." [1]
+  # He'd say sorry, and he'd turn it down one notch. He doesn't know it's the bass.
+* "I was gonna come over and dance. When does it end?" [1]
+  # He'd say "come in!" It ends at four.
+* "A little. My wall's shaking. Can you turn the bass down?" [3]
+# He asked, so tell him, and ask for the one thing that's bugging you. He still gets his party.
+
+== not-tonight | 4 | limits
+> You're in bed, and you put your hand on your partner's hip. It's been a couple of weeks.
+> "Not tonight, babe, okay?"
+? What do you say?
+* "It's been two weeks, and you said that last time." [0]
+  # Now you're counting, and your partner knows it.
+* "Is it me? Did I do something?" [1]
+  # Your partner has to make you feel better now, for saying no.
+* "Okay. You want me to scratch your back?" [3]
+* "Okay. What about tomorrow?" [1]
+  # You took the no, and then you booked the next one. Now there's a tomorrow to worry about.
+# It's just a no for tonight. You can still be close, and nobody has to feel bad.
+
+== a-bar-for-cereal | 2 | limits
+> Your friend Rafael wants to open a bar that only serves cereal. He made slides, and he's on number fourteen.
+> "So it's ten thousand and you're a partner. Are you in?"
+? What do you say?
+* "Let me think about it, okay?" [1]
+  # He'd be calling you on Thursday with slide fifteen.
+* "I don't want to be a partner, but I'll be there every Saturday!" [3]
+* "I would, I swear, but money's just so tight right now." [1]
+  # "Right now" means he's going to ask you again in a few months.
+* "It's a great idea. Have you shown it to a bank yet?" [1]
+  # He still thinks that you're in. And he'd ask you to come to the bank.
+# He needs to know that it's a no, and that you still like him. Both of those are true, so say both.
+
+== not-here | 1 | limits
+> You're dropping your son off at school. He's 10. You go in for a hug, and he backs up.
+> "Stop, not here!"
+? What do you say?
+* "Okay, okay. Fist bump behind the car?" [3]
+* "What, are you embarrassed of me now?" [0]
+  # He is, a little. Now he's got that to think about in math.
+* "Oh, come on, you're never too old for a hug!" [0]
+  # He told you to stop, and you said come on.
+* "Oh. Okay. Well, have a good day." [1]
+  # It sounds hurt, and he'll think about that all morning.
+# He still wants to say bye to you. He just doesn't want his friends to see.
+
+// ---------- REPAIR ----------
+== the-pen | 1 | repair | test
+> You and your partner are both reading on the couch. You've been clicking your pen for about ten minutes.
+> "Can you please not do that?"
+? What do you say?
+* "Oh, sorry, was I doing it again?" [3]
+* "What? Do what?" [1]
+  # Now your partner has to explain the clicking, after ten minutes of trying to read through it.
+* "You hum, and I never say anything." [0]
+  # It's probably true. Bring it up now, though, and you're just getting back at your partner.
+* "You could ask me nicely, you know." [0]
+  # That was pretty nice. You've been clicking for ten minutes.
+# Stop clicking, and you're both reading again.
+
+== she-set-the-table | 5 | repair
+> You're sober now, but you missed about two years of your daughter's life when she was a kid. She's 24, and you two are doing the dishes.
+> "I used to set the table for you. Like every night. Just in case."
+? What do you say?
+* "I was sick, honey. It's a disease, you know that." [1]
+  # It's true, and she knows it. She just told you about a plate.
+* "I didn't know that. I'm so sorry. How long did you do that for?" [3]
+* "I'm so sorry. I was such a terrible parent back then." [1]
+  # Now she has to stop and tell you that you weren't.
+* "But I'm here now, and that's what matters, right?" [0]
+  # It matters a lot. It doesn't fix the plate, though, and you kind of told her to be done with it.
+# It's hard to hear, so say sorry once, and ask her to tell you more.
+
+== i-looked-for-you | 4 | repair | test
+> Your dad died eight months ago, and your friend Odette didn't come to the funeral. You two are getting coffee, and she finally brings it up.
+> "I'm so sorry I didn't come. I just didn't know what to say."
+? What do you say?
+* "Oh my god, don't even worry about it!" [1]
+  # She's been worrying about it for eight months. Now she goes home still feeling bad, and so do you.
+* "It's fine, and a lot of people didn't come." [0]
+  # You're trying to make her feel better. What she'd hear is that a lot of people let you down, and she's one.
+* "Honestly, I looked for you. I'm glad you're telling me, though." [3]
+* "Oh, it's okay. How've you been?" [1]
+  # You let her off so fast that nobody talked about it. It'd still be sitting there at the next coffee.
+# Tell her it mattered, and let her say sorry.
+
+== that-was-wrong | 2 | repair | test
+> Your boss yelled at you on Friday. It's Monday, and she just shut the door.
+> "So I kinda took that out on you on Friday, and that was wrong."
+? What do you say?
+* "No, no, you're good, it's totally fine!" [1]
+  # Now she might think it's okay to do that.
+* "Yeah, it kinda ruined my weekend. Thank you for saying that." [3]
+* "I mean, honestly, I probably deserved it." [0]
+  # You didn't. And you just talked her out of it.
+* "Thank you. Is everything okay with you?" [1]
+  # That's really kind of you. She came to talk about what she did, though, and now it's about how she's doing.
+# She's saying sorry, so let her, and tell her what it was like.
+
+== the-cello-case | 1 | repair | test
+> You're on the bus, and it stops really hard. A woman carrying a big cello case lands on your foot.
+> "Oh my god, I'm so sorry! Are you okay? I'm so sorry!"
+? What do you say?
+* "It's okay, I've got another one. Are you okay?" [3]
+* "Hey! Watch where you're going!" [0]
+  # She did watch. The bus stopped.
+* "No, it's fine." [2]
+  # That's nice. People also say that when it's not fine, so she'd worry about it for two more stops.
+* "It's okay. You should really hold on to something, though." [0]
+  # She was holding on. To a cello.
+# She's already said sorry twice, and she feels terrible. A joke tells her you're really okay.
+
+== tap-shoes | 2 | repair
+> Your daughter is 8. Her dance recital was at six, and you told her you'd be there. You get home at eight, and she's still wearing her tap shoes.
+> "You said you were gonna come."
+? What do you say?
+* "I know, sweetie, but the meeting ran late, and then there was traffic." [1]
+  # She's eight. All she'd hear is that the meeting was more important.
+* "Oh no, your recital! Okay, show me the whole thing, right now!" [1]
+  # That's sweet, and she's been waiting since six. You never said that you weren't there, though.
+* "I'll be at the next one, I promise, okay?" [0]
+  # You promised her you'd be at this one.
+* "I'm sorry. I said I'd be there, and I wasn't." [3]
+# No excuses, just say it. She's still wearing the shoes, so you can ask her to dance in a minute.
+
+== the-lid | 2 | repair | test
+> Your coworker Anjali opened her lunch, and you made a joke about the smell. She put the lid back on.
+> "Ha. Yeah. Okay."
+? What do you say?
+* "I'm kidding! I'm kidding, it smells great." [1]
+  # Now she has to laugh so you'll feel better.
+* "I'm sorry, that was a really dumb thing to say." [3]
+* "You know I love Indian food, though." [0]
+  # You love it, and you still made the joke. She'd eat in her car tomorrow.
+* "Sorry! What is it, though? It looks really good." [1]
+  # Sorry's a good start. Then you asked her to talk about it, and she just put the lid on so nobody would.
+# Say what you did, say sorry, and stop.
+
+== the-empty-carton | 1 | repair
+> Your partner just took the milk out of the fridge. There's like one drop left in it, and you're the one who put it back like that.
+> "Are you serious?"
+? What do you say?
+* "There's still some in there!" [0]
+  # There's one drop.
+* "Oh, yeah. I'll put it on the list." [1]
+  # It's a nice list. There's still no milk, and somebody's standing there with a bowl.
+* "That's on me. I'll go get some right now." [3]
+* "You do it with the cereal all the time." [0]
+  # That's probably true. It can wait, though.
+# You did it, so go get some.
+
+== im-mei | 3 | repair
+> There are two Asian women on your floor at work, Mei and Grace. You just called Mei by Grace's name.
+> "I'm Mei. Grace works in legal."
+? What do you say?
+* "Oh my god, I'm so embarrassed, I'm so bad with names, I do this to everybody." [1]
+  # The more you talk about how embarrassed you are, the more she has to tell you it's okay.
+* "You two do kind of have the same hair." [0]
+  # She'd hear that the two Asian women look the same to you. That's the part that hurts.
+* "I'm so sorry, Mei. You two should wear name tags!" [0]
+  # The sorry was enough. With the name tags, it's their job to help you tell them apart.
+* "I'm so sorry, Mei." [3]
+# Say her name right, say sorry, and let her get on with her day.
+
+== the-phones-quiet | 4 | repair
+> Your friend Gideon's wife died five months ago. Everybody called him a lot at first. You haven't called in a while either.
+> "Yeah, nobody really calls anymore."
+? What do you say?
+* "I think people just don't know what to say." [1]
+  # It's true, and you're one of those people.
+* "I'm sorry. I stopped calling too. Are you home tonight?" [3]
+* "You know you can call me anytime, right?" [1]
+  # That puts it on him, and he's not going to call.
+* "Yeah. What about one of those groups?" [0]
+  # He misses his friends, and you're offering him strangers.
+# You're one of the people who stopped, so say that. And then go over there.
+
+== the-first-flight | 5 | repair
+> Your dad died the day before your plane landed. Your sister was with him. It's after the memorial now, and she keeps washing the same cup.
+> "I was by myself with him. You weren't there."
+? What do you say?
+* "I got the first flight I could get." [0]
+  # You did, and she's not mad about the flight.
+* "You should've called me sooner." [0]
+  # She was all alone with your dad, and now it's her fault that you weren't there.
+* "I'm sorry I wasn't. What was it like?" [3]
+* "I'm sorry. You should've had somebody there with you." [2]
+  # That's true, and it's kind. She still hasn't told anybody what it was like.
+# She was by herself for the worst part, and she hasn't told anybody what it was like. So ask her.
+
+== sorry-you-feel-that-way | 5 | repair
+> You said some rude stuff about your brother's wedding, and then he told the whole family you're just jealous. You two haven't talked in two weeks. Now you're at the same birthday party.
+> "Well, I mean, I'm sorry you feel that way."
+? What do you say?
+* "Okay, let me go first. I was really rude about your wedding." [3]
+* "That's not really an apology." [1]
+  # You're right. You've both been right for two weeks, and look how that's going.
+* "Great. Well, I'm sorry YOU feel that way." [0]
+  # Now there are two of those.
+* "It's fine. You want to get some cake?" [1]
+  # You'd eat cake next to each other. It'd still be there at the next birthday.
+# Somebody has to say a real one first.
+
+== buttering-toast | 4 | repair
+> You and your partner had a big fight last night. It's morning now, and your partner's making toast and not looking at you.
+> "I said I was sorry. What else do you want from me?"
+? What do you say?
+* "I want you to actually mean it." [0]
+  # Your partner probably did. Now there's no right way to say it anymore.
+* "Just forget it. It's fine." [0]
+  # It isn't fine, and you'd have the same fight again later.
+* "I wanna know why you did it." [2]
+  # You get to ask that, and you should. Before coffee, it sounds like round two, though.
+* "Nothing. I believe you, I'm just still mad." [3]
+# You can believe somebody's sorry and still be mad at them. That's normal, and it's nice to hear it out loud.
+
+== the-magician | 2 | repair
+> Your friend Sunniva went on a bad date with a magician, and you told the whole table about it at dinner. She laughed in there. Now you're at the car and she's not laughing.
+> "You didn't have to tell everybody that."
+? What do you say?
+* "Oh, come on, they loved it!" [0]
+  # They did. She didn't.
+* "I'm sorry, that was yours to tell." [3]
+* "I'm sorry, I didn't think you'd mind." [1]
+  # It makes it sound like the problem is that she minds.
+* "I'm sorry. You tell it so well yourself, though!" [1]
+  # You were almost there. Now it's her fault for being funny.
+# It was her story, so just say that.
+
+== potatoes | 2 | repair
+> It's Thanksgiving. Your cousin's trans and goes by Theo now. You just said the old name by accident.
+> "Um, it's Theo."
+? What do you say?
+* "Right. Oh god. I'm so, so sorry. It's just hard, after twenty years, you know?" [1]
+  # Now Theo has to spend dinner making you feel better.
+* "I'm trying, okay? You gotta give people time." [0]
+  # Theo only said the right name. Now it's an argument, and nobody's passing the potatoes.
+* "Theo. Sorry. You want some potatoes, Theo?" [3]
+* "Theo, sorry. It's just so hard to remember, you know?" [1]
+  # You fixed it, and then you made it about how hard it is for you.
+# Fix it, say sorry, and keep going.
+
+== he-never-stops-talking | 4 | repair | test
+> You were texting a friend about your coworker Abel, and you wrote, "he never stops talking." Except you sent it to Abel.
+> "I think this was meant for somebody else"
+? What do you write back?
+* "haha omg wrong chat!! that's about my uncle" [0]
+  # He knows it's about him. Now he also knows you'd lie about it.
+* "I'm sorry. It was about you, and it was mean." [3]
+* "Please ignore that! So sorry! I've been up since 5, I'm not myself!" [1]
+  # That's about how tired you are. He's sitting there reading it again.
+* "I'm so sorry you had to see that" [1]
+  # That's a sorry for getting caught.
+# He knows it's about him, and he's waiting to see if you'll make something up.
+
+== so-it-wasnt-me | 2 | repair
+> There's a scratch on your car, and you yelled at your son for it. He's 14. Your neighbor just came over and said she's the one who did it.
+> "See? I told you it wasn't me."
+? What do you say?
+* "I'm sorry. I was wrong, and I yelled at you." [3]
+* "Okay, but you can see why I thought it was you." [0]
+  # He can. He's still the one who got yelled at.
+* "Okay, good. You want to go for a ride?" [1]
+  # He'd go. He'd also know that you skipped something.
+* "I'm sorry, but you do always leave your bike right there." [1]
+  # The second you say "but," that's the only part he hears.
+# You were wrong, so say that and don't add anything.
+
+== by-the-cheese | 4 | repair | test
+> You're at a wedding, and you run into Halima. You used to be really close, but you haven't talked in six years. You know exactly why.
+> "I don't even remember why we stopped talking, do you?"
+? What do you say?
+* "Life just gets so busy, you know?" [1]
+  # Go with that and it'll probably be another six years.
+* "No, me neither! Isn't that so dumb?" [0]
+  # She brought it up, so she probably does wonder. You both laughed, and now nobody's going to say it.
+* "No idea. We should get coffee sometime, though!" [1]
+  # You'd both say "yeah, totally," and nobody would call. There's still six years that nobody's talked about.
+* "I do, actually. I didn't call you when your dad was sick." [3]
+# She's giving you an easy way out. Tell her the truth anyway.
+
+== kind-of-cut-me-off | 2 | repair
+> Your meeting just ended. Dmitri works for you, and he's still hanging around after everybody else left.
+> "So, um, you kinda cut me off in there."
+? What do you say?
+* "Yeah, we were just running out of time." [1]
+  # You were. He'd still like to say it.
+* "Did I? I mean, sorry if I did." [1]
+  # Now he has to prove it to you, and you're his boss.
+* "Yeah, I did. What were you gonna say?" [3]
+* "I'm sorry. Can you put it in an email for me?" [1]
+  # You said sorry, and then you cut him off again.
+# You did, so say so, and let him finish his thought.
+
+== the-tulip-bulb | 1 | repair
+> Your neighbor Mrs. Lindqvist is at your door. She's holding a tulip bulb, and it has teeth marks in it.
+> "I'm pretty sure this was your dog."
+? What do you say?
+* "Are you sure? There's a lot of squirrels this year." [0]
+  # Squirrels do that, too. But she's standing there with a chewed-up bulb, and now she has to prove it.
+* "Oh no. I'll come over Saturday and plant you some new ones." [3]
+* "I'm so sorry! He's just such a handful!" [1]
+  # That kind of puts it on the dog, and the dog's not going to fix it.
+* "Oh no. Just tell me how much I owe you." [2]
+  # That's fair, and it might be all she wants. She's still the one on her knees in the dirt, though.
+# Tell her what you're going to do and when.
+
+== the-right-soup | 2 | repair
+> You're at a restaurant. The waiter brought you the wrong soup, and you snapped at him. He's back with the right one.
+> "Okay, here you go. Sorry about that."
+? What do you say?
+* "Thank you. And I'm sorry, I was rude." [3]
+* "Okay, finally." [0]
+  # He already said sorry, and that's the second time you've snapped at him.
+* "No problem. Could I get some bread with that?" [1]
+  # It's friendly, and now it looks like he's the only one who did anything wrong.
+* "It's just been one of those days, you know?" [1]
+  # He's having one too. You're part of it.
+# He said sorry for the soup, so say sorry for snapping at him.
+
+== the-kettle | 2 | repair
+> You and your partner had a fight about an hour ago, and you haven't talked since. Your partner just came in from the kitchen.
+> "Do you want some tea?"
+? What do you say?
+* "No, I'm fine." [0]
+  # The tea was a way to start talking again, and you just said no to it.
+* "So we're just not gonna talk about it?" [1]
+  # You are. After the tea.
+* "Sure. Can I have the big mug?" [3]
+* "Yeah. Are you done being mad?" [0]
+  # You said yes, and then you started it up again.
+# That's your partner trying to make up, so say yes to the tea. You still have to talk about it. It'll just go a lot better after.
+
+== four-c | 5 | repair
+> It's late, and you're in the elevator in your building. A Black man gets on, and you grab onto your bag before you even think about it. He sees you do it.
+> "It's Terrence. From 4C? We've met."
+? What do you say?
+* "Oh! No, I wasn't... I do that with everybody, I swear." [0]
+  # That's asking him to act like it didn't happen.
+* "Terrence! Hey! Of course! How are you? How's the family?" [1]
+  # He saw it, and now he's got to talk about his family with somebody who grabbed their bag.
+* "Oh, I didn't see you. What floor?" [1]
+  # You did see him. That's when you grabbed it.
+* "I'm so sorry about that, Terrence." [3]
+# He saw it, and you know he saw it, so say sorry for it.
+
+== gate-22 | 2 | repair | test
+> You and your partner just ran all the way to your gate. You can still see the plane, but they closed the door.
+> "I told you we should've left at six."
+? What do you say?
+* "You're the one who had to repack!" [0]
+  # Maybe that's true. Now you're fighting at the gate, though, and you still don't have a flight.
+* "You're right, we should've left at six!" [3]
+* "There's no point in blaming anybody." [0]
+  # Your partner would hear, "I know it was me, and I'm not going to say it."
+* "Okay. I'll go talk to them." [2]
+  # Somebody has to. But your partner was right about leaving at six, and you skipped that part.
+# It takes two seconds, and there's nothing to fight about anymore. Now you can both go yell at the airline.
+
+== the-gutters | 1 | repair
+> Your partner's been telling you something for a while. You've been thinking about how you have to clean the gutters.
+> "You're not even listening to me."
+? What do you say?
+* "Yes I am! You said something about your sister." [0]
+  # Repeating back the one part you caught isn't listening either.
+* "I can do two things at once, you know." [0]
+  # Maybe. You weren't, though.
+* "You're right, I was thinking about the gutters. Start over?" [3]
+* "I'm just really tired. Can we do this after dinner?" [1]
+  # It's honest, and it might be fair. Your partner already told you for a while, though, and now they have to do it twice.
+# Your partner already knows you weren't listening, so just say it and ask to hear it again.
+
+== twenty-five-minutes | 1 | repair
+> Your date's twenty-five minutes late and just ran in, totally out of breath.
+> "I'm so, so sorry. Is it too late to have a nice time?"
+? What do you say?
+* "Almost. Sit down, I got us some bread." [3]
+* "No, no, don't even worry about it!" [1]
+  # People say that when they're mad, too. Your date would spend the whole first drink wondering if you are.
+* "I just think being on time is, like, a respect thing." [0]
+  # You're right about being on time. That's the end of the nice time, though.
+* "It's okay. Was it the traffic or the parking?" [1]
+  # You were nice about it, and now your date's explaining the highway to you.
+# A little joke lets your date know that you noticed and you're over it.
+
+== his-tower | 2 | repair
+> Your daughter is 7. She knocked over her brother's block tower, and you told her to go say sorry.
+> "Do I have to say sorry if I'm not even sorry?"
+? What do you say?
+* "Yes. Go say it." [1]
+  # She'd say it. He'd get a "sorry" with an eye roll on it.
+* "Well, you SHOULD be sorry." [0]
+  # She'd be mad, and he'd still have no tower.
+* "How would you feel if he did that to your stuff?" [1]
+  # Good question for a different day. She'd say "I wouldn't care," and she'd mean it.
+* "No. But you have to help him build it again." [3]
+# You can't make her feel sorry, but you can make her help. A lot of the time the real sorry comes out while they're building.
+
+== gritty | 1 | repair
+> You're at the playground. Your son just threw sand at a little girl, and it went all over her face. Her dad picks her up and looks at you.
+> "Is that your kid?"
+? What do you say?
+* "Oh my god, he never does this." [1]
+  # Maybe he never does. She's still got sand in her mouth, though.
+* "She took his shovel first, and I saw it." [0]
+  # You might've seen that. Her dad's seeing his daughter's face.
+* "Yeah, he's mine, and I saw it. Is she okay?" [3]
+* "Yeah. Sorry, he's had a really long day." [1]
+  # Now it's about how your son's doing. Look at her first.
+# Say he's yours, and then ask about her.
+
+== youre-on-yours | 1 | repair
+> You just told your daughter to put her phone away. She's 13. You're holding your phone.
+> "You're literally on yours."
+? What do you say?
+* "That's different, it's for work." [0]
+  # She'll tell you hers is homework.
+* "Okay, that's fair. We'll both put them away till eight." [3]
+* "I'm almost done. Can you put yours away first?" [1]
+  # She'd say "you first," and then you're both still on your phones.
+* "When you pay the bills, you can be on yours too." [0]
+  # That's about ten years from now. Tonight she'd just learn that the rule's only for her.
+# She's right, so say she's right, and put yours away too.
+
+// ---------- PERSPECTIVE ----------
+== the-fourth-time | 5 | perspective
+> You're having your friend Cedric over for dinner. He's Black. He gets there forty minutes late, and he's really quiet while he hangs up his coat.
+> "I got pulled over again. That's four times this year."
+? What do you say?
+* "What for? Like, were you speeding?" [0]
+  # He just had to explain himself on the side of the road. Now he has to do it again in your hallway.
+* "I got a ticket last month, too, and it was the worst." [0]
+  # You got one ticket. He's been pulled over four times.
+* "What? Did you get their badge number?" [1]
+  # That's for tomorrow, if he wants to. Right now he's still hanging up his coat.
+* "I'm sorry. Do you wanna talk about it, or do you want wine?" [3]
+# Let him decide what kind of night he has.
+
+== the-car | 1 | perspective
+> Your dad calls you every Sunday, and he always starts the exact same way.
+> "So how's that car running?"
+? What do you say?
+* "It's fine, Dad." [1]
+  # That's the whole phone call.
+* "It squeaks when I turn left. What is that?" [3]
+* "Don't you ever wanna know how I'm doing?" [0]
+  # He'd feel bad and get off the phone. That was him asking.
+* "Good. I'm good, too. Work's been a lot lately." [2]
+  # That's a nice answer, and he'd listen. He won't know what to do with it, though, and he knows cars.
+# That's how he asks how you're doing. Give him something to figure out and he gets to help you.
+
+== you-look-tired | 1 | perspective | test
+> You go over to your mom's. She opens the door and looks at you for a second.
+> "You look tired, honey."
+? What do you say?
+* "Wow, thanks, Mom." [1]
+  # She meant it nicely, and she heard that you didn't.
+* "I'm fine. I just didn't sleep. Don't start." [1]
+  # "I'm fine" and "don't start" in one breath. Now she's sure something's wrong.
+* "I'm okay. How are you doing, Mom?" [1]
+  # You turned it around really politely. She still thinks you look tired, and now she knows you won't tell her.
+* "I am. Do you have any soup?" [3]
+# She's not being mean. She wants to take care of you, so let her.
+
+== put-your-wallet-away | 4 | perspective
+> You're at lunch with your dad. He doesn't have a lot of money, and he's had the same coat for seven winters. He already grabbed the check.
+> "No, no, put your wallet away. I got it."
+? What do you say?
+* "Dad, come on. You can't afford this." [0]
+  # That's the one thing he hoped you wouldn't say.
+* "Can we at least split it?" [1]
+  # It's fair. It also takes half of it away from him.
+* "Thank you, Dad. That was really good." [3]
+* "Thank you, Dad. I'll get the next one, okay?" [2]
+  # That's really nice, and he'd nod. You just turned his present into a turn, though.
+# He wants to buy his kid lunch, so let him and say thank you.
+
+== two-cups | 5 | perspective | test
+> Your dad has dementia. Your mom died in 2019. He just put two cups out on the table, one for him and one for her.
+> "What time's your mother getting here?"
+? What do you say?
+* "Dad, Mom died. Remember? We talked about this." [0]
+  # It's like he's hearing it for the first time. Then he'd forget, and ask you again tomorrow.
+* "She was always late, huh?" [3]
+* "Soon, Dad. She'll be here any minute." [1]
+  # It's kind. He'd sit there and watch the door, though.
+* "I'm not sure, Dad. You want me to pour you some coffee?" [1]
+  # That's gentle, and it might work. He asked about her, though, and he'd like to talk about her.
+# She really was always late, and he'll probably smile about it. You didn't lie, and you didn't break the news to him again.
+
+== the-guard | 4 | perspective
+> You're shopping with your friend Marcus, who's Black. You want to go look at watches, and the security guard's already staring at him.
+> "You go ahead. I'll just wait out here."
+? What do you say?
+* "Oh, don't be silly, it'll take two minutes." [0]
+  # He has to act like it's not happening, just so you can look at watches.
+* "Okay. I'll be right back." [1]
+  # You'd be looking at watches. He'd be standing outside a store by himself.
+* "Are you sure? I can ask him what his problem is." [1]
+  # You mean it well. Marcus would be the one it lands on.
+* "It's the guard, right? Let's just go somewhere else." [3]
+# You saw it too, so say it, and then he doesn't have to.
+
+== what-will-she-have | 3 | perspective | test
+> You're out to dinner with your friend Noor. She uses a wheelchair. The waiter's only looking at you.
+> "And what's she gonna have?"
+? What do you say?
+* "Um, she'll have the fish." [0]
+  # That makes two people who talked over her head.
+* "She can talk, you know." [1]
+  # You're right, and now her whole dinner's about the waiter.
+* "Noor? What are you getting?" [3]
+* "She'll need a minute. Can we get some water?" [0]
+  # You were being nice, and you answered for her too.
+# Just look at her and let her order, and the waiter will probably get it.
+
+== call-him-sam | 3 | perspective
+> You and Kurt are hiring somebody. The best person who applied is named Oluwaseun. Kurt tried to say it one time.
+> "I'm never gonna get that. Can we just call him Sam?"
+? What do you say?
+* "Let's just ask him how to say it." [3]
+* "Ha, I know, I can't say it either." [0]
+  # That's two of you now. He hasn't even started.
+* "Yeah. Do you think he's got a nickname?" [0]
+  # He wrote Oluwaseun on his application. If he's got a nickname, he'll tell you himself.
+* "Okay, that's kind of racist, Kurt." [2]
+  # You're not wrong about Kurt. Now you're going to spend ten minutes talking about Kurt.
+# It takes about five seconds to learn how to say somebody's name.
+
+== the-quiet-bus | 3 | perspective
+> You're on the bus and it's really quiet. Your son is 5. He's pointing at a woman who has a burn scar.
+> "Why does her face look like that?"
+? What do you say?
+* "Shh! Stop, don't point!" [0]
+  # He just learned that she's something you're not supposed to look at. And she can hear all of it.
+* "I don't know, buddy. You can say hi, though." [3]
+* "Aw, something bad must've happened to her, poor thing." [0]
+  # She heard "poor thing."
+* "We'll talk about it when we get home." [1]
+  # He's five, so by then it'd be dinosaurs. And she'd hear that her face is something you only talk about at home.
+# He's five, he's just asking. Saying hi makes her a regular lady on the bus.
+
+== ten-minutes | 4 | perspective
+> Your coworker Imani, who's Black, runs an account. She emailed the vendor three times and never heard back. You emailed him once, and he answered in ten minutes.
+> "Huh. That's interesting."
+? What do you say?
+* "I'm sure he's just been busy." [0]
+  # Three emails, and nothing. One from you, and ten minutes. She can count.
+* "That's so weird! Well, at least we got an answer." [1]
+  # It's not weird to her. She's probably seen it before.
+* "I'll write him back and tell him it's your account." [3]
+* "Do you think it's because of, like, you know?" [1]
+  # Now she has to explain it to you, and be careful how she says it.
+# She doesn't need to prove it to you. Don't make her talk about it, just do something about it.
+
+== the-favorite | 5 | perspective | test
+> You and your brother are sitting on your parents' back steps. He's had a couple of beers.
+> "You were always the favorite. Everybody knew it."
+? What do you say?
+* "That's not true. They treated us exactly the same." [0]
+  # He's been waiting since he was a kid for somebody to say it. You just told him it's all in his head.
+* "Oh, please. You're the one who got the car!" [0]
+  # You might be right about the car. He's got a list too, though, and you'd be out there all night.
+* "Being the favorite wasn't that easy either." [1]
+  # It might even be true. It's not your turn yet, though.
+* "Yeah, I was. What was that like?" [3]
+# Say it's true, and ask him about it. That's all he wanted for twenty years.
+
+== must-be-nice | 3 | perspective
+> You're telling your friend Yolanda about your trip. She hasn't had a vacation in four years.
+> "Wow. Must be nice."
+? What do you say?
+* "It's really nice, and I know I got lucky." [3]
+* "We saved up for two years for this!" [1]
+  # You're right, and it sounds like she didn't save up hard enough.
+* "You should totally come! You'd love it!" [0]
+  # Now she has to tell you why she can't.
+* "It's not that big a deal. How've you been, though?" [1]
+  # You were just telling her all about it. She'd notice that you made it small because you feel bad for her.
+# Don't pretend it's no big deal, and don't get defensive.
+
+== is-that-a-thing | 3 | perspective | test
+> Ezra just started working for you last week. It's two minutes to five.
+> "Is it okay if I leave at five? Is that, like, a thing people do?"
+? What do you say?
+* "Oh, we don't really watch the clock here." [0]
+  # He'd sit there till eight trying to figure out what you meant.
+* "Yeah, sure, as long as your work's done." [1]
+  # It sounds like a yes. Now he's wondering if his work's done.
+* "Sure, I'm leaving too, so I'll walk out with you." [3]
+* "Of course! You don't have to ask." [2]
+  # That's really nice, and it's fine. He'd still look around to see who else is getting up.
+# He's going to do whatever you do, so show him.
+
+== on-hold | 2 | perspective
+> You've been on hold for forty minutes. You finally get a real person, and his name's Elliot.
+> "I'm sorry, I'm actually not able to refund that from here."
+? What do you say?
+* "This is ridiculous. Do you know how long I've been waiting?" [1]
+  # He knows. Everybody's told him that today.
+* "Okay, is there somebody who can? And what should I tell them?" [3]
+* "Okay, so what's the point of you?" [0]
+  # He's the one who could tell you who does do refunds. Now he doesn't really feel like it.
+* "I understand. Could you put me through to your manager?" [1]
+  # He said "from here," so his manager probably can't do it, either. You'd wait again and get the same no.
+# He can't do it, but he knows who can, so ask him that.
+
+== all-day | 4 | perspective | test
+> Your partner's been home all day with your sick two-year-old. You just walked in and asked why the laundry's still in the washer.
+> "What do you think I do here all day?"
+? What do you say?
+* "I know you're busy. I was just asking about the laundry." [1]
+  # You were. That's probably the fourth thing that went wrong today.
+* "I was at work all day, and I'm tired too." [0]
+  # You're both tired, and now it's a contest.
+* "I'm sorry. I'll go move the laundry." [2]
+  # That helps, and it's a good sorry. Your partner still hasn't gotten to tell anybody about today.
+* "I don't really know. How was today?" [3]
+# Your partner wants somebody to ask, so ask.
+
+== did-you-need-something | 3 | perspective
+> You asked your new coworker Fergus how his weekend was. He turned all the way around in his chair to look at you. He doesn't seem mad.
+> "I don't really do small talk. Did you need something?"
+? What do you say?
+* "Nope, I'm good. If I need something, I'll come back." [3]
+* "Wow. Okay then." [0]
+  # He'd have no idea what he did.
+* "Oh, sorry. I just wanted to see how you're settling in." [1]
+  # It's friendly, and it's more small talk.
+* "People here like to chat a little. You'll get used to it." [0]
+  # You just told him that who he is needs fixing.
+# He's not being rude, he's just telling you how he is, and now you know. It's okay if it stung a little.
+
+== im-fasting | 1 | perspective
+> Your office ordered lunch for everybody. Your coworker Idris isn't eating.
+> "I'm good, thanks, I'm fasting."
+? What do you say?
+* "Wait, not even water?" [1]
+  # He's been asked about the water five times today.
+* "You want me to save you some for tonight?" [3]
+* "Wow, I could never do that." [1]
+  # Now you're both talking about how hard it is, and he's the one sitting next to all the food.
+* "Oh, okay. I'll go eat somewhere else." [1]
+  # That's thoughtful, and now he has to tell you it's fine. He's sat next to a lot of lunches.
+# Don't make it a whole thing, just save him a sandwich for when the sun goes down.
+
+== the-rice | 4 | perspective
+> You and your partner just left your parents' house. Your partner's been staring out the window since you got in the car.
+> "Your mom hates me."
+? What do you say?
+* "She doesn't hate you, that's just how she is." [1]
+  # It sounds like you're sticking up for your mom.
+* "What? She cooked all day for you!" [0]
+  # She did. That's not what your partner's talking about.
+* "Was it something she said about the rice?" [3]
+* "It was a long day. What if we got some ice cream?" [1]
+  # Ice cream's nice. Your partner still doesn't know if you heard it too.
+# You heard it too, so say that, and your partner doesn't have to convince you.
+
+== around-the-back | 3 | perspective
+> You hired somebody to clean your house. Her name's Joyce, and it's her first day. She stopped at your front steps.
+> "Do you want me to go around the back?"
+? What do you say?
+* "Either one's fine, whatever's easier for you." [1]
+  # Now she has to pick, and she'd pick the back.
+* "Oh my god, no! Please don't think we're like that!" [0]
+  # Now she has to make you feel better.
+* "Whatever you're used to. The coffee's on, too." [1]
+  # You're trying to be easygoing. She's used to the back door.
+* "Oh, no, just come on in. You want some coffee?" [3]
+# Somebody probably told her to use the back door once. Just let her in the front like anybody else.
+
+== night-six | 1 | perspective
+> Your partner's had to figure out dinner five nights in a row.
+> "So what do you wanna eat tonight?"
+? What do you say?
+* "Tacos. I'll make them, you sit." [3]
+* "I don't care. Whatever you want." [1]
+  # It sounds nice, and it means your partner has to decide again.
+* "I don't know. You want me to look in the freezer?" [1]
+  # You'd find peas, and you'd come back and ask.
+* "Ugh, I had pasta twice this week, and I'm sick of it." [0]
+  # Your partner still has to come up with dinner number six, and now pasta's out.
+# Having to decide every single night is the worst part, so do that and the cooking.
+
+== already-touching-it | 3 | perspective
+> Your niece Zuri is 12, and she's one of the only Black kids in her class. You're helping her get a knot out of a necklace.
+> "Kaylee asked if she could touch my hair. But she was, like, already touching it."
+? What do you say?
+* "She was probably just curious, honey." [0]
+  # That's about Kaylee, and it wasn't Kaylee's hair.
+* "Okay, that's not okay. I'm calling the school." [1]
+  # You might do that, and she might want you to. Ask her first, or she'll wish she hadn't told you.
+* "Ugh, seriously? So then what happened?" [3]
+* "Ugh. What if I braid it for you tomorrow?" [0]
+  # Now it sounds like her hair's the thing to fix.
+# Be on her side, and let her tell you the rest.
+
+== the-salt | 4 | perspective | test
+> Your mom died two years ago. You're at dinner with your dad, and he keeps moving the salt around and not saying anything. Then he does.
+> "So, I met somebody. Her name's Pilar."
+? What do you say?
+* "Already? Really?" [0]
+  # He's been scared of exactly that.
+* "Oh yeah? How'd you meet her?" [3]
+* "Don't you miss Mom?" [0]
+  # That sounds like he has to pick one of them. He can miss your mom and still have met Pilar.
+* "Oh, wow. What did you tell her about Mom?" [1]
+  # It's a fair question. He wanted to tell you about Pilar, though, and now you're talking about Mom.
+# He's probably been scared to tell you. Ask him a normal question so he can tell you about her.
+
+== portugal | 3 | perspective
+> You're getting married in Portugal. Your friend Nadia was the first person you invited.
+> "I'm so sorry, I can't come. I just can't afford it."
+? What do you say?
+* "What? But you're my best friend!" [0]
+  # She knows. That's why it was so hard to say.
+* "What if I paid for your flight? And the hotel! Come on, let me do this for you!" [1]
+  # It's so generous, and she'd owe you the whole weekend. She came to you with the truth, and you're making her say no twice.
+* "Oh. No, yeah, I get it." [1]
+  # She'd think you're mad.
+* "Thanks for telling me. Can we get dinner, just us, before I go?" [3]
+# She could've made something up, and she told you the truth, so thank her for it.
+
+== spare-change | 1 | perspective
+> You're running late. There's a guy outside the train station asking people for money, and you don't have any cash on you.
+> "Hey, do you have any change?"
+? What do you say?
+* "Not today, sorry. Take care, though." [3]
+* "I'm so sorry, I feel terrible, I never have cash anymore, everything's on my phone." [1]
+  # Now he has to feel sorry for you.
+* "I'm sorry, no. Do you know about the shelter on Ninth?" [1]
+  # He probably knows about it already. He asked you for change, and he got directions.
+* "You'd just spend it on something bad." [0]
+  # You don't know him.
+# Most people walk right past him. Just look at him and be nice about it.
+
+== two-hundred-tomatoes | 1 | perspective
+> Your neighbor Mr. Kowalczyk grows tomatoes. He's got about two hundred of them this year, and he's holding out a bag.
+> "Take some. Come on, take more than that."
+? What do you say?
+* "Oh, no, I couldn't." [1]
+  # It's polite, and he's still got two hundred tomatoes.
+* "Let me pay you for them." [0]
+  # He's not selling them.
+* "I'll take six. What should I make?" [3]
+* "Thank you. Could you leave them on the porch for me?" [1]
+  # You'd get your tomatoes. He came over to talk about them, though.
+# He wants to get rid of them, and he wants to talk about them.
+
+== the-other-sign | 3 | perspective | test
+> You've got a sign in your yard for the election. Your neighbor Walt has a sign for the other side. He points at yours.
+> "So I see how you're voting."
+? What do you say?
+* "Well, somebody has to." [0]
+  # He'd say something back, and then you're neighbors with two signs who don't wave.
+* "Let's maybe not talk politics, Walt." [2]
+  # That keeps the peace, and that's worth a lot. You'd never find out how he got there, though.
+* "How can anybody vote for that guy?" [0]
+  # That isn't really a question, and he knows it.
+* "Yeah, that's mine. How'd you get into yours?" [3]
+# Most people will tell you how they got there if you ask.
+
+== nail-polish | 1 | perspective
+> Your son is 6. His cousin Rafa's over, and Rafa has green nail polish on.
+> "Boys can't wear nail polish."
+? What do you say?
+* "Well, he's wearing it." [3]
+* "Hey. Don't be rude." [0]
+  # He just learned that he said something bad, and he doesn't know what.
+* "Boys can wear whatever they want, because the idea that some colors are for..." [1]
+  # You're right about all of it. He stopped listening after like four words.
+* "It's just for fun. He'll take it off for school." [1]
+  # You were nice about it, and you told Rafa that it has to come off.
+# He can see a boy wearing it, so that pretty much answers it.
+
+== who-asked-who | 4 | perspective
+> Your friend Keiko shows you her ring. You've had a weird feeling about Lars for a year, but she's never asked what you think of him.
+> "Oh my god, say something! We're engaged!"
+? What do you say?
+* "Oh, wow. Wow. Already?" [0]
+  # She heard that "already." She'll hear it for years.
+* "Well, I'm happy if you're happy." [1]
+  # That pretty much tells her you're not.
+* "Can I be really honest with you for a second?" [0]
+  # You might need to say it once, some other day. She's holding up her hand with a ring on it.
+* "Oh my god, get over here! Who asked who?" [3]
+# Tonight's about her.
+
+== the-blue-sweater | 4 | perspective
+> You're visiting your grandma at the nursing home. This is the third visit in a row that she's told you this.
+> "Somebody stole my good blue sweater."
+? What do you say?
+* "Nobody took it, Grandma, it's in the laundry. It's always in the laundry." [1]
+  # You're probably right, and she'd just feel dumb about it.
+* "The one with the buttons? Where'd you get that?" [3]
+* "You told me that last time, Grandma, and I found it." [0]
+  # She doesn't know that. Now she does, and it's scary.
+* "I'll just get you a new one. What size are you?" [1]
+  # It's a nice offer. A new one wouldn't be the one she loves, though.
+# You might never find that sweater. But she'll tell you all about it if you ask, and that's the good part.
+
+== thursday-mornings | 3 | perspective | test
+> Rosa works for you. You two just finished talking about something else, and she waits a second before she gets up.
+> "I'm gonna need Thursday mornings off for a while. It's medical."
+? What do you say?
+* "Oh no, is it serious? What is it?" [0]
+  # You'd only be asking because you care. She said "medical" so she wouldn't have to say the rest.
+* "Okay, but I'll have to look at the project first." [1]
+  # She just told you something hard, and you asked about the project.
+* "Done. What do you want it to say on the calendar?" [3]
+* "Oh my gosh, take all the time you need!" [2]
+  # That's kind, and she'd be glad. She'd still be worrying about what everybody's going to say on Thursday.
+# Say yes, and let her decide what everybody else sees.
+
+== since-october | 3 | perspective
+> It's December, and your dad's been coughing since October.
+> "It's fine. It's just a cough."
+? What do you say?
+* "Get it checked for me, okay?" [3]
+* "Yeah, you're probably right." [0]
+  # That's exactly what he was hoping you'd say. He'd stay home, and he'd keep coughing.
+* "Dad, that's exactly how it started with Uncle Leo." [0]
+  # Scare him and he's going to argue with you.
+* "Okay. You want me to pick up some cough syrup?" [1]
+  # It's been two months. Syrup might make it quieter, but you still wouldn't know what it is.
+# He won't go for himself, but he might go to make you happy. Then drive him there, or he'll cancel.
+
+== write-both-down | 4 | perspective
+> Your mom needs a lot of care now, and it costs way more than anybody thought. You make more money, but your sister does all the driving.
+> "You make like twice what I make. You should be paying more."
+? What do you say?
+* "I already pay half!" [1]
+  # That leaves out everything she does.
+* "Well, it's not my fault I make more." [0]
+  # It isn't. It's not hers either, and she's the one doing all the driving.
+* "Okay. How much do you think is fair?" [1]
+  # You're being really open, and now it's just about a number. Nobody's said anything about her driving.
+* "Yeah, probably. And you do all the driving. Let's write it all down." [3]
+# You're giving money and she's giving up her whole week, and both of those count.
+
+== you-wouldnt-like-it | 1 | perspective
+> Your son is 14. You ask him what he's listening to, and he takes out one earbud.
+> "You're not gonna like it."
+? What do you say?
+* "Try me! I'm cool, I know music!" [1]
+  # As soon as you tell him you're cool, that earbud's going back in.
+* "Yeah, probably not. Play me the worst one." [3]
+* "You're right, it all sounds the same to me." [0]
+  # It does. He was still hoping you'd listen.
+* "Is it the one you had on in the car?" [2]
+  # You remembered, and that's nice. He'd say "yeah," and then what?
+# He took an earbud out for you, so he's at least kind of open to it.
+
+// ---------- COURAGE ----------
+== the-other-end | 1 | courage
+> You're trying to get a dresser up your front steps by yourself. A neighbor stops. You two have been waving at each other for two years and you've never really talked.
+> "You want a hand with that?"
+? What do you say?
+* "Yes, please, I really need somebody on that end!" [3]
+* "No, no, I'm good, I've got it!" [0]
+  # You'd still be there at dinner. With the dresser.
+* "That's so nice of you. I don't want to keep you, though." [1]
+  # You were polite, and now you're alone with a dresser again.
+* "It's not even that heavy." [1]
+  # You're alone with a dresser, so it kind of is. And your neighbor would just say "okay" and keep walking.
+# You need help and somebody's offering, so say yes. You'll finally get to know your neighbor, too.
+
+== with-respect | 3 | courage
+> You just told your whole team about your new plan. Agnieszka, who just started, puts her hand up about halfway.
+> "Sorry, with respect, I think this might be a mistake."
+? What do you say?
+* "Great. What's wrong with it?" [3]
+* "Okay, noted. Thanks." [0]
+  # "Noted" sounds like you don't want to hear it. Her hand goes down, and nobody else's goes up.
+* "Thank you. Can we talk about that after the meeting?" [1]
+  # She still had to stop, and everybody saw it. They'd like to know what the mistake is, too.
+* "I was up all night with this, and it's good." [0]
+  # Now nobody's going to tell you the next time something's wrong.
+# Everybody's watching to see what happens to her. And she might be right.
+
+== the-lull | 2 | courage
+> You're on a third date, sitting on a bench by the river. Neither of you has said anything for about a minute.
+> "Well, this is awkward."
+? What do you say?
+* "Is it? I thought it was kinda nice." [3]
+* "Sorry! So, um, do you have any brothers or sisters?" [1]
+  # You just agreed that it was awkward. And now it's an interview.
+* "I know, I'm so bad at this." [1]
+  # You're not. Now your date has to say so.
+* "Yeah. You want to go get something to eat?" [1]
+  # Food's a good idea. You just left a pretty nice bench because it was quiet.
+# It was just a nice quiet minute, so say that.
+
+== was-this-a-date | 1 | courage | test
+> You just walked around the lake for three hours with somebody you like. Now you're both standing at the bus stop.
+> "Okay, can I ask you something? Was this, like, a date?"
+? What do you say?
+* "I don't know, do you want it to be?" [1]
+  # Now the other person has to be brave twice.
+* "I mean, what even is a date?" [0]
+  # That sounds like a no, and they just walked around a lake with you for three hours.
+* "I was really hoping it was." [3]
+* "I had a really nice time. When's your bus?" [0]
+  # You didn't answer, and you kind of said goodbye.
+# That was a scary question to ask, so give a real answer.
+
+== hang-on | 2 | courage
+> You're at a friend's birthday, and you've been talking to the same person for forty minutes.
+> "Wait. Are you flirting with me?"
+? What do you say?
+* "What? No! God, no. I'm just being friendly." [0]
+  # That's all you get to be for the rest of the party.
+* "I'm trying to. How's it going?" [3]
+* "I might be. Do you want me to be?" [2]
+  # That's pretty smooth. You didn't say yes, though, so nobody knows anything.
+* "Oh, I was just talking. I'll leave you alone." [1]
+  # They only asked, and now you're walking away. They'd think they said something wrong.
+# It's honest, and it's still okay if the answer's no.
+
+== but | 3 | courage
+> Your dad has a new home nurse. Her name's Adaeze. You ask him how it's going with her.
+> "She's from Nigeria, but she's really good."
+? What do you say?
+* "Oh, that's nice, Dad." [0]
+  # That "but" means he's surprised that she's good. Now he thinks you see it that way, too.
+* "You can't say stuff like that anymore, Dad." [1]
+  # He'll say it when you're not around.
+* "Good. When's she coming back?" [1]
+  # That "but" went right by both of you. He'd say it again, and maybe right in front of her.
+* "Wait. But?" [3]
+# The "but" is the whole problem, so ask him about it. He might even hear it himself.
+
+== you-know | 4 | courage | test
+> A new family's moving in, and they'll be the first Black family on your street. Your neighbor Phil's watching them unload the van.
+> "We should probably keep an eye on that house. You know."
+? What do you say?
+* "Oh, I'm sure they're really nice." [1]
+  # It acts like he had a fair question.
+* "No, I don't know. What do you mean?" [3]
+* "Yeah, well, everything's changing around here." [0]
+  # Phil would hear that as a yes. Now he thinks there's two of you watching that house.
+* "Wow. Okay, that's racist, Phil." [2]
+  # It is. But he'd tell everybody you called him a racist, and nobody would ask what he said.
+# He wants you to nod so he doesn't have to say it. Make him say it or drop it.
+
+== four-hours-a-week | 3 | courage | test
+> Your boss wants to start a company podcast. It'd take four hours a week. She just told everybody, and nobody's saying anything.
+> "So, thoughts? And be honest."
+? What do you say?
+* "Who'd listen to it? I don't think I would." [3]
+* "I love the energy!" [0]
+  # She'd put you in charge of it.
+* "I mean, I think there's definitely something there." [0]
+  # When everybody says that, you all end up making a podcast.
+* "It's a fun idea. Could we try it for a month first?" [1]
+  # That's sixteen hours of work before anybody tells her what they really think. And she's asking now.
+# It's a real question, and she can actually answer it. If she's got a good answer, it might not be a bad idea.
+
+== floor-nineteen | 4 | courage | test
+> You're in the elevator at work with the CEO. It's just the two of you, and you've got sixteen floors to go.
+> "So how's morale these days?"
+? What do you say?
+* "Great! Really great! Everybody's so excited about the new direction!" [0]
+  # He's going to tell people that morale's great.
+* "Oh, you'd have to ask my manager." [1]
+  # Now your manager gets a surprise question about morale, and you had sixteen floors to answer it.
+* "Pretty bad since the parking thing. Do you have ten minutes this week?" [3]
+* "Oh, you know. Everybody's pretty tired." [1]
+  # People are tired at every job, so that one won't change anything.
+# Say it's bad, say why, and ask for time to talk.
+
+== the-door-handle | 3 | courage
+> You're seeing a specialist. You've got three more questions written down, and she's already got her hand on the door.
+> "Okay, any other questions?"
+? What do you say?
+* "No, I think that's it. Thank you so much!" [0]
+  # You've got three written down.
+* "I know you're really busy, and this is probably a dumb question, but..." [1]
+  # Don't call your own question dumb. It's your body, and this is what she's there for.
+* "Just one. Should I call you about the rest?" [2]
+  # You got one in, and that's good. The other two would take her a minute if she sat down.
+* "Yeah, three. Could you sit down for a second?" [3]
+# You'll get better answers if she's sitting down.
+
+== one-shoe-untied | 2 | courage
+> It's one in the morning. Your friend Lachlan's been drinking all night, and he's got his car keys out.
+> "I'm fine, I'm fine. I've driven home way worse than this."
+? What do you say?
+* "Are you sure you're okay to drive?" [0]
+  # He's drunk, so of course he's sure.
+* "No. Give me the keys. I got you a ride." [3]
+* "You always do this. You're gonna kill somebody one day." [1]
+  # You might be right. He'd argue with you, and he's still holding the keys.
+* "Okay. Text me when you get home, all right?" [0]
+  # Then he drives home drunk, and you're up waiting for a text that might not come.
+# Tell him no, and make sure he's still got a way home.
+
+== rinsing-a-glass | 5 | courage
+> You're over at your friend Marcel's. He's washing a glass with his back to you, and he says it like it's nothing.
+> "Some days I think you guys would all be better off without me."
+? What do you say?
+* "Don't say that! We love you so much!" [1]
+  # It's true, and it makes him stop talking about it.
+* "Everybody has days like that." [0]
+  # They don't. He told you something, and you put it away.
+* "Marcel. Are you thinking about killing yourself?" [3]
+* "Come stay with me tonight. I'll make up the couch." [1]
+  # Keep him close, that's right. But you still don't know how bad it is, and you have to ask.
+# Asking him doesn't put the idea in his head, and it shows him he can tell you. If he says yes, stay with him and call 988 together.
+
+== the-sleeve | 5 | courage
+> Your neighbor Bianca has a bruise on her wrist. She sees you looking at it and pulls her sleeve down.
+> "Oh, that? He just gets like that when he's tired."
+? What do you say?
+* "You need to leave him. Like, tonight. I'm serious." [1]
+  # She's already got somebody telling her what to do.
+* "Yeah, relationships are hard." [0]
+  # You just told her that it's normal.
+* "Oh no. I'll go over there and talk to him." [0]
+  # He'd be nice to you, and she'd pay for it when you leave.
+* "Are you safe going home tonight?" [3]
+# Ask about tonight, and let her be the one who decides. The domestic violence hotline is 1-800-799-7233, and neighbors can call it too.
+
+== the-end-of-the-sentence | 3 | courage
+> You're running a meeting. Milos has tried to say the same thing twice, and Dale talked right over him both times.
+> "No, no, it's fine. Dale can go."
+? What do you say?
+* "Okay, thanks, Milos. Dale?" [0]
+  # That makes three times, and you still don't know what Milos wanted to say.
+* "Hang on, Dale. Milos, finish what you were saying." [3]
+* "Milos, you gotta speak up more." [0]
+  # He tried. Twice.
+* "Dale, can you please stop interrupting everybody?" [1]
+  # Now that's all anybody's going to remember, and they still won't hear what Milos was saying.
+# Let Milos finish, and nobody has to get in trouble.
+
+== your-name-on-the-email | 2 | courage | test
+> Kwame wrote a report, and you're the one who emailed it to your boss. She loves it. She says this to you in front of twelve people.
+> "This is exactly what I've been asking for. Great job."
+? What do you say?
+* "Thanks! I mean, it was a team effort." [1]
+  # Nobody's ever going to know it was him.
+* "Thank you, and I'm so glad you like it." [0]
+  # Twelve people just heard you take it. If Kwame isn't one of them, he'll hear about it by lunch.
+* "That was all Kwame!" [3]
+* "Thank you. Kwame helped me a lot with it, too." [1]
+  # You said his name, and that's something. He didn't help, though, he wrote it.
+# Say it while everybody's still in the room, because that's when it matters.
+
+== no-budget | 4 | courage
+> You asked your manager for a raise. She looks like she feels bad about it.
+> "I'd love to, I really would, but there's just no budget this year."
+? What do you say?
+* "When do they decide next year's, and what would I have to do?" [3]
+* "Okay. Well, thanks for trying." [0]
+  # That was fast. She'd say the same thing next year.
+* "Okay, but I'll have to start looking around." [1]
+  # Don't say that unless you really mean it. She might say "good luck."
+* "I understand. Could we talk about it again next year?" [1]
+  # By the time you ask again, next year's budget is already done, and she'd say the same thing.
+# You're not getting it today, so find out when you can and what it takes.
+
+== said-it-to-a-pan | 2 | courage
+> You've been going out for four months, and you've been wanting to say it since October. The person you're dating is standing at your sink washing a pan.
+> "I love you. Oh my god. Okay, I just said that to a pan."
+? What do you say?
+* "Aw! That's so sweet!" [0]
+  # That's what you say when somebody brings you soup.
+* "Oh. Thank you." [0]
+  # You've wanted to say it since October. Now it sounds like you don't feel the same.
+* "Wow. You want to sit down for a second?" [1]
+  # Now it sounds like bad news.
+* "Well, the pan's really happy, and I love you too." [3]
+# Make it funny for a second, and then say it back.
+
+== allergies | 3 | courage
+> It's late, and you thought everybody was asleep. Your son is 9, and he's standing in the kitchen doorway.
+> "Wait, are you crying?"
+? What do you say?
+* "No, no, it's just allergies. Go back to bed." [0]
+  # He knows it's not allergies, and now he's really going to worry.
+* "I'm okay, buddy, I just miss Grandpa tonight." [3]
+* "Yes, and I don't know what we're gonna do." [0]
+  # He's nine, and now he's going to lie there trying to think of what you should do.
+* "I'm okay, buddy. You want some water?" [1]
+  # You were sweet about it. He asked you something, though, and he can see your face.
+# He can see that you're crying, so tell him why, and tell him you're okay.
+
+== a-pen-on-top | 2 | courage | test
+> You're in a meeting with HR. They slide a four-page agreement across the table and put a pen on top of it.
+> "It's standard. Everybody else signed it."
+? What do you say?
+* "Oh, okay, sure. Where do I sign?" [0]
+  # On page four. You'd find out later what's on the first three.
+* "Is there anything in here I should worry about?" [1]
+  # They'd say no, and they work for the company. If there's something on page three, you'd miss it.
+* "Sure, I'll read it tonight and bring it back tomorrow." [3]
+* "What happens if I don't sign it?" [2]
+  # Good question, and you'd learn something. You still haven't read it, though.
+# All you're saying yes to is reading it.
+
+== every-week | 5 | courage
+> You're on the bus. A man's been telling a woman in a headscarf to go back where she came from. You get up and sit down next to her.
+> "It's okay. He's on this bus every week."
+? What do you say?
+* "I'm sorry. I'll ride with you till your stop." [3]
+* "Just ignore him, he's an idiot." [0]
+  # She's been ignoring him every week.
+* "I'm so sorry. I feel awful. People are just the worst." [1]
+  # Now she has to make you feel better, too.
+* "What does the driver say about it?" [1]
+  # Maybe she's told the driver ten times. It sounds a little like it's her job to fix this.
+# She's had to deal with him by herself every week, so sit with her today.
+
+== two-little-kids | 2 | courage
+> You and Preston are going through résumés to pick who gets an interview. He holds one up.
+> "She's got two little kids. Is she gonna be able to travel?"
+? What do you say?
+* "Yeah, good point. Let's ask her." [0]
+  # Then you're both asking her something nobody asked the guys.
+* "Did we ask any of the guys that?" [3]
+* "I'm sure she's got somebody to watch them." [1]
+  # You're trying to help her. It makes it sound like that's a fair thing to ask, though.
+* "I don't think we're allowed to ask that." [2]
+  # You're right, and it'll stop him. He'd still think it, though.
+# He'll figure out the rest on his own.
+
+== a-quick-question | 1 | courage
+> You're next in line at the pharmacy, and there are seven people behind you. A man walks right up next to you.
+> "Sorry, I just have a really quick question."
+? What do you say?
+* "Oh. Go ahead, I guess." [1]
+  # There are seven people behind you, and you just let him go ahead of all of them.
+* "Um, excuse me? Who do you think you are?" [1]
+  # Now everybody's looking at you, and he still hasn't moved.
+* "So do we. The line's back there." [3]
+* "Sure. Is it about a prescription?" [1]
+  # You're in line too, so you can't help him. He'd say "yeah," and then he's in front of everybody.
+# Just tell him where the line is, like a normal person.
+
+== under-the-table | 3 | courage
+> A client just yelled at you, and you handled it. Ngozi's pretty new at work, and she saw the whole thing.
+> "How do you do that? You make it look so easy."
+? What do you say?
+* "Oh my god, that was nothing." [0]
+  # Now she thinks she's the only one who gets scared.
+* "You'll get there! It just takes practice." [2]
+  # It's nice, and it's probably true. She'd still think it was easy for you, though.
+* "Thank you. You just have to not take it personally." [1]
+  # She'd try that, and it'd still feel personal.
+* "I'm still shaking, you just can't see it." [3]
+# Show her your hands. Now she knows it's scary for you too and you do it anyway.
+
+== the-second-bottle | 5 | courage
+> You're hanging out with your friend Murray. He's opening a second bottle of wine, and he kind of laughs when he asks you this.
+> "I don't drink too much, do I?"
+? What do you say?
+* "Nah, you're just fun!" [0]
+  # That's what he wanted to hear. Part of him didn't.
+* "I've thought about that, too. Have you?" [3]
+* "Honestly? Yeah. You need help, Murray." [1]
+  # It might be true, but he's just going to argue with it.
+* "I don't know. Is everything okay with you?" [2]
+  # That's caring, and he might tell you something. He asked about the wine, though, and you let it go.
+# He wants you to say no, but he also brought it up, so part of him's asking.
+
+== the-mirror | 1 | courage
+> You're getting a haircut. The barber holds up the mirror, and one side's definitely longer than the other.
+> "So, we good?"
+? What do you say?
+* "Yeah, it's perfect, thanks!" [0]
+  # You'd get in the car, and you'd be mad.
+* "Um. I mean. Is it supposed to be, like, longer on that side?" [1]
+  # He'd say "that's just how it falls."
+* "I think the left's a little longer!" [3]
+* "It's great. Could you maybe do the back a little shorter?" [1]
+  # Now the back's shorter, and one side's still longer.
+# It's his job, and he's still holding the scissors.
+
+== four-thousand-customers | 2 | courage
+> You sent an email to four thousand customers, and it had the wrong price in it. Your boss just stood up, and the whole office is quiet.
+> "Okay, who sent this?"
+? What do you say?
+* "I did. I'll have a correction out in ten minutes." [3]
+* "I think there might've been an issue with the template." [0]
+  # It sounds like you're hiding something. You would be.
+* "I'm such an idiot. I'm so, so sorry. I don't know how I did that." [1]
+  # She'd have to calm you down first, and there are four thousand people out there with a wrong price.
+* "I'm looking into it. I'll let you know what I find." [0]
+  # You'd find you.
+# Say it was you and say when it'll be fixed, and that's all she needs right now.
+
+== the-polite-version | 3 | courage | test
+> Your team just launched something, and you ask them how they think it went. Siobhan, one of your engineers, looks around at everybody else first.
+> "You want the nice version or the real one?"
+? What do you say?
+* "The real one. But, you know, keep it constructive." [0]
+  # Everybody heard that you want the nice one.
+* "I was hoping for a bit of both." [1]
+  # She'd give you the nice one.
+* "The real one. Could you put it in an email, though?" [1]
+  # She'd write it, and she'd make it nice. Everybody else is still waiting to see what you do.
+* "Honestly? The real one. I'm just gonna take notes." [3]
+# She needs to know you're going to listen and not argue.
+
+== like-a-family | 3 | courage
+> You're at a job interview. You just asked if people work a lot of overtime.
+> "We don't really count hours here. We're kind of like a family."
+? What do you say?
+* "Aw, I love that." [0]
+  # You just told them it's fine.
+* "What time did everybody go home last week?" [3]
+* "So that's a yes on the unpaid overtime." [1]
+  # You're probably right, and the interview's pretty much over.
+* "Would I get paid for it?" [2]
+  # That's a good question. They'd say "we're flexible," though, and you'd be back where you started.
+# They didn't really answer you, so ask something they have to answer.
+
+== was-i-too-hard | 4 | courage
+> Your manager really went after Femi in that meeting. Now it's just you and her, waiting for the elevator.
+> "Do you think I was too hard on Femi?"
+? What do you say?
+* "No, no, he needed to hear that." [0]
+  # You just told her to do it again.
+* "I mean, it's not really my place to say." [1]
+  # That could be a yes or a no, and she'd pick the one she likes better.
+* "He'll be okay. Maybe talk to him tomorrow?" [2]
+  # That's good advice, and it's gentle. She asked you if it was too much, though, and she still doesn't know.
+* "I mean, he stopped writing stuff down." [3]
+# She asked you, so tell her what you saw. She can work out the rest.
+
+== a-bit-emotional | 3 | courage
+> Carmen disagreed with Sven twice in a meeting, and she had charts and everything. Now the meeting's over, and Sven comes over to you.
+> "She gets a little emotional, doesn't she?"
+? What do you say?
+* "Ha. I mean, a little, yeah." [0]
+  # Now there are two of you who think so.
+* "Which one of her numbers was wrong?" [3]
+* "She's just really passionate." [1]
+  # That's just a nicer word for the same thing.
+* "Okay, that's kind of sexist, Sven." [2]
+  # You're not wrong. Now you're talking about Sven, and not about her numbers.
+# Ask about her numbers, and he has to talk about what she said and not how she said it.
+
+== the-other-elevator | 4 | courage
+> Your coworker Ansel tells people you're slow, and you've been avoiding him. Every time he takes the elevator, you take the stairs, and he's noticed.
+> "Hey, do you have a problem with me?"
+? What do you say?
+* "Me? No! Not at all! Why?" [0]
+  # You'll be taking the stairs forever.
+* "I just think we have really different styles." [1]
+  # Nothing changes, and he gets to wonder what that means.
+* "I want you to stop telling people I'm slow." [3]
+* "No, we're good. Which floor?" [0]
+  # He asked you straight out, and you pressed a button.
+# He asked, so tell him what it is and what you want him to do.
+
+== home-that-was-fun | 1 | courage
+> You just got home from a first date, and you really liked it. It's 11:15 at night, and you get a text.
+> "home! that was really fun"
+? What do you write back?
+* "it really was!! thursday?" [3]
+* "haha yeah it was" [1]
+  # It looks like you don't really care either way.
+* "same here. sleep well" [2]
+  # That's nice, and it's a good way to end the night. You liked it, though, and your date can't tell how much.
+* "I'm so glad you're home safe!! I haven't laughed like that in YEARS, when can I see you again??" [1]
+  # You had a great time, and it's only been one date. That's a lot to wake up to.
+# Say you had fun too, and pick a day.
+
+== three-shirts | 2 | courage
+> You're on a second date. You both got there way too early.
+> "Okay, I have to tell you, I changed my shirt like three times."
+? What do you say?
+* "Aw, you didn't have to do that for me!" [1]
+  # That sounds like only one of you was nervous. You got there way too early, too.
+* "I've been walking around the block since seven." [3]
+* "Ha, why?" [0]
+  # Now your date feels dumb for telling you.
+* "Well, it looks really good on you." [2]
+  # That's a nice thing to say, and it's true. Your date's still the only one who's nervous.
+# Your date told you something embarrassing, so tell one on yourself, and then you're both nervous together.
+
+== just-a-lot | 3 | courage
+> You're at a parent-teacher conference for your son. His teacher gives you kind of a sad smile.
+> "So he's really bright. He's just, um, a lot."
+? What do you say?
+* "I know, I'm so sorry, we're working on it." [1]
+  # You just said sorry, and you don't even know what he did.
+* "Huh. He's not like that at home." [0]
+  # She'd hear that it's her fault, and you still don't know what "a lot" means.
+* "Oh no. What did he do now?" [1]
+  # You're guessing the worst. She might be talking about how much he talks.
+* "Okay, a lot of what?" [3]
+# It could be anything, so ask what it is.

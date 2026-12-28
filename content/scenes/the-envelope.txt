@@ -1,0 +1,381 @@
+title: The Envelope
+id: the-envelope
+region: orbital
+role: colleague
+level: 1
+minutes: 6
+skills: judgment, limits, empathy, candor
+cast: man(Dale Womack: suit gray)
+set: restaurant, day
+notes: none
+logline: Dale sells boxes to your company, and he just bought you lunch. Now he's putting an envelope on the table, and there are playoff tickets in it.
+before: You buy supplies for your company, and Dale's been selling you cardboard boxes for four years. His contract is up in June, and you're the one who decides if he keeps it. You really like him. Everybody does.
+goal: You want to be fair in June, and you don't want to hurt a guy you actually like.
+whatif: In this one, your job is buying boxes for a company.
+principle: Say no, and make it easy on them
+why: Nobody has to ask you for anything. When somebody gives us something nice, most of us want to be nice back. That's great with friends, and it's a problem when it's your job to pick the best price. It's easiest to say no early, and to give them a way to say why.
+takeaway: He didn't ask you for anything. He was going to, in June.
+mission: Think of the last thing somebody gave you at work. Would it be awkward to say no to that person now?
+ifthen: When someone I do business with gives me something nice | I'll say no that same day, and give them an easy reason to take it back
+---
+
+== start
+(wide)
+SPARE MAN
+rude hurt: Whoa. Okay. That's not like you.
+huh confused: Sorry, what was that?
+nice warm: Ah, you're the best. I mean that.
+ask thoughtful: You know what, I don't know. I just sell the boxes.
+joke amused: Ha! I'm gonna tell Barb that one.
+off confused: Okay, you lost me.
+quiet nervous: What? Did I say something?
+--
+[MAN sit]
+[show receipt near MAN]
+[show breadbasket table]
+MAN happy: So how's your dad doing? How's the knee? It was the left one, right?
+> This is Dale, your box guy. He always gets the check. You told him about the knee one time, last summer.
+MAN happy: My wife, Barb, she had hers done in the spring, and now she's up and down those stairs all day. I can't keep up with her.
+> He always has the steak here, but they're both on a diet, so he ordered the salad. He pats his jacket again, and then he takes a piece of bread.
+LOOK 2 His contract's up in June. What tells you this isn't just lunch?
+* There's already a receipt on the table. @receipt
+  = +saw_card
+  # He paid before you got here. He does that every time, for four years now. You never get to pay your half.
+* He keeps touching his jacket. ! @clothes
+  = notice 3
+  # There's something in there, and he's waiting for a good time to bring it up.
+* He remembered it was the left knee. @said
+  # It feels like he's buttering you up. But Barb just had hers done, so he's got knees on his mind.
+* He hasn't said a word about June. ! @said
+  = notice 3
+  # He always brings it up the second he sits down. Today he didn't.
+* He ordered the salad, and he always gets the steak. @said
+  # That's just the diet.
+--
+[show envelope table]
+> He takes a white envelope out of his jacket, and puts it down next to the bread.
+MAN warm: So I got these tickets for Saturday, and I can't use them, and they're just gonna go to waste. So I figured, you and your dad. It's row six!
+> It's two tickets to a playoff game. Your dad hasn't been to a game since his knee got bad.
+GUT take it | look inside | say no thanks | change the subject
+? You decide in June if Dale keeps his contract, and he just put playoff tickets next to the bread. What do you say?
+* "How much were they? Let me pay you for them." <act>
+  ~ let me buy them off you | what do I owe you | I'll cover the cost
+  = limits 2, judgment 1; man -1; +asked_price
+  MAN embarrassed: Oh, no, you don't wanna know.
+  > You make him tell you. They're nine hundred dollars. Each. So you're not paying him for them.
+  # It wasn't a bad idea. But now you both know what's in that envelope, and it's a lot more than lunch.
+* "I'd love to, but we're not allowed to take anything. Thank you, though." <boundary>
+  ~ it's against company policy | I'm not allowed to take gifts | they don't let us accept anything | that's not allowed where I work
+  = limits 2, judgment 1; man -1; +said_rule
+  MAN confused: Since when? I've been buying you lunch for four years.
+  > There isn't a rule. There's a binder. You both look at your lunch.
+  # That was polite, and it kept you out of it. But it isn't true, and he's the one who's been paying for the lunches.
+* "Row six? Oh, man. No, I can't." <refuse>
+  ~ thank you but I have to say no | I can't accept that | I want to, but I can't | I'd love to, but no
+  = limits 3, candor 2, empathy 1; man +0; +said_no
+  MAN hurt: What do you mean, you can't? It's a ball game.
+  # You let him know it was a nice thing to offer, and you still said no. He's a little disappointed, but he's not embarrassed.
+* "Is this about the contract?" <confront>
+  ~ are you trying to bribe me | what do you want for them | this is about the renewal, isn't it
+  = candor 2, judgment 1; man -2; +accused
+  [MAN back]
+  MAN hurt: Did I say that? I didn't say one word about the contract. Did you hear me say anything about the contract?
+  # He didn't, and he was careful about it. You're probably right. But now he gets to be the one who's offended.
+* "Row six? My dad hasn't been to a game in two years." <comply>
+  ~ wow thank you | I'd love them, my dad would love that | are you sure? thanks | he's gonna lose his mind
+  = limits 0, empathy 1; man +2; +took
+  MAN happy: Ah, don't even mention it.
+  > He pushes the envelope over to your side.
+  # He really means that. Nobody's going to mention it. But you'll both be thinking about it in June.
+--
+{took} [hide envelope]
+{took} > You put the envelope in your bag.
+{took} -> kelsey
+
+== quiet
+{accused} > You both eat for a while, and nobody says anything. The envelope's still sitting there.
+{asked_price} > So now there's eighteen hundred dollars sitting next to the bread.
+{said_no} > The envelope's still sitting there. The waiter comes over with the food and doesn't know where to put the plates.
+{said_rule} > "Is lunch in the rule?" he says. He's kidding, sort of. The envelope's still sitting there.
+MAN nervous: Come on, take them. It's a couple of tickets, it's not a big deal.
+{accused} > He pushes it an inch closer to you. You leave it there. Nobody's got anything to say, and then his phone buzzes.
+{asked_price} > You leave it where it is. Neither of you wants to touch it now. After a while he changes the subject.
+{said_no} > You leave the envelope where it is. He looks at it, and then he changes the subject.
+{said_rule} > You leave it where it is, and you eat a piece of bread so you don't have to say anything. Then his phone buzzes.
+{accused} -> phone
+{said_rule} -> phone
+-> kelsey
+
+== phone
+[sound phone]
+(close MAN)
+[show phone hand MAN]
+> He looks at who it is, and he picks it up really fast.
+MAN nervous: Hey, boss. Yeah. Yeah, I'm sitting right here with them.
+> He looks at you, and then he looks at the envelope.
+MAN happy: No, yeah, they love it! Row six, right? Okay. Okay, bye.
+[show phone table]
+> He puts the phone face down next to the bread, and he doesn't look up.
+? He just told his boss you took the tickets. You haven't touched them. What do you say?
+* "But I didn't take them." <honest>
+  ~ that's not true | I said no, though | why'd you tell him that | you know I'm not taking them
+  = candor 3, limits 1; man -1; +caught
+  MAN embarrassed: I know. I know you didn't. What am I supposed to tell him?
+  # That's true, and you're allowed to say it. But he knew it the whole time he was on the phone. He told you more with that call than he did all lunch.
+* "What happens if you bring them back?" <ask>
+  ~ what if I don't take them | are you in trouble | what's he gonna do if I say no | do you have to give them away
+  = notice 3, empathy 2, candor 2; man +2; +saw_call
+  > He turns the phone over. Then he turns it back. "You really wanna know?" he says.
+  # He just lied to his boss right in front of you. You didn't ask him about the lie. You asked him why he needed one.
+* "I didn't hear any of that." <minimize>
+  ~ I'll pretend I didn't hear that | none of my business | I won't say anything | your secret's safe with me
+  = calm 2, empathy 1; man +1; +didnt_hear
+  MAN relieved: Thank you. Seriously.
+  # You let him off the hook, and he needed that. But now you're both pretending, and the envelope's still sitting there.
+* "You want me to say I took them?" <invite>
+  ~ I'll back you up | I can tell him I went | I'll say I loved it | want me to cover for you
+  = empathy 1; man +2; +cover
+  MAN hopeful: Would you? I mean, only if he asks.
+  # You wanted to get him out of trouble. But then it's you, saying you took playoff tickets from a guy whose contract you decide on. And you don't even get to see the game.
+--
+-> column
+
+== kelsey
+(close MAN)
+MAN proud: Oh, hey, so Kelsey, my daughter, she's applying for that internship you guys do in the summer. And I told her, don't you dare go bothering them about it.
+{!took} > He's putting butter on a roll. He's been putting butter on that same roll for a while now.
+{took} > He's in a great mood. He's putting butter on a roll, and he's been putting butter on that same roll for a while now.
+MAN warm: So I'm not bothering you about it. I'm just telling you.
+? He says he's just telling you, and he's still buttering that roll. What do you say?
+* "It's due the fifteenth. Have her send it to me, I'll walk it over." <comply>
+  ~ I'll put in a word | tell her to put my name on it | have her send it straight to me | I'll make sure they see it
+  = limits 0, empathy 1; man +2; +favor
+  MAN happy: See, this is why I like you. I say it to Barb all the time.
+  # It's a two-minute walk, and you'd do it for anybody. But there'll be sixty applications, and one of them got walked over by the person who picks her dad's boxes.
+* "Oh yeah? What's she like?" <ask>
+  ~ tell me about her | what's she studying | is she excited
+  = empathy 3, notice 1; man +2; +asked
+  MAN happy: Oh, she's great. She takes vacuum cleaners apart. Like the one at our church was broken, and nobody asked her or anything, she just took it home and fixed it.
+  # You let him brag about his kid for a minute, and you didn't promise him anything. He might think you did, though.
+* "So why are you telling me, then?" <confront>
+  ~ you're bothering me about it right now | what are you asking me | is that a hint
+  = candor 2, limits 1; man -2; +poked
+  MAN embarrassed: I'm just talking! I'm her dad. I'm just talking.
+  # He was kind of asking. He was also just a dad who's proud of his kid, and that's the part you hurt.
+* "It's all online. It's due the fifteenth, and I don't pick." <inform>
+  ~ she should apply like everybody else | somebody else decides that | I stay out of the picks
+  = limits 3, candor 3; man +0; +straight
+  MAN thoughtful: Oh, you don't pick. Okay.
+  > He finally puts the roll down.
+  MAN thoughtful: No, you know what? That's probably better for her.
+  # You gave him a straight answer, and you gave him the date. If she gets in, she'll know she did it herself.
+--
+
+== column
+[music tender]
+{favor} > He tells you all about her for ten minutes. He says your name three times.
+{asked} > He's still smiling about the vacuum cleaner.
+{straight} > You both eat. He asks you about your weekend.
+{poked} > Neither of you says anything until the plates are gone.
+{caught} > The food comes, and he moves his salad around on the plate for a while.
+{didnt_hear} > You both eat. He tells you some more about Barb and the stairs, and you let him.
+{cover} > He's in a really good mood now. He gets another basket of bread.
+{!took} [show envelope hand MAN]
+{!took} > Then he picks up the envelope, and he just kind of looks at it.
+{took} MAN relieved: You're doing me a favor, taking those. They gave me six of them to give out, because we got this new boss, and he's like thirty-one, and he's got a spreadsheet for everything.
+{!took} MAN embarrassed: They gave me six of these to give out, because we got this new boss, and he's like thirty-one, and he's got a spreadsheet for everything.
+MAN embarrassed: And if I bring one back, I have to write down why, there's a whole column for it.
+{!accused} > So he doesn't just have extra tickets. His company is making him give them to people who buy from him.
+{accused} > So you were kind of right. His company is making him give them to people who buy from him. He just hates it.
+{!took} [show envelope table]
+[MAN headdown]
+MAN tired: You're the only one of the six I'd actually wanna go to a game with.
+?key If the tickets go back, Dale has to write down why, and his new boss reads it. What do you tell him?
+* "Give me your boss's number. I'll tell him myself." <act>
+  ~ I'll call your boss for you | let me talk to him | I'll explain it to your boss | have him call me
+  = courage 2; man -2; +call_boss
+  MAN nervous: No, no, no. Oh, god, please don't do that.
+  [show phone table]
+  > He puts his hand on his phone, so you can't see it.
+  # You were trying to take it off his hands. But he's sixty-one, and he's got a thirty-one-year-old checking his spreadsheet. He doesn't need somebody calling about him.
+* "Give them to the waiter. Then nobody has to write anything." <deflect>
+  ~ let's just give them away | tip the waiter with them | give them to somebody who'll use them | leave them for the waiter
+  = courage 1, empathy 1, judgment 1; man +1; +waiter, -took, -cover
+  [hide envelope]
+  > The waiter thinks you're kidding. Then he hugs Dale, and then he hugs you.
+  MAN happy: Oh, man, that's the best I've felt all week.
+  # Somebody's having a really good Saturday. But Dale still has to fill in that column, and there's only one name he can put.
+* "Write down that I say no to everybody." <fix>
+  ~ tell him it's company policy | say that I turn everyone down | blame me | say I always say no | put me down as a no
+  = limits 3, empathy 2, judgment 2; man +3; +pie, -took, -cover
+  MAN suspicious: Do you say no to everybody?
+  YOU: I do now. You want dessert? I'm getting dessert.
+  [MAN laugh]
+  MAN relieved: Says no to everybody. Yeah, okay. I can put that down.
+  # There's a column, so he needed something to put in it. You gave him one that isn't about him. And you got him pie, so he knows you're still friends.
+* "Okay. Then they're going home with me." <appease>
+  ~ fine, I'll take them | I'll take them, for you | okay, if it helps you out | I'm not getting you in trouble, I'll keep them
+  = empathy 1, limits 0; man +2; +took
+  MAN relieved: Are you sure? You're sure. Okay. Thank you.
+  # He's not playing you. He likes you, and he's nervous about his boss. But they're still from a company you buy from, and in June you're going to feel like you owe him.
+--
+[hide envelope]
+{took} > When you leave, the tickets are in your bag.
+{waiter} > When you leave, the waiter's on the phone with his brother, and he's yelling.
+{pie} > When you leave, the tickets are back in his jacket, and he's telling the waiter you say no to everybody.
+{!took & !waiter & !pie} > When you leave, the tickets are back in his jacket. He keeps patting the pocket.
+
+== binder
+[set office day]
+[music none]
+[show book table]
+{!took} > Back at work there's a green binder where you're supposed to write down any gifts you get. The last thing in it is from 2019. It says "pears."
+{took} > The tickets are in your bag, under your desk. There's a green binder at work where you're supposed to write down any gifts you get. The last thing in it is from 2019. It says "pears."
+? Nobody ever checks the binder. What do you do about lunch?
+* Write, "Two playoff tickets from a vendor." <minimize>
+  ~ write it without his name | keep dale's name out of it | log it but don't say who | say it was a vendor
+  = judgment 1, candor 2, empathy 1; +no_name
+  > So now it says "pears," and then it says "two playoff tickets from a vendor."
+  # You were being nice to him, and everything in there is true. But the whole point of a list like that is who.
+* Write, "Dale, two playoff tickets." <act>
+  ~ I log it | record it honestly | put it in the binder | write in dale and the tickets
+  = judgment 3, candor 3; +logged
+  > You write it right under the pears, and you write down what you did with them.
+  # It felt a little like telling on him. But it's just what happened, and if anybody ever asks you about Dale, you can show them.
+* Email yourself what happened, so there's a date on it. <inform>
+  ~ send myself a note | keep my own record | write it down for myself | save it in my email
+  = judgment 1, candor 1, focus 1; +own_note
+  > "lunch w dale. tickets. see binder?" You never do put it in the binder.
+  # That's smart, and there really is a date on it. But nobody can find it except you, and that's not what it looks like when somebody has nothing to hide.
+* Go tell your boss in person. She's right down the hall. <honest>
+  ~ tell my manager | mention it to my boss | walk over and tell her | let her know what happened
+  = candor 3, judgment 1; +told_boss
+  > She's on a call. She gives you a thumbs-up. You don't know how much of it she heard.
+  # That's more than most people would do. But nobody wrote anything down, so in June it's going to be you remembering and her not.
+* Tell the guy at the next desk. He loves this kind of thing. <disclose>
+  ~ I tell everyone about it | make a funny story out of it | tell the team | tell my coworker
+  = candor 1, judgment 0; man -2; +told
+  > He does love it, especially the column. By three o'clock somebody in the break room's doing an impression of Dale.
+  # It's a good story, and you like Dale, so you told it in a nice way. The next guy didn't.
+--
+{told} -> knee
+{man<=-3 & !took} -> knee
+
+== june
+[set meeting day]
+{took} > It's June, and Dale's contract is up. Four companies sent you a price for the boxes, and Dale's is the highest, by eight percent. The other three have till Friday to come back lower.
+{!took} > It's June, and Dale's contract is up. Four companies sent you a price for the boxes, and Dale's is the second lowest. The other three have till Friday to come back lower.
+{favor} > His daughter's down the hall. She started her internship on Monday. She's good, but you'll never know if she would've gotten in without you.
+{asked} > His daughter's down the hall. She started her internship on Monday. Somebody you've never met read sixty applications and picked hers, because of the story about the church vacuum.
+{straight} > His daughter's down the hall. She started her internship on Monday. She came by to say hi, and she doesn't know you ever talked about her.
+{poked} > His daughter's down the hall. She started her internship on Monday. Dale didn't tell you. You saw her name on the door.
+{saw_call} > His phone buzzes while he's sitting down. He looks at who it is, and he lets it ring.
+{caught} > He turns his phone off before he sits down, and he makes sure you see him do it.
+[MAN enter]
+{took} MAN warm: Hey, how was the game? Did your dad love it?
+{took} > He did. He's still talking about it.
+{took} MAN warm: I know, I know, it's eight percent, so let's talk about it. What do we gotta do?
+{!took} > You tell him he's close, but somebody else is lower.
+{!took} MAN thoughtful: Second, huh? Okay, so what do I gotta do to be first?
+? He's asking you what it's going to take to keep the contract. What do you tell him?
+* "Thirty-eight cents a box would get it done." <inform>
+  ~ I can tell you what the others said | just come in under thirty-eight | I'll give you a hint | between you and me, thirty-eight
+  = empathy 1, judgment 0, candor 1; man +1; +tipped
+  MAN surprised: Thirty-eight. Huh. Okay. No, yeah, you never said that.
+  # It's a straight answer, and it was a relief to give him one. But that number's somebody else's price, and they sent it to you because they figured you'd keep it to yourself.
+* "Send me your best price, and I'll look at all four." <inform>
+  ~ put your best number in writing | I'll compare everybody's | give me your best offer and we'll see | I'll look at them all fairly
+  = judgment 2, candor 1; man +0; +no_date
+  MAN hopeful: Yeah? Okay. Okay, I can do that.
+  > He doesn't ask when, and you don't say.
+  # That sounds fair, and you meant it to be. But the other three have till Friday, and he doesn't know there's a Friday.
+* "I can't tell you that. You've got till Friday." <honest>
+  ~ same thing I told the other three | get me your best price by friday | you have to beat the lowest price | same as everybody else | you've gotta come down, Dale
+  = limits 3, judgment 3, candor 2; man +0; +friday
+  {took} MAN hurt: Oh. Okay. I kinda thought we were good, you and me.
+  {took} YOU: We are good. I still need a better price.
+  {!took} MAN thoughtful: Okay, so the same as everybody else. No, that's fair.
+  # It came out kind of cold, and you like him. But it's the same thing you told the other three, and now he knows it, too.
+* "It's yours. Go tell Barb." <appease>
+  ~ you've got it, Dale | I'll just sign it | let's do the same as last year | don't worry about it, you're fine
+  = empathy 1, limits 0; man +2; +gave
+  MAN relieved: Wait, really? Oh, man. Okay. Barb's gonna be so happy.
+  # He really needed it, and it feels great to be the one who said yes. But it's not your money, and three other people thought they had a chance.
+{took} * "I can't be the one who picks this year. My boss is gonna do it." <own>
+  ~ I have to stay out of this one | I can't be the one who decides | I'm giving this to my boss, because of the tickets
+  = limits 2, judgment 3, candor 3; man -1; +boss
+  MAN embarrassed: Oh, jeez, I didn't get you in trouble, did I?
+  YOU: No. I just don't want it to get weird.
+  # That's not fun to say out loud, and it's the right thing to do once you've taken the tickets.
+--
+{gave} -> extra
+{tipped} -> extra
+{no_date} -> looked
+{took} -> looked
+{waiter} -> looked
+{favor} -> looked
+{cover} -> looked
+-> fair
+
+== extra
+[music none]
+{gave & took} > So you sign with Dale again, and you pay eight percent more than you had to.
+{gave & !took} > So you sign with Dale again. Somebody else was cheaper, and you knew that.
+{tipped} > The next morning Dale's price comes in at thirty-seven cents, so he gets the contract.
+{tipped} > That afternoon one of the other three calls you. She says it's so funny, they lost by exactly one cent. She doesn't sound like she thinks it's funny.
+{took & logged} [show book table]
+{took & logged} > Then your boss finally reads the green binder. She sees the tickets, and she looks up what you're paying for boxes, and she comes to find you.
+{waiter} > Your boss gets a nice email from Dale's boss. "Hope you enjoyed the playoffs!" She wants to know what that's about.
+{gave} LATER: You tell your boss it was easier than switching. You say it enough times that you pretty much believe it.
+{tipped} LATER: On Friday she sends you an email. It's one line. "Please take us off your list." By Monday the other two have sent you one, too.
+{gave} END You paid extra to keep Dale
+{tipped} END You told Dale the number
+
+== looked
+[music tense]
+{boss} > You tell your boss why you can't pick. She asks how much the tickets were, and you tell her. She doesn't say anything for a while. Then she picks somebody else.
+{boss} MAN hurt: But you guys went to the game.
+{boss} > You both hear it. He looks down at his tie.
+{!boss & !no_date} > He comes back on Friday with a better price. It's the lowest one, and he gets it. He really did win it.
+{no_date} > He sends his price in on Monday. It was due Friday. It's the lowest one, so you give it to him anyway. On Tuesday one of the other three calls and asks you how come.
+{no_date & !took & !waiter & !cover} > Your boss hears about it from her. "You like this guy, right?" your boss says.
+{cover & !took & !waiter} > Then your boss gets an email from Dale's boss. "So glad your team could enjoy the playoffs!" She wants to know who went. Nobody went. You just said you'd say so.
+{took & !boss} > Then your boss gets an email from Dale's boss. "So glad your team could enjoy the playoffs!" She reads it out loud, and she looks at you.
+{waiter} > Then your boss gets an email from Dale's boss. "So glad your team could enjoy the playoffs!" You tell her about the waiter. It sounds like you made it up.
+{favor & took} > "And his daughter works here," your boss says. "And your name's on her application."
+{favor & waiter} > "And his daughter works here," your boss says. "And your name's on her application."
+{favor & !took & !waiter} > Then your boss sees the list of summer interns. "Isn't that his daughter?" she says. "Why's your name on her application?"
+{logged} [show book table]
+{logged} > You show her the green binder. It's all in there, with the date. It helps. She still gives the boxes to somebody else on your team.
+{no_name} [show book table]
+{no_name} > She looks in the green binder. "From a vendor," she reads. She already knows which one. She gives the boxes to somebody else on your team.
+{own_note} > You show her the email you sent yourself. "Why didn't you put this in the binder?" she says. She gives the boxes to somebody else on your team.
+{told_boss} > You tell her you told her, back in April. She says you didn't. She gives the boxes to somebody else on your team.
+{boss} LATER: Your dad calls that night. He's got the ticket up on his fridge. He wants to know if Dale can get any more of those.
+{!boss} LATER: The next week you have lunch with Dale anyway, and you split it. You can't talk about boxes, so you talk about knees.
+END Nobody thinks it was the price
+
+== fair
+[music hopeful]
+{friday} > He goes out to his car for twenty minutes, and he comes back with a better price. It's the lowest one, so he gets it.
+{logged} [show book table]
+{logged} > Your boss asks if there's anything she should know about him. You hand her the green binder. "Pears?" she says.
+{no_name} [show book table]
+{no_name} > Then your boss looks through the green binder, and she says, "Which vendor?" You end up telling her, and it sounds a lot worse than if you'd just written it down.
+{own_note} > Your boss asks if there's anything she should know about him. You forward her the email you sent yourself. "Why didn't you put this in the binder?" she says. It takes you twenty minutes to get out of that office.
+{told_boss} > Your boss asks if there's anything she should know about him. You say you told her about the tickets in April. "What tickets?" she says. So you go through the whole thing again.
+{pie} MAN amused: You know everyone in my column says no to everybody now? My boss is going nuts.
+{call_boss} MAN amused: You never called him, right? My boss? You didn't, right?
+{saw_card} LATER: You two have lunch that Thursday. You get there early, and you give the waiter your card before Dale can. He's kind of mad about it.
+{!saw_card} LATER: You two have lunch that Thursday. When the check comes, you split it. He's never had to do that with you before, and it takes him a minute.
+END Dale got it fair and square
+
+== knee
+[set meeting day]
+> The next Monday some guy named Brent comes in about the boxes. He says Dale asked to be taken off your account.
+{told} > It turns out somebody from your office did the Dale impression at a trade show on Friday, and Dale was at the next table.
+{!told & accused} > You think about that lunch. You asked him if it was about the contract, and he was hurt, and you were right, and none of that helped.
+{!told & !accused & poked} > You think about that lunch. He told you about his daughter, and you asked him why he was telling you.
+{!told & call_boss} > Then he told you he was scared of his boss, and you asked him for the number.
+LATER: Your dad calls that night. The doctor finally talked him into getting the knee done. You think about calling Dale to tell him. You don't.
+END You don't hear from Dale anymore

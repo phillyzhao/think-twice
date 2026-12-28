@@ -1,0 +1,27 @@
+? He's holding out his hand for her card. What do you do?
+1 ~ Say she's a lawyer, I've known her nine years | shes a lawyer dude | hold up my sandwich bag and say she's with me | he's just doing his job, but she really is the lawyer | I tell him she works really hard and helps a lot of people. | shes a lawyer dude wtf | she's a lawyer | she works here | she just told you she's a lawyer | i know her, she's a lawyer
+2 ~ Ask why he didn't ask the two guys for theirs | Excuse me, do you ask everybody for that? | Those two guys didn't get asked for anything. She's here every single week, so what's the problem? | Why didn't you ask those guys? | ask him politely if everybody has to show it | She's been in this building five days a week for years, you didn't ask either of those two in suits. What's that about? | I tell him she's a lawyer and ask why he didn't ask those two guys. | what about those two | do you ask everybody that | you didn't ask them | are you serious right now
+3 ~ Stay out of it and let her handle it | Stay out of it, she shook her head. | sit there n watch | look at the floor and let her handle it | I stay out of it, she told me to. | say nothing | let her do it | sit still | stay out of it | wait
+4 ~ he's just doing his job | maybe he's new here | i'm sure he didn't mean it | it's just a mix-up
+* You get up and stand next to her. She looks at you, and then she looks at your chair.
+~ Hold the sandwich and wait next to her | step a little closer and just watch him | stand up next to her | I stand next to her and wait, so she knows I'm there. | stand up | go stand by her | walk over to them | move closer to her
+GUARD neutral: No, just hers.
+~ Do you want my sandwich receipt too? | Officer, do you need to see my ID too? | I hold out my own driver's license. | do you want my id too | show him my id | you need to see mine
+* Thandi gives you a look, like, not now.
+~ Has he done this to her before? | does he do this a lot | thandi, are you okay | what's going on | has this happened before
+
+? He's gone, and she's got ten minutes to eat. What do you say?
+1 ~ Does that happen a lot? | How often does he do that to you? | does that happen a lot? | Does that happen a lot? You don't have to talk about it now. | is he always like that | how many times has he done that | does he always ask you
+2 ~ Turkey and swiss, eat up | turkey, eat fast | hand her the sandwich and a napkin and sit down | Your favorite, so eat first and we can be mad about him after. You've got ten minutes. | A sandwich, I've got it right here on my card | Turkey. Eat, you've got ten minutes. | sandwich. eat it b4 he comes back | just hand it to her and not bring it up | unwrap it and put it in her hand | Turkey and swiss, extra pickles. I'm sorry about opening my mouth back there, you told me not to. | your favorite, you've earned it, lawyer lady | It's turkey. Eat fast, you've only got ten minutes. | I unwrap it and hand her half. | wtf was that guy eat tho | a turkey sandwich | your favorite | give her the sandwich | lunch, here you go
+3 ~ i'm gonna report him | i want to talk to his supervisor | i'm going to go say something to him | who's his boss
+4 ~ what if you wear a suit | you should wear your badge | maybe wear a name tag | do you have a lanyard
+THANDI calm: I'm fine. I'm just really hungry.
+~ Are you okay? | I'm sorry, that was messed up | I'm sorry you have to deal with that. You're amazing. | are you alright | i'm so sorry | that was awful | that was so racist | sorry you had to deal with that
+THANDI tired: And then what? I'm in here every day.
+~ That was crap. You should report him. | eat first, I'll write down his name for you | Are you gonna report that guy or what? | you should report him | you should tell somebody | write down his name
+THANDI neutral: Yep, same guy. Is that my sandwich?
+~ Was that the same guy on Monday? | do you know him | was that the guy from monday | have you seen him before
+THANDI amused: A little bit. It's fine. Is that my lunch?
+~ Did I make it worse by saying something? | sorry i said something | should i have stayed out of it | did i make it worse
+THANDI amused: Oh my god, stop it. Sit down.
+~ I yell "You have a good one too!" after him. | yell something at him | go after him | flip him off

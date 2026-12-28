@@ -1,0 +1,107 @@
+title: Wrong Chat
+id: quick-wrong-chat
+region: brainstem
+role: colleague
+level: 1
+minutes: 2
+quick: yes
+skills: calm, candor, judgment
+cast: gwen
+set: office, day
+notes: none
+logline: You were trying to warn Tunde about your boss. You warned your boss about your boss.
+before: Gwen's your manager. She's fair, and she works too much. You and Tunde are friends, and you send each other dumb stuff all day long.
+goal: You want to get through the next two minutes and still be able to look at her tomorrow.
+principle: Admit it, keep it light, and stop
+why: When you get caught, your heart goes fast and you grab the first way out, and that's usually a lie. She's already holding the text. One true sentence that isn't mean does more than a big apology.
+takeaway: You can't talk somebody out of a text they're holding.
+mission: Before you send a text about somebody today, read the name at the top.
+ifthen: When I get caught saying something dumb | I'll admit it in one sentence and I won't make anything up
+---
+
+== start
+SPARE GWEN
+rude cold: Excuse me?
+huh confused: What was that?
+nice suspicious: What do you want?
+ask tired: I don't know, I've got nine other things going on right now.
+joke tired: Yeah, that's cute.
+off annoyed: I'm not doing this right now.
+quiet suspicious: Why are you looking at me like that?
+--
+[GWEN phone]
+GWEN annoyed: No, that's not what you told me on Monday. You know what, I'm gonna have to call you back.
+> She's ten feet away, and she's been slamming drawers since nine. You just typed "gwen's in a MOOD today. hide" and hit send. Then you looked at the top of the screen. It doesn't say Tunde.
+[sound buzz]
+? Gwen's your boss. Her phone's buzzing in her hand, and she hasn't looked at it yet. What do you do?
+* "That text was for Tunde." <honest>
+  ~ that wasn't for you | I meant to send that to tunde | ignore that, wrong person | please don't read that
+  = calm 1, candor 2, judgment 0; gwen +0
+  GWEN curious: What text?
+  # That's true. But she hadn't looked at it yet, and she still doesn't know it's about her. She's about to find out.
+* Unsend it. <deflect>
+  ~ delete it | take it back | unsend unsend unsend | I delete the message
+  = calm 1, candor 0, judgment 1; gwen -1; +unsent
+  GWEN suspicious: What did you just unsend?
+  # You were fast. She was faster. And now her phone also says you tried to hide it.
+* "Heads up, that text's about you." <inform>
+  ~ you're gonna get a dumb text from me | I messed up, check your phone | I just texted you something about you by mistake | so I just sent you a text I shouldn't have
+  = calm 3, candor 3, judgment 1; gwen +1
+  > So of course she reads it.
+  # She was going to see it either way. You got there first, so she heard it from you.
+* Text her again. "sorry, that was dumb" <apologize>
+  ~ text her that I'm sorry | send another text and say sorry | I text her an apology | text her "please ignore that"
+  = calm 1, candor 2, judgment 0; gwen +0
+  GWEN confused: You know I'm right here, right?
+  # That's a real sorry, and it was quick. But she's ten feet away, and now she's got two texts to read.
+* Text her again. "other gwen" <lie>
+  ~ oops, different gwen | say it's about somebody else | that was about my cousin gwen | sorry wrong gwen
+  = calm 0, candor 0, judgment 0; gwen -1; +other
+  GWEN curious: Who's the other Gwen?
+  # There is no other Gwen. Now you have to make one up.
+--
+{unsent} > It already popped up on her screen. She got most of it.
+[GWEN closer]
+[GWEN text]
+GWEN neutral: So I'm in a mood, and nobody was gonna tell me?
+{far_gwen} GWEN cold: And I have to hear it from you, of all people.
+?key She's at your desk now, and she's still holding her phone. What do you say?
+* "I'm sorry. That was a crappy text." <own>
+  ~ I apologize | that was really unprofessional | it won't happen again | I'm so sorry about that
+  = candor 2, judgment 2, calm 1; gwen +0
+  GWEN tired: Okay, well, thank you for saying that.
+  # That's a perfectly good sorry. But she asked you something, and you didn't answer it. So that's one more person who won't tell her.
+* "You've slammed four drawers today." <confront>
+  ~ that's like the fourth drawer | you've been slamming stuff since nine | you've hung up on two people already | you've slammed that drawer all morning
+  = candor 3, judgment 0, calm 0; gwen -1
+  GWEN cold: You counted?
+  # You answered her, and you even had the number. But you're the one who sent the text, and it sounds like you've been keeping a list.
+* "A little bit of a mood, yeah. Luis is hiding in the supply closet." <joke>
+  ~ a little bit, yeah | kind of, yeah | everybody's hiding from you | yeah, we're all scared | a little bit, but I love you
+  = candor 3, judgment 3, calm 2; gwen +2; +laughed
+  GWEN suspicious: I thought he was looking for toner.
+  # She asked, and you told her. It's true, it's not mean, and it's kind of funny.
+* "Who was that on the phone?" <ask>
+  ~ rough call | what happened on monday | is everything okay | what's going on
+  = candor 1, judgment 2, calm 1; gwen +0
+  GWEN cold: That's not really what we're talking about.
+  # You do want to know, and it's nice of you to ask. But she asked you first, and she noticed that you skipped it.
+--
+{laughed & other} -> other
+{laughed} -> out
+
+== great
+> At the two o'clock meeting she looks around the table.
+GWEN neutral: Don't worry, everybody, I'm in a really great mood.
+END She's in a great mood
+
+== out
+GWEN tired: I've got a root canal at four, and they just told me it's gonna be three thousand dollars.
+[GWEN exit]
+[sound buzz]
+> At ten to four you get a text. "leaving now. you can all come out."
+END You can all come out now
+
+== other
+GWEN amused: And tell the other Gwen I said hi.
+END Say hi to the other Gwen

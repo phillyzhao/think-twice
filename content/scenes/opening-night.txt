@@ -1,0 +1,651 @@
+title: Last Run
+id: opening-night
+region: precuneus
+role: self
+level: 2
+minutes: 8
+skills: notice, candor, courage, repair
+cast: dot, dev, remy, tunde, emiko, nico, mom, cal, mirela, oscar, thandi, farah
+set: empty, night
+notes: none
+whatif: In this one, you're inside the simulation, and everybody in here knows it.
+logline: The program ends tonight. Everybody you practiced with came to say goodbye, and there isn't a lot of time.
+before: For ninety days you've been practicing hard conversations with people who aren't real. Some of it went great and some of it went really badly. Tomorrow you're back out there, and nobody's going to tell you how you did.
+goal: You want to say goodbye to them, and you want to feel like you're ready for tomorrow.
+principle: You were the real one
+why: Talking to yourself like you'd talk to a friend helps people stay steady under pressure (Kross, 2014). This game has been calling you "you" for ninety days. Now it's your turn to do it.
+takeaway: Nobody better was ever gonna show up. It was always gonna be you.
+mission: Tell one real person something they did for you in the last ninety days. Be specific.
+ifthen: When somebody says "look at this" and I'm in the middle of something | I'll put it down and look
+---
+
+== start
+SPARE DOT
+rude hurt: That's not nice. You have to say sorry.
+huh confused: What?
+nice happy: Okay! Thank you!
+ask confused: I don't know. I'm seven.
+joke playful: That's not even funny. Okay, it's a little funny.
+off confused: What are you talking about?
+quiet confused: Hello? Did you fall asleep?
+--
+(wide)
+[music none]
+[DOT enter]
+DOT excited: Wait, it's you! They said the real one was gonna come!
+> There's no kitchen in here tonight, and no backyard. It's just the floor they build everything on. That's Dot, your daughter in here. She thinks there's a finished version of you on the way, the one who always knows what to say.
+DOT confused: So where's the real one?
+GUT look behind me | make a joke | say it's me | leave
+? She's looking behind you. What do you tell her?
+* "I think they're running late. I'm just here till they show up." <deflect>
+  ~ they're on their way | I'm just filling in | they'll be here soon | it's not me
+  = candor 1, courage 0; dot +0; +waiting
+  DOT thoughtful: They're like really, really late.
+  # It was easier than telling her nobody else is coming. You've been saying that for a long time, too, that you'll be that person later.
+* "I think it's me, Dot." <honest>
+  ~ it's me | I'm the real one | there isn't anybody else | you're looking at them
+  = candor 3, courage 3; dot +2; +claimed
+  > She looks you up and down.
+  DOT happy: Oh. Okay, good.
+  # You said it kind of quietly. You still said it.
+* "I don't know. You wanna help me look?" <joke>
+  ~ let's go find them | maybe they're hiding | let's look around
+  = notice 3, candor 2, courage 2; dot +2; +looked_for
+  > You both look around. There's nowhere to hide. It's a floor.
+  DOT amused: There's nobody else here! It's just you!
+  # You let her figure it out by herself, and she's not even disappointed.
+* "Sorry, Dot. I don't think I ever turned into that person." <disclose>
+  ~ I didn't get there | I'm not that person | it's just me, sorry | I don't think there is one
+  = candor 3, courage 1; dot +1; +doubt
+  DOT confused: Um, okay. But you're the one I wanted to show something to.
+  # You feel like you let her down. She doesn't. She was never waiting for somebody better.
+--
+{waiting} [DOT ground]
+{waiting} > She sits down facing the other way, so she'll see them first.
+{claimed} > She turns around and yells, "Never mind, I found them!" There's nobody there to hear it.
+{looked_for} > She checks under her own shoe, just to be sure.
+{doubt} > She pats your arm, two times, the way you do it when she's sick.
+{!waiting} DOT excited: Okay, stand right there. I have to show you something before it's over.
+{waiting} DOT excited: I've got something to show them. It's so good. I'm not telling you what it is.
+[DOT armsup]
+{!waiting} > She backs up and puts both arms in the air. Then somebody walks in behind her.
+{waiting} > She practices it, but only the arms. Then somebody walks in behind her.
+[DEV enter]
+{waiting} [DOT ground]
+{!waiting} [DOT hips]
+{!waiting} DOT annoyed: I was just about to do it!
+
+== dev
+SPARE DEV
+rude amused: Wow. Ninety days, and that's what you got out of it.
+huh confused: What? I don't know what that means, bro.
+nice warm: Aw. Okay, don't make it weird.
+ask thoughtful: I don't know. Ask me tomorrow.
+joke amused: Ha! Okay, that was pretty good.
+off confused: Wait, what are we talking about?
+quiet playful: You can take your time. It's not like I'm going anywhere. I live here.
+--
+(two DEV)
+[music tender]
+> It's Dev, your oldest friend.
+{good_dev_isnt_joking} DEV warm: Hey. So I was gonna say something about that night in the car, and I had like a whole thing, and now I forgot it. Anyway. I'm here.
+{did_dev_isnt_joking & !good_dev_isnt_joking & dev_isnt_joking:asked} DEV warm: Hey. You didn't really know what to say, that night I gave you my guitar. But you asked me. I think about that a lot.
+{did_dev_isnt_joking & !good_dev_isnt_joking & !dev_isnt_joking:asked} DEV warm: Hey. So you didn't ask me, that night I gave you my guitar. You asked me later, though, and I think about that a lot.
+{!did_dev_isnt_joking & last_call:dog} DEV playful: Bro. How's your dog?
+{!did_dev_isnt_joking & last_call:dog} > You don't have a dog. You made him up one time, to get Dev out of a bar.
+{!did_dev_isnt_joking & !last_call:dog & plan_b:allin & !plan_b:split & !plan_b:insulted & !plan_b:boss} [remember van]
+{van} DEV nervous: Hey. So, the van's still in your driveway. I know. I know.
+{!did_dev_isnt_joking & !last_call:dog & !van & far_dev} DEV neutral: Hey. So we never really talked about that thing. It's fine. I came anyway.
+{!did_dev_isnt_joking & !last_call:dog & !van & !far_dev} DEV amused: Bro, this is it? This is where it all happens? It's a floor.
+{did_the_loan} [OSCAR enter]
+{the_loan:lent} OSCAR happy: Listen, listen, I've got your money! I've got, like, some of your money.
+{the_loan:gift} OSCAR warm: Every time I open that fridge, I tell them who bought it. They're so sick of hearing about it.
+{the_loan:refused} OSCAR amused: You told me no, man, and I was so mad at you! I'm still a little mad. Here, I brought you some soup.
+{did_the_loan} > Your friend Oscar can't stay. He's got a restaurant full of people. He kisses you on the head and he goes.
+{did_the_loan} [OSCAR exit]
+{did_twelve_weeks} [THANDI enter]
+{did_aisle_nine & !did_twelve_weeks} [THANDI enter]
+{twelve_weeks:named} THANDI warm: Everybody else was like, well, at least it was early. And you just asked us if we had a name.
+{did_twelve_weeks & !twelve_weeks:named & !poor_twelve_weeks} THANDI warm: You kept texting me. I didn't always write back, but I read every one of them.
+{did_twelve_weeks & !twelve_weeks:named & poor_twelve_weeks} THANDI neutral: I'm not gonna lie, I almost didn't come. I'm here, though.
+{did_aisle_nine & !did_twelve_weeks & aisle_nine:froze} THANDI sarcastic: You read the back of that muffin tin for like four minutes. I'm never letting that go.
+{did_aisle_nine & !did_twelve_weeks & !aisle_nine:froze} THANDI warm: You were with me in that store. I don't forget stuff like that.
+{did_twelve_weeks} > Thandi hugs you with one arm. She's got court in the morning.
+{did_aisle_nine & !did_twelve_weeks} > Thandi hugs you with one arm. She's got court in the morning.
+{did_twelve_weeks} [THANDI exit]
+{did_aisle_nine & !did_twelve_weeks} [THANDI exit]
+DEV curious: Okay, can I ask you something, though? Out of everybody. Who'd you want to fix the most?
+? It's been ninety days, and a whole lot of people. What do you say?
+* "Honestly? You." <honest>
+  ~ you, dev | it was you | mostly you | I wanted to fix you
+  = candor 3, courage 2; dev +1; +fix_dev
+  DEV amused: Yeah, no, I could tell.
+  DEV warm: It got a lot better when you stopped, though.
+  # You said it to his face, and he already knew. You wanted to fix him because you love him. What helped was when you just hung out with him.
+* "Nobody. I was just trying to help." <defend>
+  ~ I wasn't trying to fix anyone | that's not what I was doing | I was just being supportive
+  = candor 0, courage 1; dev +0; +slow_dev
+  DEV playful: Uh-huh. Sure.
+  # You really were trying to help. But he asked you a real question, and now you're explaining yourself.
+* "Literally all of you. It was exhausting." <joke>
+  ~ everyone | all of you | every single one | can I pick more than one
+  = candor 3, notice 2, courage 1; dev +2; +fix_all
+  [DEV laugh]
+  DEV amused: We know. We've got a group chat about it.
+  # It's funny because it's true. You can stop now, though.
+* "Me, probably." <disclose>
+  ~ myself | I wanted to fix myself | it was me all along
+  = candor 3, courage 2; dev +2; +fix_me
+  DEV thoughtful: How'd that go?
+  YOU: I don't know. Like sixty percent.
+  DEV warm: I'll take sixty.
+  # You could've made it about him. You told him the truth, and he was fine with it.
+--
+{slow_dev} > You tell him what you meant by it, and why, and it takes a while. He lets you. Behind him, the far end of the floor goes dark.
+{fix_all} [show phone hand DEV]
+{fix_all} > His phone buzzes. He turns it around so you can see it. "are they done yet," it says. It's from your brother, Nico.
+{fix_all} [hide phone]
+{fix_me} > "Sixty's good," he says again. "I'm like a thirty."
+{fix_dev} > He punches you in the arm, and then he just kind of leaves his hand there.
+{!waiting} DOT pleading: Okay, now can I show you? It's really fast.
+{waiting} DOT curious: Is that them?
+[REMY enter]
+{!waiting} REMY to DOT warm: One second, baby.
+{waiting} REMY to DOT confused: Is it who?
+
+== remy
+SPARE REMY
+rude amused: Wow. Okay. Is that the thing you could never say?
+huh confused: What? Say it like a person.
+nice warm: I love you too. That's not an answer, though.
+ask amused: I don't know, babe. I'm asking you.
+joke amused: Ha. No, come on, for real.
+off confused: That's not what I asked you.
+quiet warm: It's okay. Take a second.
+--
+(close REMY)
+> That's Remy, your partner.
+{the_call:fries} REMY warm: The night my dad died, you got off the highway and bought me fries. I don't even remember eating them. I just remember that you did that.
+{the_call:alone & !the_call:fries} REMY sad: I drove to my mom's by myself, the night my dad died. I still don't remember the drive.
+{good_the_call & !the_call:fries & the_call:drove} REMY warm: I don't remember anything you said the night my dad died. I just remember you were there.
+{good_the_call & !the_call:fries & the_call:flight} REMY warm: I don't remember anything you said the night my dad died. I just remember you were there.
+{good_the_call & !the_call:fries & !the_call:alone & !the_call:drove & !the_call:flight} REMY warm: You were kind of a mess, the night my dad died. I mean, so was I. I'm not mad about it.
+{did_the_call & !good_the_call & !the_call:fries & !the_call:alone} REMY warm: You were kind of a mess, the night my dad died. I mean, so was I. I'm not mad about it.
+{the_call:alone & poor_the_dishes} > {He} looks at the floor for a second. Then {he} looks back up at you.
+{good_the_dishes & did_the_call} REMY amused: Also, the sink's empty. I just want you to know I noticed.
+{good_the_dishes & !did_the_call} REMY amused: So the sink was empty this morning. I just want you to know I noticed.
+{poor_the_dishes} REMY sarcastic: And the sink's full. I just want you to know I noticed.
+{!good_the_dishes & !did_the_call & !poor_the_dishes} REMY warm: Hey! You actually did it, like the whole ninety days!
+{far_remy} REMY nervous: Are we okay? I feel like we're mostly okay.
+REMY curious: Okay, so when you started this, there was one thing you could never say. You'd do anything to get out of saying it. What was it?
+?type What was the hardest thing for you to say out loud, back when you started?
+* "I was wrong. I could never say that one." <own>
+  ~ I'm sorry | that was my fault | I got it wrong | I messed up | I was wrong
+  = repair 3, candor 2, courage 2; remy +3; +said_wrong
+  REMY warm: Oh my god. That used to take you like an hour.
+  # You just said it out loud, and nothing bad happened. It's three words, and you're still standing here.
+* "No. Just, like, no. I always said yes to everybody." <refuse>
+  ~ no | no, I can't | I don't want to | not this time | I'm saying no
+  = courage 3, candor 3; remy +2; +said_no
+  REMY amused: Wow. No "sorry," no "it's just that." Just no!
+  # You used to say yes and then be mad about it for a month. {He} likes this a lot better.
+* "I'm scared. I never told anybody that." <disclose>
+  ~ I'm scared | I'm afraid | I don't know what I'm doing | I'm frightened | I'm not okay
+  = candor 3, courage 3, notice 1; remy +3; +said_scared
+  [REMY hug]
+  REMY warm: Me too! Oh my god, me too, all the time.
+  # You used to think people would leave if you said that. {He} came closer.
+* "I need help. I could never say that." <ask>
+  ~ I need help | can you help me | I can't do it alone | please help me with this | I need you
+  = courage 3, candor 3, repair 1; remy +3; +said_help
+  REMY warm: Okay. With what?
+  YOU: I don't know yet. I just wanted to see if I could say it.
+  # You didn't need a good enough reason first. You just said it, and {he} said okay.
+--
+{said_wrong} > "Say it again," {he} says. So you say it again. It's a lot easier the second time.
+{said_no} > "You wanna go hug everybody?" {he} says. "No," you say, and {he} laughs so hard that {he} has to hold on to you.
+{said_scared} > {He} doesn't let go for a while.
+{said_help} > {He} writes "HELP WITH ???" on {his} hand, so {he} won't forget.
+{!waiting} [DOT armsup]
+{!waiting} > Dot's got her arms up again. Then the rest of them start coming in.
+{waiting} > Dot jumps up, and she looks at every single face. Then she sits back down.
+
+== crowd
+SPARE DOT
+rude hurt: That's not nice. You have to say sorry.
+huh confused: What?
+nice happy: Okay! Thank you!
+ask confused: I don't know. I'm seven.
+joke playful: That's not even funny. Okay, it's a little funny.
+off confused: What are you talking about?
+quiet confused: Hello? Did you fall asleep?
+--
+{did_farah_resigns} [FARAH enter]
+{farah_resigns:stayed} FARAH playful: Hi. I've got you down for December. Don't move it.
+{farah_resigns:left_well} FARAH warm: I can't stay long. I've got my own team now, and I'm really strict about not moving their meetings.
+{did_farah_resigns & !farah_resigns:stayed & !farah_resigns:left_well} FARAH neutral: Hi. Sorry, I can't stay. I just wanted to say hi.
+{farah_resigns:stayed} > Farah goes to shake your hand, and then she changes her mind and hugs you.
+{farah_resigns:left_well} > Farah goes to shake your hand, and then she changes her mind and hugs you.
+{did_farah_resigns & !farah_resigns:stayed & !farah_resigns:left_well} > Farah shakes your hand. She's really polite about it.
+{did_farah_resigns} [FARAH exit]
+[TUNDE enter]
+[EMIKO enter]
+[NICO enter]
+[MOM enter]
+[CAL enter]
+[MIRELA enter]
+(wide)
+[show phone hand CAL]
+> There's Tunde and Emiko, from work. There's Nico, your brother, and your mom, and Mirela from next door. Your son, Cal, is way in the back, looking at his phone.
+{!did_the_call & !did_nico_2am & !did_table_six & !did_dev_isnt_joking & !did_i_hate_you} > Some of these people you've barely met. They all seem to know you, though.
+{nico_2am:bed} NICO warm: I'm sixty-one days sober. Not making it a thing.
+{nico_2am:hospital} NICO embarrassed: Dude, you called 911 on me. I was so mad. I'm at forty-four days, though, so.
+{nico_2am:slipped_out} NICO neutral: I'm on day nine. Again. Don't, like, clap or anything.
+{nico_2am:walked_off} NICO thoughtful: I read your text, you know. I read it like every night.
+{!did_nico_2am & nico_drinks:told_mom} NICO annoyed: Mom calls me every single night now. That's your fault.
+{did_cal_tells_you & !cal_tells_you:told} CAL embarrassed: Mateo's outside. Don't wave at him. Oh my god, please don't wave.
+{cal_tells_you:told} CAL annoyed: Mateo's outside. And no, you can't go tell Grandma.
+{did_cal_tells_you} > Mateo's the boy he told you about. You don't wave. It's really hard.
+{good_the_fourteen} > You look around for the lady with the fish. She's not here. Strangers don't come to these things.
+{good_man_on_the_train & !good_the_fourteen} > You look around for Curtis. He's not here. Strangers don't come to these things.
+[sound bell]
+> A bell rings. That's the first one. You're not gonna get to everybody.
+? You've got time for one of them before the lights go. Who do you go to?
+* Cal. He's by himself. <stay>
+  ~ go stand with Cal | go see my son | talk to Cal | go to the back
+  = notice 3, courage 2; cal +1
+  > He sees you coming, and he looks harder at his phone.
+  # He'd never ask you to come over. He also didn't leave.
+* Mirela. She already started telling somebody a story. <wait>
+  ~ go talk to Mirela | listen to the neighbor | hear Mirela's story | go to the old lady
+  = notice 2, courage 2, candor 2; mirela +1; +to_mirela
+  > She sees you coming, and she starts over from the beginning.
+  # Everybody else was edging away from that story. You walked right up to it.
+* Emiko. She keeps looking over at you. <ask>
+  ~ go talk to Emiko | go see the people from work | Tunde | ask Emiko what's up
+  = notice 3, courage 2; emiko +1, tunde +1; +to_work
+  > Tunde's standing with her. He moves over so there's room for you.
+  # She wasn't gonna come up and ask you. She never does. You saw it from over there.
+* Your mom. She's looking for somebody to fuss over. <comfort>
+  ~ go see mom | hug my mother | talk to my mom | go to mom and nico
+  = notice 2, courage 2, candor 1; mom +1; +to_mom
+  > You're not even all the way over there, and she's already reaching for your collar.
+  # You know exactly how that's gonna go. You went anyway.
+--
+{to_mirela} -> mirela
+{to_mom} -> mom
+{to_work} -> work
+
+== cal
+(close CAL)
+{!did_cal_tells_you} CAL embarrassed: I'm not here for this. I'm literally just waiting for a ride.
+{i_hate_you:deal} CAL neutral: Jonah says hi.
+{i_hate_you:hard} > That's not his phone. It's Jonah's old one. You decide not to bring it up.
+? He still hasn't looked up. What do you do?
+* "I'm really proud of you. You know that, right?" <praise-person>
+  ~ I'm proud of you | you're a great kid | I love you, you know | you turned out great
+  = candor 3, courage 3, repair 1; cal +2; +proud
+  CAL embarrassed: Okay. Please don't cry.
+  # It's the last night, and you just said it. He's gonna act like he hated it, and he's gonna remember it.
+* "Did I do okay? With you?" <ask>
+  ~ was I a good parent | how did I do | did I mess you up | be honest, was I okay
+  = courage 3, candor 2; cal +2; +asked_cal
+  {poor_i_hate_you} CAL thoughtful: You got better.
+  {!poor_i_hate_you} CAL surprised: What? Yeah. I mean, yeah. It was fine.
+  # That's a really hard thing to ask your kid. You put him on the spot a little, and he still answered you.
+* Get your own phone out, and go stand next to him. <stay>
+  ~ I just stand next to him | lean on the wall with him | stand there and say nothing | look at my phone too
+  = notice 3, courage 2, repair 1; cal +3; +stood
+  > He looks over at your screen. It's not even on.
+  CAL amused: You're so weird.
+  # You didn't make him have a moment with you. You just went and stood there, and he let you.
+* "Can you put that away? It's the last night." <lecture>
+  ~ get off your phone | look at me when I'm talking to you | it's the last night, Cal | can you put the phone down
+  = candor 1, courage 0; cal -2; +slow_talk
+  CAL annoyed: It's literally the last night, and you're still doing it.
+  # You only wanted him to look at you. He heard the same thing he's been hearing since September.
+--
+{stood} > He doesn't move away. After a while he leans on you a little bit, like it's an accident.
+{proud} > He puts his hood up. He's smiling in there. You can hear it.
+{asked_cal} > He shows you something on his phone. It's a dog on a skateboard. You watch it two times.
+{slow_talk} > So you try to say it better, and he says it's fine, and you say no, it's not fine. When you look up, half the floor's dark.
+-> last_bell
+
+== mom
+(close MOM)
+{did_mom_asks_who_you_are} MOM warm: Well, this is nice! Are you the one in charge here?
+{did_mom_asks_who_you_are} > She doesn't know who you are tonight. She's having a really good time, though.
+{!did_mom_asks_who_you_are} MOM warm: Oh, honey, stand up straight. There. That's you.
+{!did_nico_2am} NICO amused: Somebody told me there'd be an open bar. There's not even a bar. It's fine, I'm good.
+? She's got both hands on your collar now. What do you do?
+* "Mom. I'm a grown-up." <boundary>
+  ~ I can do it myself | stop, mom | I'm not a kid | mom, please
+  = candor 2, courage 1; mom +0; +grown_up
+  MOM amused: Well, I know that. Hold still.
+  # You are, and she does know it. She's not doing it because you can't.
+* Fix hers. It's folded under on one side. <fix>
+  ~ I fix her collar, too | let me get yours | your sweater's buttoned wrong | I straighten her shirt
+  = notice 3, courage 2; mom +1; +fixed_hers
+  > She lets you do it for about two seconds. Then her hands go right back to yours.
+  # You noticed it, and she liked that. But she's got a job to do in here, and you were kind of in the way of it.
+* "Are you proud of me?" <ask>
+  ~ did I do okay, mom | did I turn out all right | what do you think of me | was I a good kid
+  = courage 3, candor 2; mom +1; +asked_mom
+  MOM surprised: Well, what kind of a question is that? Hold still.
+  # That took a lot of nerve. She didn't really answer you, and she hasn't let go of your collar, either.
+* Hold still. <comply>
+  ~ I let her do it | stand still | don't move | let mom fix it
+  = notice 3, candor 1, courage 3; mom +3; +held_still
+  {did_mom_asks_who_you_are} MOM happy: There! Now you look like somebody.
+  {!did_mom_asks_who_you_are} MOM warm: You've got your father's neck. Nothing stays down on it.
+  # You didn't need it fixed. She needed something to do with her hands, and it only took ten seconds.
+* "Sit down for a second, Mom. I'll get you a chair." <fix>
+  ~ don't bother | relax, mom | leave it, it's fine | you don't need to fuss over me
+  = notice 1, candor 1, courage 0; mom -2; +slow_talk
+  MOM hurt: Well, all right. I was just trying to help.
+  # You wanted her to take it easy for once. But she's been fixing that collar since you were four, and you told her to stop.
+--
+{held_still} > She does the other side, too. Then she does the first side again.
+{grown_up} > So you hold still. She licks her thumb and goes for something on your cheek.
+{fixed_hers} > So you're both doing it at the same time. It takes twice as long.
+{asked_mom} > "Of course I am," she says, to the collar.
+{slow_talk} > So now you have to tell her you didn't mean it like that, and she says no, no, it's fine. When you look up, half the floor's dark.
+-> last_bell
+
+== work
+(two TUNDE)
+{did_the_traffic_stop} TUNDE warm: Hey. You know that traffic stop? You were only me for like six minutes. But you get it now. I can tell.
+{table_six:silent} TUNDE neutral: Your uncle's not coming, right?
+{table_six:laughed & !table_six:silent} TUNDE neutral: Your uncle's not coming, right?
+{table_six:stopped} TUNDE amused: Your uncle says hi, by the way. He was very careful about how he said it.
+{table_six:silent} > He means your uncle Ray.
+{table_six:laughed & !table_six:silent} > He means your uncle Ray.
+{table_six:stopped} > He means your uncle Ray.
+{table_six:spilled} > Tunde pretends to knock over a glass. He knows you did that on purpose, that night with your uncle Ray.
+{!did_table_six & !did_the_traffic_stop} TUNDE warm: I came straight from the airport, so there better be food.
+{everyone_saw:spoke_up} EMIKO excited: Um, I interrupted Hollis again. I mean, I said excuse me first.
+{everyone_saw:alone} EMIKO neutral: Um, page three was right, by the way. I just wanted to, like, say it out loud.
+{the_town_hall:lied & !everyone_saw:spoke_up & !everyone_saw:alone} EMIKO neutral: Um, I still think about that town hall. You said there weren't any more changes.
+{good_the_town_hall & !the_town_hall:lied & !everyone_saw:spoke_up & !everyone_saw:alone} EMIKO warm: Um, I still think about that town hall. You actually told us the truth.
+{!good_the_town_hall & !the_town_hall:lied & !everyone_saw:spoke_up & !everyone_saw:alone} EMIKO neutral: Hi. Um, I wasn't sure if I was supposed to come.
+EMIKO thoughtful: Can I ask you something, though? Like if saying something was gonna get you in trouble, did you still say it?
+? They're both waiting for you to say something. What do you tell her?
+* "Every time. It cost me a bonus once." <lie>
+  ~ yeah, every time | always | of course I did | I never stayed quiet
+  = candor 0, courage 1; emiko -1, tunde -1; +slow_talk
+  {table_six:silent} TUNDE neutral: Every time? I was at that table, though.
+  {the_town_hall:lied & !table_six:silent} EMIKO neutral: Um. You said no more changes, though.
+  {!table_six:silent & !the_town_hall:lied} > Emiko looks at Tunde. Tunde looks at the floor.
+  {!table_six:silent & !the_town_hall:lied} TUNDE playful: Every time, huh?
+  # They were there. They know it wasn't every time, and they like you anyway, so you don't have to say that.
+* "It depends who's listening." <defend>
+  ~ it depends, sometimes it's not worth it | not if it's gonna cost me my job | you have to pick your battles | it's complicated
+  = candor 2, courage 0; emiko -1; +depends
+  EMIKO neutral: Yeah. No, that makes sense.
+  # It's true, sometimes it isn't worth it. But she was really asking if she can count on you, and that didn't sound like a yes.
+* "Not every time. More than I used to." <honest>
+  ~ sometimes | not always | I'm getting better at it | not as often as I should have
+  = candor 3, courage 3; emiko +2, tunde +2; +more_often
+  EMIKO warm: Okay. Yeah. More than you used to is good.
+  # That's a real answer, and she trusts it more than a perfect one.
+* "There was one time I didn't. I still think about it." <own>
+  ~ no, and I regret it | there was a time I stayed quiet | I didn't, once, and I'm sorry | I said nothing and I remember it
+  = candor 3, repair 2; emiko +1, tunde +3; +one_time
+  {table_six:silent} TUNDE thoughtful: Yeah. I know which one that was.
+  {table_six:silent} TUNDE warm: Thanks for saying it, though.
+  {!table_six:silent} TUNDE warm: Me too. I've got three of those, and I still think about every single one.
+  # You could've skipped that part, and you told them anyway. It wasn't really what she asked, but now they know you're not only saying the nice version.
+--
+{more_often} > "I'm like that with elevators," Tunde says. Nobody knows what he means. Emiko laughs anyway.
+{one_time} > Emiko writes something down on her hand. You don't ask her what it is.
+{depends} > She nods a couple more times. Then she looks for her bag.
+{slow_talk} > So you try to explain what you meant by "every time," and it keeps getting worse. When you look up, half the floor's dark.
+-> last_bell
+
+== mirela
+(close MIRELA)
+{mirelas_story:two_keys & !mirelas_story:careful} MIRELA amused: You lock yourself out again? I have your key. It's in my pocket.
+MIRELA thoughtful: You know, there was a bakery on my street. When I was a girl. Every morning, five o'clock, the light comes on...
+HOLD 10 She tells everybody this one, and there isn't much time left. Can you let her tell it anyway?
+held:
+  = calm 3, empathy 3, notice 1; mirela +3; +heard
+  MIRELA warm: And some days my mother doesn't need bread. But I go anyway. I have no money, nothing. I just want to be there when the light comes on.
+  {did_mirelas_story} > She's never told you that part before.
+  {!did_mirelas_story} > You get the feeling she doesn't tell everybody that part.
+  # There was more to the story. You only got to hear it because you didn't finish it for her.
+left:
+  = calm 1, empathy 1
+  > You finish the story for her, and she laughs and pats your arm.
+  MIRELA warm: See, you know it better than me.
+  # That was sweet. There was a little more to it, though. Next time somebody old starts a story you know, let them get to the end.
+--
+
+== last_bell
+[light night]
+[sound bell]
+(wide)
+[hide phone]
+> The second bell. The lights are going off, one piece of the floor at a time.
+{!waiting} [DOT stand]
+{!waiting} DOT nervous: Is it over? Is it already over?
+DEV nervous: Okay, so they told me to tell you. You get one do-over. Like, any night you want, you can go back in there and do it right.
+{the_call:alone} > You look at Remy. {He}'s looking at the floor.
+{poor_the_call & !the_call:alone} > You look at Remy. {He}'s looking at the floor.
+{poor_i_hate_you & !the_call:alone & !poor_the_call} > You look at Cal. His thumb stopped moving.
+{table_six:silent & !the_call:alone & !poor_the_call & !poor_i_hate_you} > You look at Tunde. He's talking to somebody, and he's not really listening to them.
+{table_six:laughed & !the_call:alone & !poor_the_call & !poor_i_hate_you} > You look at Tunde. He's talking to somebody, and he's not really listening to them.
+{!table_six:silent & !table_six:laughed & !the_call:alone & !poor_the_call & !poor_i_hate_you} > You already know which one you'd pick. Everybody's got one.
+{!waiting} [DOT armsup]
+{!waiting} > Now everybody's looking at you, except Dot. She's just standing there by herself, with both her arms up in the air.
+{waiting} > Now everybody's looking at you, except Dot. She's still watching the door.
+?key You've got maybe one minute left in here. What do you do with it?
+* "Take me back. I know what to say now." <act>
+  ~ take me back to that night | I want the do-over | let me fix it | send me back | I'll take it, let me do it right
+  = repair 1, courage 1; dev +0; +do_over
+  DEV surprised: Yeah? Okay. Okay, go.
+  # You'd get it right this time, too. But the only person who's ever gonna know you did it is you.
+* "I don't want it. I messed one up out there, too. I'm gonna go fix that one." <refuse>
+  ~ no, I'll do the real one | I'm going to call the real person | I messed one up out there too | I'd rather fix it for real
+  = courage 3, repair 3, candor 1; dev +2, remy +2; +go_real
+  > Nobody says anything for a second.
+  REMY warm: Okay. Good. Go.
+  # A do-over in here would've gone perfectly. Out there it might not, and you picked that one.
+* "Can we all stay here till it's over?" <stay>
+  ~ I don't want to leave | let's just sit here | can I stay a little longer | five more minutes
+  = notice 2, candor 1; dev +1; +linger
+  DEV warm: Yeah. We can do that.
+  # It's really nice in here. Everybody's nice to you, even when they're mad, and nothing you say can really break anything. That's why it's hard to leave.
+* "Dot! What'd you wanna show me?" <ask>
+  ~ dot, what did you want to show me | go to Dot | show me now, Dot | okay, Dot, your turn
+  = notice 3, courage 2, candor 3; dot +4
+  {!waiting} DOT excited: Now? Really? Okay! Okay, watch! You have to watch!
+  {waiting} DOT neutral: No, I'm saving it. You said they were coming.
+  # You had one minute left, and one do-over, and everybody was looking at you. And you noticed who wasn't.
+--
+{do_over} -> do_over
+{go_real} -> go_real
+{linger} -> linger
+{waiting} -> saving
+{slow_dev} -> dark
+{slow_talk} -> dark
+
+== again
+[music hopeful]
+{the_cartwheel:laughed} DOT stern: And no laughing. You laughed the first time.
+{the_cartwheel:fibbed & !the_cartwheel:laughed} > The first time she really landed one, you missed it, and you told her you saw it. She still talks about it.
+{did_the_cartwheel & !the_cartwheel:laughed & !the_cartwheel:fibbed} DOT proud: Remember the first time I showed you, and I fell on my butt? That was the very first day!
+{!did_the_cartwheel} DOT excited: I've been practicing for like three whole weeks, and nobody even saw it yet!
+[DOT cartwheel]
+> Hands, legs, over. She lands on both feet, and she looks right at you.
+DOT proud: You saw that?
+YOU: I saw it.
+{claimed} > "That was the real one," she tells everybody on the way out, and she points at you.
+{looked_for} > "I looked everywhere," she tells everybody on the way out, and she points at you. "That's the only one there is."
+{doubt} > She's out of breath. She looks really happy with who she picked.
+> They go one at a time, the way they came in.
+[MIRELA exit]
+[MOM exit]
+[NICO exit]
+[CAL exit]
+[TUNDE exit]
+[EMIKO exit]
+[DEV exit]
+[REMY exit]
+> Dot goes last. She walks backwards so she can keep waving at you.
+[DOT wave]
+DOT happy: Bye, real one!
+[DOT exit]
+[light morning]
+{heard} [show bag hand]
+{heard} > You've still got the paper bag Mirela gave you on her way out. It's bread, and it's still warm.
+LATER: Day 91. You're late, and you've got your keys in your hand, and somebody you love yells, "Hey, come look at this." You put the keys down.
+END You put your keys down and looked
+
+== dark
+[music tender]
+> It's already dark on her side of the floor, and you can't see her anymore. You hear her hands, and then you hear her feet.
+DOT excited: Both feet! It was both feet! Did you see it?
+YOU: I heard it!
+DOT happy: Okay! That counts!
+> They go one at a time, the way they came in. You can only tell who it is by how they say bye.
+[MIRELA exit]
+[MOM exit]
+[NICO exit]
+[CAL exit]
+[TUNDE exit]
+[EMIKO exit]
+[DEV exit]
+[REMY exit]
+[DOT exit]
+[light morning]
+{slow_dev} > You were explaining yourself to Dev for most of it.
+{slow_talk} > You were trying to say it better for most of it.
+LATER: Day 91. You get there late, and you miss most of it. You don't say you saw it. You sit down on the edge of the bed, and you say, "Okay. Tell me the whole thing."
+END You heard both feet
+
+== saving
+[music tender]
+> She turns back around to the door. Everybody else goes, one at a time.
+[MIRELA exit]
+[MOM exit]
+[NICO exit]
+[CAL exit]
+[TUNDE exit]
+[EMIKO exit]
+[DEV exit]
+[REMY exit]
+[DOT stand]
+DOT thoughtful: Okay, if they come after I leave, can you show them for me? You have to do it like this.
+[DOT armsup]
+> She shows you, but only the arms. Then she makes you do it back to her, so she knows you've got it.
+[DOT wave]
+[DOT exit]
+> So that's where you are when the last light goes off. You're standing in the middle of the floor with both your arms up.
+[light morning]
+LATER: Day 91. You're brushing your teeth, and you look up. There's just one person in the mirror. Nobody else is coming. You put your arms up, only for a second.
+END She was saving it for the real one
+
+== go_real
+> They go one at a time, the way they came in.
+[MIRELA exit]
+[MOM exit]
+[NICO exit]
+[CAL exit]
+[TUNDE exit]
+[EMIKO exit]
+[DEV exit]
+[REMY exit]
+{!waiting} > Dot goes last. She's still got one arm up. You never did find out what it was.
+{waiting} > Dot goes last. She looks at the door one more time.
+[DOT wave]
+{!waiting} DOT happy: Bye, real one!
+{waiting} DOT sad: Tell them I said hi, okay?
+[DOT exit]
+[light morning]
+> It gets bright. You can hear people on the other side, real ones.
+{said_wrong} > "I was wrong" is only three words, and you've got them ready.
+{said_no} > You can say no now. You don't even have to add anything to it.
+{said_scared} > You're still scared, but you told somebody, so it's just the normal amount.
+{said_help} > And if it gets bad, you know how to ask for help. You already did it once.
+{heard} [show bag hand]
+{heard} > You've still got the paper bag Mirela gave you on her way out. It's bread, and it's still warm.
+LATER: Day 91. It's 11:40 in the morning. You call somebody, and you say, "Hey. I've been thinking about that thing I said." There's a really long pause. "Which thing?" they say. So you tell them.
+END You called the real one
+
+== do_over
+{the_call:alone} -> redo_remy
+{poor_the_call} -> redo_remy
+{poor_i_hate_you} -> redo_cal
+{table_six:silent} -> redo_tunde
+{table_six:laughed} -> redo_tunde
+
+== redo_dot
+[set backyard golden]
+[DOT stand]
+DOT excited: Did you see it?
+> It's the backyard, and the grass is wet. She just fell on her cartwheel, and she's looking up at you. You say exactly the right thing, right away, and she's so happy. It goes perfectly.
+-> redo_end
+
+== redo_remy
+[set kitchen night]
+[REMY ground]
+REMY numb: He called me on Sunday, and I didn't pick up.
+> It's the night {his} dad died. This time you don't try to fix it, and you don't let {him} drive. You do every single thing right. It goes perfectly.
+-> redo_end
+
+== redo_cal
+[set hallway night]
+[CAL ground]
+[CAL text]
+CAL surprised: Oh. Hey. I was just about to go to bed.
+> It's that night again. This time you sit down on the floor with him before you say one word about the phone, and he tells you all of it. It goes perfectly.
+-> redo_end
+
+== redo_tunde
+[set restaurant evening]
+[TUNDE sit]
+TUNDE amused: So your uncle's telling another one, huh?
+> It's your aunt's birthday again, and Ray's just getting started. This time you stop him before he even gets to the second line. Tunde looks at you across the table, and he nods. It goes perfectly.
+-> redo_end
+
+== redo_end
+[set empty night]
+{waiting} [DOT stand]
+{!waiting} [DOT armsup]
+> Then the light changes, and it's the empty floor again. Everybody's gone home except Dot.
+DOT curious: Did you fix it?
+YOU: Yeah. It was perfect.
+DOT confused: So how come you're sad?
+> You don't really know what to tell her. Nobody in here remembers the first time now. It's just you.
+{!waiting} [DOT stand]
+{!waiting} > She puts her arms down. "I'll show you tomorrow," she says.
+[DOT wave]
+[DOT exit]
+[light morning]
+LATER: Day 91. You say the wrong thing to somebody at breakfast, and you look around for the button. There isn't one. They're sitting right there, and the toast's getting cold. So you start over the regular way.
+END You got it right in here
+
+== linger
+[music tender]
+[NICO ground]
+[REMY ground]
+[DOT ground]
+> So you all stay. Nico sits down on the floor. Nobody says anything big. The lights go off, one piece at a time, till there's just the part you're standing on.
+{!waiting} > Dot fell asleep on Remy's shoulder. Her arms are finally down.
+{waiting} > Dot fell asleep on Remy's shoulder. She made Remy promise to wake her up if they come.
+DEV warm: You gotta go, bud. We're not gonna be here in the morning.
+[MIRELA exit]
+[MOM exit]
+[NICO exit]
+[CAL exit]
+[TUNDE exit]
+[EMIKO exit]
+[DEV exit]
+[REMY exit]
+[DOT exit]
+[light morning]
+> It gets bright, and then it's just you and an empty floor.
+{heard} [show bag hand]
+{heard} > You've still got the paper bag Mirela gave you on her way out. It's bread, and it's still warm.
+LATER: Day 91. You could always go back in and start over. But somebody real just texted you, "You around?" So you put this down and you write back.
+END Somebody real texted you

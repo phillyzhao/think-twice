@@ -1,0 +1,288 @@
+title: Mom Asks Who You Are
+id: mom-asks-who-you-are
+region: hippocampus
+role: child
+level: 3
+minutes: 6
+skills: empathy, perspective, calm, limits
+cast: mom, nurse(Joy: scrubs curly)
+set: nursing, day
+notes: A parent with dementia who does not recognize you.
+logline: Your mom has dementia. Today, for the first time, she doesn't know who you are.
+before: Your mom's been losing her memory for a few years now. She lives in a nursing home, and you visit her every week. Your dad's gone, and some days she forgets that, too. Up to now she's always known you, even on the bad days. Last week it took her a minute.
+goal: You want to have a nice visit with her, and you want her to be okay after you leave.
+whatif: In this one, it's a few years from now, and your dad's gone.
+story: Mom's memory | 3
+principle: Quit quizzing her and go along with it
+why: With dementia, the facts often go before the feelings do. If you quiz her or correct her, she can end up feeling embarrassed and not know why. And if you have a nice half hour together, she can stay in a good mood long after she's forgotten you came.
+takeaway: She'll forget you came, but she'll still be in the mood you left her in.
+mission: Next time you talk to somebody who's losing their memory, go ten minutes without saying "do you remember."
+ifthen: When she gets something wrong | I'll let it go and pay attention to how she's feeling
+help: alz
+---
+
+== start
+SPARE MOM
+rude hurt: Well, my goodness. What did I do?
+huh confused: What's that, honey?
+nice happy: Oh, aren't you sweet.
+ask nervous: I don't know. Did you ask at the front desk?
+joke amused: Oh, you're funny.
+off neutral: Well, I wouldn't know about that.
+quiet nervous: Did you say something?
+--
+NURSE nervous: Hey, hon. Heads up, okay? Val told her on Monday that your dad passed. And she was crying for like two days, and she couldn't even tell me what it was about.
+{moving_mom:maple_court} NURSE tired: And she keeps asking who's watering her tomatoes.
+> That's Joy, your mom's nurse, and Val's your big sister. It's Friday, and you've got a box of maple doughnuts, same as always.
+[NURSE exit]
+[MOM wave]
+MOM warm: Oh, hello! Are you here about the piano?
+> It's a nice smile. It's the one she does for strangers.
+{moving_mom:fenwick} > There's a piano down the hall that nobody ever tunes. She sold hers in 1994.
+{!moving_mom:fenwick} > There's no piano. She sold it in 1994.
+MOM warm: I've got your money here someplace. I don't like to owe people.
+(close MOM)
+?type That's your mom, and she's looking around for the piano money. What do you say?
+* "You want a doughnut?" <deflect>
+  ~ nope, just visiting | I'm here to visit you | would you like a doughnut | no, I just came to say hi | I hold out the box | hey, I brought doughnuts
+  = calm 3, empathy 1; mom +1; +snack
+  MOM surprised: Oh, I love those! How did you know?
+  > She has one. She keeps looking past you at the door, though, in case it's the piano person.
+  # You were easy about it, and now she's got a doughnut. But she's still waiting for the piano person, and that could've been you.
+* "It's me, Mom. It's Friday, so I brought the maple ones." <honest>
+  ~ it's me, your kid | mom, don't you recognize me | hi mom it's me | hey mom, it's friday
+  = candor 1, empathy 0; mom -2; +tested
+  MOM embarrassed: Of course it is. Of course, I'm sorry, don't mind me.
+  > She's looking you up and down, trying to figure it out.
+  # That's what you say every Friday. But today she didn't know who you were, and you just told her she's supposed to.
+* "Yep, that's me. What's it doing?" <lie>
+  ~ yep, so what's wrong with it | yes, I'm here about the piano | yes, what's wrong with it | I'm here to fix it | that's right, tell me about the piano
+  = empathy 3, perspective 3; mom +3; +tuner
+  [MOM lean]
+  MOM relieved: One of the keys keeps sticking. My husband looked at it, and he can fix anything, but he said, no, no, I don't do pianos.
+  # You just went with it. She knows how to talk to the piano person, so she could stop worrying about who you were.
+* "Sorry, wrong room." Go out, count to ten, and come back in. <withdraw>
+  ~ I step out and try again | go out and come back in | wrong room, sorry | let her start over
+  = calm 2, empathy 1; mom +0; +tuner, +again
+  > You come back in with a big smile.
+  MOM warm: Oh, hello! Are you here about the piano?
+  YOU: Yep. That's me.
+  # Sometimes it's a different day by the time you come back in. Not this time. You could've just been the piano person the first time she asked.
+--
+
+== three
+[show plate table]
+{tested} > She keeps looking at your face to see if she's in trouble. She doesn't touch the doughnuts.
+{tuner & !again} MOM warm: My husband's gonna want to watch you do it. He'll be home at five.
+{again} > "There was somebody else here a minute ago," she tells you. "They had the wrong room." She thinks that's pretty funny.
+{snack} > She's on her second doughnut. She tells you all about the fish they had for lunch.
+[sound bell]
+> Then a bell rings somewhere down the hall. She gets up fast and starts checking her pockets.
+[MOM pace]
+MOM anxious: What time is it? I have to go get the kids, they get out at three. What time is it?
+{tuner} > She's looking for her car keys. She tells you to let yourself out when you're done. She hasn't driven in three years.
+{snack} > She's looking for her car keys, and there's maple all over her sleeve. She hasn't driven in three years.
+{tested} > She's looking for her car keys, and she won't look at you. She hasn't driven in three years.
+[show coat hand MOM]
+? She's got one arm in her coat already. What do you say?
+* "I'll drive. Here, get your other arm in." <act>
+  ~ I'll take you | let's go get them together | come on, my car's outside | okay, let's go
+  = empathy 2, judgment 0; mom -1; +drove
+  > She's so happy that somebody's finally helping. You get as far as the front door. It doesn't open, because it never does. She pulls on it, and then she pulls on it again.
+  MOM anxious: It's after three. Why won't it open?
+  # You went along with her, and most of the time that's right. But this one ends at a locked door, and there's still nobody there to pick up the kids.
+* "They're taking the bus today. I called the school." <lie>
+  ~ someone's already picking them up | they're at a friend's house | I called the school, it's fine | they've got a ride
+  = calm 3, empathy 3; mom +3; +bus
+  MOM relieved: The bus, okay. Oh, thank God. Is it the nice driver?
+  YOU: Yeah, it's the nice one.
+  # It's not true, and that's okay. She was scared about her kids, and now she isn't.
+* "Mom, we all got home okay. That was years ago." <honest>
+  ~ we're not kids anymore | there's nobody to pick up | we're all grown up, mom | everybody's home already
+  = candor 1, empathy 0; mom -3; +scared
+  MOM afraid: What? Then who's with them? Who's got them right now?
+  # It's even true. But she's never seen you before today, and you just told her there aren't any kids at that school.
+* "It's only ten after two. Who comes out first?" <ask>
+  ~ tell me about them | how many kids do you have | what are they like | which one comes out first
+  = empathy 3, perspective 2; mom +2; +kids
+  [MOM sit]
+  MOM amused: My oldest, and she's got everybody's coats. And then the baby, and he's got no coat on, in January!
+  MOM thoughtful: And then my middle one's always last. Just stands there by the fence till everybody's gone, and I'm sitting in the car going, what are you doing, come on.
+  # You didn't correct her, and you didn't have to make anything up. She got to talk about her kids, and she forgot to be scared.
+--
+
+== pictures
+{!bus} [hide coat]
+{scared} > Ten minutes later she's forgotten what you said. But her hands are still shaking, and she doesn't know why.
+{drove} > It takes both of you, and the lady from the front desk, to get her back to her room. She's still got her coat on.
+{bus} [show coat wall]
+{bus} > She hangs her coat up again. She does it really neatly, with all the buttons.
+{kids} > She has a doughnut, and she watches the cars in the parking lot.
+[MOM sit]
+[NURSE enter]
+[show book hand NURSE]
+{scared} > Joy heard it from down the hall. She comes in with a photo album.
+{!scared} > Joy comes back in with a photo album.
+NURSE happy: Hi, hon! You wanna do our pictures? Okay, so who's this? Do we know who this is?
+> It's a picture of you, from last summer, in a really big hat. Your mom looks at the picture, and then at you, and then at the door.
+? Joy's still holding it up. What do you do?
+* "Take your time, Mom. We've got all day." <comfort>
+  ~ no rush, mom | just do your best | it's okay, think about it | whenever you're ready
+  = calm 1, empathy 0; mom -2; +failed
+  > She looks at it for a long time.
+  [MOM headdown]
+  MOM afraid: I'm sorry. I'm not good at these. I'm sorry, I'm just no good at these.
+  # You were being patient with her. But all day is a long time to sit there and not know.
+* "Oh, look at that hat." <deflect>
+  ~ nice hat | that's a good one | look at the water | who took this one
+  = calm 2, notice 1; mom +0; +guessed
+  > She looks at the hat. She says it's somebody from the bank.
+  NURSE playful: Ooh, so close!
+  # You gave her something easy to look at. But Joy still wanted a name, so she had to come up with one.
+* "Can we do that later, Joy? We're kinda busy with these doughnuts." <boundary>
+  ~ can we do the pictures later | not right now, Joy, we're having doughnuts | let's skip the quiz today | maybe another time
+  = limits 3, empathy 3; mom +3; +shield
+  NURSE amused: Oh, well, excuse me!
+  MOM amused: You can have one too, but no more questions.
+  # She couldn't get out of that without being rude. You did it for her, and she could tell you were on her side.
+* "That's me, at the lake last summer. It was like a hundred degrees out." <inform>
+  ~ that's me, last summer | I'll tell you about this one | this is at the lake, it was hot | that one's me
+  = empathy 2, calm 3; mom +2; +named
+  MOM amused: It was so hot! It was terrible, we should've stayed home.
+  # You just told her the answer. So now it's a nice picture, and nobody's getting tested on it.
+--
+
+== fence
+[show book bed]
+[NURSE exit]
+[music tender]
+[show photo hand MOM]
+{failed} > She says sorry two more times after Joy leaves.
+{guessed} > She asks you if the man from the bank is coming back.
+{named} > You do a few more that way. You say the name, and she tells you what's wrong with their hair.
+{shield} > Joy leaves the album on the bed and takes a doughnut with her.
+{shield} > Your mom picks it up all by herself, once nobody's asking. She stops at an old school picture. That's you, in second grade.
+{!shield} > Your mom keeps turning the pages. She stops at an old school picture. That's you, in second grade.
+{kids} MOM warm: That's the one I was telling you about.
+MOM ashamed: I was so late one time. It was my middle one. Forty minutes! I pulled over at the market, just to close my eyes for a second, and I fell asleep. And then I said it was traffic.
+> You remember that. You stood by the fence till all the other kids were gone. For thirty years you thought it was traffic.
+GUT tell her it was you | let it go | ask about it | hold her hand
+?key She's telling a stranger about it, and she's got her finger on your face in the picture. What do you say?
+* "I bet that kid forgot." <comfort>
+  ~ kids forget that stuff | I'm sure it was fine | they probably forgot | I bet nobody remembers that
+  = empathy 2, perspective 1; mom +1; +excused
+  MOM tired: That's nice of you to say, honey.
+  > She closes the album.
+  # That's what a nice stranger would say. But you do remember it, and she saw that kid's face when she pulled up.
+* "So then what'd you do?" <ask>
+  ~ then what happened | what'd you do when you got there | what did you say to the kid | and then what
+  = empathy 3, calm 2; mom +2; +maple
+  [MOM lean]
+  MOM warm: I'd bought a doughnut, one of these! So we sat in the car and we split it, and I didn't say anything, and nobody else said anything either.
+  MOM amused: And then the next Friday it's, where's my doughnut? So then I had to do it every Friday.
+  > So that's why it was always doughnuts on Fridays. You never knew that.
+  # You didn't tell her it was okay. You just asked what happened next, and she got to tell you the good part.
+* "My mom did that to me once." <disclose>
+  ~ my mom was late one time too | I got left at school once and I was fine | that happened to me once | I wasn't mad, I knew she was coming
+  = empathy 3, perspective 3; mom +3; +forgiven
+  MOM surprised: Your mother was late?
+  YOU: Forty minutes. I wasn't mad, though. I knew she was coming.
+  MOM nervous: What'd she tell you?
+  YOU: She said it was traffic.
+  > She looks at you, and she thinks about it.
+  MOM relieved: Well, it probably was.
+  # She's been sorry about that for thirty years, and she doesn't know she just got to hear it from the right person. You know, though.
+* "That was me, Mom. I was okay. I wasn't mad, not even then." <honest>
+  ~ that's me | I remember that day | I'm the middle one | mom, that kid was me
+  = candor 1, empathy 0; mom -3; +undone
+  > She looks at you for a long time.
+  MOM confused: No. No, honey, mine's only about this tall.
+  MOM anxious: Is somebody getting them? It's after three. Who's getting my kids?
+  # You wanted to be the one to let her off the hook. But the kid she's sorry about is seven, and now she can't find any of them.
+--
+
+== owe
+[light golden]
+[show photo bed]
+{undone} > It takes an hour, and Joy, before she'll sit back down.
+{!undone} > It's four o'clock, and you have to get going. She gets up to walk you to the door.
+{undone} MOM nervous: I'm sorry I wasn't any help today. Do I owe you anything?
+{!undone & tuner} MOM warm: Well, it sounds so much better already. Thank you so much. Now, what do I owe you?
+{!undone & !tuner} MOM warm: This was so nice of you. Now, what do I owe you?
+> She's feeling around in her pocket for her wallet. She doesn't have a wallet anymore.
+? She's still looking for it. What do you do?
+* "A hug, and we're even." <invite>
+  ~ a hug, that's what I usually charge | how about a hug | just a hug | I'll take a hug | you can pay me in hugs
+  = empathy 2, calm 0; mom -2; +hugged
+  [MOM flinch]
+  MOM shocked: Oh! Oh, my. Okay.
+  # You'd have given anything for one. But she doesn't know you today. Some stranger just asked her for a hug, and she's too polite to say no.
+* "You can get me next time. I'll be back Friday." <deflect>
+  ~ five bucks, you can get me next time | five dollars, pay me later | you can owe me | get me next week | I'll put it on your tab
+  = empathy 2, calm 0; mom -1; +purse
+  [show bag hand MOM]
+  MOM anxious: No, no, I have to pay you. Where's my purse? Somebody moved my purse.
+  # That would've been fine with anybody else. But she told you when you came in, she doesn't like to owe people. Now she can't stop looking.
+* "You paid me when I came in. We're all set." <lie>
+  ~ didn't you already pay me | it's taken care of | you're all paid up | it's been covered | no, nothing, you already paid
+  = empathy 3, calm 2; mom +2; +paid_up
+  MOM relieved: Did I? Oh, good. I don't like to owe people.
+  # Now she thinks she's paid up, so she can stop worrying about it.
+* "I'll take one of those doughnuts, if there's any left." <appease>
+  ~ how about one doughnut, you pick it | a doughnut will do it | the usual | I'll take it in doughnuts | how about a doughnut
+  = empathy 3, calm 3; mom +3; +wrapped
+  [MOM laugh]
+  MOM amused: A doughnut! Okay, I can do that.
+  > She picks out the biggest one and wraps it up in a napkin. She used to wrap your sandwiches like that.
+  # Everybody does stuff for her all day long. She never gets to do anything for anybody, and you let her.
+--
+{undone} -> four
+{scared} -> bench
+{hugged} -> bench
+{purse} -> bench
+{excused} -> bench
+
+== nice
+[MOM exit]
+[NURSE enter]
+[music hopeful]
+> You stop at the front desk to sign something. Then Joy catches you at the elevator.
+NURSE amused: Okay, what did you do? She's been humming since you walked out.
+{tuner & moving_mom:fenwick} NURSE amused: She's telling everybody the piano's fixed. It's not fixed. I just heard it.
+{tuner & !moving_mom:fenwick} NURSE amused: She's telling everybody the piano's fixed. I don't even know what piano.
+{!tuner} NURSE amused: She's telling everybody somebody nice came to see her. I'm like, who? And she goes, I don't know, but they were so nice.
+{forgiven} NURSE curious: And she keeps going, it was probably traffic. What was probably traffic?
+{forgiven} > You tell her you don't know. Then the elevator comes, and you get in, and that's when you start crying.
+{paid_up} > You tell Joy she doesn't owe you anything, if she asks. Joy says, "For what?" You say it's a long story.
+{maple} > In the car you eat a doughnut. You tear it in half first. You've always done that, and now you know why.
+END She was happy for the rest of the day
+
+== bench
+[MOM exit]
+[NURSE enter]
+> Joy walks you to the elevator.
+{purse} > She found the purse. It was on your mom's arm.
+{hugged} NURSE thoughtful: So she asked me who that was, and I'm like, that was somebody who really likes you.
+{scared} NURSE thoughtful: She's still kinda shaky, huh? She keeps asking me if everybody got home okay.
+{named} NURSE thoughtful: You know what, I'm just gonna start telling her the names. That's better, right? If I just say them first?
+{shield} NURSE thoughtful: She really didn't wanna do those pictures, huh? I never even noticed that.
+{!named & !shield & !hugged & !scared & !tested} NURSE warm: She did good today! She ate two of those.
+{forgiven} NURSE curious: And she keeps going, it was probably traffic. What was probably traffic?
+> You sit in your car for a while before you start it.
+{kids} > You keep thinking about her sitting in the car outside your school, waiting for you to come out.
+{wrapped} > You eat the doughnut she wrapped up for you.
+LATER: On Friday you bring the maple ones again. She says, "Oh, I love those, how did you know?" You tell her it was a lucky guess.
+END You'll be back on Friday
+
+== four
+{wrapped} > She keeps smiling at you until you get to the door, and then she stops. You've got a doughnut in a napkin.
+{!wrapped} > She keeps smiling at you until you get to the door, and then she stops.
+[set kitchen night]
+[sound phone]
+[NURSE call]
+> That night Joy calls you at home.
+NURSE sad: She was crying after you left. I asked her, did somebody upset you, and she said no, everybody's been so nice to her. She couldn't really tell me why.
+> She doesn't remember that you were there. She forgot the whole visit, and she still felt bad.
+YOU: What did you tell her?
+NURSE tired: I just told her the kids are all home and they're eating, and then she went to sleep.
+END She was crying after you left

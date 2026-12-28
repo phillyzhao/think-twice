@@ -1,0 +1,386 @@
+title: Homework War
+id: homework-war
+region: cerebellum
+role: parent
+level: 2
+minutes: 6
+skills: reasoning, limits, empathy, calm
+cast: dot
+set: kitchen, evening
+notes: none
+story: Dot and school | 1
+logline: Your seven-year-old is stuck on one math problem, and now she's under the kitchen table. You know the answer. She knows you know it.
+before: Dot is your daughter, and she's seven. She's got four math problems left tonight, and she's been stuck on the same one for twenty minutes. You got home from work late, and all you've had for dinner is the rest of her quesadilla.
+goal: You want her to get it done without a big fight, and you want her to stop thinking she's dumb.
+caution: Threatening or punishing a kid over homework usually isn't the best way to get it done. She might sit there longer, but she still won't know how to do the problem, and she'll like math a little less. What works better is staying calm, giving her one small hint, and letting her do the rest. You can still get tough with her in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll want to tell her she can't get up until it's done. But she's not being lazy, she's stuck. Get her started first, and then you can still expect her to finish.
+easy: You lean easygoing, so you'll want to just tell her the answer so everybody can relax. Try the smallest hint you can think of, and see what she does with it.
+away: You lean hands-off, so you might figure it's her homework and not yours. That's partly right. But sit with her for five minutes first, and then go do the dishes.
+steady: You're good at helping without doing it for her. That's a lot harder when you're tired and you already know the answer, so try to wait one more minute than you want to.
+principle: Give her the smallest hint that works
+why: When you do it for her, she gets the answer, but she also figures you didn't think she could do it. With a small hint she still does the last part herself, and that's the part she remembers.
+takeaway: The hardest part of the whole night was not just saying "eighteen."
+mission: When somebody asks you for help today, give them one hint. Then go do something else for a minute.
+ifthen: When I want to just do it for her | I'll give her the smallest hint I can think of, and then walk away for a minute
+---
+
+== start
+SPARE DOT
+rude furious: YOU'RE dumb! And Farmer Dale's dumb!
+huh confused: What? Is that a math thing?
+nice tired: I love you too. Can we be done?
+ask annoyed: I don't KNOW! That's why it's homework!
+joke annoyed: It's not funny! It's due tomorrow!
+off confused: That's not even about chickens.
+quiet suspicious: You're not saying anything cause you know it.
+--
+(wide)
+[show papers table]
+[DOT slam]
+DOT angry: This is so dumb! Why doesn't he just go look at them?
+> Number four: Farmer Dale has 24 chickens. Three quarters of them are brown. How many are brown?
+{style_strict} > Last week it was spelling. You made her sit there till nine o'clock.
+{style_easy} > Last week it was spelling. You did most of it, and she got a star.
+{style_away} > Last week you found three blank worksheets in the bottom of her backpack. You never asked.
+{style_steady} > Most nights she does it out here while you cook, and it goes fine.
+> She gets down on the floor and takes the pencil with her.
+[DOT ground]
+DOT sad: I'm dumb, and Farmer Dale's dumb too.
+{far_dot} DOT sad: And you're just gonna get mad.
+?type She's under the kitchen table, and she says she's dumb. What do you do?
+* "You're not dumb, that's a really hard one." <validate>
+  ~ don't say that, you're so smart | you're brilliant | you're not dumb at all | I think you're really smart | you're one of the smartest kids I know
+  = empathy 2, calm 1; dot -1; +hardone, ^easy
+  DOT furious: Ms. Okafor said it was an EASY one!
+  # You were being nice, and it really is kind of hard. But her teacher told the whole class it was easy, so now it's worse.
+* "Wait, what is wrong with this farmer?" <joke>
+  ~ farmer dale sounds terrible | he has one job | who doesn't know his own chickens | what's this guy's problem
+  = calm 3, empathy 3; dot +2; +farmer, ^steady
+  [DOT point]
+  DOT annoyed: I know! He doesn't even know what color his own chickens are!
+  # A minute ago she was mad at herself. Now you're both mad at the farmer, and that's a lot easier.
+* "Okay, so just leave it blank, it's one problem." <withdraw>
+  ~ skip it | who cares, it's one question | just don't do that one | it's your homework, not mine
+  = calm 2, empathy 1; dot -1; +blank, ^away
+  DOT sad: But then Ms. Okafor's gonna know I'm dumb.
+  # It really is just one problem, and some nights that's the right call. But she wasn't worried about the chickens.
+* Get under the table with her. <stay>
+  ~ I climb under there with her | I sit on the floor | can I come in | I join her
+  = empathy 3, calm 2; dot +2; +under, ^steady
+  > You barely fit. There's a raisin on the floor down here.
+  DOT tired: He could literally just go outside and count them.
+  # She didn't need the answer yet. She needed somebody to come sit with her for a minute, and now she's not yelling.
+* "Come on up, there's only like three more after this." <lecture>
+  ~ get back in your chair | no excuses | the sooner you start the sooner it's done | come on let's just get it done
+  = limits 2, calm 0; dot -1; +hurry, ^strict
+  DOT angry: You always say that and then it takes like a hundred hours!
+  # You're not wrong, it's only three more. But she doesn't know how to do this one, so telling her to hurry doesn't help.
+--
+{hardone} > She slides the worksheet out so you can see it. There's nothing on it.
+{blank} > She slides the worksheet out. She wrote her name on it, and that's all.
+{hurry} > She doesn't come up. She just pushes the worksheet out onto the floor.
+{farmer} > She hands you the worksheet so you can see how bad he is.
+{under} > She holds the worksheet up so you can both see it.
+
+== farmer
+CALC You read it one more time. Farmer Dale has 24 chickens, and 3/4 of them are brown. How many are brown? | 18 | chickens
+right:
+  = number 3; +knows
+  > It's eighteen. Great. Now you have to not say it.
+wrong:
+  = number 0; +oops
+  > You say a number out loud, and Dot writes it down really fast. Then you check it on the back of an envelope, and it's wrong.
+  # Divide by the bottom number, then multiply by the top. 24 / 4 = 6, so one quarter is six chickens. Three quarters is 3 x 6 = 18.
+--
+{oops} YOU: Oh, wait. No, that's wrong. Cross that out.
+{oops} DOT amused: Wait, you got it wrong? But you're a grown-up!
+{knows} DOT suspicious: You know it! I can tell you know it, cause you're doing that face.
+
+== offer
+> You look at the rest of the page. Number five's the same thing, but with pigs.
+DOT pleading: Just tell me it! You just tell me, and I'll write it down, and then we're done and you can go watch your show.
+{style_easy} DOT pleading: You told me all the spelling ones!
+{style_steady} DOT pleading: And don't go, what do YOU think?
+GUT tell her | say no | give a hint | hide
+?key "Just tell me it!" she says. It's 7:30, and you know the answer. What do you say?
+* "Which part are you stuck on?" <ask>
+  ~ what part don't you get | where did you get stuck | what have you tried | what don't you understand
+  = reasoning 1, calm 1; dot -1; +whole, ^away
+  DOT angry: The WHOLE part!
+  # It's a good question if you're stuck on one part. She's been looking at it for twenty minutes, and she doesn't know what the parts are.
+* "If I tell you, you won't know how to do the next one." <honest>
+  ~ I'm not going to do it for you | how will you learn if I tell you | you have to do it yourself | what about when there's a test
+  = limits 2, candor 2; dot -1; +next, ^strict
+  DOT angry: I don't WANT to do the next one!
+  # You're right, and you said it nicely. But all she heard is that there's a next one, and you're not helping with this one.
+* "Okay, I'll do the chickens if you do the pigs." <appease>
+  ~ let's make a deal | I'll do this one and you do the next one | we can split them | okay but you're doing the next one
+  = calm 2, limits 2; dot +1; +told, +deal, ^easy
+  DOT happy: Deal!
+  > You tell her it's eighteen. She writes it down really big.
+  # That's a fair deal, and she's going to do one herself. But you only told her the answer, so she still doesn't know how you get from chickens to pigs.
+* "It's eighteen." <fix>
+  ~ okay it's 18 | fine, write eighteen | I'll tell you this one | the answer is 18
+  = calm 1, limits 0; dot +1; +told
+  [DOT write]
+  DOT happy: Eighteen! Okay, done! I love you!
+  # Nobody's yelling anymore, and it took one second. She also learned that if she stays under there long enough, you'll just tell her.
+* "One hint, and then you gotta do it." <boundary>
+  ~ I'll give you a clue and then it's you | I'll help you start | one clue, and I'm not telling you the answer | ok one hint and that's it
+  = limits 3, calm 2, empathy 2; dot +1; +hint, ^steady
+  DOT suspicious: Okay, but is it like a good hint?
+  # She knows what she's getting, and she knows you're not doing the rest for her. Now all she cares about is if it's a good one.
+--
+{told} -> pigs
+{hint} > She waits. It better be good.
+{whole} > She puts the worksheet on her face.
+{next} > She lies down flat on the floor.
+
+== hint
+{style_strict} DOT nervous: Do I have to sit here till I'm done?
+? She hasn't written anything yet. How do you get her started?
+* "Can you draw me all twenty-four chickens?" <act>
+  ~ draw a picture | sketch it out | why don't you draw them | use a drawing | get her some more paper
+  = reasoning 2, empathy 1; dot +2; +linda, ^away
+  [DOT write]
+  > It's a really good chicken. It has eyelashes. It's also ten to eight, and she's got twenty-three more to do.
+  DOT proud: This one's Brenda.
+  # Drawing it works for a lot of kids, and her teacher would like it. This is Dot, though. She's not going to do a fast chicken.
+* "It says quarters, so like how many piles is that?" <ask>
+  ~ what does quarter mean | how many groups do we need | how many parts is quarters | ok so quarters, how many piles
+  = reasoning 3, limits 2, calm 1, empathy 1; dot +2; ^steady
+  > She counts on her fingers.
+  DOT hopeful: Um, four?
+  > You want to say yes so bad, but you don't. She goes and gets the cereal so she can make piles.
+  # That's one hint, and it's a really small one. She came up with the four on her own.
+* "It's six in each pile, and three of the piles are brown." <fix>
+  ~ six times three | just add six and six and six | I've done the hard part, you finish it | it's just 6 plus 6 plus 6
+  = reasoning 1, calm 1; dot -1; +told, +bored, ^easy
+  DOT bored: So it's eighteen.
+  > She writes it down and doesn't even look at it.
+  # You did all the hard parts and left her the adding. She knows she didn't really do that one.
+* "Get in your chair, and there's no tablet this week." <escalate>
+  ~ sit there until it's finished | no screens until you fix your attitude | you're losing your tablet | go to your room and do it | you're not getting up till it's done
+  = limits 1, calm 0; dot -3; +punish, ^strict
+  DOT furious: I don't even care! I don't even like the tablet!
+  # You're tired, and it felt like she wasn't trying. But she can't do it, and now she can't do it and she's in trouble.
+* Get the box of cereal down. "Here, use these." <act>
+  ~ okay, these are the chickens | use the cereal | I get something she can move around | let's count something | let's use cereal
+  = reasoning 3, empathy 3; dot +2; ^steady
+  [show mess table]
+  > She comes out from under the table to look.
+  DOT curious: Wait, so which ones are brown?
+  YOU: You tell me.
+  # Now she's got something she can move around and count. That's a lot easier than doing it in her head.
+--
+{told} -> pigs
+{!punish} -> fox
+
+== standoff
+[DOT sit]
+[DOT armscrossed]
+> 8:10. She's back in her chair with her arms crossed. The only thing she's done is draw a mean face on Farmer Dale.
+? She's been sitting there for half an hour, and it's almost bedtime. What do you do?
+* "It's eighteen, so just write eighteen." <fix>
+  ~ it's 18, just put it down | fine, I'll tell you | the answer's eighteen | here, I'll do it
+  = limits 0, calm 2; dot +0; +told, +late, ^easy
+  [DOT write]
+  DOT tired: Okay. Eighteen.
+  # So now she sat there for half an hour, got in trouble, and got the answer anyway. She still doesn't know how you got it.
+* "You know what, that's enough, I'll write Ms. Okafor a note." <withdraw>
+  ~ let's stop here, it's bedtime | we're done, I'll email your teacher | you did enough, go to bed | I'll tell her you got stuck
+  = limits 3, calm 3, candor 1; dot +2; +note, +late, -punish, ^steady
+  DOT surprised: Wait, really? You're allowed to do that?
+  YOU: Yeah. And you still get your tablet.
+  # Nobody's learning anything anymore, so you quit. Now her teacher finds out what Dot doesn't get, instead of getting a blank.
+* "I got mad, and it didn't help, so go get the cereal." <own>
+  ~ I'm sorry I got mad, let's start over | okay, let's try something else | I shouldn't have said that about the tablet, let me help | let's do it together
+  = empathy 2, calm 2, limits 2; dot +3; +late, -punish, ^steady
+  DOT suspicious: Can I eat some of them?
+  YOU: We'll see.
+  # You didn't pretend it was working. It's really late to start over, but at least she's doing it with somebody who's not mad at her.
+* "Fine, then we can just sit here all night." <escalate>
+  ~ I've got all night | you're not moving until it's done | I can wait longer than you can | do you want to lose the weekend too
+  = limits 1, empathy 0; dot -3; ^strict
+  DOT crying: I can't do it! I told you I can't do it!
+  # You're waiting for her to give up and do it. She's not doing it because she doesn't know how, so she could sit there until Thursday.
+--
+{told} -> pigs
+{note} -> table
+{punish} -> hates
+
+== fox
+[DOT sit]
+{linda} > You get the cereal out, because Brenda's taking too long. Dot makes four piles, one chicken at a time. You go over to the sink so you're not standing right over her.
+{backed} > Dot's making four piles out of the cereal, one pig at a time. You go over to the sink so you're not standing right over her.
+{!linda & !backed} > Dot's making four piles out of the cereal, one chicken at a time. You go over to the sink so you're not standing right over her.
+> Then you hear crunching.
+?9 She's eating the cereal she's supposed to be counting. What do you do?
+* "Don't eat your homework, Dot." <escalate>
+  ~ stop that | put it back | that's not a snack | dot, seriously
+  = calm 1, limits 1; dot -1; +stopped, ^strict
+  [DOT slam]
+  DOT angry: But I'm hungry! It's one! I only ate one!
+  # It's kind of funny, and you weren't even mad. But she was doing so good, and now she's thinking about being in trouble.
+* Put another piece of cereal down by her hand. <act>
+  ~ I replace it | I add another one | I give her one more piece | just give her another one
+  = calm 3, empathy 2; dot +2; +baby, ^easy
+  DOT thoughtful: Okay, this one's the baby.
+  # It was one piece of cereal. You let it go, so she just kept counting.
+* "Wait, what happened to that one?" <ask>
+  ~ is there one missing | who ate it | how many are there now | did you just eat a chicken
+  = reasoning 3, calm 2; dot +2; +fox, ^steady
+  DOT playful: A fox got it.
+  > She gets another one out of the box and puts it in the pile.
+  # She knew she wasn't in trouble, so she fixed it herself and kept counting.
+*! Keep doing the dishes. <wait>
+  ~ I don't turn around | I leave her to it | I say nothing | just let her do it
+  = reasoning 2, calm 2, limits 2; dot +2; +alone_ok, ^steady
+  > You hear two more crunches.
+  {!backed} DOT suspicious: Wait. This pile only has three, and all the other ones have six.
+  {backed} DOT suspicious: Wait. This pile only has five, and all the other ones have eight.
+  > She thinks about it, and then she gets three more out of the box.
+  # She messed it up, and then she noticed and fixed it. All you did was wash a pan.
+--
+{fox} > She draws a fox on her worksheet, right next to the problem. He looks pretty happy.
+{baby} > She draws a really small chicken on her worksheet, right next to the problem.
+{stopped} > She counts the rest of them really quietly. She puts her hand over her mouth to show you.
+{alone_ok} > She doesn't even look over at you.
+
+== right
+(close DOT)
+{!backed} DOT anxious: Okay, so I got eighteen. Is that right? Is it eighteen?
+{backed} DOT anxious: Okay, so I got twenty-four. Is that right? Is it twenty-four?
+? "Is that right?" she says, and it is. What do you say?
+* "Yeah. You're really smart, Dot." <praise-person>
+  ~ good girl | you're a genius | I knew you were smart | you're so good at math | yes it is, you're so smart
+  = empathy 2, reasoning 0; dot +1; +smart, ^easy
+  [DOT hips]
+  DOT proud: I know! I'm like the smartest one!
+  > Then she reads the next one, and she says she doesn't really want to do that one.
+  # That made her really happy. But if getting it right means she's smart, then getting the next one wrong means she's not. So she'd rather not try it.
+* "Well, how could you check, like without asking me?" <ask>
+  ~ what do you think | how could you check | how do you know | count them and see
+  = reasoning 3, limits 3, calm 1; dot +2; +check, +mine, ^steady
+  DOT annoyed: You could just TELL me.
+  YOU: I could.
+  [DOT think]
+  {!backed} DOT proud: Um, I could just count the brown ones?
+  {backed} DOT proud: Um, I could just count the pink ones?
+  > She counts them, and she touches every single one.
+  {!backed} DOT excited: Eighteen! It is eighteen! I got it!
+  {backed} DOT excited: Twenty-four! It is twenty-four! I got it!
+  # That was a little annoying of you, and it worked. She found out she was right all on her own.
+* "Yep, okay, next one." <inform>
+  ~ yep that's right | correct, next one | yes, keep going | yes, it's right | yep, nice job
+  = calm 2, limits 2; dot +0; +yep, ^away
+  DOT tired: Okay.
+  # She asked, you told her, and it's late. That's fine. She doesn't know if you saw what she did over there, though.
+* "Yeah, and I was over at the sink the whole time." <praise-work>
+  ~ you did that by yourself | you kept going when it was hard | you figured out the piles | you made the piles, not me
+  = empathy 3, limits 2, notice 1; dot +3; +mine, ^steady
+  [DOT hips]
+  {fox} DOT proud: I know, I did it all by myself! And I drew the fox by myself.
+  {!fox} DOT proud: I know, I did it all by myself! You weren't even helping!
+  # You told her what happened, and she knows it's true. If the next one's hard, she knows she can do hard ones.
+* "See, that wasn't even that hard." <minimize>
+  ~ what was all the crying for | now was that so bad | see, easy | all that yelling over nothing
+  = limits 1, empathy 0; dot -1; +nothing, ^strict
+  DOT tired: Yes it was. It was really, really hard.
+  # You're proud of her, and you meant it in a nice way. But it was hard for her, and you just told her it wasn't.
+--
+{late} -> table
+{told} -> table
+{mine} -> ducks
+-> table
+
+== pigs
+{late} > Then she looks at the next one, and all of a sudden she's in a much better mood.
+{!late & !bored} > She comes out from under the table with her worksheet, and she's in a great mood.
+{!late & bored} > She comes out from under the table with her worksheet. She's figured out how this works.
+[DOT stand]
+DOT happy: Okay! Number five! Farmer Dale has thirty-two pigs, and three quarters of them are pink.
+{deal} DOT nervous: And I said I'd do the pigs. But I don't know how to do the pigs.
+? She's got her pencil ready, and she's looking at you. What do you say?
+* "Okay, last one, and then you're doing the rest." <appease>
+  ~ just this one more | okay but then you're on your own | this is the last time | ok but this is the last one for real
+  = limits 1, empathy 1; dot +0; +did, ^easy
+  DOT calm: Deal.
+  > You tell her it's twenty-four. She's already reading you number six.
+  # You really meant that. But you already told her the last one, so she's figuring you'll tell her the next one too.
+* "Nope, no more answers, so go get the cereal." <boundary>
+  ~ no more answers | your turn now | I'm not doing this one | I shouldn't have told you the last one
+  = limits 3, calm 2, reasoning 1; dot +0; +backed, ^steady
+  DOT angry: But you told me the chicken one! That's not fair, you can't just stop!
+  YOU: Yeah, I did. So you do the pigs. We'll use cereal, and I'll help you start.
+  # She's right, and you still get to change your mind. It's a lot easier to stop after one than after all four.
+{late} * "You know what, that's enough, I'll write Ms. Okafor a note." <withdraw>
+  ~ let's stop here, it's bedtime | we're done, I'll email your teacher | you did enough, go to bed | I'll tell her you got stuck
+  = limits 3, calm 3, candor 1; dot +2; +note, ^steady
+  DOT surprised: Wait, really? You're allowed to do that?
+  # It's bedtime, and nobody's learning anything anymore. Now her teacher finds out what Dot doesn't get, instead of getting a page of your answers.
+* "Twenty-four." <fix>
+  ~ okay, 24 | write down twenty-four | I'll just do this one too | it's 24
+  = calm 1, limits 0; dot +0; +did
+  [DOT write]
+  DOT happy: Twenty-four! We're going so fast!
+  # It's going great. But you're the one doing the math now, and she's just writing it down.
+* "I helped you with that one, so this one's yours." <withdraw>
+  ~ you're on your own now | I'm going to go sit down | that's enough help for one night | figure out the rest yourself | I already helped you
+  = limits 2, empathy 0; dot -2; +alone, ^away
+  DOT sad: But you didn't help me, you just told me it.
+  # She's right, and that's kind of the whole problem. You gave her the answer and not the way to get it, so she can't do the next one.
+--
+{did} -> eight
+{alone} -> table
+{note} -> table
+-> fox
+
+== ducks
+[music light]
+> 8:05. Number six is about ducks. She doesn't ask you for anything. She just goes and gets the cereal.
+{check} DOT stern: Don't tell me if it's right. I'm gonna count them.
+{!check & !oops} DOT stern: And don't do the face.
+{oops} DOT calm: You can do one too, if you want. But you gotta use the cereal, cause you got the last one wrong.
+{under} > She does number seven back under the table. She says it's better down there.
+{style_away} DOT hopeful: Are you gonna be here for homework tomorrow too?
+{fox & linda} LATER: On Friday she gets it back with a star on it and a note from her teacher. "Great job! Is Brenda okay?"
+{fox & !linda} LATER: On Friday she gets it back with a star on it and a note from her teacher. "Great job! What's the fox doing?"
+{linda & !fox} LATER: On Friday she gets it back with a star on it and a note from her teacher. "Great job! Who's Brenda?"
+{!fox & !linda} LATER: On Friday she gets it back with a star on it. There's milk on the worksheet, and three crumbs, and nobody asks.
+END She did it herself
+
+== table
+{note} > You write the note, and she makes you put that she did try. Then she signs it too.
+{late & !note} > It's almost nine, and you're finally done. You're both really tired.
+{alone} > It's 8:20, and she says she's done. You look it over, and she wrote eighteen for every single one.
+{!late & !alone} > It's 8:20, and you're finally done. You're both really tired.
+{smart} > She left one of them blank. She says she forgot.
+{yep} > She checked with you after every one. "Is that right? Is that right?"
+{nothing} > She did the last one with her back to you.
+[DOT slump]
+{!alone & !backed & !note} DOT tired: Can I just eat the chickens now?
+{backed} DOT tired: Can I just eat the pigs now?
+{note} LATER: Ms. Okafor writes back that half the class got stuck on that one. On Monday they all do it again with blocks.
+{note} END You wrote her teacher a note
+{under} LATER: On Monday it's a problem about sheep, and she goes right back under the table. This time you don't say anything first. You just get down there with her.
+{!under} LATER: On Monday it's a problem about sheep, and she goes right back under the table. This time you get down there with her. There's a raisin on the floor.
+END You got through it
+
+== eight
+[remember you_did_it]
+{!late} > By 7:45 you've done the pigs, the ducks, and the goats. She wrote all of it down.
+{late} > By 8:30 you've done the pigs, the ducks, and the goats. She wrote all of it down.
+{punish} > Nobody says anything else about the tablet.
+[DOT clap]
+DOT happy: We're so good at this!
+LATER: On Friday she gets it back with a star on it and a note from her teacher. "Great job! Did you do this all by yourself?"
+END You did her homework
+
+== hates
+[remember hates_math]
+[DOT sit]
+[DOT headdown]
+> It's 9:15. She fell asleep with her face on the worksheet. All she's got for number four is Farmer Dale's mean face.
+LATER: On Monday she tells Ms. Okafor she hates math. In September it was her favorite. Her tablet's still on top of the fridge, and nobody can remember what day she gets it back.
+END She says she hates math now

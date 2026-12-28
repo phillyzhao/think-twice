@@ -1,0 +1,118 @@
+title: Are You Mad?
+id: quick-are-you-mad
+region: brainstem
+role: parent
+level: 1
+minutes: 2
+quick: yes
+skills: calm, notice, candor, limits
+cast: dot
+set: kitchen, evening
+notes: none
+logline: Your seven-year-old wants to know if you're mad. She's got a reason for asking.
+before: You got a bad email from your boss at five o'clock, and you can't stop thinking about it. Dot's your daughter. It's been really quiet upstairs for the last half hour.
+goal: You want to keep it together, and you want Dot to keep telling you things.
+caution: Taking the tablet away can feel right in the moment. But when telling you costs kids something, they mostly get better at not telling you. A small job and a calm voice usually work better. You can still take it in here, and you'll see where it goes.
+strict: You lean strict, so you might go straight to what she loses. She came and told you by herself. Let that count for something.
+easy: You lean easygoing, so you might say it's fine when it isn't. You can be a little mad and still be nice to her.
+away: You lean hands-off, so it's easy to wave her away tonight. Stop for a second and look at her. She came in here for a reason.
+steady: You're usually the calm one, and tonight you've got less of it than normal. Give her one small job. The talk can wait.
+principle: Give her a job first
+why: Little kids check your face before they tell you something. If telling you goes okay, they'll do it again. The American Academy of Pediatrics says yelling and shaming barely work even in the short run (AAP, 2018).
+takeaway: She told you herself. You want that a lot more than you want a dry phone.
+mission: Next time a kid tells you they broke something, say "okay, help me fix it" before you say anything else.
+ifthen: When a kid tells me they broke something | I'll give them a job before I say anything else
+---
+
+== start
+SPARE DOT
+rude hurt: That's not a nice word!
+huh confused: What does that mean?
+nice nervous: Okay, but are you mad, though?
+ask confused: I don't know. Maybe?
+joke annoyed: That's not even funny.
+off confused: But that's not what I said!
+quiet nervous: Hello? Are you thinking?
+--
+DOT nervous: Are you mad?
+{did_the_rest_of_the_week} DOT nervous: Like juice mad, or just like regular mad?
+> You've been slamming cabinets since you got home. It's a work thing. It's got nothing to do with her. The whole front of her shirt's wet.
+{style_strict} > The last time she broke something, she lost the tablet for a week.
+{style_easy} > She asks you this a lot. You always say no, even when you are.
+{style_away} > You didn't even know she was in here.
+{style_steady} > You told her once that she can always ask you that.
+? Dot's seven, and she's not coming any closer. What do you tell her?
+* "At my boss, not you." <honest>
+  ~ yeah, but at my boss | I'm mad at work, not at you | a little, but it's not about you | I got a bad email, it's not about you
+  = candor 3, calm 2, notice 0; dot +1; +later, ^steady
+  DOT sad: Oh, okay. I'll just tell you tomorrow, then.
+  # That's true, and it's good for her to hear. But she's soaking wet, and she came in here to tell you something. Now it sounds like a bad night for it.
+* "Why are you standing way over there?" <ask>
+  ~ come here, sweetie | you can come closer | why won't you come in | are you scared of me
+  = notice 2, calm 1, candor 0; dot +0; +stopped, ^easy
+  DOT nervous: Cause you keep hitting the cabinets.
+  # You noticed she's staying away from you, and now you know why. But that's not what she came in here for. Her shirt's soaking wet.
+* "Why's your shirt all wet?" <ask>
+  ~ why are you wet | what happened to your shirt | how come you're soaking
+  = notice 3, calm 2, candor 1; dot +2; ^steady
+  DOT nervous: Um, that's kind of what I was gonna tell you.
+  # You didn't even answer her question. But you looked at her, and that made it a lot easier to say.
+* "What'd you spill?" <interrogate>
+  ~ what'd you do | uh oh, what happened | what did you break | should I be mad about something
+  = notice 1, calm 0, candor 0; dot -2; +scared, ^strict
+  DOT afraid: Nothing! I didn't even say anything!
+  # It's a pretty good guess, and it's wrong. Now she has to figure out if it's safe to tell you the real thing, and it doesn't sound safe.
+--
+{scared} > She lasts about three seconds.
+{stopped} > So you stop. She comes in about two steps.
+{later} > She gets as far as the door, and then she comes back.
+DOT nervous: Your phone was really dirty, so, um, I washed it.
+DOT hopeful: It's soaking right now.
+> It's at the bottom of the sink. You thought all that soap was for the dishes.
+{style_strict} DOT afraid: Don't take my tablet, okay?
+?key She's looking up at you, and she's still dripping on the floor. What do you say?
+* "Thank you for telling me." <validate>
+  ~ I'm glad you told me | thanks for being honest | it's okay, you were just trying to help | don't worry about it, honey
+  = calm 2, limits 0, candor 1; dot +1; +fine, ^easy
+  DOT proud: You're welcome! I can do the laptop, too!
+  # That's a great thing to say to a kid who's confessing. She wasn't, though. She thinks she did you a favor, and your phone's still in the sink.
+* "It's okay. Go get me a towel, quick." <act>
+  ~ go get a towel | okay, towel, quick | help me dry it | run and get me something to dry it with
+  = calm 2, limits 2, notice 2; dot +2; +team, ^steady
+  > She runs. She comes back with the good towels, the ones nobody's allowed to touch.
+  # It was still under water, so that came first. You didn't yell, and she got to help. You can talk about asking when it's dry.
+* "Go get me the big bag of rice." <fix>
+  ~ put it in rice | get the rice | where's the rice | we need a bag of rice
+  = calm 2, limits 0, notice 1; dot +1
+  > She runs. She comes back with the rice, and she pours the whole bag in the sink.
+  # You stayed calm, and she got to help. But your phone was still under water, and rice doesn't really do anything for a phone anyway.
+* "Give me two minutes, and then we'll talk." <withdraw>
+  ~ I need a minute | I have to go cool off | I'll be right back | go upstairs for a minute
+  = calm 2, limits 1, candor 0; dot -1; ^away
+  > You go out on the porch and breathe. When you come back in, she's still standing there, and your phone's still in the sink.
+  # Two minutes on the porch beats yelling. But your phone was under water for both of them, and she didn't know if she was in trouble.
+* "No tablet till Sunday." <escalate>
+  ~ no tablet for a week | you're in big trouble | go to your room, you're grounded | you can't just take people's stuff
+  = calm 0, limits 1, candor 1; dot -3; ^strict
+  DOT crying: But I was trying to be nice!
+  # She does need to know you don't wash phones. But she told you herself, and telling you just cost her the tablet. That's the part she'll remember.
+--
+{team & scared} -> bedtime
+{team} -> cals
+
+== tub
+> Ten minutes later you hear your son Cal upstairs. "Has anybody seen my phone?"
+{fine} DOT proud: You're welcome, Cal!
+{!fine} > Dot looks at the floor. She doesn't say anything.
+END Cal's was in the bathtub
+
+== cals
+DOT nervous: Um, so I kind of did Cal's, too.
+> Cal's her big brother. His is in the bathtub. You get there just in time.
+END She told you about Cal's, too
+
+== bedtime
+> At eight o'clock she comes back down in her pajamas.
+DOT nervous: If I tell you something, can you, like, not be mad?
+> It's her brother Cal's phone. It's been in the bathtub since five.
+END She waited till bedtime to tell you

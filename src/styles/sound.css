@@ -1,0 +1,5 @@
+/* What just made a sound, for people who can't hear it. It sits above the subtitles and never pushes them around. */
+.soundcap{zoom:var(--z,1)}.soundcap:empty{display:none}
+.soundcap p{font:500 clamp(16px,1.35vw,21px)/1.3 var(--u);color:var(--ac);text-align:center;text-shadow:0 1px 10px #000,0 0 3px rgba(0,0,0,.8);animation:in .16s both;transition:opacity .35s}
+.soundcap p::before{content:"[ "}.soundcap p::after{content:" ]"}
+.soundcap .out{opacity:0}

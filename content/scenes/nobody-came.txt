@@ -1,0 +1,333 @@
+title: Nobody Came
+id: nobody-came
+region: faces
+role: parent
+level: 2
+minutes: 6
+skills: notice, empathy, candor, courage
+cast: dot
+set: backyard, day
+notes: A child whose birthday party has no guests.
+whatif: In this one, it's back in May, and Dot's turning seven.
+logline: It's your daughter's birthday party. It started forty minutes ago, and not one kid has shown up.
+before: You invited eleven kids from Dot's class. Four parents texted back "maybe," and the other seven never answered. You figured nobody RSVPs anymore, and they'd all just show up. You didn't say anything to Dot about it.
+goal: You want her to get through today without thinking there's something wrong with her.
+strict: You lean strict, so you might want to get the day back on schedule, or work on whatever made the other kids not come. That can wait till Monday. Today she mostly needs somebody to stand there with her.
+easy: You lean easygoing, so you'll want to cheer her up right away. Let her be sad for a few minutes first. She'll let you know when she's ready for the fun part.
+away: You lean hands-off, so you'll probably want to start cleaning up and get this day over with. Try to stay out there with her a little longer than you want to.
+steady: You're usually pretty honest with her. The hard part today is that you kind of saw this coming and you didn't tell her. She's going to ask you about it.
+principle: Be sad with her first
+why: When you cheer somebody up too fast, it kind of tells them they're not supposed to feel that way. Kids tend to get through a letdown faster when somebody sits there with them first.
+takeaway: You couldn't make anybody come. You could stay out there with her, though.
+mission: When somebody's let down today, give it five minutes before you suggest anything.
+ifthen: When someone I love is let down | I'll go sit with them before I try to fix it
+---
+
+== start
+SPARE DOT
+rude crying: You can't say that at my party!
+huh confused: What? Is that a party game?
+nice sad: Thanks. What time is it?
+ask confused: I don't know. Nobody told me.
+joke annoyed: That's not funny. It's my birthday.
+off confused: That's not on the list.
+quiet nervous: {Parent}? What are you thinking about?
+--
+(wide)
+[DOT stand]
+[show phone table]
+[show cake table]
+[show balloons back]
+[show clipboard hand DOT]
+[show bag wall]
+DOT calm: What time is it now?
+YOU: It's two-forty.
+DOT hopeful: Maybe they're all stuck behind a train. Cause one time we got stuck behind a train, remember?
+> She's been standing at the gate with a clipboard since two o'clock. She drew a box next to every name, so she can check people in. The cake's not till three. Your phone lights up on the table, and then it goes dark again.
+{style_strict} > You had it all planned out. Games at 2:15, cake at three. It's taped to the fridge.
+{style_easy} > You've been telling her all week that it's gonna be the best one ever.
+{style_away} > You were going to text everybody again last week. You never got around to it.
+{style_steady} > You almost told her last night that nobody had really said yes. You couldn't do it.
+LOOK 2 Does she know yet? What tells you she's starting to figure it out?
+* Your phone just lit up on the table. @phone
+  = +phone
+  # That's three texts now. Her best friend Nora's sick. One mom thought it was next Saturday. One just says "so sorry!!" So now you know. Dot doesn't.
+* She asked you, "What time is it now?" ! @said
+  = notice 3
+  # Now. So it's not the first time she's asked.
+* She hasn't left her spot since two o'clock. @body
+  # That's somebody who still thinks they're coming.
+* She said they could be stuck behind a train. ! @said
+  = notice 3
+  # You never said anything about a train. She's already looking for a reason.
+* She won't put that clipboard down. @clipboard
+  # She's still checking people in. She takes it really seriously.
+* There's only one present out here. @balloons
+  # It's sad to look at. But that's just what the balloons are tied to, so they don't fly away.
+--
+? "Maybe they're all stuck behind a train," she says. It's 2:40, and nobody's here. What do you do?
+* Get your phone and call a couple of the moms. <fix>
+  ~ I'll text the parents | I'll find out where they are | let me see what's going on | I'll make some calls
+  = courage 2, notice 1; dot +0; +calledmoms, ^strict
+  > You get two voicemails. The third mom picks up. "Oh my god," she says, really loud. "Was that today?"
+  DOT confused: She didn't know it was today?
+  # You were trying to fix it, and it could've worked. But Dot was standing right next to you, and that phone's really loud.
+* Go stand at the gate with her. <stay>
+  ~ I wait with her | I just keep her company | I go over there and stand with her | i just go stand with her
+  = empathy 3, calm 2, notice 1; dot +2; +stood, ^steady
+  > A car comes. It's not them. A truck comes. It's not them.
+  DOT thoughtful: Okay, you look that way, and I'm gonna look this way.
+  # It doesn't fix anything, and that's okay. At least now she's not waiting all by herself.
+* "The traffic's really bad on Saturdays." <lie>
+  ~ they'll be here soon | just a few more minutes | maybe there's traffic | someone's bound to come | I'm sure they're on their way
+  = empathy 2, candor 0; dot +0; +ontheway, ^easy
+  DOT hopeful: Okay. I'm just gonna wait like ten more minutes.
+  > She doesn't move from the gate.
+  # That made her feel better for now. But she's gonna spend the next ten minutes standing at that gate.
+* "I don't think they're coming, bug." <honest>
+  ~ I think it's just us | nobody's coming, I'm sorry | I don't think anyone is going to come | i don't think anybody's coming
+  = candor 3, empathy 2, courage 2; dot +1; +early, ^steady
+  > She keeps looking down the street.
+  DOT sad: Like none of them?
+  YOU: I don't think so, baby.
+  # She'd pretty much figured it out already. That's a really hard thing to say to somebody holding a clipboard, and you said it.
+* Put the donkey up on the fence and hand her a tail. <invite>
+  ~ let's have fun anyway | who needs them | come on, pin the tail, let's go | let's do the first game now | let's start the games
+  = calm 2, empathy 0; dot -1; +games, ^away
+  [DOT shakehead]
+  DOT confused: No, we can't start yet! Nobody's even here!
+  # You wanted to get her away from that gate. But she's not sad yet. She's still waiting for people.
+--
+
+== asked
+{calledmoms} > It's 3:05. Two more moms called back, and they're both really, really sorry.
+{stood} > It's 3:05. You've seen nineteen cars. She's been counting.
+{early} [DOT ground]
+{early} > It's 3:05. She's still at the gate, but she's sitting down now.
+{ontheway} > It's 3:05. That was more like twenty-five minutes. All the ice in the cooler melted.
+{games} > It's 3:05. The donkey's up on the fence, and nobody's pinned anything on it.
+{ontheway} DOT sad: You said it was traffic.
+{style_strict} DOT nervous: We're supposed to be doing the cake right now. It's on the thing on the fridge.
+{style_easy} DOT sad: You said it was gonna be the best party ever.
+{style_away} DOT suspicious: Did you forget to send the invitations?
+{style_away} YOU: No. I sent them.
+(close DOT)
+DOT nervous: When you invited them, did they say yes?
+{style_steady} DOT nervous: You have to tell me for real.
+GUT yes | kind of | no | who wants cake
+?key "When you invited them, did they say yes?" she says. Four of them said maybe, and the rest never answered. What do you tell her?
+* "They were all so excited, something must've come up." <lie>
+  ~ I'm sure they wanted to | they must have forgotten | there must be a mix-up | yes, but something came up
+  = empathy 2, candor 0; dot +1; +excited, ^easy
+  DOT suspicious: Like for every single one of them?
+  > You tell her you don't know what happened. She writes that down.
+  # You'd say pretty much anything right now to make this better. But she has a list, and it's got everybody's name on it.
+* "Well, four of them said maybe." <inform>
+  ~ a few people said maybe | some of them said maybe | they said they'd try | not exactly
+  = candor 2, calm 2; dot +0; ^away
+  DOT thoughtful: How many said yes, though?
+  > You don't say anything.
+  DOT sad: So zero.
+  # That's all true. But she asked if they said yes, so she had to get to the no by herself.
+* "Some people are so rude." <blame>
+  ~ their loss | they're not real friends | that's so rude of them | forget them
+  = candor 1, courage 0; dot -1; +trashed, ^strict
+  DOT confused: But Priya's mom's nice. She does the crosswalk.
+  # You're mad for her, and that makes sense. But she still has to go sit with these kids on Monday, and she remembers what you say.
+* "No, nobody did, and I kinda knew." <honest>
+  ~ no, nobody did, and I should've told you | no, and I knew | I knew this might happen, I'm sorry | I should have warned you | no they didn't, i should've told you
+  = candor 3, repair 3, courage 2; dot +0; +owned, ^steady
+  [DOT armscrossed]
+  DOT hurt: You knew? You knew and you didn't even tell me?
+  {style_steady} DOT hurt: You always tell me stuff.
+  > She doesn't say anything for a while.
+  DOT sad: I did all those boxes for no reason.
+  # She's mad, and she gets to be. It's a terrible thing to hear at your own party. But now she heard it from you, and not from Priya on Monday.
+* "Can we do your cake first, and then I'll tell you?" <deflect>
+  ~ let's talk about it after cake | not right now, okay | I'll tell you later, I promise | let's have cake and then we'll talk
+  = calm 2, empathy 1, candor 1; dot -1; +later
+  DOT sad: That means no.
+  # You were trying to give her ten more minutes of birthday. She's good at this, though. Nobody says "cake first" when it's a yes.
+--
+
+== bossy
+{owned} [DOT write]
+{owned} > She wants to see your phone. She reads every single text. Nora has a fever, so she writes SICK next to Nora's name. Then she gets to Priya, a girl in her class, and she crosses that one out really hard.
+{!owned & phone} > You tell her that her best friend Nora has a fever. She writes SICK next to Nora's name. Then she gets to Priya, a girl in her class, and she crosses that one out really hard.
+{!owned & !phone} > She starts going down her list. When she gets to Priya, a girl in her class, she crosses that one out really hard.
+DOT angry: Priya says I'm bossy! And I'm not even bossy, I just know how the games go!
+?type "I'm not even bossy," she says. She's holding a clipboard. What do you say?
+* "This really stinks." <validate>
+  ~ this sucks | this is so unfair | yeah, it hurts | I'm so sad for you | ugh I know, it's awful
+  = empathy 3, candor 2; dot +2; +stinks, ^steady
+  [DOT cry]
+  DOT crying: It does! It stinks so bad! And I waited the whole time!
+  # It does stink. Somebody finally said it, so she can quit holding it in and just cry about it.
+* "They called me that in second grade, and they were just jealous." <comfort>
+  ~ don't listen to her | you're wonderful | there's nothing wrong with you | you're not bossy, you're a leader | I think priya's just jealous
+  = empathy 2, candor 0; dot +0; +jealous, ^easy
+  DOT suspicious: Priya's not jealous, she has a pool.
+  # You were sticking up for her. But she knows Priya, and she knows that's not it.
+* "Maybe let the other kids pick the game sometimes." <fix>
+  ~ maybe let other people choose sometimes | she might have a point | you could try sharing the rules | we could work on that
+  = candor 1, empathy 0; dot -3; +calledbossy, ^strict
+  DOT crying: You can't say that! It's my birthday!
+  # That's not bad advice, and you can talk about it some other day. If you say it today, she's gonna think that's why nobody came.
+* "I mean, you are kinda bossy, but so am I." <disclose>
+  ~ you're a little bossy, and I love it | yeah you are, you get it from me | you're bossy and so am I | me too, ask anybody
+  = candor 3, empathy 3; dot +2; +bossytoo, ^steady
+  DOT hurt: You can't say that! It's my birthday!
+  YOU: I'm way worse. Ask Dev.
+  DOT thoughtful: But Dev likes you.
+  # You didn't tell her it's not true, because it kind of is. You told her somebody can be that and still have friends. Dev's had to put up with you since eighth grade.
+* "Wait, what happened with Priya?" <ask>
+  ~ when did she say that | tell me about priya | did you two have a fight | what did priya say
+  = empathy 2, notice 2; dot +1; +priya, ^steady
+  DOT sad: I told her she was doing it wrong. But she was, she was doing it wrong!
+  # She told you the whole thing, and she kind of heard herself say it. You can talk about it some other day.
+--
+{jealous} > She draws a little pool next to Priya's name.
+{priya} > She looks at Priya's name for a while, and she erases some of the line.
+{bossytoo} > Dev's your oldest friend. She looks at you like she's checking.
+{stinks} > She cries for a while. Then she wipes her nose on the clipboard.
+{calledbossy} [show clipboard floor]
+{calledbossy} > She puts the clipboard down on the grass, face down.
+
+== octopus
+[DOT stand]
+> It's 3:20, and the sun's on the cake now. You were up till one in the morning making that octopus, and one of the legs is starting to slide off.
+(wide)
+[DOT point]
+DOT shocked: {Parent}! His leg! His leg's coming off!
+?8 The octopus's leg is about to fall in the grass, and Dot's standing right next to it. What do you do?
+* "Quick, Dot, you get it!" <invite>
+  ~ quick, help me | use the clipboard | you get it
+  = courage 2, empathy 3, notice 1; dot +3; +leg, +hero, ^steady
+  [show clipboard hand DOT]
+  > She runs over and shoves the clipboard under it. The leg lands right on her list.
+  [DOT jump]
+  DOT excited: I got him! I got him, I got him!
+  # All day she's just had to stand there and wait. This was something she could actually do, and she did it.
+* "Don't move, I got it!" <fix>
+  ~ leave it to me | stay there | don't move, I'll do it | don't touch it i got it
+  = courage 1, empathy 0; dot -1; +dropped, ^strict
+  > You don't get there in time.
+  DOT sad: I was right there. I could've got it.
+  # She was closer than you were. And it would've been really nice for her to be the one who caught it.
+* Dive for it. <act>
+  ~ I catch it | I grab the leg | I throw myself under it | i dive for it
+  = courage 3, empathy 2; dot +2; +leg, +frosting
+  > You catch it. You're on the ground under the table, with frosting all the way up your arm.
+  [DOT laugh]
+  DOT amused: Oh my gosh, it's in your hair! It's all in your hair!
+  # You look ridiculous. That's the first time she's laughed all day.
+*! Watch it fall. <wait>
+  ~ I let it fall | I do nothing | I just stare | it's too late, i just watch
+  = calm 2, courage 0; dot +1; +ants, ^away
+  > It lands in the grass, and there are ants on it right away.
+  DOT thoughtful: Well, the ants came to my party.
+  # You can't tell if she meant that to be funny. You both laugh a little, though.
+--
+
+== guest
+[music tender]
+{hero} > It's almost four. She licks the list clean and looks at all the party bags.
+{frosting} > It's almost four. You've still got blue in your hair. She looks at all the party bags.
+{ants} > It's almost four. The ants are doing great. She looks at all the party bags.
+{dropped} > It's almost four. Nobody's said anything about the leg. She looks at all the party bags.
+{later} DOT nervous: Okay, we did cake. Now tell me.
+{later} > So you tell her. Four maybes, and nobody said yes.
+{later} DOT sad: I knew it when you said cake.
+{trashed} DOT sad: I'm not sitting with them on Monday, cause their moms are rude.
+[DOT hips]
+DOT hopeful: You could be a guest. But you have to go out and come in the gate.
+{calledbossy} DOT stern: And you can't say I'm bossy.
+? "You could be a guest," she says, "but you have to go out and come in the gate." What do you do?
+* "Get your suit. We're going to the water park." <fix>
+  ~ let's go somewhere better | ice cream, right now | I'll take you anywhere | what if we went to the water park
+  = empathy 1, notice 0; dot -2; ^easy
+  [DOT headdown]
+  DOT sad: But my party's here.
+  > So you don't go anywhere. After a while you both just start picking things up.
+  # You want so bad to make it better. But she doesn't want to go do something else. She wants this one.
+* Go out the gate and close it behind you. <comply>
+  ~ I go out, close the gate, and knock on it | I ring the bell | knock knock | I'm here for the party | go out and come back in
+  = empathy 3, courage 2, notice 1; dot +3; +came, ^steady
+  > You wait a second. Then you knock on it.
+  [sound knock]
+  [show clipboard hand DOT]
+  DOT stern: Okay, what's your name?
+  [DOT write]
+  > You tell her. You're not on the list, so she writes you in at the bottom. She draws a box, and then she checks it off.
+  # She's been waiting all day to check somebody off. You let her do it her way, with the gate and the list and everything.
+* Get some cake and sit down in the grass with her. <comfort>
+  ~ let's have some cake | let's clean up | let's call it a day | come here, let's sit for a while | should we go inside
+  = calm 2, empathy 0; dot -1; ^away
+  > You both have some octopus. She doesn't say anything about the gate again.
+  DOT numb: I'll do the bags, cause they go in order.
+  # It's been a really long day, and cake's a nice idea. But she had one more idea of her own, and it kind of just went by.
+* "Can Mirela from next door be a guest, too?" <invite>
+  ~ should I call the neighbors | we could invite some grown-ups | want me to ask mirela | want me to call dev
+  = empathy 2, perspective 2, notice 1; dot +2; +neighbors, ^steady
+  DOT thoughtful: Does Mirela know how to play pin the tail?
+  YOU: Yeah, but she cheats.
+  DOT calm: Okay, well, I'm gonna watch her.
+  # You asked her before you called anybody. So it's still her party, and she's the one inviting them.
+--
+{excited} -> monday
+{trashed} -> monday
+{!came & !neighbors} -> garage
+{neighbors} -> old
+{calledbossy} -> polite
+
+== ticked
+[music hopeful]
+> She gives you a party bag and shows you where to stand. You play pin the tail, and you're terrible at it.
+{leg} > She sticks the octopus's leg back on with a toothpick. She says he had to have surgery.
+{!leg} > The octopus only has seven legs now. She says he's fine.
+[DOT clap]
+DOT happy: You can come next year too, but you have to be on time!
+{owned} LATER: On Monday Priya asks her how it was. She says nobody said yes, but one person came anyway, and it was pretty good.
+{!owned} LATER: On Monday she takes the party bags to school, and she goes down her list and hands them out. Priya gets one, too.
+END She put you on the list
+
+== polite
+> She gives you a party bag. She asks if you want to pick the game. She asks if you want to go first.
+> You pin the tail on the donkey's ear.
+[DOT nod]
+DOT neutral: That's good. You can do it however you want.
+LATER: She lets you pick the music, too. She doesn't tell you you're doing it wrong, and you're doing it really wrong.
+END She let you pick everything
+
+== old
+[music hopeful]
+> Mirela from next door comes in the gate in her good shoes. She brought cookies. Your friend Dev got a present at the gas station, and it's an ice scraper.
+{calledbossy} [show clipboard hand DOT]
+DOT stern: Okay, what's your name? And what's your name?
+> They're not on the list, so she writes them both in and checks them off. Mirela peeks under the blindfold. She's seventy-eight, so everybody lets it go.
+{calledbossy} DOT nervous: You guys can pick the game, if you want.
+{bossytoo} DOT suspicious: Is it true that {Parent}'s bossy?
+{bossytoo} > "Oh, my god," Dev says. "Yes."
+LATER: On Monday her teacher asks her how her party was. She says two people came, and they were both really old. She's got the ice scraper in her backpack.
+END Two people came
+
+== garage
+> You put the party bags in the garage. The sign's still up.
+DOT neutral: Can we take the sign down now?
+LATER: You find the clipboard a while after that, behind the party bags. She'd already written your name at the bottom, with a box next to it. It's not checked.
+END Nobody got a party bag
+
+== monday
+{came} > She writes you in on the list, and you play pin the tail. It turns into a pretty good party. Then it's Monday.
+{neighbors} > Mirela comes over in her good shoes, and Dev brings an ice scraper. It turns into a pretty good party. Then it's Monday.
+{!came & !neighbors} > You put all the party bags in the garage. Then it's Monday.
+[set car day]
+[DOT sit]
+[show clipboard hand DOT]
+> You pick her up from school. She's got the clipboard on her lap.
+{excited} DOT neutral: So I asked them. And Priya said her mom said maybe, and Owen's mom forgot, and nobody said they were excited.
+{excited} DOT hurt: You said they were all so excited.
+{trashed} DOT neutral: I told Priya you said her mom's rude. And she told her mom, and her mom was at the crosswalk.
+{excited} LATER: For a while after that, when you tell her something, she goes and asks Cal if it's true.
+{trashed} LATER: Priya's mom does the crosswalk every single morning. You start dropping Dot off on the other side of the school.
+END Then it was Monday

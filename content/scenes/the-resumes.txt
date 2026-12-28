@@ -1,0 +1,359 @@
+title: The Résumés
+id: the-resumes
+region: occipital
+role: boss
+level: 2
+minutes: 6
+skills: judgment, reasoning, notice, candor
+cast: bram, woman(Patrice: gray glasses)
+set: office, evening
+notes: none
+whatif: In this one, you run a small office, and Bram works for you.
+logline: You've got two résumés that say pretty much the same thing. You already like one of them better, and you can't say why.
+before: You need somebody to run the supply room. The last person you and Bram picked seemed great. You both really liked him, and he was gone in four months. This time ninety-one people applied, and you gave each of them about ten seconds.
+goal: You want to find the person who's actually good at this, and you want to be fair about it.
+principle: Cover up the names
+why: Quick fixes for bias wear off in a few days (Lai, 2016), so don't count on just trying harder. Change how you do it. Hide the stuff that shouldn't matter, and don't do it alone, because the thing you can't see is usually your own. The person next to you can see it just fine.
+takeaway: You caught his. He caught yours.
+mission: Next time you like one option better, write down why. Then ask somebody else to read it and tell you what's missing.
+ifthen: When I like one person better | I'll check if the other one has the same thing
+---
+
+== start
+[BRAM sit]
+[show papers table]
+SPARE BRAM
+rude hurt: Okay, wow. I've been here since eight.
+huh confused: Huh? Sorry, my eyes hurt.
+nice happy: Aw, thanks. You're doing great, too.
+ask thoughtful: Um, it probably says it on there somewhere.
+joke amused: Ha! Put that on a sticky note.
+off confused: Wait, are we still doing résumés?
+quiet nervous: What? What'd I say?
+--
+BRAM tired: Okay, so there's one interview spot left. It's either Greg Hanlon or Jamal Whitfield.
+> It's ten to seven, and you two have been going through these since lunch. You put a sticky note on each one. Greg's says "solid." Jamal's says "ask about gap."
+BRAM neutral: I'm leaning Greg. What do you think?
+? There's one spot left, and it's between those two. What do you tell Bram?
+* "What does Greg have that Jamal doesn't?" <ask>
+  ~ why greg | what makes greg better | what's the difference between them | ok but why him
+  = judgment 3, reasoning 2; bram +0
+  BRAM thoughtful: I don't know, he just seems... like, reliable?
+  > It doesn't say that anywhere on Greg's résumé.
+  # He picked first, and then he went looking for a reason. You kind of did, too. You just asked about it.
+* "Yeah, Greg. He looks solid." <comply>
+  ~ go with greg | greg feels right | I like greg too | greg for sure
+  = candor 1, judgment 0; bram +1; +greg
+  BRAM happy: Solid! Yes, that's exactly the word.
+  # You both said "solid," and neither of you could point to where it says that on the page.
+* "Jamal. I put a question on his, so let's ask it." <inform>
+  ~ let's hear about the gap | jamal, I wanna know about the gap | bring jamal in and ask him | I say we give jamal a chance
+  = candor 1, judgment 2; bram +0; +jamal, +called
+  BRAM warm: Sure, yeah! And, you know, it'd be good for us to have, like...
+  > He waves his hand around and doesn't finish. He means somebody who's not white.
+  # That's a real reason to talk to somebody. But you only wrote a question on one of them, and you haven't asked yourself why.
+* "They look the same to me. Let's flip a coin." <joke>
+  ~ flip a coin | it doesn't matter, either one | they're basically identical | idk just flip for it
+  = reasoning 3, judgment 2, candor 1; bram +0; +coin, +called
+  > It's tails, so that's Jamal. Bram looks at the coin for a second.
+  BRAM neutral: Best of three?
+  # That told you more than asking him would have. If they were really the same to him, he wouldn't need to flip it again.
+--
+{called} -> call
+BRAM neutral: There's that gap on Jamal's, though, back in 2022.
+
+== lamp
+[light night]
+> You pick your coffee up off of Jamal's, and for once you read both of them all the way down.
+LOOK 3 You put the two résumés next to each other. What's on both of them?
+* A typo. @papers
+  # That's only on Greg's. He spelled "inventory" wrong, and neither of you said a word about it.
+* Four months with no job. ! @papers
+  = notice 3
+  # Look at the dates. It's January to May of 2022, on both of them. You only wrote a question on Jamal's.
+* A check mark from you on every line. @papers
+  # That's Greg's. On Jamal's you quit after the first one.
+* Six years in the same supply room. ! @papers
+  = notice 3
+  # Greg was at a hotel, and Jamal was at a hospital. It's the same job, for the same six years.
+* A question from you. @papers
+  # That's only on Jamal's. Greg's sticky note says "solid," and there's nothing on the page that says why.
+* Somebody who says he's never late. ! @papers
+  = notice 2
+  # They've each got one of those at the bottom. You only remembered Greg's.
+> Then you look at the dates again.
+YOU: Greg has a gap too, though, it's the same four months.
+BRAM neutral: Oh. Huh. Well, he was probably traveling or something.
+> You both look at your sticky notes. Nobody wrote "ask about gap" on Greg's.
+[BRAM armscrossed]
+{greg} BRAM annoyed: But you said Greg, too! You literally said "solid."
+BRAM annoyed: I didn't even look at the names, okay? I don't even see that stuff. I'm not, like...
+? He's got his arms crossed, and he didn't finish that sentence. What do you say to him?
+* "It's okay, I know. Look what I wrote, though." <comfort>
+  ~ nobody's saying that, but look at my note | relax, I did it on mine too | it's okay, look at the sticky notes | I know you're not, look what's on here
+  = candor 2, judgment 2, notice 2; bram +1; +showed
+  BRAM relieved: Okay, good. Cause I'm not.
+  > He reads your sticky note. Then he reads the other one.
+  BRAM thoughtful: Yeah. No, yeah, okay.
+  # He needed to hear that first, and you said it. Then you got him looking at the notes again, and they're yours.
+* "Where does it say traveling?" <confront>
+  ~ where did you get traveling from | that's not on the page | you just made that up | it doesn't say that anywhere
+  = candor 2, reasoning 1; bram -1; +made_up
+  BRAM embarrassed: What? People travel!
+  # He did make it up, and you caught it. But you left that gap off your sticky note, too, and you didn't tell him that part.
+* "I did the same thing. I wrote 'solid.'" <own>
+  ~ I did the same thing | me too, and I can't explain it | I picked greg too and I don't know why | honestly so did I
+  = candor 3, judgment 2; bram +2; +own
+  BRAM thoughtful: Yeah. No, yeah, okay.
+  # You said it about yourself, so he doesn't have to spend ten minutes proving he's a good guy. He's still sitting there wondering if you think he isn't, though.
+* "It's okay, that's what bias is. You don't see it." <lecture>
+  ~ that's unconscious bias | you just proved it | admit you're biased | that's literally bias
+  = candor 2, judgment 0; bram -2; +mad
+  BRAM angry: Okay, wow. Here we go.
+  # You're right. But now he's mad at you, and nobody's looking at the résumés.
+--
+-> box
+
+== call
+[light night]
+{coin} > You're already dialing Jamal's number. If Bram flips it again, you'll be here all night.
+{jamal} BRAM surprised: Wait, like, now? It's almost seven.
+[sound calling]
+> Jamal picks up on the second ring. You put him on speaker, and you ask him about 2022.
+> "Oh, yeah. My dad got sick, so I went home for four months and took care of him," he says. "He's okay now."
+> Greg's résumé is right there by your hand. He's got a gap in 2022, too, and it's the same four months. His sticky note still says "solid."
+> "Can I ask you something?" Jamal says. "Do you guys ask everybody that? The last place said they did. Then my roommate got hired there, and nobody asked him anything."
+? You're on speaker, and Bram's looking at you. "Do you guys ask everybody that?" What do you tell Jamal?
+* "Yeah. Everybody gets that one." <lie>
+  ~ yeah we ask everybody | it's just a standard question | sure, everybody gets it | yes, it's on the list
+  = candor 0, judgment 1; bram +1; +told_yes
+  > "Okay, cool," he says. He says it really fast. You tell him you'll let him know, and you hang up.
+  # That's what the last place told him, too. All it took was a roommate, and he knew.
+* "No. Just you." <honest>
+  ~ no, you're the only one | honestly, no | no, the other guy's got the same gap and we didn't ask him | nope, only you so far
+  = candor 3, notice 2, judgment 1; bram +0; +told_no
+  > It's quiet for a second. "Okay," he says. "Thanks for not making something up." You tell him you'll let him know, and you hang up.
+  # That's awful to say out loud, with Bram sitting right there. But the last place lied to him about it, and he found out.
+* "The other guy's next, I'm gonna call him right after this." <fix>
+  ~ I'm about to ask the other one, too | he's getting the same question tonight | you're the first one, the other guy's next | I'm calling him next
+  = judgment 3, candor 1; bram +0; +next
+  > So now you have to. You hang up and call Greg. "Hey, it's Greg, I'm probably fishing," his voicemail says. You ask it about 2022.
+  # It wasn't true when you said it, and then you went and did it. Jamal still doesn't know he was the only one with a note on his.
+* "My coworker's really careful about dates." <blame>
+  ~ the guy I work with wanted to know | that was Bram's question | it's not me, it's my coworker | bram always checks the dates
+  = candor 0, judgment 0; bram -3; +mad
+  > "Huh. Okay," Jamal says, and he hangs up.
+  BRAM angry: Why'd you say it was me? That's your handwriting!
+  # You found a nice way to say it. But it's your sticky note, and Bram's sitting right there.
+--
+{next} > Bram's got Jamal's résumé in his hand.
+{!mad} BRAM embarrassed: His dad. Oh my god. I feel like such an asshole.
+
+== box
+[show boxes floor]
+{told_yes} > Bram peels "ask about gap" off Jamal's, and he sticks it on Greg's.
+{told_yes} BRAM amused: There. Now it's everybody.
+{told_no} > Bram crosses out "solid." He writes "ask about gap" on Greg's, and then he just looks at it.
+{next} > Greg texts you back. It's a thumbs-up, and that's it.
+{mad} > Bram won't really look at you.
+{made_up} > Bram looks Greg up on his phone. He can't find any travel pictures.
+{own} > Bram peels your sticky note off, and then he sticks it back on.
+{showed} > Bram's still holding your sticky note.
+> The rest of the résumés are in a box by the door. You said no to those last week. There are more than eighty, and you did them the same way. You each did half, and nobody checked the other one's pile. The cleaners are taking the box tonight at eight.
+GUT call them both | redo the box | go home | flip a coin
+?key It's five after seven, and the cleaners come at eight. What do you want to do?
+* "Call them both in. Same four questions." <fix>
+  ~ interview both of them | see both | why not both | just do both
+  = judgment 3, candor 1; bram +1; +both
+  {!mad} BRAM relieved: Love it, let's do that.
+  {mad} > "Fine," he says. He's already putting his coat on.
+  # That's the fair way to do it, and it's good for Jamal. But there are more than eighty people in that box, and they all got the same ten seconds he did.
+* "We'll do the whole box tomorrow at eight. I'll bring coffee." <wait>
+  ~ tomorrow, at eight, with coffee, the whole box | we'll look at them in the morning | I'm too tired to be fair right now | let's sleep on it | first thing tomorrow, both of us
+  = judgment 1, candor 1; bram +1; +tomorrow
+  BRAM relieved: Oh, thank god. Yes.
+  > You turn off the light, and you both go home. Neither of you moves the box.
+  # You really would do a better job in the morning. But the cleaners come tonight at eight, and you both just walked past it.
+* "You gotta help me do the whole box again. Names covered." <act>
+  ~ let's redo the whole pile without names | hide the names and start over | cross out the names, all ninety-one | we go through all of them again tonight
+  = judgment 3, reasoning 2, candor 1; bram -1
+  BRAM shocked: Wait, all of it? It's seven o'clock!
+  # You're not going to turn into a different person by tomorrow. But you can cover up the thing that keeps tripping you up.
+{called} * "Let's give it to Jamal, I can call him back right now." <act>
+  ~ jamal gets it | just hire jamal | bring jamal in, he was great | I want jamal, let's call him back
+  = judgment 2, candor 1; bram +1; +gave_jamal
+  {!mad} BRAM happy: Oh, yes. I love that guy.
+  {mad} > "Fine," he says. He's already putting his coat on.
+  # You both like him now, and he'd probably be great. That's kind of how Greg got "solid," though. And there are more than eighty people in that box you never called.
+{!called} * "Cover up the names on these two, and pick again." <refuse>
+  ~ hide the names on greg's and jamal's | shuffle them and pick one blind | put a sticky note over both names | close your eyes and pick one
+  = judgment 2, reasoning 1; bram +0; +these_two
+  > You cover up both names, and Bram shuffles them behind his back. You both look for a long time.
+  BRAM confused: I can't tell which one's which.
+  # That's the point, and it's a good trick. You did it for two people, though, and there are more than eighty in the box by the door.
+--
+{both} -> eighty
+{these_two} -> eighty
+{gave_jamal} -> eighty
+{tomorrow} -> greg
+
+== teddy
+> You've got a whole drawer of sticky notes, so you can cover the names with those. Greg's and Jamal's go back in the pile, too.
+{mad} BRAM cold: I told Lukas I'd be at his game by eight.
+{!mad} BRAM nervous: The thing is, I told Lukas I'd be at his game by eight.
+> Lukas is his son. He's nine, and it's a hockey tournament, so there's another game in the morning. There are eighty-three résumés, and it's seven-fifteen.
+? It's his kid's game, and you just asked him to stay. What do you tell him?
+* "Go. I can finish these by ten." <comfort>
+  ~ go watch lukas | don't worry about it, I've got this | family first, get out of here | I'll finish up here
+  = judgment 1, candor 1, empathy 1; bram +2; +alone
+  BRAM relieved: Really? Oh my god, thank you.
+  [BRAM exit]
+  > You can hear him running down the hall.
+  # That's what a good boss would say. It also means there's only one person looking now, and it's you.
+* "Take forty with you. You can read at the rink." <fix>
+  ~ split them up, take some with you | bring them to the game | do yours between periods | you take forty, I'll take forty
+  = judgment 1, reasoning 1, empathy 1; bram +1; +rink
+  BRAM happy: Oh, yeah, there's like an hour of just the ice machine.
+  # Nobody has to miss anything, and that's nice. But it's what you did last week. You each take half, and nobody checks the other one's.
+* "Just an hour, please? You see stuff I don't." <ask>
+  ~ just stay for a bit, I need you on this | one hour and then go | I need a second pair of eyes | please, I can't do this by myself
+  = judgment 3, candor 2; bram +0; +stay
+  {!mad} BRAM tired: Ugh. Okay, yeah. Where are the sticky notes?
+  {mad & !called} BRAM cold: I see stuff that you don't. Okay. That's not what you said ten minutes ago.
+  {mad & called} BRAM cold: Oh, so now you need me? You just told that guy it was my sticky note.
+  {mad} [BRAM exit]
+  {mad} > You can't really blame him.
+  # It's his kid's game, so that's a lot to ask. But you told him why it takes two people.
+* "There are eighty-three people in there, Bram." <confront>
+  ~ this matters more than one game | you can go to the next one | this is important, I need you here | we have to finish this
+  = judgment 1, candor 2; bram -2; +made_him
+  > He stays. He goes through them really fast, and he looks at the clock after every single one.
+  # It is important, and so is Lukas. He's sitting there, but he's not really in the room.
+--
+{stay & !mad} -> yellow
+-> lake
+
+== yellow
+> He texts Lukas. You order a pizza. It goes faster than you'd think.
+> You get to the two with the same four months missing in 2022, and you can't tell which one's Jamal's. So they both get the same question.
+> You get to number thirty-one. There's a yellow sticky note over the name, and pizza grease on the corner. That one was in the "no" pile.
+[BRAM stand]
+BRAM surprised: Wait, this might be the best one in here. Who said no to this?
+> You did. There's another sticky note on it, in your handwriting. "Overqualified?" She's been doing this since 1988.
+> You covered up all the names. You could still see how old she was, and you never even noticed. It took Bram to catch it.
+
+== patrice
+[set meeting day]
+[music none]
+[WOMAN sit]
+SPARE WOMAN
+rude cold: I've been talked to like that by better people than you.
+huh confused: I'm sorry, what was that?
+nice warm: Well, thank you. That's nice of you.
+ask amused: I thought I was the one who had to answer the questions.
+joke amused: Ha. All right.
+off confused: I'm not sure what you're asking me, honey.
+quiet curious: Take your time. I've got the parking till three.
+--
+{called} > Jamal came in on Tuesday, and you asked him what you asked everybody. He was really good.
+{!called} > Greg and Jamal came in on Tuesday, and you asked them both about 2022. Jamal was home taking care of his dad. He was really good.
+> It's Thursday. Number thirty-one's name is Patrice, and she ran the supply room at a hospital for twenty years. She's the best person you've talked to all week. This is her first interview in four months. "I'm fifty-eight," she says, like that explains it.
+WOMAN neutral: Can I ask you something first? I got an email that said no. And then a week later I get a phone call. So which one was it?
+> Bram looks at you. He knows whose handwriting it was.
+? She's asking you why you turned her down and then called her. What do you tell her?
+* "The computer sends those out at midnight." <lie>
+  ~ HR sends those automatically | it's just an automatic email | that was a computer thing | ignore that email, it goes to everybody
+  = candor 0, judgment 1; +lied
+  WOMAN suspicious: Huh. It had your name on it.
+  # You wanted to keep it simple. But she's got the email in her purse, and she reads things.
+* "I'm really sorry. The no was our mistake." <apologize>
+  ~ we got it wrong the first time, I'm sorry | you should've gotten a call right away | that was on us | we messed up, and then we fixed it
+  = candor 3, judgment 3; +straight
+  WOMAN cold: Okay. How'd you get it wrong?
+  > "We went too fast," you say. She looks at you for a second, and then she nods.
+  # You said it was wrong and you said whose it was. You didn't make her listen to the whole story.
+* "I'm so sorry. I wrote 'overqualified' on yours." <own>
+  ~ it was me, I thought you were overqualified | I said no because of your age, I'm so sorry | that was my bias | I turned you down and I shouldn't have
+  = candor 3, judgment 0; +too_much
+  WOMAN hurt: Overqualified. So, old.
+  > Nobody says anything. Bram's looking at the ceiling.
+  # It's true, and it was hard to say. But she already figured it was her age, and she came here for a job. Now she has to sit there while you feel bad about it.
+* "We covered up the names and did it all over. You won." <inform>
+  ~ we redid the whole pile blind | we did it again without the names | you came out on top the second time | we used a fairer way
+  = candor 2, judgment 1; +covered_story
+  WOMAN suspicious: You covered up the names. Why, what's wrong with my name?
+  # You were proud of that, and you should be. It just doesn't sound that great to somebody who's in the pile.
+--
+{straight} -> hired
+-> other_job
+
+== hired
+[set office morning]
+[music hopeful]
+[BRAM stand]
+[WOMAN enter]
+> It's her second week. She already fixed the supply room, and she threw out nine boxes of toner for a printer you don't have.
+WOMAN playful: Can I ask you two something? Which one of you got pizza all over my résumé?
+[BRAM point]
+> You point at Bram. Bram's already pointing at you.
+BRAM embarrassed: It was a long night, I don't know what to tell you.
+> Bram missed the first period of Lukas's game that night. Lukas still brings it up.
+BRAM proud: Okay, but look at us, though! We're not biased at all!
+YOU: We just couldn't see the names, Bram.
+BRAM amused: Wait, so we have to do this every single time?
+LATER: You keep the sticky notes in the top drawer now. You keep the one that says "Overqualified?" in there, too.
+END You hired Patrice
+
+== other_job
+[set office day]
+[music none]
+> She's really nice for the rest of the interview, and you offer her the job that night. She says she needs to think about it.
+{lied} > On Monday she emails you. She took something else. She sends your first email back with it, the one that said no.
+{too_much} > On Monday she emails you. She took something else. "They didn't seem worried about it," she says.
+{covered_story} > On Monday she emails you. She took something else. It's one line, and she signs her whole name.
+BRAM proud: I mean, we found her, though. Look at us! We're not biased at all.
+LATER: You hire number twelve. He grew up on the same lake as Bram. He's fine.
+END Patrice took another job
+
+== lake
+[set meeting day]
+[BRAM sit]
+{alone} > You did all eighty-three by yourself. It took you till ten. One of them was from somebody who's been doing this since 1988. It already said "Overqualified?" at the top, in your handwriting. You thought, yeah, probably.
+{rink} > You did forty-three at your desk, and Bram did forty at the rink. He came back with one, number twelve. "This guy," he said. He's got mustard on his sleeve.
+{made_him} > You got through the whole box. Bram said no to almost everybody after eight o'clock.
+{stay} > Bram went to the game, so you did them by yourself. One of them was from somebody who's been doing this since 1988. It already said "Overqualified?" at the top, in your handwriting. You thought, yeah, probably.
+> It's Thursday now, and you both really like number twelve. He grew up on the same lake as Bram, and they talked about it for half an hour. You hire him.
+YOU: I don't know, I just like the guy.
+BRAM happy: Exactly. You just kind of get a feel for them.
+{called} > Jamal emails to ask if you've decided yet. You write back that you went with somebody else.
+LATER: He's fine. He's a nice guy. Number thirty-one, the best one in the whole box, already got her email last week. It said you were very impressed.
+END You hired the guy from Bram's lake
+
+== eighty
+[set meeting day]
+[BRAM sit]
+{both} > It's Thursday. Greg and Jamal both came in, and you asked them both the same four questions. Jamal was a lot better, and neither of you can argue with it.
+{both & told_yes} > He and Greg sat in the hall together for ten minutes. He asked Greg about 2022, and Greg said nobody ever called him. So Jamal knows.
+{both & told_no} > "Did he get it, too?" Jamal asks you on the way out. He did. Jamal nods.
+{both & next} > You asked them both about 2022. Greg got fired, and he makes it really funny.
+{these_two} > You both picked the one on the left. You peel the sticky note off, and it's Jamal. On Thursday he comes in, and he's really good.
+{gave_jamal} > It's Thursday, and Jamal's here to sign the papers. Nobody ever called Greg back.
+{called & mad} > "You're the one who's careful about dates, right?" he says to Bram. Bram looks at you.
+BRAM thoughtful: Huh. I totally would've gone with Greg.
+{!called} > Jamal's gap in 2022 was his dad. He was taking care of him.
+{jamal} BRAM warm: See, and we gave the guy a shot!
+LATER: Jamal's great. The cleaners took the box that same night at eight, right on time. You never find out who else was in it.
+END You hired Jamal
+
+== greg
+[set office morning]
+[music none]
+{tomorrow} > In the morning there's just a clean spot on the floor where the box was.
+{!called} > So it's Greg or Jamal again, and it's Tuesday, and you still need somebody.
+{called} > You call Jamal back, and he's taking another job. "They didn't ask me about 2022," he says.
+{coin} BRAM amused: I flipped it like four more times last night. It's Greg.
+{!coin} BRAM neutral: I mean, I'm still leaning Greg.
+> Greg comes in on Thursday. You and Greg talk about fishing for half an hour, and it's great. Nobody asks him about his gap.
+{next} > You did ask his voicemail about it. He sent you that thumbs-up, and you never asked again.
+LATER: You hire Greg. A few weeks in, he tells everybody at lunch a funny story about getting fired in 2022. So that's what the gap was.
+END Nobody asked Greg about the gap

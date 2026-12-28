@@ -1,0 +1,448 @@
+title: The Compliment
+id: the-compliment
+region: precuneus
+role: colleague
+level: 2
+minutes: 5
+skills: candor, repair, notice, courage
+cast: gwen, tunde
+set: office, day
+notes: none
+logline: Your manager walks over to tell you something nice about your work, and you have no idea what to do with it.
+before: You work for Gwen, at a company that makes card readers and scales for stores. She never comes over to your desk. She sends messages. Also, you're terrible at compliments. You make a joke, or you say it was nothing.
+goal: You want to get through this without making it weird, for you or for her.
+principle: Take it, and don't hand it back
+why: When somebody says something nice, it's tempting to pass it on to a coworker, or to say something nice right back. It feels modest. But they picked you, and they were probably nervous about it. If you take it, they know they got it right, and they might do it again. Being nice was hard for her. You didn't need to tell her you know how hard.
+takeaway: She was right about Tuesday. All you had to do was take it.
+mission: Next time somebody says something nice to you, say "thank you," and then don't say anything else until they do.
+ifthen: When someone gives me a compliment | I'll say thank you and leave it there
+---
+
+== start
+[GWEN text]
+SPARE GWEN
+rude hurt: Okay. I was just trying to be nice.
+huh confused: Sorry, what?
+nice embarrassed: Oh. Well. Okay. Thank you.
+ask confused: I don't know. I hadn't really thought about it.
+joke nervous: Is that a joke? I can't always tell.
+off confused: I'm not sure we're talking about the same thing.
+quiet nervous: Was that weird? Did I say it weird?
+--
+GWEN neutral: Hey, you got a sec? It's about Tuesday. The Harlow call.
+> Harlow's the biggest customer you've got. On Tuesday their guy screamed at you on the phone, and Gwen was listening in.
+[GWEN stand]
+GWEN neutral: He yelled at you for like fourteen minutes, and you never interrupted him once. And then you just said, "That sounds like a really bad week," and he stopped.
+(close GWEN)
+GWEN neutral: I've been doing this for thirty years, and I would've hung up on him. I just wanted you to know I noticed that.
+> You weren't being calm, though. You froze. Your leg was shaking so bad it was moving the desk.
+?type Gwen just told you that you were really good on that call. What do you say?
+* "Thank you. Luis had all the numbers, you should see his notes." <deflect>
+  ~ it was a team effort | luis should get the credit | luis did all the work on that | thanks, but it was really luis
+  = candor 1, notice 1; gwen -1; +luis
+  GWEN neutral: No, I know, and I'm gonna go talk to Luis, too. But I'm talking about you.
+  # That's a generous thing to say. But she wasn't talking about the numbers, and now she has to give it to you a second time.
+* "Thank you. That's really nice of you." <honest>
+  ~ thanks gwen | thank you, that means a lot | I appreciate that | thanks for noticing
+  = candor 2, courage 2, notice 2; gwen +2; +took_it
+  > Then nobody says anything for a second. It's a little awkward.
+  GWEN relieved: Well. Good. Okay, good.
+  # That's all you had to do. The weird part is standing there after, and you did it.
+* "Thanks! I was so scared my leg was shaking." <disclose>
+  ~ thank you, I was honestly terrified | thanks, I was freaking out the whole time | thank you, I was shaking | I was so nervous, but thank you
+  = candor 3, courage 2; gwen +2; +took_it, +shaking
+  GWEN surprised: Wait, you were? I couldn't tell at all.
+  GWEN relieved: Okay. That makes me feel a lot better, actually.
+  # You took it, and you told her something true. Now she knows it's hard for you, too, and she still thinks you were good.
+* "Thanks. I stole that line from you, actually." <joke>
+  ~ I learned it from you | well, I had a good teacher | you're way better at it than me | I got that from you
+  = candor 0, notice 1; gwen -1; +gave_back
+  GWEN confused: From me? I just said I would've hung up on him.
+  # You wanted to give her something nice, too. But she'd just told you she couldn't have done it, so it sounded like you weren't listening.
+--
+{took_it} > She nods, and she goes back to her office. She looks really happy.
+{!took_it} GWEN neutral: That's all I wanted to say. So, yeah. Good job.
+{!took_it} > She goes back to her office. She was kind of excited when she walked over here, and now she isn't.
+[GWEN exit]
+{!took_it} -> her_phone
+
+== tunde
+[TUNDE enter]
+SPARE TUNDE
+rude surprised: Wow. Okay. I'm being nice to you right now.
+huh confused: What?
+nice playful: See, that's how you do it.
+ask thoughtful: I don't know. You'd have to ask Gwen.
+joke amused: Ha! Okay. You're still not getting out of this.
+off confused: Wait, how did we get there?
+quiet curious: You just gonna stand there?
+--
+(two TUNDE)
+{far_tunde} TUNDE neutral: I know you and me aren't great right now. But I heard that.
+TUNDE excited: Look at you! You just said thank you! Like a normal person!
+> Tunde's in sales, and he sits two desks over. He heard all of it.
+TUNDE warm: You know she practiced that, right? Like, on me. At lunch.
+TUNDE thoughtful: It's cause of her review, like, Hollis read it to her out loud and it said people find her cold, so now she's trying to say something nice to somebody every week.
+TUNDE nervous: But you can't say I told you that, okay? Like, I'm serious.
+? Gwen has a boss, too, and he told her people think she's cold. So now she says something nice to somebody every week, and this week it was you. What do you say?
+* "So it was homework." <dismiss>
+  ~ that's worse | so she had to do it | so it's just an assignment | she only did it because of hollis
+  = notice 0, candor 1; tunde -1; +homework
+  TUNDE confused: What? No. How'd you get that out of that?
+  # It took you about a second to turn something nice into bad news. She got told to say something nice. She didn't get told what.
+* "I'm gonna stop by her office at four." <act>
+  ~ I should go thank her again | I'm going to her office right now | she needs to hear it worked | I want to go say something to her
+  = courage 2, notice 1; tunde -1; +almost
+  > You tell him you want her to know how much it meant.
+  TUNDE afraid: No, no, no. She'll know it was me! I just told you, you can't say anything!
+  # You wanted her to know it worked, and that's a good reason to go. But she'd ask you how you knew it was hard, and he just asked you not to say.
+* "Why'd she pick the phone call?" <ask>
+  ~ what did you two talk about | did you write it for her | how did she pick that | so whose idea was the phone call
+  = notice 2, candor 1; tunde +0; +knows
+  TUNDE proud: Oh, no, that was all her. She had like four things about you, and I was like, do the phone call.
+  TUNDE nervous: But seriously, though. You can't say anything.
+  # You wondered if she meant it, so you asked, and she had four of them. He's still waiting for you to say you won't tell her.
+* "Don't worry, I won't say anything." <comfort>
+  ~ I won't tell her | your secret's safe | I promise | it stays right here | you never told me
+  = notice 3, candor 2; tunde +2; +knows, +promised
+  TUNDE relieved: Okay. Thank you. She had like four things about you, by the way. I was like, do the phone call.
+  TUNDE thoughtful: She was so happy, too. She ate like half my rice.
+  # He asked you for one thing, and you gave it to him. Then he told you the rest on his own.
+* "Was it Bram who wrote that?" <interrogate>
+  ~ who wrote that | who said she was cold | who would say that about her | which one of us said that
+  = notice 1, candor 0; tunde +0; +who_wrote
+  TUNDE neutral: I don't know, it doesn't say. Nobody signs those.
+  # You're sticking up for her, and that's nice. But now you two are trying to guess who it was, and there's no way to find out.
+--
+{who_wrote} > You both look over at Bram's desk. He's eating chips.
+{knows} > Four things. You kind of want to know what the other three were.
+{homework} > He's just shaking his head at you.
+{almost} > You sit back down.
+
+== shoes
+TUNDE playful: Okay, now I gotta see if you can do it twice. You ready? I like your shoes.
+HOLD 6 He really does like your shoes. Can you say thanks, and then not say anything else? | You said thanks, and that was it. | You told him they were on sale. | Tell him they were on sale
+held:
+  = courage 2, notice 1; tunde +1; +shoes
+  > You really want to tell him where you got them, and how much they were. You don't.
+  TUNDE happy: There you go! See? Nobody died!
+  # He said something nice, you said thanks, and it was over in six seconds.
+left:
+  = courage 0
+  > You say thanks. Then you tell him they were on sale, and that they're kind of falling apart.
+  TUNDE amused: Nope. Wrong. Try again.
+  # He said he likes them, and you gave him a bunch of reasons he shouldn't.
+--
+
+== horse
+[music tender]
+(close TUNDE)
+TUNDE thoughtful: But for real, though, when you said thank you to Gwen? That's like the first time I've ever seen you do that. How come?
+? He isn't kidding around anymore. He just asked why you never let people say something nice to you. What do you tell him?
+{!shaking} * "Because it isn't even true. I wasn't calm, I froze." <honest>
+  ~ I didn't do it on purpose | I don't deserve it, I just froze | she thinks I was calm and I wasn't | I felt like I was lying to her
+  = candor 2, notice 2; tunde +1; +froze
+  TUNDE thoughtful: Okay, but did he stop yelling or not?
+  > He did.
+  # You feel like you tricked her. But she never said you weren't scared. She said you didn't interrupt him, and you didn't.
+* "There's always a 'but' coming." <disclose>
+  ~ then comes the criticism | there's always a catch | something bad always comes after | I had a teacher who did that
+  = candor 3, courage 1, notice 1; tunde +2; +horse
+  > You tell him about third grade. You drew a horse, and your teacher held it up and told the whole class how good it was. Then she spent like five minutes telling everybody what was wrong with the legs.
+  TUNDE sad: Oh, man. You were a little kid!
+  # That was a really long time ago, and you're still waiting for the "but." It helps to know where that comes from.
+* "My mom says it gives you a big head." <deflect>
+  ~ I'm kind of a humble person | I'm just modest | I don't need compliments | that's just how I am | it's not a big deal
+  = candor 1, notice 0; tunde +0
+  TUNDE amused: You told me yesterday you're the best driver in this whole building.
+  YOU: I mean, I am.
+  # So it's not your head you're worried about. You're fine when you're the one saying it.
+* "I never know what to do with my face." <disclose>
+  ~ I get so awkward | I don't know where to look | it's so uncomfortable just standing there | my face does something weird
+  = candor 2, notice 0; tunde +1; +face
+  > He does your face. It's really good. You're both laughing now.
+  # That's true, and it's a funny way to say it. But that's the part that comes after. He asked you why.
+* "I'd rather have a raise." <joke>
+  ~ she could just pay me more | I'd rather have the money | compliments don't pay my rent
+  = candor 2, courage 1; tunde +1; +money
+  [TUNDE laugh]
+  TUNDE amused: You can have both! You can say thank you and then ask for a raise!
+  # That's fair, and you should ask her for one. You also got out of answering him, and he let you.
+--
+-> coat
+
+== her_phone
+[show phone table]
+> She left her phone on your desk, and it's still on. You're not trying to read it. It says NICE THINGS at the top.
+> "Harlow call. 14 min. 'Really bad week.' Do NOT just say good job." Under that it says, "Hollis says people find me cold. So one a week. Next Thursday, Luis???" Hollis is her boss.
+[TUNDE enter]
+SPARE TUNDE
+rude surprised: Wow. Okay. I'm being nice to you right now.
+huh confused: What?
+nice playful: See, that's how you do it.
+ask thoughtful: I don't know. You'd have to ask Gwen.
+joke amused: Ha! Okay. You're still not getting out of this.
+off confused: Wait, how did we get there?
+quiet curious: You just gonna stand there?
+--
+TUNDE pained: Oh, no. Why'd you do that? She was being so nice!
+> Tunde's in sales, and he sits two desks over. Then he sees the phone.
+TUNDE nervous: Is that Gwen's? Don't read that. She practiced that on me all through lunch, she'd die if you saw it.
+? She's coming back for it any second, and it's still on. What do you do?
+* Take it over to her. "You forgot this." <fix>
+  ~ bring it to her | give it back to her | run after her with it | hand it to her right now
+  = courage 1, repair 1; gwen +0; +handed_it
+  [GWEN enter]
+  [show phone hand GWEN]
+  > She's already on her way back for it. The screen goes dark right when you hand it to her. She looks at the phone, and then she looks at you.
+  GWEN nervous: Oh. Um. Thanks.
+  [GWEN exit]
+  # You wanted to do something nice for her. But now she's going to spend the whole afternoon wondering if you read it.
+* Turn the screen off, and put it face down. <act>
+  ~ turn it off | flip it over | lock it and put it upside down | make the screen go dark
+  = notice 3, candor 1, repair 1; gwen +1; +face_down
+  [GWEN enter]
+  [show phone hand GWEN]
+  > Ten seconds later she's back. She picks it up, she looks at it, and she looks at you. You're typing really hard.
+  [GWEN exit]
+  # You can't not know it now. But she doesn't have to know you know, and it only took one button.
+* Read the rest of it. <interrogate>
+  ~ see what else it says | scroll down | look at the whole list | what does it say about me
+  = candor 1, notice 1; gwen +0; +read_more
+  [show phone hand]
+  > There are three more about you. You always put the chairs back. You remembered her mom's surgery. And, "Never says thank you, don't be offended."
+  [GWEN enter]
+  [show phone table]
+  > You put it down about one second before she's standing there. She takes it back to her office.
+  [show phone hand GWEN]
+  [GWEN exit]
+  # Anybody would want to know. But it's hers, and she was one second away from seeing you do it.
+* "You take it to her. She likes you." <deflect>
+  ~ tunde, you do it | can you give it to her | you bring it back | I'm not touching it
+  = candor 1; tunde -1; +sat_there
+  TUNDE afraid: Me? No. No way. I'm not touching that.
+  [GWEN enter]
+  > So it just sits there, all lit up, and you both look at the ceiling. It goes dark about a second before she comes back for it.
+  [show phone hand GWEN]
+  [GWEN exit]
+  # He's the one person she'd told, so that made sense to you. But if he brings it back, she thinks he showed you.
+--
+{face_down} TUNDE relieved: Okay. Okay, that was good. That was really good.
+{handed_it} TUNDE pained: And now she's probably in there like, okay, I'm never doing that again.
+{read_more} > "What'd it say?" Tunde whispers. "No. Don't tell me. What'd it say?"
+{sat_there} TUNDE pained: And now she's probably in there like, okay, I'm never doing that again.
+
+== he_calls
+[sound phone]
+[show phone hand]
+> Then your phone rings, and it says Harlow. It's the guy from Tuesday.
+TUNDE excited: Is that him? Oh, it's him. Put him on speaker.
+[show phone table]
+> "So I was kind of an asshole to you on Tuesday," the guy says. He's not yelling this time. "You were really nice about it, and I've been thinking about it for two days. So, yeah. I'm sorry."
+? He's waiting, and Tunde's staring at you. What do you tell the guy?
+* "It's fine, seriously. It happens." <minimize>
+  ~ don't worry about it | oh, it's okay | no problem | forget it, it's fine
+  = candor 0, courage 1; tunde -1; +waved_off
+  > "No, it's not fine," he says. "I'm trying to say something here."
+  # You let him off really fast, and that's nice. But it took him two days to call you, and now he has to say it twice.
+* "Sounds like you had a really bad week." <comfort>
+  ~ are things any better over there | how are you doing now | you had a lot going on | don't be so hard on yourself
+  = notice 2; tunde +0; +his_week
+  > So then he tells you about his week. It takes eleven minutes.
+  # That's the line that worked on Tuesday, and you're good at that. But he called to do something for you this time, and you ended up taking care of him.
+* "You should tell Luis. He did all the numbers." <deflect>
+  ~ luis is the one you should call | it was all luis | luis fixed it, not me | you owe luis, not me
+  = candor 1, notice 1; tunde -1; +sent_to_luis
+  > "Okay," he says. "But I didn't yell at Luis."
+  # Luis did do the numbers. He's not the one who sat there for fourteen minutes, though. That's two people today who tried to give you something, and you gave it away.
+* "Thank you. That was a really long phone call." <honest>
+  ~ thank you, that was a long call | thank you, that was rough | thanks, that call took forever | thank you, I was pretty shaken up
+  = courage 2, candor 2, notice 1; tunde +2; +took_sorry
+  > "Yeah," he says. "I bet it was." He says he'll talk to you Monday, and that's it. That's the whole call.
+  # You didn't tell him it was fine, because it wasn't. He got to say it, and you got to hear it.
+--
+{took_sorry} TUNDE happy: There you go! See? Nobody died!
+{!took_sorry} TUNDE pained: You did it again! That's twice! I'm standing right here!
+
+== coat_phone
+[set hallway evening]
+[music none]
+[GWEN stand]
+SPARE GWEN
+rude hurt: Okay. I was just trying to be nice.
+huh confused: Sorry, what?
+nice embarrassed: Oh. Well. Okay. Thank you.
+ask confused: I don't know. I hadn't really thought about it.
+joke nervous: Is that a joke? I can't always tell.
+off confused: I'm not sure we're talking about the same thing.
+quiet nervous: Was that weird? Did I say it weird?
+--
+{waved_off} > You say "it's fine" six more times before the end of the day. You know that because Tunde's counting out loud.
+{his_week} > You know the guy's dog's name now. You know what it ate.
+{sent_to_luis} > The guy does call Luis. "What'd I do?" Luis says.
+{took_sorry} > The guy sends you an email, too. All it says is, "Thanks for picking up."
+> At 5:40 you're waiting for the elevator, and Gwen walks up with her coat on. It's just you two.
+GWEN neutral: Oh, hey. Have a good night.
+[show phone hand GWEN]
+> She gets her phone out, and she puts it away again.
+[hide phone]
+GWEN nervous: Hey, um. When I left my phone on your desk. Was it, like, on?
+?key She's looking right at you, and the elevator's almost here. What do you tell her?
+* "I don't know. I really liked what you said, by the way." <lie>
+  ~ was it? I didn't notice, but I liked what you said | no idea, but that was really nice of you | I didn't look, and I should've just said thank you | no, and thank you for earlier
+  = notice 3, courage 1, repair 2; gwen +3; +kept
+  > She doesn't say anything right away. She looks really pleased.
+  GWEN warm: Well, I meant it. You were really good.
+  # The first part wasn't true, and it was a small one. She gets to keep her secret. The second part was true, and you owed her that one.
+* "Yeah. I saw the list. It's really sweet, Gwen." <honest>
+  ~ yes, and I read it, sorry | it was on, I saw what you wrote | I saw it, and I thought it was so nice | yeah, I read the whole thing
+  = candor 3, notice 0; gwen -3; +outed
+  GWEN embarrassed: Oh. Okay. So you saw all of that.
+  > Her whole face goes red. She pushes the button again, even though it's already lit up.
+  # You were honest, and you meant it in such a nice way. But she had to practice that at lunch, and she really didn't want anybody to know.
+* "You should put a code on that thing." <joke>
+  ~ you need a password on there | you really should lock your phone | I'd put a code on it if I were you | maybe turn on the screen lock
+  = candor 1, courage 1; gwen -1; +perfect
+  GWEN suspicious: So that's a yes.
+  > The elevator comes. She thinks about it the whole way down.
+  # You didn't lie, and you kept it light. But nobody says that about a phone they didn't look at.
+* "You're not cold, Gwen." <comfort>
+  ~ you're not cold | hollis is wrong about you | I think you're really warm | don't listen to hollis
+  = courage 2, notice 0; gwen -3; +outed, +cold
+  GWEN cold: So you read it.
+  > You don't have an answer for that. She looks at the numbers over the elevator the whole way down.
+  # That would be a really nice thing to hear, if she'd told you about it. She didn't. She wrote it down where nobody was supposed to see it.
+--
+{outed} -> calendar
+-> email
+
+== coat
+[set hallway evening]
+[music none]
+[GWEN stand]
+SPARE GWEN
+rude hurt: Okay. I was just trying to be nice.
+huh confused: Sorry, what?
+nice embarrassed: Oh. Well. Okay. Thank you.
+ask confused: I don't know. I hadn't really thought about it.
+joke nervous: Is that a joke? I can't always tell.
+off confused: I'm not sure we're talking about the same thing.
+quiet nervous: Was that weird? Did I say it weird?
+--
+{horse} > Tunde spends the rest of the afternoon drawing something on a sticky note. He won't let you see it.
+{froze} > You think about it the rest of the afternoon. The guy did stop yelling.
+{face} > Tunde does your face for the rest of the afternoon. He's getting better at it.
+{money} > "Thank you first," Tunde whispers every time you walk by his desk. "Then the raise."
+> It's 5:40, and everybody's going home. Gwen's waiting for the elevator with her coat on. Tunde says he forgot something, which isn't true, and he leaves you there with her.
+GWEN nervous: Hey, was that okay earlier? I'm not very good at that stuff.
+GWEN nervous: Tunde didn't say anything to you, did he? Like, after I left?
+GUT tell her | say no | change the subject | say good night
+?key She's looking right at you, and the elevator's almost here. What do you tell her?
+* "No. About what? I really liked what you said, by the way." <lie>
+  ~ no, why? I liked it | nope, but that was really nice of you | no, he didn't say anything, I just wanted to say it was great | no, and I should've just said thank you before
+  = notice 3, courage 1, repair 2; gwen +3; +kept
+  GWEN relieved: Nothing. No, nothing. Okay, good.
+  GWEN amused: It was a little weird, though, right? Like, I had it on my phone.
+  > She starts laughing. You've never really heard her laugh before. On the way down she tells you about it herself. One nice thing a week, to somebody at work.
+  # The first part wasn't true, and it was a small one. Tunde had asked you not to say it, and she got to keep her secret. The second part was true, and she needed to hear it.
+* "He said you practiced. I thought that was nice." <honest>
+  ~ yeah, he told me you practiced | he said you were nervous about it | I know you rehearsed it, that's so nice | he told me everything
+  = candor 2, notice 0; gwen -3; +outed
+  GWEN embarrassed: He told you that?
+  > Her whole face goes red. She pushes the button again, even though it's already lit up.
+  # You were honest, and you meant it in such a nice way. But she did that at lunch so nobody would ever know, and you'd just told Tunde you wouldn't say it.
+* "You'd have to ask Tunde. I liked the part about the phone call." <deflect>
+  ~ ask him | I don't really wanna say | he might have mentioned something | that's between you and tunde
+  = candor 0, courage 1, repair 1; gwen -1; +perfect
+  GWEN suspicious: So that's a yes.
+  > The elevator comes. She thinks about it the whole way down.
+  # You didn't lie, and you didn't tell on him. But that's what people say when the answer's yes, and she's been a boss for a long time.
+* "You're not cold, Gwen." <comfort>
+  ~ you're not cold | whoever said that is wrong | I think you're really warm | don't listen to that review
+  = courage 2, notice 0; gwen -3; +outed, +cold
+  GWEN cold: Who said I was cold?
+  > You don't have an answer for that. She's already figuring out who does.
+  # That would be a really nice thing to hear, if she'd told you about it. She didn't. Hollis read it to her with the door closed.
+--
+{outed} -> calendar
+{kept & took_it} -> luis_next
+-> email
+
+== luis_next
+[set office day]
+[music none]
+[show phone hand GWEN]
+> It's the next Thursday, 3:15. Gwen's at your desk again, and she's got her phone out.
+GWEN nervous: Okay, so it's Luis today, and I don't know what to say to him.
+> Luis is right across the room. He did all the numbers for that Harlow call, and nobody's said a word to him about it.
+? She's about to walk over there. What do you tell her to say?
+* "You should ask about his kids first. He's got three." <inform>
+  ~ start with something personal | ask how his family is | ask him about the kids | warm him up a little first
+  = notice 1, candor 1; +vague
+  > "How are your kids?" she says. She's never asked him that before. Luis goes white. "Why?" he says. "Did somebody call here?"
+  # That works when you ask it all the time. When your boss walks over and asks it for the first time in six years, people think something happened.
+* "You gotta tell him about the numbers. He was here till nine." <fix>
+  ~ mention the harlow numbers | tell him one thing he actually did | say the thing about the numbers | tell him you noticed the numbers
+  = notice 3, candor 2
+  [GWEN exit]
+  > She types that in. Then she's gone for ten minutes, and so is Tunde. When she gets back, she walks right over to Luis. You can't hear it. You can see his face, though.
+  # You gave her one real thing he did. That's what made it work when she said it to you, too.
+* "Thank him for the six years." <praise-person>
+  ~ say he's doing great | tell him good work | tell him you appreciate him | say something about how long he's been here
+  = notice 1, candor 1; +vague
+  > So she thanks him for his six years. Luis goes white. "Am I getting fired?" he says.
+  # You meant it in a nice way. But when your boss walks over and thanks you for all your years here, people start packing.
+* "Do what you did with me. Read it off your phone." <comfort>
+  ~ just do what you did last week | it's fine if you read it | do it exactly like that again | you can use your notes
+  = candor 2, courage 1
+  GWEN embarrassed: I did not read it off my phone.
+  [GWEN exit]
+  > She did, though. She's gone for ten minutes, and so is Tunde. Then she goes over to Luis with her phone in her hand.
+  # You didn't tell her she'd be great at it. You told her it doesn't have to be great.
+--
+{vague} -> email
+
+== every_thursday
+[music hopeful]
+> Luis says "thank you," and then he goes and stands in the stairwell for a minute so nobody will see him cry.
+[GWEN enter]
+> Gwen comes back past your desk. She doesn't say anything. She's trying really hard not to smile.
+[GWEN exit]
+{knows} [TUNDE enter]
+{knows} TUNDE proud: She practiced on me again. I got to be Luis this time. I actually teared up.
+{shoes} > A guy from shipping says, "Nice shoes." You say, "Thanks!" and keep walking. Tunde saw the whole thing.
+{horse} > There's a drawing of a horse on your desk. It's from Tunde. The legs are terrible.
+LATER: She's doing it every week now. Next Thursday it's Bram, so she's having a hard time coming up with something.
+END She does it every Thursday
+
+== email
+[set office day]
+[music none]
+{vague} > It takes ten minutes to calm Luis down. After that, Gwen does them by email.
+{kept & !took_it} > The next Thursday she gets halfway to Luis's desk. Then she turns around and sends him an email. It's a really nice email. He prints it out.
+{perfect & took_it} > The next Thursday she sends Luis an email. It's nice. It's two lines, and she signs it "Best." She doesn't eat lunch with Tunde that week.
+{perfect & !took_it} > The next Thursday she sends Luis an email. It's nice. It's two lines, and she signs it "Best." There's a code on her phone now, too.
+{read_more} > You say thank you a lot more than you used to. You never tell anybody why.
+{luis} GWEN amused: You were right about Luis, by the way. I went back and looked, and he did do all the numbers.
+{gave_back} > Gwen brings up that line you said you stole from her. "That sounds like a really bad week."
+{gave_back} GWEN thoughtful: I was thinking about it, and I don't think I ever taught you that. I think you just did that.
+{money} > You get one, too, at the end of the month. There's a two percent raise in it. So you did get your money.
+{horse} > There's a drawing of a horse on your desk. It's from Tunde. The legs are terrible.
+{took_sorry} > The guy from Harlow only wants to talk to you now. He's still pretty loud.
+LATER: She does one every week, and people save them. She just never gets to see anybody's face.
+END She does it by email now
+
+== calendar
+[set office day]
+[GWEN text]
+> It's the next Thursday, 3:15. The reminder goes off on Gwen's phone. It's supposed to be Luis's turn. She looks at it for a second, and then she turns it off.
+{!took_it} [show phone hand GWEN]
+{!took_it} [show phone table]
+{!took_it} > There's a code on her phone now. She puts it face down when you walk by.
+{took_it} [TUNDE enter]
+{took_it & !cold} TUNDE hurt: So she asked me about it, and she was like, super nice. It was awful.
+{took_it & cold} TUNDE hurt: She goes, "Did you tell them I was cold?" And I'm just standing there like, oh my god.
+{took_it & promised} > "You said you wouldn't say anything," he says. That's the only thing he says about it. He eats lunch at his desk for the rest of the week.
+{took_it & !promised} > You tell him you're sorry. He says it's fine. He eats lunch at his desk for the rest of the week.
+LATER: A few weeks later somebody new asks what Gwen's like. "She's nice," you say. "She's kind of hard to read."
+END She stopped telling people

@@ -1,0 +1,469 @@
+title: Long Sleeves in July
+id: long-sleeves
+region: motor
+role: friend
+level: 3
+minutes: 7
+skills: judgment, courage, empathy, calm
+cast: woman(Paige: long blond hoodie)
+set: park, day
+notes: A friend is being hurt by her husband. A bruise is mentioned and no violence is shown. Skipping this one is always allowed.
+logline: It's the middle of July, and your friend Paige won't roll up her sleeves.
+before: Paige has been one of your best friends for nine years, and you gave a toast when she married Grant. You two have lunch together every Thursday. On Sunday she told you on the phone that she'd hurt her arm. She said she walked into a door.
+goal: You want to find out if Paige is okay, and you want her to keep talking to you.
+principle: Make sure she can still call you
+why: Leaving can be the most dangerous part, and it often takes more than one try. Advocates say to believe her, let her decide, help her make a plan, and stay in touch. Losing her friends one at a time is part of how it's done to her.
+takeaway: You didn't get her out today. But she can still call you.
+mission: Save 1-800-799-7233 in your phone. It's the National Domestic Violence Hotline. Give it a boring name nobody would look at, like "Carpet Cleaning."
+ifthen: When a friend's story keeps changing | I'll ask her once, when we're alone, and make sure she can come back to me
+help: dv
+---
+
+== start
+SPARE WOMAN
+rude hurt: Okay. Wow.
+huh confused: What?
+nice warm: Aw. You're sweet.
+ask nervous: I don't know. Can we talk about something else?
+joke amused: Oh my god, stop.
+off confused: Where'd that come from?
+quiet nervous: What? What are you looking at?
+--
+[WOMAN sit]
+[show dog floor]
+[show bag right]
+[show papers hand WOMAN]
+[show phone left]
+WOMAN amused: Okay, so the bake sale. Somebody signed up to bring a vegetable. That's all it says. Just, a vegetable.
+> That's Paige, and that's her dog, Moose. It's ninety-four degrees out, and she's been talking really fast since you got to the duck pond. She had cake at work, so she didn't bring lunch. When you sat down, she texted somebody a picture of the bench.
+> She leans over to pet him, and her sleeve slides up. There's a big bruise on her arm. She pulls it back down.
+WOMAN playful: I walked into a cabinet. I'm such a klutz.
+LOOK 3 Something's not right with her today. What do you notice?
+* On Sunday she told you it was a door. ! @said
+  = notice 3; +door
+  # She said it on the phone, about the same arm. She must've forgotten what she told you.
+* She's been talking really fast since you got here. @said
+  # She's running the bake sale. She was like that last year, too, and that was a car wash.
+* She texted somebody a picture of this bench. ! @phone
+  = notice 3; +photo
+  # She did it without even thinking about it. Somebody wants to know where she is and who she's with.
+* It's lunchtime, and she isn't eating anything. @hands
+  # She had cake at work. Two pieces. She told you that when you sat down.
+* It's ninety-four degrees, and she's got long sleeves on. ! @clothes
+  = notice 3
+  # She can't be cold. She doesn't want you to see her arms.
+* Moose isn't even looking at the ducks. @dog
+  # It's ninety-four degrees out. He's not chasing anything right now.
+--
+(close WOMAN)
+? "I walked into a cabinet," she says, and she laughs. What do you say?
+* "If that was Grant, I'm gonna go talk to him." <escalate>
+  ~ if he ever touches you, I swear | I'll beat him up | I'm going over there | he'd have to deal with me | I'll kill him
+  = courage 1, empathy 1; woman -1; +threat
+  WOMAN nervous: Ha. Okay, don't say that.
+  # You want her to know you're on her side. But now if she tells you, she has to worry about what you're gonna do.
+* "That looks like it hurts." <comfort>
+  ~ poor you, that looks sore | ouch, does it still hurt | put some ice on it | that looks really bad
+  = calm 2, empathy 2; woman +0; +careful
+  WOMAN relieved: I know, right? I'm the worst.
+  # You were nice about it, and you didn't push her. But it sounds like you believe her about the cabinet, so now she doesn't have to tell you anything else.
+* "Wait, on Sunday you said it was a door." <confront>
+  ~ you told me it was a door | that's not what you said before | which one was it | your story doesn't add up
+  = courage 2, notice 2; woman -1; +caught, +pond
+  WOMAN annoyed: Okay, wow. What are you, a detective?
+  # You're right, and she knows you noticed. But she already lives with somebody who checks everything she says.
+* "Can I see it?" <ask>
+  ~ show me your arm | let me look at it | roll your sleeve up | can I look
+  = empathy 2, notice 1; woman -1; +looked, +pond
+  WOMAN nervous: No, it's fine. It's really gross.
+  # You were worried, and you wanted to make sure it wasn't bad. But she's been pulling that sleeve down all day so nobody would look.
+* "Is somebody hurting you?" <ask>
+  ~ did Grant do that | did someone do that to you | are you safe at home | is he hurting you
+  = courage 3, candor 2, empathy 2; woman +2; +asked
+  > She looks at the ducks. It takes her a while.
+  WOMAN numb: It was one time. It was like, two times.
+  # You just asked her. You didn't ask why she stays, and you didn't make it sound like it was her fault. That's why she could answer you.
+--
+{asked} -> told
+{pond} -> moose
+
+== somebody
+{threat} > She laughs a little. She doesn't look at you for a while.
+{careful} > She pets Moose for a while. She's not saying anything about the bake sale anymore.
+WOMAN nervous: Can I ask you something kinda dumb? Like, if somebody says they're gonna take an anger class, do people actually go to those?
+? "Do people actually go to those?" she says. What do you say?
+* "My cousin did. Every Tuesday, for like a year." <inform>
+  ~ yeah, totally | my cousin went and it helped | people change | of course they do | I'm sure he means it | anyone can change | give it time
+  = empathy 1, calm 1; woman -1
+  WOMAN hopeful: Yeah. No, yeah, that's what I thought.
+  # That's true, and it's what she asked you. But she was kind of asking if she should be scared, and now it sounds like she can just wait and see.
+* "You can tell me, you know. Whatever it is." <invite>
+  ~ Paige, you can tell me | I'm here if you want to talk | you can trust me | call me any time | day or night, I'm always here for you
+  = empathy 3, calm 1; woman +0
+  WOMAN warm: I know. You're the best.
+  # That's a really nice thing to say, and she knows you mean it. But she was already starting to tell you, and you didn't ask about any of it.
+* "Is it somebody I know?" <ask>
+  ~ who's somebody | who are we talking about | do you mean Grant | is this about you | who said that
+  = courage 2, notice 1; woman -1
+  WOMAN cold: It was just a question. It's for a friend.
+  # You both know who it is. But she said "somebody" so she wouldn't have to say his name, and you asked her for the name.
+* "I don't know. I guess it depends what they did." <ask>
+  ~ what did somebody do | what happened, Paige | what did he do | why does somebody need a class | tell me about somebody
+  = notice 3, courage 2, empathy 3; woman +3; +asked, +ticket
+  > She's still petting the dog.
+  WOMAN numb: Somebody got mad about a parking ticket.
+  # You didn't ask who. She'd said "somebody," and you left it like that. So she could tell you what happened, and she never had to say his name.
+--
+{!asked} -> call
+-> told
+
+== moose
+{caught} [WOMAN stand]
+{caught} > "It was both," she says. "It was a door on a cabinet." She gets up, and she forgets she's holding the leash.
+{looked} > She pulls her arm away, and the leash goes with it.
+[hide dog]
+[sound splash]
+> Moose is in the pond. He's going after the ducks.
+WOMAN afraid: No. No, no, no. Moose! Come here! Moose!
+[show dog floor]
+[WOMAN kneel]
+> It takes you both about ten minutes to get him out. He's got mud up to his ears, and he's so happy. You're laughing. She isn't.
+WOMAN anxious: He can't go home like that. Grant just got the car cleaned. He can't go home like that.
+? Grant's her husband. She's wiping the dog off with the sign-up sheets, and she's going really fast. What do you do?
+* "It's only mud, Paige." <minimize>
+  ~ it's just a dog | it'll dry | don't worry about it, it's a little mud | he'll get over it
+  = calm 1, candor 1; woman -1
+  WOMAN cold: It's not your car.
+  # It is only mud, and you wanted her to relax. But look how fast she's wiping. She already knows how it's gonna go when she gets home, and you told her it's nothing.
+* "I'll drive you home. He can go in my car." <fix>
+  ~ put him in my car | I'll take you both home | come on, I'll give you guys a ride | my car's already dirty, get in
+  = empathy 2, judgment 1; woman -1
+  WOMAN nervous: No, no. He'd wanna know why I was in your car.
+  # It would've fixed the mud. But he keeps track of how she gets home, and now that's one more thing she'd have to explain.
+* "What happens if he goes home like that?" <ask>
+  ~ what's he gonna do | would Grant get mad | what does he do when the car gets dirty | are you gonna be in trouble
+  = notice 3, courage 2, empathy 3; woman +3; +asked
+  WOMAN numb: Nothing. Not to Moose.
+  > She stops wiping.
+  # You asked about the dog, so she could answer you. Then she heard what she'd just said.
+* Go get the towel out of your car. <act>
+  ~ I help her dry him | I find something to dry the dog with | I've got a towel, hang on | let me help you clean him up
+  = empathy 2, calm 2, judgment 1; woman +1; +dried
+  WOMAN relieved: Oh my god, thank you.
+  > You get most of it off. She thanks you four more times.
+  # That really helped, and now there's one less thing waiting for her at home. You still don't know why she's so scared of a little mud.
+--
+{asked} -> told
+-> truck
+
+== told
+[music tender]
+> So it was Grant, her husband. That's what happened to her arm.
+WOMAN numb: He's not like that, though. Like, normally. He felt so bad about it, he was up all night, he was crying, and then he made pancakes.
+{door & !caught} WOMAN ashamed: Oh my god, I can't believe I told you it was a door.
+{threat} WOMAN anxious: And you can't say anything to him, okay? You can't do anything. You have to promise me.
+WOMAN ashamed: I already know what you're gonna say.
+? "I already know what you're gonna say." That's Paige, and she won't look at you. What do you say?
+* "Are you gonna be okay tonight?" <ask>
+  ~ are you safe tonight | is it safe for you to go home | what's tonight gonna be like | are you scared to go home
+  = judgment 3, empathy 2, calm 2; woman +2; +tonight
+  WOMAN thoughtful: Tonight? Yeah. He's always really nice after.
+  # You didn't tell her what to do. You asked about tonight, and she could answer that one. She said "always," too.
+* "You didn't do anything wrong. He's a monster." <blame>
+  ~ he's a monster, paige | what a monster | what a piece of garbage | I always knew there was something wrong with him | he's an abuser
+  = courage 1, empathy 1; woman -2; +closed
+  WOMAN angry: He's not a monster! He's Grant! You gave a toast at our wedding!
+  # The first half's true, and she needs to hear it. But she still loves him some of the time. Now she has to stick up for him, so she's not gonna tell you the rest.
+* "You and Moose can come home with me. Right now, if you want." <invite>
+  ~ you're coming home with me, I'll go get the car | you have to leave him | pack a bag, you're leaving | I'm getting you out of there | don't go back to that house | you can stay with me
+  = courage 2, empathy 1; woman -2; +closed
+  WOMAN afraid: No. No, see, this is why I don't... he'd know by like three o'clock. Just forget it, okay? I'm fine.
+  # Anybody who loves her would want to say that, and it's good she knows she could. But leaving can be the most dangerous part. It needs a plan, and it has to be her plan.
+{!ticket} * "How'd it start?" <ask>
+  ~ what was it about | why did he do it | did you have a fight | what happened right before | did you say something to him
+  = empathy 2, notice 1; woman -1; +set_off
+  > It was over a parking ticket.
+  WOMAN ashamed: I should've just told him about the ticket before he found it.
+  # You were trying to understand. But what she heard was "what did you do?", and she already asks herself that all night. She didn't do anything to make this happen.
+{ticket} * "How'd he find out about the ticket?" <ask>
+  ~ so what happened with the ticket | why did he do it | did you have a fight | what was the ticket for | did you say something to him
+  = empathy 2, notice 1; woman -1; +set_off
+  WOMAN ashamed: I should've just told him about the ticket before he found it.
+  # You were trying to understand. But what she heard was "what did you do?", and she already asks herself that all night. She didn't do anything to make this happen.
+* "I was just gonna say I believe you." <validate>
+  ~ I believe you | it's not your fault | thank you for telling me | you didn't deserve that
+  = empathy 3, calm 3, candor 2; woman +3
+  [WOMAN laugh]
+  WOMAN surprised: That's it? That's all you're gonna say?
+  > Then she has to look away for a while.
+  # She was all ready for you to tell her to leave him. She wasn't ready for somebody to just believe her.
+--
+{closed} > And that's it. She's not going to say any more about it today.
+{closed & pond} -> truck
+{closed} -> call
+{set_off} > She fixes her sleeve again.
+{tonight} WOMAN tired: He'll probably get flowers.
+> She's got her hand wrapped around Moose's collar.
+WOMAN tired: He says if I ever leave, he's keeping Moose.
+WOMAN numb: Or he'll just get rid of him. He said that one time.
+? "He's keeping Moose," she says, if she ever leaves. What do you say?
+* "I don't know how you do it." <praise-person>
+  ~ you're the strongest person I know | you can get through this | I admire you so much
+  = empathy 2; woman +0; +strong
+  WOMAN tired: I got yelled at yesterday cause of how I loaded the dishwasher.
+  # You meant it as a compliment. But she's exhausted, and she can't do anything with that.
+* "Promise me you'll call the police if he does it again." <act>
+  ~ you have to report him | call 911 next time | go to the police | you need to press charges
+  = judgment 1, courage 1; woman -1; +police
+  WOMAN numb: Yeah. Okay, I promise.
+  # She said that so you'd feel better. If you ever see it or hear it happening, you call. The rest of the time it's up to her, because she's the one who'll be home with him after they leave.
+* "I could take Moose. Like, any day. You don't even have to tell me why." <act>
+  ~ I'll look after the dog | Moose can stay with me | let me keep him for you | I can help with the dog
+  = judgment 3, perspective 3, empathy 2; woman +3; +dogsafe
+  WOMAN surprised: He snores, though, he's super loud.
+  YOU: So am I.
+  # A lot of people stay because of a pet. Now that's one less thing keeping her there, and you didn't ask her for anything.
+* "There's a hotline. They don't make you leave or anything, they just help you figure stuff out." <inform>
+  ~ I can give you a number to call | there are people who can help you plan | you could talk to the DV hotline
+  = judgment 3, candor 2, perspective 2; woman +2; +carpets
+  WOMAN thoughtful: They don't make you leave?
+  > The number's 1-800-799-7233. She saves it in her phone as "Carpet Cleaning."
+  # She thought you could only call if you'd already decided to go. You can call and not know what you want to do. If he looks through her phone, she can use yours.
+--
+{pond} -> truck
+-> call
+
+== truck
+{dogsafe} > She scratches Moose behind the ears for a really long time.
+{carpets} > She looks at the number one more time.
+{police} > She changes the subject. She asks you how work is.
+{strong} > You can't think of anything to say about the dishwasher.
+[hide papers]
+[WOMAN stand]
+{!carpets} > Her phone's been on the bench this whole time. She picks it up, and she's got four missed calls.
+{carpets} > Then she sees that she's got four missed calls. They're all from when you two were in the pond.
+[music tense]
+[sound horn]
+{asked} > Then somebody honks. There's a car at the gate with the window down. It's Grant.
+{!asked} > Then somebody honks. There's a car at the gate with the window down. That's Grant, her husband.
+{photo} > She sent him that picture of the bench. So he knew right where to look.
+{!photo} > He knew right where to look. She must've sent him a picture when you sat down.
+WOMAN afraid: Oh my god, he's here. Just be normal, okay?
+> By the time you get over there, she's got a big smile on. "There you are," he says. "I called you like four times."
+WOMAN happy: Moose went in the pond! We had to go in and get him!
+{dried} > He looks at the dog. Moose is almost dry. Then he looks at you.
+{!dried} > He looks at the mud. He looks at his back seat. He's still smiling, and then he looks at you.
+SPARE WOMAN
+rude happy: Moose went in the pond! We had to go in and get him!
+huh happy: Moose went in the pond! We had to go in and get him!
+nice happy: Moose went in the pond! We had to go in and get him!
+ask happy: Moose went in the pond! We had to go in and get him!
+joke happy: Moose went in the pond! We had to go in and get him!
+off happy: Moose went in the pond! We had to go in and get him!
+quiet happy: Moose went in the pond! We had to go in and get him!
+--
+-> grant
+
+== call
+{dogsafe} > She scratches Moose behind the ears for a really long time.
+{carpets} > She looks at the number one more time.
+{police} > She changes the subject. She asks you how work is.
+{strong} > You can't think of anything to say about the dishwasher.
+{!asked} > She goes back to the sign-up sheet. She's reading you all the names.
+[hide papers]
+[sound phone]
+[music tense]
+[show phone hand WOMAN]
+{asked} > Then her phone rings. It's Grant, on video. "Don't say anything," she says, really quietly. Then she picks up, and all of a sudden she's got a big smile on.
+{!asked} > Then her phone rings. It's her husband, Grant, on video. She picks up right away, and all of a sudden she's got a big smile on.
+WOMAN happy: Hi! Yeah, we're at the pond. Yeah, me and Moose.
+{photo} > He's asking whose bag that is on the bench. It's yours. It was in the picture she sent him.
+{!photo} > He's asking whose bag that is on the bench. It's yours. She must've sent him a picture when you sat down.
+WOMAN happy: He wants to say hi!
+SPARE WOMAN
+rude happy: He wants to say hi!
+huh happy: He wants to say hi!
+nice happy: He wants to say hi!
+ask happy: He wants to say hi!
+joke happy: He wants to say hi!
+off happy: He wants to say hi!
+quiet happy: He wants to say hi!
+--
+> She holds the phone out to you. She's still smiling, but her hand's shaking.
+
+== grant
+GUT act normal | say it to his face | walk away | freeze
+{!pond} ?key Grant's on the screen, and he's smiling at you. "Hey!" he says. What do you do?
+* "I know what you did, Grant." <confront>
+  ~ I know about the bruises | you should be ashamed | leave her alone | touch her again and see what happens
+  = courage 2; woman -4; +he_knows, +scared
+  > He keeps smiling. "What did I do?" he says. He's not asking you. He's asking her.
+  # That felt good for about one second. But you're going home to your own house tonight, and she's going home to him.
+* "Hi, Grant. Is everything okay at home?" <ask>
+  ~ how are things with you two | everything okay over there | how's married life
+  = courage 2, candor 1; woman -2; +home_q, +scared
+  > "Why wouldn't it be?" he says. He's still smiling, but now he's looking at Paige.
+  # It was just one little question. But he noticed, and now he's gonna want to know what she told you.
+* "Hey! Come with us next Thursday." <appease>
+  ~ you should come next time | come hang out with us | we miss you, come to lunch | you're invited next week
+  = calm 2, courage 1; woman -1; +invited
+  > "Yeah? Maybe I will," he says. He looks really happy about it. Then he's off the phone.
+  # It sounded totally normal, and that was smart. But you just gave him Thursday, and that's the one hour a week she gets without him.
+* "Hey! Did she tell you about the vegetable?" <lie>
+  ~ hey Grant, we're just talking about the bake sale | we were just talking about the vegetable | I make something up about the bake sale | tell him it's about the bake sale
+  = judgment 3, calm 3, courage 2; woman +3; +faked
+  > "A vegetable?" he says, and he laughs. In less than a minute he's off the phone.
+  # Being nice to him felt gross. But he hung up thinking nothing's going on, and that makes tonight safer for her.
+* Shake your head. <refuse>
+  ~ I don't take the phone | I refuse to say hello | I turn away | no thanks
+  = limits 2, candor 1, judgment 1; woman -1; +sandwich
+  WOMAN happy: Oh, they can't talk, they've got a mouth full of sandwich!
+  > There's no sandwich. She came up with that in half a second.
+  # You couldn't fake it, and that's okay. But she had to cover for you, and now she has to remember the sandwich if he asks about it.
+* Don't say anything. Look at the pond. <wait>
+  ~ I freeze | I don't say anything | I pretend I didn't hear
+  = calm 1, judgment 2; woman +0; +froze
+  WOMAN happy: They're watching a duck! Okay. Okay, love you. Bye!
+  # Nothing bad happened. But she had to do all of it by herself, and she probably does that a lot.
+--
+{pond} ?key "So what'd I miss?" Grant says. He's smiling at you, and Paige is standing right there. What do you say?
+* "I know what you did, Grant." <confront>
+  ~ I know about the bruises | you should be ashamed | leave her alone | touch her again and see what happens
+  = courage 2; woman -4; +he_knows, +scared
+  > He keeps smiling. "What did I do?" he says. He's not asking you. He's asking her.
+  # That felt good for about one second. But you're going home to your own house tonight, and she's getting in that car.
+* "She did her best to clean him up. She was worried about your car." <defend>
+  ~ she was really worried about your car | she thought you'd be mad | go easy on her, it was an accident | please don't be mad at her | she's scared you're gonna be upset
+  = candor 2, courage 1; woman -2; +told_him, +scared
+  > "Why would she be worried?" he says. He's still smiling, but now he's looking at Paige.
+  # You were sticking up for her, and you figured he'd be nice about it. But now he knows she talks to you about him.
+* "Come with us next Thursday. It's really nice out here." <appease>
+  ~ you should come next time | come hang out with us | we miss you, come to lunch | you're invited next week
+  = calm 2, courage 1; woman -1; +invited
+  > "Yeah? Maybe I will," he says. He looks really happy about it.
+  # It sounded totally normal, and that was smart. But you just gave him Thursday, and that's the one hour a week she gets without him.
+* "That was me. I let go of the leash." <lie>
+  ~ it was my fault | sorry, I dropped the leash | blame me, I had the dog | my bad, I'm the one who let him go
+  = judgment 3, empathy 3, courage 2; woman +3; +faked, +leash
+  > He looks at you for a second. Then he laughs. "No worries," he says.
+  # It's a lie, and it's a good one. Now the mud's your fault, so she doesn't have to explain it all the way home.
+* "Somebody signed up to bring a vegetable. That's all it says." <deflect>
+  ~ hey Grant, we're just talking about the bake sale | it's about the bake sale, somebody wrote vegetable | I make something up about the bake sale | tell him it's about the sign-up sheet
+  = judgment 2, calm 3, courage 1; woman +2; +faked, +veg
+  > "Like, just a vegetable?" he says, and he laughs.
+  # Being nice to him felt gross. But he thinks nothing's going on, and that makes tonight safer for her. He's still gonna ask her about the mud, though.
+--
+{pond} -> gate_car
+{!faked} [hide phone]
+{faked} [show phone left]
+{scared} -> hurry
+{faked} > She puts the phone face down on her leg. It's the first time she's done that all day.
+{sandwich} WOMAN anxious: You had turkey, okay? If he asks you.
+{froze} > She keeps smiling for a second after he's gone.
+{invited} > She stops smiling as soon as he's gone.
+
+== gate
+[music tender]
+[WOMAN stand]
+[hide phone]
+> It's 12:40, and she has to go. She packs everything up really neatly.
+WOMAN neutral: I gotta go pick up his shirts.
+> You walk her to the gate. Moose has to stop and smell every single tree.
+{faked} WOMAN thoughtful: He always walks so slow when we're going home. Have you ever noticed that?
+{sandwich} > She doesn't say much. She's still thinking about that sandwich.
+{froze} > She doesn't say much, and you don't either.
+{invited} WOMAN tired: He's gonna come, you know. He's gonna bring sandwiches.
+-> goodbye
+
+== gate_car
+> He gets out, and he goes around the back to put a towel down for Moose. The radio's on, so he can't hear you. You've got maybe ten seconds with her.
+{he_knows} WOMAN afraid: Why did you do that? Why would you do that?
+{told_him} WOMAN afraid: Why would you tell him that?
+{invited} WOMAN tired: He's gonna come, you know. He's gonna bring sandwiches.
+{leash} WOMAN thoughtful: You didn't let go of the leash.
+{leash} YOU: I know.
+{veg} > "A vegetable," he's saying, back there. He's still laughing.
+-> goodbye
+
+== hurry
+[music tense]
+[WOMAN stand]
+> She hangs up. She's already putting everything back in her bag.
+{he_knows} WOMAN afraid: Why did you do that? Why would you do that?
+{home_q} WOMAN afraid: Why would you ask him that?
+> She walks really fast, and Moose can't keep up. You catch up with them at the gate.
+
+== goodbye
+SPARE WOMAN
+rude hurt: Okay. Wow.
+huh confused: What?
+nice warm: Aw. You're sweet.
+ask nervous: I don't know. Can we talk about something else?
+joke amused: Oh my god, stop.
+off confused: Where'd that come from?
+quiet nervous: What? What are you looking at?
+--
+? She's going home to Grant now. What do you say before she goes?
+* "I don't think I can watch this, Paige." <withdraw>
+  ~ if you go back there, I'm done | I can't be friends with you if you stay | I can't watch you do this | you have to choose | it's him or me
+  = candor 1; woman -4; +ultimatum
+  WOMAN cold: Okay. No, I get it.
+  # It's true, and it really is awful to watch. But he's been telling her that all her friends are gonna get sick of her, and it sounds like one of them just did.
+* "If you ever text me asking for your cake stand, I'll come get you. Like, right then." <act>
+  ~ text me about your cake stand | if you ask for your cake stand I'll come get you | the cake stand means come get me | I'll come right then
+  = judgment 3, courage 2, empathy 3; woman +3; +dish
+  WOMAN confused: You don't have my cake stand.
+  YOU: Yeah, but he doesn't know that.
+  # Now she can ask you for help with him sitting right next to her. She didn't say anything, but she understood.
+* "Text me when you get home." <ask>
+  ~ message me when you're home | call me tonight and tell me everything | let me know you're okay
+  = empathy 3; woman -1; +texts
+  WOMAN embarrassed: He reads my texts. So don't, like, don't send me anything about this, okay?
+  # Anybody would say that. But it's not really her phone if he's reading it. Ask her what's safe before you send her anything.
+* "So, next Thursday? Same bench?" <invite>
+  ~ same time next week | I'll be here on Thursday | see you Thursday
+  = empathy 3, calm 3, judgment 2; woman +3
+  {scared} WOMAN numb: Maybe. I don't know. I'll see, okay?
+  {!scared} WOMAN warm: Yeah. Thursday. You're bringing the vegetable.
+  # You didn't ask her for anything, and you didn't make her promise. She just knows where you'll be. He's been cutting her off from people, and you're still here.
+--
+{he_knows} -> number
+{ultimatum} -> number
+{asked & faked & woman>=9} -> cake_stand
+{woman>=1} -> thursdays
+-> number
+
+== cake_stand
+[music hopeful]
+{!pond} > She waves at you from across the street. Moose already found another tree to smell.
+{pond} > She waves at you out the window. Moose has his whole head out of the other one.
+[WOMAN exit]
+[hide dog]
+{dish} LATER: It takes till February, and it's the second time she's tried to leave. This time she's got a plan. Somebody at the domestic violence hotline helped her make it. Grant leaves for work at six in the morning. At ten after six you get a text. "hey do you still have my cake stand." You get there, and Moose jumps in your car first.
+{!dish & dogsafe} LATER: It takes till February, and it's the second time she's tried to leave. This time she's got a plan. Somebody at the domestic violence hotline helped her make it. Grant leaves for work at six in the morning. At ten after six you get a text. "hey could you take Moose today." You go get both of them.
+{!dish & !dogsafe} LATER: It takes till February, and it's the second time she's tried to leave. This time she's got a plan. Somebody at the domestic violence hotline helped her make it. Grant leaves for work at six in the morning. At ten after six your phone rings. "Hey," she says. "Are you up?" You go get her, and you go get Moose.
+END She asked you for help, and you went
+
+== thursdays
+{!pond & !scared} > She waves at you from across the street. Then she pulls her sleeve down and goes to get his shirts.
+{!pond & scared} > She waves at you from across the street. Then she pulls her sleeve down.
+{pond} > She gets in, and she waves at you through the window. Then she pulls her sleeve down.
+[WOMAN exit]
+[hide dog]
+{carpets} > The hotline's still in her phone, under "Carpet Cleaning." She hasn't called it yet.
+{texts} > You don't text her. You really want to.
+{invited} > Grant comes to the next one. He's really nice to everybody, and she doesn't say much.
+{asked} LATER: She still comes on some Thursdays. Mostly you talk about the ducks. Then one time she sits down, and before you even say hi, she starts telling you the rest of it.
+{!asked} LATER: She still comes on some Thursdays. Mostly you talk about the ducks. Then one time she sits down, and before you even say hi, she starts telling you everything.
+END She still comes some Thursdays
+
+== number
+[WOMAN exit]
+[hide dog]
+> The next Thursday she doesn't show up. The week after that she texts you, "sorry!! so busy!!"
+{he_knows} > She says Grant doesn't really want you coming by the house anymore. She says it like it's no big deal.
+{ultimatum & !he_knows} > You told her you couldn't watch. So now she doesn't think she can call you.
+{asked & !he_knows & !ultimatum} > She told you about Grant, and then she got scared that she did. She's not going to bring it up again for a while.
+{!asked & !he_knows & !ultimatum} > She was trying to tell you something, and you both let it go. She's not going to try again for a while.
+LATER: You mail her a birthday card with a dumb joke about a vegetable in it, and nothing else. A long time after that you get a call from a number you don't know. Pick it up. Tell her you're still here.
+END She still has your number

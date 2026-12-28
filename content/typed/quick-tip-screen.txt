@@ -1,0 +1,36 @@
+? There's a line behind you, and everybody heard that. What do you say?
+1 ~ Does the screen let you change it after you hit enter? | Let me sort it out at the register, give me a sec so I don't make it weirder. | Wait, can I just fix that real quick? Is there a way to change it? | i take my card back and say sorry, let me redo it | can i redo that | let me fix that real quick | is there a way to change the tip
+2 ~ Yeah it's a hundred, deal with it, it's my money | No, a hundred's right, I'm keeping that tip, you guys earned it. | yep, a hundred, it's yours | i'm totally serious, keep it | you earned it
+3 ~ Sorry, I meant one dollar, not a hundred | Oops, that's a mistake, let me fix it | sry wrong number lol its 1 dollar | The machine doesn't do cents so I hit the wrong key, I meant to leave one dollar and I'm really sorry, can somebody show me how to change it before it goes through? | Typo, hon. I meant one dollar. Void it, please. | omg no lol i meant 1 | Um, sorry, I think I hit the wrong thing... | Oh my gosh, no, Milo, I typed one-zero-zero because this thing doesn't do cents. I'm so sorry about your car, but I really can't do a hundred before Friday. | I wish I could, honey, I know the car thing's rough. It was supposed to be a dollar. | Sorry, I meant to put one dollar, I hit the wrong button. Can I fix it? | Sorry everybody, that was a mix-up. Have a good day, guys! | lol sry wrong number, can i change it, idk how | i typed one too many zeros | that was supposed to be a dollar | i didn't mean to do a hundred | it was a typo
+CLERK confused: Um, it hasn't gone through yet. Why, is something wrong with your card?
+~ Can I cancel that? Like, undo it? | Can you refund it? I'll just hand you a dollar in cash. | Wait, did it go through already? Can it be undone? | can you void that | cancel it please | did it charge me already | can i get a refund
+* You turn the screen around and point at it. He leans over the counter to look at it, too.
+CLERK excited: Yeah, no, I saw it! A hundred!
+~ Grab the screen and fix it yourself | turn the screen around and point at the extra zeros | show him the screen | point at the screen | i grab the screen
+CLERK shocked: Not a big deal? I've never gotten more than like six bucks!
+~ Relax, it's a tip, it's not a big deal | it's no big deal | it's just a tip | calm down, it's only money
+CLERK confused: The cents? No, it just does whole dollars. Everybody gets mixed up by that.
+~ Does the screen not do cents at all, or just this one time? | why doesn't it do cents | how does this thing work | does it only do whole dollars
+CLERK confused: Wait, you're not? Cause it says a hundred on here.
+~ No, I'm not serious. It's a five dollar coffee, Milo. | i'm not serious | are you kidding, no | of course i'm not serious
+
+? Your phone bill's $123, it's two weeks late, and it comes out tonight. What do you tell him?
+1 ~ Wait, I meant one dollar, can we fix it? | It was supposed to be one dollar and I didn't mean to type that. My phone bill's coming out tonight and I can't afford a hundred dollar tip, so I need you to fix it before it goes through, sorry | No. One dollar. Cancel it before it goes through. | Milo, I feel awful, but my phone bill's a hundred twenty-three dollars and it comes out tonight. I've got a hundred thirty-one. It was a typo, so it's gotta be a dollar. | No, it's a mistake, I meant one dollar. Please let me fix it. | i hit cancel and type 1 instead | it was supposed to be one | a dollar, like i meant to | one dollar please
+2 ~ five's fine | do a five dollar tip | put in 5
+3 ~ two bucks | i can do two | make it a 2
+4 ~ Yeah, it's a hundred, I'm sorry, I can't change it | nah its fine keep the hundred dude lol | Milo, just take it, it's not like you're gonna pay my bills | Yeah it's a hundred, I'm keeping the tip. I'm good, thanks. | Don't worry about it, I'll pay off my phone bill tomorrow and figure it out. | yeah, a hundred | keep the hundred | just take it
+CLERK embarrassed: No, yeah, you don't have to do a hundred. Just tell me what to put.
+~ Milo, I'm kind of broke this week, I can't do a hundred | Absolutely not. I can't pay my phone bill if you keep that. | I'm really sorry about your car. I'll get you something better on Friday when I get paid, but I can't do this. | I can't really afford a hundred right now, but I'd like to fix it without making it weird. | i can't afford a hundred | i'm broke till friday | i can't do that much | that's too much
+* The cancel button beeps, and the screen goes right back to the tip.
+CLERK embarrassed: It won't let me cancel. I have to put a number in. Sorry, it's so old.
+~ Tell him to cancel it and I'll pay with my card at the other screen | nah bro cancel it thats my phone bill | Hit cancel, run the coffee again, and I'll drop a dollar in the jar. | reach over and hit cancel | cancel the whole thing | hit cancel | start over | can we void it and run it again
+CLERK embarrassed: Like, no tip at all? I mean, that's fine, but it won't let me put zero.
+~ Actually, forget the tip, I'll pay you back next week | Um, could we maybe not? I'm so sorry. | no tip | zero | can i just not tip | forget the tip
+CLERK neutral: No, it doesn't take anything out till I hit okay.
+~ If I say no right now, does it just not charge me? | Does it take the tip out of my card right away or after I confirm? | did it charge me yet | has it gone through | when does it charge my card
+CLERK neutral: Yeah, no, I can change it. What do you want me to put?
+~ Can I just put in a smaller number? Is that allowed? | nah its a mistake lol. can u fix it plz | can you change it | can i do less | can you make it smaller | fix it please
+CLERK neutral: I mean, the coffee's five. The tip's whatever you want it to be.
+~ Wait, is that more than the coffee? Are you sure you want that? | how much is the coffee | what's the total | how much do people usually tip
+CLERK nervous: No, you're good. There's just kind of a line, so I gotta put something in.
+~ Thanks for being so nice about it, Milo. Sorry for the mess. | thanks for being cool about it | sorry about all this | sorry for the mess

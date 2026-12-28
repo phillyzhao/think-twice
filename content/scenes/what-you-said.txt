@@ -1,0 +1,305 @@
+title: What You Said
+id: what-you-said
+region: cingulate
+role: partner
+level: 2
+minutes: 5
+skills: repair, candor, empathy
+cast: remy
+set: kitchen, morning
+notes: A cruel thing said about the death of a parent.
+whatif: In this one, Remy's dad died two years ago.
+logline: Last night, in the middle of a fight, you used the worst thing Remy ever told you against {him}. Now it's morning.
+before: Remy is your partner. Two years ago, when {his} dad was dying, {he} stopped to get a coffee on the way to the hospital, and {he} got there too late. {He}'s never told anybody that except you. Last night you two had a huge fight about who's never there for anybody, and you threw it in {his} face.
+goal: You want to make this right, as much as you can, before {he} leaves for work.
+principle: Say exactly what you did
+why: When people rated apologies, saying what you did and that it was your fault counted the most. Asking to be forgiven counted the least (Lewicki, 2016). "Sorry for everything" makes the other person figure out if you even know what you did.
+takeaway: You can't take it back. You can stop asking them to tell you it's okay.
+mission: Is there somebody you've only told "sorry about everything"? Text them the one thing you're actually sorry for.
+ifthen: When I'm about to say "sorry for everything" | I will say the one thing I did, out loud
+---
+
+== start
+[REMY sit]
+[show coffee counter]
+REMY neutral: I signed Dot's form, it's in her bag.
+> {He} says it like it's any other morning. It's 6:50, and Remy's still in yesterday's clothes. {He} made a full pot of coffee, and nobody's touched it.
+REMY tired: And please don't say sorry again. You said it like ten times last night, and I can't hear it again before work.
+SPARE REMY
+rude cold: Yeah, you were really good at that last night, too.
+huh confused: What?
+nice tired: I know. I just can't do nice right now.
+ask tired: I don't know. I didn't sleep.
+joke cold: Are you seriously making jokes right now?
+off confused: What does that have to do with anything?
+quiet tired: Okay. Or don't say anything.
+--
+(close REMY)
+?type {He} just told you not to say sorry again. {He} hasn't looked at you since you came in. What do you say or do?
+* "I'm sorry." <apologize>
+  ~ i know, but i'm sorry | i'm so sorry | please let me say it one more time | i have to say it, i'm sorry
+  = repair 1, candor 1; remy -2; +again
+  REMY cold: Okay. That's eleven.
+  # You really are sorry. But {he} asked you for one thing this morning, and it took you about four seconds.
+* "I was exhausted, and I took it out on you." <own>
+  ~ let me explain | i was so tired last night | it wasn't really about you | can i tell you my side
+  = candor 2; remy -3; +explained
+  REMY cold: I was there. I know what was going on.
+  # You kind of said it was your fault. But mostly you told {him} how tired you were, and {he}'d just asked you not to do this before work.
+* "Is that the picture day one?" <comply>
+  ~ which form | the one for picture day | did she pick a background | thanks for doing the form
+  = empathy 3, repair 2, calm 2; remy +2; +ten, +lasers
+  REMY tired: Yeah. She wants the lasers.
+  > That's a background. It's four dollars extra.
+  # {He} wanted a normal morning, and you really wanted to say sorry. So you talked about picture day. That's the first thing {he}'s asked you for since last night, and {he} got it.
+* "Okay." Sit down across from {him}. <stay>
+  ~ okay, i won't | i just sit down | i say okay and stay there | alright, i'll be quiet
+  = empathy 2, repair 2, candor 1; remy +1; +ten, +sat
+  > You sit there and look at {him}. After a while {he} turns {his} chair a little, so you're not right across from {him}.
+  # That's what {he} asked for, and it was hard to do. But "please don't say sorry" kind of means "please don't sit there looking sorry," too.
+* Pour the coffee out, so {he} doesn't have to look at it. <act>
+  ~ i dump the coffee | get rid of the coffee | i throw the coffee out | put the pot in the sink
+  = empathy 2, repair 1; remy +0; +dumped
+  [hide coffee]
+  REMY confused: What are you doing? I made that for you.
+  # You were trying to be nice about it. But {he} got up after a night like that and made your coffee anyway, and now it's in the sink.
+--
+== for_what
+{explained} > So you don't explain it.
+{dumped} > The whole kitchen smells like coffee now.
+{lasers} > {He} zips up Dot's bag. {He}'s still looking at the zipper when {he} says it.
+{again} REMY hurt: Eleven times, and you still haven't said what for. "Go get a coffee, Remy. That's what you do." You remember saying that?
+{!again} REMY hurt: You said it ten times, and you never even said what for. "Go get a coffee, Remy. That's what you do." You remember saying that?
+> Two years ago, a nurse called about {his} dad and told {him} to hurry, and {he} stopped for a coffee on the way. {He} got there eleven minutes too late. {He} still doesn't know why {he} stopped, and you're the only person {he}'s ever told.
+? "You never even said what for," {he} says. So what are you sorry for?
+* "For hurting you." <apologize>
+  ~ for making you feel bad | that i hurt your feelings | for upsetting you | i'm sorry you got hurt
+  = repair 2, empathy 1; remy -1; +vague
+  REMY tired: People hurt each other all the time. That's not what that was.
+  # You did hurt {him}. But you could say that about any fight, and this wasn't any fight.
+* "For all that stuff about you not being there for people." <apologize>
+  ~ for everything | for the whole night | for all the stuff i said | just all of it
+  = repair 1, candor 1; remy -3; +vague
+  REMY cold: I don't care about everything. I said stuff too. It was one thing.
+  # You were both saying that all night. When you're sorry for all of it, {he} still doesn't know if you get which part it was.
+* "For using your dad." <own>
+  ~ for saying the coffee thing | i used something you told me against you | for bringing your dad into it to win | for what i said about your dad
+  = repair 3, candor 3, empathy 1; remy +3; +named_it
+  > {He} puts {his} water down.
+  REMY hurt: Yeah. You did.
+  # That's the one. It took you four words, and {he} didn't have to explain it to you.
+* "For making you sorry you told me." <own>
+  ~ for making you regret telling me | you trusted me and now you wish you didn't | that you can't trust me now | for making you feel like you can't tell me stuff
+  = repair 2, candor 1, empathy 2; remy +0; +regret
+  REMY hurt: Well, I am.
+  # That's true, and {he}'s been thinking about it all night. But that's what happened to {him}. {He} asked you what you did.
+* "For being such an asshole to you." <own>
+  ~ i was a dick | for being the worst | i was such a jerk | for acting like that
+  = repair 1, candor 2; remy -1; +vague
+  REMY tired: You're kind of an asshole every time you're mad. This wasn't that.
+  # You were hard on yourself, and you meant it. But it's about what kind of person you are, and {he} asked you what you did.
+--
+== ready
+{named_it} > Neither of you moves for a second.
+{regret} > {He} pulls {his} sleeves down over {his} hands. It's a while before {he} says anything.
+{vague & !dumped} > {He} looks over at the coffee, and then {he} asks you.
+{vague & dumped} > {He} looks over at the empty pot, and then {he} asks you.
+REMY hurt: Were you just like, saving that for when you needed it?
+> You weren't. But you do think about it sometimes, when you two drive past that hospital.
+? "Were you saving that?" {he} says. What do you say?
+* "No. You know me better than that." <defend>
+  ~ of course not, that's not who i am | i'd never save something like that | you know i'm not like that | how can you think that
+  = candor 1; remy -3; +know_me
+  REMY cold: I thought I did.
+  # You want {him} to remember who you are. But last night's the most recent thing {he} knows about you.
+* "No. I wanted you to stop, and I knew that would do it." <honest>
+  ~ i was looking for something that would hurt | i wanted to win | i reached for the worst thing i had | i thought of it right then and i said it
+  = candor 3, repair 2; remy +2; +aimed
+  > {He} looks right at you for the first time this morning.
+  REMY hurt: Well, it worked.
+  # That's ugly, and it's true. It's just not all of it. You left out the hospital, and {he}'s going to get there.
+* "Not saving it. But I've thought about it before." <honest>
+  ~ i've thought about it, yeah | it's crossed my mind before | i wasn't saving it but i remembered it | i think about it sometimes
+  = candor 3, repair 2, empathy 2; remy +2; +thought
+  REMY shocked: You've thought about it? Like, when?
+  YOU: I don't know. When we drive past the hospital.
+  # That hurt more than a no. But {he}'s been up all night wondering what else you've got, and now there's one thing {he} doesn't have to wonder about.
+* "I don't know. I don't even know why I said it." <deflect>
+  ~ i don't know where that came from | it slipped out | i wasn't even thinking
+  = candor 1, repair 1; remy -1; +dont_know
+  REMY tired: I know why you said it. I just wanna hear you say it.
+  # Maybe that's how it feels. But {he} trusted you with it, so {he} knows exactly where you got it.
+--
+
+== list
+{aimed} > {He} rubs {his} eyes for a while.
+{thought} > {He} nods, really slowly.
+{know_me} > {He} looks at you like you just came to the door selling something.
+{dont_know} > {He} waits for you to say it. You don't, so {he} keeps going.
+REMY numb: I was up all night just going through it in my head, like, what else did I tell you?
+{thought} REMY numb: So what else have you thought about? Like, what are you gonna say next time?
+{!thought} REMY numb: Like what else do you even have on me? What are you gonna say next time?
+?type {He} was up all night going through everything {he}'s ever told you. What do you say?
+* "Like what?" <ask>
+  ~ what else | tell me what's on the list | what'd you come up with | what other stuff
+  = candor 1; remy -3; +guarded
+  REMY suspicious: Why would I tell you that?
+  # Most days it's good to ask. This morning it sounds like you want to know what else you could use.
+* "I'm not gonna use any of it." <comfort>
+  ~ you can trust me | i'd never do that again | i promise it's safe with me | that'll never happen again
+  = empathy 1, candor 1; remy -1; +guarded
+  REMY sad: You would've said that yesterday, too.
+  # You mean it. But {he} would've sworn that about you too, until eleven o'clock last night.
+* "You want one of mine? I've got some bad ones." <disclose>
+  ~ i'll tell you one of mine | ask me anything you want | then you should have something on me | let's make it even
+  = candor 2, empathy 1; remy -1; +trade
+  REMY tired: I don't want one of yours. I want mine back.
+  # You wanted to make it even. {He} doesn't want something to use on you. {He} wants to not have told you.
+* "Then don't tell me anything for a while." <comply>
+  ~ you don't have to tell me stuff | keep it to yourself till you trust me | you can stop telling me things | tell somebody else for a while
+  = empathy 2, repair 2, candor 1; remy +1; +nobody_else
+  REMY sad: Who else am I gonna tell?
+  # You gave {him} an out, and that was decent of you. It's just that it's always been you, and {he} doesn't have a spare.
+* "Yeah. I'd be doing the same thing." <validate>
+  ~ of course you are | i would do the same | that makes sense | i gave you a reason to
+  = empathy 3, candor 2, repair 2; remy +3; +same_thing
+  > It's almost a laugh. {He}'s still thinking about that whole list in {his} head.
+  REMY sad: It's so long, cause I tell you everything.
+  # You didn't tell {him} not to worry. You did give {him} a reason to worry, and you're not acting like you didn't.
+--
+
+== believe
+[sound alarm]
+{guarded} [REMY stand]
+{guarded} [REMY turnaway]
+{guarded} > Cal's alarm goes off upstairs, and {he} gets up. Now {he}'s at the sink with {his} back to you. You've got maybe ten minutes before both kids come down here.
+{same_thing & !sat} > That's Cal's alarm, upstairs. You've got maybe ten minutes before both kids come down here. {He} turns {his} chair a little, so {he}'s facing you.
+{same_thing & sat} > That's Cal's alarm, upstairs. You've got maybe ten minutes before both kids come down here. {He} turns {his} chair back, so you're right across from {him} again.
+{trade} > That's Cal's alarm, upstairs. You both wait till he turns it off. You've got maybe ten minutes before both kids come down here.
+{nobody_else} > That's Cal's alarm, upstairs. {He} looks at the ceiling, and then at you. You've got maybe ten minutes before both kids come down here.
+{thought} REMY afraid: So what do you think, then? When we drive past there? That my dad was dying and I just stopped for coffee?
+{!thought} REMY afraid: Is that what you really think, though? Like, that my dad was dying and I just stopped for coffee?
+GUT say no | say yes | hug {him} | leave the room
+?key The kids are about to come down, and {he}'s waiting for an answer. What do you tell {him}?
+* "I think eleven minutes wouldn't have changed anything." <minimize>
+  ~ you couldn't have done anything | he wouldn't have known you were there | it wouldn't have made a difference | he was already gone, babe
+  = empathy 3, candor 2; remy +0
+  REMY hurt: He was by himself, though. For eleven minutes.
+  # You were trying to make it hurt less, and maybe it's even true. But {he} asked what you think of {him}, and you told {him} about the eleven minutes.
+* "I think you needed a minute." <comfort>
+  ~ you needed some time | i think you weren't ready | anybody would've needed a second | i think you needed to breathe
+  = empathy 3, candor 2; remy +0; +polite
+  REMY hurt: A minute for what?
+  > You don't answer that. You both know for what.
+  # That's the polite version, and it's almost it. But {he} asked what you really think, and {he} can tell you stopped halfway.
+* "No. I said it because I was mad." <defend>
+  ~ it didn't mean anything | i wasn't thinking | it was just words | i was just angry
+  = candor 1; remy -3; +brushed
+  REMY hurt: But you thought of it, though.
+  # That's supposed to make {him} feel better, but mostly it gets you off the hook. {He} still doesn't know what you really think.
+* "I think you didn't wanna go in there." <reflect>
+  ~ you were terrified and you needed a minute | i think you couldn't face going in | i think you were stalling cause you were scared | i think you were just scared
+  = candor 3, empathy 3, repair 2; remy +3; +told_theory
+  {thought} REMY hurt: That's what you think about? When we drive past there?
+  {!thought} REMY hurt: So you have thought about it.
+  YOU: Yeah. I think you were scared.
+  [REMY cry]
+  REMY crying: They were making a new pot, and I just stood there. I could've left. I just stood there and waited for it.
+  # You've thought that for two years, and you never told {him}, and it hurt to hear. But {he}'s been thinking something a lot worse than that.
+* "No. God, no. I've never thought that." <comfort>
+  ~ i don't think that at all | never | you know i don't | no way, babe, no
+  = empathy 2, candor 1; remy -1
+  {thought} REMY cold: You just said you did.
+  {!thought} REMY sad: You didn't even think about it.
+  # You love {him}, so you said no right away. It came out so fast that it didn't sound like a real answer.
+--
+
+== shoes
+[REMY stand]
+[show shoes floor]
+{told_theory} > Remy wipes {his} face with a dish towel. You can hear Dot running water upstairs.
+{polite} > "A minute," {he} says again. Then {he} gets up.
+{brushed} > Remy gets up and puts {his} glass in the sink, kind of hard.
+{!told_theory & !polite & !brushed} > Remy gets up. {He} doesn't say anything else.
+> {He} pulls a clean shirt out of the laundry basket and puts it on without looking. It's inside out. {He}'s got thirty seventh-graders at eight.
+{aimed} > {He} looks at you while {he}'s tying {his} shoes. {He} hasn't forgiven you. But {he}'s looking at you.
+? {He}'s about to walk out the door. What do you say or do?
+* "I'll get the kids at three." <act>
+  ~ i've got pickup today | i'll do the kids this afternoon | don't worry about pickup | i'll handle the kids
+  = repair 3, empathy 3; remy +3; +pickup
+  REMY tired: Okay. Dot needs her cleats.
+  # You took something off {his} day, and that's a kind of sorry {he} can actually use. {He} still walked out of the house with {his} shirt on inside out, though.
+* "Are we okay?" <ask>
+  ~ do you forgive me | tell me we're good | are you still mad | are we good
+  = candor 1; remy -3; +begged
+  REMY tired: I don't know. I have to go to work.
+  # You want to stop feeling like this, and you want {him} to do it for you. {He} doesn't know yet.
+{!dumped} * Give Remy {his} travel mug, like you do every morning. <act>
+  ~ i give {him} coffee for the road | here's your coffee | don't forget your mug | hand over the coffee
+  = empathy 2; remy -1
+  > {He} looks at it, and then you look at it. It's full of coffee.
+  # You do it every day, so your hands just did it. But coffee's going to be a weird subject around here for a while.
+* "Your shirt's inside out." <inform>
+  ~ turn your shirt around | the tag's showing | you've got your shirt on inside out | hey, your shirt
+  = empathy 3, candor 2, repair 2; remy +3; +shirt
+  > {He} looks down. {He} fixes it right there by the door.
+  REMY tired: Oh my god. Okay. Thanks.
+  # You didn't ask {him} for anything, and you didn't bring up last night again. Somebody was going to notice that shirt today, and it got to be you.
+* "I love you." <comfort>
+  ~ i love you so much | i'm going to be better | i'll make it up to you | i love you, have a good day
+  = empathy 2, repair 1, candor 1; remy +0
+  REMY sad: I know you love me. That's what's so messed up about it.
+  # It's true, and {he} believes it. It just doesn't fix this one, because you loved {him} last night, too.
+--
+{brushed} -> brother
+{begged & remy>=-4} -> asking
+{told_theory & named_it & remy>=12} -> cup
+{remy>=-4} -> parking
+-> brother
+== cup
+[REMY exit]
+[light day]
+[music tender]
+[sound buzz]
+> At 3:20 {he} texts you a picture of a coffee, in the cup holder in {his} car. A minute later {he} writes, "its so bad"
+> It takes you a second. {He}'s making a joke about the coffee. It's a tiny one, but it's a joke.
+{ten} > And then, "you only said it ten times. i noticed that"
+{!ten} > And then, "you said what it was for. finally"
+> And then, around four, "i was scared. i never told anybody that part"
+{pickup} > You write back, "got the kids. got the cleats." {He} writes, "my shirt was inside out ALL DAY"
+{shirt} > And then, "some kid said i look tired. nobody said anything about my shirt"
+LATER: {He}'s still mad at dinner, and {he}'s still kind of mad on Sunday. It's a long time before {he} tells you anything like that again. When {he} does, it's in the car, and it's something small. {He} looks over to see what you do with it.
+END {He}'s starting to tell you things again
+
+== parking
+[REMY exit]
+[sound door]
+> {He} leaves, and {he} doesn't slam the door.
+{!dumped} > Dot comes down and asks why there's so much coffee.
+{dumped} > Dot comes down and asks why it smells like that in here.
+{pickup} > You find the cleats. They were in the dryer.
+{shirt} > You keep thinking about the shirt. {He} would've taught like that all day.
+{lasers} > You put four dollars in Dot's envelope, for the lasers.
+{trade} > You keep hearing it all day. "I want mine back."
+{nobody_else} > You keep hearing it all day. "Who else am I gonna tell?"
+LATER: {He}'s super polite to you for nine days. On the tenth day {he} says you park like an idiot, and you've never been so happy in your life.
+END {He} made fun of your parking
+
+== asking
+[REMY exit]
+[sound door]
+> You text {him} at nine. "are we ok?" You text {him} at eleven, too, and again at one.
+[sound buzz]
+> At three {he} writes back. "please stop asking me that"
+{told_theory} > And then, "i heard what you said about being scared. i just need to be mad for a while"
+LATER: You do stop asking. It takes you till about Sunday. That night {he} sits a little closer to you on the couch than {he} has to, and you don't say one word about it.
+END You stopped asking
+
+== brother
+REMY cold: I'm gonna be late. But that's what I do, right?
+[REMY exit]
+[sound door]
+{!dumped} > The coffee maker shuts itself off at 8:30. The pot's still almost full.
+{dumped} > You stand there for a while with the empty pot.
+LATER: A few nights after that you hear {him} on the porch, on the phone with {his} brother. {He}'s telling him about the eleven minutes. It used to be only you who knew that.
+END Now {he} tells {his} brother instead

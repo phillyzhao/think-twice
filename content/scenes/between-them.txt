@@ -1,0 +1,378 @@
+title: Between Them
+id: between-them
+region: auditory
+role: friend
+level: 1
+minutes: 5
+skills: limits, candor, calm, empathy
+cast: oscar, woman(Bettina)
+set: kitchen, day
+story: Oscar | 2
+notes: none
+logline: Your friend Oscar and his ex-wife are thirty feet apart and won't talk to each other. They both want something from you.
+before: Oscar and Bettina are both your friends. They got divorced two years ago. He still cooks for her, she still does his taxes, and they still don't really talk, so a lot of it goes through you. Oscar runs a little restaurant, and it's still named after her. You stopped by for coffee.
+goal: You want to stay friends with both of them, and you want them to tell each other things themselves.
+principle: Don't be the go-between
+why: When a message goes through somebody else, it gets changed, and whoever carried it gets blamed by both sides. You can care about two people without passing anything along.
+takeaway: You can love them both and still say "you tell him."
+mission: Next time somebody says "can you tell her," say "you should tell her that," and then talk about something else.
+ifthen: When somebody asks me to pass something along | I will say it should come from them, and then stay and hang out
+---
+
+== start
+SPARE OSCAR
+rude hurt: Whoa, whoa, whoa. What did I do?
+huh confused: What? I can't hear you, the fan's on.
+nice warm: Yeah, yeah. You want some bread?
+ask nervous: I don't know, I don't know. I'm just trying to make lunch here.
+joke amused: Okay, that's funny. That's very funny.
+off confused: What does that have to do with anything?
+quiet anxious: What? What's that face?
+--
+[OSCAR stand]
+[show plate hand OSCAR]
+(close OSCAR)
+OSCAR nervous: Is she eating? She's not eating. Can you take her this? But don't say it's from me.
+{you_know_no_one:ate_hers} OSCAR annoyed: And don't tell me you already had a sandwich.
+{you_know_no_one:outed} OSCAR stern: And don't say anything about the fish.
+{you_know_no_one:told_off} OSCAR nervous: And I know, I know, it's her lunch. I just made it.
+> "She" is Bettina, his ex-wife, out at table four. It's three o'clock, and she's had one cracker. It's a plate of veal. The last time he took one out there himself, she packed up and went home.
+? He's holding the plate out to you. What do you do?
+* "Okay. I'll just say it's from the kitchen." <comply>
+  ~ sure, I'll bring it | okay, give it to me | I'll take it to her | fine, hand it over
+  = empathy 3, calm 3; oscar +2; +veal
+  OSCAR relieved: Yeah! Yeah, that's good. The kitchen. That's true, even.
+  # It's lunch. It isn't a message, and she's hungry. The last time he tried it himself, she went home, and you can walk a plate over there without anybody going home.
+* "She's gonna know it's from you, though. Who else would it be from?" <joke>
+  ~ she's going to know it's you | there's nobody else here, oscar | who else would it be from | lol who else works here
+  = candor 2, calm 2, limits 1; oscar +1; +teased
+  OSCAR embarrassed: So say somebody sent it back. Just say it was a mistake or something.
+  [show plate counter]
+  > You leave the plate on the counter. He's still staring at it when you walk out.
+  # He knows it's silly, and you were nice about it. But the plate's in the kitchen, and she's out there with her cracker.
+* "Are you trying to get her back? Like, honestly." <ask>
+  ~ are you trying to win her back | what's going on with you two | do you still love her
+  = candor 2, empathy 1; oscar -2; +pried
+  OSCAR stern: It's lunch! I'm just giving her lunch!
+  # Yeah, probably. But he wasn't ready to talk about that, and you just said it out loud in his kitchen.
+* "She's right there. You take it to her." <boundary>
+  ~ you do it | why don't you bring it out | go say hi | I'm not carrying that
+  = limits 2, candor 2; oscar -1; +your_turn
+  OSCAR afraid: I can't, I'm busy. I gotta do all this parsley.
+  # He did that last time, and she packed up and went home. You were asked to carry some veal, and that's all it was.
+--
+
+== table
+[set restaurant day]
+SPARE WOMAN
+rude cold: Okay. Wow. I'll just call somebody else.
+huh confused: What?
+nice warm: Aw. You're sweet.
+ask tired: I don't know. I haven't really thought about it.
+joke amused: Ha. Don't make me laugh, I'm trying to be serious.
+off confused: What does that have to do with Oscar?
+quiet nervous: What? Say something.
+--
+[WOMAN sit]
+[show papers table]
+(close WOMAN)
+{veal} [show plate table]
+{veal} > You put the plate down in front of Bettina. She looks at it, and then she looks at the kitchen.
+{veal} WOMAN neutral: He put lemon on it. He always puts lemon on it when he wants something.
+{teased} > Bettina points at the kitchen before you even sit down. "Is it veal?" she says.
+{pried} > You can hear him in there, chopping really hard. Bettina looks at you. "What'd you say to him?"
+{your_turn} > "Is he busy?" says Bettina. You tell her he's doing parsley. "It's three in the afternoon," she says.
+{you_know_no_one:ate_hers & veal} WOMAN warm: I'd split a sandwich with you, but apparently I'm having veal.
+{you_know_no_one:ate_hers & teased} WOMAN warm: I'd split a sandwich with you, but apparently I'm having veal.
+{you_know_no_one:ate_his} WOMAN neutral: I've still got like thirty sandwiches in my freezer, by the way.
+> She's got his tax stuff in a folder, and she's got both hands on top of it.
+WOMAN neutral: Sit down for a second. So this is the last time I'm doing his books. I got a job. Like a real one, at a firm, and I start on the first.
+> She says it the way you'd tell somebody you hit their car. She's done his books for eleven years, and it's pretty much the only time she ever comes in here.
+WOMAN neutral: So can you tell him? Cause he's always better about stuff when it's you.
+? She slides the folder over to you. What do you say?
+* "Wait, you got a job? At a firm? That's amazing!" <validate>
+  ~ congratulations | that's so great, good for you | oh my god I'm so happy for you | wait, you got a job
+  = empathy 3, calm 3, candor 1; woman +3; +congrats
+  WOMAN surprised: Oh. Yeah! Thank you! I haven't really told anybody yet.
+  WOMAN nervous: So you'll tell him, though, right?
+  # It's really good news, and she said it like she hit somebody's car. You're the first one who was happy for her. The part about Oscar can wait a minute.
+* "Okay, yeah. I'll tell him tonight, after he closes." <comply>
+  ~ sure, I'll tell him | I can do that | leave it with me | I'll find a good time
+  = empathy 2; woman +2; +carrying
+  WOMAN relieved: Thank you. You're so good at this stuff.
+  # You even picked a good time for it. But it's really big news, and he's going to hear it from the wrong person.
+* "I can't tell him that. It's your news." <refuse>
+  ~ you have to tell him yourself | I'm not telling him that | it should come from you | I can't be the one to say it
+  = limits 3, candor 2; woman -1; +refused
+  > She looks at you. Then she looks at the kitchen door.
+  WOMAN annoyed: Yeah. I kinda figured you were gonna say that.
+  # It's true, and sooner or later you'll have to say it. But she just told you the biggest thing that's happened to her in years, and the first thing she got back was "I can't."
+* "Are you scared?" <ask>
+  ~ how do you feel about leaving | is it a good thing | are you okay | are you nervous about it
+  = empathy 3, calm 1; woman +1; +asked_her
+  WOMAN nervous: I'm terrified. I haven't had a boss in like eleven years.
+  WOMAN neutral: I still want you to tell him, though.
+  # She is, a little. But she already talks about it like it's bad news, and now it sounds even worse. It's a job. She got a job.
+* "So is your name coming off the sign, then?" <ask>
+  ~ what about the sign | is he going to change the name of the restaurant | so it won't be called bettina's anymore
+  = candor 2, calm 1; woman -1; +sign
+  WOMAN nervous: Oh god. The sign. I didn't even think about the sign.
+  # Everybody's going to ask that at some point. She was already scared to tell him one thing, and now it's two.
+--
+{congrats} > You never actually say yes. She doesn't notice.
+{asked_her} YOU: Yeah, I know you do.
+{sign} > You can see it from here, backwards, through the window. BETTINA'S. She pushes the folder all the way over to you.
+{carrying} > She pats the folder. Now it's yours.
+{refused} > She takes the folder back. She doesn't get up, though.
+
+== kitchen
+[set kitchen day]
+SPARE OSCAR
+rude hurt: Whoa, whoa, whoa. What did I do?
+huh confused: What? I can't hear you, the fan's on.
+nice anxious: Don't be nice! Why are you being nice? What'd she say?
+ask nervous: I don't know, I don't know. You're the one who was out there!
+joke anxious: You're joking. When you joke, it's bad.
+off confused: What does that have to do with anything?
+quiet anxious: See? You're not saying anything. That's bad.
+--
+[sound door]
+[OSCAR stand]
+(close OSCAR)
+> You go back in to get your coffee. Oscar's standing right behind the door with parsley all over him.
+{veal} OSCAR anxious: What'd she say? Did she eat it? She said something, I can see it on your face.
+{!veal} OSCAR anxious: So what'd she say? Did she say anything about me? I know she said something, I can see it on your face.
+GUT tell him | lie | shrug | send him out there
+?key12 You know, and he doesn't. She's thirty feet away. What do you tell him?
+* "It's good, actually. She got a job." <comfort>
+  ~ it's good news | don't worry, it's a good thing | she's got a new job | nothing bad, she just got hired somewhere
+  = empathy 1; oscar -1; +leaked, +soft
+  OSCAR hopeful: A job? That's great! So wait, who's gonna do my books?
+  > You don't say anything, and he looks at you.
+  OSCAR hurt: She told you? She told YOU, and she didn't tell me?
+  # You were trying to make it easy on him. But you can't tell him half of it. He got the rest off your face.
+* "She's not doing your books anymore, Oscar. She wanted me to tell you." <inform>
+  ~ tell him everything | she's quitting the books | she got a job and she's done | she asked me to tell you
+  = candor 3, empathy 1; oscar -3; +leaked
+  > He puts the knife down. Then he puts the towel down.
+  OSCAR hurt: She told you? She told YOU, and she didn't tell me?
+  # It's true, and he needed to know, and she did ask you to. But he found out from you, and that's the part that hurt.
+* "Nothing, really. She says hi." <lie>
+  ~ nothing | we just chatted | not much, small talk | it's all fine
+  = calm 2; oscar +1; +fibbed
+  OSCAR hopeful: Like, nothing good, or nothing bad?
+  # It's easier right now. But he's gonna find out in like ten minutes, and he's gonna remember you said it was nothing.
+* "You gotta ask her. I'm just here for my coffee." <deflect>
+  ~ there is something but she's gotta tell you | ask her yourself | she should tell you | it's not mine to tell | I'm not going to pass it along
+  = limits 3, candor 2, calm 3; oscar +1; +straight
+  OSCAR annoyed: Nobody comes here for the coffee!
+  OSCAR afraid: Is it bad? Oh my god, is she sick?
+  YOU: No, she's not sick. Just go ask her.
+  # You didn't say it was nothing, and you didn't tell him her news. He's scared, but she's right on the other side of that door. And you really did come for the coffee.
+*! Shrug and drink your coffee. <withdraw>
+  ~ say nothing | I shrug | change the subject | look away
+  = limits 2, calm 1; oscar +0; +shrugged
+  OSCAR suspicious: What was that? What does that mean? That's not a nothing shrug.
+  # You didn't tell him anything. But he knows there's something, and now he's worried.
+--
+{leaked} -> burst
+
+== door
+[WOMAN unseen]
+(wide)
+{straight} > He gets as far as the door. Then he stops, because he can see Bettina's shoes under it.
+{!straight} > Then you both hear somebody walk up to the door and stop. You can see Bettina's shoes under it.
+{carrying} WOMAN nervous: Did you tell him?
+{carrying} OSCAR anxious: Tell me what?
+{!carrying} WOMAN neutral: Is he in there?
+{!carrying} OSCAR anxious: Tell her yeah, I'm in here!
+WOMAN annoyed: Can you tell him I can hear him?
+OSCAR annoyed: Well, tell her she's supposed to hear me!
+> You hear her laugh out there. She turns it into a cough. He heard it too, and now he's trying really hard not to smile. It's been two years since those two laughed at the same thing.
+? There's a door between them, and they're both talking to you. What do you do?
+* "She says she can hear you. He says good." <joke>
+  ~ pass it on | repeat it for them | translate | tell him what she said
+  = empathy 3, calm 3, candor 1; oscar +2, woman +2; +translated, +open
+  > You do it in a really serious voice. You get all the way to "she says the parsley's burning," and you can't burn parsley. He's laughing so hard that he has to open the door.
+  [sound door]
+  [WOMAN enter]
+  # They were both already laughing, and they just needed somebody to keep it going. You didn't carry any news. You did it till it got too silly to keep the door shut.
+* Open the door and stick a chair in it. <act>
+  ~ hold the door open | open the door | prop the door | make them look at each other
+  = limits 2, calm 2, courage 1; oscar +0, woman +0; +open, +chair
+  [sound door]
+  [WOMAN enter]
+  > Now they're standing there looking at each other. He's got parsley on his face. Nobody's laughing anymore.
+  # They can see each other now, so they kind of have to talk. But she was laughing a second ago, and he almost was. You opened the door before one of them could.
+* "You guys, come on. She's right there. He's right there." <confront>
+  ~ this is ridiculous | stop it, both of you | just talk to each other | figure it out yourselves
+  = candor 2, limits 1; oscar -1, woman -1; +scolded
+  OSCAR annoyed: We ARE talking!
+  WOMAN annoyed: Yeah, we're talking!
+  # You're right, but they were about to laugh, and now they're both mad at you. And they're still not talking to each other.
+* "I love you guys. I'm gonna go drink this outside." <withdraw>
+  ~ I'm leaving you to it | I'm going outside | sort it out, I'll be on the bench | I'm out, call me later
+  = limits 3, calm 2, candor 1; oscar +0, woman +0; +left, +open
+  > You drink the whole thing out back, and you take your time.
+  [sound door]
+  [WOMAN enter]
+  > When you come in again, the door's open. Nobody's laughing anymore, but they're both on the same side of it.
+  # With you gone there was nobody to pass it to, so one of them had to open the door. They'd stopped laughing by then, and that would've made it a lot easier.
+--
+{open} -> news
+
+== thirdperson
+{scolded} > Nobody says anything for a while. The shoes don't move.
+WOMAN tired: Fine. Just tell him I'm not doing his books anymore, okay? I got a job.
+> So that's how he finds out. Through a door.
+{fibbed} OSCAR hurt: And I asked you, too! I asked you, like, five minutes ago, and you said it was nothing!
+OSCAR numb: Tell her, um. Tell her congratulations, I guess.
+-> weather
+
+== news
+{chair} > They look at the chair, and then they both look at you.
+{translated} > He's still wiping his eyes with the parsley towel. She waits till he's done.
+{left} > Bettina looks over at you, and then she looks at him.
+(two OSCAR)
+[music tender]
+WOMAN to OSCAR nervous: So, I'm not gonna do your books anymore.
+OSCAR to WOMAN shocked: What? Why? Did you meet some guy?
+WOMAN to OSCAR amused: No, I didn't meet some guy. It's just a job, Oscar. It's accounting.
+> She laughs, and then he kind of laughs too.
+{fibbed} OSCAR hurt: And I asked about it, too! I asked what you said, and I got, "nothing, really." Nothing, really!
+{shrugged} OSCAR annoyed: I KNEW it! I knew that wasn't a nothing shrug!
+> Nobody says anything for a while.
+OSCAR to WOMAN sad: So I guess you want your name off the sign, then.
+{sign} > She looks over at you for a second.
+> She says yeah, probably. He says it's eleven hundred dollars. She says, "So take your time." Then he signs everything but page two, and she says she'll call him about that one tonight.
+[set livingroom night]
+[sound buzz]
+[show phone hand]
+> It's nine that night, and you're at home. Bettina texts you, "how did he seem to you?" One minute later Oscar texts you, "did she say anything else about me"
+? They finally talked, and now they're both asking you about it. What do you do?
+* Put your phone face down and finish your show. <withdraw>
+  ~ don't answer | leave it for tonight | ignore both texts | go to bed, they'll figure it out
+  = limits 3, calm 3, empathy 1; oscar +1, woman +1
+  [show phone table]
+  [sound buzz]
+  > At nine thirty it buzzes again. It's Oscar. "nvm shes calling"
+  # She said she'd call him tonight about page two. If you'd answered him, he would've asked you all of it, and he wouldn't have had anything left to ask her.
+* Call him for ten minutes. Then call her for ten minutes. <inform>
+  ~ give them both a report | tell her he was sad | let him know what she said | fill them both in
+  = empathy 2; oscar +1, woman +1; +reviewed
+  > It's more like an hour each, and you're really fair to both of them. Around nine thirty Oscar says he's got another call, and he lets it ring.
+  # That was her. She was calling about page two, and he didn't pick up, because he was hearing all about her from you.
+* Take a six-pack over to Oscar's and watch the game. Don't bring it up. <stay>
+  ~ go and sit with oscar | keep him company | bring him dinner | just be there
+  = empathy 3, calm 1; oscar +3; +there
+  > Halfway through the game he goes, "Accounting." You go, "Yeah." Then his phone rings, and it's her. He looks at you, and he turns it over. "Game's on," he says.
+  # It was really nice of you. But she said she'd call him tonight, and he wasn't going to talk to her with you sitting right there.
+* Text Oscar, "she laughed twice. I counted." <comfort>
+  ~ tell him she laughed | tell him it went really well | text him she seemed happy | give him something nice to think about
+  = empathy 2, calm 1; oscar +1; +counted
+  [sound buzz]
+  > Oscar texts back, "at what. when. was it at me"
+  # It's sweet, and it's even true. But now he's got a question about her, and he's asking you.
+* Text her "ask him." Text him "ask her." <boundary>
+  ~ tell her to ask him | tell him to ask her | you should ask each other | I'm staying out of it
+  = limits 3, candor 2; oscar +0, woman +0
+  [sound buzz]
+  > She sends you a thumbs-up. He sends you a chicken. You're pretty sure that was an accident.
+  # You didn't take a side, and that's good. She was going to call him in half an hour anyway, so nobody really needed to be told.
+--
+{reviewed} -> weather
+{fibbed} -> around
+{counted} -> weather
+{there} -> voicemail
+
+== plate
+[set kitchen day]
+[OSCAR stand]
+[show plate hand OSCAR]
+[music hopeful]
+> It's the next Thursday, and you're back in his kitchen, getting coffee. Bettina's out at table four. There's no folder this time.
+OSCAR nervous: Is she eating? She's not eating.
+> He's got a plate in his hand, and he's looking right at you. You drink your coffee.
+[OSCAR exit]
+LATER: He takes it out there himself. She doesn't pack up. She moves her purse off the other chair. He doesn't come back for forty-five minutes, and something's definitely burning.
+END He took her the plate himself
+
+== voicemail
+[set kitchen day]
+[OSCAR stand]
+[show papers counter]
+> It's the next Thursday, and you're back in his kitchen. The folder's on the counter, and page two's still blank. He says he called her back, but it was really late, and she didn't pick up.
+OSCAR nervous: I don't know, I don't know. I'm just trying to make lunch here.
+LATER: They do page two by text. It takes them three weeks, and they put you on it. You've got a hundred and forty messages about page two.
+END He let it go to voicemail
+
+== around
+[set kitchen day]
+[OSCAR stand]
+> It's the next Thursday, and you're back in his kitchen. Bettina's out at table four. You ask him how it's going with her.
+OSCAR neutral: Nothing, really. She says hi.
+> He lets that sit there for a second.
+[show plate hand OSCAR]
+[OSCAR exit]
+LATER: Then he takes her a plate and sits down with her. He doesn't ask you to do that stuff anymore. He doesn't tell you much, either.
+END He goes around you now
+
+== burst
+[set restaurant day]
+[WOMAN sit]
+[show papers table]
+[sound slam]
+[OSCAR enter]
+(wide)
+> He goes right out to her table, and you go after him.
+OSCAR to WOMAN furious: You're not doing my BOOKS anymore?
+{refused} WOMAN shocked: You just said you weren't gonna tell him!
+{!refused} WOMAN shocked: You told him? Like, just now?
+OSCAR to WOMAN hurt: Why am I hearing this from somebody else?
+{soft} OSCAR hurt: And you said it was GOOD news!
+? Now they're both looking at you. What do you say?
+* "Bettina, you did ask me to." <defend>
+  ~ it's not my fault | you put me in this position | don't blame me, she asked | I was just trying to help
+  = candor 2; oscar -1, woman -2; +defended
+  WOMAN cold: Yeah, I did. And that's how you told him?
+  # She did ask you. But now it's about whose fault it is, and nobody's talking about the job.
+* "Bettina, tell him about the job." <invite>
+  ~ you tell him the rest | go ahead, tell him why | bettina, it's good news, tell him | let her tell you about it
+  = limits 2, candor 1, calm 2; oscar +0, woman +1; +turned
+  WOMAN nervous: It's just, it's a job, Oscar. At a firm. I haven't worked anywhere but here in like eleven years.
+  # You got out of the middle, and that's good. You skipped the part where you put yourself there, and they both noticed.
+* "I'm so sorry. That was hers to tell you." <own>
+  ~ I'm sorry, that wasn't mine to share | I should have stayed out of it | I should've kept my mouth shut | that was my mistake
+  = candor 3, limits 2, calm 2; oscar +2, woman +2; +owned
+  WOMAN tired: No, I should've told him. I've been sitting out here for an hour with this stupid folder.
+  # He asked why he's hearing it from somebody else, and you told him why. You didn't make excuses, so she could say her part, too.
+* "I should've told you the second I walked in, Oscar." <apologize>
+  ~ sorry I didn't tell you sooner | I should have told you right away | I'm sorry I waited | I should have said it first thing
+  = empathy 2, candor 1; oscar -1, woman -2; +late
+  > "Yeah, you should've," says Oscar. "No," says Bettina, "you shouldn't have."
+  # You meant it, and it was hard to say. But he's not mad that it took you five minutes. He's mad that it was you.
+--
+{owned} > Oscar pulls out a chair and sits down across from her.
+{turned} > Oscar pulls out a chair and sits down across from her. Neither of them looks at you.
+{owned} OSCAR to WOMAN sad: So I guess you want your name off the sign, then.
+{turned} OSCAR to WOMAN sad: So I guess you want your name off the sign, then.
+{owned} -> forgave
+{turned} -> forgave
+{late} > They fight about that for a while, and nobody says anything about the job. Then he goes back in the kitchen and she gets her coat, and the folder's still sitting there on the table.
+{defended} > "Forget it," says Oscar, and he goes back in the kitchen. Bettina gets her coat and leaves, and the folder's still sitting there on the table.
+[OSCAR exit]
+[WOMAN exit]
+LATER: On Thursday you stop by for coffee. Oscar says they're out. You can smell it from the door. Bettina's at table four, and she doesn't look up, either. It's the first thing they've agreed on in two years.
+END They're both mad at you
+
+== forgave
+> You go get your coffee. When you come back, they're still sitting there, and he's signing his taxes.
+{turned} > "Next time just say you don't know," says Bettina. "Yeah," says Oscar. "Or say nothing."
+LATER: They're both a little annoyed at you till about Thursday. But they talk on the phone for an hour that week, and they haven't done that in two years.
+END They talked, and they forgave you
+
+== weather
+[music dark]
+{counted} > You write back that it was a nice laugh. He wants to know how you can tell. Then Bettina calls.
+LATER: After that Oscar calls you every Sunday to ask how she's doing. Bettina calls you every Monday to ask if he's eating. They still don't call each other.
+END You're still in the middle

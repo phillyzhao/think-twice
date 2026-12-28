@@ -1,0 +1,361 @@
+title: Moving Mom
+id: moving-mom
+region: orbital
+role: child
+level: 2
+minutes: 6
+skills: notice, perspective, candor, calm
+cast: mom, val
+set: kitchen, day
+notes: An aging parent, a fall, memory loss, and a decision about care.
+logline: Your mom fell this winter, and now you and your sister are picking out a place for her to live. She's standing right there, and nobody's listening to her.
+before: Your mom's memory isn't good, and in January she fell and broke her hip. Your big sister Val found her. Val's slept over there almost every night since then, and she's spent five weekends looking at homes. You live half an hour away. You said you'd help, and you mostly haven't. Today all three of you are finally in one room.
+goal: You want your mom to be safe, and you want her to be okay with where she ends up.
+whatif: In this one, it's a few years from now, and your dad's gone.
+story: Mom's memory | 2
+principle: Ask the person it's about, and then do your part of it
+why: In 25 experiments, trying to imagine what somebody else thinks didn't make people any better at it. In the last one, some of them got to ask, and that helped (Eyal, 2018). People also tend to settle in better after a move when they helped decide it.
+takeaway: She was telling you the whole time. You just had to ask her about something small.
+mission: Next time people are talking about somebody who's in the room, turn to that person and ask them.
+ifthen: When we're deciding something for a person who can hear us | I'll stop, turn to them, and ask
+help: alz
+---
+
+== start
+SPARE MOM
+rude hurt: Well. That's not very nice.
+huh confused: What was that, honey?
+nice warm: Oh, I'm all right. Don't worry about me.
+ask neutral: Well, I don't know. Ask your sister.
+joke amused: Oh, you.
+off confused: What's that got to do with anything?
+quiet neutral: You can say it, honey.
+--
+[show book table]
+[show coffee hand MOM]
+[VAL sit]
+[MOM turnaway]
+VAL tired: Okay, so it's between Maple Court and the one by the highway, and I like Maple Court cause they have a nurse at night, and there's a room open on the first. But they want the deposit by Friday.
+MOM neutral: Well, my tomatoes are just starting to come in.
+VAL warm: Okay, Mom.
+> That's Val, your sister, flipping through a binder that's about four inches thick. Your mom's at the sink with a cup and a towel, and her back to you.
+VAL tired: She was on that floor for a whole hour, and I can't do that again, I just can't.
+{the_voicemail:saw_her} VAL tired: And I mean, you saw her. You were up on the ladder, and she's like, your father's gonna do those.
+{the_voicemail:both_know} VAL tired: Dad said somebody oughta have a look at that. So, I'm looking.
+{the_voicemail:skipped} VAL cold: And please don't tell me it's grief.
+? Val's got her pen out, and she's looking at you. What do you say?
+* "Which one did you like, Mom?" <ask>
+  ~ what do you think mom | mom, what about you | did you like either one of them, mom | mom, do you like maple court
+  = perspective 2, candor 2; mom +1; +asked_her
+  [MOM turnback]
+  MOM neutral: Oh, whatever's easier for you two. I don't want to be a bother.
+  # You asked her, and that's more than anybody's done today. But you asked about Val's two, in front of Val, so you got the polite answer.
+* "What kind of tomatoes did you put in this year, Mom?" <deflect>
+  ~ how are the tomatoes | what are you growing this year | when will they be ready | tell me about the tomatoes
+  = notice 3, perspective 3; mom +3; +tomatoes
+  [MOM turnback]
+  > She turns around. She looks surprised that anybody heard her.
+  MOM warm: Oh, the striped ones. They're so ugly. But they won't be ready till the end of August.
+  # She wasn't just making conversation. The room's open on the first, and she was telling you both why that's too soon.
+* "Can we send the deposit right now? I'll pay it." <act>
+  ~ I'll pay for it | let's book it | send me the link, I'll pay | maple court sounds good
+  = calm 1, perspective 0; val +2, mom -2; +deposit
+  VAL relieved: Oh my god. Thank you. Thank you.
+  > It's fifteen hundred dollars. You type in your card while she reads you the page. Your mom hangs the cup up on its hook. Then she takes it back down and starts drying it again.
+  # Val's been doing this all by herself, and you finally helped her. But your mom just heard you two pick the day she moves out of her house.
+* "Is that the cup Dad glued the handle on?" <reflect>
+  ~ is that dad's cup | I remember that cup | you still have that cup | that's the one he fixed
+  = notice 2, perspective 1; mom +2; +cup
+  [MOM turnback]
+  MOM warm: It still leaks.
+  > Val puts her pen down, and she waits.
+  # That got a smile out of her. But she'd just told you two about her tomatoes, and now nobody's asked her why she said it.
+--
+
+== falls
+{deposit} > Val writes PAID across the top of the page, really big. Then she turns to a tab that says FALLS.
+{tomatoes} > Val waits for you two to finish. Then she turns to a tab that says FALLS.
+{cup} > "Okay," Val says. "Can we?" She turns to a tab that says FALLS.
+{asked_her} > Val writes down "either." Then she turns to a tab that says FALLS.
+VAL tired: She leaves the stove on, and when Mrs. Pruitt next door smelled gas, she told her it was the gas company. And she's not eating, there's nothing in that fridge! There's, like, mustard.
+{asked_her} MOM neutral: I'm right here, Valerie.
+{asked_her} VAL warm: I know you are, Mom.
+{deposit} MOM neutral: I'm right here, Valerie.
+{deposit} VAL warm: I know you are, Mom.
+{tomatoes} MOM neutral: It was the gas company.
+{tomatoes} VAL tired: It was not the gas company, Mom.
+{cup} MOM neutral: I like mustard.
+{cup} VAL tired: Nobody likes mustard that much, Mom.
+VAL tired: And I got a lady to sleep here in February, and Mom gave her forty bucks to go home.
+MOM neutral: Well, she had a little boy at home. I felt bad.
+VAL tired: And every Thursday she's gone till like three, and she won't tell me where. And the doctor says we move her once, not twice, cause every time they lose a little more.
+> Your mom opens the fridge and looks inside, and then she closes it.
+MOM neutral: There's cheese.
+> She says it to the fridge, and she goes back to the sink. She's always been like that. She'll tell you anything as long as she's got something in her hands.
+? Val's going down her list, and your mom's about four feet away. What do you do?
+* Nod at the hall, so you and Val can do this part out there. <withdraw>
+  ~ let's do this in the hall | can we talk outside | not in front of her | let's step out for a second
+  = calm 1, perspective 0; mom -3, val +1; +whispered
+  MOM cold: Oh, go right ahead. I don't want to be in the way.
+  > So you and Val stand in the front hall next to the coats and whisper. When you come back in, your mom's looking out the window.
+  MOM neutral: You can hear everything from in here, you know, you always could.
+  # You were trying to be nice about it. But now it's a secret, and it's about her, and she's the only one who's not in on it.
+* Get a towel, and start drying the cups with her. <stay>
+  ~ go stand next to her | help her with the dishes | I dry with her | I go over to the sink
+  = notice 3, perspective 3; mom +3; +drying
+  > She looks at you, and then she moves over to make room.
+  MOM amused: You're gonna put those away wrong.
+  # You didn't call her over to talk about her falls. You went to where she was, and you gave your hands something to do, too.
+* Pull out a chair for her. <invite>
+  ~ mom, come sit with us | I pull out a chair for her | come join us, mom | you should be part of this
+  = perspective 2, candor 2; mom +1; +turned
+  [MOM sit]
+  MOM nervous: Oh. Well, all right. I've still got this cup.
+  # Now there are three people in this conversation. But she had to stop what she was doing and sit down in front of a binder. She thinks she's in trouble.
+* Reach over and close the binder. "She's right there, Val." <confront>
+  ~ val, stop | stop talking about her like that | she can hear you | that's enough, val | don't talk over mom
+  = candor 2, perspective 1; mom +1, val -2; +closed_it
+  VAL hurt: I know where she is! I'm the only one who ever knows where she is!
+  # You're right about Mom. But Val's been over here every single night since January, and you just made her the bad guy.
+--
+
+== ask
+{whispered} > It gets quiet. Your mom's turning that cup around and around.
+{closed_it} > It gets quiet. Val opens the binder again, but she doesn't read out of it.
+{turned} > It gets quiet. Your mom's sitting up really straight, with both hands around that cup.
+{drying} > The two of you do about four cups. Val's stopped reading.
+(close MOM)
+? Val's got her finger on the next page. What do you say to your mom?
+* "What are you scared we're gonna do?" <ask>
+  ~ what worries you about this | what don't you want | what would be the worst thing | what are you scared of
+  = candor 3, perspective 2; mom +2; +scared_of
+  {!whispered} MOM neutral: Well, I thought you'd decide it in the car, and then you'd come in and tell me.
+  {whispered} MOM neutral: Well, that. What you just did.
+  > Val looks down at the table. So do you.
+  # She didn't even have to think about it. She's been worried about that for a while, and nobody asked.
+* "What if you fall, and it's all night?" <honest>
+  ~ don't you want to be safe | wouldn't you feel better with a nurse there | what if you fall again | we just want you safe
+  = candor 1, perspective 0; mom -2; +all_night
+  MOM tired: I was very safe in the hospital, and they took my shoes.
+  # That's what you and Val lie awake about, and it's real. But she's the one who was on that floor. She's telling you what she's afraid of now.
+* "Was the little boy okay?" <deflect>
+  ~ what happened with the little boy | tell me about the lady's son | was he sick | how old was he
+  = notice 2, perspective 1; mom +1; +boy
+  MOM warm: He had an ear infection. She showed me a picture.
+  # She liked that you asked. And now you know about a little boy's ear, and Val already told you the thing nobody can figure out, and you went right by it.
+* "So where is it you go on Thursdays, Mom?" <interrogate>
+  ~ what do you do on thursdays | where are you every thursday | so what's on thursdays | tell me about thursdays
+  = notice 3, perspective 3; mom +2; +thursday
+  MOM embarrassed: Oh, you two are gonna be mad.
+  # Val said it like it was one more thing wrong with her. You asked like it's a thing she does, and it is.
+--
+{thursday} [show bag counter]
+{thursday} > She opens her purse, and then she closes it again.
+{scared_of} > She starts to say something else. Then she looks at Val, and she stops.
+{all_night} > She rubs her hip. She doesn't know she's doing it.
+{boy} > She's still smiling a little. Then she looks at the binder, and she stops.
+HOLD 9 She's got something else to say. Val's about to jump in, and so are you. Can you stay quiet and let your mom talk?
+held:
+  = calm 3, perspective 3; mom +2
+  > You can hear the fridge running.
+  MOM neutral: Well, I went and looked at one back in April. I took the bus over there.
+  # She wasn't sure she should tell you. It took her nine seconds, and you both let her have them.
+left:
+  = calm 1, perspective 1; mom -1
+  > Val goes, "She doesn't really know what she wants," and right on top of that you go, "Take your time, Mom."
+  MOM tired: I went and looked at one in April, if anybody wants to know. I took the bus.
+  # She told you anyway. But she had to talk over both of you to do it.
+--
+
+== april
+[music tender]
+{thursday} > She means one of those homes. She's been going there for lunch.
+{!thursday} > She means one of those homes. She went and looked at one by herself.
+[VAL stand]
+{!thursday} VAL shocked: Wait, what? You took the bus? By yourself?
+{thursday} VAL hurt: That's Thursdays? Mom, why didn't you just tell me?
+[show coffee counter]
+[show letter hand MOM]
+MOM thoughtful: It's not in your book. It's that ugly one, over on Fenwick. Jean's there, from choir. And they have a piano, and nobody ever tunes it, and I stayed for lunch.
+[show bag counter]
+> So that's where she goes on Thursdays. She gets a brochure out of her purse and smooths it flat. It's been folded and unfolded so many times it's coming apart.
+{thursday} YOU: What do they have for lunch?
+{thursday} MOM happy: Barley soup! And it had those little carrots in it, and they cut them on the slant, the way I do. I had two bowls.
+{!thursday} VAL suspicious: Wait, Fenwick? Mom, it's got like two stars, there's a whole thing in there about the elevator.
+{!thursday} MOM cold: I took the stairs.
+[show letter table]
+{whispered} > "I was going to tell you," she says. "You two were out in the hall."
+{drying} > She gives it to you, not to Val. Your hands are still wet.
+{turned} > She slides it across the table, right on top of Val's binder.
+{closed_it} > "I was going to put it in there," she says. She means the binder. "I didn't know which tab."
+{scared_of} > "I wanted to see one before you two decided," she says.
+{all_night} > "They've got a button by the bed," she says to you. "So it wouldn't be all night."
+{boy} > "It was the girl with the little boy who told me about it," she says. "She works there, days."
+MOM sad: Well, I want to get my tomatoes in. And then I think I'd like to go, before I break the other hip and you two stop speaking to each other.
+{tomatoes} > She looks at you when she says tomatoes. You're the one who asked.
+{cup} [show coffee hand MOM]
+{cup} > She's got your dad's cup against her chest. "That's coming with me," she says.
+{asked_her} > "You asked me which one I liked," she says to you. "It wasn't one of those."
+{deposit} > Val looks at the page that says PAID, and then at you.
+MOM neutral: And they've got a room in September, because I asked.
+MOM stern: And I'm not moving in with either of you. I love you, but no. And don't you sell my house.
+
+== valerie
+SPARE VAL
+rude hurt: Nice. That's really nice.
+huh annoyed: What?
+nice tired: Okay. Thank you. But that's not an answer.
+ask tired: I don't know. It's probably in the binder.
+joke annoyed: I can't do jokes right now.
+off confused: What does that have to do with Mom?
+quiet cold: Are you gonna say anything?
+--
+{!deposit} VAL hurt: I did this for five weekends, and I went to like eight of these places, and I ate the food!
+{deposit} VAL annoyed: You literally told me to send it! Like twenty minutes ago you were like, let's just send it.
+{!deposit} > She looks at your mom for a while.
+{whispered} VAL tired: And she heard all of that. In the hall. She heard every word.
+{turned} > Your mom's still sitting up really straight. Nobody's told her she can get up.
+{drying} > Your mom hands you another cup. You're still holding the towel.
+{closed_it} > Val closes the binder. This time she does it herself.
+VAL tired: Okay. Fine. September. So who's sleeping here till September? Cause I've been on that couch since January.
+GUT pay somebody | take some nights | pick Maple Court | let Val do it
+?key It's three months of nights on your mom's couch, and Val just asked you who's doing it. What do you tell her?
+* "Every night. I'll bring my bag Friday." <act>
+  ~ I'll do all of it | I'll move in here | I'll take every night | you go home, I've got it
+  = candor 1, perspective 3; val +1; +every_night
+  VAL sarcastic: Every night. With two kids and a job. Okay. And you said you'd help in January, too, and then you came like twice.
+  # You want to make up for all of it at once. She'd love that. She just can't plan around it.
+* "Maple Court till September. It's eleven weeks, and she'd have a nurse." <appease>
+  ~ maple court first, then fenwick | do both | just for the summer | put her somewhere safe till september
+  = calm 1, perspective 0; val +2, mom -3; +maple
+  VAL relieved: Okay, yeah. Okay, good. I'll just send it in tonight.
+  {deposit} > The deposit's already paid. Now it's just the paperwork.
+  [hide letter]
+  > Your mom puts the brochure back in her purse.
+  # She'd be safe, and everybody could sleep. But that's two moves, and the doctor said one. And her tomatoes are out back.
+* "I'll take the weekends. Friday, Saturday and Sunday." <honest>
+  ~ I can do weekends | give me three nights a week | I can do three nights, that's it | let's split up the week
+  = candor 3, perspective 3; val +2; +weekends
+  VAL cold: Yeah, you said that in January. You were like, I'll do weekends, and then you came twice.
+  # It's not all of it, and it's something you can really do. She's heard it before, though, so she's not going to thank you.
+* "I'll pay Loretta to do it. She's a night nurse." <fix>
+  ~ I'll hire someone | let's get a night nurse, I'll pay | I'll cover an aide | get somebody in and send me the bill
+  = candor 1, perspective 1; val +0; +paid
+  VAL tired: I mean, okay. But you call her. I'm not calling anybody else.
+  # That's a lot of money, and she's supposed to be great. But your mom already sent one lady home with forty dollars.
+--
+{maple} -> first
+{paid} -> couch
+
+== january
+{every_night} > You did come twice. The rest of the time it was work, or the kids, and then it was June.
+{!every_night} > She's not wrong. You said you'd help, and then it was work, and then it was the kids, and then it was June.
+{the_voicemail:came} VAL thoughtful: I mean, you did come that one night. When she was out on the porch.
+? "So why would I believe you?" Val says. What do you tell her?
+* "I said I'd come, and I didn't. I'm sorry." <apologize>
+  ~ I'm so sorry | you're right, I wasn't here | I left you with all of it | I feel terrible about that
+  = candor 2, perspective 2; val +1; +sorry
+  VAL tired: Okay. I know. But are you coming Friday, though?
+  # You didn't leave anything out, and you meant it. She's just had a lot of sorry already, and no nights off.
+* "Make me a tab. Put my name on it, and put the dates in." <own>
+  ~ put me in the binder | give me my own tab | write it down in there | put my dates in the binder
+  = perspective 3, candor 3; val +3; +tab
+  > She looks at you to see if you're kidding. Then she gets out a blank one.
+  VAL suspicious: What color?
+  # "I promise" doesn't do much for her anymore. But that binder's the only thing around here that's done what it said it would.
+* "Nobody asked you to do all of this by yourself, Val." <defend>
+  ~ I've got kids and a job | that was your choice | you always take over | you could have asked for help
+  = candor 1, perspective 0; val -4; +snapped
+  VAL furious: No, nobody did! But somebody has to do it, and it's always me, and I'm so tired of it being me!
+  # You sort of meant it in a nice way, and it's true, nobody asked her. That's the exact thing she's so tired of.
+* Text your {husband} right in front of her. "gonna be at moms a lot till september" <act>
+  ~ text home and show her | tell my family right now | show her the text | I text it so she can see
+  = candor 3, calm 2; val +1; +told_home
+  VAL cold: Okay, Friday. She eats at like five thirty.
+  # She read it over your shoulder. She's not going to believe it till your car's in the driveway, but she wrote down Friday.
+--
+{snapped} -> your_turn
+{whispered} -> without_you
+
+== fenwick
+[set livingroom night]
+> It's Friday, and you're on your mom's couch. It's about a foot too short. At two in the morning the lamp goes on.
+[MOM enter]
+MOM confused: Oh! What are you doing here?
+YOU: I'm sleeping over, Mom.
+MOM warm: Oh, how nice. Did you eat?
+> She asks you again at four, and she's just as happy about it.
+{drying} > In the morning you do the cups with her. She says you're still putting them away wrong.
+[MOM exit]
+{tab} [show book table]
+{tab} > You open up the binder. There's a yellow tab with your name on it, and Val's already been by and put a check next to Friday.
+{!tab} > At seven your phone buzzes. It's Val. "are you actually there." You send her a picture of your feet hanging off the couch.
+{told_home} > Your {husband} sends you one back. It's everybody at breakfast, and they saved you a chair.
+{sorry} > She writes back, "ok." Then she writes, "thank you." It's the first one since January.
+{weekends} > You're out of clean shirts by the third weekend. You start leaving some in your old closet.
+{every_night} > You said every night. You make it eleven nights. Then you call Val, and the two of you split up the week.
+{deposit} > Maple Court keeps your deposit. It was fifteen hundred dollars.
+[remember fenwick]
+LATER: You and Val take turns until she moves, on the ninth of September. It's a hard day. She brings a whole box of her tomatoes and gives them to the night nurses, and by the end of the week she knows all their names.
+END She got her tomatoes in first
+
+== without_you
+[set kitchen evening]
+[MOM sit]
+[show papers table]
+> On Friday you show up with your pillow, like you said. There's a folder on the kitchen table, and it says FENWICK on it. It's all signed.
+YOU: Mom, you did this by yourself?
+MOM neutral: Well, I took the bus over. I didn't want to bother you two. You were so busy out in the hall.
+> It's the place she wanted, and she's really happy about it. She just didn't think she could tell you.
+{thursday} > "I would've driven you," you say. "It was a Thursday," she says. "You work."
+{tab} [show book counter]
+{tab} > The binder's on the counter. Your tab's in there, with a yellow Friday on it.
+{deposit} > Maple Court keeps your deposit. It was fifteen hundred dollars.
+[remember fenwick]
+END She signed it without you
+
+== your_turn
+[set nursing day]
+> On Thursday you take your mom to Fenwick, on the bus. Val says she's got a work thing. They're having barley soup, and your mom asks if she can get some to go, for Valerie.
+MOM thoughtful: You know, she went to all those places for me. Did anybody ever say thank you?
+{thursday} > Everybody at the front desk knows her name. She's been eating lunch there since April.
+{deposit} > Maple Court won't give the deposit back. It was fifteen hundred dollars, and Val wrote NOT ME next to it.
+> When you get home, the binder's on your porch. There's a new tab in the front, and it says YOUR TURN. It's got every night in it, all the way to September.
+[remember fenwick]
+END Val gave you the binder
+
+== couch
+[set livingroom night]
+[VAL sit]
+> Loretta comes, and she's really good. On the third night your mom gives her forty dollars and walks her out to her car. You find another one. That one lasts till Thursday.
+[show pillow hand VAL]
+> You go by the next week to see how it's going, and there's Val, with a pillow in her lap.
+VAL numb: It's fine. I'm already here. I got it.
+[MOM enter]
+MOM warm: Oh, good, you're both here. That girl had to go. She was so tired, poor thing.
+{thursday} > On Thursdays your mom still takes the bus to Fenwick. At least you two know where she is now.
+{closed_it} [show book floor]
+{closed_it} > The binder's on the floor next to the couch. Nobody's opened it since that day.
+> You offer to stay tonight. Val says no, it's fine, she's already got her toothbrush here. On the way home you drive by Loretta's house, and you wave, and you owe her for three nights.
+{deposit} > Maple Court keeps your deposit, too. That was fifteen hundred dollars.
+[remember fenwick]
+END Val's back on the couch
+
+== first
+[VAL exit]
+[set nursing day]
+[MOM sit]
+> She moves into Maple Court on the first. It's a nice room. It's got carpet, and a cord to pull if she needs somebody.
+MOM neutral: It's very clean.
+> The first week, she keeps walking into the lady across the hall's room. She keeps saying sorry to everybody.
+{thursday} [show bag hand MOM]
+{thursday} > On Thursdays she gets her purse and goes and stands by the front door.
+{scared_of} > "Well, you two decided," she says. She isn't even mad about it.
+{drying} [hide bag]
+{drying} [show mug hand MOM]
+{drying} > She's washed the cup from the bathroom, and she hands it to you to dry.
+{tomatoes} > You brought her one of the plants in a bucket. The nurse says it can't stay inside, so it's out by the parking lot.
+{!tomatoes} MOM neutral: Who's watering my tomatoes?
+[remember maple_court]
+LATER: That Sunday you go by the house to pick up her mail. You check on the tomatoes. They're all still green. You find the hose and you water them, and you stay out there longer than you need to.
+END She moved before her tomatoes came in

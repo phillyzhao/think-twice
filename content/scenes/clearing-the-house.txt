@@ -1,0 +1,426 @@
+title: Clearing the House
+id: clearing-the-house
+region: hippocampus
+role: sibling
+level: 2
+minutes: 6
+skills: perspective, empathy, notice, candor
+cast: val, nico
+set: livingroom, day
+notes: Clearing out the home of parents who have died.
+logline: You're cleaning out your parents' house with your sister and your brother. Now those two are fighting over a kitchen clock.
+before: Your dad died a few years ago, and your mom died in January. She asked you all not to sell the house while she was alive, so you didn't. Now it's sold, and it has to be empty by Friday. So today it's you, your big sister Val, who's been planning this for weeks, and your little brother Nico, who jokes around when he's sad.
+goal: You want to get the house done, and you want the three of you to still like each other when it's over.
+whatif: In this one, it's a few years from now, and both your parents are gone.
+story: Mom's memory | 6
+principle: Find out why they want it, and don't sit on it
+why: When families fight over a parent's stuff, it's usually not about what it's worth. Two people can care about the same thing for opposite reasons, and each of them thinks the other one knows. You get closer to those reasons by asking than by guessing, and it's easier to ask one person at a time.
+takeaway: They weren't really fighting about a clock. You only find that out if you go and sit with one of them.
+mission: Pick one thing in your house that nobody else would get. Tell somebody why you keep it.
+ifthen: When a fight's a lot bigger than the thing it's about | I'll get one of them alone and ask what it's about
+---
+
+== start
+SPARE VAL
+rude hurt: Okay, wow. We're all tired, all right?
+huh confused: What? I'm counting boxes.
+nice tired: Don't, okay? If you're nice to me I'm gonna lose it.
+ask tired: I don't know. Ask me something with a sticker on it.
+joke annoyed: Ha ha. Tape.
+off confused: What are you even talking about?
+quiet annoyed: Hello? Friday?
+--
+[show boxes floor]
+VAL annoyed: Okay, you guys? We've been here three hours, and we've done one closet. One!
+[NICO wave]
+NICO amused: And me. I'm trash. Somebody take me out to the curb.
+> That's your sister Val. She bought stickers for your parents' stuff. Green means keep it, yellow means donate it, red means trash. Your brother Nico put a red one on himself.
+[show keys hand]
+> You're holding a shoebox of keys. It says KEYS on the lid, in your dad's handwriting.
+{the_form:never_told} > You still haven't told Val what your mom said in the car that night.
+? Nico's standing there with his arms out, waiting for the trash guy, and Val's not laughing. What do you do?
+* Put a red sticker on, too, and stand next to him. <joke>
+  ~ I'm trash too | join him | put a red one on me | stick a trash sticker on my shirt
+  = empathy 1, notice 0; nico +2, val -2; +both_red
+  NICO amused: Yes! Two for the curb.
+  VAL cold: Great. So it's just me, then.
+  # Nico loved it. But Val just told you two it's been three hours and one closet, and now she's working for two.
+* "Go sit down for five minutes, Val." <comfort>
+  ~ take a break, val | give me those, sit down | I'll do the stickers, you rest | val, go sit
+  = empathy 2, notice 1; val -1; +sat_down
+  VAL annoyed: If I sit down, I'm not getting back up.
+  # She hasn't sat down all day, and you noticed. But she told you what's wrong, and it's not her feet. It's that nobody's helping.
+* Shake the shoebox. "Okay, but what are all these for?" <deflect>
+  ~ look at this box | what do these open | should we keep the keys | does anybody know what these are
+  = notice 2, candor 2; nico +1; +keys_red
+  NICO thoughtful: Wait, remember when he locked us all out on Christmas Eve?
+  VAL tired: It was Easter. And that's a red, put it in red.
+  [hide keys]
+  > So Dad's keys go in the trash pile.
+  # It was a nice little break. But there's still a whole house to do, and she's still the only one doing it.
+* Put a green sticker over his red one. "Okay. Closet two." <act>
+  ~ I give nico a green sticker | keep | I change his sticker to keep | cover up the red one
+  = empathy 3, notice 3; nico +2, val +1; +green
+  NICO warm: Aw, I'm a keep? Val, look, I'm a keep!
+  [VAL laugh]
+  # He was joking, but he did pick the red one for himself. And then you went and opened the next closet, and that's what Val was asking for.
+--
+{sat_down} -> with_val
+{keys_red} -> with_val
+
+== with_nico
+[remember his_coat]
+[set kitchen golden]
+[show boxes left]
+{green} > It's five thirty, and you and Nico have done the hall closet and the bathroom. It goes faster when he's singing.
+{both_red} > It's five thirty, and you and Nico have done the hall closet and half of the bathroom. You've both still got the red stickers on. Val hasn't said anything about it.
+> He found your dad's work coat in there, and he's been wearing it ever since.
+NICO thoughtful: There's still gum in the pocket. I'm not gonna chew it. I'm just saying, it's in there.
+NICO tired: And she's just like, sticker, sticker, sticker. It doesn't even bother her.
+[show clock hand NICO]
+> He gets up on a chair and takes the clock down from over the stove. It's got a rooster on it, and it runs six minutes fast.
+[VAL enter]
+VAL annoyed: What are you doing? That's a yellow.
+NICO annoyed: No, it's not. I'm keeping it.
+{both_red} NICO playful: I'm serious. You can keep the rest of it. I'm already in the trash pile.
+VAL angry: You've already got the coat! It's a four-dollar piece of crap, Nico, what do you even need it for?
+-> clock
+
+== with_val
+[remember toothpaste]
+[set kitchen golden]
+[show boxes left]
+{sat_down} > It's five thirty, and you and Val have done the hall and the bathroom. She hasn't sat down once.
+{keys_red} > It's five thirty, and you and Val have done the hall and the bathroom. You can hear the keys clink every time somebody moves that garbage bag.
+> There were eleven tubes of toothpaste under the sink. They're all the same kind, and nobody ever opened them.
+VAL tired: She'd put one in the cart every single week. And I'd be like, Mom, you've got toothpaste. And then after a while I just let her.
+VAL annoyed: And he's in there, like, doing voices. Which, great, but I've got a truck coming at eight.
+[show clock hand VAL]
+VAL neutral: Okay, this is a yellow.
+> She's got the clock that was always over the stove. It's got a rooster on it, and it runs six minutes fast.
+[NICO enter]
+NICO neutral: Wait, no, no, no. I want that.
+VAL sarcastic: You want a clock? You? You were late to your own graduation!
+NICO annoyed: I was like four minutes late!
+VAL angry: You were twenty minutes late, and Dad was out there trying to hold up the line! It's a four-dollar piece of crap, Nico!
+
+== clock
+NICO angry: Okay, so then why do you care?
+? They've both got a hand on it, and nobody's letting go. What do you do?
+* "He gets the clock, and you get the good knives." <fix>
+  ~ let's trade | he takes that, you take something better | just let him have it | give her something else for it
+  = perspective 0, empathy 1; val -3, nico +1; +let_him
+  VAL cold: Sure. Let him have it. Let's just let Nico have it, like always.
+  # That sounds fair, and they're really good knives. But she never said she wanted something. She said she wants that clock gone.
+* "Nico, why do you want it?" <ask>
+  ~ what is it about that clock | what does it remind you of | tell me about the clock | why that one
+  = perspective 3, empathy 1; nico +1; +asked_nico
+  NICO annoyed: I just do! Why do I need a reason? She doesn't need a reason!
+  > He lets go of it.
+  # It's the right question. He's just not going to answer it with her standing there.
+* Take the clock. "Okay. Everybody gets ten minutes." <boundary>
+  ~ give it to me | time out | I take the clock away from both of them | everybody take a break
+  = perspective 3, empathy 2, candor 1; val +1, nico +1; +took_it
+  > They both let go. Nobody looks at anybody.
+  # Nobody won, and nobody had to say it in front of the other one. You just stopped it.
+* Flip a quarter. "Heads, he gets it." <deflect>
+  ~ flip a coin | heads or tails | flip for it | let a quarter decide
+  = candor 2, perspective 2; val -1, nico -1; +coin
+  > It's heads, so Nico wins. He doesn't look happy about it.
+  VAL sarcastic: No, that's great. He won it, so, great. Congratulations.
+  # It's fair, and it's quick. But nobody was really mad about who gets a clock, so nobody feels any better.
+--
+{took_it} [hide clock]
+{took_it} > So now you're the one holding a rooster clock.
+{!took_it} [show clock counter]
+{!took_it} > The clock ends up on the counter.
+[VAL exit]
+[NICO exit]
+> Nico goes out and sits on the back steps, where he always goes. Val says she left something in her car. She's never walked out in the middle of anything in her life.
+? It's you and the boxes. What do you do?
+* Go sit with Nico. <stay>
+  ~ go talk to nico | find my brother | go outside with nico | see if nico's okay
+  = perspective 3, empathy 1; nico +2; +nico_told
+  > He moves over so you can sit.
+  # He's the one who makes everybody laugh, so nobody ever goes and checks on him.
+  -> steps
+* Leave them alone, and wrap up the plates. <wait>
+  ~ give them space | keep packing | let them cool off | get some work done
+  = notice 1, empathy 1; val +1; +plates
+  [show dishes table]
+  [show newspaper table]
+  > You wrap about thirty plates in newspaper.
+  [sound doorbell]
+  > It's the people who bought the house, and they want to measure for their fridge. They've got a little girl with them. She goes right over to the kitchen door frame and stands up straight against it.
+  > There are pencil marks all the way up that thing. It's you and Val and Nico, with the dates. She comes up to "Nico, 5."
+  > "Don't touch that, honey," her dad says. "It's not ours yet."
+  > They're gone in ten minutes. After a while you hear the back door, and then the front door.
+  # Everybody got to calm down, and the plates are done. And you still don't know what any of that was about.
+  -> sticker
+* Order a pizza, and go get them both when it's here. <act>
+  ~ get everybody some food | call for pizza | feed them | get them both back in here to eat
+  = empathy 3, notice 0; nico +1, val +1; +pizza
+  [show pizza table]
+  > It takes forty minutes. They come in and eat it standing up, and they both say it's really good.
+  [NICO enter]
+  [VAL enter]
+  NICO sad: Do you guys think she knew it was us? Like, at the end?
+  VAL tired: She thought I was the nurse. She kept trying to tip me.
+  NICO amused: Wait, she tipped me! She gave me a coupon. It was for, like, cat litter.
+  VAL amused: What'd you do with it?
+  NICO embarrassed: I've still got it.
+  > For about ten minutes everybody's fine. Nobody says one word about the clock.
+  # They were hungry, and you got a good ten minutes out of it. But nobody's going to bring up that clock with the other one standing there holding a slice.
+  -> sticker
+* Go get in the car with Val. <invite>
+  ~ go talk to val | find my sister | sit with val in her car | see if val's okay
+  = perspective 3, empathy 3; val +2; +val_told
+  > She unlocks the door for you.
+  # She never walks out in the middle of something. That's how you knew.
+  -> driveway
+--
+
+== steps
+[set porch golden]
+SPARE NICO
+rude cold: Okay. Cool. Thanks for coming out here.
+huh confused: What?
+nice embarrassed: Stop. You're gonna make it weird.
+ask neutral: I don't know, man.
+joke amused: That's my job.
+off confused: Where'd that come from?
+quiet neutral: You can just sit here, it's fine.
+--
+[NICO sit]
+{his_coat} > He's got his hands in the pockets of your dad's coat.
+{asked_nico} NICO tired: You can't ask me that in front of her, dude.
+{coin} NICO tired: I don't even want it now. Not like that.
+{let_him} NICO tired: And now it's like, I get the clock and she gets the knives? I don't want her knives.
+{took_it} NICO tired: I know. It's a stupid clock.
+> You sit there for a minute. He's picking at the sticker on his shirt.
+NICO thoughtful: That's how I learned to tell time. It was like, when the little hand's on the five, it's dinner. And I'd be sitting up on the counter while she made me a grilled cheese.
+YOU: Who, Mom?
+NICO neutral: No. Val.
+NICO embarrassed: Okay, but don't tell her I said that. She's gonna make it like a whole thing.
+-> sticker
+
+== driveway
+[set car golden]
+[car park]
+[VAL sit]
+{let_him} VAL cold: If you came out here to talk about knives, I'm gonna start the car.
+{coin} VAL sarcastic: Did he win anything else?
+{asked_nico} VAL tired: You asked him why he wants it. You didn't ask me why I don't.
+{took_it} VAL tired: No, I'm fine, I just needed to sit down for like a second.
+VAL tired: I just want it gone, okay? I hate this thing. I've hated it since I was eighteen.
+YOU: What happened when you were eighteen?
+VAL tired: I was eighteen! And I had to get Nico at three, and you at four, and dinner had to be on at five. And then they'd walk in and go, did you do your college applications yet?
+> Your mom and dad both worked late back then. You remember the dinners. You never really thought about who was making them.
+VAL tired: And the stupid thing was always fast, so I'd look up and I'd think I was late. Like, every single day.
+VAL ashamed: And he tells everybody about Mom's grilled cheese, and it's like, that was me! I made those! But don't tell him, okay? Just let him have it.
+
+== sticker
+[set kitchen night]
+[show clock counter]
+[show boxes left]
+{val_told} > She asked you not to tell him. You said okay.
+{nico_told} > He asked you not to tell her. You said okay.
+{plates} > Nobody says anything about the clock. You all just start taping boxes again.
+{pizza} [show pizza table]
+{pizza} > There's one slice left in the box, and they both keep telling the other one to take it.
+{coin} > The quarter's still on the counter, right next to the clock. Nobody's touched that, either.
+{let_him} > The good knives are in a box, and somebody wrote a question mark on it.
+{took_it} > You put the clock back on the counter an hour ago, and nobody's gone near it.
+{asked_nico & !pizza} > Nico hasn't made a joke in three hours.
+> It's almost nine, and the clock's the only thing left without a sticker. Nico's leaning on the kitchen door frame, the one with everybody's heights on it.
+[NICO slump]
+NICO tired: You know what? Just put it in yellow. I don't even care.
+[show clock floor]
+> Val looks at him. Then she puts a yellow sticker on it and sets it by the door. The donation truck comes at eight in the morning.
+{nico_told} > You look over at Val, and Nico shakes his head at you. "Don't," he says, really quietly.
+GUT say something | keep quiet | take the clock | make them talk
+?key Val's already got her coat on, and Nico won't look at that clock. What do you do?
+{!val_told & !nico_told} * "Okay, somebody tell me what the deal is with this clock." <ask>
+  ~ what's going on with you two | why are you guys being like this | what is it about this clock | somebody just say it
+  = candor 2, perspective 2; nico +1
+  > They look at each other. Then they both look at you.
+  VAL cold: It's nothing. It's a clock.
+  # You could tell there was something. But it's nine o'clock, and they've both had three hours to decide not to say it.
+* Don't say anything. If they want to tell each other, they will. <withdraw>
+  ~ stay out of it | keep my mouth shut | it's not my business | let it go
+  = calm 1, candor 0; +kept_quiet
+  > The clock sits there by the door with a yellow sticker on it. Nico keeps looking at it.
+  # It's their thing, and staying out of it is usually a pretty good idea. This time you were the only one who could've stopped it.
+{val_told} * "Nico. Mom didn't make those grilled cheeses. Val did." <confront>
+  ~ it was val, not mom | val made your dinner every night | tell nico it was her | the grilled cheese was val
+  = candor 3, perspective 3; val +2, nico +3; +told
+  VAL furious: I said don't tell him that!
+  NICO hurt: I know it was you! Why do you think I want it?
+  VAL confused: You always say it was Mom!
+  NICO embarrassed: Cause you get weird about it!
+  # You told her you wouldn't, and you did it anyway. She's been protecting him from something he already knew.
+{nico_told} * "Val, he wants it because of you. It's got nothing to do with Mom." <honest>
+  ~ it's about you, val | he told me it's because of you | tell val what nico said | he remembers it was you
+  = candor 3, perspective 3; nico +2, val +3; +told
+  NICO annoyed: Dude! I literally just said don't tell her!
+  VAL confused: What do you mean, because of me?
+  NICO ashamed: I thought you liked it. You used to pick me up and go, is it on the five yet? Is it on the five?
+  NICO tired: I know it was you, Val. I'm not stupid, I know who made dinner.
+  > "Like, the grilled cheese," he says. "That was always you."
+  # You told him you wouldn't, and you did it anyway. He'll be annoyed about it for about a minute. She's been waiting to hear that for thirty years.
+* "Talk to each other. I'll go warm up the car." <boundary>
+  ~ just talk about it | tell each other what this is about | say it to each other, not me | work it out, I'll be outside
+  = candor 2, perspective 2; val -1, nico -1; +left_them
+  > You sit in the car with the heat on for ten minutes. When you go back in, they're both looking at their phones.
+  NICO sarcastic: We talked. We're good.
+  # You're right, they should. But they've had thirty years to do it, and you just left the two of them in there and went outside.
+* "I'll take it home with me. You can both come see it." <fix>
+  ~ give it to me | I'll keep it for both of you | let me have it | then nobody has to fight about it
+  = candor 1, empathy 1, notice 1; nico -1, val -1; +mine
+  VAL confused: Why would you take it? You don't even like it.
+  > You put it in your car anyway.
+  # That's really fair, and nobody's mad. And now it's in your house, and it was never about you.
+--
+
+== yours
+[music tender]
+{told} VAL embarrassed: I always burned them, though. Like, on one side, every single time.
+{told} NICO amused: Wait, that was an accident? I thought that's how they came.
+{told} [VAL laugh]
+{told} VAL tired: I'm so hungry. Go make me one.
+{told} NICO confused: With what? There's like an onion in there.
+{told} [NICO exit]
+{told} > He walks down to the store and gets bread and cheese.
+{told} [NICO enter]
+{told} [VAL sit]
+{told} > Twenty minutes later he's at the stove, and Val's sitting down. She doesn't get up to help him.
+{!told} > Everybody's got their coat on, and nobody turns off the kitchen light. You all kind of stand there.
+{!mine} VAL thoughtful: You haven't kept anything. You don't have a single green one.
+{!mine & toothpaste} > You tell her you've got four tubes of toothpaste. She says that doesn't count.
+{mine} VAL thoughtful: The clock doesn't count, you hate that thing. What do you want?
+{the_form:alone} VAL warm: I mean, you signed that thing so I didn't have to, so, like, you can have whatever you want.
+? You've been taping up boxes all day, and everything in them is going to somebody else. What do you tell her?
+* "Dad's keys. It's his handwriting on the box." <honest>
+  ~ the keys | I'll take the box of keys | I want dad's keys | can I have the keys
+  = candor 2, notice 2; nico +1, val +1; +keys
+  VAL confused: But they don't open anything.
+  YOU: I know.
+  {keys_red} > They're in the trash pile, so you have to go dig them out.
+  # It doesn't make any sense, and you asked for it anyway. She didn't make you explain. She just put a green sticker on it.
+* "I walked in here today and I yelled hi. To nobody." <disclose>
+  ~ it feels wrong to take things | I feel like a burglar | it doesn't feel real | it still feels like their house
+  = candor 3, empathy 1; val +2, nico +1
+  VAL sad: I wiped my feet this morning. I came in and I wiped my feet, cause I thought Mom was gonna yell at me.
+  NICO embarrassed: I put the toilet seat down.
+  # You just said the weird thing you've been feeling all day, and they've both been feeling it too. She'd still like to know what you want.
+* "That door frame. I want that." <boundary>
+  ~ the door frame with our heights | I want the wall where Dad measured us | the height chart | the board with the pencil marks
+  = candor 3, notice 3; nico +2, val +2; +trim
+  > All three of you go look at it. There are pencil marks all the way up, with your names and the dates. The lowest one says, "Nico, 3. Wouldn't stand still."
+  VAL shocked: You can't take the door frame! We close on Friday!
+  [NICO point]
+  NICO excited: There's a saw in the garage.
+  # It's kind of a crazy thing to ask for, and you asked anyway. All three of you want that board.
+* "I took about four hundred pictures today. I'm good." <withdraw>
+  ~ I've got pictures | you guys take it | I don't need anything | whatever's left is fine
+  = empathy 1, candor 0; nico -1, val -1; +empty
+  NICO suspicious: What do you mean? You don't want anything? Like, nothing?
+  # You think you're making it easier. But they've been fighting over this stuff because they care about it, and now they're wondering if you do.
+{the_form:never_told} * "So there's something I never told you. Mom said it in the car, after Carol." <own>
+  ~ I have to tell you something about mom | mom told me she didn't want the machines | I should've told you at the hospital | about that night with the form
+  = candor 3, empathy 2; val -2; +came_clean
+  > You tell them. You tell them about the hospital, too, and that you were going to say something and you didn't.
+  VAL numb: Okay.
+  > She doesn't say anything else for a long time.
+  VAL tired: I would've signed it, you know. If you'd told me.
+  YOU: I know.
+  # You could've kept that forever, and nobody would've known. She's going to be mad about it later, and she'll be right. She'd still rather know.
+--
+{told & empty} -> empty
+{told} -> fork
+{mine} -> mine
+{kept_quiet} -> thrift
+-> closet
+
+== fork
+[music hopeful]
+{trim} > It takes all three of you forty minutes to get that board off in one piece. Nobody says anything except "left" and "no, my left."
+{came_clean} > Nobody talks for a while after that. Val hasn't gone anywhere, though.
+[VAL ground]
+[NICO ground]
+> It's ten thirty, and you're all sitting on the kitchen floor. Nico burned Val's grilled cheese on one side. She ate the whole thing.
+{keys} [show keys floor]
+{keys} > The box of keys is by the door with a green sticker on it.
+{toothpaste} > There's a pile of toothpaste by the door. Everybody's taking some home.
+[VAL stand]
+[show clock hand VAL]
+> Val gets up and gets the clock. She peels off the yellow sticker, and she holds it out to him.
+VAL warm: Nico, take the clock. Seriously. But you have to actually hang it up, okay?
+{his_coat} > Then she takes a green one and sticks it on your dad's coat. He's still got it on.
+{green} > He's still wearing the green sticker you put on him. He wears it on Friday, too, when you all go sign the papers.
+LATER: The clock's up in Nico's kitchen. It's still six minutes fast, and he's still late to everything. When the little hand's on the five, he calls Val and asks her what she's having for dinner.
+END Nico got the clock
+
+== empty
+> Nico burns Val's grilled cheese on one side, and she eats the whole thing. She peels the yellow sticker off the clock and gives it to him. They've got a whole pile of green ones now, the two of them.
+NICO warm: You sure you don't want anything? Last chance.
+> You say you're sure. On Friday you all go sign the papers. On the way home you go by the house, and there's a truck in the driveway. Somebody's got the kitchen light on.
+> You go through your phone in the car. You've got about four hundred pictures. There isn't one of the door frame, the one with all your heights on it.
+END You didn't keep anything
+
+== mine
+[set kitchen evening]
+[NICO exit]
+[VAL exit]
+[show clock wall]
+> You hang the clock up at your house, over the stove. It's six minutes fast, and now you are too.
+[VAL enter]
+> Val comes over for dinner the next week.
+{keys} [show keys counter]
+{keys} > She looks at the box of keys on your counter. She doesn't ask.
+{trim} > The board from the door frame's leaning against the wall. She finds her name on it, and she doesn't say anything.
+> She sits down with her back to the clock.
+VAL neutral: So he never even came to get it?
+> You tell her Nico was over on Tuesday. He looked at it for a while, and he asked if you had any bread.
+VAL confused: Bread?
+{plates} > You don't know what that was about, either. You were wrapping plates.
+{pizza} > You don't know what that was about, either. All you know is they both like mushrooms.
+END The clock's at your house
+
+== closet
+{trim} > It takes you and Nico forty minutes to get that board off in one piece. Val stands there and tells you both to be careful.
+> Forty boxes, and they've all got stickers. Everybody's tired, and nobody's really talking.
+{left_them & !came_clean} VAL annoyed: And you, you just went and sat in the car.
+{sat_down} > Val finally sits down. It's on the last box.
+{both_red} > You've still got the red sticker on. Val peels it off your shirt and sticks it on the wall.
+{green} > Nico's still wearing the green sticker you put on him.
+[show clock hand VAL]
+> Val picks the clock up off the floor, and she holds it out to him.
+VAL tired: Just take it, Nico. It's fine. Seriously, it's fine.
+[hide clock]
+{came_clean} > So he takes it home. Val doesn't say much to you for the rest of the night.
+{val_told & !came_clean} > So he takes it home. You know why Val's upset, and you don't say anything.
+{!val_told & !came_clean} > So he takes it home. You can tell Val's still upset about something, and nobody asks her what.
+{toothpaste} > She takes six of those tubes of toothpaste. She doesn't say what for.
+{his_coat} > He walks out to his car in your dad's coat, with the clock under his arm.
+{keys} > You put the box of keys on the passenger seat, and it's so heavy the seat belt alarm goes off the whole way home.
+{empty & !toothpaste} > You drive home with nothing in the car. You keep looking at the back seat.
+{empty & toothpaste} > You drive home with four tubes of toothpaste, and that's it. You keep looking at the back seat.
+LATER: The clock's in a box in Nico's closet. One night Val calls you and she's like, "What was the deal with him and that clock?" You tell her to ask him. She does, and they're on the phone for an hour.
+END The clock's still in a box
+
+== thrift
+{trim} > You and Nico get the board off the door frame, and it takes forty minutes. Val doesn't come and look.
+[NICO exit]
+> Nico goes home without saying bye to Val. She finishes the last box by herself, and you can hear her with the tape gun, really fast.
+{his_coat} [show coat right]
+{his_coat} > Your dad's coat's on the back of a chair. The gum's still in the pocket.
+{toothpaste} > She takes the rest of the toothpaste. She doesn't say what for.
+{keys} [show keys hand]
+{keys} > You're holding the box of keys. It's the only thing you kept.
+VAL tired: Okay. That's it. That's everything.
+[VAL exit]
+[light morning]
+> In the morning the truck comes at eight. The guy puts the clock on top of the microwave. You can hear it ticking.
+LATER: A couple of Saturdays after that you see it in the window of the thrift store by your house. It's four dollars. You buy it. Then you're standing out on the sidewalk trying to figure out which one of them to call.
+END The clock got given away

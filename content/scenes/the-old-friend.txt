@@ -1,0 +1,270 @@
+title: He Voted for Who?
+id: the-old-friend
+region: tpj
+role: friend
+level: 2
+minutes: 6
+skills: perspective, candor, courage, calm
+cast: man(Garrett: beard cap)
+set: bar, day
+notes: Ugly things said about newcomers. No party, candidate or slur is named.
+logline: Garrett's been your friend since you were kids. Today he told you who he voted for, and he's not done talking.
+before: You've known Garrett for twenty-two years. When you were fourteen you fell into a quarry pond, and he jumped in with his boots on and got you out. You see him once a month, and you've always stayed away from politics. Last spring about forty immigrant families moved into the old motel in your town, and people have been fighting about it ever since.
+goal: You want to be honest with him, and you don't want to lose him.
+principle: Say no to the one thing, and stay
+why: In studies with almost 7,000 voters, arguing by itself did nothing. Swapping real stories without judging lowered prejudice a little, for months (Kalla and Broockman, 2020). But you both have to still be sitting there.
+takeaway: You can argue about the vote for years. What he said about those kids gets a no.
+mission: Ask somebody you disagree with what happened to them, before you ask what they think. Then tell them one true story of your own, and stop there.
+ifthen: When a friend says something ugly about a whole group of people | I'll say no to that one thing, and I won't walk out
+---
+
+== start
+(wide)
+SPARE MAN
+rude hurt: Wow. Okay.
+huh confused: What?
+nice warm: Yeah, yeah. Drink your beer.
+ask thoughtful: I don't know, man. I really don't.
+joke annoyed: I'm being serious.
+off confused: What's that got to do with anything?
+quiet annoyed: You got nothing to say?
+--
+[show beer counter]
+MAN warm: Hey, I already got us the good peanuts.
+MAN nervous: So I'm gonna tell you something, and you're gonna make that face.
+> It's the first Saturday of the month, so it's you and Garrett, same bar, same two stools.
+> He tells you who he voted for on Tuesday. It's the guy who says all the immigrants have to go. You make the face.
+GUT "You're kidding" | "How could you?" | ask about his truck | ask what happened
+? He just told you, and now he's looking at you. What do you say?
+* "Okay. So what happened?" <ask>
+  ~ how did you get there | what made you decide that | tell me why | walk me through it
+  = perspective 3, calm 2; man +2; +asked_why
+  MAN suspicious: What do you mean, what happened?
+  > He was all ready for you to yell at him.
+  # He had his argument ready to go. You asked him for the story, and there's almost always a story.
+* "Yeah, I kinda figured." <honest>
+  ~ I knew it | I'm not surprised | I thought so | figures
+  = candor 2; man -3; +shamed
+  [MAN armscrossed]
+  MAN cold: Okay, wow. See, this is why I didn't wanna tell you.
+  # You were being straight with him, and you didn't yell. But he was nervous about telling you, and now he knows you'd already decided what kind of guy he is.
+* "Well, I voted for the other one." <honest>
+  ~ I voted the other way | we cancel each other out | I didn't, just so you know
+  = candor 3, calm 3; man +1; +other_way
+  MAN amused: Yeah, no shit.
+  # He knew that already, and he told you anyway. You said it out loud, and nobody left.
+* "We don't do politics in here. How's the truck?" <deflect>
+  ~ change the subject | I'd rather not talk about it | let's just have a drink | anyway, how's work
+  = calm 3, candor 0; man +0; +truck
+  MAN relieved: It's good. It's all right. I think the transmission's going, though.
+  # That's kept you two friends for twenty-two years, so it's not nothing. But he didn't bring it up so you'd ask about the truck.
+--
+
+== clinic
+[MAN sit]
+{truck} > You talk about the transmission for a good ten minutes. Then he goes right back to the vote.
+{shamed} > You both drink your beers for a while. Then he tries again.
+{other_way} > He takes a drink. "You wanna know why, though?" he says.
+{asked_why} > He eats a couple of peanuts while he thinks about where to start.
+MAN thoughtful: You know how Josie's got asthma, right? So in October she can't breathe, like she's turning blue, and I'm sitting in that clinic with her for three hours. Three hours! And you know who was ahead of us?
+> Josie's his daughter, and she's eight. He's talking about the immigrant families who moved into the old motel last spring. You know that clinic. Everybody waits in that clinic.
+MAN angry: But I can't say that. I say that, and everybody looks at me like I'm a piece of shit.
+? Josie was turning blue, and he just told you who he's mad at. What do you say?
+* "I waited two hours in there once, for a tetanus shot." <disclose>
+  ~ everybody waits there | it's always been like that | that's normal for that clinic | I've waited there too
+  = candor 1, calm 1; man -2; +tetanus
+  MAN cold: Were you turning blue?
+  # You were trying to say it's like that for everybody, and it is. But his kid couldn't breathe, and you told him about your tetanus shot.
+* "God. What do you even do for three hours?" <comfort>
+  ~ that's terrifying | is josie okay | poor josie | that must've been awful, what did you do
+  = empathy 3, calm 2; man +3; +sang
+  MAN embarrassed: I sang to her. I didn't know what the hell else to do, so I just kept singing.
+  > He looks down at the bar for a while.
+  # You stayed with him and Josie, and you left the other part for later. That was the scariest night of his life, and mostly people argue with him about it.
+* "They've had one doctor in there since like 2015." <inform>
+  ~ three hours is too long for any kid | the clinic is the problem | they need more doctors, for everyone | that clinic's only got one doctor
+  = perspective 3, candor 2, calm 2; man +2; +one_doctor
+  MAN annoyed: One! They've got one doctor, and the guy's like ninety years old.
+  # He's right that three hours is crazy. You just gave him somebody better to be mad at.
+* "They had sick kids in there, too, though." <lecture>
+  ~ don't blame them | they're human beings | they need help more than we do | have some compassion
+  = candor 2, perspective 1; man -1; +too_soon
+  MAN annoyed: I didn't say it was their fault! I said she was blue!
+  # You're right. But he was in the middle of telling you about Josie, and you went right past her.
+--
+
+== kids
+{sang} > He doesn't say anything for a minute. Then you can see him getting mad about it all over again.
+{one_doctor} > He goes on about that doctor for a while. Then he goes back to the motel, like he always does.
+{tetanus} > He turns his stool a little bit away from you. He's peeling the label off his beer.
+{too_soon} > He's peeling the label off his beer, and you can see him getting madder.
+MAN cold: You know what it is, though? They don't love their kids like we do. They just don't. You wouldn't drag your kid across a desert if you loved them.
+> He says it like it's nothing. The bartender stops and looks at him.
+{did_table_six} > You know this feeling. It's the same one you got when your uncle Ray started that joke.
+?key25 Garrett just said those parents don't love their kids. What do you say?
+* "That's not you talking. You're scared for Josie." <comfort>
+  ~ I know you don't mean that | you're upset | come on, you don't mean that | you've had a rough time
+  = empathy 2, calm 2; man +1; +gave_out
+  MAN neutral: Yeah. I don't know. Maybe.
+  > He drinks his beer. He didn't take it back, and you didn't ask him to.
+  # You gave him a way out, because you like him, and it might even be true. He took it, and what he said is still sitting there.
+* "No, not the kids. You don't get to say that." <refuse>
+  ~ no, stop | don't say that | that one's over the line | I won't sit here for that | you can't say that
+  = courage 3, candor 3, calm 2; man +0; +not_that, +stopped_him
+  MAN annoyed: What? What'd I say?
+  YOU: We can fight about the vote all day. But don't say that about people's kids.
+  # You told him exactly which part was wrong, and you didn't get up. That's harder than just doing one of those.
+* "That's really racist, man. I'm telling you as a friend." <confront>
+  ~ that's racist | you sound like a bigot | listen to yourself | that's a disgusting thing to say
+  = courage 3, candor 1; man -2; +called_it
+  MAN angry: Oh, here we go. Here we go! Now I'm a racist.
+  # You're right, and you even said it nicely. But he's been waiting for somebody to say that word. Now he gets to argue about the word, and he doesn't have to think about what he said.
+* "My neighbor did that. She walked out of Romania with a baby." <disclose>
+  ~ I know someone who did that | mirela crossed a border with her son | let me tell you about my neighbor
+  = perspective 3, courage 2, candor 2; man +0; +mirela, +stopped_him
+  MAN annoyed: What neighbor?
+  YOU: Mirela, with the cake. She had to keep him quiet the whole way so the guards wouldn't hear them.
+  > Garrett knows Mirela. She makes him a walnut cake every Christmas.
+  # He was talking about people he's never met. Now he has to think about somebody he likes.
+*! Don't say anything. Drink your beer. <withdraw>
+  ~ I say nothing | I just shrug | I take a drink | silence
+  = courage 0, candor 0, calm 1; man +1; +let_go
+  MAN neutral: You know I'm right.
+  # You were still thinking about what to say, or you didn't want to fight. Either way, he thinks you agree with him.
+--
+
+== number
+[music tender]
+{not_that} MAN hurt: So what, that's it? We're not friends now?
+{called_it} MAN hurt: So that's what you think of me. Twenty-two years, and that's what you think of me.
+{mirela} MAN annoyed: Okay, but that's different. I know Mirela.
+{let_go} MAN annoyed: You got quiet. You always get quiet.
+{gave_out} MAN annoyed: Everybody's like, oh, you're just upset. I'm not just upset.
+{not_that} > He won't look at you. He's just picking at that label.
+{called_it} > He turns his stool the other way, and he looks at the TV. It isn't on.
+{mirela} > He's picking at that label. He eats that cake every year.
+{let_go} > He gets up like he's leaving, and then he sits back down.
+{gave_out} > He pushes the peanuts over to your side, and he goes back to picking at that label.
+> "That night at the clinic," he says, and then he doesn't finish it.
+?type He told you Josie was turning blue, and who was ahead of them. Then he got into all this. What do you say to him?
+* "How's Josie doing now?" <ask>
+  ~ is josie okay these days | how's her breathing | is she better | how's the asthma now
+  = empathy 2, calm 2; man +1; +how_is_josie
+  MAN neutral: She's fine. She's good. She's doing soccer.
+  > He looks relieved that you asked him that, and not something else.
+  # That's a nice thing to ask, and he was glad to answer it. It also jumped right over the part he'd left out.
+* "I don't know if I can keep doing this if you think that." <boundary>
+  ~ I don't think we can be friends | I'm done | I can't sit next to someone who thinks that
+  = candor 2, courage 2; man -3; +leaving
+  MAN cold: So don't. Nobody's making you.
+  # You're allowed to feel that way, and sometimes that's how it ends. There was more to that story, though, and now he's not going to tell you.
+* "We're still friends. You're wrong about this one." <honest>
+  ~ I'm telling you because we're friends | I'm not going anywhere | I'd want you to tell me | we're good, but that wasn't okay
+  = candor 3, courage 2; man +2; +told_him
+  MAN neutral: You told me my mustache looked stupid, too.
+  YOU: Somebody had to.
+  # That's a good thing to know about each other. You still don't know how that night at the clinic ended, though.
+* "So how'd you guys finally get in?" <ask>
+  ~ what happened with josie | how did the night end | who helped you | so what happened at the clinic
+  = perspective 3, calm 3, courage 1; man +3; +ticket
+  > It takes him so long that you think he didn't hear you.
+  MAN ashamed: There was this lady. She had a little kid with her, and he's coughing his head off. And I'd been yelling at her. I was yelling at everybody.
+  MAN sad: And then they called her number, and she got up and she gave it to me. She just let us go ahead of her.
+  > She was one of the people from the motel.
+  # He left that part out before. You noticed that the story didn't have an end, and you asked for it.
+--
+
+== bill
+{ticket} > You both sit there for a while. It's almost four, and it's your turn to pay.
+{told_him} > You finish the peanuts. It's almost four, and it's your turn to pay.
+{how_is_josie} [show phone hand MAN]
+{how_is_josie} > He shows you a video of Josie playing soccer. It's almost four, and it's your turn to pay.
+{how_is_josie} [hide phone]
+{leaving} > He's got his jacket on already. It's your turn to pay.
+{ticket} MAN thoughtful: I never even said thank you to her. I just grabbed Josie and ran in there.
+{leaving} MAN neutral: Well, I guess you're mad at me.
+{!ticket & !leaving} MAN nervous: So are you mad at me, or what?
+{mirela} > Mirela's coming to your place for dinner tomorrow. You'd kind of forgotten till you said her name.
+{!mirela} > Your neighbor Mirela's coming to dinner tomorrow. She walked out of Romania with a baby once. Garrett knows her, she makes him a walnut cake every Christmas. He's never asked her how she got here.
+[show money counter]
+? You put the money down on the bar and get your coat. What do you say to him before you go?
+* "I'll text you Monday, and we'll finish this." <invite>
+  ~ let's talk about it later | I'll call you | we should talk more about this | I'll message you
+  = candor 1, calm 1, empathy 1; man -1; +gonna_text
+  MAN neutral: Yeah. Okay.
+  # You meant it. But you two have never once texted about anything that mattered. You do it here, on Saturdays.
+* "I'm kinda mad at you, you know. Same time next month?" <honest>
+  ~ I'm angry and I'll be here | see you next month | we're not done, same time | I'm mad, and I'm still coming | yeah I'm mad at you, same time next month
+  = candor 3, courage 2, calm 1; man +2; +coming
+  MAN confused: Wait, so you're mad, but you're still coming?
+  YOU: Yeah. Both.
+  # He thought it had to be one or the other. That'll keep the two of you going, and he can go on not knowing any of those people.
+* "Tell Josie I said hi. Drive safe." <withdraw>
+  ~ take care | I should go | bye | all right, see you around | I just pay and leave
+  = calm 1, candor 0; man -1; +around
+  MAN neutral: Yeah. See you around.
+  # That's nice, and it's what you always say. He's got no idea if you're coming back, though.
+* "Come eat with us tomorrow. Bring Josie. Mirela's coming." <invite>
+  ~ come to dinner and meet my neighbor | bring josie on sunday | come and eat with us | come over for dinner
+  = perspective 3, courage 2, notice 2; man +2; +supper
+  MAN nervous: Mirela with the cake?
+  {!mirela} YOU: Yeah. You should ask her how she got here.
+  {mirela} YOU: Yeah. You can ask her about it yourself.
+  # He says those people don't love their kids. He's about to eat soup with somebody who carried hers across a border. You didn't have to argue about any of it.
+--
+{leaving} -> truck
+{gonna_text & !ticket} -> truck
+{around & !ticket} -> truck
+{ticket & stopped_him & !shamed & !around & !gonna_text} -> inhaler
+-> stools
+
+== inhaler
+[music hopeful]
+[hide money]
+> It's Wednesday. He asked if you could come meet him, and you two have only ever done this on Saturdays. He got there before you, and he's already got the peanuts.
+MAN embarrassed: So I went over to the motel. I brought Josie's old bike for that lady's kid, and I had this whole thing I was gonna say, and she didn't even remember me.
+MAN ashamed: I yelled at her for like an hour! And she goes, well, a lot of people yell.
+MAN thoughtful: Her name's Nayeli, and the kid's Bruno. He's got the same inhaler as Josie, like the exact same one.
+{supper} MAN amused: And your neighbor told me I need to shave. She gave me the rest of the cake, though.
+MAN annoyed: I'd still vote for the guy, by the way. Don't look at me like that.
+{not_that} LATER: You fight about that for an hour. Then some guy down the bar starts in about the motel, and Garrett turns around and says, "Hey. Not the kids."
+{!not_that} LATER: You fight about that for an hour. Then some guy down the bar starts in about the motel, and Garrett turns around and says, "Have you ever even been over there?"
+END He went over there and talked to her
+
+== stools
+[hide money]
+{shamed} > It's the first Saturday of the next month, and you both show up. It's awkward the whole time. Mostly you just watch the game.
+{!shamed} > It's the first Saturday of the next month, and you both show up. It's awkward for about five minutes.
+{coming} MAN amused: So are you still mad at me?
+{coming} YOU: Yep.
+{coming} MAN warm: Okay. I got the good peanuts.
+{supper} > He did come to dinner that Sunday. He asked Mirela how she got here, and then he didn't say anything for a long time.
+{supper & did_mirelas_story} > Then she told him the one about the baker. She told it to him twice.
+{supper} MAN amused: And your neighbor told me I need to shave. She gave me the rest of the cake, though.
+{sang} MAN embarrassed: Josie said to tell you I still can't sing.
+{one_doctor} MAN annoyed: So I went to that town meeting, about getting another doctor. There was like six people there, and one of them was asleep.
+{mirela & !supper} MAN thoughtful: Hey, so your neighbor, with the baby. What's he doing now? The baby?
+{ticket} MAN ashamed: I still think about that lady. From the clinic. I gotta go over there and say something.
+{told_him} MAN neutral: I've been thinking about what you said. I'm not saying you're right.
+{not_that} > Some guy down the bar starts talking about the motel. Garrett looks over at you, and he doesn't join in.
+{called_it} MAN annoyed: And I'm not a racist, by the way.
+{let_go} > Then he says that thing about the kids again, and this time he says it to the whole bar. Some of them nod. He looks at you like you're one of them.
+{gave_out} > Then he says that thing about the kids again. This time he isn't mad about any clinic. He just says it.
+{let_go} LATER: You tell him no this time. It comes out way too loud, and the whole bar hears it. He doesn't say anything for a long time. Then he pushes the peanuts over to your side.
+{gave_out} LATER: You tell him no this time. "You didn't say anything before," he says. "I know," you say. "I'm saying it now." He goes back to picking at his label.
+{!let_go & !gave_out} LATER: You fight about the vote till four o'clock, and nobody wins. He doesn't say that thing about the kids. When he gets up to go he puts his money on the bar. "First Saturday," he says.
+END You still meet up every month
+
+== truck
+[set street day]
+> It's the first Saturday of the next month. He always texts you that morning, and this time he didn't. You drive past the bar, and his truck's out front.
+{shamed & !leaving} > You can't really remember what you said to him. You remember the look on his face.
+{leaving} > You'd say it again. You slow down anyway.
+{around} > You almost go in. You tell yourself you've got stuff to do.
+{coming} > You did say same time next month. He never said it back.
+{supper} > He didn't come that Sunday, either. He said Josie had a thing.
+{gonna_text} > You did text him. "hey man." He wrote "hey." That was three weeks ago.
+{ticket} > You keep thinking about that lady at the clinic, and how she let him and Josie go ahead of her.
+{let_go} > He still thinks you agree with him about the kids. That's the part that bugs you.
+LATER: That Tuesday there's an envelope from Josie in your mail. It's an invitation to her birthday party. At the bottom Garrett wrote, "I'll save you a chair, if you wanna come."
+END You drove past the bar

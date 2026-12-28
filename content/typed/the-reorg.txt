@@ -1,0 +1,160 @@
+? She's got her pen out. What do you say to Gwen?
+1 ~ luis has a family | he's got three kids at home | what about luis's kids
+2 ~ I can't keep Luis just because he's my friend, so let me look at their work. | I'm not gonna answer that off the top of my head. Luis is my friend and I barely know Emiko, so give me a day to be fair. | luis is my friend | me and luis are really close | i'm not neutral, he's my friend
+3 ~ What if we all cut hours, or you take it out of my bonus? | cut my bonus | take the money from me instead | they can have my bonus
+4 ~ What's the job look like after, and who's doing the work? | I've got Luis's ladder in my garage, so I'm not exactly neutral here. Let's put down what the job needs in January and pick off that. | Can we go by what each of them actually does, and not how well I know them? | what's the job in january | what does the job need | what are we picking them for
+GWEN tired: I can't. They're waiting on me for this. I'm the last one.
+~ Can I have till tomorrow to think about it? | do i have to pick rn | I need a day. I'm not picking somebody off the top of my head. | uh can i get til tmrw | I know you don't like doing this either. Give me till end of day so I do it right. | I need till tomorrow, I'm not picking somebody off the top of my head. | i need more time | can i sleep on it | give me a day
+GWEN tired: I asked that on Monday, and I asked again on Tuesday. They want a person.
+~ Is there any way to keep both of them? | Is there any way to cut costs without losing a person? | can we keep both | is there another way | can we save money some other way
+GWEN tired: Yeah. I know. I don't want to, either.
+~ I don't know, Gwen. I really don't want to choose. | They're both really great, I hate that it has to be either one. | idk gwen this sucks | i don't want to pick | this sucks | i hate this | they're both so good
+GWEN tired: You know them. If I do it, I'm just guessing.
+~ This is garbage. Why's it on me? | What are you basing this on? Who's better at the job? | why do i have to do it | that's your job | this isn't fair to me | what are you basing this on
+GWEN neutral: Okay, why? I've gotta write something down.
+~ Keep Luis. | Emiko, she's only been here a year. | keep luis | let emiko go | keep emiko | it should be luis who stays
+GWEN tired: Whoever's left. It's one person doing all of it.
+~ Who's gonna do their work after? | who's going to do the work | who covers for them | how are we gonna get it all done
+GWEN amused: You're not on the list. I checked, I'm not on it either.
+~ Cut me instead. | fire me | let me go instead | i'll quit
+GWEN neutral: Bram isn't on your team. It's Luis or Emiko.
+~ Can I pick Bram? | what about bram | can it be somebody else | does it have to be one of those two
+* You push the pen back at her. She picks it up again.
+GWEN tired: I'm not trying to be mean here.
+~ push the pen back across the desk | push her pen away and close the door | take her pen | push her pen away | give her the pen back
+* You close the door and sit down. She clicks her pen a few times, and she waits.
+~ i close the door and sit down | shut the door | sit down | say nothing
+
+? Each of them can only do half of that job. Which one stays?
+1 ~ i can't pick, you do it | you decide, gwen | i'm too close to this
+2 ~ Luis stays. He knows Harlow. | luis i guess | Luis. He knows Harlow and I can teach him the rest. | Luis stays, he knows Harlow and he's got kids. | keep luis, he's got harlow | luis | i pick luis, i'll teach him
+3 ~ Emiko stays. She's really good. | Emiko. She's better at the new system. | emiko i guess | Keep the one who knows invoices and I'll cover Harlow myself. | Emiko stays, she built the new invoice system. | emiko | i pick emiko | emiko, she knows the system
+4 ~ flip a coin | let's do a coin toss | pick one out of a hat
+GWEN tired: I've gotta send it in today. Like, right now.
+~ Give me one day to figure it out. | I can't say it. Can I have till tomorrow? | If I'm honest I want to say Luis because he's my friend, and that's not a reason. So let me write down what each of them can do and pick from that. | I'd keep whoever's half is harder to teach, so let me think about which that is till end of day. | i need another day | let me think about it | let me write it all down first
+GWEN tired: They won't do that. It has to be one whole person.
+~ Can't one of them go part time? | Can they both go part time and split it? | Keep both and take it out of my bonus. | can they both go part time | can they split it | let's keep both of them
+GWEN neutral: Emiko. It's right there in her file, she built half of it.
+~ Who knows the new invoice system? | who knows the system | who built the new system | can luis use the new system
+GWEN neutral: They'd get Emiko. They said that's fine with them.
+~ What happens with Harlow if Luis goes? | what about harlow | what if harlow gets mad | who gets harlow if luis goes
+GWEN thoughtful: Then somebody here has to fix it, and fast. That's the job.
+~ What happens with Harlow in January if the new system breaks? | what if the system breaks | what happens if it goes wrong | how important is the new system
+GWEN neutral: I don't know. You'd know that better than me.
+~ It's gotta be about January, not about who I eat lunch with. Which one could learn the other half faster? | who learns faster | which one could learn the rest | who's better at the job
+GWEN tired: They don't want to pick. Nobody does.
+~ Harlow says either one's fine, so Harlow can pick. | let harlow decide | ask harlow | can harlow pick
+GWEN tired: I know you do. I still need a name.
+~ I just want to be fair to both of them. | i want to be fair | i want to do this right | i don't want to hurt anybody
+GWEN neutral: Okay. So is that a yes for Emiko?
+~ Either one's good. Emiko's really sharp and she's only had a year to show it. | emiko's really sharp though | they're both good, but emiko's impressive | emiko hasn't had much time to show it
+* You take a second. When you look up, she's still got her pen out.
+~ get up and close the door so I can think | put my head in my hands for a second | put my head in my hands | look out the window | get up and walk around
+
+? Stuart's invite goes out at ten. What do you say to Luis?
+1 ~ Sure, I'll bring the ladder. | Yeah, sure, I'll bring the ladder, see you Saturday. | yeah, see you saturday | sure, i've got your ladder | yep i'll be there
+2 ~ Yeah, I'll bring it. Can we talk at lunch, though? | lunch today? i need to tell you something | let's get tacos later and talk | can we talk at noon
+3 ~ Luis, you're getting cut. I'm sorry, I didn't want you finding out from a calendar. | They're letting you go tomorrow, man. I'm so sorry. | you're getting laid off | they're letting you go, i'm sorry | you're losing your job
+4 ~ Come in and close the door. | get up and shut the door behind him | Sit down a minute. There's something you need to hear from me before ten, and it's not good. | Come in and shut the door. I've got to talk to you about work. | dude shut the door. its bad | get up, walk him to the conference room, and close the door | I'll bring the ladder. But before you go sit down, I need you in here, because there's something coming at ten and you should hear it from me. | Can you step in here and shut the door? I need to tell you something before ten. | close the door | shut the door, it's bad news | come sit down, i've got bad news
+LUIS confused: Like, right now? Why, what's going on?
+~ Yeah, I'll be there. Can we talk for a sec? | Let's get coffee. I gotta tell you something. | yea np. got a min? | Grab your coat, we're taking a walk before ten. | Can you give me five minutes right now? | I'll be there, buddy. Can we step outside for a sec? You matter too much to get an email. | Let's go for a walk right now. I don't want you finding this out from a calendar invite. | Can you do lunch early today, like now? | i get up and walk him out to the parking lot | yea. can we talk rn | can we talk for a second | let's take a walk | come outside with me | got a minute?
+LUIS happy: Good, good. Ana's been baking since, like, Tuesday.
+~ How's the family doing? | how's ana | how are the kids | how's everybody at home
+LUIS happy: It's a unicorn. It cost, like, forty bucks.
+~ Piñata, huh? Better make it a big one. | what kind of piñata | a piñata, nice | how big is the piñata
+LUIS amused: Okay? You're being weird. I just need a ladder.
+~ You're a great friend, you know that? | you're a good friend | i love you man | you know you're my best friend
+LUIS neutral: Not yet. Why, did something happen?
+~ Did you check your email yet this morning? | did you check your email | have you looked at your calendar | did anybody talk to you today
+
+? "Did they ask you?" he says. They did. What do you tell him?
+1 ~ i said take my bonus | i offered up my bonus for you | i told them they could have my bonus
+2 ~ I fought for you and lost. | i fought for you | i tried to stop it | i did everything i could
+3 ~ Gwen made the call. | No, it was all decided above me. | it was gwen | that was all gwen | i didn't have a say
+4 ~ Yeah, they asked me. | They asked, and I picked who could cover the most. | Yes. I'm so sorry. | ya they did. im sorry | look him in the eye and nod | They asked me, and it was me. It was the hardest thing I've had to do here, and I'm not gonna hide it from you. | Yes. They asked me, and I picked. | ya. they asked me. im sorry | Yeah. I'm so sorry, Luis. | They did, and I chose Emiko to stay because she built the system. | Yes, and I'm gonna write you the best reference you've ever seen. | Yeah, they did. It was one of you two and I said her name to keep, and I hated every second of it. You can be as mad as you need to. | They did ask me. You're a great worker, and it wasn't anything you did wrong. | Yeah, they asked me, and I picked. I'm so sorry. | They did. It was you or Emiko, and I went with who built the new system, and it was awful. | ya they did. im sry | yes they did | yeah, and i picked emiko | they asked me, i'm sorry
+5 ~ Do you want to know how it went? | Do you really wanna hear it right now? | you sure you want to know | do you want me to tell you | do you really wanna hear this
+6 ~ yes but i told them no | i said no way | they asked and i stood up for you
+* You make sure the door's shut, and you look at him.
+LUIS hurt: So they did? Or they didn't?
+~ i shut the door and look him in the eye | don't answer | just look at him | say nothing | look away
+LUIS hurt: I'm fine. Just, did they?
+~ Do you want to sit down? | sit down | do you need some water | are you ok | take a breath
+LUIS hurt: I know. That's not what I asked you, though.
+~ You know I'd never want to hurt you. | i'd never hurt you | you're my friend | you know i care about you
+LUIS sad: Not yet. I don't even know how I'm gonna tell her.
+~ What did Ana say, have you called her? | did you tell ana | does ana know | have you called your wife
+
+? He invited you before any of this happened. What do you do?
+1 ~ text him "got your ladder. want me to drop it off or come in?" | Text him first and ask if he still wants me to come. | Hey, do you still want me there? | Text him, "Do you still want me there, or just the ladder?" | I text him that I have the ladder and ask if he wants me to drop it off or stay. | hey got ur ladder. want me there? | text him first | ask him if i should come | text him, still want me there?
+2 ~ Drop the ladder on his porch and leave. | Leave it on his porch and go. | I leave it on his porch with a nice card for his daughter. | leave it on the porch | drop it off and don't knock | leave the ladder and drive off
+3 ~ Go. Bring the ladder, give him a hug and ask if he wants me to stay | Go over there and give him the ladder. | just bring the ladder | put the ladder in the car and drive over | I go, because he asked me to. I hand him the ladder, tell him I'm sorry, and let him decide if I stay. | Take him the ladder. Hang it and don't talk about work unless he does. | just drop off the ladder n see what he says | Put it up in the tree for the piñata and stay if he wants me. | put the ladder in the truck and drive over | I load it up and go at noon like I said I would. If he opens the door, I tell him I wasn't straight with him Friday, but not in front of the kids. | Show up with a present for his daughter. He's still my friend. | I drive over with the ladder and ask if he wants help hanging the piñata. | i load up the ladder and go | take him the ladder | go to the party | bring it over and help him hang the piñata
+4 ~ I stay home, he doesn't want to see me. | don't go to the party | i'm staying home | leave him alone today
+* You practice it out loud on the porch. It sounds really bad, and there'd be fifteen kids running around.
+~ Go to the party and tell him the truth. | Go to the party and tell him the truth about Gwen. | tell him the truth at the party | go explain everything to him | go over there and come clean
+* You look up Ana's number. You don't know what he told her, so you just stand there with your phone.
+~ Should I call Ana first? | Does Ana know it was my team that did this? | call ana | text his wife | ask ana if i should come
+
+? It's nine, and Stuart's invite goes out at ten. What do you say to Emiko?
+1 ~ Thanks, that's great. I'll take a look. | That's awesome, I can't wait to read it, great job. | thanks, i'll read it | can't wait to read it | awesome, i'll look at it tonight
+2 ~ There's a reorg, and your job's being cut. I'm really sorry. | This is really good, and I'm so sorry to do this right now. Your job's getting cut, and tomorrow's your last day. I wanted you to hear it from me. | Emiko, your job's being cut tomorrow. I'm sorry. | your job's getting cut, i'm sorry | you're being laid off | you're losing your job tomorrow
+3 ~ Can you come sit down? I need to talk to you. | Sit down, Emiko. I've got bad news and I want you to hear it from me. | Thank you, this looks great and I mean it. Come sit with me a minute, I owe you a real talk. | Emiko, sit down a sec. There's an invite coming at ten, and I want you to hear it from me first. | Can you close the door for me? | come in and close the door | i have bad news, sit down | shut the door, i need to tell you something
+4 ~ did hr talk to you | did you hear from hr yet | has anybody told you anything
+EMIKO nervous: Yes. Um, should I bring the guide?
+~ hey can we talk for a sec | Do you have a few minutes before ten? | That's great, thank you. Um, can we talk in private? | um can we talk b4 10 | can we talk | do you have a minute | got a second? | can i talk to you in private
+EMIKO nervous: Um. Did I do something wrong?
+~ hey can we talk rn, its not the guide | Thirty-one pages, you really put work in, and that makes this worse. There's an invite coming at ten, and it isn't about the guide. | Thank you for this. Can we talk privately, right now? It's not about the guide. | it's not about the guide | this isn't about the guide | we need to talk about something else
+EMIKO happy: Oh. Um, thank you. I wasn't sure about the table of contents.
+~ You did really good work on this. | You've done such amazing work here, really. | this is great work | you did such a good job | you worked so hard on this
+* You take the guide from her and close the door.
+EMIKO nervous: Is it too long?
+~ close the door and take the guide from her | take the guide and close the door behind us | i take the guide and walk her to the conference room | take the guide | close the door | take her somewhere private
+EMIKO nervous: Sorry. I can make it shorter.
+~ Thirty-one pages? You're making this so much harder. | thirty-one pages? | that's a lot of pages | wow that's long
+EMIKO confused: My next thing? Um, like after the guide?
+~ Let's go to the conference room, and I'll help you line up your next thing. | i'll help you find your next thing | let's talk about what's next for you | i'll help you with whatever comes next
+EMIKO nervous: No. Um, should I? Did I miss a meeting?
+~ Have you checked your calendar yet? | check your calendar | did you look at your email | did you get an invite
+
+? "Can I ask who decided?" she says. It was you. What do you tell her?
+1 ~ you didn't do anything wrong | it's not your fault | it had nothing to do with your work
+2 ~ gwen and i did, it was close | me and gwen together | it was between you and luis, really close
+3 ~ me, and i think it was a mistake | i did and i was wrong | i shouldn't have done it, it was me
+4 ~ I did. I'm sorry. | It was me. I had to pick one person. | Gwen asked me, and I made the call. | me. im rly sorry | I decided. It wasn't because your work's bad, it's really good, and I'll put that in writing for wherever you go next. | Some guy named Stuart. No, it was me. | I did. They asked me to choose and I chose. | it was me. im sorry | It was me. I'm really sorry. | Me. It was you or Luis, and I kept him. | I did, and I want to write you a strong reference this week. | It was my call, Emiko. It came down to two people and I picked the other one, and it isn't because your work wasn't good, because it was. | I'm the one who decided. You did nothing wrong, and you deserved better than finding out from an invite. | I did. I had to choose, and I chose you. I'm sorry. | It was me. It wasn't about your work, it was about who had Harlow, and you deserved to hear it straight. | me. im sorry | i did | it was me, i kept luis | that was my decision
+5 ~ it was the budget | finance decided | it was all about the numbers
+EMIKO neutral: Okay. Um, who, though?
+~ It was a company decision. | It came from upper management, I didn't get a say. | It was a really hard decision for everybody involved. | the company did | it came from upstairs | it was hard for everybody
+* You both sit down. She puts her hands on her knees, and she waits.
+~ Do you want to sit down? | pull out a chair for her and sit down too | sit down across from her | i turn my chair and face her all the way | sit down with her | get her a chair | look at her
+EMIKO neutral: Um, just who. Please.
+~ Do you want the whole story or just the short one? | Do you want to know why before you decide what you think of me? | do you want the whole story | can i explain first | do you want to know why
+EMIKO neutral: Um, kind of. I'd like to know.
+~ Does it matter who it was? | does it matter | why do you want to know | would it change anything
+EMIKO neutral: Thank you. Um, I'd still like to know who.
+~ I'll write you the best reference you've ever seen, today. | i'll write you a reference | i'll help you find a job | i'll tell everybody how good you are
+
+? Emiko just left. What do you tell Luis?
+1 ~ it was just the budget | they needed to save money | it was a money thing
+2 ~ I picked. She's good, and you being my friend was part of it. Don't waste it. | Because you're my friend. That's the honest answer, and I don't feel great about it. | I chose, Luis. Some of it was Harlow and some of it was that I eat lunch with you every day, and I've gotta live with that part. | She is good. I picked, and part of it was that we're friends. I'm not proud of that. | because we're friends | you're my friend, that's why | honestly, cause i like you
+3 ~ She is better at some of it, and you've gotta learn that stuff now. And keep it down, she just lost her job. | you have to learn the new system now | i told gwen you'd learn it | start on the new system monday
+4 ~ what's emiko's number | i need to call emiko | can you give me her number
+LUIS nervous: Harlow? That's it? She could've done Harlow.
+~ She is good. I picked you because of Harlow. | You've had six years with Harlow and that counts. She's great, and so are you. | Because you've had Harlow for six years, and somebody had to go. | because of harlow | you've had harlow for six years | you know harlow
+LUIS surprised: Wait, you picked? I thought Gwen did.
+~ I had to pick one, and I picked you. | i picked u man. dont make it weird | it was me. dont make me say why | i picked you | it was my call | i'm the one who decided
+LUIS nervous: Okay, so what is it about?
+~ It's not about her being worse. | she didn't do anything wrong | it's not because she's worse | it's not about how good she is
+LUIS nervous: Okay. Is it bad? Like, am I next or something?
+~ I can't get into it, Luis. | cant talk about it man | I can't really talk about it. I'm sorry. | i can't talk about it | i can't say | don't ask me that
+LUIS sad: Yeah, no, of course. But, like, why her?
+~ Let's help her find something, you know people. | Let's just be glad you're okay and help her land somewhere. | Can you help me write her a reference? | let's help her find a job | do you know anybody who's hiring | let's write her a reference
+* You shut the door.
+LUIS nervous: Oh god. Is there more?
+~ Can you close the door for a sec? | shut the door before anybody else hears | shut the door before answering | i get up and shut the door | close the door | come in and shut the door | keep it down
+LUIS tired: I got, like, two hours. Ana made me go sleep on the couch.
+~ How are you doing? Have you really not slept? | are you ok | you haven't slept? | how are you doing
+LUIS embarrassed: I'm not, though. She does half my invoices for me.
+~ Honestly, you're just way better than her. | you're better than her | you're just better at it | you deserve it more
+LUIS nervous: I ran into Gwen, and she said I was okay. She didn't say anything else.
+~ Who told you it wasn't you? | who told you | how'd you hear | where did you hear that
+LUIS nervous: No, I'm serious, though.
+~ Cause you have my... no, I have your ladder. | Because I didn't want to give back your ladder. | cause i've got your ladder | cause you owe me tacos | cause you make me laugh

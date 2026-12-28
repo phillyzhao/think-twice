@@ -1,0 +1,450 @@
+title: Fifteen-Year Reunion
+id: the-reunion
+region: precuneus
+role: self
+level: 1
+minutes: 6
+skills: perspective, candor, notice, calm
+cast: man(Preston: he suit), woman(Leigh: she), customer(Greg: he glasses)
+set: bar, night
+notes: none
+logline: Everybody you went to high school with is in one room, asking what you do and trying to sound better than they are.
+before: You haven't seen most of these people in fifteen years. You've got a pretty normal job, and it's mostly email. On the way here you practiced a way to make it sound bigger, and you almost turned the car around twice.
+goal: You want to get through tonight without feeling like everybody else did better than you.
+principle: Stop trying to impress people
+why: You can't really listen to somebody while you're trying to impress them. People who ask follow-up questions get liked more (Huang, 2017), and asking one also gets you out of talking about yourself.
+takeaway: Nobody there was judging you. They were all too worried about how they were doing.
+mission: Next time somebody asks what you do, answer in five words or less. Then ask them something you actually want to know.
+ifthen: When I notice I'm trying to impress somebody | I'll ask them a better question than the one they asked me
+---
+
+== start
+SPARE MAN
+rude hurt: Wow. Okay. Good to see you too.
+huh confused: What? Sorry, say that again.
+nice embarrassed: Aw, man. Thanks.
+ask neutral: I don't know, man. It's been a weird year.
+joke amused: Ha. Yeah, okay.
+off confused: Huh? What are we talking about?
+quiet nervous: You good?
+--
+(wide)
+[sound crowd]
+MAN happy: Hey, look who it is! Preston Vale, we had biology together! So what are you doing now?
+> He's got a really expensive watch on. In tenth grade your class had to cut open a frog, and he fainted. Everybody's wearing a name tag with their yearbook picture on it, and in yours your eyes are closed.
+? He's already looking over your shoulder to see who else is here. What do you say?
+* "Strategic operations. I've got eleven people under me." <lie>
+  ~ I'm in strategy | I run a big team | I'm basically an executive | it's kind of a leadership role
+  = candor 0, calm 1; man +0; +puffed, +tagged
+  MAN proud: Nice, nice. So like, solutions?
+  YOU: Yeah. Solutions.
+  # You don't have eleven people, and neither of you knows what you just said. He's not going to ask, because he's doing the same thing.
+* "Do you still faint when you see a frog?" <joke>
+  ~ remember the frog | are you still scared of frogs | remember biology class | I was there for the frog thing
+  = notice 3, perspective 2, calm 2; man +3; +frog
+  > He laughs, and it's a real laugh.
+  MAN embarrassed: Oh my god, the frog! I totally forgot about the frog! Nobody's brought that up in like fifteen years.
+  # Everybody else tonight is asking about his job. You remembered something about him.
+* "Is that watch real?" <ask>
+  ~ nice watch | how much was that watch | I saw you sold your company | wow, look at you
+  = notice 1, candor 1; man +1; +watch, +tagged
+  MAN proud: I sold a company. Well, two. I sold two companies.
+  # You noticed it, and he was hoping somebody would. Now there's nothing left to talk about except his money.
+* "I answer emails. What about you?" <honest>
+  ~ I work in an office | nothing fancy, I manage a team | same as everybody, you? | I have a regular job
+  = candor 3, calm 2; man +1; +emails
+  MAN proud: I sold a company. Well, two. I sold two companies.
+  # That took you three words, and now you don't have to keep anything up all night. He had his answer ready to go, and it came out pretty fast.
+--
+{frog} > Somebody's waving at him from the bar, so he goes. He turns around halfway there and does a little faint. Nobody else gets it.
+{puffed} > Somebody's waving at him from the bar, so he goes. You can hear him telling them, "strategic operations, yeah."
+{emails} > Somebody's waving at him from the bar, so he goes. You can hear him say "two companies" again before he even gets there.
+{watch} > Then he goes to get a drink, and you watch four other people look at that watch. He pulls his sleeve up a little bit every time.
+
+== leigh
+SPARE WOMAN
+rude hurt: Okay. Wow.
+huh confused: What? Sorry, the music.
+nice warm: Aw. That's sweet.
+ask amused: Oh god, I don't know. It was fifteen years ago.
+joke amused: Ha. Okay, that was pretty good.
+off confused: Wait, what?
+quiet amused: You can just say it, you know.
+--
+[MAN exit]
+{!far_dev & !tagged} > Your friend Dev went here too. He was supposed to come with you tonight. "Cant do it lol," he texted you at six. "Eat a shrimp for me."
+{!far_dev & tagged} > Your friend Dev went here too, and he was supposed to come with you tonight. He's been texting you since six. "is preston vale there," it says. "is he rich."
+{far_dev} > Your friend Dev went here too. You didn't ask him if he was coming, and he didn't ask you.
+[WOMAN enter]
+(close WOMAN)
+WOMAN amused: You don't remember me, do you?
+> Her name tag says Leigh. In the picture she's mostly bangs. You have no idea who she is.
+GUT fake it | just admit it | say she looks great | go to the bathroom
+?type She's standing there smiling at you. What do you say?
+* "Leigh. Wow. It's been forever." <lie>
+  ~ yes, of course I remember you | leigh! it's been so long | how could I forget | you look amazing, you look exactly the same
+  = calm 2, candor 0; woman -1; +faked
+  WOMAN amused: What class did we have together?
+  > You say math. It wasn't math.
+  # You didn't want to hurt her feelings. But she could tell right away, and you're the fourth person who's done that to her tonight.
+* "No. Give me a hint." <honest>
+  ~ I don't, I'm sorry | I'm blanking, help me out | how do we know each other | honestly, no | remind me
+  = candor 3, calm 2, courage 1; woman +3
+  WOMAN happy: Thank you! Everybody else just pretended. We had homeroom together, I sat behind you for two years.
+  # Four people already faked it with her tonight. You just said it, so now you two can actually talk.
+* "You had bangs." <deflect>
+  ~ you had different hair | I remember the bangs | didn't you use to have bangs | what happened to the bangs
+  = notice 1, calm 1; woman -1; +faked
+  WOMAN amused: I had a back brace.
+  # That's from the picture on her name tag, and she knows it. It was a good try, but now she knows you're guessing.
+* "Were you on the debate team?" <ask>
+  ~ did we have math together | were you in band | didn't you date my friend | wait, don't tell me
+  = candor 1, notice 1, calm 1; woman +0; +guessed
+  WOMAN amused: No, that was Lee. Lee's over there.
+  > Lee's a guy with a mustache.
+  # You were trying to guess your way out of it. She didn't mind, but it's easier to just say you don't remember.
+--
+{faked} WOMAN neutral: It's fine. It was homeroom. Well, it was really good to see you.
+{faked} > She stands there for one more second, like there was something else. Then somebody grabs her for a group picture, and she goes.
+{faked} -> coats
+{guessed} WOMAN amused: We had homeroom, dummy. I sat behind you for two years.
+WOMAN warm: You probably don't remember Mr. Dorsey either, from eleventh grade English. He used to read my essays out loud in this stupid voice and everybody would laugh.
+WOMAN warm: And one time you just went, "I think that's enough." To a teacher! You sat in front of me and you didn't even turn around, you just said it.
+? You don't remember that at all. What do you say?
+* "Are you sure that was me? That doesn't sound like me." <honest>
+  ~ I don't think that was me | you must be thinking of somebody else | I don't remember that at all
+  = candor 2, perspective 0; woman -1; +doubted
+  WOMAN neutral: It was you. I sat behind you for two years, I know what the back of your head looks like.
+  # You were being honest, and modest. But she's wanted to tell you that for fifteen years, and now she has to prove it.
+* "Huh. Thank you." <validate>
+  ~ thank you for telling me that | that means a lot | I'm really glad you told me | wow, thank you
+  = calm 3, candor 2, perspective 2; woman +3; +shrimp
+  WOMAN warm: That's kind of the whole reason I came. And now I'm gonna go eat a bunch of shrimp.
+  # She said something nice and you just took it. You didn't argue and you didn't make a joke. Most people can't do that.
+* "What was the essay about?" <ask>
+  ~ what did you write | what was it about | tell me about the essay | what'd the essay say
+  = perspective 3, notice 2; woman +2; +dog
+  WOMAN happy: My dog had died, so I wrote about my dog. It was so bad. There was a poem in it.
+  # That was a really good question, and she loved telling you. She also said something kind of big about you, and you slid right past it.
+* "I was probably trying to get out of class." <joke>
+  ~ I just wanted it to be over | I was being a smartass | I bet I got detention
+  = calm 1, candor 1, perspective 1; woman +0; +shrugged
+  [WOMAN laugh]
+  WOMAN amused: I mean, maybe, but it worked. He never did it again.
+  # It's hard to just let somebody say something nice, so you made a joke. She laughed, but she meant it.
+--
+{shrimp} > She turns around once on the way to the shrimp and points at you. "You did that," she says.
+{!shrimp} > Somebody grabs her for a group picture, and she waves at you and goes.
+
+== coats
+SPARE MAN
+rude hurt: Wow. Okay. Good to see you too.
+huh confused: What? Sorry, say that again.
+nice embarrassed: Aw, man. Thanks.
+ask neutral: I don't know, man. It's been a weird year.
+joke amused: Ha. Yeah, okay.
+off confused: Huh? What are we talking about?
+quiet nervous: You good?
+--
+[WOMAN exit]
+{tagged} -> tag
+[set hallway night]
+[MAN ground]
+[MAN phone]
+[music tender]
+> Around ten you figure you've done enough, so you go to get your coat. Preston's sitting on the floor under the coat rack with his phone, leaving somebody a voicemail.
+MAN sad: Hey, buddy, it's Dad. I'm at this reunion thing and everybody says hi. So, um, call me back if you want.
+> Nobody in there said hi. Then he looks up and sees you.
+[MAN ground]
+[show phone hand MAN]
+MAN embarrassed: Oh, hey! I was just, uh, checking in with my team.
+? That wasn't his team, and you were standing right there. What do you do?
+* "Hey, is everything okay?" <ask>
+  ~ are you alright | you good? | what's going on
+  = notice 1, perspective 1, calm 1; man +0
+  MAN excited: Yeah! No, yeah, everything's great. Crushing it.
+  > He holds the smile for a couple of seconds, and then he just kind of gives up on it.
+  # It's nice that you asked. But "is everything okay" is really easy to say "great" to, and he's been saying "great" all night.
+* "Oh, sorry. I'm just getting my coat." <withdraw>
+  ~ I'll leave you alone | I'll give you some space | don't mind me
+  = calm 2, perspective 2; man +1
+  MAN nervous: No, you're good, you can stay. I mean, unless you gotta go.
+  > So you stay.
+  # You were trying to give him some privacy, and you didn't make him explain. It turns out he'd rather have company.
+* Sit down on the floor next to him. <stay>
+  ~ I sit next to him | join him on the floor | say nothing and sit
+  = calm 3, perspective 2, notice 2; man +3; +floor
+  > You sit there together under all the coats. He doesn't say anything for a minute.
+  MAN tired: Did you try the shrimp? The shrimp's really good.
+  # You didn't ask him to explain anything. You just sat down on the floor too, so he could quit acting like he's fine.
+* "How old is he?" <ask>
+  ~ was that your son | is that your kid | who's buddy | tell me about him
+  = notice 3, perspective 2; man +3; +kid
+  MAN sad: He's nine. It's, um, it's not my weekend. It hasn't been my weekend for a while.
+  # You heard the call and he knows you heard it. So you just asked about his kid, and he didn't have to keep pretending.
+--
+{!kid} MAN sad: That was my kid. He's nine. It's, um, it's not my weekend.
+{floor} > Two people come in for their coats, and they have to step around both of you. You can hear them whispering all the way down the hall.
+{!floor} > Two people come in for their coats, and they have to step around him. You can hear them whispering all the way down the hall.
+MAN embarrassed: You're not gonna tell anybody about this, right?
+? He's still holding his phone. What do you say?
+* "No. I won't." <comply>
+  ~ of course not | I promise | your secret's safe | I'm not gonna say anything
+  = candor 3, calm 2; man +2; +promised
+  > He looks at you for a second. "Okay," he says.
+  # That's what he asked for, and you didn't make a thing out of it. He'll still have to come up with something to tell people, though.
+* "Tell them what? That you've got a nine-year-old?" <minimize>
+  ~ there's nothing to tell | you've got nothing to be embarrassed about | everybody's got something | it's not a big deal
+  = perspective 2, candor 2; man +0; +dodged
+  > "You know what I mean," he says.
+  # You meant there's nothing to be ashamed of, and there isn't. But he asked you a yes or no question, and he's still waiting for the no.
+* "You dropped something. I was helping you look." <lie>
+  ~ I'll say you lost something | we were looking for my keys | I'll cover for you | tell them you were looking for your phone
+  = perspective 3, calm 2, notice 2; man +3; +story_set
+  > He thinks about it. "My phone," he says. "Yeah. Okay."
+  # Two people already saw him down there, so he needs something to say when he goes back out. You gave him something small, and now there's two of you who know it.
+* "Only if you come back out and get shrimp with me." <invite>
+  ~ you gotta come back out there | not if you buy me a drink | come on, let's go back in | I will if you stay in here
+  = calm 2, perspective 2; man +1; +shrimp_deal
+  > He laughs. Then he stops. "No, but seriously," he says, and you say you won't.
+  # You were trying to get him off the floor, and he kind of liked that. But for a second he wasn't sure if you were joking.
+--
+{dodged} > He looks at his phone one more time, and then he puts it away. He doesn't say anything for a while.
+{!dodged} > He looks at his phone one more time, and then he puts it away.
+[hide phone]
+-> twelve
+
+== tag
+[set hallway night]
+[MAN stand]
+[music tender]
+[show phone counter]
+> Around ten you figure you've done enough, so you go to get your coat. Preston's in the coat room by himself. His phone's on the shelf, calling somebody. There's a picture of a kid with a fish on the screen, and nobody's picking up. He's got his sleeve pushed up, and he's trying to tuck something back under his watch.
+> It's the price tag.
+MAN embarrassed: Oh, hey! It's, uh. It's going back on Monday.
+? He's still trying to get it in there with one hand. What do you do?
+* "I thought you were doing great, though." <honest>
+  ~ I thought you were rich | wait, so are you okay | everybody says you're doing really well | what happened
+  = candor 2, perspective 1; man +0
+  > "I was," he says. He thinks about it. "I'm doing okay."
+  # You were surprised, and you said so. But that's the exact thing he bought the watch for, and now he has to explain it.
+* Hold the strap for him, so he can get it in there. <act>
+  ~ I help him with it | here, let me get that | hold still, I've got it | I tuck it in for him
+  = calm 3, perspective 2, notice 2; man +3; +helped
+  > It takes both of you, and it takes a while. He's really bad at it.
+  MAN tired: Did you try the shrimp? The shrimp's really good.
+  # You didn't ask him anything, and you didn't laugh. He had one little problem, and you helped him with that one.
+* "How much is it?" <ask>
+  ~ what'd you pay for it | can I see the price | how much does a watch like that cost | is it real
+  = notice 1, candor 1; man -1
+  > He turns his arm over so you can't read it. "A lot," he says.
+  # Everybody would want to know. It's also the one thing he was trying to hide.
+* "Mine's from a gas station." Show him. <disclose>
+  ~ I got mine for nine dollars | look at my watch | mine's really cheap | mine doesn't even work
+  = candor 2, calm 2, perspective 1; man +2
+  > He looks at it for a while. "That's a good watch," he says.
+  # You didn't tell him it was fine. You just showed him yours, and now there's two of you.
+--
+MAN embarrassed: I just didn't wanna walk in here looking divorced.
+> Two people come in for their coats, and they both look right at the tag. You can hear them whispering all the way down the hall.
+MAN embarrassed: You're not gonna tell anybody about this, right?
+? He's pulling his sleeve down over it. What do you say?
+* "Everybody takes stuff back." <minimize>
+  ~ there's nothing to tell | you've got nothing to be embarrassed about | everybody does that | it's not a big deal
+  = perspective 2, candor 2; man +0; +dodged
+  > "You know what I mean," he says.
+  # He's got nothing to be ashamed of, and you're right about that. But he asked you a yes or no question, and he's still waiting for the no.
+* "No. I won't." <comply>
+  ~ of course not | I promise | your secret's safe | I'm not gonna say anything
+  = candor 3, calm 2; man +2; +promised
+  > He looks at you for a second. "Okay," he says.
+  # That's what he asked for, and you didn't make a thing out of it. He'll still have to come up with something to tell people, though.
+* "It's too big. You're getting a link taken out." <lie>
+  ~ say it's getting resized | tell them it doesn't fit | I'll say you're getting it fixed | I'll cover for you
+  = perspective 3, calm 2, notice 2; man +3; +story_set
+  > He thinks about it. "Too big," he says. "Yeah. Okay."
+  # Two people already saw that tag, so he needs something to say when he goes back out. You gave him something small, and now there's two of you who know it.
+* "Only if you come back out and get shrimp with me." <invite>
+  ~ you gotta come back out there | not if you buy me a drink | come on, let's go back in | I will if you stay in here
+  = calm 2, perspective 2; man +1; +shrimp_deal
+  > He laughs. Then he stops. "No, but seriously," he says, and you say you won't.
+  # You were trying to get him out of there, and he kind of liked that. But for a second he wasn't sure if you were joking.
+--
+{dodged} > He checks the tag one more time. He doesn't say anything for a while.
+{!dodged} > He checks the tag one more time. It's still in there.
+
+== twelve
+MAN tired: You wanna hear something sad? I told twelve people tonight that I sold two companies, and not one of them asked me what they did.
+{emails} > You're one of the twelve.
+{watch} > You're one of the twelve. You asked about his watch.
+{frog} > He never told you that part. You guys were talking about the frog.
+{puffed} > He never told you that part. You were too busy doing your own job title.
+? He's peeling his name tag off his jacket, really slowly. What do you say?
+* "What'd you do with the money?" <ask>
+  ~ so are you rich | how much did you get for them | did you buy a house | what do you do with that kind of money
+  = notice 1, candor 1; man -3; +snubbed
+  > "Got divorced," he says. You don't know what to say to that.
+  MAN cold: Right. No, it's great. It's all great.
+  # It's what everybody wonders, and it turned out to be the sad part. You were really close. He'd just told you what he wished somebody would ask.
+* "Two companies, though. I've never even sold a couch." <praise-person>
+  ~ that's amazing | you're so successful | congratulations | you've done so well
+  = candor 2, perspective 0; man -1
+  MAN neutral: Yeah. No, yeah. Thanks.
+  # You were trying to cheer him up, and it's funny. But he'd just told you that people keep saying "two companies," and it doesn't help. And then you said it, too.
+* "I practiced my job in the car on the way here." <disclose>
+  ~ I've been faking it all night too | I rehearsed what I was gonna say | I feel like a failure at these things too
+  = candor 3, perspective 2; man +2; +traded
+  {puffed} MAN amused: Wait, the solutions thing? You practiced that?
+  {!puffed} MAN amused: I practiced mine in the shower this morning. Three times.
+  # You told him you were faking it too. That's a big relief when you think you're the only one.
+* "So what'd they do?" <ask>
+  ~ what kind of companies | okay, what were they | tell me about them
+  = perspective 3, notice 3; man +3; +parking
+  MAN happy: Parking! It was software for parking lots, so it'd tell you where all the empty spots were.
+  MAN proud: It was really good, too.
+  # Twelve people heard that he made money. You asked about the thing he made.
+--
+{!parking & !snubbed} MAN tired: It was parking, by the way. Both companies. We made software for parking lots.
+{floor & !snubbed} > You both sit there a minute longer. Somebody else comes in for a coat, steps over you, and leaves.
+{helped & !snubbed} > The tag falls out again. You do it for him this time, and it stays.
+{traded} > "We should've just carpooled," he says.
+{snubbed} > He goes and fixes his tie in the mirror by the bathroom. "It was parking, by the way," he tells the mirror. "Software for parking lots."
+{!snubbed & !shrimp_deal & !tagged} > "Go ahead," he says. "I'll be out in a second. I gotta fix my face."
+{!snubbed & !shrimp_deal & tagged} > "Go ahead," he says. "I'm just gonna stand here for a second."
+{!snubbed & shrimp_deal} > "Two minutes," he says. "Then shrimp. I gotta fix my face."
+
+== greg
+[set bar night]
+[CUSTOMER stand]
+(wide)
+[sound crowd]
+{!tagged} CUSTOMER excited: Hey! Greg. I was in band. Okay, so somebody told me Preston's like a millionaire now, and somebody else said he's sitting on the floor in the coat room.
+{watch} CUSTOMER excited: Hey! Greg. I was in band. Okay, so somebody told me Preston's like a millionaire now, and somebody else said the tag's still on his watch.
+{puffed} CUSTOMER excited: Hey! Greg. I was in band. You're strategic operations, right? Preston told me. Okay, so is he like a millionaire? Cause somebody said the tag's still on his watch.
+CUSTOMER curious: You were just back there, right? So what's his deal?
+{promised} > "No. I won't," you told him. That was ten minutes ago.
+{dodged} > You can see the door to the coat room from here. Preston's standing in it, watching you.
+?key Four or five people stop talking, and they all look at you. What do you say?
+* "He's having kind of a hard night. Go easy on him." <comfort>
+  ~ he's going through something | he's really sad right now | be nice to him | he misses his kid
+  = perspective 1, candor 1; man -2; +told_nice
+  CUSTOMER shocked: Oh no. Oh my god. What happened?
+  > Now it's a thing. Two people are already on their way over to see if he's okay.
+  # You were looking out for him, and you said it in a nice way. But he asked you not to tell anybody, and now it's what everybody's talking about.
+{tagged} * "Oh my god, okay. So I go to get my coat, and he's hiding the price tag." <joke>
+  ~ you won't believe what I saw | the watch is going back on monday | he's trying to tuck it in | okay so listen to this
+  = candor 1, perspective 0; man -5; +told_all
+  > You do his voice and everything. It's the biggest laugh you've gotten all night.
+  # It was nice to finally have something everybody wanted to hear. It wasn't yours to tell, though, and he'd asked you not to.
+{!tagged} * "Oh my god, okay. So I go to get my coat, and he's on the floor." <joke>
+  ~ you won't believe what I saw | so he was crying in there | it was so sad | okay so listen to this
+  = candor 1, perspective 0; man -5; +told_all
+  > You do his voice and everything. It's the biggest laugh you've gotten all night.
+  # It was nice to finally have something everybody wanted to hear. It wasn't yours to tell, though, and he'd asked you not to.
+{tagged} * "It's too big. He's getting a link taken out." <lie>
+  ~ he's getting it resized | it doesn't fit him yet | it's nothing, he's getting it fixed | he hasn't had it sized yet
+  = perspective 3, judgment 2, calm 2; man +3; +covered
+  CUSTOMER suspicious: So he left the tag on?
+  > "You have to," you say. "For the guy." And that's it. Everybody goes back to talking about their kitchens.
+  # It's a tiny lie, and it's boring, and nobody's gonna think about it again. He asked you for one thing.
+{!tagged} * "He lost his phone. He was looking for it." <lie>
+  ~ he's fine | he dropped something | nothing, he's good | he was just looking for something
+  = perspective 3, judgment 2, calm 2; man +3; +covered
+  CUSTOMER suspicious: On the floor, though?
+  > "It's a small phone," you say. And that's it. Everybody goes back to talking about their kitchens.
+  # It's a tiny lie, and it's boring, and nobody's gonna think about it again. He asked you for one thing.
+* "You should ask him about parking. I'm serious." <deflect>
+  ~ ask him what his companies did | ask him, he's more interesting | talk to him about parking lots
+  = perspective 3, notice 2, calm 1; man +3; +sent_greg
+  CUSTOMER curious: Wait, what about parking? I love parking.
+  > He's not kidding.
+  # You didn't answer the question, and nobody noticed. Now the next person who talks to Preston's gonna ask him about the part he likes.
+--
+{told_all} -> behind_you
+{told_nice} -> early_night
+[MAN enter]
+{sent_greg} MAN excited: Wait, you do?
+{covered & !story_set} > Preston comes out with his face all fixed. He looks at Greg, and he looks at you, and you can tell he heard some of that.
+{covered & story_set & !tagged} [show phone hand MAN]
+{covered & story_set & !tagged} > Preston comes out with his face all fixed, and he's holding up his phone. "Found it," he tells everybody.
+{covered & story_set & tagged} > Preston comes out, and he shakes his arm so the watch slides around. "Too big," he tells everybody.
+{covered} [hide phone]
+{covered} [show plate hand MAN]
+{covered} > A couple minutes later he's standing next to you with two plates.
+{covered} MAN warm: Hey. I got you some shrimp.
+{snubbed} -> solutions
+{man>=8 & woman>=4 & !dodged} -> steps
+{man>=8} -> two_of_you
+{woman>=4} -> enough
+-> solutions
+
+== steps
+[set street night]
+[MAN ground]
+[WOMAN ground]
+[music hopeful]
+> It's one in the morning. You and Preston and Leigh are sitting on the front steps of the high school eating fries. Nobody's asked what anybody does since eleven.
+{covered & !story_set & !tagged} MAN amused: I didn't lose my phone, by the way. But thank you.
+{covered & story_set & !tagged} > He pats his pockets, and he looks under his fries. "Has anybody seen my phone?" he says. It's in his hand.
+{tagged} > The tag's hanging out of his sleeve. There's ketchup on it now.
+{covered & tagged} MAN amused: It's not too big, by the way. But thank you.
+{sent_greg} MAN amused: Greg talked to me about parking for forty minutes. He drew me a picture.
+{dog} WOMAN amused: I found the dog poem. It's still on my mom's computer. I'm not showing you guys.
+{frog} WOMAN amused: Do the frog thing. Come on, do the frog thing!
+{frog} > So Preston pretends to faint. He does it really slow so he doesn't drop his fries.
+MAN happy: Oh, and my kid called me back. He's supposed to be asleep. He wanted to know if there was cake.
+LATER: The three of you have a group chat now. Preston mostly sends pictures of really good parking spots.
+END You stayed till one in the morning
+
+== two_of_you
+[set street night]
+[MAN ground]
+[show plate hand MAN]
+> It's after midnight. You and Preston are sitting on the front steps of the high school with the rest of the shrimp. He hasn't said "two companies" since ten o'clock.
+{covered & !story_set & !tagged} MAN amused: I didn't lose my phone, by the way. But thank you.
+{covered & story_set & !tagged} > He pats his pockets, and he looks under the shrimp. "Has anybody seen my phone?" he says. It's in his hand.
+{tagged} > The tag's hanging out of his sleeve. There's cocktail sauce on it now.
+{covered & tagged} MAN amused: It's not too big, by the way. But thank you.
+{sent_greg} MAN amused: Greg talked to me about parking for forty minutes. He drew me a picture.
+MAN happy: Oh, and my kid called me back. He's supposed to be asleep. He wanted to know if there was cake.
+{faked} [WOMAN enter]
+{faked} WOMAN amused: Hey. You told Mr. Dorsey to stop reading my essays in that voice, in eleventh grade. You didn't even turn around. I just wanted to tell you that. Okay, bye!
+{faked} > She's halfway to her car before you can say anything.
+{doubted} > Leigh goes by with some people on the way to her car. "It was you," she yells. "Ask anybody."
+{shrugged} > Leigh goes by with some people on the way to her car. "Thanks for getting out of class," she says.
+LATER: You and Preston text all the time now. He mostly sends you pictures of really good parking spots.
+END He sends you parking spots
+
+== enough
+[MAN exit]
+> You leave at eleven. You turn around at the door, and Leigh's waving at you from across the room.
+LATER: On Monday somebody in a meeting starts reading the intern's email out loud in a stupid voice, just like Mr. Dorsey used to. "Okay, I think that's enough," you say. This time you'll remember it.
+END You said it again
+
+== behind_you
+[MAN enter]
+[show plate hand MAN]
+> Then you see Greg's face change. Preston's standing right behind you. He's got two plates of shrimp, and one of them's for you.
+MAN neutral: Hey. I got you some shrimp.
+{!snubbed} MAN cold: No, it's fine. It's funny. It's all good.
+[show plate counter]
+[MAN exit]
+> He puts your plate down on the bar, really carefully, and he goes to get his coat.
+LATER: Three people tell you on the way out how funny you are. One of them says you should do stand-up. You don't eat the shrimp.
+END He brought you shrimp
+
+== early_night
+[MAN enter]
+> Preston comes out, and there's three people waiting for him with their heads tilted. "Are you okay?" one of them says. "Is it the divorce?"
+MAN excited: Yeah! No, yeah, I'm great! Who said that?
+> He looks around, and he finds you. Then he looks at his watch, and he says he's got an early morning.
+[MAN exit]
+LATER: He texts you at midnight. "Hey did you say something to people? Its fine if you did." You look at it for a long time. You still haven't figured out what to write.
+END He went home early
+
+== solutions
+[MAN exit]
+{snubbed} > You leave at eleven with seven business cards. You said hi to a lot of people tonight, and you didn't really get to know any of them.
+{!snubbed} > You leave at eleven with seven business cards. You said hi to a lot of people tonight, and Preston's the only one you really talked to.
+LATER: On Monday somebody from the reunion messages you. "So great catching up!" You look at their picture for a long time. You can't remember talking to them.
+END You can't remember who that was

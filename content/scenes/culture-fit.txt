@@ -1,0 +1,278 @@
+title: Not a Culture Fit
+id: culture-fit
+region: tpj
+role: boss
+level: 2
+minutes: 5
+skills: judgment, reasoning, candor, number
+cast: bram, gwen
+set: meeting, day
+notes: none
+logline: Odette had the best interview of the week. Bram says she's not a "culture fit," and he can't really tell you why.
+before: Your company makes card readers, label printers and scales. When a customer's scale breaks, somebody on your team picks up the phone, and you've been one person short since the summer. You've been interviewing all week with Gwen, your boss, and Bram, who has the same job as you.
+goal: You want to hire somebody who's going to be good at this, and you'd really like to be done today.
+principle: Ask what they saw
+why: Interviews where everybody gets the same questions and the same scoring are some of the best ways to tell how a person will do in the job (Sackett, 2022). "Fit" is often just a feeling about ourselves. So ask what the person actually did. And after you hire somebody, whether they fit is mostly up to the people who were already there.
+takeaway: He counted the pause, and he forgot the answer.
+mission: Next time you think somebody is or isn't "a fit," write down the exact thing they did that made you think so.
+ifthen: When somebody says "not a fit" | I'll ask what the person did, and what they said right after that
+---
+
+== start
+[GWEN sit]
+[BRAM sit]
+SPARE BRAM
+rude hurt: Whoa. I'm just telling you what I felt.
+huh confused: Wait, what?
+nice happy: Thank you! I thought it was a good week.
+ask thoughtful: I'd have to look at my notes. I didn't take a lot of notes.
+joke amused: Ha! See, you're a fit.
+off confused: Are we still talking about Odette?
+quiet nervous: What? Say something.
+--
+GWEN tired: All right, Odette Charles. Bram, what'd you think?
+BRAM thoughtful: I mean, she's great on paper.
+{far_bram} BRAM neutral: And I know you're not my biggest fan right now. I'm just being honest.
+BRAM thoughtful: I don't know, I just didn't get the feeling she's a culture fit. Kyle, though, I could totally get a beer with Kyle.
+> It's down to those two. You had the same four questions for everybody. Odette did this for six years somewhere else. She's Black, and she was kind of quiet. Kyle's never done it. He's white, and he had everybody laughing in about a minute.
+[GWEN nod]
+GWEN tired: Well, if it's not there, it's not there. We could be done by noon.
+?type It's for your team, and they're both looking at you. You liked Kyle, too. What do you say?
+* "What does that mean, though, 'culture fit'?" <confront>
+  ~ define culture fit | what do you mean by fit | what's our culture | that could mean anything
+  = judgment 2, candor 2; bram -1; +define
+  BRAM warm: You know. Like, would you wanna sit next to her all day.
+  # That's a fair question, and it should be a good one. But you asked about the word, so he gave you some more words.
+* "She answered all four questions." <inform>
+  ~ she did what we asked | she had an answer for all of them | she got through the whole interview | she answered them all
+  = judgment 2, candor 1; bram +0; +four_q
+  BRAM neutral: Yeah, no, I'm saying, on paper she's great.
+  # That's true, and it's going to matter in about a minute. But he already told you she's great on paper. The part you don't know is where the feeling came from.
+* "I liked her. Quiet's good on the phone." <defend>
+  ~ I had a good feeling about her | I thought she was nice | I really liked odette | being quiet isn't a problem
+  = candor 2, judgment 1, reasoning 1; bram +0; +liked_her
+  BRAM neutral: Yeah, no, she's nice! I'm not saying she's not nice.
+  # It's true about the phone, and that's a real reason. But what they heard was "I liked her." So now there's his feeling and there's your feeling, and nobody's said one thing she did.
+* "When did you get that feeling?" <ask>
+  ~ what'd she do | what makes you say that | give me an example | what happened in the interview | when was that
+  = judgment 3, reasoning 3; bram +0; +eight
+  BRAM annoyed: Nothing happened, it was just... okay, so I asked her something and she just sat there. For like eight seconds. I counted.
+  # He said it was a feeling, so you asked when he got it. Now it's something that happened, and all three of you can talk about it.
+--
+
+== card
+[show papers table]
+{four_q} > "Did Kyle?" Gwen says. So you all get your sheets out. There were four questions, and you three picked them before you met anybody. You were supposed to ask everybody all four.
+{!four_q} > Gwen can't call anybody until HR gets the scores, so you all get your sheets out. There were four questions, and you three picked them before you met anybody. You were supposed to ask everybody all four.
+{liked_her} > So far that's one feeling for Odette, and one feeling for Kyle. Gwen's rubbing her eyes.
+{define} > Gwen wrote down "sit next to her all day?" Now she's putting a line through it.
+{eight} > Gwen wrote down "eight seconds," with a question mark.
+CALC Odette got a 4, a 5, a 3 and a 5. What's her total? | 17 | out of 20
+right:
+  = number 3; gwen +1
+  GWEN thoughtful: Seventeen. Okay, so that's the highest one we've had.
+wrong:
+  = number 0
+  GWEN thoughtful: Wait, hang on, I got seventeen. So that's the highest one we've had.
+  # It's 17. 4 plus 5 is 9, plus 3 is 12, plus 5 is 17. The most anybody can get is 20.
+--
+{eight} > Then there's Kyle's sheet. It doesn't say anything about pauses. He got a 4 and a 3, and the other two boxes are empty. Bram drew a hockey stick in one of them.
+{define} > Then there's Kyle's sheet. Under "notes" it just says "FUN." He got a 4 and a 3, and the other two boxes are empty. Bram drew a hockey stick in one of them.
+{liked_her} > Then there's Kyle's sheet. He got a 4 and a 3, and the other two boxes are empty. Bram drew a hockey stick in one of them.
+{four_q} > So, did Kyle? He got a 4 and a 3, and the other two boxes are empty. Bram drew a hockey stick in one of them.
+[BRAM headdown]
+BRAM embarrassed: Yeah, we, uh... we got to talking.
+? Nobody ever asked Kyle the last two questions. You didn't, either. What do you say?
+* "So that's a seven, out of ten." <inform>
+  ~ he only did half an interview | he only answered two questions | we never finished with kyle | so we can't compare them
+  = judgment 3, candor 1; bram -1; +seven
+  BRAM annoyed: Okay, but it was a really good half.
+  # You just read what's on the page. He's embarrassed already, though, so now he's defending the half.
+* "It's a tie, then. Let's each say who we liked." <appease>
+  ~ let's just vote | we can call it even | let's go around and say who we want | so it's down to who we like
+  = judgment 0, candor 1; bram +1; +voted
+  GWEN tired: It's not a tie, though. She got a seventeen and he got a hockey stick.
+  # That sounds fair, and it'd be over in a minute. But you'd be voting on a feeling, and you just added up the other thing.
+* "I'd give the hockey stick a three." <joke>
+  ~ nice hockey stick, two out of five | is that worth any points | how many points is the hockey stick | I'm scoring the drawing
+  = perspective 3, judgment 2, candor 1; bram +1; +stick
+  [GWEN laugh]
+  GWEN amused: I'd give it a four.
+  BRAM embarrassed: Okay, okay! I forgot to ask him the rest of it, I'm sorry.
+  # He was already embarrassed. You let him laugh about it, so he said it himself, and nobody had to tell him.
+* "I asked him about his truck for ten minutes." <own>
+  ~ me too, I got off track with him | I did it too | I liked him and I stopped asking questions | honestly same, we talked about his truck
+  = candor 3, perspective 2; bram +2; +truck
+  BRAM relieved: Oh my god, that truck!
+  # You did it too, and you said so. Now he can look at it without feeling like he's in trouble.
+--
+
+== eight
+{stick} > Gwen writes "4" next to the hockey stick. Bram's still kind of laughing when he picks up Odette's sheet again.
+{truck} > Gwen looks at Bram, and then she looks at you. Bram picks up Odette's sheet again.
+{seven} > Bram pushes Kyle's sheet across the table, and he grabs Odette's. He won't look at you.
+{voted} > Nobody votes. Bram puts Kyle's sheet down and picks up Odette's again.
+{eight} BRAM annoyed: I'm just saying, eight seconds is a really long time to sit there and say nothing.
+{!eight} BRAM annoyed: And then there's the pauses. Like, I asked her something and she just sat there for eight seconds. I counted.
+GWEN thoughtful: Wait, what'd you ask her?
+> He finds it on his sheet and reads it out loud. "What do you do when you don't know the answer?" There's writing on the other side of the page, too. You can see it through the paper.
+? He asked her that, and she thought about it for eight seconds. What do you say?
+* "How long did Kyle take?" <interrogate>
+  ~ was kyle any faster | how fast did kyle answer | did you count kyle's, too | what about kyle
+  = reasoning 3, judgment 1; bram +0; +kyle_fast
+  BRAM proud: Like zero seconds. He was super fast.
+  # It's a smart thing to compare. But he's right, Kyle was fast, and you still don't know what either of them said.
+* "Some people talk slower. Where's she from?" <defend>
+  ~ it could be cultural | people have different styles | maybe that's how they talk there | could be a cultural thing
+  = perspective 1, judgment 0; bram +0; +trenton
+  GWEN neutral: Where she's from? She's from Trenton.
+  # You were sticking up for her. But you just made her sound foreign, and she's from New Jersey.
+* "What's on the back?" <ask>
+  ~ what'd she say | what was her answer | read me what she said | what did you write down | turn it over
+  = judgment 3, reasoning 2, perspective 1; bram +1; +heard
+  > He flips the page over. He wrote it down. He just forgot about it.
+  BRAM thoughtful: She said she'd ask them what they were doing when it broke, and then she'd just be quiet and let them talk.
+  BRAM thoughtful: Okay, that's actually... yeah, that's pretty good.
+  # He remembered the pause and forgot the answer. The answer's the part you're hiring somebody for.
+* "I'd need eight seconds for that one." <joke>
+  ~ that's nothing | let's time it | come on, people pause | that's a hard question, though
+  = judgment 1, candor 2; bram +0; +tried_it
+  > Gwen looks at the clock, and the three of you sit there for eight seconds. It feels really long.
+  BRAM happy: See?
+  # You'd really need them, too. But he had a point about how it feels, and nobody's asked what she said yet.
+--
+== noon
+[music tense]
+[show phone hand GWEN]
+{seven} > It's 11:58. Bram hasn't looked at you in ten minutes. HR has the scores, and Gwen's got her phone out.
+{!seven} > It's 11:58. HR has the scores, and Gwen's got her phone out.
+{heard} > Bram's reading Odette's answer again.
+{kyle_fast} > Bram wrote "0 seconds" on Kyle's sheet, and he underlined it.
+{trenton} > It's been a little quiet in here since the Trenton thing.
+{tried_it} > Bram keeps looking at the clock and smiling.
+BRAM neutral: Oh, and I don't know if this matters. But Kyle's uncle is the guy from Harlow.
+> Harlow's your biggest customer. The uncle called twice this week to say how excited Kyle is.
+{truck} > Now you remember the truck. It had a Harlow sticker on the back.
+{stick} > Gwen looks at the hockey stick for a while.
+{voted} > "So that's one more vote for Kyle," Bram says. Nobody laughs.
+{seven} > Gwen closes her eyes for a second.
+{heard} GWEN tired: Of course he is.
+{!heard} GWEN tired: Great. Does Hollis know that?
+GWEN neutral: Okay, so who am I calling?
+GUT Kyle | Odette | the uncle | start over
+?key It's Odette or Kyle, and you get the last word. Who do you tell her to call?
+* "Kyle. He could learn the scales by March." <comply>
+  ~ offer it to kyle | go with kyle | kyle's the safer choice | just call kyle, it's easier | I don't want harlow mad at us
+  = judgment 0, candor 1; bram +1; +kyle
+  BRAM happy: You're not gonna regret it.
+  # He probably could. Odette knows them now, though, and she got a seventeen.
+* "Odette. Give me the phone." <act>
+  ~ call odette | offer it to odette | she has the best score, call her | odette obviously | I'll tell her
+  = judgment 3, candor 2; gwen +1; +odette
+  GWEN neutral: Okay. If Hollis asks me about the nephew, I'm sending him to you.
+  # She had the best answers to the questions you picked. You're going to have to say that to Harlow, though, and Kyle only got half a turn.
+* "Let me call the uncle first." <inform>
+  ~ I'll talk to harlow before we decide | give harlow a heads-up | let's warn the uncle | I should call harlow
+  = judgment 1, candor 1; gwen -1; +kyle, +uncle
+  > He picks up on the first ring. "He got it!" he says. You try to say something, and he's already yelling it to somebody in the other room.
+  GWEN shocked: Did you just hire Kyle?
+  # You didn't want anybody to be surprised, and that's thoughtful. But he'd called twice this week, and there was only one thing he was waiting to hear.
+* "You gotta call Kyle. He only did half of it." <act>
+  ~ finish kyle's interview first | give kyle the same questions | let's be fair and score them both | call kyle and ask him the two he missed
+  = judgment 3, reasoning 2, candor 1; bram +1; +fair
+  GWEN annoyed: So we're not done by noon.
+  > Kyle picks up in his truck. He gets a two and a three on the last ones, so he ends up with a twelve. He's really nice about it.
+  # It took half an hour that nobody wanted to spend. Now there are two sheets with four answers on them, and anybody can look at them.
+--
+{kyle} -> kyle
+== call
+{fair} [show phone table]
+{fair} > So it's seventeen to twelve. Gwen dials Odette, and she hands you the phone. You tell her she got the job.
+{odette} [show phone table]
+{odette} > Odette picks up on the second ring. You tell her she got the job.
+HOLD 8 She isn't saying anything. Can you just wait? | You waited. | You started talking. | Say something
+held:
+  = judgment 2, perspective 2
+  > Four. Five. You look at Bram, and he's counting on his fingers. Seven. "Yes," she says. "Sorry, I was trying to figure out when I can start. Is the second okay?"
+  # That was only seven seconds. Then you got a real answer.
+left:
+  = judgment 0
+  > "You don't have to decide right now," you say. "I mean, if you need some time, or if it's not..." "No, I was saying yes," she says. "I was just thinking."
+  # You couldn't stand it, either. So now you know what Bram was talking about.
+--
+
+== cake
+[set breakroom day]
+[music none]
+[show cake counter]
+BRAM excited: Okay, who wants a corner?
+{odette} > It's Odette's second week, and people have heard about Kyle's uncle. It's somebody's birthday. Everybody's in the kitchen but her. She's at her desk, and she keeps looking over here.
+{fair} > It's Odette's second week, and it's somebody's birthday. Everybody's in the kitchen but her. She's at her desk, and she keeps looking over here.
+{heard} > Bram's told three people what she said in the interview. He hasn't said it to her.
+{!heard} > Bram told everybody she's quiet, so now they're all really quiet around her.
+> She talks to you every day. You don't think anybody else has really talked to her yet.
+? Nobody told her there was cake. What do you do?
+* Take her a corner piece. <comfort>
+  ~ bring some to her desk | get her a slice | save her a piece | drop off some cake for her
+  = perspective 1, judgment 1; +brought_it
+  > She says thank you, and she means it. She eats it at her desk.
+  # So she got cake, and she's still out there by herself with a paper plate. Nobody's asked her to come in here.
+* Send her a message that there's cake. <inform>
+  ~ text her | write her that there's cake | ping her | let her know in the chat
+  = perspective 1, judgment 1; +pinged
+  > She sends back a thumbs-up. She doesn't come.
+  # Now she knows about it, and she knows you're the one who thought of it. She's still not going to walk into a room full of people by herself.
+* "Bram, go get Odette." <act>
+  ~ bram, go tell her there's cake | send bram to get her | bram, you go ask her | tell bram to bring her over
+  = perspective 3, judgment 2; bram +1; +sent_bram
+  BRAM neutral: Oh. I thought somebody told her.
+  {heard} > He goes. They don't come back for a while.
+  {!heard} > He goes, and he's back in about ten seconds. "She says she's good," he says.
+  # You could've gone. But she already knows you like her. It's the other eleven people she isn't sure about.
+* Go get her yourself. <invite>
+  ~ go over and ask her to come | walk over there | come on, there's cake | I'll go tell her
+  = perspective 2, judgment 1; +got_her
+  > She comes. It gets a little quiet when you two walk in, because you're the boss. Then somebody hands her a corner.
+  # She got asked, and that's what matters most. It'd be even better if it wasn't the boss who had to do it.
+--
+{sent_bram & heard} -> odette
+{got_her} -> odette
+-> no_cake
+== odette
+[music hopeful]
+{sent_bram} > When they finally come in, Bram's in the middle of a story, and she's laughing at him.
+{got_her} > By the time the cake's gone, she and Bram have been talking for twenty minutes.
+BRAM shocked: She was a goalie! In college! Did you guys know that?
+BRAM proud: See? I told you she'd fit right in.
+> He did not tell you that.
+{fair} > The guy from Harlow calls Hollis about his nephew. So you send them both sheets, a twelve and a seventeen, and that's the end of it. Kyle sends everybody a holiday card. It's a picture of his truck.
+{!fair} > The guy from Harlow calls Hollis about his nephew. Hollis wants to know what Kyle got, and you have to say nobody finished asking him. That's a really long meeting.
+> On Monday a customer's on the phone screaming about his scale, and Odette isn't saying a word. She lets him go until he runs out, and then she asks him what he was doing when it broke.
+BRAM surprised: How is she doing that? I would've hung up on him by now.
+{heard} BRAM amused: She told us she'd do that! She literally told us in the interview.
+LATER: Two weeks go by, and you're hiring again. Bram's got a new favorite. Next to the other guy he wrote, "weird handshake."
+END You hired Odette
+
+== no_cake
+[set office day]
+[music none]
+{!heard} > Bram still tells people she's "kind of quiet." Nobody ever asked what she said after those eight seconds, so he still thinks she just sat there.
+{heard} > Everybody likes her. Bram says so all the time. He's never eaten lunch with her.
+{brought_it} [show plate table]
+{brought_it} > The paper plate's still on her desk on Friday.
+{pinged} > You sent her a message about the next one, too. She sent back a thumbs-up.
+{fair} > You sent Harlow both sheets, a twelve and a seventeen. Nobody was mad.
+{odette} > The guy from Harlow still brings up his nephew every time he calls.
+{heard} LATER: On Monday a guy screams at her about his scale for ten minutes, and by the end he's thanking her. Bram tells Hollis all about it. At noon you see her out the window. She's in her car, eating lunch.
+{!heard} LATER: On Monday a guy screams at her about his scale for ten minutes, and by the end he's thanking her. You're the only one who says anything about it. At noon you see her out the window. She's in her car, eating lunch.
+END Nobody told her there was cake
+
+== kyle
+[set office day]
+[music none]
+{uncle} > You never did say he got it. You also never said he didn't.
+> Kyle's great. Everybody loves Kyle. The guy from Harlow loves Kyle. But when a customer asks him something hard, he puts them on hold and goes and asks Emiko. She's pretty much doing his job and hers.
+{heard} > You still have Odette's sheet in a drawer, with that really good answer on the back.
+BRAM happy: Best hire we ever made. Seriously.
+LATER: You call another company about a part, and the woman who picks up fixes it in five minutes. You ask her name so you can tell her boss. It's Odette.
+END You hired the fun one

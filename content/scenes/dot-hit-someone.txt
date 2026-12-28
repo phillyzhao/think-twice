@@ -1,0 +1,355 @@
+title: Dot Hit Someone
+id: dot-hit-someone
+region: cerebellum
+role: parent
+level: 2
+minutes: 6
+skills: candor, empathy, courage, perspective
+cast: dot, teacher(Ms. Okafor: dark bun glasses), man(Owen's dad: coat)
+set: classroom, day
+notes: One child has hit another. A fat lip, nothing worse.
+story: Dot and school | 3
+logline: The school called. You drove over there ready to stick up for your daughter, but she really did hit a kid in the face.
+before: Dot is your daughter. She's seven, and she's in second grade. This morning her teacher, Ms. Okafor, called and asked you to come in. All she said was that Dot hit somebody. So you left work, and the whole drive over you were thinking of ways to stick up for her.
+goal: You want Dot to say what she did and make it right, and you don't want her to go home thinking she's a bad kid.
+caution: She really did hurt somebody, so punishing her might feel like the right thing to do. But kids who get punished a lot tend to get better at not getting caught. She'll learn a lot more from having to make it up to him. You can still take her tablet away in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so you'll probably want to give her a punishment before you even leave the building. Try letting her fix it first. For a lot of kids that's harder than losing a tablet.
+easy: You lean easygoing, so you're going to want to find a reason it wasn't really her fault. She knows what she did. Let her say it out loud, and then be as sweet to her as you want.
+away: You lean hands-off, so you'll probably want to let her teacher handle it and get back to work. This only takes about twenty minutes. Stick around until she's made it right with him.
+steady: You'll probably ask her what happened before you say anything, and that's great. But when she asks you for help today, just help her. It doesn't all have to be a question.
+principle: She did a bad thing. She's not bad.
+why: When people rated apologies, owning what you did counted the most (Lewicki, 2016), and kids mostly learn that by watching you. A kid who feels bad about something she did can go fix it. A kid who thinks she's bad has nothing to fix.
+takeaway: She did one bad thing before lunch. She still had the whole rest of the day to do something about it.
+mission: Own up to one small thing out loud today, in one sentence, with no "but" in it. It counts double if a kid can hear you.
+ifthen: When my kid is the one who did it | I'll ask about the other kid first
+---
+
+== start
+SPARE DOT
+rude hurt: You're being mean.
+huh confused: What?
+nice sad: Okay.
+ask nervous: I don't know. It was really fast.
+joke annoyed: It's not funny!
+off confused: What does that mean?
+quiet nervous: Are you mad?
+--
+(wide)
+[TEACHER sit]
+[show book table]
+TEACHER calm: So, around ten-forty this morning, Dot hit another student in the face with a book. His name's Owen.
+> It's a big library book about otters, and it's right there on the table. Dot's around the corner with her back to you, and she can hear everything.
+{style_strict} > Last summer she pushed a kid at the pool, and you took her tablet away for two weeks. You thought that took care of it.
+{style_easy} > Last summer she pushed a kid at the pool. You told his mom she was just tired, and then you took her to get ice cream.
+{style_away} > Last summer she pushed a kid at the pool. You told his mom you'd talk to her about it, and then you never did.
+{style_steady} > Last summer she pushed a kid at the pool, and you walked her back over there to see if he was okay. You really thought you were done with this.
+? Your kid hit a boy in the face with a book, and her teacher's waiting for you to say something. What do you say?
+* "Is he okay?" <ask>
+  ~ is he okay, the other kid | how's the other kid | is he hurt | how is he doing | is the boy okay | is owen all right
+  = empathy 3, perspective 3; teacher +2; +owen, ^steady
+  TEACHER warm: He's okay. He's got a fat lip, and he's got some ice on it. So what happened was, we were reading out loud, and Dot was the otter, and he read her line by accident. And he actually asked me if she was in trouble.
+  > You were kind of hoping he'd be a brat.
+  # You asked about the other kid first. Not a lot of parents do that, and Dot heard you do it.
+* "Is she okay?" <ask>
+  ~ where's dot | how's she doing | can I see her | is my kid all right
+  = empathy 2, perspective 2; teacher +0; +sheok
+  TEACHER calm: Oh, she's fine. She's not the one with the ice.
+  TEACHER calm: We were just reading out loud, and Dot was the otter, and Owen read her line by accident. That's all it was.
+  # She's your kid, so of course you asked. But somebody else's kid got hit, and you haven't asked about him yet.
+* "What'd he do?" <defend>
+  ~ okay, well, what did he do to her | who started it | she must have had a reason | he must have done something first | did he say something to her
+  = candor 1, perspective 1; teacher -1; +hedid, +coats
+  TEACHER calm: So we were all reading out loud, and everybody had a part, and Dot was the otter. And Owen read her line by accident.
+  TEACHER calm: And I was standing right there, so I did see it.
+  # You were hoping there'd be a good reason. He read the wrong line. And Dot heard you say it might be his fault.
+* "That doesn't sound like Dot." <dismiss>
+  ~ there must be some mistake | she's never done that | are you sure it was her | dot would never do that
+  = candor 1; teacher -1; +notdot, +coats, ^easy
+  TEACHER calm: No, I know. I was surprised too. But we were reading out loud, and she was the otter, and Owen read her line by accident, and she hit him.
+  # It doesn't sound like her. She still did it, though. And she heard you say she didn't.
+* "Did you already talk to her about it?" <withdraw>
+  ~ did you guys handle it | what do you usually do about this | is there something I need to sign | so what happens now
+  = calm 2; teacher -1; +handledit, +coats, ^away
+  TEACHER calm: Um, well, no. That's kind of why I called you.
+  TEACHER calm: We were just reading out loud, and Dot was the otter, and Owen read her line by accident. That's all it was.
+  # Teachers do this all day, so it's a fair question. But she called you because Dot won't talk to her.
+--
+{coats} -> coats
+
+== statement
+> Ms. Okafor's been trying to get her to say what happened since ten-forty, and she won't. Now she calls her over, and Dot comes really slowly.
+[DOT enter]
+[DOT headdown]
+(close DOT)
+{sheok} > She gets as close to your chair as she can.
+{style_away} DOT surprised: I thought they were gonna call Grandma.
+{owen} DOT nervous: Is his lip still big?
+{she_didnt_tell_you:newrule} DOT nervous: You said I can tell you the bad ones. So, um, this is a bad one.
+DOT nervous: The book went on his face.
+{style_strict} DOT afraid: Am I gonna lose my tablet again?
+{she_didnt_tell_you:kept & !style_strict} DOT afraid: Am I gonna lose my tablet again?
+? "The book went on his face," she says. What do you say to her?
+* "Show me how it went." <invite>
+  ~ show me | show me what happened | pretend I'm owen | act it out for me | do it again, but slow | okay, I'm Owen, what happened
+  = candor 3, empathy 2, perspective 2; dot +2; +showed, ^steady
+  [hide book]
+  [show book hand DOT]
+  > She picks up the book and gets next to you, like you're both reading it.
+  DOT angry: It was my line! I practiced it like a hundred times, and it was finally my turn, and then he just said it! And then my arm just did it!
+  [DOT reach]
+  > She's got the book way up over her head. She looks at it.
+  YOU: Your arm did it?
+  DOT ashamed: I did it.
+  # Ms. Okafor asked her what happened all morning, and she couldn't say it. So you let her do it instead, and she got to the part where it was her.
+* "Who was holding the book?" <ask>
+  ~ how did it get there | who did that | whose hand was it in | and who put it there
+  = candor 2, perspective 2; dot +0; +who, ^steady
+  > It takes her a really long time to answer.
+  DOT ashamed: Me.
+  # You weren't mean about it, and she said it. It's the same thing Ms. Okafor's been asking her, though, and you still don't know why she was so mad.
+* "So the book did it?" <joke>
+  ~ books don't do that by themselves, dot | a book can't do that | did the book do it or did you do it | wow, all by itself
+  = candor 2, courage 1; dot -1; +books
+  DOT crying: No! I don't know! It was really fast!
+  # You were nice about it, and it's even kind of funny. But she's too scared for funny right now, so all she heard is that you don't believe her.
+* "Sounds like an accident, bug." <comfort>
+  ~ it was an accident, right | you didn't mean to, did you | it just slipped | these things happen | I'm sure it was an accident
+  = empathy 1; dot +1; +accident, ^easy
+  DOT relieved: Yeah. It was an accident.
+  {style_easy} DOT hopeful: Can we go get ice cream?
+  > Ms. Okafor looks at you for a second. Then she looks at Dot.
+  # You gave her an easy answer, so she took it. But it wasn't an accident, and Owen's the one who got hit.
+* "We'll talk about it at home." <deflect>
+  ~ okay, well, don't do it again | we'll talk about this later | not here | let's talk about it tonight | okay, no more hitting
+  = candor 1, perspective 1; dot -1; +thatsit, ^away
+  DOT surprised: That's it?
+  # You didn't want to do this in front of her teacher, and that's nice. But she'd been getting ready to tell you, and Owen's right next door.
+--
+{accident} TEACHER calm: It wasn't an accident, Dot. I was right there. But I'm not mad at you, and I still want you here tomorrow, okay?
+{showed} [hide book]
+{showed} [show book table]
+{showed} > She puts the book back on the table, really carefully.
+{who} > Ms. Okafor nods. She's been trying to get Dot to say that all morning.
+{books} > Ms. Okafor moves the book over to her side of the table.
+{thatsit} TEACHER calm: Dot, do you wanna tell {Parent} the rest of it?
+{thatsit} [DOT shakehead]
+{thatsit} > She shakes her head really hard.
+
+== next_door
+{owen} TEACHER warm: You know, you asked about Owen first. I don't get that a lot.
+{!owen} TEACHER calm: And Owen's okay, by the way. He's got a fat lip.
+TEACHER calm: So Owen's right next door with his ice. I usually let the parents decide how to do this part.
+-> what_to_say
+
+== coats
+> When Ms. Okafor goes to get her, she's not around the corner anymore. She's out in the hallway, sitting on the floor under everybody's coats.
+[set hallway day]
+[show coat wall]
+[TEACHER stand]
+[DOT ground]
+(close DOT)
+{style_away & !handledit} DOT surprised: I thought they were gonna call Grandma.
+{hedid} DOT angry: He read my LINE!
+{notdot} DOT sad: You said that doesn't sound like me, but it was me, though.
+{handledit} DOT sad: Are you leaving?
+{handledit} YOU: No. I'm right here.
+{she_didnt_tell_you:newrule} DOT nervous: You said I can tell you the bad ones. So, um, this is a bad one.
+{style_strict} DOT afraid: Am I gonna lose my tablet again?
+{she_didnt_tell_you:kept & !style_strict} DOT afraid: Am I gonna lose my tablet again?
+[DOT coverface]
+DOT crying: Now I'm the bad kid! There's always a bad kid, and last year it was Tyler, and now it's gonna be me!
+DOT crying: And everybody says, he's not bad, he just made a bad choice! And then nobody sits with him!
+? She's crying really hard. Tyler was the bad kid last year, and now she says it's her. What do you tell her?
+* "You're not a bad kid, bug. You made a bad choice." <inform>
+  ~ good kids make bad choices | you're a good kid who made a mistake | it was a bad choice, that's all | you're not bad, what you did was bad
+  = candor 2, empathy 0; dot -1; +choice
+  DOT crying: That's what they said about TYLER!
+  # That's what all the books say to say. But she'd just told you that's what they said about Tyler, right before everybody stopped sitting with him.
+* "You're not a bad kid, bug. You had a bad morning." <comfort>
+  ~ it was one bad morning | hey, you had a bad morning, that's it | it's just one day | you had a really bad morning, that's all | that's one morning, bug
+  = empathy 3, candor 2, perspective 1; dot +3; +morning, ^steady
+  DOT suspicious: So is it over?
+  YOU: Almost.
+  # She thought she was gonna be the bad kid for the whole year. A morning ends. And you didn't tell her nothing happened.
+* "Tyler turned out fine, though." <joke>
+  ~ tyler's doing great now | what about tyler, he's fine now | didn't tyler turn out okay | tyler's a nice kid now
+  = perspective 3, empathy 2; dot +2; +tyler
+  TEACHER amused: He did, actually. He's in charge of the recycling now.
+  DOT surprised: Wait, Tyler is?
+  # Arguing with her about it wouldn't have worked. Now she's thinking about Tyler doing the recycling, and being Tyler doesn't sound so bad.
+* "You're not a bad kid, bug. You wouldn't hurt a fly." <praise-person>
+  ~ no, you're my sweet girl, you'd never hurt anybody | don't say that, you're wonderful | there's nothing bad about you | you're the sweetest kid I know
+  = empathy 2; dot -1; +sweet, ^easy
+  DOT confused: But I did, though. I hurt Owen.
+  # You're trying to make her feel better. But she knows what she did, so she can't really believe you.
+* "It's good that you feel bad, honey. It means you care." <validate>
+  ~ you should feel bad, you hurt somebody | feeling bad means you know it was wrong | it's okay to feel bad | that's a normal way to feel when you hurt somebody
+  = candor 1; dot -4; +feelbad
+  > She stops crying and just looks at the floor.
+  # It's true, and it's a kind thing to say. But she said she's the bad kid, and you didn't say she isn't. So now she thinks you think so too.
+--
+{feelbad} > Ms. Okafor looks at Dot, and then she looks at you.
+{choice} TEACHER embarrassed: Yeah. We do say that a lot.
+{morning} > Dot wipes her nose on her sleeve, and she looks up at the clock.
+{sweet} > Dot wipes her nose on her sleeve. She's still crying a little.
+{tyler} DOT curious: Does he get to push the cart?
+{tyler} TEACHER amused: He does get to push the cart.
+> Owen's in the next room. You can see him through the window in the door. He's holding some ice on his lip.
+
+== what_to_say
+{style_steady} DOT nervous: Do I have to go ask him if he's okay? Like at the pool?
+{style_easy & !feelbad} DOT hopeful: Can you just tell him I was tired? Like last time?
+DOT nervous: What do I have to say?
+? Owen's next door with his ice. "What do I have to say?" she says. What do you tell her?
+* "Say you hit him, and you're sorry." <inform>
+  ~ say, I hit you with the book, and I'm sorry | just say what you did and say you're sorry, I'm coming with you | tell him you hit him | say what happened, I'll go with you
+  = courage 3, candor 2, empathy 2; dot +2; +idea, ^steady
+  > You walk her next door. She holds on to your sleeve.
+  DOT nervous: Um, I hit you with the book. And I'm sorry.
+  > Owen shows her his lip. She looks at it for a really long time.
+  DOT sad: You can be the otter tomorrow.
+  > Nobody told her to say that. She really, really loves being the otter.
+  # She asked you what to say, so you told her. That took care of the scary part, and then she came up with the otter all by herself.
+* "Say you're sorry, and ask him if it hurts." <inform>
+  ~ say sorry and ask if he's okay | tell him you're sorry and be nice | ask him how his lip is | say sorry and see how he's doing
+  = empathy 2, candor 1, perspective 1; dot +0; +hurts
+  > You walk her next door. "Sorry," she says. "Does it hurt?"
+  > "You hit me with a BOOK," Owen says. She looks at her shoes.
+  # That was close, and asking him was a nice thing to add. But she never told him she did it, and that's the part he was waiting for.
+* "What do you think he'd want to hear?" <ask>
+  ~ what do you think you should say | how would you feel if you were owen | what would make him feel better | you tell me
+  = perspective 2, empathy 1; dot -1; +quizzed
+  DOT angry: I don't KNOW! That's why I'm asking you!
+  > Ms. Okafor says they can figure it out on the way. Dot says sorry to him, and she looks at Ms. Okafor the whole time.
+  # Most days that's a great question. But she's seven, she's scared, and she asked you for help. She needed the words.
+* "Let him be the otter tomorrow." <fix>
+  ~ tell him he can be the otter tomorrow | say sorry and let him be the otter | give him your part | how about he gets to be the otter | tell him he can have your line
+  = perspective 2, candor 1; dot -1; +gaveaway, ^strict
+  DOT shocked: But that's MY part!
+  > She goes and tells him. He says, "Okay!" She doesn't look at you on the way back.
+  # It's a really good idea, and Owen loved it. But it was the biggest thing she had to give him, and you gave it away for her.
+* "Say you're sorry. And then there's no tablet for two weeks." <escalate>
+  ~ you're grounded, go apologize | no tv for a week | that's it, no tablet | you're in big trouble, go say sorry | you're losing your tablet
+  = courage 1; dot -3; +punished, ^strict
+  DOT crying: Two weeks? That's not fair! He read MY line!
+  > You walk her next door. She says sorry to the floor, and he says, "That's okay."
+  # A minute ago she was asking you how to make it right. Now she's mad at Owen again, and all she's thinking about is the tablet.
+--
+
+== corridor
+{!coats} [set hallway day]
+{!coats} [sound bell]
+{!coats} [MAN stand]
+{coats} [TEACHER exit]
+{coats} [DOT stand]
+{coats} [MAN enter]
+[show coat hand MAN]
+{!coats} > It's 11:40, and there's a man out in the hallway holding a little kid's coat. It's Owen's dad. The school called him too, and he already talked to Owen on the phone.
+{coats} > You're back out by the coats when a man comes down the hall. He takes a little one off its hook. It's Owen's dad. The school called him too, and he already talked to Owen on the phone.
+{idea} > Dot's still holding on to your sleeve.
+{!idea} > Dot sees him and gets behind your leg.
+MAN neutral: Hey. You're Dot, right? So what happened in there?
+> He's not yelling. He's just asking her.
+{!accident} DOT nervous: It was an accident.
+{accident} DOT nervous: It was an accident. {Parent} said it was.
+{idea} > That's not what she told Owen two minutes ago.
+GUT cover for her | tell him yourself | wait | change the subject
+?key Dot just told Owen's dad it was an accident, and now she's looking at you. What do you say?
+* "Come on, bug. Tell him." <confront>
+  ~ dot, come on | try that one more time | dot | say that again, bug | is that what happened | let's try that again | tell him what you told me
+  = courage 3, candor 3, empathy 2; dot +2, man +2; +front, ^steady
+  {!accident} DOT angry: I SAID. It was an accident.
+  {accident} DOT hurt: But you SAID it was an accident.
+  {accident} YOU: I did. And I was wrong.
+  > You don't say anything else. You just wait. It takes forever.
+  DOT ashamed: I hit him with the book. Cause he read my line.
+  MAN neutral: Okay. Well, thanks for telling me.
+  # You didn't call her a liar and you didn't say it for her. You waited, and that was the hardest part, for both of you.
+* "No, she hit him. I'm sorry. How's his lip?" <own>
+  ~ no, she hit him, and I'm sorry | my daughter did that, how is he | it wasn't an accident, I'm so sorry | hey, dot hit owen, I'm sorry
+  = candor 3, courage 2, perspective 1; dot -1, man +2; +told_on, ^steady
+  MAN neutral: He's okay. He's mostly mad he messed up the reading.
+  DOT hurt: You TOLD on me.
+  # That was honest, and it was quick, and he really appreciated it. But she never had to say it, and that was kind of the last chance she had.
+* "It all happened really fast." <comfort>
+  ~ I think it all just happened really fast | it was so quick | she didn't mean it | kids, you know how it is | she's really sorry, it was just a mix-up
+  = empathy 1; dot +1, man -2; +covered, ^easy
+  MAN cold: Uh-huh.
+  > He looks at Dot, and then he looks at you.
+  # You didn't exactly lie. But he knows, and you know, and Dot just found out that it works.
+* Send Dot to go get her backpack, and then tell him what really happened. <deflect>
+  ~ tell him when she can't hear | ask him if we can talk over there | send dot away and explain it | tell him quietly
+  = candor 2, courage 1; dot +0, man +1; +aside, ^away
+  [DOT exit]
+  MAN neutral: Yeah, Owen told me. Thanks for saying it, though.
+  [DOT enter]
+  DOT nervous: Did he believe me?
+  # You told him the truth, and you didn't embarrass her. But she wasn't there for that part, so she thinks the accident thing worked.
+* "That's not true, Dot." <confront>
+  ~ dot, that's not true, tell him what you really did | don't lie to him | tell the truth right now | dot, that's a lie | you know that's not what happened
+  = candor 2, courage 1; dot -3, man +0; +shamed, ^strict
+  [DOT cry]
+  DOT crying: I hit him! I hit him, okay? I'm sorry! I'm sorry!
+  MAN embarrassed: Hey, no, it's fine. It's okay. He's fine.
+  # She told the truth, and that's what you were going for. But you called her a liar in front of somebody she already hurt, and that's the part she's going to remember.
+--
+{punished} -> captain
+{covered} -> captain
+{aside} -> captain
+{shamed} -> doors
+{feelbad} -> doors
+{idea} -> river
+-> elbow
+
+== river
+[set classroom day]
+[music hopeful]
+> On Wednesday the parents come in to hear the kids read. Owen's the otter, and he's pretty good. Dot's the river.
+[DOT hips]
+DOT proud: It's actually a bigger part, cause the river's in the whole entire thing.
+{front} > Owen's dad saved you a seat.
+{told_on} > Owen's dad waves at you. Dot sees it. She still thinks you told on her.
+> She does river noises through the whole thing. Ms. Okafor has to ask her for a quieter river.
+{front} LATER: The next week Owen says she can be the otter again. She tells him they can take turns.
+{told_on} LATER: On the way home she says, "I was gonna tell him." You tell her she'll get another chance. She says she doesn't want another chance.
+END She let Owen be the otter
+
+== elbow
+[set car day]
+[car park]
+[DOT sit]
+> Two weeks later it happens again, except this time it's an elbow. She tells you in the car, before her teacher even calls.
+{morning} DOT nervous: So I had a bad afternoon.
+{!morning} DOT nervous: I did another bad thing. I elbowed this kid, and it wasn't an accident, I just got really mad.
+{morning} > She elbowed a kid. She says it wasn't an accident, she just got really mad.
+{front} DOT proud: And I told Ms. Okafor it was me. Like, on the first try.
+{told_on} DOT annoyed: And I'm telling you now, cause you're just gonna tell everybody anyway.
+{she_didnt_tell_you:fridge} DOT suspicious: Do I have to put this one on the fridge?
+{hurts} DOT annoyed: And I already said the part where I did it. Cause you have to say that part.
+{gaveaway} DOT sad: And don't say he can have my part. I don't even have a part this time.
+{quizzed} DOT nervous: And don't ask me what I think he wants. Just tell me what to say.
+LATER: You turn the car around, and you go back in with her. It takes about four minutes.
+END She told you first
+
+== captain
+[set kidroom night]
+[DOT sit]
+> At bedtime you hear her telling Captain about it. Captain's her stuffed octopus.
+{covered & !accident} DOT calm: So I said it was an accident, and {Parent} was like, yeah, it was really fast.
+{covered & accident} DOT calm: So it was an accident. {Parent} even said it was.
+{aside} DOT calm: So I said it was an accident, and then his dad said okay.
+{punished & !covered & !aside} DOT sad: And now I don't get my tablet for like a thousand days.
+{punished & !covered & !aside} DOT neutral: So next time I'm gonna say it was the book.
+LATER: The next time it's an elbow. Ms. Okafor calls you again, and Dot says that one was an accident too.
+END She says it was an accident
+
+== doors
+[set kitchen morning]
+[DOT stand]
+> For a week she says sorry about everything. She says sorry when she spills her milk. She bumps into a door, and she says sorry to the door.
+DOT nervous: Sorry. Sorry, sorry.
+{feelbad} > She said she was the bad kid, and you told her it's good that she feels bad. So she does. About everything.
+{shamed & !feelbad} > She told the truth in that hallway with a stranger watching her cry. Now she says sorry before anybody can ask her anything.
+{idea} > She lets Owen be the otter, like she said she would. She tells him sorry about that, too.
+LATER: She doesn't hit anybody again. She also doesn't raise her hand in class anymore, and Ms. Okafor calls you about that.
+END She's sorry about everything now

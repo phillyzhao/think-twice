@@ -1,0 +1,371 @@
+title: Highlight Reel
+id: highlight-reel
+region: occipital
+role: self
+level: 1
+minutes: 5
+skills: notice, candor, judgment, perspective
+cast: dev, remy
+set: bedroom, night
+notes: none
+logline: It's late, and somebody you went to high school with has a brand new kitchen. You can't stop looking at it.
+before: Remy's your partner, and you've got two kids, Cal and Dot. Work's been crazy, and you keep getting home after they've eaten. You haven't talked to Corinne Baxter since graduation, but you still see everything she posts.
+goal: You want to figure out why it's making you feel this bad, and then get some sleep.
+principle: Figure out what you're actually jealous of
+why: You're looking at their best four seconds and comparing it to your whole day, so it was never going to be fair. But being jealous can still be useful. There's usually one specific thing in there that you want, and you can find out what it is.
+takeaway: What you want is usually a lot smaller than a kitchen.
+mission: Next time you're jealous of something, write down the smallest part of it that you actually want. Do that part this week.
+ifthen: When I'm scrolling and I start to feel bad | I'll pick the one thing in the picture I actually want, and put the phone down
+---
+
+== start
+[REMY asleep]
+[show phone hand]
+[sound buzz]
+[DEV texts]
+{far_dev} DEV nervous: Hey. I know it's been kinda weird with us. You up?
+DEV amused: Are you looking at Corinne's kitchen right now? Cause I'm looking at Corinne's kitchen right now.
+(wide)
+> It's 11:08 at night, and yeah, you are. That's Dev, your oldest friend. Corinne was in your class. The island in her picture is bigger than your car. Remy's asleep next to you.
+LOOK 3 It's one picture, and you've been on it for nine minutes. What in there is really getting to you?
+* All six chairs are pulled out from the table. ! @phone
+  = notice 3; +chairs
+  # Six people were just sitting there. You counted the chairs before you looked at anything else.
+* She wrote, "So grateful for our little space." @phone
+  # That's annoying. But you felt bad before you even read it.
+* The clock on her wall says 7:30. ! @phone
+  = notice 2; +clock
+  # She took this on a Tuesday. So she was home at 7:30 on a Tuesday, and so was everybody else.
+* There are two wine glasses next to the sink. @phone
+  # It looks like somebody had a really nice night. You can't tell from two glasses.
+* There's flour on one of the cabinets. ! @phone
+  = notice 2; +flour
+  # It's a handprint, a little one. Somebody was baking with their kid, and nobody's wiped it off yet.
+* There's a kid's drawing on her fridge. @phone
+  # It's cute. There are like five of those on yours.
+--
+DEV amused: My sister said they're getting divorced. He's living over the garage. Like, they have an upstairs on their garage.
+> He means Corinne and her husband.
+? Dev says the people with the perfect kitchen are splitting up. What do you text back?
+* "Aw, that's sad. It's such a nice kitchen, too." <comfort>
+  ~ that's too bad, it's really pretty | poor her | I feel bad for her | it's a nice kitchen though
+  = perspective 2; dev +0; +aw
+  DEV sarcastic: Dude. You hate it.
+  YOU: I hate it so much.
+  # That was very mature, and it lasted about four seconds. He's known you since eighth grade.
+* "Wait, what? Since when?" <ask>
+  ~ what happened | who told you that | no way, spill | tell me more | tell me everything
+  = candor 2; dev +2; +gossip
+  DEV excited: Since August! And they still have to see each other every single day! That's so bad, right?
+  > You feel better for about six seconds.
+  # It worked, and then it wore off. Her having a bad year doesn't fix anything for you.
+* "Whatever, I still want it. How much is an island?" <fix>
+  ~ I want a new kitchen | how much is a renovation | I'm gonna get one | we need to redo ours
+  = candor 1; dev +0; +priced
+  DEV confused: Why, what's wrong with your kitchen? I like your kitchen.
+  # You went straight from feeling bad to shopping. You haven't even figured out what you feel bad about yet.
+* "It's a kitchen. We should both go to sleep." <minimize>
+  ~ go to bed | it's just a kitchen | put your phone down | goodnight, dude | who cares, it's a kitchen
+  = judgment 3, calm 2; dev +1; +bedtime
+  DEV amused: You first.
+  # That's the smartest thing anybody's going to say tonight. Neither of you is going to do it, though.
+* "Okay, so then why do I still feel bad? It's a kitchen." <disclose>
+  ~ this is making me miserable | why does this bother me so much | I feel like a failure | I'm so jealous | it's a kitchen, why do I feel so bad
+  = candor 3, notice 2; dev +2; +still_bad
+  DEV embarrassed: Dude, I've been looking at some guy's boat since ten o'clock. I don't even like boats. I get seasick.
+  # You said the embarrassing thing first, so he could say his. And he doesn't really want the boat either.
+--
+{still_bad} > He sends you the boat. It's a nice boat.
+{bedtime} > "ok goodnight," he writes. Then he sends you a picture of a boat. You go right back to the kitchen.
+{gossip} > You go right back to the picture. Now you're looking for clues.
+{priced} > You look it up. It's nine thousand dollars, and that's before the marble.
+{aw} > He sends you a picture of his toaster oven. "mine," he writes.
+[DEV exit]
+
+== faucet
+[REMY lean]
+> Your phone's lighting up the whole room, and it woke Remy up.
+{!far_remy} REMY tired: Babe, what are you doing? Is everything okay?
+{far_remy} REMY annoyed: Can you turn that off? What are you even doing?
+SPARE REMY
+rude annoyed: Okay. Goodnight.
+huh confused: What? I'm half asleep.
+nice tired: Mm. Okay. You too.
+ask tired: I don't know, babe. It's eleven-thirty.
+joke amused: Stop. I'm trying to be asleep.
+off confused: What are you talking about?
+quiet tired: Are you still up?
+--
+? {He} just woke up, and there's somebody's kitchen on your phone. What do you tell {him}?
+* "Do you ever feel like we're behind?" <ask>
+  ~ are we doing okay | do you think we've fallen behind | are we bad at this | do you ever compare us to other people
+  = candor 3, perspective 3; remy +2; +behind
+  REMY confused: Behind who?
+  > You hold up the phone so {he} can see it.
+  # You told {him} what's really bugging you. And that's a pretty good question {he} just asked.
+* "Look at this. Why don't we ever do anything like this?" <blame>
+  ~ why can't we have this | we never do anything with our house | other people figure it out | we've done nothing | look at her kitchen
+  = candor 1; remy -3; +blamed, +hurt
+  REMY hurt: We painted the hallway. That took us a whole weekend.
+  # What you meant was "I feel kind of bad about myself tonight." What {he} heard was that {he} hasn't done enough.
+* "I've been staring at Corinne Baxter's kitchen for nine minutes." <honest>
+  ~ I can't stop looking at this picture | I'm stuck on somebody's kitchen | I'm jealous of somebody I don't even talk to
+  = candor 3, notice 2; remy +2; +nine
+  REMY amused: Wait, Corinne from high school? The homework girl?
+  # It's embarrassing, and it's exactly what's going on. It's hard to keep feeling awful once you've said that out loud.
+* "I got on here to check the weather. That was like half an hour ago." <honest>
+  ~ I was checking the weather | I just wanted to see if it's gonna rain | I got stuck on my phone | I lost track of time
+  = candor 2, calm 1; remy +1; +weather
+  > "So is it gonna rain?" {he} says. You turn the phone around so {he} can see the kitchen.
+  # That's true, and it's kind of funny. It's how you got here, though. It's not why you're still here.
+* "Nothing. It's a work thing. Go back to sleep." <lie>
+  ~ nothing, it's work, go back to sleep | just work email | sorry, work thing | it's a work thing
+  = calm 2; remy -1; +fibbed
+  REMY tired: That's a kitchen.
+  > {He} saw it. So you tell {him} it's Corinne from high school, and you can't stop looking at it.
+  REMY confused: Wait, so why'd you lie to me about a kitchen?
+  # You wanted to let {him} sleep, and you felt dumb. Now you feel dumb about looking at it and about lying about it.
+--
+
+== one
+(close REMY)
+[show phone hand REMY]
+{nine} > She used to copy your chemistry homework. {He} thinks that's the best part of the story.
+{behind} > {He} takes the phone from you. {He} zooms in on the ceiling for some reason.
+{fibbed} > {He} holds out {his} hand till you give {him} the phone.
+{weather} > {He} takes the phone from you. "That's not rain," {he} says.
+{blamed} > {He} takes the phone from you. {He} looks at the picture for a long time.
+{blamed} REMY tired: Okay, fine. You can have one thing in that picture. What do you want?
+{!blamed} REMY thoughtful: Okay, so if you could have one thing in that picture, like just one, what would it be?
+GUT the island | the chairs | all of it | nothing
+? "Just one thing," {he} says. Out of everything in that picture, what do you want?
+* "All of it. I just want her whole life." <honest>
+  ~ everything | I want to be her | her whole life, the house, the money | I'd switch with her | honestly, all of it
+  = candor 2; remy -3; +hurt, +all
+  REMY hurt: Wow. Okay. And where am I?
+  # You were mostly kidding. But {he}'s lying right there, and you just said you'd trade in the life {he}'s in.
+* "It's 7:30 on a Tuesday, and she's home. That." <disclose>
+  ~ being home at night | time | not working so late | a normal weeknight at home | I want to be home at 7:30
+  = candor 3, notice 3; remy +2; +tuesday
+  {clock} > You noticed that clock right away.
+  REMY sad: You got home at like nine-fifteen tonight. Dot tried to stay up so she could tell you goodnight.
+  # So it was never the kitchen. What you want is to be home for dinner, and you don't have to buy anything for that.
+* "The handprint. Some kid was baking in there, on a school night." <disclose>
+  ~ the kid's handprint | the flour on the cabinet | the messy cabinet | that somebody was baking with their kid
+  = candor 2, notice 2; remy +1; +tuesday, +handprint, +flour
+  REMY sad: Dot did that like last week. You were at work.
+  # You want to be there when somebody gets flour on the cabinet. That happens at your house, too. You keep missing it.
+* "The chairs. Like, having people over." <disclose>
+  ~ friends coming over | having people around the table | the six chairs | people over for dinner
+  = candor 2, notice 3; remy +2; +people
+  {chairs} > You counted them. That was the first thing you did.
+  REMY thoughtful: Yeah. I don't even remember the last time we had people over.
+  # So it was never the kitchen. You miss having people at your table.
+* "The island. I mean, look at it." <deflect>
+  ~ the marble | the big counter | the fancy faucet | the ovens
+  = candor 1; remy +0; +want_island
+  {blamed} REMY tired: Babe, we're not getting an island.
+  {!blamed} REMY amused: Babe, where would we even put that?
+  # It's the biggest thing in the picture. It's not the thing you kept looking at.
+--
+{all} -> whole
+
+== happy
+{people} > {He} thinks about it for a while.
+{tuesday & !handprint} > {He} doesn't say it to be mean. It's just what time you got home.
+{handprint} > "I wiped it off," {he} says. {He} sounds kind of sorry about it.
+{want_island} > {He} zooms all the way in on the island, and then all the way out.
+REMY nervous: Can I ask you something? Are you not happy here? Like, with us?
+?key "Are you not happy here? Like, with us?" {he} says. What do you tell {him}?
+* "Of course I am. I've got you guys." <comfort>
+  ~ you guys are the best thing I've got | I'm happy, I'm just tired | don't worry, I'm fine | of course I'm happy | it's just been a long day | yes, I love our life | you're the best thing that ever happened to me
+  = empathy 2, candor 1; remy +0; +of_course
+  REMY tired: Okay.
+  > {He} waits a second, in case there's more.
+  # It's true, and it's a really nice thing to say. But {he} asked because something's wrong, and now {he} has to believe nothing is.
+* "I'm happy with you. I'm just never here." <honest>
+  ~ I love you, I'm just never home | I like our life, I just miss it | I'm happy, I'm just not around enough | it's not you, I'm never home
+  = candor 3, perspective 3; remy +3; +never_here
+  REMY hurt: No. You're not. Like, ever.
+  YOU: I know.
+  REMY tired: I eat dinner with a seven-year-old, and Cal eats in his room.
+  # That stung a little, coming back. But you said the real thing, so {he} did too, and now you're on the same side of it.
+* "Not every day. Are you?" <honest>
+  ~ not all the time, are you | some days no | sometimes I'm not, what about you | not always
+  = candor 3, courage 2; remy +2; +not_every_day
+  REMY surprised: I mean, no. Not every day.
+  REMY thoughtful: Sunday was good, though. When the power went out.
+  # That's kind of a scary thing to say in bed at eleven-thirty. {He} wasn't mad. {He} was just glad it isn't only {him}.
+* "I'm happy. I'm jealous, too. It can be both." <honest>
+  ~ I'm happy and I'm jealous | both | I can be happy and still want stuff | I'm a little of both
+  = candor 2, perspective 1; remy +0; +of_course
+  REMY tired: Okay.
+  > {He} waits a second, in case there's more.
+  # That's true, and it's a pretty wise thing to say at eleven-thirty. It still didn't tell {him} what's missing.
+* "I was, till I saw this kitchen." <joke>
+  ~ it's a picture of a kitchen, it's not that deep | I was till I saw that island | it's just a kitchen | don't make it a thing | you're overthinking it | it's not about us | relax, it's a kitchen
+  = calm 1; remy -3; +hurt
+  REMY cold: Okay. Then go to sleep.
+  # You were kidding. But {he} asked you a real question, in the dark, and what came back was the kitchen.
+--
+-> now
+
+== whole
+?key "And where am I?" {he} says. You just told {him} you want Corinne's whole life. What do you say?
+* "I don't know, babe. I'm just being honest." <defend>
+  ~ I'm just saying how I feel | you asked | I can't help how I feel | I didn't say anything about you
+  = candor 1; remy -2
+  REMY hurt: Yeah, no. I got that.
+  # It's honest, but it's only half of it. You left out the part where you still want {him} there.
+* "You're in the kitchen with me. Where else would you be?" <comfort>
+  ~ right next to me | you're there, obviously | I'm not going anywhere without you | you're coming with me
+  = perspective 3, candor 2, calm 1; remy +4; -hurt, +with_me
+  REMY relieved: Okay. Good. Cause I was about to go sleep on the couch.
+  # {He} asked if you still want {him} in the picture, and you said yes right away. That's all {he} wanted to know.
+* "You're the one part I'd keep." <comfort>
+  ~ I'd keep you | you're the only thing I'd keep | I'd take you with me and leave the rest | obviously I'd keep you
+  = empathy 2; remy -1
+  > "The one part?" {he} says. "What about Cal and Dot?"
+  # You meant it to be sweet. But it sounded like you'd trade in the kids, and the house, and the hallway you two painted.
+* "No, that came out wrong. I just wanna eat dinner with you guys." <defend>
+  ~ she's home at 7:30 and I'm not | sorry, I didn't mean you | I'm just never home | I just want to be home more | I miss you guys | I'm sorry, that came out wrong
+  = candor 3, notice 2; remy +3; -hurt, +tuesday
+  REMY sad: You got home at like nine-fifteen tonight. Dot tried to stay up so she could tell you goodnight.
+  # You explained yourself, and it helped, because this time there was something to explain. You don't want her life. You want to be home for dinner.
+--
+
+== now
+[hide phone]
+> It's 11:31 now.
+{never_here & !hurt} > Neither of you says anything for a minute. {He}'s got {his} feet on yours.
+{not_every_day & !hurt} > {He} finds the picture from Sunday, with all the candles. You look at that one for a while, too.
+{with_me} > {He} looks for {himself} in the picture. {He} decides {he}'s behind the fridge.
+{hurt} > {He} gives you your phone back, and {he} doesn't look at you.
+{!hurt} > {He} gives you your phone back.
+{people & !hurt} REMY tired: So let's have people over. Just text somebody.
+{tuesday & !hurt} REMY tired: So come home on Tuesday. Like, just leave.
+{!people & !tuesday & !hurt} REMY tired: So what do you wanna do about it? Cause it's eleven-thirty and I have to get up.
+? You've got your phone back, and you still don't feel great. What's the last thing you do on it tonight?
+* Turn it off and go to sleep. It's late. <wait>
+  ~ put the phone down | just go to sleep | go to bed | turn off the phone | nothing, go to sleep
+  = judgment 2, calm 1; +facedown
+  > You put it on the nightstand, face down. You can still kind of see the chairs.
+  # That's always a good idea. But tomorrow you'll be tired, and nothing's going to be different.
+{people} * Text four friends. "Soup at our place Thursday? Bring a chair." <invite>
+  ~ invite some friends over | text people about dinner | ask dev and thandi to come over | plan a dinner
+  = judgment 3, courage 2, candor 1; dev +2, remy +1; +soup
+  [sound buzz]
+  [DEV texts]
+  DEV excited: I'm in! Why do I have to bring a chair, though?
+  [DEV exit]
+  # That took you one minute, and now six people might end up around your table too. You didn't need a new kitchen for it.
+{!people} * Text four friends. "Soup at our place Thursday? Bring a chair." <invite>
+  ~ invite some friends over | text people about dinner | ask dev and thandi to come over | plan a dinner
+  = judgment 2, courage 2; dev +2, remy +1; +soup
+  [sound buzz]
+  [DEV texts]
+  DEV excited: I'm in! Why do I have to bring a chair, though?
+  [DEV exit]
+  # That took you one minute, and you feel better already. You'll have to get home before the soup does, though.
+* Take a picture of the nice corner of your own kitchen, and post it. <lie>
+  ~ post something of mine | show off our place | post an old vacation photo
+  = courage 1; +posted
+  > You get up and go do it. It takes fourteen tries to keep the recycling out of it.
+  # Now somebody else gets to lie in bed and feel bad about your kitchen.
+{tuesday} * Text Gwen, your boss. "I'm leaving at five on Tuesdays from now on." <boundary>
+  ~ tell work I'm leaving on time | block out tuesday nights | email my boss about my hours | promise to be home tuesday
+  = judgment 3, limits 2, candor 1; remy +2; +five
+  [sound buzz]
+  > She's still up too. She writes back, "That's fine. I might start doing that too."
+  # It's one night a week and you picked the night. That's way more likely to happen than "I need to work less."
+{!tuesday} * Text Gwen, your boss. "I'm leaving at five on Tuesdays from now on." <boundary>
+  ~ tell work I'm leaving on time | block out tuesday nights | email my boss about my hours | promise to be home tuesday
+  = judgment 2, limits 2; remy +2; +five
+  [sound buzz]
+  > She's still up too. She writes back, "That's fine. I might start doing that too."
+  # You didn't even say that one out loud to {him}, but it's a good one. One night a week, and you picked the night.
+--
+{hurt} -> hallway
+{of_course} -> later
+{people & soup} -> scroll
+{people & five} -> scroll
+{tuesday & five} -> scroll
+{tuesday & soup} -> scroll
+{with_me & soup} -> scroll
+{with_me & five} -> scroll
+-> later
+
+== scroll
+[music hopeful]
+[REMY lie]
+[sound buzz]
+> It's 11:47. Your phone buzzes one more time. Corinne Baxter just liked one of your pictures.
+> It's from three summers ago. It's your son, Cal, running through the sprinkler in goggles, and Remy's laughing at him. Four other people liked it.
+> She had to scroll down really far to get to that one. So she's up too, and she's lying there looking at your life.
+{never_here} REMY tired: Is that the goggles one? I love that one. Okay. Put it down.
+{not_every_day} REMY tired: Oh, that was a good day. Okay. Put it down.
+{soup} LATER: On Thursday you have seven people and five chairs. Dev brings a beanbag. Nobody takes a picture.
+{!soup & flour} LATER: On Tuesday you get home at 5:40 and nobody knows what to do with you. You make pizza with your daughter, Dot, and she puts her whole hand on the cabinet. Nobody takes a picture, and nobody cleans it up.
+{!soup & !flour} LATER: On Tuesday you get home at 5:40 and nobody knows what to do with you. Your daughter, Dot, hands you a potato to peel. Nobody takes a picture.
+END She was looking at yours too
+
+== later
+[REMY lie]
+{posted} > Six people like it. One of them is Corinne Baxter, at 11:52. You kind of wonder what she's doing up.
+{!posted & !facedown} > You put the phone down. That lasts about a minute.
+{facedown} > That lasts about a minute.
+{of_course} REMY tired: You said you're happy. So what are you still looking at?
+{!of_course} REMY tired: You're still thinking about that kitchen, aren't you?
+{want_island} > You never did figure out what you wanted in there. You just know it's not the island.
+LATER: You get back on your phone to check the weather. At 12:40 you're looking at pictures of some guy's boat.
+END You were up till 12:40
+
+== hallway
+[REMY turnaway]
+> {He} rolls over to face the wall. For a while {he} doesn't say anything.
+{!blamed} > Last spring you two painted the hallway together. It took a whole weekend.
+REMY sad: You know, I had a really good time when we painted the hallway.
+? "I had a really good time when we painted the hallway," {he} says. {He} won't turn around. What do you say?
+* "We've still got half a can of that paint. We could do the kitchen." <fix>
+  ~ we should do the kitchen next | let's paint the kitchen | we could redo ours | babe, it's a hallway, she got a whole kitchen | let's do another project
+  = judgment 1, candor 1; remy -2
+  REMY cold: Goodnight.
+  # It's not a bad idea. But {he} wasn't talking about paint. {He} was telling you {he} likes being with you, and you went right back to the kitchen.
+* "Me too. I'm sorry. I don't want her kitchen." <apologize>
+  ~ I did too, I'm sorry | I'm sorry I said that | I love our house | I didn't mean it, I like our life
+  = perspective 3, candor 2; remy +3; +fixed
+  [REMY turnback]
+  REMY amused: Ours is so ugly, though.
+  YOU: I know. I like it.
+  # {He} was asking if you still like the life you've got. You said yes, and you said sorry, and it took about four seconds.
+* Don't say anything. Let {him} sleep. <withdraw>
+  ~ say nothing | let {him} sleep | scroll some more | pretend I didn't hear
+  = calm 1; remy -2
+  > After a while you look at your phone again. {He} can see the light from it on the wall.
+  # You figured {he} was tired, and maybe you didn't know what to say. But {he} said something nice, and nothing came back.
+* "Cal had paint in his eyebrows for like a week!" <joke>
+  ~ remember the paint in his eyebrows | remember that song we played | that was so fun | we got paint everywhere
+  = perspective 3, notice 3; remy +3; +fixed
+  [REMY laugh]
+  REMY amused: And he told everybody at school he did it on purpose!
+  # You didn't say sorry. You remembered it with {him}, and that's what {he} was hoping for.
+--
+{fixed} -> eyebrows
+-> unsaid
+
+== eyebrows
+[music hopeful]
+[REMY turnback]
+> Then you both start remembering stuff from the weekend with the hallway. You played the same song for two days, and you ate pizza on the floor, and nobody took a single picture.
+{posted} REMY amused: Did you just post our kitchen? Babe. I can see the recycling.
+{soup} LATER: On Thursday you have seven people and five chairs, and {he} makes everybody come look at the hallway.
+{five} LATER: On Tuesday you get home at 5:40, and you walk down that hallway, and it looks pretty good, actually.
+{!soup & !five} LATER: You're both asleep by midnight, and you don't look at that kitchen again.
+END Nobody took a picture of it
+
+== unsaid
+> You had a really good time that weekend too. You played the same song for two days, and Cal got paint in his eyebrows. You don't tell {him} that.
+{soup} LATER: People come over on Thursday, and it's fun. After they leave, {he} does the dishes and you two still don't talk about it.
+{five} LATER: You're home at 5:40 on Tuesday. {He} says hi. Then {he} finds something to do in the other room.
+{!soup & !five} LATER: At 12:40 you're still up, looking at pictures of some guy's boat. {He}'s still facing the wall.
+END You didn't tell {him}

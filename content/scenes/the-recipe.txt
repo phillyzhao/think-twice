@@ -1,0 +1,427 @@
+title: The Recipe
+id: the-recipe
+region: hippocampus
+role: child
+level: 1
+minutes: 5
+skills: memory, notice, empathy
+cast: mom, dad
+set: kitchen, day
+notes: none
+logline: Your mom's finally going to show you how to make her chicken, and she's only doing it once.
+before: Your mom makes the same chicken almost every Sunday. You've asked her for the recipe about ten times, and she always says there isn't one. Last week she finally said, "Fine, come over and watch." Nobody else in the family knows how to do it.
+goal: You want to be able to make it yourself someday.
+principle: Ask about the small thing
+why: The people with the best family stories don't think of them as stories. They think they're telling you how to do the onions. A big question makes them nervous. A small one, while their hands are busy, gets you the rest of it.
+takeaway: You came for a recipe, and there was a whole other story in there.
+mission: Call somebody older than you and ask how they learned to make one thing. Then ask about whoever taught them.
+ifthen: When somebody older says a name I don't know | I'll get curious about it before they change the subject
+---
+
+== start
+SPARE MOM
+rude hurt: Well. You don't have to talk to me like that.
+huh confused: What's that, honey?
+nice warm: Oh, stop it. Come here, stand where I can see you.
+ask neutral: Oh, I don't know, honey. Ask your father.
+joke amused: Very funny. You sound like your brother.
+off confused: What does that have to do with the chicken?
+quiet suspicious: You're awfully quiet. What?
+--
+[MOM hips]
+MOM amused: What is that, a scale? What do we need a scale for?
+MOM warm: No, no, put that away. If you're writing it down, you're not watching me.
+{far_mom} MOM neutral: I almost started without you, to be honest. I didn't think you'd come.
+{sunday_lunch:peas} MOM playful: And the freezer's closed, before you ask.
+> There's a notebook, too. She's never measured anything in her life, and her chicken comes out right anyway.
+? She just told you to put your stuff away. What do you do?
+* Put it all away and film her on your phone. <fix>
+  ~ can I film you | let me record this | can I take a video | I'll set up my phone | let me film it
+  = notice 1; mom -1; +filmed
+  [show phone counter]
+  MOM embarrassed: Oh. Um, hi. So today we're making chicken. Do I look at you, or do I look at the phone?
+  # She wanted you to watch her, and you got a phone to do it for you. Now she's talking to a phone, and she gets all stiff.
+* Put the scale away. "So, like, how many grams?" <ask>
+  ~ how much of everything | can you give me measurements | let me write down the amounts | just roughly, how much
+  = memory 1, notice 1; mom +0; +grams
+  [MOM hips]
+  MOM sarcastic: Grams? I don't know, honey, I don't do grams.
+  # She can't tell you how much, because she doesn't know. It's all in her hands.
+* Put it all away and go wash your hands. <comply>
+  ~ okay I'll just watch | I put it away | wash my hands | show me what to do first
+  = notice 3, empathy 2; mom +2; +washed
+  MOM warm: Good. Okay, stand right there. No, there, that's where I'm gonna be.
+  # She doesn't have a recipe. She has a way of doing it, and you only get it by standing next to her.
+* Put it all away and pick up the knife. <invite>
+  ~ let me make it and you boss me around | I'll do it, you just watch me | can I be the one who cooks | I wanna do it myself
+  = memory 2, notice 1, empathy 1; mom +1; +cooked
+  MOM suspicious: You? Well, all right. But you're doing the onions how I tell you.
+  # You do remember it better when it's your own hands. She said to watch hers, though, and she's taking that knife back in about two minutes.
+--
+{filmed} > Your phone's leaning on the toaster, recording. Every couple of minutes she looks over at it and fixes her hair.
+{grams} > You leave the notebook open on the counter anyway.
+{washed} > She ties an apron on you, and she double-knots it.
+{cooked} > You do one onion in the time it takes her to do three. Then she takes the knife back.
+
+== pan
+{filmed} MOM nervous: So, um, hello. First you have your onions, and they go in a cold pan, cause if it's hot they burn. And then your butter, about like an egg.
+{cooked} MOM stern: Onions first. No, no, don't turn it on yet, it's gotta be cold! Okay, now the butter. More. More! Like an egg!
+{!filmed & !cooked} MOM neutral: Okay, so onions first. The pan's gotta be cold, because if it's hot they burn. And then butter, about the size of an egg.
+{grams} > You write down "onions, some." Then you write down "butter, one egg." That's going to be a problem later.
+{cooked} > You put the butter in and it starts to sizzle. After a minute she reaches around you and turns the burner off.
+{!cooked} > The butter starts to sizzle. After a minute she turns the burner off.
+[MOM point]
+MOM stern: See, I turned it off! You turn it off, and then you do the paprika. If the burner's on, the paprika burns and you can't eat it.
+{cooked} > You think that's enough paprika. She shakes your hand until there's three times as much, and then the burner goes back on.
+{filmed} > She holds the paprika up so the phone can see the label. It's a lot of paprika. Then she turns the burner back on.
+{!cooked & !filmed} > It's a lot of paprika. Then she turns the burner back on.
+MOM neutral: And then the chicken goes in, skin side down, and you just leave it alone. You're gonna want to touch it, everybody wants to touch it, but don't touch it.
+{washed} -> alone
+{cooked} -> alone
+
+== quiz
+[MOM turnback]
+{filmed} > She turns the phone around, and she moves so you can't see the pan. She used to do this with your spelling tests.
+{!filmed} > She moves so you can't see the pan. She used to do this with your spelling tests.
+MOM playful: Okay, so what did I put in? There's four things, and I want them in order.
+? She's standing in front of the pan. What do you tell her?
+* "Onions, butter, chicken, and then the paprika on top." <inform>
+  ~ onions butter chicken paprika | paprika last | the paprika goes on at the end | onion, butter, chicken, paprika
+  = memory 1; mom +0; +paprika_last
+  MOM amused: On top? No! No, no, it goes in before the chicken. On top is just to make it look nice.
+  # You got all four. But the paprika goes in while the burner's off, and that's the part she yelled about.
+* "Butter, onions, paprika, chicken." <inform>
+  ~ butter onions paprika chicken | butter first, then onions | butter then the onions | butter, onion, paprika, chicken
+  = memory 2, notice 1; mom +1; +butter_first
+  MOM amused: Butter first? In a cold pan? No, no, the onions go first.
+  # Really close. Most people do butter first, so your brain filled it in that way.
+* "Onions, butter, paprika, chicken." <inform>
+  ~ onions butter paprika chicken | onions first, then butter, then paprika, then the chicken | onion, butter, paprika and chicken
+  = memory 3, notice 2; mom +2; +order, +got_it
+  MOM surprised: Well, look at you! You were actually listening.
+  # Cold pan, butter like an egg, burner off for the paprika. You had your eyes on it the whole time, and it stuck.
+* "I don't know. You said to watch you, so I was watching you." <honest>
+  ~ I forget, I was watching you | I was looking at you, not the pan | no idea | I wasn't looking at the pan
+  = notice 2; mom +1; +blank
+  MOM amused: My hands! You were supposed to watch my hands!
+  # That's cute, and she thinks so too. But you still don't know what's in the pan.
+--
+{order} MOM warm: Okay, here, you do the next part.
+{!order} > She makes you say it back to her, twice. Onions, butter, burner off, paprika, chicken.
+-> splash
+
+== alone
+[remember val_called]
+[sound phone]
+{washed} > It's your sister Val. Your mom takes the phone out in the hall, and she points at the pan the whole way out.
+{cooked} > It's your sister Val. Your mom takes the phone out in the hall, and she takes the spoon with her.
+[MOM exit]
+[MOM unseen]
+MOM happy: I can't talk, honey, I'm busy. We're doing the chicken. Yes, that chicken.
+MOM annoyed: Well, you never asked!
+> So now it's you and the pan. It's popping all over the stove, and it keeps getting louder. She's been gone for five minutes.
+? She told you to leave it alone, and it really sounds like it's burning. What do you do?
+* Turn the heat down. Only a little. <fix>
+  ~ lower the heat | turn the burner down | I turn it down a bit | turn down the flame
+  = notice 2, memory 1; mom +0; +turned_down
+  > It gets quieter. She comes back in, and she looks at the knob before she looks at you.
+  [MOM enter]
+  MOM suspicious: Who turned this down?
+  # You didn't touch the chicken, so you're half right. It's supposed to be loud, though. That's how it gets brown.
+* "Mom! It's popping!" <ask>
+  ~ mom, come here | I call her back in | mom, is it supposed to do that | mom, I think it's burning
+  = notice 2, empathy 1; mom +1; +called_her
+  [MOM enter]
+  > She comes running in with the phone, and she looks in the pan.
+  MOM amused: That's what it does, honey. Say hi to your sister.
+  # Nothing got ruined, and now you know. So does Val. She heard the whole thing.
+* Pick one up and see how it's doing. <act>
+  ~ check the bottom | lift one up | I turn one over | flip one to see if it's burning
+  = notice 1; mom -1; +flipped
+  > It doesn't want to come up, so you pull. Now there's one piece with no skin on it.
+  [MOM enter]
+  MOM sarcastic: Which one did you touch?
+  # Everybody wants to touch it. She told you that. You made it five minutes.
+* Put your hands in your pockets. <wait>
+  ~ leave it alone | don't touch it | I don't do anything | let it pop | just stand there and watch it
+  = memory 3, notice 2; mom +2; +left_alone, +got_it
+  > It pops, and it spits, and you stand there.
+  [MOM enter]
+  MOM surprised: You didn't touch it! Your brother always touches it.
+  # It really did sound like it was burning. She'd told you you'd want to touch it, and you remembered that with nobody there to stop you.
+--
+{left_alone} MOM warm: Okay, here, you do the next part.
+{!left_alone} > She turns the pieces over, one at a time. She doesn't ask you to help.
+
+== splash
+{got_it} MOM playful: Vinegar. Keep going. Keep going. Can you smell it? Okay, stop, stop! And now half a can of ginger ale.
+{!got_it} MOM neutral: So now you do a splash of vinegar, till you can really smell it. And then half a can of ginger ale.
+{got_it} > She holds your wrist the whole time. Then she drinks the other half of the can.
+{!got_it} > She pours half the can in the pan and drinks the other half.
+MOM neutral: And then sour cream, but that goes in last. I wait till I hear your father's car.
+{order} > You reach for the chicken. She moves your hand.
+{!got_it & !val_called} > She shakes the pan a little. She says that doesn't count as touching it.
+{washed} > Your hands smell like onions now. Hers always do.
+{val_called} -> next_door
+
+== raisins
+> She's digging through the junk drawer for the lid. Batteries, coupons, an old brochure from some school in Scranton.
+MOM thoughtful: You know, some people put raisins in it. Howard liked raisins.
+> She makes a face at the chicken.
+? You've never heard of a Howard, and she's still looking for the lid. What do you say?
+* "Raisins? In chicken? No." <joke>
+  ~ raisins, gross | that sounds awful | no raisins in my chicken | who puts raisins in chicken | eww
+  = empathy 3, notice 2; mom +2; +raisins
+  MOM amused: That's what I said! I told him, no, you're not putting raisins in it.
+  MOM amused: We didn't talk for a whole weekend. Over raisins!
+  # You took her side about the raisins, so she kept going. People tell you a lot more when they're having fun.
+* "Who's Howard?" <ask>
+  ~ who is that | howard who | I don't know any Howard | wait who
+  = notice 3; mom +1; +asked
+  MOM neutral: Oh, Mrs. Novak's son. I mean, it's really her chicken, because she's the one who taught me.
+  > You've never heard of a Mrs. Novak, either.
+  # Good catch. But she told you whose son he is. She didn't tell you who he was to her.
+* "Is Howard one of Dad's friends?" <ask>
+  ~ is that a friend of dad's | somebody dad worked with | does dad know him | is he one of dad's buddies
+  = notice 2; mom +1; +friend
+  MOM amused: Your father's? Oh, God, no.
+  # You noticed the name and you took a guess. Now you know one thing about Howard.
+* "I like raisins." <honest>
+  ~ raisins are good | what's wrong with raisins | I'd eat that | I'm with howard on this one
+  = notice 1, empathy 1; mom -1; +pro_raisin
+  MOM playful: Well, you're not getting any in my kitchen.
+  # You do like them. But she made a face when she said it, and you just took Howard's side.
+* Find the lid for her. It's right behind the toaster. <fix>
+  ~ I hand her the lid | here's the lid | get her the lid | it's behind the toaster
+  = empathy 1; mom +0; +lid
+  MOM warm: Oh, thank you, honey.
+  # That was helpful. But she said a name you've never heard in your life, and you handed her a lid.
+--
+{raisins} > She's still shaking her head about the raisins when she gets the lid on.
+{asked} > She gets the lid on. Then she takes it off, looks at the chicken, and puts it back on.
+{friend} > She laughs about that for a while, all by herself.
+{pro_raisin} > She puts the lid on, and she looks at you like you're somebody else's kid.
+{lid} > The lid goes on. You figure that's all you're going to hear about Howard.
+-> howard
+
+== next_door
+> She goes through the junk drawer for the lid. Batteries, coupons, an old brochure from some school in Scranton. She gets the lid on, and then somebody knocks.
+[sound knock]
+[MOM turnaway]
+> It's the lady next door, and she's got a piece of paper from the roof guy. Your mom opens the back door about a foot.
+MOM shocked: Nineteen thousand dollars? For a roof?
+> They do that for a while. Then it gets quiet, and somebody sniffs. "Is that Howard's chicken?" the lady next door says.
+MOM embarrassed: Okay, I gotta go, I've got something on the stove!
+[MOM turnback]
+> She shuts the door. So the lady next door knows about some Howard, and you don't.
+
+== howard
+(close MOM)
+MOM neutral: You know, I was gonna marry him. Howard. This was before your father. We had the hall booked and everything.
+{raisins} > She's not laughing now. She turns the heat down a little.
+{asked} > So that's who Howard is. She says it to the lid, and she doesn't look at you.
+{friend} > So that's what was so funny. She's not laughing now.
+{pro_raisin} > So that's why she made that face.
+{lid} > She turns the heat down a little. She doesn't look at you.
+{filmed} MOM nervous: Is that thing still on?
+{filmed} > She means your phone. It is. You turn it off, but she keeps checking.
+? Your mom was engaged to somebody before your dad. What do you say?
+* "Did you have the dress already?" <ask>
+  ~ was there a dress | did you buy a dress | what about the dress | did you have a wedding dress
+  = notice 3, empathy 3; mom +2; +dress
+  MOM embarrassed: Well, sure I did. It's the same one I wore for your father.
+  > She looks over at the door, in case he's back.
+  # It's a tiny question about a dress. So she could answer it, and there was a whole other story in it.
+* "What happened?" <ask>
+  ~ so what happened | why didn't you marry him | what went wrong | where is he now
+  = notice 3, empathy 2; mom +1; +what
+  MOM neutral: Oh, nothing happened, really. He got a job in Scranton and I didn't want to go live in Scranton, so I gave him the ring back.
+  # That's the big question, and you got the short answer. All those years, and she can say it in one breath.
+* "Does Dad know he's been eating some other guy's chicken?" <joke>
+  ~ does dad know | did you ever tell dad | does dad know whose recipe this is | dad's eating howard's chicken
+  = empathy 2, notice 2; mom +2; +secret
+  [MOM closer]
+  MOM calm: No! And don't you say anything, he has three helpings every single Sunday. Why would I tell him?
+  # Now you two have a secret, and she's having a great time.
+* "Forty-four years, Mom, and I'm finding out from a chicken?" <blame>
+  ~ how come I've never heard about this | why did you never tell me | how could you not tell us | why am I only hearing about this now
+  = notice 1; mom -2; +sore
+  MOM annoyed: Well, it's not a secret, nobody ever asked me.
+  # You were only surprised. But it came out like she did something wrong, so she's giving you the short version.
+* "Were you heartbroken?" <comfort>
+  ~ were you really sad | that must've hurt | did he break your heart | oh no, was it awful
+  = empathy 2; mom +1
+  MOM amused: Heartbroken? No, I was mad about the hall, cause they kept the deposit!
+  # That's sweet. But you were looking for a sad story, and it isn't one.
+--
+{sore} > She wipes down a counter that's already clean.
+{sore} MOM neutral: He got a job in Scranton, that's all. It's not a big story.
+{secret} MOM amused: He got a job in Scranton, and I'm not gonna go live in Scranton. So your father got the chicken.
+{!sore & !what & !secret} YOU: So what happened?
+{!sore & !what & !secret} MOM neutral: Oh, nothing happened, really. He got a job in Scranton and I didn't want to go live in Scranton, so I gave him the ring back.
+{!sore & !secret & val_called} MOM amused: And you know who would've gone? Her. Next door. In a minute. She was crazy about him.
+{!sore & !secret & !val_called} MOM amused: I kept the chicken, though. And now he sells boats out there.
+{!sore & !secret & !val_called} YOU: Boats? There's no water in Scranton.
+{!sore & !secret & !val_called} [MOM laugh]
+{!sore & !secret & !val_called} MOM amused: I know! I know there isn't. That's Howard for you.
+
+== wait
+{!sore} [MOM sit]
+{!sore} > The lid's on, and it needs twenty minutes. She sits down at the table. You almost never see her sit down in here.
+{sore} > The lid's on, and it needs twenty minutes. She starts on the dishes, and neither of you says anything for a while.
+{!val_called} > The junk drawer's still open, and that brochure's right on top.
+{val_called} > The junk drawer's still open, and that brochure's sticking out of it. She keeps looking over at it.
+{filmed} > She looks over at your phone one more time.
+MOM thoughtful: You think I should've gone? To Scranton?
+GUT laugh | say no | ask her back | go check the chicken
+?key Your mom just asked you if she should've gone with him. What do you say?
+* "What would you even do in Scranton?" <ask>
+  ~ what would you do there | doing what | what's in scranton | what would you have done up there | and do what
+  = empathy 3, notice 3; mom +3; +court
+  MOM thoughtful: Oh, a court reporter, you know, the one who types up everything they say, because I was really fast. And you get to sit there and hear everybody's business.
+  YOU: You'd be so good at that.
+  MOM warm: I know, I would've been so good! I had the brochure and everything.
+  # It sounds like a dumb question, and she's had the answer ready for forty years. That brochure in the drawer was hers. This was never about Howard.
+* "No way. You'd miss Dad by the first weekend." <comfort>
+  ~ no, you'd miss dad | you'd be so bored without dad | nah, you love dad | no, you'd come right back
+  = empathy 2, notice 1; mom +1; +missdad
+  MOM amused: Oh, I would've, I'd have nobody to yell at.
+  > She laughs, and then she looks at the clock.
+  # She liked that. But she was asking about her, and you answered about Dad, so that was the end of it.
+* "Do you wish you had?" <ask>
+  ~ do you regret it | do you still think about him | would you rather have married howard | are you sorry you didn't
+  = empathy 2, notice 1; mom -1; +wish
+  MOM cold: What kind of a question is that?
+  [MOM stand]
+  > She goes and checks on the chicken. The chicken's fine.
+  # It's a fair question, and it's almost the same thing she asked you. But coming from you, it sounds like something's wrong with her marriage.
+* "I mean, I'm glad you didn't, I'd be half Howard." <joke>
+  ~ then I wouldn't be here | I'm glad you stayed | you wouldn't have us | I'd have a different dad
+  = empathy 2, notice 1; mom +1; +half_howard
+  MOM amused: Oh, you would've had his ears. He had terrible ears.
+  > She pats your cheek, and that's the end of Scranton.
+  # That's funny, and it's sweet, and it's about you. She was asking about her.
+--
+{court} YOU: So how'd you end up with Dad?
+{court} MOM amused: Well, he came over to fix my mother's porch light, and he wouldn't take any money for it. And then he's coming down the ladder and he gives himself a shock.
+{court} MOM warm: And I thought, oh, God, somebody has to keep an eye on this one.
+{!court & !val_called} MOM neutral: You know the lady next door's getting a new roof? Nineteen thousand dollars. I said, for a roof?
+{!court & !val_called} > So you talk about the roof for the rest of the twenty minutes.
+{!court & val_called} MOM thoughtful: Nineteen thousand dollars. I'd just put a bucket under it.
+{!court & val_called} > She goes through every roof on the street. That takes care of the twenty minutes.
+{val_called} -> taste
+
+== last
+[MOM stand]
+{court} > There's a car door outside. You both forgot about the chicken. She jumps up, and in goes the sour cream.
+{!court} > There's a car door outside. That's your dad, so in goes the sour cream. She gives you the spoon to lick.
+{court & !sore & !filmed} -> novak
+{mom>=4} -> quiet
+-> foil
+
+== taste
+[MOM stand]
+[sound door]
+[MOM reach]
+{court} > There's a car door outside. You both forgot about the chicken. She jumps up and takes the lid off and holds out a spoon.
+{!court} > There's a car door outside. She takes the lid off and holds out a spoon, so you can taste it.
+MOM neutral: Well? What does it need?
+? It's missing one thing. What do you say?
+* "Um, lemon? To brighten it up?" <fix>
+  ~ a squeeze of lemon | more vinegar | something sour | something acidic
+  = notice 1; mom +0; +nope
+  MOM confused: What do you mean, brighten it up? It's a chicken.
+  # You got that from a cooking show. It needs the sour cream, because your dad just pulled in.
+* "Nothing, I'd eat it right now." <praise-person>
+  ~ nothing, it's delicious | it's perfect like that | it doesn't need anything | it's so good
+  = empathy 2; mom +1; +nope
+  MOM amused: But it's not done yet!
+  # That's really sweet. But there's one thing she was still waiting for, and she told you what it was.
+* "Um, sour cream?" <inform>
+  ~ the sour cream | it needs the sour cream | cream, because the car's here | you said sour cream last
+  = memory 3, notice 2; mom +1; +cream
+  MOM proud: There you go! He's home, so now it gets the sour cream.
+  # She said she waits till she hears the car. That was half an hour ago, and you still had it.
+* "Um, salt?" <inform>
+  ~ a bit of salt | it needs salt | more salt maybe | pepper?
+  = memory 1, notice 1; mom +0; +nope
+  MOM amused: No, everybody always says salt! That's your father's car, so now it gets the sour cream.
+  # That's a good guess for most food. She did tell you, but there was a lot going on.
+--
+{cream} > You get to stir it in.
+{nope} > She stirs the sour cream in herself, and she gives you the spoon to lick.
+{court & !sore & !filmed} -> novak
+{mom>=4} -> quiet
+-> foil
+
+== novak
+[MOM closer]
+> She's still telling you the rest of it. She's whispering now, because he's home. She's not very good at whispering.
+MOM playful: So his mother, Mrs. Novak, she goes, well, if you're gonna marry my son, you're gonna have to learn the chicken.
+[DAD enter]
+[remember dad_knew]
+DAD neutral: Novak? Howard's mother?
+> Nobody says anything. You can hear the pan.
+{secret} > She told you not to say anything to him. That was half an hour ago.
+MOM shocked: You know about Howard?
+DAD neutral: Well, yeah. I did the wiring in that house. She gave me a plate of this once.
+MOM embarrassed: Well, why didn't you ever say anything?
+DAD neutral: I don't know, nobody asked me. I like yours better.
+{dress} > He doesn't say anything about the dress. Your mom looks at you, and you both look at the chicken.
+[show dish table]
+[MOM sit]
+[DAD sit]
+> He has three helpings. He asks what's new, and she tells him what the lady next door said about her roof, every single word, in both voices. She would've been such a good court reporter.
+{paprika_last} > When you get home you try to write it down, and you put the paprika last. You text her to check. She writes back, "NO."
+{paprika_last} END You got the story, but not the chicken
+{flipped} > Your dad gets the piece with no skin on it. He looks at it, and he looks at you, and he eats it.
+{nope} > When you get home you write it all down on a card, and you leave out the sour cream. You text her a picture of it to check. She writes back, "WAIT FOR THE CAR."
+{nope} END You got the story, but not the chicken
+{order} > When you get home you write it all down on a card. You don't have to cross anything out.
+{butter_first} > When you get home you write it all down on a card. You have to cross out "butter" and put it second.
+{blank} > When you get home you write it all down on a card. You get to the butter and you have to text her. She writes back, "PAPRIKA. BURNER OFF."
+{left_alone} > When you get home you write it all down on a card. You don't have to cross anything out.
+{flipped} > When you get home you write it all down on a card. At the bottom you put, "DON'T TOUCH IT."
+{turned_down} > When you get home you write it all down on a card. At the bottom you put, "It's supposed to be loud."
+{called_her} > When you get home you write it all down on a card. At the bottom you put, "It's supposed to pop."
+END Dad knew the whole time
+
+== quiet
+[DAD enter]
+DAD happy: Smells good in here.
+[show dish table]
+[MOM sit]
+[DAD sit]
+> He has three helpings.
+MOM playful: He always says nobody makes it like I do. Right, honey?
+{flipped} DAD confused: What happened to this one?
+{flipped} MOM sarcastic: Somebody touched it.
+{secret} > He asks if you two did something different today. You both say no.
+{!secret} > Then she looks at you across the table and shakes her head, just a little. So you don't say anything about Howard.
+{filmed} > There's eleven minutes of video on your phone, and you can never show it to him.
+{friend} > He says one of his friends might come by tomorrow. Your mom has to get up and get the salt.
+{pro_raisin} > There's a little box of raisins next to your plate. Your dad wants to know what that's for.
+{court} > He asks what's new, and she tells him what the lady next door said about her roof, every single word, in both voices. She would've been such a good court reporter.
+{dress} > Their wedding picture's on the wall right behind him. You can't stop looking at the dress.
+{half_howard} > You're doing the dishes when you see her put something back in the junk drawer. She had something to say about Scranton, and you never let her get to it.
+{missdad} > She yells at him for eating over the sink, and then she winks at you.
+{paprika_last & !filmed} > When you get home you write down the recipe, and you put the paprika last. It's wrong. You find that out on your own, with smoke.
+{paprika_last & filmed} > When you make it yourself, you don't even check the video. You put the paprika last. You find out on your own that it's wrong, with smoke.
+{val_called} > Your phone buzzes on the way home. It's Val. "you couldve told me she was doing the chicken"
+END You're keeping a secret from Dad
+
+== foil
+[DAD enter]
+[show dish table]
+[MOM sit]
+[DAD sit]
+> Your dad comes in, and the three of you eat. It's really good, and nobody talks very much. She wraps up the leftovers for you in foil.
+{pro_raisin} > She puts a little box of raisins in the bag, too.
+MOM tired: Well, you'll remember it or you won't. I don't know what else to tell you.
+{wish} DAD neutral: What's the matter with her?
+{wish} > "Nothing," you say. You asked her if she wished she'd married somebody else, and you can't really tell him that.
+{got_it} > You do remember it. You've got the whole recipe, in the right order. You just don't know much about the person who gave it to you.
+{!got_it & filmed} > You watch the video in the car. Nobody ever turned the phone back around, so from the vinegar on it's just the toaster. You don't really want to go back in and ask.
+{!got_it & !val_called & !filmed} > You write it down in the car, and there's already one part you're not sure about. You sit there for a minute. You don't really want to go back in and ask.
+{!got_it & val_called} > Val texts you before you've even started the car. "so whats in it." You start typing, and there's already one part you're not sure about. You don't really want to go back in and ask.
+END You got the chicken, and that's it

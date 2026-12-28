@@ -1,0 +1,303 @@
+title: Good News, Badly Timed
+id: good-news
+region: insula
+role: friend
+level: 1
+minutes: 5
+skills: empathy, candor, courage, calm
+cast: tunde
+set: cafe, day
+notes: none
+logline: Your friend Tunde just got a big promotion. It's the same job you found out this morning you didn't get, and he has no idea you applied.
+before: Tunde's in sales. He's your best friend at work, and you two get lunch every week. A while ago you put in for a big job there, and you didn't tell anybody, not even him. This morning your boss, Gwen, said it's not going to be you.
+goal: You want to be there for your friend's good news, even though you feel awful.
+principle: Let them have their good news first
+why: Couples who get excited about each other's good news tend to be closer (Gable, 2004). You don't have to hide your own news. Just let them have theirs first, and then tell them yours.
+takeaway: He got to be happy for a few minutes, and then you told him the truth.
+mission: Next time somebody tells you good news, ask them to tell you the whole story from the beginning.
+ifthen: When a friend has good news and I've got bad news | I'll ask for the whole story first, and tell them mine after
+---
+
+== start
+[show plate table]
+[TUNDE stand]
+TUNDE excited: Sit down, sit down! I got you a croissant. You like the almond ones, right?
+SPARE TUNDE
+rude hurt: Whoa. Okay. What'd I do?
+huh confused: Huh?
+nice warm: Aw, thank you. Eat your croissant.
+ask thoughtful: I don't know. They didn't really tell me that part.
+joke amused: Ha! Okay, but for real, though.
+off confused: Wait, what? Are you okay?
+quiet nervous: You're being really quiet.
+--
+[TUNDE sit]
+{far_tunde} TUNDE relieved: I wasn't sure you were gonna come, to be honest.
+TUNDE excited: I haven't told anybody yet. Like I haven't even told my mom. They just called me. I got regional director!
+> You wanted that one. At nine o'clock they told you they went with somebody else.
+TUNDE confused: What? What's that face?
+? "What's that face?" he says. He's still smiling. What do you say?
+* "I went for that job, too. They told me this morning." <honest>
+  ~ wait I applied for that | that was my job | I was up for that too | I applied for that one too | they turned me down for that this morning
+  = candor 3, courage 1; tunde -1; +told, +early
+  > He stops smiling.
+  TUNDE shocked: Wait, what? This one? Like, the director one?
+  YOU: Yeah. I didn't get it.
+  # He asked, and you told him. He'd want to know. He also got to be happy for about ten seconds.
+* "That's just my face! Okay, start from the beginning." <lie>
+  ~ nothing, I'm just shocked! tell me everything | omg tell me everything | wait what happened, start from the beginning | how did they tell you | I'm just so excited, where were you
+  = empathy 3, calm 2; tunde +3; +story
+  [TUNDE laugh]
+  TUNDE proud: I was in the stairwell! And I was so calm, I was like, thank you so much for this opportunity. And then I hung up and I went in the supply closet and screamed.
+  # That's not just your face. But he hasn't even told his mom yet, and he got to tell somebody the whole thing.
+* "Congratulations. That's a big job." <praise-person>
+  ~ congrats! | wow that's great news | good for you | omg so happy for you | that's awesome | nothing, no, congratulations, that's really great
+  = empathy 2; tunde +0; +polite
+  TUNDE warm: Thank you. Yeah. Thank you.
+  > He waits for you to say something else.
+  # Those are the right words. You said them like you barely know him, though.
+* "I'm surprised, that's all." <minimize>
+  ~ no, I'm just surprised | I didn't know you applied | wow, I didn't expect that | huh, really?
+  = candor 1; tunde -1; +surprised
+  TUNDE hurt: Surprised? Like, surprised how?
+  > You tell him no, good surprised. He says okay.
+  # You were trying not to lie. He heard that you didn't think he'd get it.
+--
+{told} -> smaller
+
+== doubt
+{story} > He tells you the whole thing, with the voices. Then he gets kind of quiet.
+{polite} > He eats some of his croissant, and he looks out the window for a second.
+{surprised} > He eats some of his croissant. He's not smiling as much.
+TUNDE nervous: Can I ask you something, though? Do you think I can actually do it? Be honest. You've seen me try to do a budget.
+? "Do you think I can actually do it?" he says. What do you tell him?
+* "You know the name of every guy in that warehouse." <praise-work>
+  ~ well they picked you | they seem to think so | they must think so | you got it, so yeah | people love you | you're so good with people
+  = candor 1, empathy 2; tunde +0; +dodged
+  TUNDE neutral: I mean, yeah. I guess.
+  > He starts picking at his napkin.
+  # That's true, and it's a really good reason. He asked you about the budget, though, and he noticed that you didn't say anything about it.
+* "It's kind of a nightmare. The last two people didn't make it a year." <inform>
+  ~ it's gonna be really hard | the last guy quit | careful what you wish for | I heard that job is awful | are you sure you want it
+  = candor 1; tunde -2; +nightmare
+  TUNDE anxious: Seriously? They didn't even make it a year?
+  # It's true, and he said be honest. A little part of you liked saying it, though. You had a bad morning. It happens.
+* "You're gonna be so bad at the budget part." <joke>
+  ~ yeah but get help with the budget | you're great with people, terrible with numbers | you can do it, you're just bad at one part | yeah but the numbers part might kill you lol | yeah, you're gonna be so bad at the spreadsheets, though
+  = candor 3, empathy 2; tunde +3; +real
+  TUNDE relieved: Oh my god, I'm so bad at the spreadsheets.
+  YOU: And you're gonna be so good at the rest of it.
+  # He said be honest, and you were. That's how he can tell you meant the other half, too.
+* "I'd pick you." <praise-person>
+  ~ you'll be amazing | you're gonna crush it | you were born for this | of course you can | you got this | you're gonna be the best one they ever had
+  = empathy 2; tunde +0; +hyped
+  TUNDE warm: Aw. That's really nice of you.
+  # It's a really nice thing to say. He asked you about the budget, though, and he said be honest, so he's still wondering.
+--
+-> mother
+
+== smaller
+TUNDE embarrassed: I was gonna call my mom from here, but I can just do it tonight. It's not even that big of a deal, honestly. It's mostly spreadsheets.
+> Two minutes ago he couldn't even sit still.
+?key "I can just call my mom tonight," he says. What do you say?
+* "I didn't even want it that much." <lie>
+  ~ I'm totally fine with it | no big deal | I barely wanted it anyway | I'm fine, really | it's all good, I'm over it
+  = calm 1, empathy 1; tunde -1
+  TUNDE thoughtful: Is that why you wore that blazer that one time? You told me it was laundry day.
+  # You said it so he'd feel better. He remembers the blazer, though, so now he feels bad and he knows you're lying.
+* "Call her right now, or I will." <invite>
+  ~ no, call your mom! do it right now | this is still your day, call your mom | it is a big deal, call her | don't wait, tell your mom | no, call her right now | it IS a big deal | call her now, put her on speaker, I wanna hear her scream
+  = empathy 3, courage 2; tunde +3; +callmom
+  TUNDE relieved: She's gonna scream. I'm warning you right now, she's gonna scream.
+  # You gave him his good news back. You can be upset about the job and still want to hear that.
+* "Call her tonight, when it's quiet." <withdraw>
+  ~ maybe wait | yeah tonight's fine | do it when I'm not here | later's probably better | yeah, do it later | yeah call her later | tonight's better, you can really talk to her then
+  = candor 1; tunde -2; +later
+  TUNDE sad: Yeah. No, yeah, I'll do it later.
+  # It sounds like you're thinking of her. You just can't sit through that phone call right now, and he knows it.
+* "What'd you say in the interview?" <ask>
+  ~ why do you think they picked you | what did they like about you | what did you say that I didn't | what'd you say in there | like, what did they like
+  = candor 2; tunde -1
+  TUNDE nervous: I mean, I don't know. I don't know what you said.
+  # It's a normal question on any other day. Today it sounds like you want to know why it was him.
+--
+
+== mother
+{dodged} > He folds his napkin into a really small square.
+{nightmare} [show phone hand TUNDE]
+{nightmare} > He gets his phone out. He's looking up the last guy who had the job.
+{real} > He wants to know if you can teach him what a pivot table is. You say no. Nobody can.
+{hyped} > He says thank you again. He's still not eating.
+[sound phone]
+[show phone hand TUNDE]
+{callmom} > He's looking for her number when his phone rings. It's her. She calls him every day at lunch.
+{!callmom} > Then his phone rings. It's his mom. She calls him every day at lunch.
+{!told} > He was going to wait and tell her in person.
+{!callmom} TUNDE nervous: Oh no. I can't lie to her, I'm so bad at it. I'm just gonna tell her. I'm gonna tell her.
+[hide phone]
+[TUNDE phone]
+{!told} > He puts her on speaker and he tells her. She screams so loud that the next table turns around.
+{told} > He looks at you first, and you nod. So he puts her on speaker and tells her, and she screams so loud that the next table turns around.
+HOLD 10 Now she's praying for him, out loud, on speaker. Can you stay at the table and listen to the whole thing?
+held:
+  = empathy 3, calm 3; tunde +2; +amen
+  > She thanks God. She thanks Tunde's dad, who passed away, and both of his aunts, and the company. Then she asks who's there with him, and she thanks you, too.
+  TUNDE warm: She says you need to eat something.
+  # It's a bad day for you and a great day for him, and you sat there for his. He's going to remember that.
+left:
+  = empathy 1, calm 1; tunde -1
+  > You point at the bathroom and get up. When you come back, he's already off the phone.
+  TUNDE neutral: She says hi.
+  # You needed a minute, and that's okay. He noticed when you left, though.
+--
+[TUNDE sit]
+{told} -> after
+
+== six
+TUNDE warm: You know what Gwen told me? Six people applied for it. She wouldn't tell me who, though.
+TUNDE thoughtful: And I keep thinking about the other five. They probably found out today too. I hope somebody's taking them to lunch or something.
+> You're holding the croissant he bought you.
+GUT laugh | tell him | lie | change the subject
+?key "I hope somebody's taking them to lunch," he says. What do you say?
+* "I bet somebody is." <deflect>
+  ~ somebody probably is | I bet someone is | somebody's probably doing that right now | I'm sure somebody is
+  = calm 3, notice 1; tunde +0; +hid
+  TUNDE hopeful: You think so?
+  > You say yeah, totally. You take a bite of the croissant.
+  # It's true, and it's kind of funny, and you're the only one who got it. He's the director now. On Monday somebody's going to hand him a list with your name on it.
+* "I mean, you kind of are." <honest>
+  ~ um, you are lol | I was one of the six | I applied too | it was me, they told me this morning | I went for it too | well, you are | you are | funny you say that, I was one of them | so, I applied
+  = candor 3, courage 3; tunde +3; +told
+  > It takes him a second.
+  {amen} TUNDE shocked: Wait. You just sat there through my whole mom?
+  {!amen} TUNDE shocked: Wait, what? Like this morning? And you still came to lunch?
+  # You let him have the whole thing first, and then you told him. He's going to feel bad for a minute. He'd feel a lot worse on Monday.
+* "There's something I gotta tell you on Monday." <wait>
+  ~ there's something I gotta tell you, not today though | I have news too but it can wait | I'll tell you something on monday | there's something I need to tell you later
+  = candor 2, empathy 1; tunde -1; +told, +scared_him
+  TUNDE anxious: Well, now I think you're dying. Are you dying?
+  YOU: No! I'm one of the five.
+  # You were saving it so he could enjoy today. Nobody can eat a croissant after "there's something I gotta tell you."
+* "It helps that Hollis loves you." <blame>
+  ~ must be nice to be friends with hollis | it's all who you know | I guess it helps to have friends up there | politics, right | must be nice having hollis on your side
+  = candor 1; tunde -3; +jab
+  TUNDE cold: You think I got it because the big boss likes me? I've had the best numbers in the region for three years.
+  > He finishes his coffee pretty fast after that.
+  # Everybody has a mean thought on a day like this. He's probably been waiting his whole career for somebody to say that one, though, and he didn't think it'd be you.
+--
+{!told} -> monday
+
+== after
+> He puts his coffee down and just looks at you for a second.
+{nightmare} TUNDE suspicious: Wait, so is it actually a nightmare? Or did you just say that?
+{nightmare} YOU: Kind of both.
+{later} TUNDE guilty: You could've just said you didn't wanna hear it. I would've waited.
+TUNDE guilty: What do you need? Do you want me to talk to Gwen? Cause I can go talk to Gwen right now.
+? "I can go talk to Gwen right now," he says. What do you say?
+* "Could you ask her what I did wrong?" <ask>
+  ~ yeah, ask her why not me | can you find out what they didn't like | can you ask her what I did wrong | put in a word for me
+  = candor 2; tunde -1; +askgwen
+  TUNDE nervous: I mean, I can. But then I'm gonna know before you do. Is that weird?
+  # It's a good question, and he offered. He's just the last person who should be finding out the answer.
+* "Can I be jealous till Friday?" <honest>
+  ~ I'm kinda jealous, give me a few days | I need the week to sulk | I'll be happy for you soon, just not yet | honestly I'm jealous
+  = candor 3, empathy 1; tunde +3; +okay, +jealous
+  TUNDE thoughtful: Friday's good. What time Friday?
+  YOU: I don't know, like five?
+  [show phone hand TUNDE]
+  > He puts it in his calendar. He actually does.
+  [hide phone]
+  # That was embarrassing to say, and it's got an end time on it. Now he doesn't have to fix it.
+* "I'm good. I'm happy for you." <lie>
+  ~ I'm fine, really | nothing, I'm good | don't worry about me at all | it's all good
+  = calm 1; tunde -1; +overit
+  TUNDE thoughtful: Nah, that's the voice you do with clients.
+  # It worked an hour ago. Now he knows, so it just sounds like the door's closed.
+* "You can buy me lunch." <joke>
+  ~ lunch is on you, director | you're paying | nothing, just get the check | you're buying from now on lol
+  = empathy 2, calm 3; tunde +3; +okay
+  [TUNDE laugh]
+  TUNDE warm: I already did! Eat your croissant. My mom's gonna ask me if you ate.
+  # He was about to go do something weird in Gwen's office. Now he knows it hurts, and he knows you two are okay.
+--
+{okay & !nightmare & !later} -> lunch
+-> held
+
+== monday
+[set office morning]
+[TUNDE stand]
+[show papers hand TUNDE]
+> It's Monday morning, and he's waiting at your desk. HR sent him a folder for the new job, and somebody forgot to take out the list of everybody who applied.
+{hid} TUNDE hurt: You're in here. I sat there and I said I hope somebody's taking them to lunch. Like, I said that to you.
+{hid} > "I bet somebody is," he says. He does your voice.
+{jab} TUNDE cold: You applied for it. So that's what that was, with the whole Hollis thing.
+{nightmare} TUNDE hurt: And you told me nobody makes it a year in that job.
+? "Why didn't you say anything?" he says. He's holding the folder with your name in it. What do you say to him?
+* "I should've told you at lunch." <own>
+  ~ I'm sorry, I should've said something | that was on me | I should have told you | I'm sorry I didn't tell you
+  = repair 2, candor 2; tunde +1; +shouldve
+  TUNDE hurt: Yeah. So why didn't you?
+  > You shrug. He's still waiting.
+  # You should've, and it's good that you said it. But he asked you why, and he had to ask you again.
+* "I didn't wanna ruin it for you." <defend>
+  ~ I was trying to protect you | I didn't want to ruin your day | I did it for you | you were so happy I couldn't say it | you were so happy
+  = empathy 2, candor 1; tunde +1
+  TUNDE sad: Okay, but then I had to find out from a folder.
+  # That's true, and it's the nicer half. The other half is that you were embarrassed, and he already knows that.
+* "I was embarrassed." <own>
+  ~ I was ashamed | I felt dumb | I felt really stupid | it was embarrassing | I didn't want you to know I lost
+  = candor 3, courage 3; tunde +4; +sorry
+  TUNDE thoughtful: Embarrassed about what? You lost to me, I'm really good. You could've just told me.
+  # Three words, and there's no excuse in it. That's hard to stay mad at.
+* "Can we not make it a thing?" <dismiss>
+  ~ let's just move on | it doesn't matter now | forget about it | it's whatever | can we drop it
+  = calm 1; tunde -2; +shut
+  TUNDE cold: Fine. Then it's not a thing.
+  # You wanted it to be over. He walked all the way over here to talk about it.
+* "Your mom was on speaker." <defend>
+  ~ how was I supposed to say it | there was no good time | you were on the phone with your mom | when would I have told you | when was I supposed to tell you
+  = candor 2, courage 1; tunde +0
+  TUNDE annoyed: So tell her too! She would've prayed for you! She would've loved that!
+  # There really wasn't a good time. There were a bunch of okay ones, though.
+--
+{sorry} -> held
+{shut} -> folder
+{tunde>=3} -> held
+-> folder
+
+== lunch
+[music hopeful]
+> He eats half your croissant, because you're not eating it.
+{amen} TUNDE amused: So my mom wants to know your birthday now. I'm sorry. You're on the prayer list.
+{early} TUNDE amused: Next time, though, can I just get one minute? I would've liked one minute.
+{scared_him} TUNDE amused: And don't ever say "there's something I gotta tell you." I saw my whole life.
+{jealous} [show phone hand TUNDE]
+{jealous} > He shows you his calendar. Friday, five o'clock. It says HAPPY FOR ME.
+{!jealous} > He pays for your coffee, too. He makes a really big thing out of it.
+[show phone hand TUNDE]
+> Then he opens a spreadsheet, and he turns his phone so you can see.
+TUNDE embarrassed: Okay. What am I looking at?
+END You told him, and you're okay
+
+== held
+{told} [set office day]
+[TUNDE stand]
+{askgwen} > He did go talk to Gwen. He won't tell you what she said. He just says you should talk to her.
+{overit} > You told him you were good, and he doesn't believe you.
+{nightmare & told} > He hasn't asked you anything about the new job since that lunch. He asks Gwen.
+{later & told} > He called his mom back that night, by himself. He told you it went fine.
+{sorry} > He's not mad anymore. He just feels bad that he didn't know.
+{!told & !sorry} > He says it's fine. He says it a lot.
+{shouldve} > You never did tell him why. He hasn't asked you again.
+> All week he's been extra nice to you. He holds the elevator for you every single time.
+TUNDE warm: No, no, go ahead. After you.
+> You both stand there and look at the numbers over the door.
+END He's being a little too nice
+
+== folder
+[TUNDE turnaway]
+TUNDE neutral: Okay. Well, I have a nine-thirty, so.
+> He takes his folder and goes.
+[TUNDE exit]
+LATER: You guys used to get lunch every week. Lately he's been busy.
+END You don't get lunch anymore

@@ -1,0 +1,328 @@
+title: After
+id: after
+region: cingulate
+role: partner
+level: 3
+minutes: 7
+skills: candor, limits, courage, calm
+cast: remy
+set: livingroom, evening
+notes: An affair, ten days after it came out. Honest, not explicit. You can always skip this one.
+whatif: In this one, Remy had an affair.
+logline: Ten days ago Remy told you about the affair. Your sister has the kids till nine, so tonight you can finally talk.
+before: Ten days ago Remy, your partner, told you {he}'d been having an affair with somebody {he} met at a work conference. You've got two kids, Cal, who's 15, and Dot, who's 7, so you haven't really been able to talk. Remy's been sleeping on the couch and telling them {his} back hurts. Tonight your sister Val has them until nine.
+goal: You want to find out what you really need to know, and get through tonight.
+principle: Pick what you need to know
+why: Some answers help you decide what to do. Others just give you pictures you can't get rid of. Talking to yourself the way a friend would, with "you" and not "I," helps people stay steady when they're stressed (Kross, 2014), and it might help you tell which is which. You don't have to make the big decision in the first month.
+takeaway: You didn't have to decide anything tonight. You just had to decide what to ask.
+mission: Think of a question you keep asking that only makes you feel worse. Leave it alone today.
+ifthen: When the answer's only going to give me a picture | I will leave that question for another day
+---
+
+== start
+[REMY sit]
+[show pillow left]
+[show papers table]
+REMY nervous: Okay, so you can ask me anything. Like whatever you wanna know, I'll just tell you, I'm not gonna lie about it.
+> Remy's your partner. You brought a list, on the back of a field trip form. There are fourteen questions. You wrote most of them at four in the morning, and one in the pickup line at school.
+SPARE REMY
+rude ashamed: No, I know. You can say that.
+huh nervous: What? Sorry. Say it again?
+nice crying: You don't have to be nice to me.
+ask ashamed: I don't know. I'm not hiding anything, I just don't know.
+joke nervous: I don't know if I'm allowed to laugh at that.
+off confused: Sorry, what do you mean?
+quiet nervous: You can say whatever you want. Or nothing. Nothing's fine.
+--
+LOOK 3 Pretend this is your best friend's list. Which three really can't wait?
+* "How many times?" @papers
+  # It sounds like something you need to know. But if it's two or if it's ten, you'd still be sitting right here. You'd just have a number to lie there with.
+* "Do you even want to be here?" ! @papers
+  = notice 3
+  # It sounds like you're begging {him}. But if the answer's no, you don't need the other thirteen.
+* "Whose credit card was it on?" @papers
+  # It's about money, so it feels like one you need. But that's on the statement. You can look it up any time you want.
+* "Were you careful?" ! @papers
+  = notice 3
+  # It sounds like you're asking what they did. You're asking if you need to see a doctor, and that one can't wait.
+* "Does your mom know?" @papers
+  # You'd love to know. But she's in Ohio. You don't have to smile at her tomorrow morning.
+* "Does anybody at school know?" ! @papers
+  = notice 2
+  # You've been saying hi to those people for ten days, and you'll be back in that pickup line tomorrow.
+?type {He}'s watching you read the list. What do you say first?
+* "How could you do this to me?" <blame>
+  ~ how could you | what is wrong with you | did you even think about us | how could you do this
+  = candor 2, courage 3; remy +0; +how_could
+  REMY crying: I don't know. I don't know, I'm so sorry, I don't know.
+  # You get to say that, as loud as you want. There just isn't an answer, and {he} doesn't have one.
+* "Is it over? Just yes or no." <ask>
+  ~ has it ended | are you still in touch | is it finished | are you still seeing them
+  = candor 3, courage 3, limits 2; remy +1; +footing
+  REMY ashamed: Yes. Yeah, it's over. I ended it the day before I told you.
+  REMY ashamed: But there's one text I haven't answered, and you can read it. I'd rather just show you than have you find it.
+  > {He} holds out {his} phone. It's from Tuesday, and all it says is "i miss you." You read it and give the phone back.
+  # That's the one you needed first. You got a yes, and you got something you didn't ask for, too. That's how it's going to go for a while.
+* "Start with the first time." <interrogate>
+  ~ I want all the details | tell me everything, from the beginning | I need to know exactly what happened | tell me all of it
+  = courage 2; remy -1; +balcony
+  > {He} starts telling you. There was a hotel room. It had a balcony.
+  REMY ashamed: Do you really want me to keep going? Cause I will.
+  > You try to say yes, and you can't. You're still thinking about the balcony.
+  # Not knowing is horrible, so of course you want all of it. But now you've got a balcony in your head, and you can't get it out.
+* "Do I need to go get tested?" <ask>
+  ~ do I need to see a doctor | were you careful | am I at risk | did you use protection
+  = limits 3, courage 3, calm 1; remy +0; +footing
+  REMY ashamed: I don't think so. I went on Monday and got tested and it's all fine, and I've got the envelope if you wanna see it.
+  # That one's about your body, so it goes first. {He}'d already gone. That doesn't fix anything, and you can still go get tested yourself.
+--
+
+== sentence
+{footing} > You put a line through that one. Thirteen to go.
+{balcony} > You turn the list over so you can't see it.
+{how_could} > It takes a while before either of you can talk.
+REMY crying: It wasn't about you, though. I just need you to know that. It was never about you.
+? "It was never about you," {he} says. What do you say?
+* "Okay, then what was it about?" <ask>
+  ~ so who was it about | then what was it for | who were you there | then why did you do it
+  = courage 3, candor 2, calm 1; remy +2; +finished
+  > {He} doesn't say anything for a long time. You let {him} sit there.
+  REMY ashamed: I don't know. It was just, like, nobody there was mad at me, and I hadn't let anybody down yet. I don't know.
+  # That's the first thing {he}'s said in ten days that {he} didn't practice. It's also going to be in your head all week. You get both.
+* "Well, it's about me now." <honest>
+  ~ it became about me | it is now | you made it about me | okay but it's about me now
+  = candor 3, limits 3, calm 1; remy +0; +about_me
+  > {He} looks over at the pillow {he}'s been sleeping on.
+  REMY ashamed: Yeah. I know. I know it is.
+  # {He} was talking about why {he} did it. You were talking about who it happened to. {He} needed to hear that.
+* "Was it all those weekends I worked?" <own>
+  ~ was it my fault | did I push you away | was I not around enough | what did I do wrong
+  = candor 1; remy -1; +my_fault
+  REMY hurt: No. No, no, don't do that, you didn't do anything.
+  # It'd almost be easier if some of it was your fault, because then you could fix it. It isn't. {He}'s the one who did this.
+* "Is that supposed to make me feel better? Cause it doesn't." <confront>
+  ~ that doesn't help me | don't say that to me | is that supposed to be a comfort | don't you dare say that
+  = candor 3, courage 2; remy -1; +about_me
+  REMY ashamed: No, I know. You're right, I'm sorry.
+  # You're mad, and you're not wrong. {He} said that partly to make {himself} feel better.
+--
+
+== cal
+{finished} > You write that down. "Nobody there was mad at me." You don't know why you're writing it down.
+{my_fault} > You keep going back over last year anyway, looking for the spot where you messed up.
+{about_me} > Neither of you says anything for a while.
+> A car goes by outside, and you both look at the window. It's not Val and the kids yet.
+REMY afraid: So Cal asked me about my back again. And he's been doing the dishes. Nobody even asked him to.
+? Your son's fifteen, and he's never done the dishes without being asked. What do you tell Remy?
+* "I can't do Cal right now. Not tonight." <boundary>
+  ~ one thing at a time | I can't think about that now | we'll deal with Cal tomorrow | not tonight
+  = limits 3, calm 2; remy +0; +cal_wait
+  REMY sad: Okay. Yeah, no, okay. Not tonight.
+  # You can only take so much in one night, and you know how much. Just make sure somebody talks to him this week.
+* "Let him do the dishes. It keeps him busy." <withdraw>
+  ~ keep him out of it | he doesn't have to know | say it's nothing | don't tell him
+  = limits 1; remy +0; +cal_no
+  REMY sad: Okay. So my back still hurts.
+  # You want to keep him out of it. But he knows something's wrong, and doing the dishes is how he's asking.
+* "He should hear it from you. All of it." <blame>
+  ~ tell him you had an affair | you tell him what you did | you explain it to him | let him know whose fault it is
+  = candor 2; remy -2; +cal_alone
+  REMY crying: Okay. I mean, if you want me to, I will. I'll tell him.
+  # It's the truth, and {he} did do it. But "all of it" is a lot for a fifteen-year-old, and now he has to pick a side.
+* "I'll tell him Saturday, on the way to practice." <inform>
+  ~ I'll talk to him | let me tell him | I'll do it, he'll listen to me | I'll take him somewhere and tell him
+  = candor 2, limits 1, courage 1; remy -1; +cal_solo
+  REMY hurt: Just you?
+  # You've got a plan, and he does talk more in the car. But that's two more days of the back thing, and he'll only get your half of it.
+* "We tell him tonight, when Val goes home." <inform>
+  ~ we tell him together that it's between us | tell him it's not his fault | we say something's wrong and it isn't about him | stop telling him it's your back
+  = candor 3, limits 3, courage 1; remy +2; +told_cal
+  REMY relieved: Like, both of us? Together?
+  YOU: Yeah, both of us. It's between us, and it's not his fault. And no more back stuff.
+  # He's asked about that back twice now, so he knows. This way he can quit guessing, and he doesn't have to keep a secret for either one of you.
+--
+== nine
+{told_cal} > You both sit there for a second, like you just got one thing done.
+{cal_alone} > {He}'s staring at the floor, practicing it.
+{cal_no} > "My back still hurts," {he} says again, really quietly.
+{cal_solo} > You write "Saturday" next to Cal's name. {He} watches you do it.
+{cal_wait} > You write "Cal" at the bottom of the list, and you circle it.
+{balcony} > You kind of wish you didn't know about the balcony.
+> Number nine says, "Was it better?" You pressed so hard that the pen went through the paper.
+? You've been looking at number nine for a while now. What do you do?
+* Hand {him} the list. <disclose>
+  ~ point at number nine | let {him} read it | was the sex better | were they better than me | tell me if it was better | was it better
+  = courage 2; remy -1; +nine
+  > {He} reads all of it. When {he} gets to number nine {he} says no, really fast. Then {he} says it again, slower.
+  # Pretty much everybody wants to ask that one. But you don't believe the no, and a yes would've been even worse. No answer was going to help.
+* Cross it out, and go on to number ten. <act>
+  ~ cross it out right in front of {him} | I scratch it off | skip that one | put a line through it | I cross it out
+  = limits 3, courage 2, calm 2; remy +1; +crossed
+  REMY nervous: What was that one?
+  YOU: You don't get to know.
+  # You decided you don't want that one in your head. Nothing else about this has been up to you, and that was.
+* Get through the whole list tonight. All fourteen. <interrogate>
+  ~ go back to number one and ask {him} all fourteen | we're not stopping | you'll answer all of them | I want every answer tonight | I'm asking you all of them
+  = courage 1; remy -1; +grilled
+  > {He} answers all fourteen. By the end you can't remember what {he} said to half of them.
+  # You're allowed to do that, and you wanted it to be over with. But after a while you weren't even listening, and you're the one who has to go lie in bed with it.
+* Fold up the list. "That's enough for tonight." <withdraw>
+  ~ I'm done, I can't do any more | let's stop here | I'm done for tonight | I need to stop
+  = limits 3, calm 2; remy +0; +stopped
+  REMY relieved: Okay. Yeah. Yeah, that's fine. We can stop.
+  # You get to stop whenever you want. There's no rule that says you have to finish the list. Number nine's still on there, though.
+--
+== ask
+(close REMY)
+{crossed} > You crossed it out so hard that there's a hole in the paper now.
+{nine} > {He}'s still holding your list. {He} doesn't know where to put it.
+{grilled} > It's been an hour, and your voice is kind of gone.
+> {He}'s picking at the couch.
+{stopped} REMY afraid: Can I just ask you one thing, and then I'll stop too? Are you gonna leave?
+{!stopped} REMY afraid: Are you gonna leave? You don't have to tell me, it's just, every time I hear you on the stairs I think you're leaving.
+GUT yes | no | "I don't know" | leave the room
+?key "Are you gonna leave?" {he} says. You've thought yes and you've thought no, and that was just today. What do you say?
+* "Not if you really work at this." <deflect>
+  ~ that depends on you | we'll see how you act | that's up to you | prove to me I should stay | depends what you do now
+  = limits 1, candor 1; remy -2; +depends
+  REMY afraid: Okay. Okay, what do I have to do? I'll do whatever you want.
+  # You want {him} to earn it, and anybody would. But now {he}'s trying to pass a test, and you're the one who has to grade it every single day.
+* "Yeah. I think so. I think I am." <honest>
+  ~ I'm leaving | I want to separate | I can't stay in this | I think it's over
+  = candor 3, courage 3, limits 1; remy +0; +leaving
+  > {He} nods. {He}'s still nodding a minute later.
+  REMY crying: Okay. Okay.
+  # You said it to {his} face, and you didn't say it to be mean. Some people leave and some people stay, and either one's okay.
+* "I wanna stay. I'm so mad I can't even think, and I still wanna stay." <honest>
+  ~ I'm not leaving | I want to try | I'm furious and I still want this | I'm staying, but I'm really mad
+  = candor 3, courage 3, limits 1; remy +2; +staying
+  REMY crying: You can be mad. You can be mad at me forever, I don't care.
+  # You can be that mad and still want to stay. It doesn't mean it's okay, and nobody else gets to tell you it's dumb.
+* "This morning I was. Right now I don't know." <honest>
+  ~ I don't know | I really don't know yet | I haven't decided | I need time | I don't know yet | I don't know, stop asking me
+  = candor 3, calm 3, limits 2; remy +1
+  REMY sad: Okay. No, that's okay, you don't have to know.
+  # That's a real answer, and it's the true one. You don't have to make something up so {he} feels better.
+* "No. You don't get to ask me that." <refuse>
+  ~ that's not your question to ask | don't ask me that | you lost the right to know | you don't get to ask that
+  = limits 3, candor 1, calm 1; remy -1; +not_yours
+  REMY ashamed: No, you're right. I shouldn't have asked you that.
+  # {He} asked because {he}'s scared. You don't have to do anything about that tonight.
+--
+
+== tonight
+{leaving} > You've never said that out loud before. It didn't sound the way you thought it would.
+{staying} > You're a little surprised you said that. You don't take it back.
+{depends} REMY nervous: I can go to counseling. I can call somebody tomorrow, if you want.
+{not_yours} > {He} puts {his} hands in {his} lap. {He} doesn't ask you anything else.
+> It's 8:40, and Val's always early. {He}'s made you a tea again. That's ten nights in a row, and you haven't touched one of them.
+? You don't have to figure out the rest of your life. But where do you want Remy tonight?
+* "The couch. And can you stop being so nice to me? I can't stand it." <boundary>
+  ~ sleep on the couch and leave me alone | don't be sweet to me right now | stay down here | stop being so nice
+  = limits 3, candor 3, calm 1; remy +1; +lunches
+  REMY sad: Okay, but what do you want me to do, then?
+  YOU: I don't know. Just do the lunches.
+  # Every time {he} brings you a tea, you feel like you're supposed to be nice back, and you don't have to be. Lunches are actually useful.
+* "I don't care where you sleep." <dismiss>
+  ~ sleep wherever | I don't care what you do | it doesn't matter | whatever, I don't care
+  = calm 1; remy -1; +whatever
+  REMY sad: Okay.
+  # You do care. You're just exhausted. But now {he} has to guess, and you're going to be mad about whatever {he} guesses.
+* "Come to bed. It doesn't mean anything." <invite>
+  ~ sleep in the bed tonight | I don't want to be alone | you can come upstairs | come up, I'm not saying anything by it
+  = candor 3, courage 2, calm 1; remy +2; +upstairs
+  {leaving} REMY confused: Wait, but you just said you're leaving.
+  {leaving} YOU: Yeah, I know. I know I said that. I just really don't wanna be by myself tonight.
+  > You're both going to sleep in your clothes, all the way on your own sides. It'll be the most you've slept in ten days.
+  # This part's really confusing. {He}'s the one who hurt you, and {he}'s also the one you'd usually go to. It doesn't mean you've decided anything.
+* "Your brother's. Till Sunday. I can't have you here right now." <boundary>
+  ~ I need you out of the house for a few days | stay somewhere else this week | give me some space till Sunday | go stay with your brother
+  = limits 3, candor 2, courage 1; remy +0; +apart
+  REMY sad: Okay, till Sunday. But what do I tell the kids?
+  YOU: Tell them you'll be back on Sunday.
+  # You said where, and you said till when. You get a few days to think, and the kids know when {he}'s coming back.
+--
+
+== door
+[sound knock]
+[REMY stand]
+> That's Val, with the kids. Remy jumps up to hide the pillow, so your sister won't ask about it.
+{told_cal} YOU: Just leave it.
+{told_cal} > Cal sees the pillow. When Val's gone and Dot's brushing her teeth, you and Remy tell him, right there in the hallway, that you're having a hard time and it's not his fault. "Okay," he says. "I kinda figured."
+{cal_no} > Cal sees it anyway. "How's your back?" he asks Remy, and then he goes upstairs. He doesn't wait for an answer.
+{cal_alone} > Remy goes up to Cal's room and tells him all of it, because you said to. Cal stops talking to Remy, and he starts asking you if you're okay like five times a day.
+{cal_wait} > Cal asks how Remy's back is. "Better," Remy says. You'll have to talk to Cal this week, just not tonight.
+{cal_solo} > Cal asks how Remy's back is. "Better," Remy says. On Saturday you tell him in the car. He looks out the window the whole time, and then he asks if Remy knows you're telling him.
+[REMY exit]
+{apart} > Remy packs a bag and tells the kids {he}'ll be back on Sunday.
+{upstairs} > That night there are two pillows on the bed again, really far apart.
+{lunches} > Remy sleeps on the couch. In the morning both lunches are done, and there's no tea.
+{whatever} > You said you don't care, so Remy guesses, and goes back to the couch. You lie there and you're mad that {he} didn't even ask.
+{leaving} -> row
+{staying} -> lamp
+{depends} -> stuck
+{cal_no} -> found
+{whatever} -> stuck
+{grilled} -> all_of_them
+-> thursdays
+
+== row
+[light night]
+[REMY sit]
+> On Sunday night, when the kids are asleep, you two sit down and talk about how you're going to tell them you're splitting up.
+REMY sad: I'll tell them with you, like whenever you want, and I'll say it was me.
+{finished} REMY sad: And what I said before, about why, I know that's not an excuse.
+LATER: It takes a year and two lawyers. That winter you both go to Dot's recital, and you sit in the same row, with a seat in between you for the coats. You're sleeping through the night by then.
+END You left, and you're okay
+
+== lamp
+[light night]
+[REMY sit]
+{apart} > {He} comes back on Sunday. That night you wake up at four in the morning with a question, so you wake {him} up too.
+{!apart} > On Sunday you wake up at four in the morning with a question, so you wake {him} up too.
+{nine} > It's number nine again. {He} already told you no, and you still don't believe {him}.
+REMY tired: No, it's okay. You can ask me. I'm up, I'm up.
+LATER: It takes about two years, and it doesn't go back to how it was. You still wake up at four sometimes. {He} turns on the light. {He} answers whatever you ask, every time, even if you've asked it before.
+END You stayed, and it took a long time
+
+== found
+[light day]
+> On Saturday Cal takes out the recycling, and nobody asked him to. That field trip form is in there, with your list on the back.
+> He puts it on the coffee table in front of you, with the questions facing up. Then he goes to his room.
+{crossed} > Number nine's the one you crossed out. You can still read it.
+LATER: You knock on his door after dinner. He's already figured out most of it. What he wants to know is why you both kept saying it was a back thing.
+END Cal found your list
+
+== stuck
+[light night]
+[REMY sit]
+{apart} > {He} comes back on Sunday. That night you wake up at four in the morning with a question, and you go down to the couch and ask {him}.
+{upstairs} > By Sunday {he}'s back on the couch. You didn't tell {him} to, and you didn't tell {him} not to. You wake up at four in the morning with a question, and you go down there and ask {him}.
+{!apart & !upstairs} > On Sunday you wake up at four in the morning with a question, and you go down to the couch and ask {him}.
+{grilled} > You already asked {him} that one on Thursday. You just don't remember what {he} said.
+{depends} REMY nervous: Is this part of it? Like, is this one of the things?
+{!depends} REMY tired: You can just ask me whenever, okay? Or don't, you don't have to.
+{depends} LATER: {He} does everything that week. The lunches, the laundry, two calls to a counselor. Every night {he} looks at you like {he}'s waiting for a grade, and you don't have one. So {he} goes and gets the pillow.
+{!depends} LATER: {He} tells you, and it doesn't help. On Monday night you both stand at the bottom of the stairs for a minute, like somebody's going to say something. Then {he} goes and gets the pillow.
+END {He}'s still on the couch
+
+== all_of_them
+[light night]
+[REMY sit]
+> On Sunday night you try to remember what {he} said on Thursday, and you can't. You've got all fourteen answers in there somewhere.
+REMY tired: You can ask me again. I'll say it again, I don't mind.
+LATER: You do ask again, mostly at four in the morning. You've heard every answer by now. None of them helps, so you ask the next one.
+END You asked {him} all fourteen
+
+== thursdays
+[light night]
+[REMY sit]
+> On Sunday night, when the kids are asleep, you get your list out again.
+{crossed} > One of them's crossed out. You feel better about that than anything else that happened this week.
+{!crossed} > You've still got a lot of questions left on there.
+{my_fault} > You wrote a new one at the bottom, about you, and then you scribbled it out.
+{footing} REMY tired: Do you wanna do the rest of them? Like, not now, but sometime?
+{!footing} REMY tired: You can just ask me whenever, okay? Or don't, you don't have to.
+YOU: Thursday. Let's do Thursday.
+LATER: So Val takes the kids every Thursday, and she never asks why. Some weeks you get through three questions, and some weeks you just order a pizza. One night you get to the end of the list, and you know what you're going to do.
+END You took your time

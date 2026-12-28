@@ -1,0 +1,395 @@
+title: Do We Want One
+id: do-we-want-one
+region: cingulate
+role: partner
+level: 1
+minutes: 6
+skills: candor, courage, calm, perspective
+cast: remy
+set: car, night
+notes: A couple who want different things about having kids.
+whatif: In this one, you and Remy don't have kids, and you've never talked about it.
+logline: You're driving home from a baby shower with your partner, and neither of you has ever said out loud if you want a kid.
+before: You and Remy have been together six years. Every time kids come up, one of you changes the subject, because you've both got a feeling you don't want the same thing. Today was a shower for your friends Joel and Marisa, who are having their second.
+goal: You want to finally say what you want, hear what {he} wants, and still like each other when you get home.
+principle: Don't say "maybe" to be nice
+why: You can't have half a kid, so arguing just makes both people dig in. It helps more to find out what each of you is scared of, and you have to actually ask, because we're bad at guessing. In 25 experiments, trying to imagine what somebody thinks didn't help. In the last one, some people got to ask, and that did (Eyal, 2018).
+takeaway: You can't talk somebody into wanting a kid. You can find out what they picture when they think about it.
+mission: Is there a "maybe" you told somebody that's really a no? Tell them the real one today.
+ifthen: When I'm about to say "maybe" so somebody won't be sad | I will say the true one, and stay in the room
+---
+
+== start
+[REMY drive]
+[show toy back]
+REMY amused: Did you see Joel fall asleep during the presents? He was sitting straight up with a plate in his hand.
+SPARE REMY
+rude hurt: Wow. Okay. Really?
+huh confused: What? Sorry, say that again?
+nice tired: Thanks, babe. I'm okay. It's just a lot.
+ask sad: I don't know. I really don't.
+joke sad: Can we not joke about it? Just for a minute?
+off confused: What? Where did that come from?
+quiet nervous: Can you say something? Please?
+--
+(wide)
+> It's dark, the baby shower went really long, and you've got another hour to go. You won a giant teddy bear in the raffle. It's in the back seat, and Remy put a seat belt on it.
+> Then {he} turns the radio off.
+REMY nervous: So, um, do we want one?
+REMY nervous: A kid, I mean. Not another bear.
+? "Do we want one?" It took six years for one of you to say it out loud. What do you say?
+* "Yeah. I do. I really do, actually." <honest>
+  ~ I want a baby | I think so, yes | I've wanted one for a while | yes, I want kids | yeah i do
+  = candor 3, courage 3; remy +1; +want
+  > {He} doesn't say anything for a while.
+  REMY sad: Yeah. I figured.
+  REMY sad: I don't think I do, though. I'm sorry, but I really don't think I do.
+  # That's hard to hear, and you can't even leave, because you're in a car. But you told the truth, so {he} did too.
+* "I don't know. Do you?" <ask>
+  ~ I'm not sure | what do you think | maybe, I can't tell | idk, do you | what about you
+  = candor 2, courage 1; remy +0; +unsure
+  REMY nervous: I do, yeah. I've been trying to figure out how to say it all day.
+  # Maybe you really don't know, and that's allowed. But {he} asked you first, and {he} still ended up having to go first.
+* "For like a second today. When Marisa opened the little socks." <disclose>
+  ~ kind of, today | for a second, when I saw the socks | today I did, a little | maybe a little, at the shower
+  = candor 2, courage 1; remy +0; +want
+  REMY sad: Yeah. I figured.
+  > It wasn't only for a second. {He} can tell.
+  REMY sad: I don't think I do, though. I'm sorry, but I really don't think I do.
+  # That's true, and it's about a tenth of it. You said the part that was small enough to say.
+* "Can we do this at home? I wanna be able to look at you." <withdraw>
+  ~ not now | let's not do this in the car | it's late, another time | can we not do this right now | can we talk about it at home
+  = candor 1; remy -2; +later
+  REMY sad: We're home every night and we never talk about it.
+  REMY sad: I want one, okay? So now you know, and you can turn the radio back on.
+  # It's a nice reason, and it might even be true. But you two have been saying "later" for six years, and it never comes back up.
+* "No. I keep waiting to want one, and I just don't." <honest>
+  ~ I don't want kids | I don't think so | not really, no | I don't think I do | honestly, no
+  = candor 3, courage 3; remy +1; +said_no
+  > {He} doesn't say anything for a while.
+  REMY sad: Okay. No, okay.
+  REMY sad: I do, though. I really do.
+  # You didn't say "maybe" just to be nice. So now {he} knows, and {he} told you the truth back.
+--
+{!want} -> whistle
+
+== six
+REMY sad: I keep checking. I'll see somebody's baby at the store and I'm like, okay, do I want one now? And it's no. It's just no every time, and it's been a year of that.
+? "It's no every time, and it's been a year of that," {he} says. What do you say?
+* "A whole year? And you weren't gonna tell me?" <blame>
+  ~ why didn't you tell me | you should have told me | you've known for a year? | how could you not tell me that
+  = candor 2; remy -1; +not_told
+  REMY hurt: I'm telling you right now.
+  # You're hurt, and that's fair. But {he} just told you the hardest thing {he}'s got, and now you're talking about when.
+* "A whole year? And you didn't tell anybody?" <reflect>
+  ~ you've been doing that for a year | by yourself | a year, wow | so you've been alone with it for a year | you checked for a whole year
+  = empathy 3, notice 3; remy +2; +year
+  REMY embarrassed: No. I kept thinking it'd just turn into a yes, and then I wouldn't have to.
+  # {He} said a lot of things there, and you caught the one about the year. {He} wanted it to be a yes, too.
+* "Joel didn't want one either. And then theirs was born, and he did." <minimize>
+  ~ you might feel different when it's ours | you'll change your mind | nobody's ever ready | it's different with your own | you just think that now | you'll feel different when it's yours
+  = candor 1; remy -3; +sold
+  REMY cold: Okay, but what if I don't? What do we do, just give it back?
+  # That does happen. But {he} checked for a whole year, and you told {him} to wait for it to go away.
+* "We could afford it, though. I kinda already did the math." <disclose>
+  ~ money wouldn't be a problem | I worked out a budget | we can make it work financially | I looked at our budget | i did the math
+  = candor 2, courage 1; remy +0; +math
+  REMY surprised: You did the math? When did you do the math?
+  > It was in March. There's a list of baby names in your phone, too. You don't bring that up.
+  # {He} never said it was about money. But now {he} knows how long you've been thinking about this, and that's something.
+* "What do you picture, though? Like when you think about it?" <ask>
+  ~ what does it look like to you | tell me what you imagine | what's the part that scares you | when you think about it, what do you see | what do you see when you think about it
+  = empathy 3, perspective 2; remy +2; +asked
+  REMY thoughtful: Um, dinner. I picture dinner. It's six o'clock and somebody has to make dinner.
+  REMY sad: I've got a hundred and twenty kids all day and I'm so nice to them, and then I get home and I've got nothing left. And that's when our kid would get me.
+  # So it's not about money, and {he} doesn't hate kids. {He}'s scared {he}'d have nothing left by six o'clock. That's something you two can actually talk about.
+--
+{sold} > {He} turns the radio back on, really low. Neither of you is listening to it. After a while {he} turns it off again.
+{not_told} > Nobody says anything for a while. The bear's seat belt clicks every time you hit a bump.
+{math} REMY hurt: So you've known since March.
+{math} YOU: I've known since way before March.
+{asked} > You think about six o'clock at your house. {He}'s usually lying on the kitchen floor by then, and you step over {him}.
+{year} > Nobody says anything for about a mile. {He}'s driving so slow that everybody's passing you.
+REMY afraid: So what are you scared of? Like if we don't have one?
+?type "What are you scared of? Like if we don't have one?" {he} says. What do you tell {him}?
+* "I'd be fine. I'm scared you'd feel guilty every time we see a stroller." <comfort>
+  ~ nothing, i'd be fine | that you'd feel bad about it | I'll be fine | it doesn't matter that much | whatever makes you happy | don't worry about me | nothing, i'm good
+  = empathy 2; remy -3; +fine_lie
+  REMY sad: You cried when Marisa opened the baby socks. I saw you! You were crying about socks.
+  # You were worrying about {him}, and that's kind. But {he} asked about you, and {he} was sitting right there when the socks came out.
+* "Getting old, I guess. Like, who comes to see us when we're eighty?" <disclose>
+  ~ being old and alone | who'll look after us | dying alone | that we'll be alone when we're old | who's gonna visit us
+  = candor 2, courage 2; remy +1; +old
+  REMY thoughtful: I mean, my grandma had five kids, and she still eats by herself every Sunday.
+  # A lot of people are scared of that. {He} didn't tell you it was dumb. {He} just told you how it's going for {his} grandma.
+* "That it's me. Like you'd want one with somebody else." <disclose>
+  ~ is it because of me | maybe I'm the wrong person | that you don't want it with me | that you just don't want one with me
+  = candor 3, courage 2; remy +2; +me
+  REMY shocked: What? No. Oh my god, no. If I was gonna do it with anybody it'd be you. That's what sucks about this.
+  # You've been worried about that and you never told {him}. And it's not even true. You only know that because you said it.
+* "That in ten years I'm gonna hate you for it." <honest>
+  ~ that I'll say it's fine and then I'll hate you for it | I'd resent you | I'm afraid I'd regret it | that I'd blame you one day | that I'll hate you for it later
+  = candor 3, courage 3; remy +2; +resent
+  REMY sad: Yeah, me too, but the other way. Like if we had one and I hated you for it.
+  # That's a horrible thing to say to somebody you love. It's also what {he}'s scared of, and now you both know that.
+--
+{fine_lie} > You look out your window. {He} doesn't say anything else about the socks.
+{old} > You pass the last rest stop. It's another forty miles.
+{me} > {He} keeps looking over at you. You tell {him} to watch the road.
+{resent} > Well, now you've both said it.
+-> exits
+
+== whistle
+{unsure} > You really don't know. But you know you're not where {he} is.
+{later} > You're not where {he} is, and you haven't told {him} that.
+> {He} starts to say something else, and then {he} stops.
+? {He} wants a kid. You're not there. What do you say?
+* "You did see Joel, though, right? With the plate?" <joke>
+  ~ you saw joel, that'd be us | have you seen how tired they are | they haven't slept in months | you want that? | that's what we'd look like | that'd be us
+  = calm 2; remy -1; +joel
+  REMY sad: Yeah, I saw him, and I was kinda jealous.
+  # It's a joke, but it's also a no, and {he} heard the no.
+* "What do you picture? Like when you think about it?" <ask>
+  ~ what does it look like to you | tell me what you imagine | what is it you want about it | why do you want one | when you think about it, what do you see
+  = empathy 3, perspective 3; remy +2; +asked
+  REMY thoughtful: This is gonna sound so dumb. My dad used to whistle for us when it was time to come in for dinner. And I'm the only one of us who can do it.
+  > {He} does it, kind of quiet. It's just two notes.
+  REMY embarrassed: But I don't have anybody to do it to, so I did it to a dog last week.
+  # {He} had something to tell you, and you let {him}. It's not a reason, and you can't argue with it. It's just what {he} sees.
+* "Maybe in like a year or two? When things calm down?" <lie>
+  ~ let's see how we feel later | someday, maybe | not right now, but maybe | maybe later on | in a year or two
+  = calm 1; remy +0; +maybe
+  REMY hopeful: Wait, really? In a year or two?
+  > {He}'s smiling. You just didn't want to say no.
+  # You said maybe because it was easier than watching {his} face. {He}'s actually going to wait for that.
+* "We can go anywhere, though. We could go to Portugal next month." <minimize>
+  ~ we've got a really good life though | we get to sleep | we'd lose our freedom | think of everything we'd give up | isn't this enough | but our life's so good right now | we can go wherever we want
+  = candor 2; remy -1; +phoenix
+  REMY sad: We went to Phoenix, like, one time, and that was three years ago.
+  # You could, too. But {he} told you what {he} wants, and you offered {him} a vacation.
+* "I'm not there. Tell me anyway, though." <honest>
+  ~ i'm not there, but i wanna hear about it if you wanna tell me | i'm not there but tell me | I don't feel it, but tell me why you do | i don't have that, but i want to hear it | i don't think i want one but talk to me
+  = candor 3, courage 1; remy +1; +heard
+  REMY nervous: Okay. There's this thing where Joel's kid calls him by his whole name. I think about that, like, a lot.
+  # You meant the second part. But your no came first, so {he} gave you a really small piece of it.
+--
+{joel} > {He} doesn't laugh. {He} checks the mirror, and there's nobody back there but the bear.
+{asked} > You try to do the whistle. It's just air. {He} laughs a little, and {he} wipes {his} face.
+{maybe} > {He} starts humming. You can't remember the last time {he} did that in the car.
+{phoenix} > Nobody says anything for about a mile. {He}'s driving so slow that everybody's passing you.
+{heard} > "Joel Alan Fischer," {he} says. {He}'s smiling, and {he}'s kind of crying, too.
+REMY afraid: So what are you scared of? Like if we did have one?
+?type "What are you scared of? Like if we did have one?" {he} says. What do you tell {him}?
+* "I'm not scared of it. I don't want one. Some people don't." <honest>
+  ~ nothing, I just don't want one | I just don't want to | there's no reason, I just know | it's not something I want | it's just not for me
+  = candor 2, limits 1; remy +0; +just_no
+  REMY sad: No, I know. I know some people don't.
+  {maybe} REMY hurt: Wait, so when you said a year or two, was that real?
+  {maybe} YOU: I don't know. I just didn't wanna say no.
+  # That's a real answer, and you don't owe most people more than that. {He} might be the one person you'd want to tell the rest.
+* "Turning into my mom. I already sound like her when I'm tired." <disclose>
+  ~ turning into my parents | that I'd be like my mom | I already sound like my mom | that I'd turn into her
+  = candor 2, courage 2; remy +2; +like_mom
+  REMY thoughtful: I mean, you do kinda sound like her. Mostly at airports.
+  # That's a real fear, and you said it. {He} teased you a little, but {he} didn't tell you you're wrong.
+* "That you're gonna leave me over this." <disclose>
+  ~ I'm scared you'll go | that this ends us | that you'll find someone who wants one | honestly, that you'll leave
+  = candor 3, courage 2; remy +2; +leaving
+  REMY sad: I'm scared of that too. I keep trying to figure out if I would.
+  # {He} didn't say "that's never gonna happen," because {he} doesn't know. That's scary, but you're both being honest about it.
+* "That I'd say yes just so I don't lose you. And then the kid would know." <honest>
+  ~ that I'd do it just for you | I'd resent it and it would show | I'm afraid I'd agree to keep you | that I'd only do it so you'd stay
+  = candor 3, courage 3; remy +2; +for_you
+  REMY sad: But I'd know too. Don't do that, okay? Please don't do that.
+  # You told {him} what would really happen if you just gave in. {He} wants a kid. {He} doesn't want one like that.
+--
+{just_no} > {He} nods, like, five times.
+{like_mom} > You both almost laugh.
+{leaving} > You wait for {him} to say {he} wouldn't. {He} puts the blinker on. {He} changes lanes.
+{for_you} > {He} keeps {his} eyes on the road. {He} says "please" one more time, really quiet.
+
+== exits
+HOLD 8 That was a lot for one car ride. Can you leave it alone and just ride for a minute?
+held:
+  = calm 3, courage 1; remy +1; +rode
+  > You pass two exits and nobody says anything. Then {he} puts {his} hand out, and you hold it.
+  REMY tired: I don't wanna fight about it. I'm not trying to win.
+  # You both thought the other one was going to start arguing. Nobody did.
+left:
+  = calm 1; remy -1
+  > "We could get a dog," you say. "Or we could foster. Or Marisa was saying there's this program..."
+  REMY tired: Babe. Stop. Can you not fix it for one minute?
+  # Those aren't bad ideas. But {he}'s still thinking about the last thing you said, and you're already three things past it.
+--
+[car park]
+> Then you're home. {He} turns the car off, and neither of you gets out.
+{rode} > You're still holding hands.
+{!rode} > The bear's looking at you both in the mirror.
+{later} REMY tired: Okay, so, you said at home. We're home.
+GUT open the door | say something | hold on to {him} | wait
+{!want} -> not_yet
+
+== do_you_stay
+REMY afraid: So if it's a no. Like if it's a no forever. Do you stay?
+?key "If it's a no forever, do you stay?" {He}'s looking right at you. You do want a kid. What do you say?
+* "You could still change your mind, though. Let's see where we are in a year." <minimize>
+  ~ maybe you'll feel different | let's wait and see | you don't know that | it's not forever | give it a year
+  = calm 1; remy -3; +wait_and_see
+  REMY cold: I literally just told you, I've been checking for like a year.
+  # You didn't want it to be forever, so you made it not forever. But now {he} has to keep saying no to you, over and over.
+* "I think so. But I'm gonna be sad about it, like a lot, and you can't get weird." <honest>
+  ~ I think so, but you have to let me be sad about it | yes, but i'm gonna be sad | i stay, and i get to be sad about it | i'd stay but it's gonna hurt | yeah, and i won't pretend it's fine
+  = candor 3, courage 3, limits 1; remy +2; +stay_sad
+  [REMY cry]
+  REMY crying: Okay. Yeah. I can do that.
+  # You didn't tell {him} it's fine, because it isn't. You're staying, and {he} knows what it costs you.
+* "Yes. I'd rather have you than a kid. I already decided." <comfort>
+  ~ of course i do, don't even think about that | of course i stay | i'd pick you every time | i'm not going anywhere | don't worry about that | yes, always
+  = empathy 3, calm 1; remy +1; +of_course
+  {!resent & !fine_lie} REMY relieved: Okay. Okay, good.
+  {resent} REMY sad: But you just said in ten years you're gonna hate me for it.
+  {fine_lie} REMY sad: You said you'd be fine, too. And you cried about socks.
+  # It's what {he} wanted to hear, and you wanted it to be true. But you decided that in one second, and you've wanted a kid for a lot longer.
+* "I don't know. I'm not gonna say yes just so we can go inside." <honest>
+  ~ i really don't know | i can't promise you that tonight | i don't know yet | i want to say yes but i don't know
+  = candor 3, courage 3; remy +1; +dont_know
+  REMY hurt: Wow. Okay.
+  > It takes {him} a minute.
+  REMY sad: No, I'd rather know that. I hate it, but I'd rather know that.
+  # That's an awful thing to say to somebody you love in a parked car. {He} asked you a real question, though, and that was the real answer.
+--
+{wait_and_see} > {He} gets {his} keys out. {He} looks at them for a while.
+{stay_sad} > You sit there and you're both kind of a mess. The bear's still got its seat belt on.
+{of_course & !resent & !fine_lie} > {He} lets out a big breath, and {he} opens {his} door.
+{of_course & resent} > {He} opens {his} door, and the light comes on.
+{of_course & fine_lie} > {He} opens {his} door, and the light comes on.
+{dont_know} > {He} doesn't open {his} door. Neither do you.
+-> belt
+
+== not_yet
+> {He} told you something once about {his} little brother. He wasn't planned, and everybody in that house knew it. He knew it, too.
+{maybe & !just_no} REMY nervous: So you meant that, right? A year or two? Like it's not a no, it's a not yet?
+{maybe & just_no} REMY nervous: So is it a no? Or is it more like a not yet?
+{!maybe & said_no} REMY hopeful: You said you keep waiting to want one. So is it a no? Or is it more like a not yet?
+{!maybe & !said_no} REMY hopeful: So is it a no? Or is it more like a not yet?
+?key "Is it a no, or is it a not yet?" You're not a yes, and {he}'s looking right at you. What do you say?
+* "Let's see how next year goes, okay? It's not a no." <lie>
+  ~ more like a not yet | not yet | maybe next year | it's not a no | yeah, a year or two | let's wait and see
+  = calm 1; remy +1; +fog
+  REMY relieved: Okay. No, okay, that's good. I can wait. I'm really good at waiting.
+  # {He}'s so happy, and it only took one sentence. {He}'s going to remember that sentence.
+* "It's a no. But if you need it, I'll do it. I'd do it for you." <comply>
+  ~ if you really need this, then okay | okay, let's have one | i'll do it for you | fine, let's have a baby | if it makes you happy, yes | ok let's do it
+  = empathy 2, courage 1; remy -2; +gave_in
+  {!for_you} REMY sad: Don't do that. You don't mean that, you're just trying to be nice.
+  {for_you} REMY hurt: That's the exact thing you just said you were scared of.
+  # You'd do a lot for {him}, and {he} knows it. But {he} grew up with a kid who knew he was a favor.
+* "No. I'm so sorry. It's no." <honest>
+  ~ I kept trying to make it a yes, but it's a no | it's a no | no. i'm sorry | i don't think i'm ever gonna want one | it's not gonna change | no, and i'm so sorry
+  = candor 3, courage 3, limits 1; remy +2; +its_no
+  {maybe & !just_no} REMY hurt: Wait, so when you said a year or two, was that real?
+  {maybe & !just_no} YOU: No. I'm sorry. I just didn't wanna say no.
+  {maybe & just_no} REMY hurt: Okay. Can you not say anything for a second?
+  {!maybe} REMY hurt: Okay. Can you not say anything for a second?
+  > You don't say anything. {He} cries, and you stay there.
+  # You broke {his} heart a little, and there wasn't a way to do that nicely. But {he} isn't going to spend years waiting for you to say yes.
+* "I don't know. And I'm not gonna say 'not yet' just to make it easier." <honest>
+  ~ i really don't know | i can't tell you | i don't know yet and i won't pretend | i don't want to give you a fake maybe
+  = candor 3, courage 3; remy +1; +dont_know
+  {maybe & !just_no} REMY hurt: So the year or two thing, you just made that up?
+  {maybe & !just_no} YOU: Yeah. I'm sorry.
+  {maybe & just_no} REMY annoyed: So what am I supposed to do with that?
+  {maybe & just_no} YOU: I don't know. Just keep asking me, and I'll tell you the truth.
+  {!maybe} REMY annoyed: So what am I supposed to do with that?
+  {!maybe} YOU: I don't know. Just keep asking me, and I'll tell you the truth.
+  # {He} wanted a yes or a no, and you didn't have one. You could've made one up. {He} would've believed you.
+--
+{fog} > {He}'s humming. {He} hasn't done that in months.
+{gave_in} > {He} looks at you for a while, and then {he} shakes {his} head.
+{its_no} > You sit there and you're both kind of a mess. The bear's still got its seat belt on.
+{dont_know} > {He} doesn't open {his} door. Neither do you.
+
+== belt
+? You're both out of words. The bear's in the back with its seat belt on, and it looks a lot like a kid. What do you do about it?
+* Leave it in the car for tonight. <wait>
+  ~ leave it in the car | not now | let it be | deal with it tomorrow
+  = calm 3, empathy 2; remy +2; +left_it
+  > You both go inside. {He} looks back at the car once, and so do you.
+  # You don't have to deal with everything tonight.
+* Carry it in and put it in the back of the hall closet. <withdraw>
+  ~ hide it | put it away | get it out of sight | put it in the closet | shove it in the closet
+  = calm 1; remy -1; +closet
+  > It doesn't really fit. You have to lean on the door to get it closed.
+  # You didn't want {him} to have to look at it. But now neither of you can get a coat.
+* "Let's give it to Joel. He needs a pillow." <joke>
+  ~ we should give it to them | let's drop it off at Joel and Marisa's | regift it | Joel can have it
+  = calm 2, perspective 2; remy +1; +to_joel
+  [REMY laugh]
+  REMY amused: Oh my god, he really does.
+  # You made {him} laugh, and now the bear has somewhere to go. Nobody has to be weird about it.
+* "You put a seat belt on it." <reflect>
+  ~ you buckled it in | I saw you strap it in | I noticed the seat belt | you gave it a seat belt
+  = notice 2, empathy 2; remy +1; +belt
+  REMY embarrassed: It kept falling over.
+  YOU: Yeah, I know.
+  # You let {him} know you saw it, and you didn't make a big thing out of it. It's been a long night to get looked at that closely, though.
+--
+{fog} -> two_years
+{its_no & remy>=6} -> two_yeses
+{stay_sad & remy>=6} -> two_yeses
+{dont_know & remy>=5} -> car_talks
+-> separate
+
+== car_talks
+[set porch night]
+[music tender]
+{belt} [show toy floor]
+{to_joel} [show toy floor]
+{belt} > {He} goes back out to the car in {his} socks to get the bear. Then you both end up out on the front steps with it.
+{!belt} > Later that night neither of you can sleep, and you both end up out on the front steps.
+{to_joel} > The bear's sitting between you. It's going to Joel's on Saturday.
+{asked} REMY tired: Nobody ever asks me what I picture, you know? They just ask me when.
+{resent} REMY tired: Ten years, huh? Okay. I'm gonna check on that.
+> You ask {him} if {he}'s okay.
+REMY tired: Okay, well, it's fine. No, shit. It's not fine. Okay. Good night.
+LATER: On Wednesday {he} picks you up from work. At the first red light {he} turns the radio off. "Still don't know?" {he} says. "Still don't know," you say. {He} nods. {He} turns it back on.
+END You kept talking about it
+
+== two_yeses
+[set porch night]
+[music tender]
+{to_joel} [show toy floor]
+> Later that night neither of you can sleep, and you both end up out on the front steps. Nobody's mad. You're both just really sad.
+{asked} REMY tired: Nobody ever asks me what I picture, you know? They just ask me when.
+{math} > You look at the list of baby names in your phone. You don't delete it yet.
+{closet} > You can hear something heavy fall out of the hall closet. Neither of you gets up.
+{to_joel} > The bear's sitting between you. It's going to Joel's on Saturday.
+{want} LATER: It has to be two yeses, so it's a no. You're sad about it, some days a lot, and Remy never acts like it's nothing. You still get invited to baby showers. You've got a deal that when one of you says "let's go," you both go.
+{!want} LATER: It has to be two yeses, so it's a no. {He}'s sad about it, some days a lot, and you never act like it's nothing. You still get invited to baby showers. You've got a deal that when one of you says "let's go," you both go.
+END It had to be two yeses
+
+== two_years
+[set bedroom night]
+> You're both getting ready for bed, and {he}'s still humming. {He} thinks you said yes, just not yet.
+{for_you} > You told {him} you were scared of saying yes just to keep {him}. So you said "not yet" just to keep {him}.
+LATER: Two years later you're eating breakfast, and {he} says, "So, it's been two years." You don't know what {he} means. Then you do, and {he} can see it on your face.
+END {He} waited two years
+
+== separate
+[set bedroom night]
+> You take turns in the bathroom. {He} turns off the light.
+{sold} REMY tired: I can't keep telling you why I don't want one. Okay? I can't keep doing that.
+{of_course & !resent & !fine_lie} > {He}'s asleep in about a minute. You told {him} you already decided, so {he} isn't thinking about it. You are.
+{of_course & resent} REMY tired: You said ten years, though. Like, I'm gonna be thinking about that.
+{of_course & fine_lie} REMY tired: You keep telling me it's fine. I don't believe you, babe.
+{gave_in} REMY sad: Don't ever say that to me again just to be nice.
+{its_no} > You told {him} the truth. {He} needs some time with it, and {he} doesn't want any help with that part. {He} sleeps facing the wall.
+{dont_know & joel} REMY tired: I asked you what you want, and you made a joke about Joel, and then you said you don't know.
+{dont_know & !joel} REMY tired: I can't do the "I don't know" thing tonight, okay? I'm sorry.
+{fine_lie & !of_course} REMY tired: I don't know which one's true. You said you'd be fine, and then you said all that other stuff.
+{wait_and_see & !sold} REMY tired: Please don't ask me again in a year.
+{math} > The list of baby names is still in your phone.
+{left_it} > The bear's still out in the car with its seat belt on.
+> Neither of you says anything else about having a kid. Not that night, and not that week.
+LATER: Then you both get invited to another baby shower. You go by yourself, and you tell everybody Remy's sick.
+END You stopped talking about it

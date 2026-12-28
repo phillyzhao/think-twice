@@ -1,0 +1,423 @@
+title: Suspicious Person
+id: suspicious-person
+region: tpj
+role: citizen
+level: 2
+minutes: 5
+skills: courage, candor, perspective, calm
+cast: woman(Colleen: old robe), tunde
+set: porch, evening
+notes: A Black man is reported as suspicious for walking down a street.
+logline: Your neighbor's at your door with a blurry photo of a man in a hoodie. She's about to call 911 on him.
+before: Your friend Tunde from work is coming over for dinner. He's never been to your house before, and he's a little late. You live at 47, but the seven fell off your house a while ago, and you keep forgetting to fix it.
+goal: You want a nice dinner with your friend, and you don't want anybody calling the cops on a guy for walking around.
+principle: Say who he is, then tell him what happened
+why: People step in less when other people are watching too (Fischer, 2011), and fourteen neighbors had already commented. One person saying who he is, fast, can stop something a whole crowd started. Then tell him. He's the only one on that street who doesn't know.
+takeaway: Fourteen people had something to say about him. You were the one who knew his name.
+mission: Next time somebody posts about a "suspicious" person, ask one question. What did they actually do?
+ifthen: When somebody asks me what people said about them | I'll tell them the real thing, and then ask what they want to do
+---
+
+== start
+(wide)
+SPARE WOMAN
+rude angry: Excuse me? I'm trying to help!
+huh confused: What?
+nice nervous: Well, thank you. I'm just a little shaken up.
+ask nervous: I don't know. I don't know anything about him.
+joke stern: This isn't funny.
+off confused: What does that have to do with him?
+quiet nervous: Well? Say something.
+--
+[sound knock]
+[show phone hand WOMAN]
+WOMAN nervous: Are you on the neighborhood app? Somebody got a picture of this man who's out there right now.
+> It's Colleen, from across the street. It's about forty degrees out, and she's in her bathrobe. She's holding her phone up so you can see it.
+WOMAN afraid: He's been up and down the street twice now, and he's looking at all the houses.
+> There are fourteen comments under it. The first one's from Colleen. "He's picking a house to rob," it says.
+LOOK 3 It's really blurry. Fourteen people looked at this picture. What did all of them miss?
+* He's got his hood up. @phone
+  # They didn't miss that one. It's in half the comments. It's also forty degrees out.
+* There's foil on the thing he's carrying. ! @phone
+  = notice 3; +saw_dish
+  # That's a casserole dish. It's blue, it's got a chip in the handle, and it's yours.
+* There's a white van behind him. @phone
+  # Somebody already asked whose van that is. It's just parked there.
+* He's in front of number 45. ! @phone
+  = notice 3
+  # You live at 47. He's one house off, because your seven fell off.
+* He's wearing big black boots. @phone
+  # "Look at those boots," somebody wrote. You've got the same ones.
+* There's a curtain in the corner of the picture. ! @phone
+  = notice 2; +saw_curtain
+  # It's got sunflowers on it, so it's Colleen's. She said "somebody" got a picture. It was her.
+{saw_dish} > You lent that dish to Tunde a few weeks ago. He's your friend from work, he's Black, and he's supposed to be here for dinner right now.
+{!saw_dish} > That's your blue casserole dish he's carrying. You lent it to Tunde a few weeks ago. He's your friend from work, he's Black, and he's supposed to be here for dinner right now.
+{!saw_curtain} > And that's Colleen's curtain in the corner of the picture. She's the one who took it.
+> You live at 47. The seven fell off a while ago, so right now your house just says 4.
+WOMAN stern: Well, I'm calling the police, because somebody has to do something.
+(close WOMAN)
+GUT laugh | grab the phone | say his name | run outside
+?9 She's got 911 typed in, and the man in the picture is your friend Tunde. What do you say?
+* "He's looking for my house, the seven fell off." <inform>
+  ~ he's trying to find my address | that's my friend tunde, he's coming over | he's here for dinner, he can't find it | my number's missing, he's looking for it | I know him, he's my friend
+  = courage 3, calm 2, candor 2; woman +1, tunde +2; +said_who
+  > Her thumb stops.
+  YOU: That's Tunde. He's my friend. He's here for dinner.
+  WOMAN confused: That's your friend? But he's got his hood up.
+  YOU: It's cold out, Colleen.
+  # She'd been asking herself why anybody would walk up and down looking at houses. You told her why. There's not much left to call about.
+* "Wait, that's my casserole dish." <honest>
+  ~ he's got my dish | that's my dish he's carrying | I know that dish | hold on, that's mine
+  = notice 2; tunde -1; +called, +dish_scare
+  WOMAN afraid: Oh my god, he's been in your house?
+  > And she hits the button.
+  # It is your dish. You lent it to him. But she's been looking for a burglar for ten minutes, so what she heard is that he already got something.
+* "What did he do, though? Did he try a door?" <ask>
+  ~ what did he actually do | did he do anything | slow down, what happened | what exactly is he doing
+  = calm 2, perspective 2, courage 1; woman +1, tunde +1; +asked_her
+  WOMAN nervous: Well, he's walking. He stopped at the Hendersons' and he looked at the number, and then he... kept walking.
+  > She can kind of hear how that sounds.
+  YOU: He's looking for my house. That's my friend Tunde.
+  # She had to say it out loud, and there wasn't anything there. You knew the answer, though, and her thumb was right over the button the whole time.
+* "I already called them, they're on their way over." <lie>
+  ~ I just called the police | don't bother, I already reported it | they're coming, I called | it's taken care of, I called 911
+  = calm 2, courage 1, candor 0; woman +1; +lied
+  WOMAN relieved: Oh, good. Oh, thank you. I'll wait right here with you, then.
+  [hide phone]
+  > She puts her phone in her pocket, and she stands next to you and watches the street for him.
+  # It was fast, and it worked. But she still thinks he's a burglar, and now she thinks you do, too.
+*! "Hang on, can I see that again?" <wait>
+  ~ let me see that picture again | can I see that | say nothing | I freeze | I don't know what to say
+  = calm 1, courage 0; tunde -1; +called
+  > You're still zooming in when it starts to ring.
+  # You wanted to be sure before you said anything, and that's how a careful person thinks. It took you nine seconds, and she called.
+--
+{called} -> dispatch
+-> walk
+
+== dispatch
+[sound calling]
+[music tense]
+> "911, what's the address of your emergency?"
+WOMAN afraid: Hi, um, there's a man on our street, and he's, I don't know, he's going up to all the houses.
+? It's on speaker, so they can hear you too. What do you do?
+* "Hi, I live across the street. It's a guy with a casserole dish." <minimize>
+  ~ he's only carrying a dish | it's a man with some food, that's all | I'm her neighbor, he's got a casserole | nobody's hurt, he's holding a dish
+  = calm 3, courage 1; +sent
+  > "Okay. And who's the man?" Colleen leans in. "Nobody knows who he is!" she says. So they're sending somebody.
+  # You made it sound as small as it is, and every word was true. But you know who he is, and you didn't tell them. All they've got now is a stranger with a dish.
+* "Hi, sorry, I know him, he's late for dinner." <inform>
+  ~ he's my friend, he's here for dinner | sorry, he's my guest | I know this man, he's coming to my house | I take the phone and explain that he's my friend
+  = calm 3, courage 3, candor 2; tunde +2
+  > "So you know him, and nobody needs help?" You say yes. They ask for your name and his. "Okay. Have a good night."
+  # They don't know anybody on your street. You're the only one who can tell them who he is, so that's all you had to say.
+* "Colleen, he didn't do anything." <confront>
+  ~ he hasn't done anything | he's walking, that's not a crime | tell them you made a mistake | leave him alone, he didn't do anything
+  = calm 1, courage 2; woman -2; +sent
+  WOMAN pleading: But I don't know that! I've never met him!
+  > "Ma'am? We're gonna have somebody drive by."
+  # That's true, and somebody had to say it. But she really doesn't know him, so all they heard is two people arguing. You do know him.
+* Reach over and hit the red button. <act>
+  ~ I hang up | end the call | I grab it and hang up on them | hit the red button
+  = courage 2, calm 1; woman -1; +sent, +hung
+  > It rings again right away. By the time you figure out how to answer it, they're already sending a car.
+  # It feels like that stops it. But when a 911 call gets cut off, they usually call back, or they send somebody to check.
+--
+
+== walk
+(wide)
+[music none]
+[show dish hand TUNDE]
+[TUNDE enter]
+SPARE TUNDE
+rude hurt: Whoa. Where's that coming from?
+huh confused: Huh?
+nice warm: I appreciate that, man. I'm good.
+ask confused: I mean, I don't know. You tell me.
+joke tired: Yeah. Ha.
+off confused: What's that got to do with anything?
+quiet neutral: You gonna say something?
+--
+{said_who} > Colleen's still looking at the picture when somebody comes up your front walk.
+{asked_her} WOMAN embarrassed: Well, how was I supposed to know that?
+{called & !sent} > She's still holding the phone when somebody comes up your front walk.
+{sent & !hung} > She's still on the phone with them when somebody comes up your front walk.
+{hung} > She's still looking at her phone when somebody comes up your front walk.
+{dish_scare} > Colleen's looking at the dish. She takes a step back.
+{lied} WOMAN afraid: That's him! Oh my god, that's him!
+{lied} > It's Tunde. He stops where he is, and he holds the dish out in front of him, so she can see both his hands.
+{lied} YOU: Colleen, that's my friend! I invited him!
+{!lied} TUNDE warm: You know your house is missing a number, right? It just says four! I've been up and down this street looking for forty-seven.
+{!lied} > Then he sees Colleen, and he sees the phone. He holds the dish out in front of him, so she can see both his hands.
+TUNDE calm: Good evening, ma'am.
+{!dish_scare} WOMAN embarrassed: Oh! Hi. Well, you can't be too careful these days, you know.
+{dish_scare} WOMAN embarrassed: Oh. So he was bringing it back.
+{sent} > The cops are still coming, and he doesn't know that yet.
+{!sent} ? He's holding that dish out with both hands, and Colleen's standing right there. What do you do?
+* Take the dish from him. "Here, let me get that, it's gotta be heavy." <act>
+  ~ I grab the dish | let me carry that | give me that, it's hot | I help him with the dish
+  = empathy 2, calm 1; tunde -1; +took_dish
+  [hide dish]
+  > He doesn't let go right away. Then he does, and now he doesn't know what to do with his hands. Colleen's looking at them.
+  # You'd do that for anybody. But he was holding it like that on purpose, so she could see his hands. Now there's nothing in them.
+* "Dude, it's freezing, get in here, the door's open." <comfort>
+  ~ come inside | come in, it's cold | go on in, I'll be right there | get in here before that gets cold
+  = perspective 3, empathy 2, calm 2; tunde +2; +inside
+  [TUNDE exit]
+  > He goes in. Colleen starts to say something to him, and there's nobody there to say it to.
+  [WOMAN exit]
+  # He was standing there with his arms out so she wouldn't get scared. You got him out of that first. You still owe him the rest of it.
+* "Tunde, this is Colleen, she lives across the street." <appease>
+  ~ let me introduce you two | colleen, meet tunde | this is my neighbor colleen | you two should meet
+  = calm 2, perspective 0; tunde -1, woman +1; +introduced
+  TUNDE warm: Nice to meet you, ma'am. That's rice. It's my mom's recipe.
+  WOMAN relieved: Oh, it smells wonderful! See, I wish I'd known.
+  # That's what you'd do with any two people. But she was about to call the police on him, and he's the one who had to be charming about it.
+* "Go ahead, Colleen, tell him what you told me." <confront>
+  ~ apologize to him | explain yourself to him | say it to him, colleen | tell him what you said
+  = courage 3, candor 1; woman -2, tunde -1; +made_her
+  WOMAN ashamed: I just said there was a man. That's all I said.
+  TUNDE tired: It's all right, ma'am. It's fine.
+  # She does owe him that. But he's the one who had to stand there with a hot dish and tell her it's fine.
+{!called} * "She was about to call the cops on you, just so you know." <honest>
+  ~ she thought you were a burglar | she nearly called 911 about you | I tell him exactly what happened | she wanted to call the cops on you
+  = candor 3, courage 2; tunde +1, woman -2; +told_early
+  > Nobody shakes hands.
+  TUNDE calm: Wow. Okay. Hi, Colleen.
+  # It's the truth, and he got it fast. He also had to hear it with her standing right there, looking at him.
+{called} * "She called the cops on you, but I told them not to come." <honest>
+  ~ she thought you were a burglar | she called 911 about you | I tell him exactly what happened | she called the police on you but it's handled
+  = candor 3, courage 2; tunde +1, woman -2; +told_early
+  > Nobody shakes hands.
+  TUNDE calm: Wow. Okay. Hi, Colleen.
+  # It's the truth, and he got it fast. He also had to hear it with her standing right there, looking at him.
+--
+{sent} ? A police car's on its way, and he's standing out front in the dark. What do you say?
+* "The cops are coming, take your hood off real quick." <fix>
+  ~ take the hood off | lose the hoodie | the police are coming, put your hood down | get your hood off, they're coming
+  = candor 2, notice 1; tunde -2, woman -1; +told_early, +hood
+  TUNDE cold: My hood.
+  [show dish floor]
+  > He has to put the dish down on your steps to do it.
+  [WOMAN exit]
+  # You were scared for him, and you said the first thing that might help. But now it's about what he's wearing. And he's still standing outside.
+* "The cops are coming. I'm staying out here with you." <stay>
+  ~ I'll stay with you | stand here with me, they're coming | stay right here by me | we'll wait for them together
+  = courage 2, candor 2; tunde +0, woman -1; +told_early, +waited_out
+  [show policecar outside]
+  > So you both stand under the porch light and wait for it. It comes by really slowly, with the window down. You wave, and Tunde doesn't move at all.
+  [hide policecar]
+  [WOMAN exit]
+  # You weren't going to let him do that by himself, and that counts. But your front door was right behind you, and it was open.
+* "She called the cops and they're coming, get inside." <honest>
+  ~ she called 911 and they're coming | get inside, the police are coming | I tell him the cops are coming | come in, the police are on their way
+  = candor 3, courage 3, perspective 2; tunde +2, woman -2; +told_early
+  TUNDE calm: Wow. Okay. Hi, Colleen.
+  [TUNDE exit]
+  > He goes inside. He doesn't run, and he doesn't put the dish down.
+  [WOMAN exit]
+  # That's an awful thing to say in front of her. He needed to know it right then, and he needed a door between him and the street.
+* "Dude, get in here, it's freezing, the door's open." <comfort>
+  ~ come inside | come in, it's cold | go on in, I'll be right there | get in here before that gets cold
+  = empathy 1, calm 2; tunde -1; +hid
+  [TUNDE exit]
+  > He goes in. Colleen looks at you, because she knows what you didn't say.
+  [WOMAN exit]
+  # Getting him inside was right. But a police car's about to come up your street, and he's going to find out about it by looking out your window.
+--
+
+== dish
+[set kitchen evening]
+[music tender]
+[show dish counter]
+(two TUNDE)
+{introduced} > Colleen says it was so nice to meet him, and she goes home. He keeps smiling until your door's closed.
+{made_her} > Colleen goes home without saying good night. It takes Tunde a minute to take his coat off.
+{inside} > He's already found the kitchen by the time you come in, and he's looking for a spoon.
+{took_dish} > Colleen goes home. You put the dish down, and Tunde puts his hands in his pockets, and then he takes them out again.
+{told_early & !sent} > Colleen goes home fast. In your kitchen, neither of you says anything for a minute.
+{hood} > He's got his hood down. He leaves it like that all night, even by the window, where it's cold.
+{waited_out} > You were both out there for eleven minutes. Neither of you can feel your fingers.
+{!introduced} TUNDE warm: So that's jollof. My mom says you can't give somebody their dish back empty, so I had to cook.
+{introduced} TUNDE tired: So that's jollof. I guess she knows that already.
+{hid} [show policecar outside]
+{hid} > A police car goes by outside, really slowly, with its window down. He watches it go all the way past.
+{hid} TUNDE cold: Is that for me?
+{hid} > You don't have to say anything. He can see your face.
+{hid} [hide policecar]
+{sent & !hid & !waited_out} [show policecar outside]
+{sent & !hid & !waited_out} > A police car goes by outside, really slowly. You both stop talking till it's gone.
+{sent & !hid & !waited_out} [hide policecar]
+{did_table_six} TUNDE amused: First your uncle, and now your neighbor. You know some people, man.
+{far_tunde} > You two haven't been that great lately. Tonight was supposed to help.
+TUNDE calm: Okay, so what'd she say I was doing?
+?key Tunde just asked you what she said he was doing. What do you tell him?
+* "That you were picking a house to rob. I'm sorry, man." <apologize>
+  ~ she thought you were a burglar, I'm so sorry | I'm sorry, she said you were gonna rob somebody | I feel terrible, she thought you were a thief | she said you were a robber, I'm so embarrassed
+  = candor 2, empathy 1; tunde -1; +left_out
+  TUNDE warm: Nah, don't even worry about it, it's cool. Which drawer are the spoons in?
+  > So now he's the one making you feel better. You never get to the part about the picture.
+  # You told him the ugly part, and you meant the sorry. But there are fourteen comments under a picture of him, and right now you're the only one in this kitchen who knows that.
+* "That you were picking a house to rob. You're up on the app." <honest>
+  ~ they posted a picture of you | she said you were gonna rob a house and put it on the app | she put your picture on the neighborhood app | your picture's up and everybody's commenting
+  = candor 3, courage 3, perspective 2; tunde +3; +told
+  TUNDE cold: There's a picture of me.
+  YOU: Yeah. It's got like fourteen comments.
+  > He puts the spoon down. He looks at the wall for a while.
+  TUNDE amused: Do I look good, at least?
+  TUNDE thoughtful: Let's eat first. Wait, fourteen? Damn.
+  # That's all of it, and the picture's the part that's still going on. Now he isn't the only person on this street who doesn't know.
+* "That you walked by twice, and you were looking at all the houses." <minimize>
+  ~ she said you went up and down the street | she saw you looking at houses | that you kept walking by | she just thought you looked lost
+  = calm 1, candor 1; tunde -1; +left_out, +soft
+  TUNDE annoyed: I was looking for yours!
+  > "I know," you say. You don't tell him what the comments say, or that there are comments. You get the plates out.
+  # Those were her words, pretty much. But you left out what she thought he was doing it for, and you left out the picture. He's going to run into both.
+* "You want all of it, or the short version?" <ask>
+  ~ do you really wanna know | how much do you wanna hear | it's pretty bad, you want all of it | I don't even wanna say it
+  = candor 2, perspective 2; tunde +0; +dodged
+  TUNDE annoyed: I'm asking you, man. What'd she say?
+  > So you tell him. The house to rob, the picture, the fourteen comments, all of it.
+  # It sounds like you're leaving it up to him. But he'd just asked you, and now he had to ask you twice.
+--
+
+{told_early & !sent & !left_out} -> bars
+{made_her & !left_out} -> bars
+
+== replies
+{told} [show phone hand TUNDE]
+{told} > After dinner he holds out his hand for your phone.
+{dodged} [show phone hand TUNDE]
+{dodged} > Over dinner he holds out his hand for your phone.
+{left_out} [show phone table]
+{left_out} > Your phone's on the table between you, and it lights up. It's his picture. Under it somebody wrote, "Did they catch him?"
+{left_out} TUNDE cold: Is that me?
+{left_out} [show phone hand TUNDE]
+{left_out} > You give him the phone.
+{told} > He reads all the comments. He laughs at one of them, and he doesn't laugh at the rest.
+{dodged} > He reads all the comments, and then he goes back up to the top and looks at the picture again.
+{left_out & !soft} > He reads every single comment, really slowly. He gets to the end, and he looks at you.
+{soft} > He reads every single comment, really slowly. "Walked by twice, huh," he says.
+{!left_out} > There's a new one. It says, "Did they catch him?"
+{introduced} > The next one's from Colleen. "It's okay everyone!! I met him and he's very nice!!"
+{made_her} > The next one's from Colleen. "I was only trying to help," it says. It's got twenty-two hearts.
+{called & !introduced & !made_her} > The next one says, "Colleen already called 911, thank god for Colleen."
+TUNDE tired: Can you tell them something? Just don't put my name on there.
+[show phone hand]
+? He gives you your phone back. There's a box at the bottom where you can write something. What do you do?
+* Write, "That's Tunde. He works in sales, and he made me jollof." <praise-person>
+  ~ I tell them his name and what he does | I write who he is and that he cooked for me | I tell them what a great guy he is | I introduce him to everybody
+  = candor 1, empathy 1; tunde -2; +named
+  TUNDE cold: I said don't put my name on there.
+  > You take it down. Eleven people already saw it.
+  # You were trying to make them see a person, and that's a nice idea. He only asked you for one thing, though.
+* Write, "That's my friend. He was bringing my dish back." <inform>
+  ~ I write that he was my guest and they were wrong | I post the facts | I tell them who he is without his name | I write that he's my friend and he was looking for my house
+  = courage 3, candor 2, perspective 2; tunde +2; +answered
+  > You show it to him, and he nods, and you post it. Nobody comments for a while. Then the one about robbing a house disappears.
+  TUNDE thoughtful: Okay. Yeah. Leave it like that.
+  # It's short, it's true, and his name's not in it. That's all he asked you for.
+* Write, "Colleen took this picture. She should be ashamed of herself." <confront>
+  ~ I tell everybody what colleen did | I write a long post about what she did | I explain why this was wrong to all of them | I give them a piece of my mind
+  = courage 2, candor 1; tunde -1; +long_post
+  > By nine o'clock there are thirty-one comments. Nine of them are about parking.
+  TUNDE tired: Man, I just wanted to give you your dish back.
+  # It's true, and somebody should tell her. But now the whole neighborhood's arguing under his picture, and he's still got to walk out to his car.
+* Don't write anything yet. "What do you want me to put?" <ask>
+  ~ what should I say | do you want to tell me what to write | how do you want me to say it | you tell me what to put
+  = perspective 2, limits 2, courage 1; tunde +1; +caption, +answered
+  {!left_out} TUNDE thoughtful: Don't put my name, just say I'm your dinner guest. And say the rice was really good.
+  {!left_out} > You type exactly that.
+  {left_out} TUNDE cold: Put whatever you want. Just don't put my name.
+  # He'd pretty much told you already. But it's his picture, and it doesn't hurt to check.
+--
+{left_out} -> office
+{told & answered & !sent & !introduced} -> crooked
+-> corner
+
+== bars
+> You're halfway through dinner when somebody knocks.
+[sound knock]
+[set porch night]
+[WOMAN enter]
+[show dish hand WOMAN]
+> It's Colleen. She's still in her bathrobe, and she's holding a pan with foil on it.
+WOMAN embarrassed: I took it down. The picture. And I made lemon bars.
+WOMAN pleading: Is he still here? I feel awful. I just wanna give him a hug.
+> You look back. In the kitchen, Tunde's shaking his head at you.
+? Colleen's at your door with a pan of lemon bars, asking to see Tunde. What do you say?
+* "Come on in. He's right here." <invite>
+  ~ sure, come say hi | you can tell him yourself | come in, it's freezing | he'd like that
+  = empathy 1, courage 1; tunde -2, woman +2; +let_her_in
+  TUNDE warm: Hey, no, it's all right. It happens.
+  > She hugs him for a really long time. He's still got his fork in his hand.
+  # She meant it, and it's good that she came over. But you saw him shake his head, and then he spent ten minutes making Colleen feel better.
+* "He's eating. I'll tell him you came by." <boundary>
+  ~ not tonight, Colleen | he's having dinner, I'll pass it on | thanks, I'll give them to him | now's not a good time
+  = limits 3, perspective 3, courage 1; tunde +2, woman -1; +kept_her_out, +answered
+  WOMAN hurt: Oh. Okay. Well, tell him they're lemon.
+  > Tunde eats two of them standing up. "They're good," he says. "I hate that they're good."
+  # It was kind of rude, and she'd walked all the way over in her bathrobe. But he'd already been polite to her once tonight, and he told you no.
+* "Hang on, let me ask him." <ask>
+  ~ let me see if he wants to talk | Tunde, it's Colleen | do you wanna talk to her | I'll go check with him
+  = perspective 2, limits 2, courage 1; tunde +0; +door_ask, +answered
+  TUNDE calm: No, I'm good. Tell her thanks for the bars.
+  > She's standing right there, so you don't have to tell her.
+  # That's polite, and it's up to him. But he'd already told you with his head, and now he had to say it so she could hear it.
+* "There were fourteen comments under that picture, Colleen." <confront>
+  ~ do you know what they wrote about him | you should've seen what people said | this isn't about lemon bars | you can't fix this with dessert
+  = candor 3, courage 1; tunde -1, woman -2; +told_her_off
+  WOMAN crying: I know. I read them. I feel sick about it.
+  [show dish hand]
+  > So now she's crying on your porch, and you're holding the pan. In the kitchen Tunde's stopped eating.
+  # She should know that number. But he just wanted to have dinner, and now he's sitting there listening to her cry about him.
+--
+{told & answered & !introduced} -> crooked
+-> corner
+
+== crooked
+[set porch morning]
+[music hopeful]
+> On Saturday Tunde shows up with a seven for your house, and he puts it up himself.
+{caption} > Your comment has nineteen likes now. One of them's from Colleen.
+{!caption & !kept_her_out & !door_ask} > The picture's gone. Nobody ever said who took it down, and nobody ever said sorry.
+{kept_her_out} [show dish hand TUNDE]
+{kept_her_out} > He's got Colleen's pan with him, and there's rice in it. "You can't give it back empty," he says. "I don't make the rules."
+{door_ask} > He brought Colleen's pan back, too. He washed it. He leaves it on her steps, and he doesn't knock.
+[TUNDE hips]
+TUNDE amused: It's kinda crooked, but you know what, leave it. That's how I'll know it's yours.
+{lied} LATER: Colleen comes out to get her paper, and she sees him up on your ladder. Last time she yelled. This time she waves. It takes him a second, and then he waves back.
+{!lied} LATER: Colleen comes out to get her paper, and she sees him up on your ladder. She waves. It takes him a second, and then he waves back.
+END He put the number up himself
+
+== corner
+[set porch night]
+> It's late when he leaves. You walk him all the way out to his car, and you both know why.
+{sent} > The police car's parked at the end of your street with its lights off. Neither of you says anything about it.
+{long_post} > It's up to forty comments. Somebody wants to know if he's still at your house.
+{named} > Somebody already found his page from work. "He seems so nice," they wrote.
+{hood} > It's freezing, and he's still got his hood down.
+{took_dish} [show dish hand TUNDE]
+{took_dish} > You told him to keep the dish, so he's got something to carry. Neither of you says that's why.
+{introduced} > Colleen waves at him from her window. He waves back, because what else is he gonna do?
+{let_her_in} > Colleen waves at him from her window. He waves back, because what else is he gonna do?
+{told_her_off} > Colleen's kitchen light is still on. Her pan's on your counter, and nobody's touched it.
+{kept_her_out} [show dish hand TUNDE]
+{kept_her_out} > You gave him the rest of the lemon bars. He's holding the pan with both hands.
+{door_ask} [show dish hand TUNDE]
+{door_ask} > You gave him the rest of the lemon bars. He's holding the pan with both hands.
+{!told} TUNDE thoughtful: Next time just tell me, man. Like, if I ask you, just tell me.
+TUNDE warm: Go back inside, you're letting all the heat out!
+LATER: The next time he comes over, he parks at the corner and calls you, and he stays in the car till you come out, so nobody sees him walking around by himself. He does it every time. You never talk about it.
+END He waits in the car now
+
+== office
+[set porch night]
+{answered} > You did fix it, on the app. But he found out from your phone, and not from you.
+{!answered} > He found out from your phone, and not from you. He doesn't bring it up again.
+{hid} > That's two things tonight you didn't tell him.
+> He leaves pretty early. He says dinner was great.
+TUNDE neutral: All right, good night. Fix that number.
+LATER: You ask him over two more times. The first time he's busy. The second time he goes, "Nah, let's do it at my place. I don't love your street."
+END He doesn't come to the house anymore

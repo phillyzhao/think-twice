@@ -1,0 +1,114 @@
+? "And how can I help you today?" she says. You've got a real person. What do you say first?
+1 ~ I'm calling about a denied claim for my son's broken wrist. | I got a bill for $2,340 and I don't know why it wasn't covered. | What does "service does not match patient information" mean? | my sons claim got denied | Can you see why it was denied? | grab the letter and read her the claim number | Hi Yvonne. My son broke his wrist in September, and you guys turned down the bill. I just want to know what's wrong so it can get fixed. | My son broke his wrist in September and you denied the claim. I need to know why. | hey so u guys denied my kids claim | Hi. Sorry to bother you, I just have a question about a bill. | The letter says service doesn't match patient information. What doesn't match? | Read the claim number off the letter, slowly. | Thank you so much for picking up. I've got a bill for twenty-three hundred and forty dollars for my son's wrist, and the letter doesn't make any sense to anybody. | I got a bill for my son's wrist and I want to know why it was denied. | I've got the letter and the claim number here, can I read you what it says? | hi ya the claim got denied idk why | you guys denied my claim | why won't you pay for his wrist | i have a question about a letter i got
+2 ~ what was your name again | can i have your name | who am i talking to
+3 ~ Before anything, if we get cut off, can you call me back? | Can I give you a callback number first, in case we get disconnected? | Before we start, can you give me a number to call back if we get cut off? | can you call me back if we get cut off | let me give you my number | what if the call drops
+4 ~ i've been on hold for an hour | this is the third time i've called
+CLERK amused: No, I'm real, hon.
+~ Wow, a human. I was starting to think you were a myth. | wow, a real person | are you a robot | oh my god, a human
+CLERK amused: Oh, no. We've got it in here, too.
+~ I tell her the hold music is now my son's ringtone. | that hold music is terrible | i hate that song | please change the music
+CLERK warm: Well, thank you, hon. That's nice of you. So what's going on today?
+~ Hi Yvonne, how are you doing today? Long day, I bet. | Hi Yvonne, I know this isn't your fault, I could just really use some help. | how are you today | hi yvonne, how's your day | i know this isn't your fault
+CLERK neutral: I can't send you to anybody till I know what it's about.
+~ Honestly I just want to talk to your supervisor. | let me talk to a supervisor | get me your manager | transfer me to your boss
+CLERK nervous: Oh. I just have to make sure I've got it right.
+~ Why did you ask for the birthday twice? | why'd you ask for his birthday again | is something wrong with the birthday | why did it get quiet
+* You get a pen. "Hello?" she says. "Are you still there?"
+~ I put her on speaker and grab a pen. | get a pen and paper | put her on speaker | get ready to take notes
+CLERK neutral: I'll try not to, hon. What's it about?
+~ I've been on hold almost an hour and been cut off twice, so please don't lose me. | please don't cut me off | don't lose me again | i keep getting cut off
+
+? "I'm not able to discuss the reason," she says. What do you say?
+1 ~ Then who can tell me? | Can I talk to a supervisor? | ok then who can | Then who can? Please put me through to them. | ok who can then | Then can you transfer me to somebody who is able to? | Who can discuss it? | who can tell me then | let me talk to a manager | can you transfer me
+2 ~ Can you read me what's on your screen? | I understand that's not up to you. I just need to know what to fix, so what are you allowed to tell me? | Oh. Okay. Is there anything you can tell me? | Can you read me what's on your screen, and I'll check it against the bill? | Yvonne, I get that there are rules. But that's my kid's wrist and two thousand three hundred and forty dollars, so what exactly are you allowed to say? | I know it's not you making the rules. What can you do? | Okay. Can you tell me exactly what's on your screen, even if you can't explain it? | what can you tell me | read me your screen | what are you allowed to say
+3 ~ Is there a code next to the denial? | is there a code | what's the denial code | what code does it say
+4 ~ Can you just cough if it's something I did? | can you give me a hint | cough if i'm right | say nothing if it's a typo
+CLERK neutral: You can always do that, hon. You'd need the form.
+~ I'd like to file an appeal. | i want to appeal | how do i appeal this | i'm gonna fight this
+CLERK nervous: Um. I'm really not able to say, hon.
+~ What information doesn't match? | Is something off about his birthday? You asked me twice. | what doesn't match | is it his birthday | which part is wrong | is it a typo
+* You write down "Yvonne" and the time. You can hear her waiting.
+~ write down her name and the time of the call | Get a pen and write down her name and the time. | I take a deep breath and write down her name and the time. | write down her name | take notes | take a deep breath
+CLERK tired: I understand, hon. I don't make the rules.
+~ Oh, awesome. Is it a secret? | That's ridiculous. You denied it and you can't say why? | r u serious. ive been on hold an hr | that's ridiculous | are you serious | this makes no sense | why not
+CAL shocked: Wait, no! We waited like an HOUR!
+~ That's totally fine, thanks anyway, bye. | ok thanks, bye | never mind then | hang up | forget it
+CLERK warm: Well, thank you. Not everybody's this nice about it.
+~ I understand you've got rules, and I appreciate you trying. | i know you're doing your job | i get it, thanks for trying | i know it's not up to you
+
+? She's about to end the call. What do you ask her?
+1 ~ which wrist does it say | what does it say under service | what did the hospital say he broke
+2 ~ Can you read me the birthday you have? | wait whats the bday u got | What birthday do you have for him? | Yes, actually. You asked me for his birthday twice, so is that the one that's red? Because I've got it right here on the card. | Can you tell me what birthday you have on file for him? | what's his birthday on there | read me his date of birth | is it the birthday that's wrong
+3 ~ What's the member number you've got? | what's the member number on there | read me the member number | is the member id right
+4 ~ how long do i have to appeal | i want to appeal it | when's the deadline for an appeal
+5 ~ i'll just pay it | fine, i'll do the payments
+CLERK thoughtful: I can't do all of them at once, hon. I can only answer what you ask me.
+~ Can you tell me which info you have on file for him? | Don't go yet. Can we go through each thing and you just tell me if it matches what you've got? | Before you go, can you read me the name, member number, birthday and service you have? | If I give you each one, can you just tell me yes or no if it matches? | I know you're trying. Is there anything you're allowed to repeat back to me? | Let's go through them one at a time, and you tell me if they match what you have. | I ask her to read my own information back to me since it's my information. | can we go through all of it | read me everything you have | tell me if each one matches | Wait, before you go, can you read me what you have for name, member number, birthday and service and I'll tell you which one's wrong
+* You read it to her, really slowly. When you get to the birthday, she stops typing.
+~ read her his name, member number and birthday one by one and ask her to stop me | Put the bill down and read her his birthday again, one number at a time. | I read her the name, number, birthday and service, really slowly. | read her all his info again | say his name and birthday again | read everything off the card
+CLERK neutral: That depends on what's wrong with it, hon.
+~ Before you go, what do I need to do to get this fixed? | how do i fix this | what do i need to do | what should i do now
+CLERK nervous: I can't point you to anything. I can answer a question, though.
+~ I know you're doing your best, is there anything you can point me to? | can you help me at all | is there anything you can do | what would you do
+CLERK neutral: It doesn't give me that till the end, hon.
+~ Can I get a reference number? | can i get a reference number | what's my case number | is there a number for this call
+CLERK neutral: I'm still here, hon.
+~ wait dont hang up | Um, sorry, one more thing, if that's okay? | wait dont hang up pls | wait | don't hang up | hold on, one more thing
+CLERK neutral: That's about a ninety-minute wait right now.
+~ Can I speak to your supervisor? | let me talk to your supervisor | get me a manager | can i talk to your boss | is there a supervisor i can talk to
+CLERK amused: Ha. I wish I could, hon.
+~ Yeah, you can pay my $2,340. | you can pay my bill | yeah, give me two thousand dollars | can you just make it go away
+CLERK tired: I can't tell you what's wrong with it. I'm sorry.
+~ Don't hang up. You said something's wrong and I'm not leaving till I know what. | tell me what's wrong | i'm not hanging up till you tell me | what's wrong with the claim
+CLERK confused: Sorry, hon, are you asking about the payment plan?
+~ Why is it the same price either way? | why's it the same price | is there a discount if i pay now | does the payment plan save me money
+CLERK neutral: Okay. And what did you want to do about the bill, hon?
+~ No, that's everything, thanks for your help. | no, that's everything | no, that's all, thanks | i'm good, thank you
+
+? She's not allowed to help you, and she just did, on a recorded line. What do you say?
+1 ~ Thank you so much, Yvonne. | Got it. I'll call the hospital. You're the best. | thank u!! | You have no idea how much that helps. I'll have the hospital send it in again with the right birthday. Thank you for bearing with us. | Got it. Thank you, Yvonne. | tysm ur a legend | Okay. Thank you. | It's insane you have to sneak that to me. Thank you. | Yvonne, you just saved me three more phone calls and that same song for another hour. I won't say you told me anything. | Thank you so much, Yvonne, you really helped me. | omg ty ur the best | thank you | thank you so much | you're amazing, yvonne
+2 ~ that's why you asked twice | you were giving me a hint | so it was the birthday the whole time
+3 ~ thanks for nothing lol | well, you were no help, wink wink | too bad you couldn't help me
+4 ~ can i talk to your manager and say something nice | i'm gonna leave you a great review | who's your supervisor, you deserve a raise
+CLERK amused: I don't know what you're talking about, hon.
+~ I didn't hear a thing. Have a great day. | Thank you. I didn't hear anything, I'll just have the hospital resubmit it. | i didn't hear anything | this never happened | i won't tell anybody | your secret's safe
+CLERK neutral: Four, four, seven, one, K. Like a kite.
+~ Thanks. Can you repeat that reference number? | can you say that number again | what was the reference number | repeat that please
+* You write it down. Cal leans over to look. "Nineteen ELEVEN," he says.
+~ write the reference number on the bill and circle it | Write "4471K, March 3rd 1911, resubmit" on the back of the bill. | I write 4471K on the bill and circle it. | write the number down | write it on the bill | circle the number
+CLERK neutral: It's usually a couple weeks. I'd call them soon, but I'm not able to advise you.
+~ Do you know how long it takes once they resend it? | How long does the hospital have to send it again? | How long do they have to send it in again? | how long will that take | when will it be fixed | is there a deadline
+CLERK amused: Well, he sounds very young for his age.
+~ So he's a hundred and something. He looks great. | he looks great for a hundred | he's holding up really well | i guess he's older than me
+CLERK warm: Well, that's really nice of you, hon. Thank you.
+~ I hope somebody's nice to you today. You deserve it. | You're a good person, I hope your day gets better. | have a great day | i hope your day gets better | you're a good person
+CLERK neutral: I can put that in the notes for you.
+~ I'll call the hospital right now. Can you note on the file that they're resubmitting? | can you make a note | put that on my file | can you write down that i'm calling the hospital
+CLERK nervous: I can't tell you what to say to them. You could just tell them what I read you.
+~ What do I tell the hospital exactly? | what do i tell the hospital | what do i say to them | who do i ask for at the hospital
+CLERK neutral: That came from the hospital, hon. I'm just reading it.
+~ So you're telling me you guys messed up his birthday, great job. | so you guys got it wrong | you messed up his birthday | how do you mess that up
+
+? She says it really fast, and she's about to hang up. What do you say?
+1 ~ No, sorry. Thank you. | sorry i was rude
+2 ~ What was that reference number again? | repeat the reference number back to her | Can you write a note about today and give me the reference number? | Wait, don't hang up, I need the reference number for this call. The last two apparently never happened, so I'd like this one to exist. | Wait, before you go, can I get a reference number for this call? | can i get a reference number | what's the number for this call | is there a confirmation number
+3 ~ what's your last name | how do i get you again if i call back | can i ask for you next time
+4 ~ are you working tomorrow | when can i call you back | what time do you start tomorrow
+CLERK neutral: I put one in. I can't promise the next person's gonna see it.
+~ Wait, can you put a note about this call? | Real quick before you go. Can you make sure there's a note this time, with today's date, since the other two calls aren't in there? | Yes. Can you make a note that the birthday is wrong and that I called today? | can you write a note | make sure you write this down | put it in the notes
+CLERK tired: That'd be up to the hospital.
+~ How long do I have to get it resubmitted? | Is there a deadline for the hospital to send it back in? | how long do they have | is there a deadline | when does it have to be sent in
+CLERK neutral: That's between you and the hospital. I only see our side.
+~ Can you stop the bill from going to collections? | wait what abt the bill do i pay it | do i pay the bill | what about the bill | will it go to collections
+CLERK tired: I wish.
+~ Yeah, can you delete that hold song? | can you change the hold music | get rid of that song | fix the hold music
+CLERK tired: I don't know. If it cuts off, sometimes it doesn't save.
+~ Yes. Why is there no record of my other two calls? | Why is there nothing about my other calls? | where are my other calls | why isn't there a record | i called two times already
+CAL amused: I KNOW. I'm telling everybody.
+~ Write down 1911 really big and hold it up for Cal. | show cal | nineteen eleven, cal | look at cal
+CLERK neutral: You'd call them. They're not gonna call you.
+~ Do I call the hospital or do they call you? | who calls the hospital | do i call them | what happens now
+CLERK cold: It's ninety minutes for a supervisor. Did you want to hold?
+~ I talk over her and ask for a supervisor. | i want a supervisor | let me talk to your manager | get me somebody else
+CLERK neutral: Okay. So you've got everything you need for the hospital, then?
+~ No, that's it. Thank you so much. | ty bye | No, that's everything. Thank you for your help. | nope ur good. thx | You've been really kind. Thank you, Yvonne. | No, go ahead, I'm done. | No, but thank you, you've been really kind. | no, thank you | that's it, thanks | nope, all good

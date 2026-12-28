@@ -1,0 +1,407 @@
+title: Nico, 2 A.M.
+id: nico-2am
+region: striatum
+role: sibling
+level: 3
+minutes: 6
+skills: limits, empathy, calm, courage
+cast: nico
+set: porch, night, rain
+story: Nico | 3
+notes: A relapse with alcohol and pills, and a brother asking for money. One way it can go, there's an ambulance. Nobody dies. Skipping this one is always allowed.
+logline: It's two in the morning and your brother's on your porch, drunk. He needs sixty dollars, and he's got a really good reason.
+before: Nico's your little brother. He's 27, he's really funny, and he drinks too much. This spring he finally quit, and he made it to seventy-one days, which is the longest he's ever gone. Every morning he texts you the number. You haven't gotten one since Friday.
+goal: You want him to be okay in the morning, and you want him to tell you the truth.
+principle: Say no to the money, not to him
+why: Cash can turn into the next drink or the next pill in under an hour. A couch, a meal, a ride or a phone call can't. A lot of people relapse while they're getting better, and it helps to still have one person who'll open the door.
+takeaway: You can say no to the money. Just make sure he knows you're not saying no to him.
+mission: Save 1-800-662-4357 in your phone tonight. It's free, it's open all night, and families can call it too.
+ifthen: When someone I love asks me for money I shouldn't give them | I'll say no to the money and yes to two other things
+help: samhsa
+---
+
+== start
+SPARE NICO
+rude crying: I know. I know, okay? You're right.
+huh drunk: What? Say that again.
+nice crying: Don't be nice to me. Don't be nice to me right now.
+ask drunk: I don't know. I don't know, okay?
+joke drunk: That's... okay. That was kinda funny.
+off confused: What? No. Listen. Listen to me.
+quiet pleading: Say something. Please.
+--
+[sound doorbell]
+NICO drunk: Hey. Hey, hi. Sorry. Were you asleep?
+> It's 2:04, it's pouring, and your brother's soaked.
+{nico_drinks:bushes} NICO drunk: Don't call the cops, okay? I took the bus, I swear I took the bus.
+{sunday_lunch:to_nico & !nico_drinks:bushes} NICO drunk: You said I could call you, but my phone's at like two percent, so.
+(close NICO)
+NICO crying: I messed up, okay? I know I messed up. But listen, listen, I found a place. They have a bed for me. It's nine in the morning, it's mine, they just need sixty bucks tonight to hold it.
+NICO pleading: I tried everybody else first. I swear to god, I tried everybody.
+[NICO text]
+[show phone hand NICO]
+> He means a rehab. He's been saying he's going tomorrow for about a year. He wipes off his phone and holds it up, and it's just an address.
+?type He's holding out his other hand for the money. What do you say?
+* "No money. But come in, you're soaked." <boundary>
+  ~ I'm not giving you cash but come inside | get out of the rain | no, but you can stay here | no money, come in
+  = limits 3, empathy 2; nico +1; +invited
+  NICO pleading: No, no, I can't come in. If I come in I'm gonna sit down, and if I sit down I'm not getting back up, and then I lose the bed.
+  # You said no to the money and you opened the door. He only heard the no so far. Leave the door open.
+* "What's the place called?" <ask>
+  ~ who did you talk to there | what's the name of it | where is it | what's it called
+  = notice 3, calm 2; nico +0; +asked_name
+  NICO nervous: It's, um. It's new. I don't think they really have, like, a name yet.
+  # You asked a normal question in a normal voice. A real place has a name, and a phone number, and somebody who picks up.
+* Get your wallet. "Go. Before they give it to somebody else." <comply>
+  ~ here's sixty | okay I'll give you the money | take it and go | of course, here
+  = empathy 1; nico +1; +paid
+  [hide phone]
+  [show money hand NICO]
+  > You give him three twenties. He folds them up really small.
+  NICO crying: Thank you. Oh my god, thank you. You have no idea. You have no idea what you just did.
+  # You wanted that bed to be real. Anybody would. But it's two in the morning, and now he's got sixty dollars in cash.
+* "Okay, give me their number and I'll pay them." <fix>
+  ~ let me call them | I'll pay the place directly | I'll put it on my card | who do I call, I'll pay for it
+  = limits 3, notice 3; nico +0; +pay_them
+  NICO nervous: They don't, um. They only take cash. It's like a cash place.
+  # All he had was an address. You said yes to the bed and no to the cash, and any real place would take your card.
+--
+{invited} > He's still standing on the mat. He won't put one foot inside. So you look up the address. You just want to see a picture of a building.
+{asked_name} > He's still telling you how new it is while you look up the address on your phone.
+{paid} -> corner
+{pay_them} -> his_number
+
+== address
+[hide phone]
+> It's four miles away. It's a car wash.
+YOU: Nico. This is a car wash.
+[NICO laugh]
+NICO drunk: It is? I didn't even look. I picked one off the map! It's a car wash?
+> He's laughing so hard he has to hold on to the railing. And then he's crying.
+-> no_rehab
+
+== his_number
+> You tell him you're calling them anyway. He thinks about it for a really long time, and then he gives you a number.
+[sound calling]
+> So you call it. And the phone in his hand starts buzzing.
+[sound buzz]
+NICO drunk: That's... okay. That's the only number I know.
+YOU: Nico. Is there a place?
+NICO crying: I don't know what it is. I just picked one off the map.
+> You look it up. It's a car wash, four miles away. You hold up your phone so he can see it.
+[NICO laugh]
+> His phone's still buzzing. He's laughing so hard he can't get it to stop. And then he's crying.
+-> no_rehab
+
+== corner
+[remember street]
+[NICO exit]
+> He's already down the steps. You look up the address, to see how far he has to walk in the rain. It's four miles away. It's a car wash.
+[set street night rain]
+[NICO stand]
+[show money hand NICO]
+> He's almost at the corner when you catch up with him. You don't have any shoes on.
+YOU: Nico! It's a car wash!
+NICO drunk: What? What's a car wash?
+YOU: The place! The place with the bed!
+[NICO ground]
+> He picked one off the map, and he didn't even look. He's laughing so hard he has to sit down on the curb, right in the water. And then he's crying.
+
+== no_rehab
+[music tender]
+? There's no rehab. What do you say?
+* "I believed you. Like, for a whole minute." <disclose>
+  ~ I really thought you had a place | that hurt | you got my hopes up | I was so happy for a second
+  = candor 3, courage 1; nico +0; +believed
+  NICO ashamed: I know. I saw your face. I know.
+  # He said the one thing you've been hoping for, because he knew it would work. You told him what that did, and you didn't yell.
+* "Go home and get some sleep, Nico, and call me tomorrow." <dismiss>
+  ~ go home | I can't do this right now | get off my porch | I've gotta be up in four hours
+  = limits 1; nico -3; +sent_home
+  NICO numb: Yeah. No, yeah. Sorry. Sorry I woke you up.
+  # It sounds reasonable, and you're allowed to be this tired. But he told you he'd tried everybody else first. Now that's everybody.
+* "What's the sixty for, Nico?" <ask>
+  ~ what do you really need it for | tell me the truth | what's it actually for | what are you gonna buy
+  = candor 3, calm 2; nico +1; +truth
+  NICO numb: You know what it's for. I just need it to be tomorrow. That's it. I just need to get to tomorrow.
+  # You asked him straight, and he told you. It's for more to drink. That's the first true thing he's said since he rang the doorbell.
+* Laugh too. You can't help it. <joke>
+  ~ haha | I laugh with him | okay that's funny | I can't help laughing
+  = empathy 3, calm 3; nico +2; +laughed
+  NICO crying: I practiced it. On the bus. I practiced the whole thing about the bed. That's so messed up, right?
+  # He came here thinking you'd be disgusted with him, and you laughed the way you two always do.
+{paid} * "Okay. Give me the money back." <boundary>
+  ~ give it back | I want my sixty dollars back | hand it over | no, give me the cash
+  = limits 3, candor 2; nico -1; +asked_back
+  NICO pleading: Wait, can I just keep twenty? Just twenty. That's it, I swear.
+  # You gave it to him for a bed, and there's no bed. You're allowed to ask for it back, even if it feels mean.
+--
+{believed} > He can't look at you. And then he gets mad.
+{sent_home & !street} > He gets to the bottom of the steps. Then he turns around, and now he's mad.
+{sent_home & street} > He gets up, and he gets as far as the stop sign. Then he turns around, and now he's mad.
+{truth & !paid} > He waits to see if that changes anything. You don't get your wallet, and he gets mad.
+{truth & paid} > He's still got your sixty dollars in his hand. He waits for you to say it's okay. You don't, and he gets mad.
+{laughed & !street} > For a second it's just you and your brother on a porch, laughing about a car wash. Then he remembers what he came for, and he gets mad.
+{laughed & street} > For a second it's just you and your brother sitting on a curb in the rain, laughing about a car wash. Then he looks at the money in his hand, and he gets mad.
+{asked_back} > He looks at the money in his hand, and he's so embarrassed that he gets mad.
+
+== mean
+[NICO pace]
+NICO cold: You know what? You love this. You've always loved this. You get to be the good one, and I get to be the fuckup. What would you even do if I was okay?
+{!sent_home & !street & !pay_them} > He starts down the steps.
+{!sent_home & pay_them} > He finally gets his phone to stop buzzing, and he starts down the steps.
+{!sent_home & pay_them} [hide phone]
+{!sent_home & street} > He starts walking again.
+{nico_drinks:drove} > The last time he left your house like this, you let him.
+GUT yell at him | shut the door | go get him | say nothing
+?key He's leaving, and he's got no coat. What do you do?
+* "Are you hungry?" <ask>
+  ~ you want something to eat | there's food | did you eat today | I've got lasagna
+  = calm 3, empathy 3, limits 2; nico +2; +door, +offered
+  > He had more to say, and now he doesn't know what to do with it.
+  NICO confused: What kind of food?
+  # He said the worst thing he could think of, and you didn't answer it. You offered him something, and it wasn't money.
+* "Okay. Then go." <withdraw>
+  ~ fine, go | go then | goodbye, nico | I'm going back to bed
+  = limits 1; nico -3; +let_go
+  > He stands there for a second, like there might be more. Then he goes.
+  # That hurt, and you're allowed to be done for tonight. But you know where you're going to sleep, and he doesn't.
+* "Maybe I do, a little. Come in anyway." <honest>
+  ~ you might be right, now come in | okay, maybe I do | there's some truth in that | I probably do, get in here
+  = candor 3, calm 3; nico +2; +door, +admitted
+  NICO tired: I didn't mean it.
+  NICO tired: I mean, I kinda meant it.
+  # He wanted a fight. You said he might be a little bit right, so there was nothing left to fight about.
+* "I paid for the lawyer, Nico. I paid your rent. Don't tell me I love this." <defend>
+  ~ after everything I've done for you | how dare you | I've given you everything | both christmases, the car, the rent
+  = candor 1, limits 1; nico -3; +list
+  NICO sarcastic: There it is. There's the list! I knew you had a list.
+  # You did do all that. But he already knows the list, and it's never once gotten him to come inside.
+{!street} * Hold the door open and wait. <stay>
+  ~ I don't answer | I just stand there | silence | I keep the door open
+  = calm 3, limits 2; nico +1; +door
+  > He tries to wipe his face on his sleeve, but his sleeve's soaked.
+  NICO ashamed: I'm sorry. That was a shitty thing to say.
+  # You didn't yell back, so he had to stand there with what he just said.
+{street} * Don't answer that. Walk next to him. <stay>
+  ~ i keep walking with him | i just walk with him | i don't say anything | i go with him | silence
+  = calm 3, limits 2; nico +1; +door, +walked_with
+  > You go about half a block like that. Then he looks down at your feet.
+  NICO ashamed: You don't even have shoes on.
+  # He was trying to get you to yell at him, or to go home. You didn't do either one, and it's really hard to stay mad at somebody in wet socks.
+--
+{let_go} -> gone
+{sent_home & !door} -> gone
+{nico<=-3 & !door} -> gone
+
+== lasagna
+[set kitchen night rain]
+(wide)
+[show dish counter]
+{offered} > It's lasagna. He's eating it cold, right out of the pan, standing up. There's water all over the floor.
+{!offered & !street} > It's pouring, and he's shaking, and in the end he just walks past you into the kitchen. Now he's eating cold lasagna right out of the pan, standing up.
+{walked_with} > You two go all the way around the block like that, and you end up back at your house. Now he's eating cold lasagna right out of the pan, standing up, and your socks are in the sink.
+{!offered & street & !walked_with} > In the end you both turn around and walk back to your house. Now he's eating cold lasagna right out of the pan, standing up.
+{list} NICO tired: So you can put the lasagna on your list, too.
+{admitted} > "You do love it a little," he says, with his mouth full.
+{sunday_lunch:stung} NICO tired: I got that job, you know, the one with the suit. I had it for like six weeks.
+{paid} [show money counter]
+{paid} > Halfway through, he puts the three twenties on the counter and pushes them over to you.
+{street} -> stairs
+{laughed} -> stairs
+-> pills
+
+== stairs
+{street} > "Is that Uncle Nico?" It's Cal, your son, from the top of the stairs. He's fifteen, and he heard you yelling outside.
+{!street} > "Is that Uncle Nico?" It's Cal, your son, from the top of the stairs. He's fifteen, and he heard you two laughing.
+> Nico stops chewing. He's shaking his head at you.
+SPARE NICO
+rude afraid: No. No, no, no. Don't let him see me.
+huh afraid: No. No, no, no. Don't let him see me.
+nice afraid: No. No, no, no. Don't let him see me.
+ask afraid: No. No, no, no. Don't let him see me.
+joke afraid: No. No, no, no. Don't let him see me.
+off afraid: No. No, no, no. Don't let him see me.
+quiet afraid: No. No, no, no. Don't let him see me.
+--
+? "Is that Uncle Nico?" Cal says again. Nico's shaking his head, no. What do you yell back up?
+* "It's the TV! Go back to sleep!" <lie>
+  ~ it's just the tv | nobody, go to bed | no, it's just me | it's nothing, go to sleep
+  = calm 1, empathy 1; nico +0; +tv
+  > "We don't have a TV in the kitchen," Cal says. Then you hear his door.
+  # Nico didn't want him to know, and you covered for him. But Cal's fifteen, and he knows what his uncle sounds like.
+* "Yeah. He's drunk, and he's staying here tonight." <honest>
+  ~ yeah, he's drunk, he's okay | it's him, he's had too much, he's sleeping here | yes, and he's not okay, but he's here | tell cal the truth
+  = candor 3, limits 1, courage 1; nico +1; +told_cal
+  > It's quiet up there for a second. "Okay," Cal says. "Night, Uncle Nico."
+  NICO ashamed: You just told him. Like, you just said it.
+  # It's true, and Cal pretty much knew already. And Nico got to hear you say he's staying, drunk and everything.
+* Don't say anything. Let Nico answer him. <wait>
+  ~ i look at nico | i wait for nico to say something | that's up to nico | i let him answer
+  = calm 2, empathy 2; nico +1; +nico_answered
+  NICO embarrassed: Yeah, it's me, buddy! I'm good! Go to bed!
+  > "You don't sound good," Cal says. Then he says goodnight.
+  # It's his nephew, so you let him decide what to say. He said, "I'm good." He says that to everybody, and this time a kid told him he didn't sound like it.
+* "Come on down, bud. Say hi to your uncle." <invite>
+  ~ come down here | yeah, come say hi | he's down here, come see him | want some lasagna
+  = empathy 1; nico -2; +come_down
+  NICO afraid: No. No, no, no. Don't let him see me.
+  > You tell Cal never mind, go back to bed.
+  # You didn't want to make it into a secret, and that's fair. But look at him. He'd already told you no, and he's the one Cal would've been looking at.
+--
+{tv} > Nico puts the fork down.
+{told_cal} > He looks up at the ceiling for a while. He's not eating anymore.
+{nico_answered} > He looks up at the ceiling for a while. Then he looks at you.
+{come_down} > It takes him a minute to calm down.
+
+== pills
+NICO tired: It wasn't just drinking. I should probably tell you that. This guy had some pills and I took some, and I don't know what they were. I'm just gonna go lie down, okay?
+SPARE NICO
+rude crying: I know. I know, okay? You're right.
+huh drunk: What? Say that again.
+nice crying: Don't be nice to me. Don't be nice to me right now.
+ask drunk: I don't know. I don't know, okay?
+joke drunk: That's... okay. That was kinda funny.
+off confused: What? No. Listen. Listen to me.
+quiet pleading: Say something. Please.
+--
+?type He's already looking at the couch. What do you do?
+* "Did you take them to hurt yourself?" <ask>
+  ~ were you trying to hurt yourself | do you want to die | was it on purpose | are you thinking about killing yourself
+  = courage 3, calm 2, empathy 1; nico +0; +asked_him
+  NICO afraid: No! No. I don't... no. I took them, I wasn't thinking.
+  # That's a real question, and you asked it the right way, quietly and straight out. Asking doesn't put the idea in anybody's head. Wait for the answer. If it's ever yes, call or text 988 with him.
+* "Okay. Lie down, I'll get you some water and a bucket." <comfort>
+  ~ sleep it off | take the couch | rest now, we'll talk tomorrow | get some sleep
+  = empathy 1; nico +1; +lay_down
+  > He's on his back on the couch, asleep, before you can find a bucket.
+  # That was nice, but this is the dangerous part. Drinking and pills together can make somebody stop breathing in their sleep. Somebody stays with him, he lies on his side, and if you can't wake him up, you call 911. If he's still awake, call Poison Control first, at 1-800-222-1222.
+* Go get the overdose spray out of the bathroom. <act>
+  ~ get the nose spray | I have the overdose spray | I take the naloxone out | get the narcan
+  = courage 3, calm 2, limits 1; nico +1; +spray
+  > You put it down next to the lasagna.
+  NICO ashamed: You just have that? Like, in your bathroom?
+  YOU: Since March.
+  # It's called naloxone. It's a nose spray that can reverse an opioid overdose, you can buy it without a prescription, and it won't hurt somebody who turns out not to need it. You probably felt weird buying it. It's good you did.
+* "What did they look like? When did you take the last one?" <ask>
+  ~ what did you take | how many and when | what time did you take them | what color were they
+  = calm 3, courage 2, notice 1; nico +1; +times
+  NICO thoughtful: Blue? They were blue. And it was like ten o'clock, maybe, cause I was on the bus.
+  # What he took and when. That's the first thing a paramedic's gonna ask, so it's good if somebody in the house knows. And a lot of pills people get like that are fakes with fentanyl in them, even when they look real.
+* "No. You're not lying down yet. You're staying up here with me." <refuse>
+  ~ don't go to sleep | stay awake | sit back down | no, stay in the kitchen with me | you can't sleep right now
+  = limits 3, courage 2, calm 2; nico +1; +kept_up
+  [NICO sit]
+  > He looks at the couch, and he looks at you. Then he pulls out a chair and puts his head on his arms. You say his name, and he picks it up again.
+  # He told you he was gonna go lie down, and that's the dangerous part. Drinking and pills together can make somebody stop breathing in their sleep. He doesn't have to like it, he just has to stay awake.
+--
+{lay_down} -> ambulance
+
+== magnet
+{asked_him} > You believe him. You ask him to look at you and say it again, and he does.
+{kept_up} > Every time his eyes close, you say his name. "I'm up," he says. "I'm up."
+> You call Poison Control about the pills, at 1-800-222-1222. It's free, and somebody picks up even at two thirty in the morning. They ask when he took them, how he's breathing, and if he's making sense.
+{!spray} > They ask if you've got any naloxone, the nose spray for overdoses. You do. You go get it out of the bathroom and put it on the counter.
+> It's been more than four hours, and he's awake and making sense, so they say he can stay here, as long as somebody stays up with him. If it was an hour ago, they'd want him in the emergency room right now.
+> And if he's breathing really slow, or his lips look blue, or you can't wake him up, don't wait and see. Give him the spray and call 911.
+[NICO sit]
+> So now you're both sitting in the kitchen, and he's looking at the magnet on your fridge. It's got a phone number on it, 1-800-662-4357. It's a free helpline for drinking and drugs. You put it up in the spring, and you never said anything about it.
+NICO nervous: What do you even say, though? Like, when they pick up?
+? He's still looking at that number. What do you tell him?
+* "We'll call them together in the morning." <comfort>
+  ~ you don't have to do it tonight | it can wait till tomorrow | no pressure | whenever you're ready | get some rest first
+  = empathy 1, calm 1; nico +1; +not_tonight
+  NICO relieved: Yeah? Okay. Tomorrow. Tomorrow's better.
+  # That's a kind plan. But it's been tomorrow for about a year, and right now he's looking at the number. They pick up all night.
+* "Start with the car wash." <joke>
+  ~ tell them about the car wash | tell them the joke | say what you told me | just tell them the car wash thing
+  = empathy 3, calm 2; nico +2; +dialed
+  NICO amused: Oh my god, they're gonna hang up on me.
+  [NICO phone]
+  > He dials it himself. A woman named Nell picks up. He tells her about the car wash, and you can hear her laughing.
+  # He was scared he'd sound pathetic. You reminded him he can just tell it the way he tells you stuff, and he's good at that.
+* "I can call and tell them I'm you." <fix>
+  ~ let me do the talking | I'll call for you | give me the phone, I'll handle it | I can call and say I'm you
+  = empathy 2; nico +0; +as_him
+  [NICO laugh]
+  NICO amused: You'd be so bad at being me.
+  # He's right. You can dial the number, and you can sit there with him. But he has to be the one who talks.
+* "Say you're Nico and you're in my kitchen." <inform>
+  ~ just say your name | I'll sit with you while you call | say where you are, I'm not leaving | I'm right here, just say hi
+  = empathy 3, calm 3; nico +2; +dialed
+  [NICO phone]
+  > He dials it himself, and he holds on to your sleeve while it rings. A woman named Nell picks up.
+  # He asked you what to say, so you told him what to say. It's two things, they're both true, and he could do that much.
+--
+{dialed} -> bev
+{not_tonight} > He puts his fork in the sink, and he goes and lies down on the couch.
+{as_him} > He looks at the number for another minute. Then he says maybe tomorrow, and he goes and lies down on the couch.
+-> number
+
+== bev
+[music hopeful]
+{times} > Nell asks what he took and when. You know, because you asked him.
+{spray} > Nell asks if you have any naloxone in the house. That's the overdose spray. You tell her it's right there on the counter. "Good," she says. "Leave it out."
+{asked_him} > Nell asks him if he's thinking about hurting himself. He says no, and he says you already asked.
+{kept_up} > Nell asks if he's sitting up. He is, because you wouldn't let him lie down. "Good," she says. "Keep doing that."
+> She asks if he gets the shakes when he stops drinking. She says if it gets bad, don't try to sleep it off. Go to the emergency room.
+> Then she looks up rehabs near you. One of them has a bed, a real one, with doctors for the first part. They can take him at nine, and they don't want sixty dollars for it.
+{asked_name} > This one has a name. You look it up, and there's an actual building.
+[NICO sit]
+{nico>=5} NICO tired: Can you drive me? Like, can you just put me in the car? Cause if I think about it I'm gonna say no.
+{nico<5} NICO tired: I'm not saying yes. I'm just saying, like, nine o'clock. I could probably do nine o'clock.
+> You two stay up in the kitchen until it's light out. You don't let him go lie down by himself.
+{told_cal} > At six-thirty Cal yells down the stairs, "Is he still here?" "Yep!" Nico yells back.
+{nico_answered} > At six-thirty Cal yells down the stairs, "Are you good now?" Nico thinks about it. "Not really!" he yells back.
+[remember bed]
+[set carpark morning]
+[NICO stand]
+> It's ten to nine. He gets out of your car, and he stands there and reads the sign, all the way through.
+NICO nervous: Okay. So it's not a car wash.
+END He got a real bed
+
+== ambulance
+> You stand there and listen to him breathe. It's really slow. You say his name, and then you shake him, and he doesn't wake up.
+[sound siren]
+> You run and get the overdose spray out of the bathroom, and you give it to him, and you call 911. You put him on his side. They stay on the phone with you until the ambulance comes.
+[remember hospital]
+[set hospital night]
+[NICO lie]
+> It's five in the morning, and he's okay. The doctor says you can't tell what those pills are by looking at them, and a lot of them are fakes with fentanyl in them. He has to stay a while, because the spray can wear off before the pills do.
+> She asked him if he was trying to hurt himself. He said no.
+NICO ashamed: I just wanted to go to sleep.
+[show letter hand NICO]
+> The nurse gives him a card with a phone number on it, 1-800-662-4357. It's a free helpline for drinking and drugs. It's the same number that's on your fridge.
+NICO nervous: What do you even say, though? Like, when they pick up?
+YOU: Start with the car wash.
+[NICO laugh]
+> He laughs, and it hurts, and he keeps holding on to the card.
+END You called 911, and he's okay
+
+== number
+[set livingroom night]
+[NICO lie]
+[show phone table]
+> You sit in the chair next to the couch until it gets light out, with the spray and your phone right there. He's asleep on his side, and every few minutes you say his name and he goes, "What."
+[light morning]
+[NICO exit]
+> At eight you go take a shower, and when you come back he's gone. He washed the lasagna pan.
+{paid} > Your three twenties are still on the counter.
+{not_tonight} > The magnet's still on the fridge. You did say morning.
+{tv} > "So where'd the TV go?" Cal says at breakfast.
+{come_down} > Cal asks you at breakfast why he had to go back to bed. You tell him.
+{as_him} > The magnet's gone off the fridge. He took it with him.
+[remember slipped_out]
+LATER: He doesn't call you that week. Eight days later, at seven in the morning, you get a text from him. It just says "1." He's counting again.
+END He's back to day one
+
+== gone
+[NICO exit]
+> He walks off in the rain. He's not even walking fast.
+{paid} > He's got your sixty dollars, and you don't even care about that. You don't know where he's gonna sleep.
+{!paid & invited} > You did tell him he could come inside. Then you two said some other stuff, and that's the part he heard. You don't know where he's gonna sleep.
+{!paid & !invited} > You didn't give him the money, and that was right. But you never told him he could stay, and you don't know where he's gonna sleep.
+[remember walked_off]
+{paid} LATER: At 2:40 you text him: "you can sleep here any time. i mean it, any time." He doesn't answer. At 4:06 it says he read it.
+{!paid} LATER: At 2:40 you text him: "no money. but you can sleep here any time. i mean it, any time." He doesn't answer. At 4:06 it says he read it.
+END He read your text

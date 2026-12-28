@@ -1,0 +1,366 @@
+title: You Said Maybe
+id: you-said-maybe
+region: broca
+role: parent
+level: 1
+minutes: 6
+skills: limits, candor, calm, empathy
+cast: dot, clerk(Kevin: young apron)
+set: store, day
+notes: none
+logline: Your daughter just told the guy at the pet store that you're here to buy her hamster. You never said yes.
+before: Dot's your daughter, and she's seven. She's been asking for a hamster for two weeks. You don't want one, because last year she begged you for a fish, and you've been the one feeding it ever since. You haven't exactly told her no. And now you're out of fish food.
+goal: You want to get out of here without a hamster, and you want her to be able to trust what you say.
+caution: Threatening to take something away might stop the crying. But it usually isn't the best way to say no. What works better is a clear, boring no, letting her be sad about it, and not changing your mind because she's loud. You can still go there if you want to.
+strict: You lean strict, so you might get embarrassed and snap at her to make it stop. She's not being bad. She really thought she was getting a hamster.
+easy: You lean easygoing, so the hard part comes when she starts crying. You're allowed to feel terrible and still say no.
+away: You lean hands-off, so you might hope this goes away by itself. It won't. She already named him.
+steady: You'd normally just tell her. The trick here is owning the "maybe" without turning it into a yes.
+principle: Say no when you mean no, and maybe when you mean maybe
+why: Kids hear "maybe" as "yes, later." If a no can turn into a yes when she cries, then crying is worth trying every time. A calm no that stays a no is a lot easier on her than five maybes. And when you really don't know yet, you can say that, and say when you will.
+takeaway: "Maybe" got you ten minutes of quiet. It cost her two weeks of believing it.
+mission: The next time you're about to say "maybe" and you mean "no," say "no." If it really is a maybe, say when you'll know.
+ifthen: When I catch myself saying "maybe" to make a kid stop asking | I'll say what I really think right then
+---
+
+== start
+SPARE DOT
+rude hurt: That's mean! You're being mean to me!
+huh confused: What? Is that a yes?
+nice hopeful: Okay. Does that mean yes?
+ask confused: I don't know. You're the grown-up.
+joke suspicious: Is that a joke, or is that a no?
+off confused: That's not what I asked you.
+quiet suspicious: You're thinking of a way to say no.
+--
+(wide)
+[show cages back]
+[DOT armsup]
+DOT excited: Hi! We're here to get my hamster. His name's gonna be Mr. Business.
+CLERK happy: Oh, awesome! Do you guys have a cage and everything?
+[DOT stand]
+DOT proud: {Parent} said I could!
+> What you said was "maybe." You said it on Tuesday, on Thursday, and in the car just now.
+{style_strict} > That's not even like you. You were tired, and you wanted her to drop it.
+{style_easy} > You say it a lot. It's easier than watching her face.
+{style_away} > To be honest, you weren't really listening on Thursday.
+{style_steady} > You were gonna sit down and really talk to her about it this weekend.
+? She just told the guy at the counter you're buying her a hamster. What do you say?
+* "Yeah, I told her maybe, so that one's on me." <own>
+  ~ sorry, that's my fault | I should've been clearer | my bad, I said maybe | I'm the one who said maybe
+  = candor 2, empathy 1; dot +0; +onme, ^away
+  CLERK nervous: So, um, is that a yes?
+  DOT excited: Yes!
+  # That was honest, and you didn't put it on her. But nobody in there heard a no. The guy didn't, and she really didn't.
+* "Okay, let's go look at them first." <appease>
+  ~ we can look, but we're not buying | let's go see them | just looking today | okay, go look
+  = empathy 1, limits 0; dot +1; +looked, ^easy
+  > She runs over to the cages.
+  DOT excited: That one! The brown one! He's looking right at me!
+  # Everybody's happy for about a minute. But now he's not just an idea. He's brown, and he looked at her.
+* "Well, I said maybe, Dot." <defend>
+  ~ I never said yes | maybe isn't yes | that's not what I said | I said we'd see
+  = candor 2, limits 1; dot -1; +literal, ^strict
+  DOT confused: Yeah. And then we came to the pet store!
+  # That's what you said, word for word. But when you're seven, "maybe" plus "pet store" is a yes.
+* "Nope, we're just here for fish food." <refuse>
+  ~ no, sorry, we're not getting a hamster | we're actually here for fish food | the answer's no, and I should have said that | we're not getting one, I'm sorry I said maybe | no hamster, honey
+  = candor 3, limits 3; dot -1; +clear, ^steady
+  DOT shocked: What? But you SAID!
+  # You could've said it nicer, and it's going to be a rough five minutes. But that's the first time in two weeks anybody told her no.
+* "Okay, so how much is one of those?" <ask>
+  ~ how much is it | what does a cage cost | is it expensive | see how much they are
+  = calm 1, candor 0; dot +0; +price
+  CLERK neutral: So the hamster's twenty, but with the cage and the food and everything, you're looking at like a hundred and forty.
+  DOT excited: That's not even that much!
+  # You were hoping the price would say no for you. She has no idea what a hundred and forty dollars is.
+--
+{onme} > The guy's still not sure. He gets out a little box anyway, the kind with holes in it.
+{looked} > The guy comes over with a little box, the kind with holes in it.
+{clear} > The guy puts one can of fish food on the counter, really slowly.
+{price} > She's trying to find a hundred and forty dollars in her pockets.
+{literal} > The guy looks at you, and then he looks at her.
+{!clear} YOU: We're not getting one, Dot.
+{!clear} DOT shocked: But you SAID!
+DOT angry: You said maybe three TIMES! That's a yes!
+
+== cry
+[DOT cry]
+> She starts crying, and she's really loud. When Dot gets like this, it usually takes about five minutes. A woman with a cat carrier turns around to look.
+CLERK nervous: I could maybe do ten percent off?
+GUT buy it | get out of there | tell her to stop | hug her
+?key She's sobbing, people are looking, and the guy just offered you a discount. What do you do?
+* "It's a no, and it's my fault, and I'm sorry." <apologize>
+  ~ I'm sorry, I should've told you no | this is on me, baby | I know you're sad, and it's my fault | let's go outside and talk about it
+  = candor 3, empathy 2, limits 2; dot +1; +sorry
+  DOT furious: Then FIX it! If it's your fault, you have to FIX it!
+  YOU: I can't fix this one.
+  > She cries all the way to the car, and then she cries in the car.
+  # That's all true, and there weren't any excuses in it. You always tell her that if you break something, you fix it, so now that's what she wants. You can't fix this one, and you said that, too.
+* "Okay, fine. But you're feeding him every day." <appease>
+  ~ fine, we can get the hamster | alright, but he's your responsibility | okay, but you have to take care of him | deal, but you're cleaning the cage
+  = empathy 2, limits 1; dot +2; +caved, ^easy
+  [DOT jump]
+  DOT excited: Really? Thank you thank you thank you!
+  > She stops crying so fast that it's kind of scary.
+  # It came with a rule, so it kind of felt like a decision. She said the same thing about the fish, though.
+* "Stop it, or you're never getting a pet." <escalate>
+  ~ stop crying or we're leaving | keep it up and you lose the tablet | that's it, no more pet store | one more sound and you're grounded
+  = limits 1, empathy 0; dot -3; +threat, ^strict
+  > She tries to stop. She's holding her breath, and her shoulders keep shaking.
+  # People were staring, and it did get quieter. But she wasn't doing it to be bad. She was sad, and now she's sad and scared.
+* "You can cry, I've got like all day." <boundary>
+  ~ I know you're sad, and the answer's still no | it's okay to cry, it's still no | I get it, you're so disappointed, but no | you can be sad, we're still not getting him | cry as long as you want
+  = limits 3, calm 3, empathy 2; dot +1; +held, ^steady
+  DOT furious: I'm gonna cry for a hundred HOURS!
+  YOU: Okay.
+  > You sit down on the floor next to her. It's about four minutes.
+  DOT crying: But I already made him a bed!
+  YOU: You did? What's it made of?
+  DOT crying: Socks!
+  # It sounds a little cold, and then you sat down on the floor of a pet store. She's allowed to cry about it. It's still no.
+* "Maybe for your birthday." <deflect>
+  ~ we'll see about Christmas | maybe when you're older | let's think about it | we'll talk about it later
+  = empathy 2, limits 0; dot +0; +again, ^away
+  DOT suspicious: Is that a real maybe or a no maybe?
+  > The guy at the counter looks at you like he wants to know too.
+  # You did it again. And she's figured out that you've got two kinds.
+--
+{caved} -> hamster
+
+== car
+[set car day]
+[DOT sit]
+{threat} > You're driving home with one can of fish food. She hasn't said anything since the store. She's looking out the window.
+{held} > You're driving home with one can of fish food. Her face is all red. She took one of her socks off, and she's looking at it.
+{sorry} > You're driving home. You forgot the fish food.
+{again} > You're driving home with one can of fish food. She's counting on her fingers how long it is till her birthday.
+DOT sad: When you say maybe, what does it mean?
+{style_strict} DOT confused: Cause you usually just say no.
+{style_easy} DOT confused: Cause you say it about everything.
+{style_away} DOT sad: Cause on Thursday you didn't even look up.
+{style_steady} DOT confused: Cause you always tell me the real answer.
+{bedtime_round_four:promise} DOT nervous: Is that paper you signed a maybe, too?
+?type "When you say maybe, what does it mean?" she says. What do you tell her?
+* "It means I haven't decided yet." <defend>
+  ~ it means I need to think about it | it means maybe | it means I don't know | it means it could be yes or no
+  = candor 1, calm 1; dot -1; +undecided, ^easy
+  DOT annoyed: But you said it like six times.
+  # That's what it's supposed to mean. But you decided on day one, and she figured that out before you said it.
+* "It means I'm scared you'll be mad at me." <disclose>
+  ~ I don't like it when you're mad at me | it means I didn't want you to cry | I hate saying no to you | I didn't want to make you sad
+  = candor 2, courage 2; dot +0; +scaredmad
+  DOT angry: But I AM mad at you.
+  # That's a hard thing to say to your own kid, and it's true. But she asked you what the word means, and she still doesn't know.
+* "I mean, this time it meant no." <honest>
+  ~ it meant no | it means no | it kinda means no | honestly, most of the time it's a no | probably not | it means no but I'm being a chicken
+  = candor 3, repair 2, courage 1; dot +2; +truth, ^steady
+  DOT thoughtful: So you should just say no then.
+  YOU: Yeah. You're right. I'm going to try.
+  # That's kind of embarrassing to say out loud. But she thought she just didn't understand it, and now she knows it wasn't her.
+* "It means please stop asking me." <escalate>
+  ~ it means please stop asking | it means drop it | it means quit bugging me | it means I'm tired | it means don't ask again
+  = candor 2, calm 0; dot -2; +stopasking, ^strict
+  DOT cold: Okay.
+  # It's honest, you've got to give yourself that. But what she learned is not to ask you for things.
+* "I don't know, what do you want for lunch?" <deflect>
+  ~ let's talk about something else | hey, look at that dog | I don't know, honey | what should we have for lunch
+  = calm 1, candor 0; dot -1; +lunch, ^away
+  DOT sad: Never mind.
+  # It was a really good question, and it was kind of hard, so you changed the subject. She noticed.
+--
+{truth} > She says "no" to herself a couple of times, like she's trying it out.
+{undecided} > She starts counting them on her fingers. Tuesday, Thursday, today.
+{scaredmad} > She stays mad for about two more miles.
+{lunch} > You get her a grilled cheese. She takes one bite, and that's it.
+{stopasking} > You go two whole miles before anybody says anything.
+
+== cookie
+[set kitchen evening]
+[DOT stand]
+> Same day, 5:50. Dinner's in ten minutes. She didn't really eat lunch, and now she's got the cookie jar open.
+DOT hopeful: Can I have a cookie?
+? She's got her hand on the cookie jar, and dinner's in ten minutes. What do you say?
+* "No, not before dinner." <refuse>
+  ~ no, dinner's in ten minutes | no, not till after dinner | not now, you can have one after | no, after we eat | no cookies before dinner
+  = limits 3, candor 3; dot +0; +nocookie, ^steady
+  DOT neutral: Okay.
+  > She closes the jar. That was it. It took four seconds.
+  # That was a real no, and nobody died. She's hungry, and dinner's in ten minutes, so she'll make it.
+* "Sure, but just one." <comply>
+  ~ sure, one | yeah, okay, you can have one | fine, but only one | sure, a little one | okay, but eat your dinner
+  = limits 3, candor 3; dot +1; +onecookie, ^easy
+  DOT happy: Two?
+  YOU: One.
+  > She takes one. She doesn't even argue.
+  # She didn't eat lunch, and it's a cookie. It was a real yes, and it had a number in it, and it stayed that way.
+* "After dinner, if you eat your broccoli." <boundary>
+  ~ eat your vegetables first | only if you finish your dinner | if you eat all your dinner | you have to earn it
+  = limits 2, candor 1; dot -1; +bargain
+  DOT suspicious: How much broccoli?
+  > It takes a while. You end up at four pieces, and one of them's really small.
+  # A lot of parents say this one, and it's a real answer. But now it's a deal, so she gets to argue about it, and she's really good at that part.
+* "Ask me again in like ten minutes." <deflect>
+  ~ we'll see | I don't know, maybe | ask me in a minute | let me think about it | maybe after dinner
+  = calm 1, limits 0; dot -1; +putoff, ^away
+  > She stands there and looks at the clock on the stove.
+  DOT hopeful: Is it ten minutes now?
+  # It's got a time in it, so that's something. But it's not a yes and it's not a no, and you already knew which one it was.
+* "Like, do you ever stop asking for stuff?" <blame>
+  ~ why are you always asking for something | what is it with you today | enough, get out of the kitchen | stop asking for things
+  = candor 1, limits 0; dot -2; +stopasking, ^strict
+  [DOT headdown]
+  DOT sad: Sorry.
+  > She puts the lid back on really quietly.
+  # You're so tired of being asked for stuff today. But asking is what you want her to do. It's better than finding crumbs in her bed.
+--
+{stopasking} -> grandma
+{threat} -> grandma
+{again} -> maybe
+{putoff} -> grandma
+
+== sleepover
+[set kidroom night]
+[DOT lie]
+{onecookie} > 8:05. She ate all her dinner, too. You've got your hand on the light switch.
+{nocookie} > 8:05. She had two plates of dinner. You've got your hand on the light switch.
+{bargain} > 8:05. She ate four pieces of broccoli, and she counted them out loud. You've got your hand on the light switch.
+DOT hopeful: Can I sleep over at Nora's on Friday?
+> Nora's her best friend. You haven't asked Nora's mom about it. You don't even know if they're home.
+? "Can I sleep over at Nora's on Friday?" she says. What do you say?
+* "Yeah, okay." <comply>
+  ~ sure, you can go | okay, yes | of course | yes, sounds fun
+  = limits 1; dot +2; +saidyes, ^easy
+  DOT excited: Okay! I'm gonna pack!
+  # It's a yes, it's really clear, and she's so happy. You just don't know yet if it's true.
+* "No, not this time." <refuse>
+  ~ no, not this time | not on Friday | no sleepovers | no, sorry
+  = limits 2; dot -1; +saidno, ^strict
+  DOT sad: Okay.
+  # She didn't even argue. But you don't really mean no. You just didn't want to say the other word.
+* "I'll ask Nora's mom, and I'll let you know." <inform>
+  ~ let me check with her mom | I'll find out | I have to ask her mom first | I'll call nora's mom
+  = candor 3, limits 1, repair 2; dot +1; +letyouknow, ^steady
+  DOT suspicious: That's a maybe.
+  YOU: Yeah. But I'm calling her tonight, and I'll tell you at breakfast.
+  # You don't know yet, so you told her what you're going to do about it. She had to push you a little to find out when, though.
+* "It's a maybe, but like a real one." <honest>
+  ~ maybe, I really don't know yet | I don't know yet, I'll tell you tomorrow | it could be yes or no, I'll find out | this one's a real maybe | I'll tell you at breakfast
+  = candor 3, limits 2, repair 2; dot +2; +realmaybe, ^steady
+  DOT suspicious: For real like when?
+  YOU: Breakfast tomorrow.
+  # You've been trying not to say that word all day, and this time it's true. You don't know yet, so that's what you said. And you told her when.
+* "Wait, what did Nora's mom say?" <ask>
+  ~ did nora's mom say it's okay | does her mom know | who invited you | did you ask nora's mom
+  = notice 2, candor 2, calm 1; dot +1; +askedmom, ^steady
+  DOT embarrassed: She doesn't know about it yet.
+  YOU: Then I don't know yet, either. I'll tell you at breakfast.
+  # It's a good thing you asked. It got you to the same place, and she had to say the embarrassing part first.
+--
+{saidno} -> grandma
+{saidyes} -> packed
+{!truth} -> just_in_case
+
+== breakfast
+[set kitchen morning]
+[music hopeful]
+[DOT stand]
+{realmaybe} > It's breakfast. You called Nora's mom last night. Dot's been up since six.
+{letyouknow} > It's breakfast. You called Nora's mom last night. Dot's been up since six.
+{askedmom} > It's breakfast. You called Nora's mom last night, and that's the first she'd heard of it. Dot's been up since six.
+DOT nervous: So is it yes or no?
+YOU: It's yes. But you guys have to be in bed by eight-thirty.
+DOT thoughtful: Okay. That's fair.
+LATER: That night she asks you if she can paint her room. You say maybe, and you'll know by Thursday. She goes and writes THURSDAY on the calendar.
+END Your maybe means maybe now
+
+== just_in_case
+[set kitchen morning]
+[show bag floor]
+[DOT stand]
+> It's breakfast. She's got her pillow, her toothbrush and four stuffed animals in a garbage bag.
+DOT happy: Okay, I'm ready!
+YOU: I haven't told you yet.
+{realmaybe} DOT confused: You said maybe, though.
+{letyouknow} DOT confused: But it's breakfast.
+{askedmom} DOT confused: But it's breakfast.
+LATER: It turns out to be a yes, so she never finds out what the other kind of maybe is. On Sunday you say maybe about the pool. Ten minutes later she's at the front door with a towel.
+END She packs when you say maybe
+
+== maybe
+[set store day]
+[DOT stand]
+[show cages back]
+> Two weeks later you're back for more fish food. Dot goes right up to the counter.
+[CLERK stand]
+DOT proud: {Parent} said maybe for my birthday. And my birthday's on Friday.
+CLERK amused: Oh, hey. Is it a real maybe this time?
+> She already told her whole class. His name's still Mr. Business.
+LATER: You don't get the hamster, and she cries at the counter again, and the guy offers you ten percent off again. That night you order the fish food online.
+END She heard a yes
+
+== packed
+[set kidroom evening]
+[show bag bed]
+[DOT stand]
+{saidyes} > It's Friday. You said yes, so she's got her pillow, her toothbrush and four stuffed animals in a garbage bag.
+DOT happy: Okay, I'm ready!
+> Nobody's called Nora's mom. Nora's not even home this weekend.
+LATER: She cries about it, and you feel terrible, and you tell her maybe next weekend. You hear yourself say it.
+END Nora's not even home
+
+== grandma
+[set kitchen day]
+[show cages table]
+[DOT stand]
+> The next Sunday, Dot's Grandma Gloria flies in to visit. By lunch there's a cage on the kitchen table.
+DOT happy: Grandma Gloria got me Mr. Business! I asked her, and she said yes!
+{threat} > You ask her why she didn't ask you first. She says cause you said never.
+{saidno} > You ask her why she didn't ask you first. She says cause you just say no now.
+{putoff & !threat} > You ask her why she didn't ask you first. She says you always say in ten minutes.
+{stopasking & !threat} > You ask her why she didn't ask you first. She says she didn't want to bug you.
+LATER: Gloria flies home on Tuesday. On Wednesday Dot's on the phone with her, behind the couch, whispering. The only word you can hear is "drums."
+END She asked somebody else
+
+== hamster
+[set kitchen night]
+[show cages counter]
+> Three weeks later. It's 11:40 at night. Mr. Business has a wheel, and the wheel squeaks, and it turns out hamsters are up all night.
+> Dot fed him for the first four days. You've been doing it since then.
+[DOT enter]
+DOT tired: Can you make him stop?
+? She's the one who wanted him, and it's almost midnight. What do you say?
+* "I'll just put him in the bathroom, so go back to bed." <appease>
+  ~ I'll take care of it | don't worry about it, go to sleep | I'll handle it | okay, I'll fix it
+  = empathy 2, limits 0; dot +1; +bathroom, ^easy
+  DOT tired: Okay. Night.
+  # It's late, and you just want everybody to sleep. But now you've got a fish and a hamster.
+* "He's going back to the store tomorrow." <escalate>
+  ~ I knew this would happen | that's it, we're returning him | you never take care of anything | I told you so
+  = limits 1, empathy 0; dot -3; +goodbye, ^strict
+  [DOT cry]
+  DOT crying: No! You can't take him back! He knows me!
+  # You're so tired, and she did promise. But she already lost him once at that counter, and then you said yes.
+* "Yeah, I should've said no at the store." <own>
+  ~ this is my fault | I shouldn't have bought him | I knew this was a mistake | that's on me, I said yes
+  = candor 2, courage 1; dot -2; +shouldve
+  DOT hurt: But he's right there. He can hear you.
+  # You're probably right, and it's honest. But she didn't come downstairs to talk about the store, and now she thinks you don't like him.
+* "You and me are cleaning that cage every Saturday." <boundary>
+  ~ from now on it's your job, and I'll help you | we're making a schedule | you're going to help me take care of him | every Saturday we clean it together
+  = limits 3, candor 2, empathy 1; dot +1; +schedule, ^steady
+  DOT annoyed: Every Saturday?
+  YOU: Every single one.
+  # It doesn't fix the wheel, and it's a weird thing to say at midnight. But you've been feeding him for two weeks, and this is a rule you really mean.
+* "Let's just take the wheel out till morning." <fix>
+  ~ take the wheel away | I'll take his wheel out | we can stop the wheel | let's get rid of the wheel for tonight
+  = calm 3, limits 1, empathy 1; dot +0; +wheel, ^away
+  DOT confused: But then he can't go to work.
+  # That's a good idea, and it's quiet now. In the morning she'll put it back, and you'll be up again tomorrow.
+--
+{schedule} LATER: On Saturday you two clean the cage, and she complains the whole time. Then she asks if she can have a snake, too. You say no, right away, out loud. "Okay, just checking," she says.
+{bathroom} LATER: At breakfast she says she wants a snake, too. She's pretty sure you said maybe.
+{shouldve} LATER: She goes over and tells Mr. Business you didn't mean it. At breakfast she says she wants a snake, too. She's pretty sure you said maybe.
+{wheel} LATER: The next day you go buy a quieter wheel. It's forty dollars. They've got snakes there, too, and she's pretty sure you said maybe.
+{goodbye} LATER: You don't take him back. You were just mad. But she asks you every morning for a week if he's still here.
+END You have a hamster

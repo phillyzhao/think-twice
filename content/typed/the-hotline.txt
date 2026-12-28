@@ -1,0 +1,111 @@
+? "You okay?" Tunde says. What do you do?
+1 ~ Say I'm fine, it's just the cereal smell. | im good just tired | Yeah, Harlow's invoices finally broke me. | I'm fine, hon, just a headache. Go home. | ya im good. bad cereal? | Close the folder and say I'm just tired. | I'm okay. You've had a long day too, go eat real food. | I close the folder and tell him I'm just tired. | I tell him not to worry, it's just work stuff. | ya im fine prob the cereal | yeah i'm good | it's nothing, go home | just tired, long day
+2 ~ Show Tunde what I found. | Come look at this, but keep your voice down. I think I found something really bad and I need a second set of eyes. | No. I think Hollis has been stealing. | Wave him over and point at the screen. | Shut your mouth for one second and come look at this. Nineteen invoices, all ninety-eight hundred, all signed by Hollis, and I've never heard of these people. | I show him the invoices and tell him Hollis has been stealing. | come here, look at this | look at these invoices | something's really wrong, come see
+3 ~ email them to myself | forward the invoices to my own email | send it all to my gmail
+4 ~ I walk upstairs and ask Hollis about it. | go talk to hollis | go upstairs | i'm gonna ask hollis what this is
+TUNDE confused: Lakeside? No. Should I have?
+~ Have you ever heard of a company called Lakeside? | do you know lakeside | who's lakeside | does lakeside sound familiar
+TUNDE nervous: Okay, now you're scaring me. What do you mean, not here?
+~ Tell him something's wrong but not here. | i can't talk about it here | i'll tell you outside | not here
+TUNDE suspicious: Okay, what'd you just close?
+~ Close the folder and say nothing yet. | close the folder | hide the screen | close it before he sees
+* You take a picture of the screen. It's all blurry, and you can't read any of the numbers.
+~ take pictures of the screen with my phone | I take pictures of the screen with my phone. | take a picture with my phone | photograph the invoices | take pictures of it
+* You try to copy the folder, and a box pops up that wants some kind of admin password.
+~ Copy that whole folder somewhere safe first, then answer him. | I say I need a minute, and save a copy of everything before I say a word. | save a copy | copy the files | put it on a usb stick | download everything
+TUNDE confused: What folder? I'm in sales. I can't get into anything.
+~ Who else can get into this folder? | who can see this | do you have access to this folder | who else uses this folder
+
+? The invoices are open on your screen. What do you do?
+1 ~ Actually, Hollis, what's Lakeside? | I turn the screen to him and ask what Lakeside is. | hey what's lakeside | hollis, do you know lakeside | what are these lakeside invoices
+2 ~ Say we're just doing Harlow bills. | Just catching up on Harlow stuff, super boring. Don't let us keep you, have a good night. | Minimize it and say, "Harlow stuff. Fun times." | Oh, just Harlow's bills, I can't find one stupid invoice and they all look the same. We're about to give up and go home. | I close it calmly, say we're finishing Harlow's bills, and wish him a good night. | jst harlow stuff lol | just harlow stuff | looking for a harlow invoice | one missing invoice, it's nothing
+3 ~ how's the boat doing | been out on the boat lately | how's boat season
+4 ~ Turn the screen off. | close it close it | Lock my screen and grab my coat like we're leaving. | shut the laptop | close my laptop | slam it shut
+* You click the wrong thing, and now it's even bigger.
+~ Minimize the window really fast. | Close the folder and smile. | hit windows d fast | I minimize the window and act normal. | minimize it | switch to another window | close the window | hide the invoices
+HOLLIS amused: What, I'm not allowed to look?
+~ stand up and block the screen | Stand up and get between him and the screen. | I stand up and block the screen with my body. | stand in front of the screen | block his view | get up and stand in the way
+HOLLIS warm: Oh, you know me, I live here! But what about you two? What is it tonight?
+~ Heading home, Hollis? | Did you stay late for something too? | Say, "Hey, have a good night, you work too hard." | How was your weekend? | good night hollis | you're here late | hey, you going home | how was your weekend
+HOLLIS warm: Good for you! What is it, the Harlow stuff?
+~ Just say we're finishing up. | I smile and tell him we're just trying to get ahead on things. | just finishing up | just working late | catching up on work
+HOLLIS amused: Ha! Well, don't get caught.
+~ Oh, you know, light crime. I mean reading. | oh, just stealing from the company | crimes | nothing legal
+
+? "So what do we do?" Tunde says. He can't sit down. What do you tell him?
+1 ~ We write everything down with dates. | I write down what I saw with dates, and we take it outside his chain. | We write down what we saw, keep the copies, and find out who's safe to tell. | write it all down | get some paper | we write down what we saw
+2 ~ you never saw this | forget you saw it | leave this to me, you weren't here
+3 ~ email everyone right now | send it to the whole company | let's tell everybody tonight
+4 ~ let's come in early tomorrow | meet me here at seven | tomorrow morning before everybody gets here
+TUNDE nervous: A lawyer? Like, a lawyer lawyer? What does that even cost?
+~ I'm gonna call a lawyer in the morning. | Nothing tonight. We go home and I talk to a lawyer tomorrow. | we need a lawyer | i'll call a lawyer | let's talk to a lawyer
+TUNDE anxious: But who do we tell, though? Everybody here works for him!
+~ We report it, but not to anybody who works for him. | We report him. He's stealing and people lost their jobs. | Who's above Hollis that he doesn't own? | we have to report him | we tell somebody | who's his boss
+TUNDE nervous: Who am I gonna tell? I'm not telling anybody!
+~ Can I trust you not to say anything? | dude dont tell anyone yet | don't tell anyone | keep this between us | can you keep your mouth shut
+* He sits down. About two seconds later, he gets back up.
+~ pull out a chair for him | I make him sit down and hand him his cereal. | sit down | give him a chair | make him sit
+TUNDE anxious: The cops? And we say what, we found some bills?
+~ We call the police right now. | call the police | we go to the cops | let's call the cops
+TUNDE anxious: Okay, good, cause I'm really scared, too.
+~ I don't know. I'm kind of scared. | i don't know | i'm scared | i have no idea
+TUNDE nervous: What? Is he still up there? Can he hear us?
+~ Put my finger to my lips and point at the ceiling. | shh | keep your voice down | be quiet, he's upstairs
+TUNDE sad: He's always been so nice to me, though!
+~ You liked him, I get it. Me too, he says he saved my job. | i know you like him | i liked him too | i can't believe it's hollis
+TUNDE anxious: Okay, but what's the right thing?
+~ We'll do the right thing, don't worry. | we do the right thing | we'll do what's right | let's just do the right thing
+TUNDE anxious: I'm already panicking!
+~ We finish the cereal. Then we panic. | don't panic | calm down | relax
+TUNDE nervous: So we just go home? What if it's all gone tomorrow?
+~ We don't do anything tonight. We think first. | nothing yet. sit down | Right now we go home and act normal. I've got copies, and tomorrow we figure out who's safe to tell. | dont do anything yet | Sit down, you're making me nervous. His light's still on, so we're walking to our cars like normal and we'll talk in the parking lot. Don't text anybody. | We don't do anything tonight. We go home and think. | we sleep on it | nothing tonight | go home and we'll talk tomorrow | we act normal
+
+? The official hotline goes to the guy who did it. Who do you tell?
+1 ~ I'm calling the hotline like the poster says. | let's call the number | call it anyway | we use the hotline
+2 ~ idk maybe gwen? | we tell gwen | i trust gwen | gwen, she's my boss
+3 ~ nobody yet | let's see if he does it again | wait till we have more
+4 ~ Talk to a lawyer of my own first. | Not that number. I want to talk to an employment lawyer first, then send it to somebody above Hollis, like the board. | Outside the company. A lawyer first. | cops? or a lawyer | I'll call an employment lawyer in the morning and save copies at home. | I'd go outside the company, to a lawyer or the police. | a lawyer | get our own lawyer | ask your cousin for her lawyer
+TUNDE thoughtful: Isn't HR under him, too?
+~ HR, but only in writing. | Maybe HR. There's gotta be somebody decent in there. | hr | tell hr | somebody in human resources
+TUNDE nervous: But that's the company's lawyer. Isn't that, like, his lawyer?
+~ The company lawyer. | legal | the company's lawyers | our legal department
+TUNDE nervous: Yeah. Maybe. But who do you even call for this? Not 911, right?
+~ The police. | the police | the cops | call the police
+TUNDE nervous: I don't even know who's on the board. Do you?
+~ search who's on the board of directors | The board. All of them, at once. | I'd tell the board or the auditors, someone Hollis can't fire. | the board of directors | somebody on the board | write to the board
+TUNDE thoughtful: Some people come in every spring, I think. I don't know what they're called.
+~ Is there anybody outside, like the auditors? | Not that number. I'm gonna find out who the company's outside accountants are and if there's somebody on the board, and I'm not giving my name till I know I'm covered. | Do you know who does our audits? | the auditors | who does the audits | the outside accountants
+TUNDE thoughtful: I can ask her. It was a whole thing, though, it took like a year.
+~ What did your cousin do? Can we talk to them? | What happened to your cousin after? | what did your cousin do | can we call your cousin | how did it go for your cousin
+TUNDE sad: I need mine, too. But we can't just do nothing, right?
+~ Maybe nobody. I need this job. | nobody, i need this job | i can't lose my job | we don't tell anyone
+* You take a picture of it. Tunde looks out in the hallway to make sure nobody's there.
+~ Take a picture of the poster. | I take a picture of the poster. | take a photo of the poster | get a picture of that | get my phone out and take a picture
+TUNDE nervous: Yeah, no. Not that one.
+~ not that hotline lol | not the hotline | we can't call that | well we're not calling that
+TUNDE anxious: Okay, but who? Who is that?
+~ I'd want to tell someone who'd really care and do the right thing. | somebody we can trust | someone who'll help | somebody good
+TUNDE shocked: The customer? They'd drop us by lunch! Everybody'd get fired!
+~ I send it to Harlow, since it's their money. | tell harlow | harlow should know | call the client
+
+? He's smiling, and he's holding out the pen. What do you do?
+1 ~ There's no Lakeside, and we both know it. | i know lakeside is fake | i know what lakeside is | lakeside isn't real
+2 ~ sign it, take a picture of it, and call the hotline again from my own phone | I take the pen and sign it. | take the pen and sign | ok i'll sign | sure, where do i sign
+3 ~ email it to me | can you send me that | could i get that in writing
+4 ~ Don't take the pen. "I need to read it first. Can I take it with me?" | I need to read it over first. Can I get back to you? | Take the pen and stall, say I need to check the PO. | Say I need to read it first and take it with me. | I appreciate the offer, I really do, but I don't put my name on anything I can't check. Can I take it back to my desk and look for the paperwork? | I ask if I can take it back to my desk and look it over first. | can i read it first | let me take it home | give me a day to look at it
+5 ~ that's gwen's job | i don't think i'm allowed to sign | gwen should sign it
+HOLLIS warm: Oh, they help us out with all kinds of stuff. Don't worry about it.
+~ What's Lakeside actually doing for us? | What was this one for, exactly? | What exactly is Lakeside, Hollis? | what is this for | what's lakeside | what am i signing
+HOLLIS amused: That's you! You're the second signature.
+~ Tell him I'll need the second signature since it's company policy, and leave. | Who's the second person supposed to be? | who else signs it | it needs two signatures | why do you need a second person
+HOLLIS amused: Whoa, where are you going? We're not done.
+~ Get up and leave the room. | Put the pen down on the desk and stand up. | I get up and walk out of the office. | walk out | leave | stand up | put the pen down
+* You get your phone out, and he looks right at it.
+HOLLIS cold: Let's put the phone away, okay?
+~ start recording on my phone | I turn on the recorder on my phone and ask him to explain it. | record him | film this | record it on my phone
+HOLLIS happy: That's what I like to hear! So it's just right there, at the bottom.
+~ I smile and say I appreciate the offer and I'm glad to help the company. | thank you for the raise | thanks, i'd love to run harlow | wow, thank you hollis
+HOLLIS amused: Ha! Let's start with the signature.
+~ Wow, nine grand. Do I get a boat too? | can i get a boat | make it twenty grand | only nine thousand
+HOLLIS amused: No? What do you mean, no? It's just a formality.
+~ No. I'm not signing that. | not signing that | I appreciate the offer, but I can't sign something I don't know about. If there's a second signature needed, it shouldn't be mine. | I'm not signing that, Hollis. | nah im not signing | Smile and say he's been good to me, but I can't sign this one. | I tell him I can't sign that. | no thx im good | no i won't sign it | sorry, i can't sign that | i'd rather not

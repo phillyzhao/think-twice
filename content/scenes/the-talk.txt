@@ -1,0 +1,306 @@
+title: The Talk
+id: the-talk
+region: broca
+role: parent
+level: 2
+minutes: 5
+skills: candor, courage, perspective, empathy
+cast: cal
+set: car, day
+prop: carwash
+notes: A parent talks to a teenager about asking first and respect. Awkward, never explicit.
+story: Cal | 5
+logline: You need to have The Talk with your 15-year-old, so you took him to a car wash. He can't get out for eight minutes.
+before: Cal is your son. He's 15. There's somebody he likes, and he's been smiling at his phone a lot. Nobody ever talked to you about dating when you were his age, and you told yourself you'd do better than that. So last night you wrote some index cards about respect, and trust, and asking first.
+goal: You want him to know how to treat people, and you want him to feel okay asking you about it.
+strict: You lean strict, so this might come out as a list of rules. One or two clear ones are great, like "if it's not a yes, it's a no." Then stop, and remember that he's watching if you follow them too.
+easy: You lean easygoing, so you might want to laugh it off and go get fries. Get the fries. Just say one clear thing to him first.
+away: You lean hands-off, so it'd be easy to believe him when he says they covered it at school. Stay in it a little longer than that. You've got eight minutes and nowhere to go.
+steady: You'll probably listen to him, and that's most of it. If he asks you something real, put the cards down and answer it.
+principle: It goes for you, too
+why: One big talk is mostly something you both have to get through. A bunch of short ones works better. And kids learn what "ask first" means from how you treat them, a lot more than from what's on a card. If you go through his stuff without asking, that's the lesson.
+takeaway: He was listening. He was also checking if you do it yourself.
+mission: Ask before you touch, read or open something that belongs to somebody in your house. Do it all day, even if you know they'd say yes.
+ifthen: When something's so awkward that I want to make a speech | I will answer the question he asked, and stop
+---
+
+== start
+SPARE CAL
+rude shocked: Wow. And I can't even get out.
+huh confused: What? It's really loud in here.
+nice embarrassed: Okay. You're being so weird.
+ask embarrassed: I don't know. Please don't ask me that.
+joke embarrassed: Oh my god, stop.
+off confused: What does that have to do with anything?
+quiet nervous: Why are you just looking at me?
+--
+[car park]
+(wide)
+CAL suspicious: Why'd you get the Deluxe? You never get the Deluxe.
+> The car wash grabs the tires. You've got nine cards in your jacket. You made them in the bathroom, so he wouldn't see.
+{style_strict} > You already have a rule about dating. He's not allowed to till he's sixteen. That was the whole conversation.
+{style_easy} > You've always told him to just do whatever feels right. Now that he's fifteen, that doesn't sound like enough.
+{style_away} > You've been meaning to do this for about two years.
+{style_steady} > You've done little pieces of this with him before. This is the first time you've needed notes.
+[sound buzz]
+[show phone floor]
+> His phone lights up in the cup holder between you. He heard it, but he keeps watching the soap.
+{did_cal_tells_you} > It's probably Mateo.
+? You could read it from here without even moving. What do you do?
+* Turn it face down. <act>
+  ~ flip it over | I turn the phone over | turn it over | cover it up
+  = perspective 2, empathy 2; cal +1; +facedown, ^steady
+  > He sees you do it.
+  CAL surprised: Oh. Okay. Thanks.
+  # You didn't look, and he saw that you didn't. It's still his phone, though, and he could've turned it over himself.
+* Switch it off, so it's just the two of you. <act>
+  ~ turn the phone off | put it on do not disturb | no phones for eight minutes | I shut it off
+  = courage 1, perspective 1; cal -2; +turnedoff, ^strict
+  CAL annoyed: Did you just turn my phone off?
+  # You wanted him to yourself for eight minutes, and that's nice. But one of your cards says "ask first," and that's his phone.
+* "Your phone's buzzing." <inform>
+  ~ hey, your phone | you got a text | somebody texted you | here, it's for you | uh-oh, somebody likes you
+  = perspective 2, empathy 2, candor 1; cal +1; +handed
+  [show phone hand CAL]
+  > He grabs it and reads it, and he smiles. Then he remembers you're there.
+  # You didn't read it, and that's good. But he'd heard it, and he was leaving it alone. Now he's texting, and you've only got eight minutes.
+* See who it is. It might be Remy. <interrogate>
+  ~ read it | see who it is | I look at the screen | sneak a peek | take a look | take a quick look
+  = perspective 1; cal -2; +looked, ^strict
+  > It's not Remy. It says "lol ok" and a yellow heart. When you look up, he's looking at you.
+  CAL annoyed: Did you just read that?
+  # Anybody's eyes would do that. But in about five minutes you're going to tell him to ask first.
+* Look out your own window. <wait>
+  ~ don't look | I ignore it | I look away | watch the soap, too | mind my own business | leave it alone
+  = perspective 3, empathy 3; cal +2; +window, ^away
+  [hide phone]
+  > It buzzes two more times. He picks it up and puts it in his pocket. Then he checks to see if you read it. You're looking at the soap.
+  # It's his phone, and he's allowed to let it buzz. One of your cards says "ask first." You did it without saying a word, and he noticed.
+--
+{looked} [show phone hand CAL]
+{looked} > He moves it over to his side. You get the cards out, and he sees them.
+{window} > He looks like he's about to say something. Then you get the cards out.
+{turnedoff} > He looks at the black screen for a second. Then you get the cards out.
+{facedown} > He almost smiles. Then you get the cards out.
+{handed} > He's still smiling when you get the cards out.
+[hide phone]
+[show letter front]
+CAL nervous: Wait, what are those? Are those index cards?
+CAL embarrassed: We already did all this. In health. With Mr. Dufresne.
+? He says he already had this talk in health class. What do you say?
+* "These? No, these are recipes." <lie>
+  ~ it's nothing | it's for work | they're not for you | what cards
+  = empathy 2, courage 1; cal +0; +recipes
+  [CAL lean]
+  CAL suspicious: That one literally says "respect," question mark.
+  # He can read. It's a pretty good joke, though. Now you just have to actually start.
+* "Okay, good, then this'll be quick." <minimize>
+  ~ perfect, two minutes | great, so I'll be fast | then we can skip the first five cards | it'll be short, I promise
+  = empathy 3, courage 2, candor 1; cal +2; +quick, ^easy
+  CAL suspicious: How quick?
+  YOU: Like seven minutes. The door doesn't open till then.
+  # You didn't let him talk you out of it, and you didn't scare him. He was picturing two hours.
+* "What'd he say?" <ask>
+  ~ what did they teach you | tell me what you covered | how was that | okay, so what'd mr. dufresne say
+  = perspective 3, courage 2; cal +2; +handshake, ^steady
+  CAL amused: He drew a handshake on the board, and he was like, see, both people have to want to shake hands or it's not a handshake.
+  CAL amused: And then somebody asked about high fives, and he had to go sit down.
+  # Now you know what he's already heard, so you don't have to start from the beginning.
+* "Here. You read them." <deflect>
+  ~ here, you can just read them. tell me if you have questions | just read these | here, it's all written down | I'll let you go through them yourself
+  = courage 1, candor 1; cal +0; +gavecards, ^away
+  [show letter hand CAL]
+  > He reads three of them. Nobody says anything.
+  CAL confused: This one just says "feelings." That's the whole card.
+  # You found a way to have The Talk without talking. He noticed.
+* "I know, but I want you to hear it from me, too." <honest>
+  ~ school doesn't tell you the important part | I'd rather tell you myself | it's different coming from me | so, starting from the beginning
+  = candor 3; cal -1; +fromme, ^strict
+  CAL tired: Wait, like the beginning beginning?
+  > You read him two of the cards. He looks at his shoes the whole time.
+  # That's a good reason, and it's true. It just turned into you reading to him.
+--
+
+== hypothetically
+{quick} > The pink foam comes down, and the whole car turns pink. You put the cards on the dashboard. You don't read them.
+{recipes} > The pink foam comes down, and the whole car turns pink. "Lasagna" is the first word you can think of, so you don't say anything.
+{fromme} > The pink foam comes down, and the whole car turns pink. You're on card three when he stops you.
+{gavecards} > The pink foam comes down, and the whole car turns pink. He's still holding "feelings."
+{handshake} > The pink foam comes down, and the whole car turns pink.
+{handshake} CAL nervous: Okay, but with the handshake thing.
+(close CAL)
+[CAL headdown]
+CAL nervous: So say there's somebody, and you hang out and stuff, how do you know if they want you to like, hold their hand? Or whatever?
+CAL embarrassed: Hypothetically. Never mind.
+{style_strict} CAL embarrassed: And I know, I'm not allowed till I'm sixteen. I'm just asking.
+{style_easy} CAL embarrassed: And don't just say do whatever feels right.
+{style_away} CAL embarrassed: I was just gonna look it up.
+{style_steady} CAL embarrassed: You said I could ask you stuff, so.
+?type How can you tell if somebody wants you to hold their hand? He's asking. What do you say?
+* "How would you want somebody to ask you?" <ask>
+  ~ what would you want them to say | how would you want to be asked | imagine it's you | what if it was you
+  = perspective 3, empathy 2; cal +2; +outloud, ^steady
+  CAL thoughtful: I don't know, I guess I'd want them to just say it. So then I could be like, yeah. Or no.
+  # He figured it out himself, and it's better than what you wrote on the card.
+{did_cal_tells_you} * "Wait, is this about Mateo? Did something happen?" <interrogate>
+  ~ is it mateo | did you and mateo | wait, what happened | so it's about him
+  = empathy 1; cal -2; +whoisit, ^strict
+  CAL embarrassed: I said hypothetically.
+  # You already knew the answer to that, and so did he. He asked you a real question, and it's still just sitting there.
+{!did_cal_tells_you} * "Wait, is there somebody? You can tell me." <interrogate>
+  ~ who is it | is this about someone | do you have a crush | who are we talking about
+  = empathy 1; cal -2; +whoisit, ^strict
+  CAL embarrassed: I said hypothetically.
+  # You already knew the answer to that, and so did he. He asked you a real question, and it's still just sitting there.
+* "You'll know. They stand really close, and they don't move away." <minimize>
+  ~ you can usually tell, they lean in | you'll just feel it | when it's right you know | it'll be obvious | trust me, you can just tell
+  = candor 1; cal +0; +nonanswer, ^easy
+  CAL confused: Okay, but what if I think I know and I'm wrong?
+  > You don't have an answer for that. He goes back to looking at his shoes.
+  # People say that all the time. But he's right to ask. A lot of people were sure, and they were wrong.
+* "You just ask them, and it's awkward for like three seconds." <inform>
+  ~ just ask them | you say can I hold your hand | ask first, always | you check
+  = candor 3, courage 3, perspective 1; cal +2; +outloud, ^steady
+  [CAL shakehead]
+  CAL suspicious: Nobody actually does that.
+  YOU: I did. With Remy. We were standing outside a laundromat.
+  CAL curious: Wait, really? What happened?
+  YOU: {He} said yes.
+  # He asked you something real, so you didn't ask him anything back. You just told him, and it's something he could really do.
+* "Go slow, and if they don't like it they'll say so." <inform>
+  ~ they'll stop you if they don't want to | just try and see what happens | take it slow | see how they react
+  = candor 1, perspective 1; cal +0; +nonanswer
+  CAL thoughtful: What if they just don't say anything, though?
+  > You don't have an answer for that. He goes back to looking at his shoes.
+  # That makes it the other person's job to stop him, and a lot of people freeze up and don't say anything.
+--
+
+== brody
+{outloud} > The pink stuff rinses off. He's thinking about something.
+{nonanswer} > The pink stuff rinses off. Nobody's said anything for a minute.
+{whoisit} > The pink stuff rinses off. He's got his arms crossed now, and he changes the subject.
+[CAL shrug]
+CAL neutral: There's this kid at my lunch table, Brody, and he plays us this podcast guy. And the guy says when somebody tells you no, that's just like, their first answer, and you're supposed to keep trying till they say yes. And everybody was laughing.
+> You know that guy. He's all over your phone, too, and there's always a link at the end.
+? A guy on a podcast told his whole lunch table that "no" is just the first answer. What do you say?
+* "I might have to call the school." <escalate>
+  ~ that could be a real problem | that kid is dangerous | you're not sitting with him anymore | I'm going to report that | who are his parents
+  = courage 1; cal -3; +school, ^strict
+  [CAL coverface]
+  CAL afraid: You can't call the school! Oh my god, I'd have to move.
+  # It makes sense to worry about Brody. But Cal told you something from his lunch table, and now he wishes he hadn't.
+* "What'd you do?" <ask>
+  ~ did you say something | did you laugh too | what did you say to him | so what'd you do about it
+  = empathy 2, courage 1; cal -1; +whatdid
+  CAL ashamed: Nothing. I just kinda ate my sandwich.
+  # You really wanted to know. But he already felt bad that he didn't say anything, and that's why he brought it up.
+* "What's that guy selling?" <deflect>
+  ~ who is this guy | how does he make his money | what does he get out of it | why's he saying that
+  = perspective 3, candor 2, courage 1; cal +2; +powder, ^steady
+  CAL confused: Nothing. He just talks.
+  CAL thoughtful: I mean, there's a protein powder.
+  > You both think about the protein powder.
+  # You didn't argue with the guy. You got Cal wondering why he says that stuff, and he can figure out the rest.
+* "Well, no means no, bud, like the first time somebody says it." <boundary>
+  ~ no always means no | if it's not a clear yes it's a no | you stop, every time, right away
+  = candor 3, courage 1; cal +0; +nomeansno, ^steady
+  CAL annoyed: I know. I'm not Brody. I thought it was messed up.
+  # If he only remembers one thing from today, that's the one, so it's worth saying. He already knew it, though, so it sounded like you were worried about him.
+* "Brody sounds like an idiot." <dismiss>
+  ~ that's so stupid | what a creep | ignore him | don't listen to brody
+  = empathy 2, candor 1; cal +1; +idiot, ^easy
+  [CAL laugh]
+  CAL amused: Yeah, he kinda is.
+  CAL ashamed: I laughed too, though. Like, a little.
+  # You're on his side, and he liked that. Then he told you the part he feels bad about, so maybe Brody isn't really the point.
+--
+
+== dryer
+[show letter hand CAL]
+{school} > The dryers come on. You've got about a minute left, and he's looking at card number three, not at you. It says "ask first."
+{whatdid} > The dryers come on. You've got about a minute left. He's picking at the edge of card number three. It says "ask first."
+{powder} > The dryers come on. You've got about a minute left. He picks up card number three and reads it out loud. "Ask first."
+{nomeansno} > The dryers come on. You've got about a minute left. He picks up card number three. It says "ask first."
+{idiot} > The dryers come on. You've got about a minute left. He's reading card number three. It says "ask first."
+{looked} CAL cold: So does that go for you, too? The asking first thing? Cause you read my phone like six minutes ago.
+{turnedoff} CAL cold: So does that go for you, too? The asking first thing? Cause you turned off my phone like six minutes ago.
+{!looked & !turnedoff & did_cal_fifteen} CAL neutral: So does that go for you, too? The asking first thing? Cause you went through my whole phone that one time.
+{!looked & !turnedoff & !did_cal_fifteen} CAL neutral: So does that go for you, too? The asking first thing? Like with my phone, and my room?
+{cal_tells_you:told} CAL cold: And you told Grandma.
+{facedown} CAL neutral: I mean, you didn't look before. When it buzzed. I'm just asking.
+{handed} CAL neutral: I mean, you didn't look before. When it buzzed. I'm just asking.
+{window} CAL neutral: I mean, you didn't look before. When it buzzed. I'm just asking.
+GUT "that's different" | "yes" | change the subject | laugh
+?key He's asking if you have to ask first, too. What do you say?
+* "It's a little different, cause it's my job to keep you safe." <defend>
+  ~ that's not the same thing | when you're eighteen | my house, my rules | I'm allowed to check on you | I'm your {parent}
+  = candor 1; cal -3; +different, ^strict
+  CAL cold: Okay. So, no.
+  # It is your job, and you're not wrong that it's different. But you had nine cards about asking first, and he just found out they were all for him.
+* "Yeah, it goes for me, too." <comply>
+  ~ yes, me too | you're right, I should ask you | yeah, I have to ask first too | that's fair, yes | okay, so I won't call the school
+  = candor 3, courage 3, empathy 2; cal +3; +metoo, ^steady
+  {school} YOU: So I won't call the school unless you say it's okay.
+  {school} CAL suspicious: Like, for real?
+  {school} YOU: If it ever gets bad, though, you tell me.
+  {school} CAL relieved: Okay. Yeah, I will. Thank you.
+  {!school} CAL suspicious: Like, even if you're worried about something?
+  {!school} YOU: Then I'll tell you I'm worried, and I'll ask.
+  {!school} CAL neutral: Okay. I'm gonna remember you said that.
+  # That's going to be really annoying to stick to. But he'll believe the rest of the cards now, because you follow them, too.
+* "Yeah, unless I'm scared something's really wrong, and then I'm looking." <honest>
+  ~ most of the time | not if I think you're in danger | yes, but if I'm worried I'll check | I'll try to ask
+  = candor 3, courage 1, perspective 1; cal +0; +unless, ^steady
+  CAL neutral: Can you at least tell me? Like, before you do it?
+  YOU: Yeah. I can do that.
+  # It's a real answer, and he can live with it. He asked for a yes, though, and this one's got an "unless" in it.
+* "Why, did something happen?" <interrogate>
+  ~ did something happen? you can tell me | why, what are you hiding | what's on your phone | should I be worried | is there something I should know | where's that coming from
+  = courage 1; cal -3; +suspect, ^strict
+  CAL cold: Never mind.
+  # You got worried, and you said it kindly. But he asked you a fair question with a yes or a no in it, and now he's the one being asked.
+--
+{metoo & school} -> glovebox
+{different} -> microphone
+{suspect} -> microphone
+{school} -> microphone
+{unless & nonanswer} -> microphone
+{unless & whoisit} -> microphone
+{unless} -> glovebox
+{nonanswer} -> glovebox
+{whoisit} -> glovebox
+
+== dirty
+[set carpark day]
+[music light]
+[CAL shrug]
+CAL neutral: So, um. The car's kinda dirty.
+> It's not. It's Thursday, and you washed it on Saturday. He's got another question, and he wants to ask you in the car wash.
+{outloud} CAL embarrassed: Also I asked somebody, by the way. Out loud. It was so awkward.
+{looked} CAL neutral: And you can't look at my phone.
+{did_cal_tells_you} [show phone hand CAL]
+{did_cal_tells_you} > He's smiling at the phone when he says it. You don't look.
+LATER: You get the Deluxe again. He doesn't say anything till the pink foam comes down. "Okay," he says. "So."
+END He asked for another car wash
+
+== glovebox
+[hide letter]
+> The car rolls out into the sun. You put the cards in the glove compartment.
+CAL suspicious: Wait, we're keeping those?
+{school} > You don't call the school. A week later he tells you that nobody really listens to Brody anymore.
+{metoo & nonanswer} > You never did give him an answer about the hand thing. So on Monday you write one more card and leave it on his desk. "Just ask them. It's awkward for like three seconds."
+{metoo & whoisit} > You never did answer his question about the hand thing. So on Monday you write one more card and leave it on his desk. "Just ask them. It's awkward for like three seconds."
+{unless} > The next Tuesday you get worried about something, and you go stand in his doorway. You tell him you're worried. You ask. It takes about a minute, and it turns out to be nothing.
+LATER: One day you're looking for the registration, and all the cards fall out. On the one that says "Respect?" somebody wrote "yes" in pencil.
+END He wrote on one of the cards
+
+== microphone
+[set hallway night]
+{school} > You call the school on Monday. By Wednesday everybody at his table knows who told, and he's eating lunch somewhere else.
+{different & !school} > You got through all nine cards. He was really polite about it. His phone stays face down now, all the time.
+{suspect & !school} > You got through it. But he asked you if you'd ask first, too, and you asked him what was wrong.
+{!school & !different & !suspect} > You got through it. But he asked you a real question in there, about how you can tell, and he never got an answer.
+> Some nights you can hear a guy talking behind his door. He sounds really sure about everything. It's that podcast guy, the one Brody likes.
+CAL neutral: What? It's just a video.
+LATER: He had more questions after that. He just didn't ask you.
+END He asked the internet

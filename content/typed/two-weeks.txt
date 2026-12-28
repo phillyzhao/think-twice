@@ -1,0 +1,140 @@
+? Denise just asked you for two more Saturdays, and you came in here to quit. What do you say?
+1 ~ My dad's good, thanks for asking while you steal my Saturday. | dad's fine, but i can't do saturday | i can't work this saturday | no, not this weekend
+2 ~ I can do this Saturday, but that's it. | i'll do this one and then i'm done | one more saturday, that's it | this saturday, and then i'm leaving
+3 ~ Take the paper out of my pocket and hand it to her. | Pull the paper out of my pocket and hand it to her | I take the paper out of my pocket and unfold it. | I hand her a can of soup with my note taped to it. | give her my letter | hand her the paper in my pocket | here, read this
+4 ~ No, Denise. I can't, and I'm actually here to give you my two weeks. | I can't. I'm actually here to give my notice. | No, Denise. I'm quitting. | cant, im quitting | I can't do either one. I love this place, but I haven't had a weekend in months and it's making me sick. My last day is the nineteenth. | I can't do either one. Denise, I came to give you my notice. | i cant. im actually quitting | No. I haven't had a weekend since August. I'm done. | I'm giving my notice today, and I'll help you find who covers Saturdays. | Denise, sit down a second, the soup can wait. I wrote this down because last time I didn't get it out. My last day's gonna be the nineteenth. | I love this place and I love working with you, and I've gotta stop. | I can't do either one. I came in here to give you my notice. | no i cant. im quitting | i'm giving notice | i quit, denise | my last day is the nineteenth
+WOMAN neutral: Go ahead, I'm listening. I just gotta get these cans up.
+~ Can we sit down for a second? I need to talk to you. | Um, can we talk for a minute first? | Before we talk about Saturdays, can you sit down for a minute? I've got something I need to say all the way through. | Can I finish a whole sentence before you ask me for anything else? | can you sit down for a minute | i need to talk to you | can we talk | let me say something first | uh... maybe one of them? I need to talk to you though
+WOMAN happy: Oh, thank god. Hang on, my pen's not working.
+~ Sure, I can do both Saturdays. | sure, i can do both | okay, i'll do it | no problem | yes to both saturdays
+WOMAN confused: In March? Honey, I can't remember last week.
+~ Did you hear me in March when I said I needed to stop? | remember what i said in march | i told you in march | did you listen to me last time
+WOMAN tired: Everybody. It's December, nobody can do anything.
+~ Who else have you asked? | can somebody else do it | did you ask anybody else | why is it always me
+WOMAN neutral: Since six, yeah. It's fine, somebody's gotta do it.
+~ Have you been here since six by yourself? | how long have you been here | are you here all by yourself | did you take a break
+WOMAN warm: Oh, stop. So is that a yes on Saturday?
+~ You work so hard, Denise, and I really care about this place. | you work so hard | i love this place | you're doing a great job, denise
+
+? "Why, though?" Denise says. "I can fix the Saturdays." What do you tell her?
+1 ~ I love it here, but it's making me sick. | It's the Saturdays and the Sunday nights and everything. My stomach hurts just thinking about Monday. I've made up my mind. | My stomach hurts every Sunday night, Denise. I was supposed to be gone by fall, and here it is December. I love it here, but it's eating me up. | my stomach hurts every sunday nite. im done | i get a stomachache every sunday | this place is making me sick | i feel sick every sunday night
+2 ~ i never get a weekend | i need my weekends | i've worked every weekend since august
+3 ~ It's not just Saturdays. I'm worn out. | im just done | It's not just Saturdays, hon. I'm worn out. The nineteenth. | nah its not the saturdays. im just done | I'm sorry. I just can't anymore. | It's not just the Saturdays. I'm worn out, and my last day is the nineteenth. | I love this place, but it's been eating me up, and I don't think fixing one thing is gonna do it. | It's not you, you've been great. It's just time. | it's not just the saturdays | i'm just done | i'm worn out | it's time for me to go
+4 ~ i found another job | i got hired somewhere else | i've got a new job in january
+WOMAN embarrassed: I know. I know I said that. It just got so busy.
+~ I said fall, Denise. It's December. | You've said you'd fix it before. You didn't. | i was supposed to be gone by fall | you said that last time | you always say you'll fix it
+WOMAN embarrassed: Well, I didn't know it was a problem!
+~ Would you have fixed them if I wasn't quitting? | Fix them? You just asked me for two. | Would you have fixed them if I didn't say I was quitting? | why didn't you fix them before | you just asked me for two more | would you have fixed it if i stayed
+* You take the paper out. "No, no, don't read me something," she says. "Just tell me."
+~ Read her what I wrote down. | Read her what's on the paper. | Hand her the note and don't say anything else | I hand her the paper so she can read it. | read her my letter | give her the paper | show her what i wrote
+WOMAN hopeful: Really? You're not just saying that?
+~ If you can really fix the Saturdays, maybe I'll stay till spring. | Okay, if you can fix the Saturdays, I'll stay. | if you fix it, i'll stay | okay, fix the saturdays and we'll see | maybe i can stay a little longer
+WOMAN hurt: Early? It's two weeks!
+~ You've been good to me, and that's why I'm telling you early. | i wanted to tell you early | you've been good to me | i'm telling you now so you have time
+WOMAN annoyed: I don't need it written down. I need a person.
+~ I'll write down everything I do so somebody can pick it up. | i'll write everything down | i'll leave you a list | i'll help you find somebody
+WOMAN anxious: I don't know! Me, probably!
+~ Who's gonna cover the Saturdays after I'm gone? | who's gonna do the saturdays | who's gonna do my job | what are you gonna do without me
+
+? "Should somebody go in there?" Luz says. The noise is getting louder. What do you do?
+1 ~ Go in and check on her, but don't take it back. | I'll fix the freezer, but I'm not talking about my job in there. | go in and fix the freezer | go see if she's okay | i'll go hit the freezer
+2 ~ Stay right where I am and keep stacking cans. | Let her count. She needs a minute, and I'm not the one to give it. | No. She can count all the turkeys she wants. | No, let her be. I'm not going in there this time. | I think she just needs a minute. We should give her some space. | nope. if i go in there im staying forever lol | leave her alone | give her some space | keep stacking cans
+3 ~ tell her i'm sorry | luz, tell her i feel really bad | say sorry to her for me
+4 ~ Grab my coat and head home. | get my coat | go home | leave for the night
+CLERK nervous: Me? I started in the summer! What do I even say to her?
+~ Stay out here and let Luz go. | u go lol. not me | Maybe you could check on her? I don't think I should. | Hand Luz my gloves | She's probably upset. Go be nice to her, you're good at that. | Can you go check on her, Luz? | you go | can you check on her | you're good at that, you go | not me
+CLERK nervous: On the left, yeah, I know. But like, she's in there.
+~ Tell Luz to go, and show her how to fix the freezer. | u go. hit it on the left | You go. I'll tell you where to hit it. If I walk in there I'm gonna end up saying yes again. | Hit the freezer from the outside, then show Luz how to fix it. | Yeah, you go. It's the left side by the fan, smack it twice. You should learn that anyway, because after the nineteenth it's not gonna be me. | I show Luz how to hit the freezer so she can do it. | hit it on the left side | show luz how to fix it | you can fix the freezer | you should learn how to do it
+CLERK nervous: I don't know. I've never seen anybody quit before.
+~ Luz, has she said anything to you about this place? | Luz, has she done this before when somebody left? | does she do this a lot | did she say anything to you | is she always like this
+* You get as far as the freezer door. You can hear her in there. "Thirty-eight. Thirty-nine." You come back out.
+~ I go in after her and tell her I didn't mean it. | tell her i didn't mean it | take it back | tell her i'll stay
+CLERK confused: Like an hour? It stops, and then it starts again.
+~ Has that noise been going all day? | how long has it been doing that | what's that noise | is the freezer broken again
+CLERK embarrassed: Okay, that's not funny. It's a little funny.
+~ The turkeys aren't going anywhere. They're very dead. | the turkeys are dead, they'll wait | how many turkeys are there | maybe one got away
+
+? "I already told the board that you're taking over," Denise says. What do you say?
+1 ~ No, Denise. I'm not taking over. | uh no | That's a really big deal, and I wish you'd asked me first. I'm still leaving on the nineteenth. You need to tell the board today. | Thank you for thinking of me, but no. I'm leaving on the nineteenth. | no. im not doing that | Denise, I just told you it's eating me, and you want me to take the whole thing? I haven't had a weekend since August. You're gonna have to un-tell them. | That means a lot, coming from you. I still can't. | No, Denise. I'm not taking over. I'm leaving on the nineteenth. | I wish you'd asked me first. You're gonna have to tell them it's not happening. | no, i'm not doing it | tell the board i'm leaving | thanks, but no | call them and say no
+2 ~ Oh. Wow. Can I think about it? | i need to think about it | wow, i don't know | give me a few days to think
+3 ~ That means a lot that you believe in me, Denise. | that means a lot to me | i'm so flattered | wow, that's really nice
+4 ~ You told them that without asking me? | When were you gonna ask me? | You told them that without asking me? Call them back. | Why'd you tell the board before you asked me? | you should've asked me | why didn't you ask me | you told them without asking me?
+WOMAN confused: Luz? Luz just got here.
+CLERK embarrassed: I'm right here, you guys.
+~ Have you thought about Luz? She'd be good. | Have you looked at Luz? I could train her before I go. | Did you think about Luz for it? | what about luz | luz could do it | ask luz | luz would be great at it
+WOMAN embarrassed: I didn't say you said yes. I said you would.
+~ wait what?? u told them i said yes? | did you tell them i said yes | what did you tell them | what did the board say
+WOMAN embarrassed: Last week? At the meeting.
+~ When did you tell the board that? | when did you tell them | how long have they known | since when
+WOMAN embarrassed: Well, some of them. I mean, I do.
+~ What would that even look like? Would I still work weekends? | would i have to work weekends | what would i have to do | how much does it pay
+WOMAN warm: Oh, honey, I know you can.
+~ Wow. Okay, if you really think I can do it. | do you think i can do it | you really want me | okay, if you think so
+* You shake your head. "What?" she says. "What does that mean?"
+~ Shake my head and take the paper out of my pocket. | Shake my head and take the paper back out | shake my head | say nothing | just look at her | point at the letter
+* Luz looks back at you, like, don't look at me.
+~ I look at Luz and then back at Denise. | look at luz | did you know about this, luz | luz, say something
+WOMAN annoyed: Nobody's touching the freezer.
+~ Congrats to me, I guess. Do I get a freezer of my own? | Only if I can sell the freezer. | do i get my own freezer | only if we get a new freezer | can i sell the freezer
+
+? "Three weeks," Denise says, "and I never said one word about it." What do you say?
+1 ~ dad loved your soup | he still asks about that soup | that was really good soup
+2 ~ I know you did, and I'm grateful. I'm still leaving. | i know, and thank u. still going | That meant a lot to me and my dad, and I won't forget it. But it doesn't mean I have to stay forever. The nineteenth is still my last day. | You did, and I'm grateful. It doesn't mean I can stay. | i know. and thank u. im still going | You did, and you brought him soup, and I'll never forget it. I've covered a lot of Saturdays since then, though. I'm still leaving on the nineteenth. | You did, and I won't forget it. I'm still leaving, though. | I'm really grateful for that, and I can help you train somebody before the nineteenth. That's how I can pay it back. | i know. ty. still quitting tho | thank you, but i'm still leaving | i won't forget it, and i'm still going | i know, but my last day's the nineteenth
+3 ~ i owe you | i know, i owe you one | i never paid you back
+4 ~ Thank you for that. But I've paid it back. | And I've said about five hundred words about Saturdays. | i've made up for that | i worked every saturday for you | we're even, denise
+WOMAN hurt: I'm not using him! I love your dad.
+~ Are you really bringing my dad into this? | Don't use my dad to keep me here. | leave my dad out of this | don't bring up my dad | that's not fair, denise
+WOMAN hurt: No. I'm just saying I was there.
+~ Is that why you think I can't leave? | Is that what you think, that I owe you? | Was that something I was supposed to pay back? | so i owe you | is that why i can't leave | are you trying to make me feel guilty
+WOMAN hopeful: Wait, you'd stay? Are you sure?
+~ Okay, I'll stay through January. | You're right. I owe you. I'll stay. | i can stay a few more weeks | okay, i'll stay a little longer | fine, i'll stay
+WOMAN sad: Well, I'd do it again.
+~ That was one of the kindest things anybody's done for me. | You've always been so good to me, and I appreciate it so much. | that was so kind of you | thank you for that | you were really good to us
+WOMAN sad: I don't need sorry.
+~ I know. I'm sorry. | i'm sorry | i know, i feel terrible | i feel so bad
+* She lets you. She's still holding a can of soup.
+~ Hug her | I put my hand on her arm and don't take anything back. | hug her | put my arm around her | touch her shoulder
+* You look at the floor. When you look up, she's still waiting.
+~ Look at the floor and take a breath. | say nothing | take a breath | look away
+WOMAN annoyed: Train who? There's nobody here!
+~ I'll give you three good weeks of training somebody. | i'll train somebody | i'll help you find someone | i'll teach the next person
+WOMAN annoyed: I ran this place before you ever got here.
+~ Is this about you being scared to run it by yourself? | are you scared to do it alone | you'll be fine without me | can you run it by yourself
+WOMAN amused: I've got soup. Look around.
+~ I offer to bring her soup. | i'll bring you some soup | i'll make you soup | let me cook for you
+
+? "Just till the end of March," Denise says. "That's all I'm asking." What do you say?
+1 ~ i can do saturdays for now | i'll come in on saturdays till you find somebody | i'll still help on saturdays
+2 ~ how about the end of january | i can stay till january | one more month, not three
+3 ~ No. The nineteenth. | I can't, Denise. I already stayed past fall. | I can help train somebody on a few weekdays, but I'm done on the nineteenth. | nope, 19th | Hold up the paper with the date on it. | You asked me for the summer and I gave you the fall too. If I say March, it's gonna turn into June. I can write up how I do things before I go. | No. The nineteenth, Denise. | nope. 19th | I can't stay, but I'll train Luz before I go. | Point to the date on my paper | I've heard just till before, and then it's December. I'll do a checklist, I'll show Luz the freezer, and I'll finish on the nineteenth. That's what I've got. | No. My last day is the nineteenth. | I can't do March. I can write down everything I do and train Luz before the nineteenth. | I shake my head and pull out my paper again. | no, the nineteenth | i can't stay, i'll train luz | the nineteenth is my last day | no, denise
+4 ~ Fine, end of March, but put it in writing and no weekends. | Okay. End of March, but that's it. | okay, end of march | fine, but write it down | march, and then i'm really done
+WOMAN pleading: I know what I said. This time I mean it.
+~ That's what you said about summer. Which summer did you mean? | That's what you said in March. Just get me through the summer. | Why would March be any different? | u said that about the summer | you said that about the summer | you said that last time | why would this time be different | that's what you said in march
+WOMAN pleading: I will! It just takes a while, and it's Christmas.
+~ Why can't you start looking tomorrow? | Have you even posted the job? | start looking now | did you put up the job | why don't you look for somebody tomorrow
+WOMAN nervous: I'll find somebody. I will.
+~ What happens at the end of March if you don't find anybody? | what if you don't find anybody | and what happens after march | what if they quit
+WOMAN hopeful: Sure, yeah. I kinda need to know tonight, though.
+~ I don't know... can I think about it? | let me think about it | maybe | i don't know | can i tell you tomorrow
+WOMAN pleading: I can't do January by myself. I just can't.
+~ I know you're scared about Christmas. I'll help you set it up. | I don't want to leave you stuck, I really don't. | i don't want to leave you stuck | i feel bad about it | i know you're scared | i'm sorry, denise
+WOMAN tired: Triple? I can't even get the freezer fixed.
+~ I'll do it for triple the pay and no Saturdays. | pay me more | what would you pay me | only for double the money
+
+? "If something comes up, can I still call you?" Denise says. What do you say?
+1 ~ You can call me to get lunch anytime you want. But for the freezer, you've got Luz, and she's better than you think. Give her a shot. | call me for lunch, not for work | you can call me to hang out | sure, as a friend
+2 ~ Text me, and I'll answer when I can. Or better, let me write it all down first. | i'll leave you notes | i'll write everything down before the nineteenth | i'll make you a list
+3 ~ I'd rather you ask Luz. She can handle it. | Did you know Luz fixed the freezer last week? | Of course you can call. But try Luz first, she fixed the freezer by herself last Thursday. I think you've been missing how good she is. | Call Luz. She fixed the freezer by herself last week and you didn't even know. | Yeah, you can call with questions, but before you do, you should ask Luz. She fixed the freezer last week. | Did you know Luz can fix the freezer? | I write Luz's name on a sticky note and hand it to her. | ask luz first | luz can fix the freezer | luz fixed it last week
+4 ~ You can call, but I'm not coming in. | You can call with a question. Not to cover a shift. | sure. questions only tho | You can call, but I might not pick up, and I won't be coming in. | sure, but i won't come in | call me if you have a question
+WOMAN hurt: A few weeks? What if it's the freezer?
+~ Give it a few weeks first, okay? | not right away | give me some time first | maybe in january
+WOMAN neutral: I don't know. Like, if the freezer does the thing.
+~ What kind of something? | like what | what would you call about | what kind of thing
+* You hug her. She pats you on the back twice, with her keys in her hand.
+~ Hug her. | give her a hug | hold her hand | put my arm around her
+* She takes your keys and looks at them. "You didn't answer me," she says.
+~ Smile and hand her my keys | give her my keys | hand over the keys | just smile
+WOMAN tired: That's not a yes.
+~ I'll always care about you and this place. | i'll always care about this place | i'm gonna miss you | i'll miss this place
+WOMAN hopeful: Like, even on a Saturday?
+~ Sure, you can call me. | ya u can call | Yeah, of course. | Of course you can. I'm not mad at you, Denise. | Of course, call me anytime, I'll come right in. | sure but txt first lol | yeah, you can call | of course, anytime | i'll come right in

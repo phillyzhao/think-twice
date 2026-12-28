@@ -1,0 +1,321 @@
+title: Sixty Days
+id: sixty-days
+region: prefrontal
+role: colleague
+level: 2
+minutes: 6
+skills: judgment, candor, notice, courage
+cast: woman(Livia: she brown long)
+set: office, evening
+notes: A layoff, and somebody who might have to leave the country.
+whatif: In this one, your company's laying people off.
+logline: Livia got laid off this morning. Everybody keeps telling her to take a vacation, and she can't.
+before: Livia's an engineer. She came from Brazil for school, and she's been here nine years. You two have lunch every week. This morning your company let forty-one people go, and you weren't one of them.
+goal: You want to actually help her, and not just feel like you did.
+principle: A fast no beats a slow maybe
+why: "Let me see what I can do" sounds kind. But if somebody's on a deadline, it costs them the one thing they don't have, because they wait for you. If it's no, say it today, so they can use tomorrow. The sixty days are how it works for a lot of work visas right now. Those rules can change, so a lawyer's the one to ask.
+takeaway: You couldn't give her more days. You could stop using them up.
+mission: Think of somebody who's waiting on an answer from you. Give it to them today, even if it's no.
+ifthen: When I'm about to say "let me see what I can do" | I'll say yes or no, and I'll say when
+---
+
+== start
+[show boxes table]
+WOMAN neutral: So this is your charger. I've had it since like March, I'm so sorry.
+> Livia's packing up the desk across from yours, cause she just lost her job. She was on Bram's team. Everybody else is pretending to be on the phone.
+SPARE WOMAN
+rude hurt: Okay. I kinda had enough of that today.
+huh confused: Sorry, what?
+nice tired: Thank you. I'm okay.
+ask thoughtful: I don't know yet. I really don't.
+joke amused: Ha. Yeah. Something like that.
+off confused: What does that have to do with it?
+quiet warm: It's okay. You don't have to say anything.
+--
+? She's holding out the charger. What do you say?
+* "Let me carry the box down for you." <act>
+  ~ I'll help you with that | give me the box | I'll walk you out | let me get that
+  = notice 2, courage 1; woman +1; +bram
+  WOMAN amused: Oh, Bram already asked, and he was actually really nice about it.
+  # That's a kind thing to do, and she knows it. She's had a lot of help with the box today.
+* "Keep it, I've got like four of them." <act>
+  ~ hang on to it | it's yours now | you can have it | keep the charger, I don't need it
+  = notice 2, judgment 2, courage 1; woman +2; +charger
+  WOMAN amused: It won't even work there, though. The plugs are different.
+  YOU: Work where?
+  WOMAN sad: Home. Brazil.
+  # You weren't trying to get anything out of her. You were being normal, and nobody else on this floor has been normal with her all day.
+* "Are we still doing lunch on Thursday?" <invite>
+  ~ lunch this week? | can I take you to lunch | we're still having lunch, though | let me buy you lunch
+  = notice 2, candor 1, courage 1; woman +1; +lunch
+  WOMAN amused: I mean, I'm pretty free.
+  # That's a normal thing to ask, and nobody else on this floor has been normal with her all day. She can't promise you a Thursday right now, though, and she's about to tell you why.
+* "When's the last time you took a week off?" <ask>
+  ~ go on vacation | take some time for yourself | sleep in for a month | you should rest first
+  = candor 1; woman -1
+  WOMAN annoyed: I can't, though. Like, I've got sixty days.
+  # You were thinking about her, and that's nice. She's heard it four times today, and every time she has to decide if she's going to explain.
+--
+{bram} > She puts the charger on your desk. She doesn't go back to packing, though.
+{charger} WOMAN neutral: I'm on a work visa, and I've got sixty days. If I don't have a new job by then, I have to leave.
+{!charger} WOMAN neutral: I'm on a work visa. If I don't have a new job in sixty days, I have to leave. Like, the country.
+> It has to be a place that'll file the papers for her in time, too. Her resume's on top of the box. The first line says "hard worker."
+> Somebody from the third floor walks by and tells her to go take a nice long vacation.
+WOMAN tired: I'm not telling you so you'll do something. I just can't hear the word "vacation" one more time.
+? "I'm not telling you so you'll do something," she says. What do you say?
+* "My friend does visas, I'll call her at six." <fix>
+  ~ you need a lawyer | have you called an immigration attorney | get some legal advice | there's gotta be a lawyer who does this
+  = judgment 2, candor 1, notice 1; woman +0
+  WOMAN tired: I talked to a lawyer at lunch, and it was four hundred dollars, and he was like, "You should find a job."
+  # You had an idea, and you put a time on it. But she's been at this since nine this morning, and she already did that one.
+* "Send me your resume tonight." <fix>
+  ~ let me redo your resume | I'll work on your resume with you | email me your resume, I'll make it better | give me your resume and I'll edit it
+  = notice 3, judgment 3, courage 1; woman +2; +resume, +night
+  WOMAN suspicious: Why, what's wrong with it?
+  > "The top part," you say.
+  # She said she wasn't going to ask, so you didn't make her. You gave her one small thing with a time on it.
+* "Call me tonight and tell me what you need." <invite>
+  ~ how can I help | is there anything I can do | tell me what you need | I'm here for whatever you need
+  = candor 2, notice 1; woman +0; +asked, +night
+  WOMAN neutral: No, nothing, I'm okay. Like, honestly.
+  # You'd do anything she said, and you mean that. But now she has to come up with it, and she just told you she's not going to ask.
+* "Okay. I won't say it." <comply>
+  ~ got it, no vacation | I'll never say vacation again | okay, I won't do anything | noted, no more vacation
+  = notice 2, candor 2; woman +1
+  WOMAN amused: Okay, thank you. Can you go tell the third floor, too?
+  # She asked for one thing, and you gave it to her, and she laughed. That's worth a lot today. It doesn't get her any closer to a job, though.
+--
+{night} -> that_night
+
+== sale
+[set livingroom day]
+[WOMAN stand]
+> On day nineteen you see her couch online. It's eighty dollars, and it says "has to go." You text her, and she says to come over.
+> There's a little sticker on everything. The toaster's got one. The plant's got one.
+WOMAN nervous: It's just in case. I looked it up, and it takes like three weeks to sell a couch.
+> Her resume's on the counter. The first line still says "hard worker."
+? She asks if you need a lamp. What do you say?
+* "Sure. I'll give you forty bucks for it." <fix>
+  ~ here's forty, keep the change | I'll buy it for forty dollars | let me buy some stuff from you | I'll take the lamp and the plant
+  = courage 1, candor 1; woman +0; +forty
+  WOMAN amused: It's five. It says five on it.
+  # You wanted to give her some money without calling it that. She noticed.
+* "How many days is it now?" <ask>
+  ~ how much time is left | what day is it | how many days have you got | where are you on the sixty days
+  = notice 1, candor 1; woman -1; +how_many
+  WOMAN tired: Forty-one.
+  > She doesn't have to think about it.
+  # You wanted to know, and that's nice. But she's the one who counts them all day, and saying it out loud doesn't help.
+* "You got a pen? I wanna fix your resume." <act>
+  ~ let me fix that first line | give me a pen, let's do your resume | can I change something on your resume | hard worker? let me see that thing
+  = notice 3, judgment 3; woman +2; +built
+  WOMAN suspicious: Why, what's wrong with it?
+  YOU: It doesn't say what you made.
+  WOMAN thoughtful: Um. Okay, so you know how the printers used to jam every time it got cold? That was me. I fixed that.
+  # You can't do anything about the couch. You found the one thing in that room you could do something about.
+* "Take the couch down. You're not going anywhere." <comfort>
+  ~ you're not leaving | don't sell it, you'll find something | come on, don't sell your couch | you're gonna get a job, take it down
+  = courage 1; woman -1; +not_leaving
+  WOMAN annoyed: You don't know that.
+  # You couldn't stand looking at those stickers. But if she has to go, she can't take a couch with her, and it does take three weeks.
+--
+-> coffee
+
+== that_night
+[set livingroom night]
+[WOMAN call]
+{resume} > She sends it at 11:40 that night, and then she calls to see if you got it.
+{resume} WOMAN embarrassed: I know. I know it's bad. I wrote it in the elevator.
+{asked} > She calls you at 11:40 that night. For a while she just talks about her neighbor's dog.
+{asked} WOMAN embarrassed: So, um, you said to call, and I don't even know what I need. I'm just sitting here looking at my resume. Can I send it to you?
+> You open it on your phone. The first line still says "hard worker."
+? "So how bad is it?" she says. It's almost midnight. What do you tell her?
+* "It's true, though. You are a hard worker." <praise-person>
+  ~ I like it, it's honest | it's a good line | everybody knows you work hard | leave it, it's you
+  = candor 1, notice 1; woman +1; +kept_line
+  WOMAN amused: I mean, yeah. I guess I am.
+  # She is, and it's nice to hear that at midnight. It's also the first line on about half the resumes in the pile.
+* "Go to bed. I'll fix it and send it back." <fix>
+  ~ let me do it, you sleep | I'll rewrite it tonight | leave it with me | I've got it, go to sleep
+  = courage 1, notice 1, judgment 1; woman +1; +rewrote
+  WOMAN relieved: Really? Okay. Thank you. I'm so tired.
+  # You stayed up till two, and it sounds amazing. But it sounds like you, and she's the one who has to sit there and explain it.
+* "Okay, but what'd you actually make?" <ask>
+  ~ what did you build | what are you proud of | tell me one thing you did there | what's something you fixed
+  = notice 3, judgment 3; woman +2; +built
+  WOMAN thoughtful: Um. Okay, so you know how the printers used to jam every time it got cold? That was me. I fixed that.
+  > You take out "hard worker," and you put that in.
+  # She had it the whole time. In nine years nobody ever asked her.
+* "Let's do it on Saturday, when we're awake." <wait>
+  ~ it's late, let's do it this weekend | we'll work on it saturday | I'll look at it with you on the weekend | sleep first, we'll fix it saturday
+  = judgment 1, candor 1; woman +0; +saturday
+  WOMAN neutral: Yeah, no, Saturday's good.
+  # You'd both do a better job on Saturday. But she's only got sixty days, and you just used up four of them.
+--
+
+== coffee
+{!night} [set cafe day]
+{!night} [WOMAN sit]
+{!night} [show coffee table]
+{night} [set livingroom night]
+{night} [WOMAN call]
+{night} > It's day thirty-four, and it's 11:40 at night. That's when she calls now. It's usually about nothing.
+{!night & !lunch} > It's day thirty-four. You're at the coffee place by the office.
+{!night & lunch} > It's day thirty-four, and it's Thursday. You two still do lunch, but now it's coffee, cause it's cheaper.
+{how_many} > "Twenty-six," she says when she sits down. She doesn't even say hi first.
+{good_the_town_hall} WOMAN warm: So Emiko told me what you said at the town hall, and that was really brave.
+{poor_the_town_hall} WOMAN cold: Emiko told me you just read their thing at the town hall. Like the whole thing.
+{forty} > She won't let you pay for the coffee. "You've got thirty-five dollars coming," she says.
+{not_leaving} > She took the couch down, like you said, and then she put it back up. It's sixty now.
+{saturday} > You did her resume that Saturday. It looks a lot nicer. It still doesn't say what she made, and two places had already stopped looking by then.
+{kept_line} > Her resume still says "hard worker."
+{built} WOMAN tired: I've had like nine interviews, and they love me, and then they get to the visa question.
+{!built} WOMAN tired: I've had two interviews, and they liked me, and then they got to the visa question.
+{rewrote} WOMAN amused: And one of them's like, tell me about "results-driven," and I'm like, I don't know, my friend wrote that.
+{!asked} WOMAN nervous: Can I ask you something? And you can say no. There's this job at Harlow, and it's exactly what I do, and they do visas.
+{asked} WOMAN nervous: So you said to tell you what I need. There's this job at Harlow, and it's exactly what I do, and they do visas.
+> Harlow's your biggest customer. You know Pam, who runs things over there, and she'd pick up if you called.
+> But there's a thing in the contract. Your boss, Gwen, told you about it, and you're not supposed to talk about it. Harlow can't hire anybody your company sends them. If somebody applies on their own, that's fine.
+GUT say yes | say no | ask your boss | say maybe
+?key "Could you call Pam?" she says. "Like, just tell her about me?" What do you say?
+* "No, but I'll write you a letter. A really good one." <fix>
+  ~ I can be a reference | I'll write you a recommendation | use my name as a reference | I can't call but I'll put it in writing
+  = candor 2, notice 1; woman +1; +letter
+  WOMAN hopeful: Really? Okay. Yeah, no, that'd be amazing.
+  # You couldn't call, so you found another way to help. But it's the same thing on paper. It still came from you.
+* "Yeah. I'm calling her today." <act>
+  ~ of course I will | I'll call pam right now | absolutely, consider it done | yes, I'd love to
+  = courage 3; woman +2; +called
+  WOMAN relieved: Really? Oh my god, thank you. Thank you so much.
+  # That's what a good friend does, almost every time. But you know what's in that contract. If the call comes from you, it's over.
+* "Give me a week, I gotta run it by Gwen." <deflect>
+  ~ let me see what I can do | I should check with my boss | I'll try | give me some time on that
+  = judgment 1; woman +1; +maybe
+  WOMAN hopeful: Okay! Yeah, take your time. I mean, don't, but, you know.
+  # It sounds careful. It also sounds like a yes, and it isn't one, and she's got twenty-six days.
+* "No. And don't tell them you know me." <refuse>
+  ~ I can't, and leave my name out of it | no, and don't mention me over there | I can't call, you have to do it on your own | no, you can't say my name to them
+  = candor 3, judgment 3, courage 2; woman -2; +no
+  WOMAN hurt: Oh. Wow. Okay.
+  # It sounded awful, and it's the only way she's got a shot. Now you've got about ten seconds before she's gone.
+--
+{maybe} -> waiting
+{!no} -> pam
+
+== coat
+{!night} > She gets up, and she's putting her coat on. She's not looking at you.
+{night} > She doesn't say anything. You can hear her TV.
+? She's about to go. What do you say?
+{night} * "It's late. Let's talk about it tomorrow." <wait>
+  ~ I'll call you tomorrow | let's both sleep on it | I'll explain it tomorrow | not tonight, okay
+  = judgment 1, notice 1; woman -1
+  WOMAN cold: No, it's fine. You don't have to explain it.
+  > You call her the next day, and she doesn't pick up.
+  # You were being careful, and you wanted to do it right. But she thinks the answer's no, and nobody picks up to hear that twice.
+{!night} * "Call me tonight, I can't talk about it here." <wait>
+  ~ let's talk later | I'll explain it tonight | not here, okay | I'll call you when you've calmed down
+  = judgment 1, notice 1; woman -1
+  WOMAN cold: No, it's fine. You don't have to explain it.
+  > She doesn't call.
+  # You were being careful, and you wanted to do it right. But she thinks the answer's no, and nobody calls to hear that twice.
+* "I can't, and I'm not supposed to tell you why." <disclose>
+  ~ our contract says they can't hire people we send | if it comes from me they can't hire you | it's a contract thing, you have to apply on your own | here's why I can't call
+  = candor 3, courage 2; woman +3; +knows
+  WOMAN confused: Wait, what do you mean?
+  YOU: If it comes from me, they can't hire you. If you apply on your own, they can.
+  # She gets it now, and she's not mad. But you told her the one thing you're not supposed to talk about, and she has to walk in there and act like she doesn't know.
+* "Let me pay for a lawyer, then." <fix>
+  ~ I'll pay for the lawyer | let me cover the lawyer | how much is a lawyer | I can get you a really good lawyer
+  = candor 1, courage 1; woman -1
+  WOMAN cold: I don't need a lawyer. I need a job.
+  # You felt awful, and you really would've paid for it. But she still thinks Harlow's a no, and it's not, and you're the only one who could tell her that.
+* "Just apply online, like everybody else." <boundary>
+  ~ apply tonight, don't ask me why | you have to send it in yourself, tonight | apply online and trust me | go home and apply right now
+  = judgment 3, courage 3, notice 1; woman +1; +trust
+  WOMAN hurt: Like everybody else.
+  {!night} > You don't say anything, and you don't look away. She looks at you for a really long time. "Like, today?" she says.
+  {!night} > "Like today," you say.
+  {night} > You don't say anything, and you don't hang up. It's quiet for a really long time. "Like, tonight?" she says.
+  {night} > "Like tonight," you say.
+  # It sounded cold, and you couldn't tell her why. But it's exactly what she has to do. It only worked because you stayed there and let her figure it out.
+--
+{knows} -> hired
+{trust} -> hired
+-> airport
+
+== hired
+[set meeting day]
+[WOMAN enter]
+{built} > They file her papers on day fifty-seven. The next time you see her, it's at a Harlow meeting, and you're the first two in the room.
+{!built} > They almost didn't call her, because her resume never said what she'd made. They file her papers on day sixty, at 4:40 in the afternoon. The next time you see her, it's at a Harlow meeting, and you're the first two in the room.
+WOMAN playful: Hi. I'm Livia. I don't think we've met.
+{knows} > Then Gwen comes in, and she's so happy to see her. "How'd you hear about it?" she says. "Online," Livia says, and she turns bright red.
+{trust} > Then everybody else comes in, and you can't look at each other for an hour. When it's over, she catches you in the hall.
+{trust} WOMAN amused: So are you gonna tell me what that was about?
+{charger} [WOMAN exit]
+{charger} > Later you find a phone charger in your coat pocket. It's yours.
+{!built} END She got it on day sixty
+END She got it on day fifty-seven
+
+== airport
+[set street day]
+[show suitcase floor]
+[WOMAN stand]
+> It's day sixty. You drove her to the airport, because you asked, and she said okay. You're both standing at the curb.
+WOMAN amused: So my mom's really happy, and she made a cake. She thinks this is, like, good news.
+WOMAN sad: I never applied to that Harlow thing. You said no so fast, I figured you knew something.
+> You did.
+{charger} > She gives you your charger back. She already bought one that works there.
+END You drove her to the airport
+
+== pam
+[set office day]
+{called} > Pam picks up on the second ring, and you tell her all about Livia. "Oh, no," she says. "Why'd you have to call me? Now I can't even look at her."
+{letter} > It's the best letter you ever wrote. Pam calls you four days later. "Oh, no," she says. "Why'd you have to send me a letter? Now I can't even look at her."
+[WOMAN call]
+WOMAN hopeful: Hey! So, any news?
+?type It's day thirty-eight, and it's over, and you're the reason. What do you tell her?
+* "It's a no. They filled it on Monday." <lie>
+  ~ somebody else got it | the job's gone | they went with another person | they're not hiring anymore
+  = notice 1; woman +0
+  WOMAN sad: Oh. Okay. Well, thank you for trying.
+  # That's easier on both of you, and it isn't true. She thanked you for it, and you had to sit there and let her.
+* "It's a no, and that's on me. I forgot something." <own>
+  ~ it's a contract thing | there's a policy against it | they can't hire anybody we send them | they've got this dumb rule
+  = candor 2, courage 1; woman -1
+  > You tell her what it says in the contract.
+  WOMAN confused: So if I'd just applied by myself, that would've been fine?
+  # It sounds like you're owning up, and it's almost true. But you didn't forget. You knew when you did it, and she just figured that out.
+* "It's a no. I'm calling two more places tomorrow." <invite>
+  ~ I'm gonna find you something else | I'll keep looking for you | don't worry, I've got other ideas | we'll find you something
+  = courage 1; woman +1; +promised, +maybe
+  WOMAN hopeful: Okay! Okay. Thank you. Seriously.
+  # You couldn't stand to leave her with nothing. But now she's waiting on you again, and you don't have anything yet.
+* "It's a no. I should've kept my mouth shut." <honest>
+  ~ I made it worse, I'm sorry | it was my fault, they can't hire you now | I blew it, there's a rule about it | they can't, and it's because of me
+  = candor 3, courage 3; woman +1; +owned
+  WOMAN numb: Okay. Okay, thanks for telling me today.
+  # That's a hard call to make. But she's got twenty-two days, and now she's not spending any of them on Harlow.
+--
+{maybe} -> waiting
+
+== toronto
+[set street day]
+[show suitcase floor]
+{night} > It's day fifty-two. She's got a job, and it's in Toronto. You help her carry the couch down three flights of stairs.
+{!night} > It's day fifty-two. She's got a job, and it's in Toronto. Nobody ever bought the couch, so you help her carry it down three flights of stairs.
+{owned} WOMAN tired: I was so mad at you. And then I had like three weeks, so I just started looking in Canada.
+{!owned} WOMAN tired: I've been here nine years, and I'm gonna be cold for the rest of my life.
+{owned} WOMAN amused: Lift with your legs. You owe me.
+END She's moving to Toronto
+
+== waiting
+[set office day]
+[WOMAN call]
+> It's day fifty-one. She calls you while you're at lunch.
+{promised} WOMAN nervous: Hey, sorry to bug you again, but did you find anything?
+{promised} > You called both places. One of them never called back, and the other one doesn't do visas.
+{!promised} WOMAN nervous: Hey, sorry to bug you again, but did Pam say anything?
+{!promised} > You never called Pam. You never asked Gwen, either.
+WOMAN hopeful: It's okay if it's not done yet! I just told the other place I'm waiting on something.
+END She was still waiting for you

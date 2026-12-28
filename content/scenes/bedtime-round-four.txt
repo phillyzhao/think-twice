@@ -1,0 +1,385 @@
+title: Bedtime, Round Four
+id: bedtime-round-four
+region: cerebellum
+role: parent
+level: 2
+minutes: 5
+skills: notice, limits, calm, candor
+cast: dot
+set: kidroom, night
+notes: A child asks about death at bedtime. A comedy, mostly.
+logline: Your seven-year-old was supposed to be asleep an hour ago. She keeps calling you back for one more thing, and one of those things is a real question.
+before: Dot is your daughter, and she's seven. Bedtime used to be easy, but for about a week now she's been calling you back over and over. It's Friday, and tomorrow she's supposed to go to her best friend Nora's house. Also, your dad's been coughing. He went to the doctor on Tuesday, and it's just a cold.
+goal: You want her to go to sleep so you can finally eat dinner, but you don't want to miss it if something's really wrong.
+caution: Threatening to take something away usually isn't the best way to get a kid to sleep. It turns into an argument, and arguing is a great way to stay up. What works better is saying the same calm thing every time, and listening for the one thing that's really bothering her. You can still threaten her in here. It's up to you, and you'll see where it goes.
+strict: You lean strict, so by the fourth time you'll want to take something away. Try saying goodnight in the exact same words instead. It's still a no, and there's nothing for her to argue with.
+easy: You lean easygoing, so you'll probably end up in her bed, or she'll end up on the couch. Stay for the one question that matters, and then really say goodnight.
+away: You lean hands-off, so you'd rather say goodnight from downstairs and hope it works. Go up there once and really listen to what she's asking.
+steady: You've got a way of doing bedtime, and you're good at sticking to it. Just listen for the one time she's not stalling.
+principle: Be nice and really boring
+why: Bedtime works better when it's dull and the same every night, because then there's nothing to stay up for. The tricky part is noticing when one of the questions isn't stalling. Kids tend to save the big ones for when it's dark.
+takeaway: Most of it was just her trying to stay up. But she really did want to know who'd make her lunch.
+mission: Pick one thing to say at bedtime. Say it tonight in the exact same words, no matter how many times you have to.
+ifthen: When she calls me back for one more thing | I'll say the same thing again, and listen for the question that isn't about bedtime
+---
+
+== start
+SPARE DOT
+rude hurt: You can't say that at bedtime.
+huh confused: What? That's not a real thing.
+nice happy: I love you too. Can I ask you something?
+ask thoughtful: I don't know. Can we look it up?
+joke amused: Okay, now do another one.
+off confused: What does that have to do with bedtime?
+quiet suspicious: Are you pretending you're not here?
+--
+(wide)
+[DOT sit]
+[show octopus bed]
+DOT calm: Wait, wait, I have to tell you something.
+YOU: What?
+DOT thoughtful: Um, I forgot. But it was like really, really important.
+> It's 8:47. Lights out was at eight. So far it's been colder water, then the closet door, then her loose tooth, and then a hug for Captain, her stuffed octopus. She's trying not to smile.
+{style_strict} > You took her tablet for this on Tuesday. She's still doing it.
+{style_easy} > Last night you read her five extra books and fell asleep in here with your shoes on.
+{style_away} > Most nights you just say goodnight from the couch. Tonight she won't stop yelling for you.
+{style_steady} > Two books, a hug, lights out. It was working fine until about a week ago.
+?type She called you all the way up here, and now she doesn't remember why. What do you say?
+* "Um, was it about school, or like about tomorrow?" <ask>
+  ~ is it about school | are you worried about tomorrow | was it about school | is it something at school or something else
+  = notice 2, empathy 1; dot +1; +guessed
+  DOT thoughtful: Um, yeah.
+  YOU: Which one?
+  [DOT think]
+  DOT thoughtful: Wait, what were they again?
+  # You gave her two things to pick from, so she just said yes. If something's bothering her it'll come out, but probably not because you guessed it.
+* Sit down on her bed and wait with her. <stay>
+  ~ I come back in | tell me what it was | I lie down with her for a minute | ok I'll wait till you remember
+  = empathy 2, calm 1; dot +2; +sat, ^easy
+  [DOT closer]
+  DOT happy: Okay, but it might take me like a really long time.
+  # It's nice, and she loves it. She also just found out that forgetting something gets you to come sit down.
+* "Goodnight, Dot. I love you." <boundary>
+  ~ goodnight | it's bedtime, love you | love you, see you in the morning | sleep tight | night dot
+  = limits 3, calm 3; dot +1; ^steady
+  [DOT slump]
+  DOT annoyed: You already said that.
+  YOU: Yep.
+  # You said it exactly like the last three times. It's so boring, and that's why it works.
+* "One more time out of that bed, and there's no Nora's tomorrow." <escalate>
+  ~ that's it, no Nora's tomorrow | I mean it, one more word and you're grounded | get back in bed or no tablet | I'm going to lose my mind
+  = limits 1, calm 0; dot -1; +threat, ^strict
+  DOT curious: But what if I have to throw up?
+  # That's a big one, and it came out because you're tired. She's already looking for a way around it, and now you have to either do it or not do it.
+* "Okay, so just tell me at breakfast." <deflect>
+  ~ it can wait till tomorrow | we'll talk at breakfast | write it down for tomorrow | you'll remember in the morning | tell me in the morning, okay
+  = limits 3, calm 2; dot +0; ^away
+  DOT anxious: But what if I forget it by then?
+  YOU: You already forgot it.
+  # That's fair, and it's kind of funny. It's also something new to argue about, and she's really good at that part.
+--
+{sat} > Twenty minutes go by. She tells you about a kid who ate a crayon. You finally get up.
+{guessed} > You wait a little longer. She asks if you know any more choices.
+{threat} > She pulls both her feet back under the blanket, really fast.
+
+== five
+{threat} > You're almost at the bottom of the stairs when she yells for you again. You go back up, and she points at the blanket so you can see she's still under it.
+{!threat} > You're almost at the bottom of the stairs when she yells for you again, so you go back up.
+> It's Friday. They had a fire drill at school yesterday, and tomorrow she's supposed to go to her friend Nora's, like most Saturdays.
+DOT calm: {Parent}? I have six questions, but they're all super fast.
+{style_strict} DOT nervous: And it's not talking back, it's just questions.
+{style_easy} DOT hopeful: And you can stay for all of them, and you don't even have to take your shoes off.
+{style_away} DOT happy: You came all the way up!
+{style_steady} DOT calm: And I know it's after lights out, but they're lights-out questions.
+LOOK 2 She asks all six in the exact same voice. Which two are really bugging her? | Those two
+* "What if there's a fire?" @said
+  # They had a drill yesterday. She asks this one after every single drill.
+* "Who makes Nora's lunch now?" ! @said
+  = notice 3; +heard_nora
+  # Now? So who used to make it, and how come they stopped?
+* "What if I wanna come home from Nora's?" @said
+  # She asks that every time she goes. Then you have to drag her out of there.
+* "Does it hurt when a tooth comes out?" @said
+  # She's got a loose one, and it's come up every night this week. Mostly she wants to know how much money she gets.
+* "How old is Grandpa?" ! @said
+  = notice 3; +heard_grandpa
+  # He's seventy-two. She's never asked you that before, and he's been coughing all week.
+* "Is the closet door all the way closed?" @said
+  # You already closed it once tonight. She asks you that one every night.
+--
+? It's almost nine, and she's waiting for six answers. What do you say?
+* "You can ask me all six at breakfast." <refuse>
+  ~ no more questions | ask me in the morning | it's too late for this | go to sleep now | we'll talk about it tomorrow
+  = limits 2, calm 2; dot -1; +shut, ^strict
+  DOT sad: Can I just ask the lunch one, though?
+  YOU: At breakfast. Goodnight, Dot.
+  # That's a good rule, and most nights it's the right answer. Tonight one of those was bugging her for real, and she asked twice.
+* "You get like one, so pick your best one." <boundary>
+  ~ just one | okay, one question and that's it | pick the most important one | one, and then goodnight
+  = limits 3, notice 2, calm 2; dot +2; +caught, ^steady
+  > She thinks about it for a really long time.
+  DOT nervous: Who makes Nora's lunch now?
+  YOU: I don't know. How come?
+  # It's still a no to the other five. And when she only had one, she didn't waste it on sharks.
+* "Well, if there's a fire, we all just meet at the mailbox." <inform>
+  ~ sharks have three eyelids | that's a good question, let me explain | yeah some of them do | there's not gonna be a fire | if there's a fire we go outside
+  = empathy 1, notice 1; dot +1; +fire, ^easy
+  DOT curious: But what if the mailbox is on fire?
+  > She turns the lamp on and gets a marker, so you can draw her a map.
+  # That's a real answer, and it's a good thing to know. But she asks that one after every fire drill, and it just cost you fifteen minutes. She still didn't get to talk about the thing that's bugging her.
+* "Wait, what's going on with Nora's lunch?" <ask>
+  ~ wait, go back to the lunch one | why are you asking about lunch | what happened with nora | who used to make it
+  = notice 3, empathy 3; dot +3; +caught, ^steady
+  > She stops messing with Captain's legs.
+  # All six sounded exactly the same, and you still caught it.
+--
+{caught} -> lunch
+
+== six
+[set livingroom night]
+[show plate table]
+{fire} > 9:20. The map's done, and you finally sat down on the couch with your toast. Then you hear feet on the stairs.
+{shut} > 9:15. You finally sat down on the couch with your toast. Then you hear feet on the stairs.
+[show octopus hand DOT]
+[DOT enter]
+YOU: Dot. Why are you up?
+{style_strict} DOT nervous: Please don't be mad.
+{style_away} DOT annoyed: I called you like five times.
+DOT neutral: I can't sleep cause my tummy feels weird, and my legs feel weird too.
+> She's got Captain in one hand, and she's holding the other one out to you.
+{threat} DOT nervous: And it doesn't count as getting out of bed, cause I'm sick.
+{style_easy} DOT hopeful: Can I come sit with you?
+? She's out of bed again, and she says her tummy feels weird. What do you say?
+* "Are you hungry? Cause I've got toast." <fix>
+  ~ do you want a snack | did you eat enough | drink some water | it'll go away, go lie down | you're not sick, you're hungry
+  = empathy 2, notice 1; dot +0; +toast, ^away
+  DOT sad: Like, I keep thinking about lunch.
+  [hide octopus]
+  [show plate hand DOT]
+  > So you give her the toast. She carries it back up to her room, and she doesn't take one bite.
+  # She said lunch, so you gave her food. Anybody would. But that's the second time tonight she's said something about lunch.
+* "Weird like how?" <ask>
+  ~ what's on your mind | what kind of weird | like you're sick or like you're worried | tell me about your tummy
+  = notice 3, empathy 2; dot +2; ^steady
+  DOT sad: Like, I keep thinking about lunch.
+  > You walk her back up to her room.
+  # She said it was her tummy, and you just asked about her tummy. That was an easy way for her to get to the real thing.
+* "Okay, like ten minutes on the couch, and then bed." <appease>
+  ~ okay, come here | just for a little while | you can watch with me | get in | ugh fine come sit with me
+  = empathy 2, limits 0; dot +2; ^easy
+  [DOT sit]
+  > It's more like forty. You can't reach your toast. You're carrying her back upstairs when she says something into your shirt.
+  DOT sad: Like, I keep thinking about lunch.
+  # Everybody does this sometimes, and it did get her talking. She's gonna want the couch tomorrow, too.
+* "Come on, I'll walk you up." <boundary>
+  ~ come on, up we go | I take her hand and walk her up | bed, let's go | back upstairs
+  = limits 3, calm 3; dot +1; ^steady
+  > She takes your hand. Nobody says anything on the stairs. When you get to her room, she doesn't let go.
+  DOT sad: You didn't say who makes Nora's lunch.
+  # She had her hand out, and you took it. It was quiet and nobody was arguing, so she had a second to say what was bugging her.
+* "Dot. Bed. Now." <escalate>
+  ~ go to bed right now | I've had enough | this is the last time | are you kidding me | I'm not doing this all night
+  = limits 1, calm 0; dot -2; +alone, +yelled, ^strict
+  DOT sad: Okay. Sorry.
+  > She goes back up by herself, really quiet.
+  [DOT exit]
+  # You're so tired, and it worked, she went. But she came down here with something, and she took it back up with her.
+--
+
+== lunch
+{!caught} [set kidroom night]
+{!caught} [show octopus bed]
+[music tender]
+{alone} > 10:05. You go up to check on her, and her lamp's on. She's wide awake.
+{alone} DOT neutral: I'm not doing anything, I'm just laying here.
+{yelled} DOT nervous: You're not mad anymore?
+{yelled} YOU: No. I'm not mad.
+{alone} YOU: What's going on with your tummy?
+{alone} DOT sad: Like, I keep thinking about lunch.
+{caught} > You come back in and sit down on the edge of her bed.
+{!caught} > You sit down on the edge of her bed.
+{toast} [show plate bed]
+{toast} > The toast's on her pillow. It's still got all its corners.
+(close DOT)
+[DOT sit]
+DOT sad: It's cause Nora's grandpa used to make her lunch, like every single day, and then he died, and now she has to get hot lunch.
+{heard_nora} > So that's what the "now" was about. It was probably a week ago, right when all of this started.
+{!heard_nora} > You didn't know that. It was probably about a week ago, right when all of this started.
+{the_street:truth} DOT calm: And you told me the real answer about the car, so you have to do it for this one, too.
+{the_street:promised} DOT suspicious: And you said nothing bad's ever gonna happen, but it did, cause it happened to Nora.
+DOT nervous: So like, who would make mine? Like if you died?
+GUT hug her | promise | change the subject | tell her who
+?key "Who would make my lunch if you died?" she says. What do you tell her?
+* "I'd make like a thousand lunches first and put them in the freezer." <deflect>
+  ~ honey, it's late, let's not think about sad stuff | don't worry about it baby | let's think about something happy | that's a question for tomorrow | shh, it's okay, go to sleep
+  = calm 1, empathy 1; dot -1; +dodged, ^away
+  DOT sad: Yeah, but who would, though?
+  > You tell her nobody's going anywhere tonight.
+  # It's a sweet idea, and it almost got her to smile. But she's been lying there trying to figure out who'd do it, and she still doesn't know.
+* "Oh, everybody would, like Remy, and Grandma Gloria, and Aunt Val, and Dev." <inform>
+  ~ we've got a whole list of people | remy would do it | lots of people would, let me tell you who | there's a list, and you'd never miss a lunch
+  = candor 3, calm 3, empathy 2; dot +3; +list, ^steady
+  DOT surprised: Wait, there's a list?
+  YOU: There's a whole list.
+  DOT curious: What would Dev make me?
+  > Dev's your oldest friend. You've seen his refrigerator.
+  YOU: I don't know. Pizza, probably.
+  [DOT point]
+  DOT stern: Okay, then Dev has to be first.
+  # She asked you who, so you told her who. You never even had to talk about the dying part.
+* "I mean, you'd just get hot lunch, like Nora." <honest>
+  ~ you'd buy lunch at school | the school would give you lunch | the lunch lady would | you'd get school lunch
+  = candor 2, calm 1; dot -1; +hotlunch
+  DOT sad: Nora doesn't even eat it.
+  > She waits to see if you've got anything else.
+  # It's an honest answer, and it's probably even right. But she just told you hot lunch is what happens when nobody's left to make it.
+* "No, I'm not going anywhere, Dot." <lie>
+  ~ I'll always be here | nothing's going to happen to me | I'm not gonna die | i'm not dying i promise | that's not gonna happen for a really long time
+  = empathy 2, candor 0; dot +1; +promise, ^easy
+  DOT suspicious: But Nora's grandpa did.
+  DOT stern: Then you have to sign it.
+  [DOT write]
+  > She gets a marker and a piece of paper. She writes I PROMIS I WONT DIE, and she makes a line at the bottom for your name. So you sign it.
+  # You want that to be true so bad. But she just watched it happen to Nora, so now she needs it in writing.
+* "Well, who do you think would?" <ask>
+  ~ what do you think would happen | what are you worried about | who would you want | who do you think would make it
+  = notice 3, empathy 2, candor 1; dot +2; +list, ^steady
+  DOT nervous: Like, me? But I'm not allowed to use the big knife.
+  > She thought she'd have to do it all by herself. You tell her no way, there's a whole list of people. She wants your friend Dev to be first.
+  # You wouldn't have known that if you didn't ask. She's been lying here trying to figure out how to cut her own sandwich.
+--
+{dodged} > She rolls over and looks at the wall for a minute.
+{hotlunch} > She pulls Captain up under her chin.
+{promise} > She puts the paper under her pillow so nothing happens to it.
+{list} > She makes you say the whole list one more time.
+
+== cough
+DOT nervous: And Grandpa keeps coughing and coughing.
+{heard_grandpa} > That's why she asked how old he is.
+? Your dad's been coughing all week. He saw a doctor on Tuesday, and it's a cold. What do you say?
+* "Aw, are you worried about Grandpa?" <ask>
+  ~ does that scare you | is that bothering you too | are you scared he'll die | what are you thinking about grandpa
+  = notice 2, empathy 2; dot +0
+  DOT annoyed: Yeah! That's what I'm SAYING!
+  > You tell her it's just a cold.
+  # She'd just told you. Sometimes you can skip the question and go right to the answer.
+* Call him and put him on speaker. <fix>
+  ~ let's call grandpa | want to talk to him | let's ask him ourselves | we could facetime him
+  = empathy 3, notice 1; dot +2; +called, ^easy
+  [sound calling]
+  > He picks up on the first ring. "What happened?" he says. "Who died?"
+  > It takes a while to straighten that out.
+  # That's really sweet. It's also way past nine, and nobody ever calls your dad after nine with good news.
+* "It's just a cold, he's fine." <minimize>
+  ~ he's okay, it's only a cold | the doctor said it's a cold | it's nothing, he's fine | grandpa's fine
+  = calm 3, candor 3; dot +1; ^steady
+  DOT suspicious: Like a regular cold?
+  YOU: Like a really regular cold.
+  # A lot of the time "he's fine" is just something people say. This time it's true, so you said it and you were done.
+* "I mean, he's seventy-two, but a doctor looked at him on Tuesday." <honest>
+  ~ he's getting older | well, he's old, but he's healthy | everybody gets old, honey | he's not young anymore, but he's okay
+  = candor 2, calm 1; dot +0; +seventytwo, ^away
+  DOT anxious: Nora's grandpa was seventy.
+  # That's all true, and the doctor part's good. But you started with how old he is, and now she's doing math, and it's not coming out good for Grandpa.
+--
+{called} > Now everybody's wide awake, in two different houses.
+{seventytwo} > She's got that look she gets when she's subtracting.
+
+== last
+[music none]
+{caught} > It's 9:31. She lies down, and you turn off the light.
+{alone} > It's 10:25. She lies down, and you turn off the light.
+{!caught & !alone} > It's almost ten. She lies down, and you turn off the light.
+[DOT lie]
+> You're so tired that her rug looks comfortable.
+DOT calm: Okay, wait. One more thing.
+? The light's off, and she's got one more thing. What do you say?
+{threat} * "What?" <ask>
+  ~ what is it | okay, what | yes | go ahead | what now
+  = notice 3, empathy 3, candor 2; dot +2; +cleared, ^steady
+  DOT nervous: Um, am I still allowed to go to Nora's?
+  YOU: Yeah. I only said that cause I was tired.
+  DOT relieved: Okay, good. Cause I'm gonna let her hold Captain the whole time.
+  # Any other night, that's a trap. But you said no Nora's an hour ago, and she's been holding on to that this whole time.
+* "Okay, last one, so make it good." <invite>
+  ~ okay, one more | last question | this is the last one | make it quick
+  = notice 1, empathy 1; dot +0; ^easy
+  {!threat} DOT happy: Do sharks have lunch? Or do they just, like, eat all day?
+  {!threat} > That one takes fifteen minutes.
+  {threat} DOT nervous: Um, never mind. It's not a good one.
+  # You already got to the real one tonight. You said to make it good, so now she's trying to think of something good.
+* "Not one more word, or you're not going to Nora's." <escalate>
+  ~ that's enough, not another word | one more word and no nora's | I'm serious, not a peep | that's it, no more talking or else
+  = limits 0, calm 0; dot -3; +noword, ^strict
+  DOT afraid: Okay.
+  DOT anxious: Wait, was that one?
+  # You were so close. It's been a really long night, and it just came out. She's going to do exactly what you said, though.
+* Put your hand on her back and count to fifty in your head. <stay>
+  ~ I sit with her quietly | I rub her back | I stay until she's asleep | just rub her back till she falls asleep
+  = empathy 3, calm 1; dot +2; +rug, ^easy
+  > You get to about thirty. Then it's 2:15 in the morning, you're on the rug, and there's an octopus on your face.
+  # That's really nice, and it worked. It worked on both of you, though. And tomorrow night she's going to want the hand.
+* Say goodnight again, the same way as before. <boundary>
+  ~ goodnight, Dot, I love you | goodnight | see you in the morning | same as before, love you | night night love you
+  = limits 3, calm 3, empathy 1; dot +1; ^steady
+  YOU: Goodnight, Dot. I love you.
+  DOT tired: You said that like a hundred times.
+  # You did. She's still gonna check, and it's still gonna be the same, and that's how she falls asleep.
+--
+{noword} -> pointing
+{promise} -> signed
+{!list} -> awake
+{seventytwo} -> daily
+
+== dev
+[set kitchen morning]
+[music light]
+[show papers wall]
+> In the morning there's a list on the fridge in crayon. It says WHO MAKES LUNCH, and Dev is number one.
+[DOT hips]
+DOT calm: You gotta tell him he's first, cause he has to practice.
+{called} > Your dad calls at seven to make sure everybody's still alive.
+{rug} > You can't really turn your neck.
+{threat & !cleared} > She didn't pack for Nora's. She didn't know if she was still allowed to go. You tell her to go get Captain.
+LATER: You tell Dev. He takes it really seriously. Every Friday he texts you a picture of a sandwich.
+END Dev's first on the list
+
+== daily
+[set kitchen morning]
+[music light]
+[show papers wall]
+> In the morning there's a list on the fridge. It says WHO MAKES LUNCH. Grandpa's not on it, because of the cough.
+[DOT phone]
+DOT calm: Hi, Grandpa. Are you still coughing?
+LATER: She calls him again at lunch, and again before bed. She writes down how many times he coughs. He thinks she just likes talking to him.
+END She called Grandpa three times
+
+== signed
+[set kitchen morning]
+[show letter wall]
+> In the morning it's on the fridge. I PROMIS I WONT DIE, in purple marker, with your name at the bottom.
+[DOT hips]
+DOT stern: You can't take it down, cause you signed it.
+LATER: On Tuesday there's a lot of traffic, and you're twenty minutes late to pick her up. She's standing at the gate with her backpack on, and she's holding the paper.
+END You signed it
+
+== pointing
+[set kitchen morning]
+[DOT sit]
+> At breakfast she points at the cereal. Then she points at the milk. You said not one more word.
+[DOT point]
+{list} > There's a list on the fridge in crayon, WHO MAKES LUNCH. She must've done it really quietly.
+LATER: You tell her she can talk. She waits till she gets to Nora's, just to be safe.
+END Not one more word
+
+== awake
+{!toast & !rug} > You go downstairs and finally eat your toast. It's really cold. You can hear her up there, asking Captain.
+{toast & !rug} > You go downstairs and make some more toast. You can hear her up there, asking Captain.
+{!toast & rug} > You go downstairs and finally eat your toast. It's really, really cold.
+{toast & rug} > You go downstairs and make some more toast. She doesn't wake up.
+[set hallway day]
+[DOT stand]
+> On Monday you pick her up from school. She says she asked the lunch lady who'd make her lunch if you died.
+DOT calm: And she said she would. She said she makes everybody's.
+LATER: It's a pretty good answer. Nora gets hot lunch too now, so they sit together. Dot never asks you about it again.
+END She asked the lunch lady

@@ -1,0 +1,157 @@
+? Bram's walking right at her. "Excuse me? Hey! Where is it?" What do you do?
+1 ~ bram, was anybody else up here | who else has been here tonight | did somebody else come by
+2 ~ she's been here two years and nothing's gone missing | nobody's ever lost anything with her here | why would she take it now
+3 ~ Bram, when did you last actually see it? | when did you see it last | when's the last time you had it | are you sure you left it there
+4 ~ Let me ask her. Calm down. | i'll ask her, you're yelling | let me talk to her | excuse me, have you seen a laptop
+5 ~ stay out of it | do nothing | pretend i'm working
+BRAM angry: Then where is it? It didn't just walk out of here!
+~ Bram, stop. You don't know she took it. | Back up, man. You can't walk up and accuse somebody. Let's call security or IT before you say something you can't take back. | Bram, stop. Lower your voice. We don't know anything yet. | Hold on, hold on. We were in that conference room till eight-thirty and you just went for a burrito, there could be ten explanations. Let's look before you yell at anybody. | bro chill she didnt take it | she didn't take it | you don't know it was her | you can't just accuse her | bram, stop
+BRAM angry: Don't tell me to calm down! That's a two-thousand-dollar laptop!
+~ bram chill | bro chill | I'm sure there's a good explanation, everybody just take a breath. | calm down | relax bram | chill | take a breath
+BRAM annoyed: I looked! It was on my desk, and it's not on my desk!
+~ Hang on, let's check around first. | Did you check the conference room, or your car? | Say quietly, "Maybe we should check around first?" | Start checking the conference room and call IT. | Hang on, we don't know anything yet. Let's check with IT and look around first. | Bram, did you actually look in the conference room? | did you check the conference room | let's look around first | is it in your car | maybe you moved it
+WOMAN neutral: I'm just doing the trash.
+~ I'm really sorry about him, Rosalia. | Rosalia, I'm so sorry, he's just freaked out. It's not you. | i'm sorry about him | rosalia, i'm so sorry | don't mind him
+* You get in front of him. He pulls away and goes right around you.
+~ step in between him and her | Step in between Bram and Rosalia. | I step in front of Bram and tell him to calm down and not accuse her. | I grab Bram's arm and pull him back to his desk. | step in front of him | block him | grab his arm | hold bram back
+BRAM angry: That's not why! She's the only one here!
+~ You're accusing her because she's the cleaner, and it's gross. | it's just cause she's the cleaner | that's racist | would you ask me that | you're only blaming her because she cleans
+BRAM angry: That's not funny! All my stuff's on there!
+~ Yeah, she hid it in the trash bag with your burrito. | maybe your burrito took it | lol did you lose it again | sure, she ate it
+BRAM angry: Thank you! That's all I'm saying!
+~ I back him up and ask her to open her bag. | yeah, check her bag | ask her what's in the bag | she probably has it
+BRAM annoyed: I don't know! I'm looking for mine!
+~ Did the other laptops in here disappear too? | are the other laptops gone too | look, all the desks are empty | is anybody else's missing
+BRAM annoyed: It's a laptop! You can't just call it!
+~ I call Bram's laptop to see if it makes a noise. | try calling it | can you track it | does it have a tracker | find my laptop
+
+? She's holding her bag open for Bram, and she's looking at you. What do you do?
+1 ~ zip up her bag | close the bag and hand it back | take the bag and shut it
+2 ~ Great, check my bag too while you're at it. | Put my own bag on the desk and open it first. | I dump out my own bag first and make Bram do his too. | search my bag first | put my bag on the desk | look in mine too
+3 ~ Call IT and ask if somebody picked it up. | call it | ask it if they took it | try the it desk
+4 ~ tell him no, call security or the police if you want but don't dig through her lunch | No. We're not looking in your bag. I'm sorry, Rosalia. Bram, hang up. | You don't have to do that. Close your bag. | No. Bram, we're not searching her stuff. | u dont have to | Rosalia, you don't have to show anybody anything. If he thinks something got stolen, he can call the police and check the cameras, and check all of us. | No. He's not looking in your bag. Zip it up. | dont do it bram | It's okay, you don't have to. | This is messed up. Tell the manager we're not searching anybody. | Rosalia, you don't have to show us anything. I've been here all night too and nobody's asking to look in my backpack. Bram, hang up. | Don't. You don't need to show us anything, Rosalia. | no dont look thats messed up | you don't have to show him | close your bag | nobody's looking in her bag
+BRAM embarrassed: I'm not saying it was her. It's just a quick look.
+~ Sir, do you have any reason to think it was her? | Bram, why would we look in her bag and not anybody else's? | I tell the manager we have no reason to think she did it. | why do you think it was her | why her bag | we have no reason to think it was her
+WOMAN neutral: It's fine. He can look.
+~ I'm so sorry about this. | I'm really sorry you're being asked this. I don't think you took it. | I'm really sorry, I know you work really hard here. | i'm sorry | i'm so sorry about this | i know you didn't take it
+WOMAN neutral: It's faster if he looks.
+~ Are you okay with this? You can say no. | are you okay with this | you can say no | is this okay with you
+* You put your hand out. Bram stops. She's still holding the bag open.
+~ put my hand out to stop Bram from looking | stop bram | get between bram and the bag | hold bram back
+BRAM annoyed: I can't just hang up on the building guy.
+~ Hang up, Bram. This isn't okay. | I take Bram's phone and hang up. | hang up | get off the phone | take his phone
+* Bram leans over a little. Then he looks at you, like maybe you should do it.
+~ Go ahead, Bram, let's just check so we can cross it off. | go ahead and look | just check it | let's get it over with | look in her bag
+WOMAN neutral: You did. Just now.
+~ Who asked you already, and when? | who asked you | who already asked you | when did you get asked
+
+? She just got treated like a thief, and she's still standing here. What do you say to her?
+1 ~ go home, i'll finish | i'll take out the rest of the trash | take the night off
+2 ~ I'm really sorry. That was not okay. | I should've stopped him. | im so sorry about that | I'm sorry we did that to you. I know you didn't take it, and if anybody says different, I'll tell them what happened. | Rosalia, that was wrong, and I'm sorry. | sorry about that. rly | I'm sorry. | You didn't deserve that, and I should've stopped him. | I'm so sorry. You've been here since five doing every room on this floor, and we turned around and did that to you. That's on us, not you. | I'm really sorry we did that to you. | That wasn't right, and I should've stopped it. I'm sorry I didn't. | sry abt that. he was out of line | i'm sorry | that was wrong, sorry | i'm sorry he did that
+3 ~ your name's rosalia, right | what's your name | i'm sorry, i never asked your name
+4 ~ did you see anyone | did somebody come in here earlier | did you see who took it
+WOMAN neutral: I'm fine. I'm just a little behind now.
+~ Are you okay? | Are you all right? | are you okay | you okay | are you alright
+WOMAN neutral: Thank you. I just want to finish the floor.
+~ Thank you for being patient with us, you didn't have to be. | You handled that with a lot more class than we did. | You do such a great job around here, we really appreciate you. | thanks for being so patient | you do a great job | you handled that really well
+WOMAN neutral: Not here.
+~ Has this happened to you here before? | Who asked you before? Did something happen? | has this happened before | do people do this to you a lot | did somebody ask you that before
+BRAM annoyed: What? What are you looking at me for?
+~ glare at Bram and wait for him to apologize | look at bram | wait for bram to apologize | give bram a look
+WOMAN neutral: Mm-hm.
+~ Well, he's a lot nicer after a burrito. Usually. | he gets like that | he's nicer when he's eaten | he's not always like this
+WOMAN nervous: No, no, don't write anything, please.
+~ I'll write down that you didn't take anything, and I'll send it to the manager. | i'll tell the manager you didn't take it | i'll put it in writing | i'll write to the building
+* You reach over to help. She pulls the bag back a little.
+WOMAN neutral: I've got it.
+~ Hand her the clipboard and hold her bag while she gets her coat. | I help her put her lunch back in the bag. | help her with her bag | hold her bag | help her pack up
+WOMAN neutral: Okay.
+~ Well, we had to check, no hard feelings. | no hard feelings | we had to check | you understand, right
+WOMAN neutral: I'm in and out. It's all on the paper there.
+~ What time were you in this room tonight? | when were you in here | what time did you get here | how long have you been here
+WOMAN neutral: No, thank you. I can't sit down, I've still got two rooms.
+~ I offer to make her a coffee and sit with her. | want a coffee | can i get you some water | sit down for a minute
+
+? Bram's on his way out, and she's still standing there. What do you say?
+1 ~ i'll email everybody that it was it | i'm telling the whole office it was it | i'll let everybody know what happened
+2 ~ No, there's harm done. You accused her. | Sure, no harm, except the whole part where you called her a thief. | There was harm. You called her a thief and so did the building guy. | that's not no harm | yes there was harm | you called her a thief
+3 ~ Call the building guy back and tell him it wasn't her. | tell the building manager it wasn't her | text him back right now | did you tell the building guy
+4 ~ Bram, you owe her an apology. | apologize bram | Hold on. She had to open her bag for you over an email you didn't read. Say sorry before you go. | No harm done to us. Bram, apologize to her before you leave. | bram. say sorry | Bram, you owe her an apology before you leave. | bram wtf say sorry | say sorry | apologize to her | you owe her an apology, bram
+WOMAN neutral: Okay. Thank you.
+~ I'm so sorry, Rosalia. It was IT the whole time. | Hang on, we had those emails since Monday and none of us read them, and she saw the guy with the blue cart. If we'd just asked her, nobody would've looked in her lunch. I'm sorry, Rosalia. | I'm sorry. You saw exactly what happened and nobody asked you. | Rosalia, I'm so sorry. You didn't do anything wrong. | i'm so sorry rosalia | sorry, we should've asked you | i'm sorry we didn't listen
+WOMAN nervous: No, no. You don't have to tell them anything.
+~ I'll email the manager tonight and say it was IT, and copy her company. | Rosalia, do you need anything in writing for your boss? | i'll email your company | do you need a letter for your boss | want me to tell your boss
+WOMAN neutral: Yeah. I've still got two rooms.
+~ Are you gonna be okay? | are you okay | will you be alright | are you gonna be ok
+BRAM confused: What are you doing? I wanna go home.
+~ stand in front of the elevator | Block the door till Bram turns around. | I block the door so Bram can't leave yet. | block the door | stand in his way | hold the elevator | stop bram
+BRAM relieved: Yeah. God, what a night.
+~ Um, I'm really glad we found it. | Yep, all good, have a nice night. | It's been a long night for everybody, and thank you for being so patient. | glad we found it | good night bram | all good | long night, huh
+WOMAN neutral: I just saw a boy with a cart. I didn't know what it was for.
+~ Did you know it was IT the whole time? | did you know it was it | why didn't you say anything | you knew the whole time
+WOMAN neutral: He said hi. He had those things in his ears.
+~ What did the boy with the blue cart say to you? | what did the it guy say | did you talk to him | who was the boy with the cart
+
+? She just told you this has happened to her before. What do you say?
+1 ~ I'll make sure your company knows it wasn't you. | That's awful, and then we go and do it again. If anybody emails about tonight, I want to write back first. Do you have your supervisor's email? | I'm really sorry. And I'm not great either, you've been emptying my trash for two years and I never asked you anything. I'll put tonight in writing so there's no question. | I believe you, and I'll write to your company myself so they hear it was IT. | i'll write to your company | i'll tell your boss it wasn't you | i'll email them tonight
+2 ~ thats so messed up | People lose their minds and it's always somebody else's fault. | That's garbage. They blamed you because it was easy. | that's awful | behind the sink, seriously
+3 ~ If anybody says a word about tonight, give them my number. I'll vouch for you. | I offer to sign a note saying I saw the whole thing. | here's my number | have them call me | i'll vouch for you, take my number
+4 ~ Did you get to keep your job? | What happened to you after that? | What happened after that? Did you lose the job? | What happened to your job at the other building? | what happened after that | did you lose your job | what did you do then
+WOMAN neutral: No. Nobody said anything.
+~ That's not fair. They never even asked you? | Did they ever apologize to you? | did they apologize | did they ever say sorry to you | they didn't even ask you
+* You sit down. She looks at the chair, and then at you, and she keeps wiping the desk.
+~ pull up a chair and listen | Sit on the edge of Luis's desk and listen. | I stop what I'm doing and pull up a chair to listen. | sit down and listen | pull up a chair | just listen
+WOMAN neutral: Thank you. I like this floor. It's quiet.
+~ You've put up with a lot, and you're still doing good work here. | you do great work | you work really hard | we're lucky to have you here
+WOMAN neutral: Yeah. That's what they said, too.
+~ I'm sure that was just a misunderstanding, don't worry about it. | it was probably a misunderstanding | i'm sure they didn't mean it | don't worry about it
+WOMAN neutral: It's okay. It was a while ago.
+~ I'm really sorry that happened to you. | I'm sorry that happened. It isn't right. | Oh. I'm sorry, I didn't know. | I'm so sorry. That should never happen to you. | That must be so hard, you don't deserve that. | thats awful im sorry | i'm sorry that happened | i'm so sorry | i didn't know
+
+? They're moving her to another building, and she's still on the phone. What do you do?
+1 ~ tell him it was it | did you say they found it | tell them you didn't take it
+2 ~ Tell her I'll write to her company tonight. | Write an email to the building manager saying she did nothing wrong and we want her here. | i email the building manager rn and cc her company | i'll email your boss | i'm gonna write to your company | i'll send them an email tonight
+3 ~ Tell them it's a mistake, and ask to talk to them. | Wave to her and ask for the phone. | let me talk to them | Can I talk to your boss? You didn't do anything, and I'll put that in writing tonight with my name on it. | Get her company's number and call them right now. | thats not ok. let me talk to them | Hold my hand out for the phone. | Rosalia, ask them if I can talk to them. I was here, it was our mistake, and I don't want you driving out to the airport because Bram didn't read an email. | I ask to talk to her company and take the phone. | let me talk to him | can i have the phone | ask if i can talk to them
+4 ~ hold the door | give her some privacy | wait by the elevator till she's done
+* She's still listening. "Yes," she says. "Yes. Okay."
+~ Wait till she hangs up and ask if she's okay. | I wait until she hangs up and ask if they're moving her because of this. | wait till she's off the phone | wait for her to hang up | wait and ask if she's okay
+WOMAN neutral: I don't know. They don't say.
+~ Are they moving you because of tonight? | Is that because of tonight? | Is that because of what happened tonight? | is that because of tonight | is this about the laptop | why are they moving you
+WOMAN neutral: It's two buses.
+~ Ask her if she wants to move. | Which building is it, is it farther from your house? | is it far | do you want to go there | which building | how will you get there
+* You call Bram. It rings and rings. He's probably driving already.
+~ text Bram to get back up here right now | I hit the elevator button and go get Bram back up here. | get bram back here | call bram | go get bram
+WOMAN nervous: Shh. He can hear you.
+~ Unbelievable. Bram gets a burrito and you get the airport. | They can't move you for something you didn't do. I'm gonna raise hell. | that's not fair | they can't do that | this is unbelievable | that's bullshit
+* She nods at you. She's still listening to the phone.
+~ I'm sorry. Whoever gets you next is lucky. | I smile and tell her good luck at the new place. | good luck | i'm sorry | they're lucky to get you
+* You wave. The elevator's still going down with Bram in it, so you just stand there.
+~ I wave goodnight and head home. | go home | say good night and leave | leave
+* You hold it out. She nods, and she points at the phone. He's still talking.
+~ I write down my name and number so she can have her boss call me. | write down my number for her | give her my name and number | here, have them call me
+
+? It's just you and her now, the vacuum's really loud, and she's not looking at you. What do you do?
+1 ~ Turn off the vacuum for a second and apologize properly. | I go over and ask her to turn off the vacuum so I can say sorry again. | turn it off and say sorry | switch off the vacuum and apologize | stop the vacuum, i'm sorry
+2 ~ wait until she's finished and apologize | when she's done tell her i should've stopped him | sorry, i should've said something
+3 ~ leave my number for her | put a note with my number on the cart | write my number down in case they call
+4 ~ leave her some money | give her twenty bucks | leave a tip and a thank you note
+* You say it. She can't hear you, and she points at the vacuum.
+~ Turn to her and say I'm sorry. | say bye and sorry | say sorry | tell her i'm sorry | i'm sorry
+WOMAN neutral: Okay. To everybody?
+~ Go over and tell her I emailed everybody that it was IT. | tap the vacuum so she turns it off, then show her the email | I sent that to everybody so nobody thinks it was you. I'm sorry I didn't just ask you in the first place. | Wave till she looks up, and say, "I sent everybody an email that it was IT. If your company hears anything different, I'll tell them what happened." | tell her about the email | i told everybody it was it | show her the email i sent
+WOMAN neutral: I'm fine. I'm just working.
+~ Ask her if she's okay. | hey. u ok? | u ok? | are you okay | you ok | hey, you alright
+WOMAN neutral: Sometimes they call. That's all.
+~ Is everything okay with your phone? Are you in trouble? | Is something going on with your phone? Are you waiting on a call? | I ask, "Are you waiting for a call?" | who's gonna call | why do you keep looking at your phone | are you in trouble
+* You get your coat. She's still on the same piece of carpet, and you're still standing there.
+~ Leave her alone and pack up to go. | Leave her alone and pack up my stuff. | I grab my bag and leave her alone. | go home | leave her alone | pack up and go
+* You try to help. She waits till you're done, and then she does it over again.
+~ Start picking chairs up out of her way. | I pick up a trash bag and empty the other cans for her. | help her clean | move the chairs for her | empty some trash cans
+* You sit there. She does the same piece of carpet again.
+~ Just sit there and pretend the vacuum is very interesting. | Why does she keep doing the same spot? | just watch her | do nothing | why is she doing the same spot
+WOMAN nervous: No, please. Don't call them.
+~ Ask for her company's number so I can send them the same thing. | I wait until she's done, and then ask if she wants me to call anybody. | should i call somebody | what's your company's number | want me to call your boss
+WOMAN neutral: No. It's okay, though.
+~ Tell her I know an email doesn't fix it. | i know that doesn't fix it | that doesn't make it okay, i know | i know an email's not enough
+* She nods. You don't know if she could even hear you.
+~ Tell her goodnight and thank her for all of it. | I tell her she's doing a great job and I hope she has a good night. | good night | have a good night rosalia | thank you for everything

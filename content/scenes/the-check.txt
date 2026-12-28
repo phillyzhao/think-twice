@@ -1,0 +1,457 @@
+title: The Check
+id: the-check
+region: parietal
+role: friend
+level: 1
+minutes: 5
+skills: number, notice, courage, perspective
+cast: dev, thandi, oscar, woman(Noemi: she young)
+set: restaurant, night
+notes: none
+logline: Dinner for four comes to $212, and your friend Dev says to just split it.
+before: You and Dev and Thandi eat at your friend Oscar's restaurant most Fridays. You've got a pretty good job now, so you don't really look at the check anymore. Tonight Thandi brought somebody new from her office.
+goal: You want everybody to have a good time and come back next week.
+principle: Say it so they don't have to
+why: Splitting it evenly is great for whoever ordered the most. The person who ordered the least usually can't say anything, because it's embarrassing. If you can afford to look cheap for ten seconds, it's a lot easier for you to say it.
+takeaway: You could afford to say something. She couldn't.
+mission: Next time you're splitting a bill, say "let's just do our own" before the cards come out.
+ifthen: When somebody says "let's just split it" | I will look at what everybody had before I say yes
+---
+
+== start
+SPARE THANDI
+rude cold: Okay, no. Try that again.
+huh confused: What?
+nice warm: Aw. Who are you right now?
+ask thoughtful: I don't know. Ask me something easier.
+joke amused: Okay, that was actually funny.
+off confused: What does that have to do with anything?
+quiet suspicious: Why are you making that face?
+--
+[DEV sit]
+[THANDI sit]
+[WOMAN sit]
+[show wine table]
+[show breadbasket table]
+[show receipt table]
+(wide)
+DEV happy: Let's just split it four ways. That's easiest, right?
+> Dev had a steak, two cocktails, and three appetizers "for the table." You had soup. Nobody's drinking the wine. It's Oscar's house red.
+THANDI neutral: Yeah, that's fine with me.
+> Noemi had soup, too, and most of the bread. She's 23, she started with Thandi three weeks ago, and you met her tonight. She's hardly said a word. Her bus is at 10:40.
+WOMAN nervous: Yeah, sure! No, that's great!
+CALC The check is $212. You split it four ways, and everybody adds a 20% tip on their part. How much does each person pay? | 63.60 ~0.1 | dollars
+right:
+  = number 3
+  > $63.60 each. The soup was nine dollars.
+wrong:
+  = number 0
+  THANDI bored: So that's sixty-three sixty each.
+  > Thandi always does that in her head. The soup was nine dollars.
+  # 212 divided by 4 is 53. Twenty percent of 53 is 10.60. So it's 63.60 each, and two of you had a nine-dollar soup.
+--
+[WOMAN text]
+[WOMAN lookdown]
+LOOK 2 Noemi says it's fine. What tells you it isn't?
+* She hasn't touched her wine. @wine
+  # Nobody has. It's Oscar's house red, and it's terrible.
+* She said yes about three times. ! @said
+  = notice 3
+  # "Yeah, sure! No, that's great!" Nobody's that excited about paying sixty-three dollars for soup.
+* She's looking something up on her phone. @hands
+  # That's her bus. It's at 10:40.
+* There's no bread left. ! @breadbasket
+  = notice 3
+  # She ate most of it. She got the cheapest thing on the menu, and then she filled up on the part that's free.
+* She's hardly said anything all night. @face
+  # She's 23, and she's having dinner with her boss and her boss's friends. Anybody would be quiet.
+[WOMAN sit]
+GUT just pay | say something | look at Thandi | ask Noemi
+?key12 Everybody's getting a card out. What do you do?
+* "Noemi, you only had soup. Is that okay with you?" <ask>
+  ~ are you okay with that, noemi | can you afford that | do you wanna pay less | noemi you don't have to
+  = notice 2, perspective 1, courage 1; thandi -1; +spot
+  > Everybody looks at Noemi.
+  WOMAN embarrassed: What? No, no! It's totally fine! Seriously!
+  # You noticed, and that's good. But she's not going to say she can't afford it with everybody staring at her.
+* "Dev, dude, you had a steak and two cocktails." <confront>
+  ~ you ate more than everyone | you should pay more, dev | you had the most expensive thing | come on, dev
+  = courage 2, perspective 2; dev -1; +steak
+  DEV embarrassed: Okay, but I got the appetizers for everybody! I was being nice!
+  # You're right, and it's kinda funny. But now everybody's talking about Dev, and Noemi still has to pay sixty bucks.
+* "I'm not paying sixty-three bucks for soup. I'll do my own." <honest>
+  ~ let's each pay for what we had | I only had soup, can we do our own | can we split it by what we ordered | im just gonna pay for mine
+  = courage 3, perspective 3, notice 2; thandi +1; +soup, +first
+  DEV annoyed: Dude, seriously? It's like fifty bucks.
+  THANDI amused: Oh my god, you're so cheap. I love you, but you are so cheap.
+  WOMAN relieved: Oh, okay! Then I'll do mine, too.
+  # You looked cheap for ten seconds, and you can afford that. All she had to do was say "me too."
+* "I got hers. She's new." <act>
+  ~ I'll pay for noemi | hers is on me | put noemi's on mine | let me get that for you
+  = notice 2, courage 1; +spot, +covered
+  WOMAN embarrassed: Oh my god, no, you don't have to do that.
+  DEV happy: Aw, that's so nice! So it's three ways, then.
+  # That was nice of you. But she just met you, and now she thinks she owes you sixty-three dollars, in front of her boss.
+*! Get your card out, too. <comply>
+  ~ sounds good | just pay | reach for my card | fine by me
+  = perspective 1; dev +1; +went_along
+  > Everybody puts a card down. Noemi's is the last one.
+  # You can afford it, so you didn't really think about it. For her that's most of a week of groceries.
+--
+{covered} -> payback
+{went_along} -> register
+
+== evens
+{first} > So now there are two people paying for soup, and Dev's just sitting there.
+{spot} > Noemi's smiling really hard. Her card's already on the table.
+{steak} > Dev counts the empty appetizer plates. Noemi had one meatball.
+DEV neutral: I mean, it all evens out, right? Like, eventually.
+> He says this every time. He also gets the steak every time.
+? He's got the pen in his hand, and he's about to write a four on the check. What do you say?
+{!first} * "I'll put in eighty. You guys split the rest." <fix>
+  ~ I'll pay a little more | let me put in extra | I can throw in more than you guys | I'll cover the tip for everybody
+  = perspective 1; dev +1; -soup, +folded
+  DEV happy: Exactly! Nobody's counting!
+  # That was generous, and it got Noemi five dollars off. She's still paying fifty-eight dollars for soup.
+{first} * "You know what, forget it. I'll put in eighty, you guys split the rest." <fix>
+  ~ okay fine, I'll pay a little more | forget it, let me put in extra | never mind, I'll throw in more than you guys | fine, let's split it, I'll cover the tip
+  = perspective 1; dev +1; -soup, +folded
+  DEV happy: Exactly! Nobody's counting!
+  # That was generous. But Noemi was about to pay nine dollars, because you said it first. Now she's back up to fifty-eight.
+* "Read it out loud. How much were those cocktails?" <act>
+  ~ let's itemize it | what did everyone have | read the check out loud | lemme see the check
+  = courage 1, perspective 2, notice 2; dev -1; +soup, +itemized
+  [show receipt hand DEV]
+  DEV playful: Okay, let's see. Steak, fifty-four. Two old fashioneds, thirty-two. So that's... wait, that's all me.
+  DEV shocked: So I'm eighty-six dollars, like, just me? What the hell?
+  # He read it himself, so you didn't have to say anything to him. But then he kept reading, and the whole room got to hear who had what.
+* "It's easy to say that when you've got money, Dev." <honest>
+  ~ some people don't have money | not everyone makes what you make | think about other people dude | you need to check yourself
+  = courage 2, perspective 1; dev -1, thandi -1; +spot, +soup, +told_table
+  > Everybody's trying really hard not to look at Noemi.
+  DEV ashamed: No, yeah, you're right, sorry. Everybody just do your own.
+  # It worked, and she only has to pay for soup. But you also told the whole table that somebody here is broke, and everybody knows who.
+* "It evens out for you. You always get the steak." <confront>
+  ~ sure it does for you | funny how it always evens out for you | it never evens out for the soup people
+  = courage 2, perspective 3, notice 2; dev +1; +soup, +teased
+  > Dev looks at his plate.
+  DEV embarrassed: Huh. Yeah, okay, that's fair. Everybody just do your own.
+  # He says it every time, and he gets the steak every time. You said so, and that's all he needed. Nobody else had to be in it.
+--
+{folded} > He does it on his phone. So it's eighty for you, and fifty-eight for everybody else. He writes it down.
+{folded} -> register
+{itemized} > "Soup, nine," he says. "Soup, nine." The people at the next table are listening now. Noemi pays her nine dollars really fast.
+{teased} [hide phone]
+{teased} > So everybody pays for what they had. Noemi's is nine dollars, and she puts her phone away.
+{told_table} > So everybody pays for what they had. Noemi's is nine dollars. She says thank you, really quietly, to nobody.
+-> grappa
+
+== payback
+[WOMAN stand]
+[show money hand WOMAN]
+> You're getting your coat, and Noemi comes up behind you. She's got her wallet open.
+WOMAN nervous: Okay, so, I've got thirty-one dollars on me, and I can get you the rest on the fifteenth.
+SPARE WOMAN
+rude embarrassed: What? No, no! It's totally fine! Seriously!
+huh embarrassed: What? No, no! It's totally fine! Seriously!
+nice embarrassed: What? No, no! It's totally fine! Seriously!
+ask embarrassed: What? No, no! It's totally fine! Seriously!
+joke embarrassed: What? No, no! It's totally fine! Seriously!
+off embarrassed: What? No, no! It's totally fine! Seriously!
+quiet embarrassed: What? No, no! It's totally fine! Seriously!
+--
+? "I can get you the rest on the fifteenth," Noemi says. She's holding out thirty-one dollars. What do you do?
+* "You can get the next one." <deflect>
+  ~ get me next time | buy me a drink sometime | you'll get the next one | next time's on you
+  = perspective 1; +next_one
+  WOMAN nervous: Yeah! Yeah, totally. Next time.
+  # It's what everybody says, and it's nice. But the next one's going to be sixty dollars, too, and she just told you when she gets paid.
+* Take the thirty-one dollars. <comply>
+  ~ okay, thanks | sure, that works | I take the money | thirty-one's fine, forget the rest
+  = perspective 2; +took_it
+  [show money hand]
+  > She looks really happy about it. Then she checks if she's still got her bus card.
+  # She wanted to pay you, and you let her, and that part's good. But that's everything she had on her, and she had a nine-dollar soup.
+* "Oh my god, no, put that away. You don't owe me anything." <refuse>
+  ~ don't worry about it | no no, it's on me | keep your money | I don't want it, put it away
+  = notice 1; +put_away
+  > She says no, please, and you say no, seriously. You do that like four times, and now everybody's watching.
+  # You were being generous, and you meant it. But she came over here so she wouldn't owe you anything, and now she still does.
+* Take ten, and give her a dollar back. <act>
+  ~ just give me nine, that's what the soup was | your soup was nine bucks | take nine dollars | I take a ten and give her change
+  = perspective 3, notice 2, courage 2; +soup, +paid_nine, -spot, -covered
+  > "It was nine dollars," you say. She looks at the dollar. Then she puts the rest of it back in her wallet, really fast.
+  WOMAN relieved: Okay, yeah. I mean, I did have soup.
+  # She wanted to be even with you, and now she is. She paid for her own dinner, and nobody had to say it at the table.
+--
+[hide money]
+{paid_nine} -> street
+-> busstop
+
+== register
+[WOMAN stand]
+[OSCAR enter]
+{folded & first} > Noemi had her nine dollars out already. She puts it back in her pocket.
+> You go get your coat. Noemi's up at the register with Oscar.
+WOMAN to OSCAR nervous: Can I do like thirty on this one, and then the rest on this one?
+SPARE WOMAN
+rude embarrassed: What? No, no! It's totally fine! Seriously!
+huh embarrassed: What? No, no! It's totally fine! Seriously!
+nice embarrassed: What? No, no! It's totally fine! Seriously!
+ask embarrassed: What? No, no! It's totally fine! Seriously!
+joke embarrassed: What? No, no! It's totally fine! Seriously!
+off embarrassed: What? No, no! It's totally fine! Seriously!
+quiet embarrassed: What? No, no! It's totally fine! Seriously!
+--
+? She's whispering, and you're right behind her. What do you do?
+* "Oscar, put hers on mine." <fix>
+  ~ I'll cover it | let me get that for you | I've got hers | just charge me for it
+  = notice 2, courage 1; +covered
+  WOMAN embarrassed: Oh, no, you don't have to do that.
+  > Her face is really red.
+  # That was nice of you. But she just met you, and now she knows you heard her, and she thinks she owes you for dinner.
+* Go wait by the door till she's done. <withdraw>
+  ~ pretend I didn't see | give her privacy | say nothing | walk away
+  = perspective 2; +left_her
+  > The second card goes through. It takes a really long time.
+  # You didn't want to embarrass her, and that's nice. But she just paid about sixty dollars for soup, and you could've helped.
+* "Oscar, this check's wrong." <lie>
+  ~ can you redo the check | itemize it please | split it by what we ordered, oscar | there's a mistake on the bill
+  = courage 3, perspective 3, notice 2; oscar +1; +soup, +mistake
+  OSCAR confused: What do you mean, it's wrong? There's nothing wrong with it.
+  > You look at him. He looks at Noemi's two cards.
+  OSCAR thoughtful: Oh. You know what, you're right, that's my mistake. Yours is nine dollars, I'm so sorry.
+  # There's nothing wrong with the check, and all three of you know it. But nobody's broke and nobody's cheap. She's just paying for her soup.
+* "When I got my first job, I ate crackers till I got paid." <disclose>
+  ~ I've been there | the first paycheck takes forever | I used to do the two-card thing too | starting out sucks
+  = perspective 3, courage 2; +crackers
+  WOMAN amused: Oh my god, why does it take so LONG to get paid?
+  # It didn't fix the check. But you told her it happened to you, too, so now she's not the only one.
+--
+{covered & !folded} > Oscar runs your card. She says thank you four times, and she writes something down on her phone. It looks like $63.60.
+{covered & folded} > Oscar runs your card. She says thank you four times, and she writes something down on her phone. It looks like $58.13.
+{left_her} > She puts both cards away, and she fixes her face before she turns around.
+{mistake} > She pays with one card. She puts the other one away really fast.
+{crackers} > The second card goes through. She rolls her eyes at you, like, finally.
+{mistake} -> street
+-> busstop
+
+== grappa
+[DEV stand]
+[THANDI stand]
+[WOMAN stand]
+[OSCAR enter]
+> You're all getting your coats on, and Oscar comes out with five glasses of grappa. Nobody ordered it.
+OSCAR happy: These are on me, okay? No, no, put your money away, I said they're on me.
+> He's been here since six this morning. There were ten customers all night, and four of them were you. He pays Leo, the kid who washes the dishes, and after that there's nothing left in the register but ones.
+OSCAR happy: You know what, no. It's her first time here. Forget it, it's on me! The whole thing, it's on me.
+{the_loan:let_him} OSCAR warm: And you let me last time! So let me.
+{the_loan:gift} OSCAR warm: And you can't say anything. I owe you.
+{itemized} DEV hopeful: Wait, the eighty-six dollars, too?
+{teased} DEV happy: See? It evened out!
+{told_table} > Dev doesn't say anything. He's looking at his shoes.
+[hide receipt]
+> Oscar takes the check back and sticks it in his apron.
+WOMAN surprised: Wait, really? Are you serious?
+? She looks at Oscar, and then she looks at you. What do you say?
+* "The whole thing? Are you sure?" <validate>
+  ~ oscar, wow, that's so nice of you | thank you so much | wow okay! | you're the best
+  = perspective 1; oscar +1; +comped
+  OSCAR proud: Of course I'm sure! You guys are family!
+  > He shuts the register really gently, and he stands in front of it.
+  # Of course he said he's sure. He's always going to say he's sure. You saw what was in the register, though.
+* "Oscar, you can't afford that." <honest>
+  ~ you're broke | you don't have the money for that | you shouldn't be doing this
+  = notice 2, courage 1; oscar -3; +comped
+  OSCAR ashamed: Who says I can't? I can buy my friends a dinner, it's one dinner.
+  > After that he won't take anybody's money.
+  # You're right. But you said it in front of everybody, and one of them was Leo.
+* "No. I'm paying, Oscar. The grappa, too." <refuse>
+  ~ no, charge us | you're not giving it away | we're paying for all of it | don't you dare oscar
+  = notice 3, courage 3, perspective 2; oscar +2; +paid
+  OSCAR annoyed: Oh, come on, it's just grappa, it's like fourteen dollars.
+  > But he takes your money, and then Dev gets his card out, too.
+  # You turned down a free dinner, and it was a little rude. But you saw that register. You didn't say it out loud, you just paid, and he let you.
+* Say thank you, and leave a hundred under your glass when you go. <act>
+  ~ leave cash on the table | tip extra quietly | tuck money under a glass
+  = notice 2, perspective 2, courage 1; oscar +0; +paid, +chased
+  [show money hand OSCAR]
+  > You don't even make it to the corner. Oscar comes running out in his apron, yelling, "You forgot your money!" It takes you five minutes to make him keep it.
+  # It was a nice idea, but of course he noticed. At least you didn't make him say why he needs it.
+--
+{spot} -> busstop
+
+== street
+[set street night]
+(close THANDI)
+{chased} > Oscar finally goes back inside with the money. It's just you and Thandi now. Dev's walking Noemi to her bus.
+{!chased} > You're outside with Thandi. Dev's walking Noemi to her bus.
+{first} THANDI thoughtful: I've known you for nine years, and I have never seen you look at a check.
+{!first & !mistake} THANDI thoughtful: That was a lot of math for a nine-dollar soup.
+{mistake} > "Oscar never gets the check wrong," Thandi says.
+> The bus is late. Noemi's laughing so hard at something Dev said that she has to hold on to the pole.
+SPARE THANDI
+rude cold: Okay, no. Try that again.
+huh confused: What?
+nice warm: Aw. Who are you right now?
+ask thoughtful: I don't know. Ask me something easier.
+joke amused: Okay, that was actually funny.
+off confused: What does that have to do with anything?
+quiet suspicious: Why are you making that face?
+--
+? Thandi's looking at you. What do you say?
+* "Why didn't she say something?" <ask>
+  ~ why didn't she speak up | she should've said something | how were we supposed to know | she could've told us
+  = courage 1; thandi -2; +blamed
+  THANDI cold: Okay, no, back up. She's been there three weeks, and you think she's gonna tell people from work that she can't pay for dinner?
+  # The person with the least money is always the last one to say it. You heard her say "sure." She said it really fast.
+* "I'm gonna talk to Dev about it." <confront>
+  ~ dev is so oblivious | someone needs to tell dev | dev shouldn't order like that | we should talk to dev
+  = courage 1, perspective 1; thandi -1
+  THANDI amused: And say what? Stop having fun?
+  # He's not being mean, he just doesn't notice. And look at him, he's the one who's making her laugh at the bus stop.
+* "Let's do my place next Friday. I'll make soup." <invite>
+  ~ let's eat at mine next time | come to my house instead | I'll cook next week | let's do something cheaper
+  = perspective 2, notice 1, courage 1; thandi +1; +home
+  THANDI suspicious: You can't cook.
+  YOU: It's just soup. How hard can it be?
+  # It's a nice idea, and there's no check at your place. But she had a good time here. And Oscar had ten customers tonight, and four of them were you guys.
+* "It was good soup, though." <deflect>
+  ~ I like soup | I was in the mood for soup | I just wanted soup
+  = notice 2, courage 2, perspective 3; thandi +2
+  > She bumps you with her shoulder.
+  # She already knows what you did. You didn't make a big thing out of it, so she didn't either.
+--
+{home} -> ladle
+{comped} -> dishes
+{first & !folded} -> round
+-> owncheck
+
+== busstop
+[set street night]
+(close THANDI)
+{chased} > Oscar finally goes back inside with the money. It's just you and Thandi now. Dev's walking Noemi to her bus.
+{!chased} > You're outside with Thandi. Dev's walking Noemi to her bus.
+{next_one} > "She thinks she's buying the next one," Thandi says. "You know what that's gonna cost her?"
+{put_away} [show money hand]
+{put_away} > You put your hands in your pockets. There's thirty-one dollars in there. You don't know when she did that.
+{put_away} [hide money]
+{!soup & !next_one} THANDI tired: She doesn't get paid till the fifteenth, and I know that, and I just sat there.
+{soup} THANDI tired: Look, you were right, I just wouldn't have said it in front of everybody like that.
+SPARE THANDI
+rude cold: Okay, no. Try that again.
+huh confused: What?
+nice warm: Aw. Who are you right now?
+ask thoughtful: I don't know. Ask me something easier.
+joke amused: Okay, that was actually funny.
+off confused: What does that have to do with anything?
+quiet suspicious: Why are you making that face?
+--
+? She's still watching the bus stop. What do you say?
+* "She had her bank open on her phone." <disclose>
+  ~ I noticed it too | she was checking her bank account | I saw her moving money around | I knew she couldn't afford it
+  = courage 1, notice 3; thandi +1; +knew
+  > She nods. You both watch the bus stop for a while.
+  # So you both knew. That's not easy to say, and it's good that you did. But it's still going to be a sixty-dollar dinner next Friday.
+* "Tell her Fridays are on me." <appease>
+  ~ I'll pay for her from now on | I'll cover her every week | tell her she's my guest | I'll get hers next time too
+  = notice 1, courage 1; thandi -1; +treat
+  > "She'd hate that," says Thandi.
+  # You mean it, and you can afford it. But she'd have to sit there every Friday and eat what you paid for.
+* "Why didn't she say something?" <ask>
+  ~ why didn't she speak up | she should've said something | how were we supposed to know | she could've told us
+  = courage 1; thandi -2; +blamed
+  THANDI cold: Okay, no, back up. She's been there three weeks, and you think she's gonna tell people from work that she can't pay for dinner?
+  # The person with the least money is always the last one to say it. You heard her say "sure." She said it really fast.
+* "Let's do my place next Friday. I'll make soup." <invite>
+  ~ let's eat at mine next time | come to my house instead | I'll cook next week | let's do something cheaper
+  = perspective 3, notice 2, courage 1; thandi +2; +home
+  THANDI suspicious: You can't cook.
+  YOU: It's just soup. How hard can it be?
+  # If it's at your place, there's no check. And nobody has to know that's why.
+--
+{home} -> ladle
+{next_one} -> got_it
+{crackers} -> bread
+-> fridays
+
+== round
+[THANDI exit]
+[music hopeful]
+{blamed} > Thandi doesn't really talk to you on the walk to the train.
+LATER: Noemi gets paid on the fifteenth. That Friday she comes back to Oscar's, and she buys everybody a drink. She remembers what everybody had. She gets Dev a soup.
+END Noemi bought the next round
+
+== owncheck
+[set restaurant night]
+[WOMAN sit]
+[DEV sit]
+> She does come back the next Friday. She's got her coat on, and she hasn't even looked at the menu yet.
+WOMAN nervous: Hey, can I get my own check?
+LATER: Nobody says anything for a second. Then you ask for yours, and so does Thandi. Dev looks at the steak for a really long time.
+END Noemi gets her own check now
+
+== got_it
+[set restaurant night]
+[WOMAN sit]
+[DEV sit]
+[show receipt hand WOMAN]
+> She does come back. It's the first Friday after she gets paid. When the check comes, she grabs it before anybody else can.
+WOMAN happy: No, no, I got it, I said I'd get the next one!
+> It's $196. You all tell her she doesn't have to. Dev had the steak.
+LATER: She puts it on two cards. Thandi says she's been bringing her lunch from home ever since.
+END She got the next one
+
+== bread
+[set restaurant night]
+[WOMAN sit]
+[DEV sit]
+> She does come back the next Friday. She says she already ate.
+WOMAN happy: I'm just here for the bread!
+[show plate table]
+> She has four pieces, and she's really funny, and nobody asks her about it.
+LATER: Now you always get a second soup "for the table." She never says anything about it, and you don't either.
+END She came for the bread
+
+== dishes
+[set kitchen night]
+[OSCAR stand]
+[show dishes counter]
+> The next Friday you go in the back to say hi, and Oscar's washing the dishes. He can only pay Leo for three nights a week now, and this isn't one of them.
+OSCAR neutral: It's fine, it's fine. I like it back here.
+LATER: When the check comes, there's grappa on it again, and it says zero.
+END Oscar's washing his own dishes
+
+== ladle
+[set kitchen evening]
+[THANDI stand]
+[music hopeful]
+[show mug table]
+> It's Friday, and there are six people in your kitchen. You don't have enough bowls, so two of them are eating soup out of mugs.
+{comped} > Oscar tried to send over the whole dinner. You told him to just send bread.
+{paid} > Oscar sent bread, and he actually let you pay him for it.
+[show phone hand]
+{comped} > Then he sends everybody a picture of your table at the restaurant. He put a RESERVED sign on it, just in case.
+{paid} > Then he sends everybody a picture of your table at the restaurant. He put a RESERVED sign on it, just in case.
+{!comped & !paid} > Oscar sends everybody a picture of your table at the restaurant. He put a RESERVED sign on it, just in case.
+[hide phone]
+{spot} > Noemi doesn't come to the first one, or the second one. She comes to the third one.
+THANDI amused: Okay, this is actually good. I'm mad.
+LATER: Now you do it every other Friday. After a while Noemi tells everybody she almost cried when she saw that check, and Dev has to go stand on the porch.
+END Everybody comes to your place now
+
+== fridays
+[set livingroom night]
+[sound buzz]
+> On Thursday Dev texts everybody. "same time tomorrow??" Noemi writes back, "aw I'd love to! I have a thing though :("
+{knew} > A second later Thandi texts you, and it's only one word. "yep"
+{spot} > Everybody at that table was looking at her, trying to figure out if she was broke. She's not going to do that again.
+{covered & !spot} > She doesn't want to be the one somebody has to pay for.
+
+{treat} > Thandi told her Fridays are on you. She said, "Oh my god, that's so nice," and then she had a thing.
+{covered & !folded & !took_it & !put_away} LATER: On the fifteenth Noemi leaves an envelope for you on Thandi's desk. It's $63.60, exactly. She has a thing the next Friday, too.
+{covered & took_it} LATER: On the fifteenth Noemi leaves an envelope for you on Thandi's desk. It's $32.60, exactly. She has a thing the next Friday, too.
+{covered & put_away} LATER: On the fifteenth Noemi leaves an envelope for you on Thandi's desk. It's $32.60, exactly. She has a thing the next Friday, too.
+{covered & folded} LATER: On the fifteenth Noemi leaves an envelope for you on Thandi's desk. It's $58.13, exactly. She has a thing the next Friday, too.
+{!covered} LATER: She has a thing the Friday after that, too. At work she eats lunch at her desk, and when Thandi asks her to come out, she says she's really busy.
+END Noemi stopped coming

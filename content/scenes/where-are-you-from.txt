@@ -1,0 +1,373 @@
+title: Where Are You Really From
+id: where-are-you-from
+region: tpj
+role: colleague
+level: 1
+minutes: 5
+skills: repair, perspective, candor, notice
+cast: emiko, man(Pete: suit)
+set: breakroom, day
+notes: none
+story: Emiko | 1
+logline: You're making small talk with the new person by the microwave. You ask her where she's from, and she says Columbus. Then it's your turn.
+before: Emiko started on your team a couple of months ago. She's 25, she's really good, and she barely says anything. You've never had a real conversation with her, and you feel kind of bad about that.
+goal: You want to get to know her a little, and you don't want it to be weird.
+principle: Believe the first answer
+why: She already told you, so asking again says her answer was wrong. If you slip, say what you did, once, and stop. When people rated apologies, owning it counted the most, and asking to be forgiven counted the least (Lewicki, 2016). And if somebody else asks her, you can just change the subject.
+takeaway: Everybody says the wrong thing sometimes, and fixing it takes ten seconds. So does changing the subject when somebody else says it.
+mission: Next time you mess something up, say what you did in one sentence, say sorry, and stop. Count to five before you add anything.
+ifthen: When somebody gets asked the same question twice | I'll change the subject, so they don't have to answer it again
+---
+
+== start
+SPARE EMIKO
+rude hurt: Oh. Okay.
+huh confused: Sorry, what?
+nice happy: Oh! Thank you.
+ask thoughtful: Um, I'm not sure. I can look it up?
+joke amused: Ha. Okay.
+off confused: Um, sorry, are you talking to me?
+quiet nervous: Um. Hi.
+--
+[show mug counter]
+EMIKO nervous: Oh, hi. Sorry, it's got like two minutes left.
+> She means her soup. You two are the only ones in here. Somebody left a mug by the sink that says BRUGES on it. It's Bram's, and you've never asked him about it.
+YOU: So where are you from?
+EMIKO neutral: Um, I'm from Columbus.
+? She says Columbus, like the one in Ohio. What do you say?
+* "Oh, cool. Were you born there, or did you move there?" <interrogate>
+  ~ is that where you're from originally | and before that | have you always lived there | where'd you live before that | where were you born
+  = notice 1, perspective 1; emiko -1; +slip, +born
+  EMIKO neutral: Columbus? Like, I was born there.
+  > She says it really fast, like she's said it a lot. Then she looks back at the microwave.
+  # It sounds like regular small talk. But she told you where she's from, and you checked.
+* "Oh, cool. That's the one with the good zoo, right?" <ask>
+  ~ oh nice, do you miss it | cool, I love ohio | what's columbus like | is it cold there | nice, what do people do there
+  = perspective 3, notice 2; emiko +2; +asked_city
+  EMIKO surprised: Oh! Yeah, it's actually a really good zoo.
+  EMIKO neutral: People don't really know this, but it's actually a really good city.
+  # You don't know anything about Columbus, and it doesn't matter. She said Columbus, so you talked about Columbus.
+* "Oh, cool. And Emiko, what does that mean?" <ask>
+  ~ that's such a pretty name, what is it | what kind of name is emiko | is that a japanese name | your name's so nice, where's it from
+  = notice 1; emiko -2; +slip, +her_name
+  EMIKO neutral: Um, my grandma picked it. It's Japanese.
+  > She says it nicely, and then she looks back at the microwave.
+  # It's a nice name, and you were curious. But she said Columbus, and two seconds later you had her talking about Japan.
+* "Oh, cool. What do your parents do out there?" <ask>
+  ~ is your family still there | do your parents live there | did you grow up there | so your whole family's in ohio | what does your family do
+  = perspective 2, notice 2; emiko +1; +parents
+  EMIKO neutral: They're both dentists. Like, same office and everything.
+  # That's what you'd ask anybody who said Columbus, so it's fine.
+--
+{!slip} -> nice
+
+== oops
+> It's quiet. There's a minute and a half left on the soup.
+GUT laugh | explain what you meant | say sorry a bunch | walk out
+?type That came out wrong. She already told you where she's from, and you're both stuck here till her soup's done. What do you say?
+* "That was a weird question. You don't have to answer that." <apologize>
+  ~ forget I asked | never mind, you don't have to tell me | ignore that | you can just not answer that | that's none of my business
+  = candor 1, repair 1; emiko -1; +no_answer, +sorry
+  EMIKO confused: Um, I did, though.
+  # You were trying to let her off the hook. But she'd already answered you. Twice.
+* "Sorry. You said Columbus." <own>
+  ~ sorry, that was rude, you said columbus | that was a bad question, I'm sorry | I shouldn't have said that | you literally just told me, my bad
+  = repair 3, candor 2; emiko +3; +sorry, +clean
+  EMIKO surprised: Oh. Um, thanks.
+  # You said what you did, you said sorry, and you were done. She didn't have to do anything about it.
+* "I've been trying to figure out how to talk to you for, like, two months." <disclose>
+  ~ I'm really bad at small talk | I'm nervous, sorry | I just wanted to get to know you | I never know what to say to you
+  = candor 2; emiko +0; +two_months
+  EMIKO nervous: Oh. Um. Okay.
+  # It's honest, and it's kind of sweet. But now she's standing there with her boss's feelings, and she still remembers the question.
+* "I asked Luis that on his first day, too." <defend>
+  ~ I just meant your background | I was just curious | I didn't mean it in a bad way | I love other cultures | I ask everybody that, I just like knowing
+  = candor 1; emiko -1
+  EMIKO curious: Do people ask you where you're from, though?
+  > You think about it. They don't, really.
+  # That might even be true, and it's a pretty good reason. But she asked you one question back, and now you both know the answer to it.
+--
+{clean} EMIKO neutral: People don't really know this, but it's actually a really good city.
+{no_answer} > You both look at the microwave some more.
+{two_months} > She starts wiping down the counter. It's already clean.
+[EMIKO think]
+EMIKO thoughtful: Can I ask you something? What did you think I was gonna say?
+> She's not mad. She asks about spreadsheets the same way.
+? She's asking what answer you were looking for. What do you tell her?
+* "Something I could ask you about. I'm bad at this." <disclose>
+  ~ I just wanted something to talk about | I didn't mean anything | it was just small talk | I was just being friendly | idk just making conversation
+  = candor 1; emiko -1; +bad_at_this
+  EMIKO neutral: You could ask me about Columbus.
+  # You're being hard on yourself, and it's kind of true. But there's another reason you asked, and she can tell you skipped it.
+* "Japan, I guess." <honest>
+  ~ I thought you'd say japan | some other country | I was waiting for you to say somewhere in asia | I thought you'd say tokyo or something
+  = candor 3, perspective 1; emiko +1; +japan
+  EMIKO thoughtful: Yeah. I've been there one time, when I was nine.
+  # She asked you a straight question, and you gave her a straight answer. You still didn't say why you thought it, though, and she'd kind of like to know if you know.
+* "I don't know. I don't think I would've asked Bram that." <honest>
+  ~ I guess because you don't look like me | I assumed something | because you're asian, and that's bad | I wouldn't have asked a white person | I wouldn't have asked bram that
+  = candor 3, perspective 2; emiko +2; +bram
+  > You both look at his mug. He's white, he's blond, and his desk's been across from yours for years.
+  EMIKO thoughtful: Yeah. And he's, um... he's actually from Belgium.
+  # That's the real answer, and it wasn't fun to say. She already knew. It's still different when you're the one who says it.
+* "Where your family's from. Which is none of my business." <own>
+  ~ about your family, but it's none of my business | I wanted to know your background, that's yours to share | I was being nosy | sorry, just being nosy
+  = candor 2, perspective 1; emiko +0; +nosy
+  EMIKO neutral: It's not a secret or anything. It's just always the first thing people ask me.
+  # That's respectful, and it's true. But she wasn't asking you to back off. She wanted to know what you were thinking.
+--
+{bram} > You both kind of laugh. It's not really funny, but you do.
+{bad_at_this} > She goes back to looking at the microwave.
+{japan} > She doesn't say anything else about it, and you don't either.
+{nosy} > She shrugs, like it's fine.
+-> kitchen
+
+== nice
+{asked_city} > Then she just kind of looks at you, like there's going to be more.
+{parents} > Then she waits, like there's going to be more.
+EMIKO embarrassed: Sorry. It's just, usually people go, "No, but where are you really from?"
+> It did kind of cross your mind.
+? People ask her where she's really from, and you didn't. What do you say?
+* "What do you tell them?" <ask>
+  ~ what do you say back | how do you answer that | what do you do when they ask that | do you ever say anything
+  = perspective 2, notice 1; emiko +1; +tell_them
+  EMIKO neutral: I just say Columbus again.
+  # You were curious, and she didn't mind. But now she's telling you how she handles people, and you're standing over here like you'd never.
+* "Yeah, um, I kind of almost did." <honest>
+  ~ I kind of almost did | I almost asked | not gonna lie, I thought it | I was this close | guilty, I was thinking it | I was totally about to ask you that
+  = candor 3, courage 2; emiko +2; +almost
+  [EMIKO laugh]
+  EMIKO amused: I know! I could see you thinking about it.
+  # It doesn't make you look great, and now you're both laughing. And you didn't ask it.
+* "Who asks you that?" <ask>
+  ~ wait, really? | who said that | people ask you that at work | does that happen a lot | seriously?
+  = notice 1, courage 1; emiko +0; +at_work
+  EMIKO nervous: Um, Bram did, on my first day. He was really nice about it.
+  # You wanted to do something about it, and that's good. But she was telling you a thing about her, and now she's told on somebody.
+* "That must get really old." <reflect>
+  ~ that's so annoying | ugh, people are the worst | I would never ask somebody that | I'm sorry people do that | that's so rude
+  = empathy 1; emiko -1; +gets_old
+  EMIKO neutral: It's fine.
+  # It's sympathetic, and it's probably true. But it also makes it about other people, and you both know it crossed your mind.
+--
+{gets_old} > She goes back to looking at the microwave.
+{at_work} > You look at Bram's mug. She looks at it, too.
+{tell_them} EMIKO amused: Like, louder.
+
+== kitchen
+[show coffee table]
+[show keys table]
+> She puts her keys and her mug down on the table, and she looks up at the clock again. Neither of you knows where to look.
+LOOK 2 There's about a minute left. What could you ask her about?
+* The note on the fridge about somebody's yogurt. @room
+  # It's not her yogurt. You'd be talking about Luis.
+* The little white thing on her keys. ! @keys
+  = notice 3; +shoe
+  # It's a bowling pin. Nobody has one of those by accident, and you don't even have to know what it is to ask.
+* The mug by the sink that says BRUGES. @mug
+  # That one's Bram's. You wouldn't find out one thing about her.
+* The soup. It smells really good. @room
+  # It's tomato, out of a can. Please don't ask her if it's a family recipe.
+* The picture on her mug. ! @coffee
+  = notice 3; +dog
+  # It's a dog. Somebody got that mug made, and people love getting asked about their dog.
+* Why she keeps looking at the clock. @face
+  # She's not trying to get away from you. It's soup.
+? Forty seconds left, and nobody's talking. What do you do?
+* "So how's it been? It's two months already." <ask>
+  ~ how's the job going | are you settling in okay | how's it been so far | is everybody being nice to you
+  = notice 1, perspective 1; emiko +0
+  EMIKO neutral: It's good, everybody's really nice.
+  # You're one of the people who decides if she gets to stay. So of course it's good, and of course everybody's nice.
+* Get your sandwich out and start eating. <wait>
+  ~ say nothing | just stand there quietly | let it be quiet | start on my lunch
+  = calm 2, notice 1; emiko +1
+  > Nobody says anything for a little bit, and it's fine. The soup goes around.
+  # You don't have to fill it up with something. It's okay if it's quiet for forty seconds.
+{slip} * "So, are we good?" <ask>
+  ~ you'd tell me if you were mad, right | you're not mad at me are you | do you forgive me | please tell me we're good | are we ok
+  = candor 1; emiko -2; +okay
+  EMIKO nervous: Yeah, no, we're good. We're totally good.
+  # What else is she supposed to say? You needed to hear that, so she had to say it.
+{!slip} * "Do you ever get to go back? To Ohio?" <ask>
+  ~ is your family still there | do you go home a lot | do you miss it | when's the last time you were home
+  = perspective 2, notice 1; emiko +1
+  EMIKO neutral: Yeah, like Thanksgiving and stuff. It's, um, eight hours if you don't stop.
+  # That's a normal question, because it's about the place she told you.
+{shoe} * "Wait, do you bowl?" <ask>
+  ~ what's with the bowling pin | what's that on your keys | are you like a bowler | is that a bowling pin
+  = notice 3, perspective 2; emiko +3; +bowling
+  EMIKO happy: Oh! Yeah, I'm in a league. It's on Thursdays, and it's me and like five retired guys, and they take it so seriously.
+  # You asked about something she picked out and put on her own keys. That's an easy thing for her to talk about.
+{dog} * "Who's the dog?" <ask>
+  ~ is that your dog | cute dog, what's his name | who's that on your mug | aw what kind of dog is that
+  = notice 3, perspective 1; emiko +2; +dog_talk
+  EMIKO happy: That's Murray! He's my parents' dog, and he's, like, not a smart dog.
+  # Somebody got that mug made, and now you know his name. That's all you were trying to do in here.
+--
+[sound microwave]
+{bowling} > That's more than you've heard her say in two months.
+{dog_talk} > She shows you two pictures. He really doesn't look very smart.
+{okay} EMIKO nervous: Oh! That's me. Okay, bye.
+{bowling} EMIKO happy: Oh, that's me. Okay, see you! It's, um, I'm over by the window. If you want.
+{!okay & !bowling} EMIKO neutral: That's me. See you.
+{okay} > She takes her soup and goes. She forgot her spoon.
+{!okay} > She takes her soup back to her desk.
+[EMIKO exit]
+[hide keys]
+[hide coffee]
+{!slip} -> weeks
+
+== three
+[set office day]
+> It's ten after three. You keep thinking about what you said to Emiko, and you've typed out a message to her. It's five paragraphs, and it's mostly about how you grew up.
+? She sits four desks away, and you haven't sent it. What do you do?
+* Cut it down to one paragraph, and send it. <apologize>
+  ~ make it shorter and send it | send a short one | shorten it, then send it | one paragraph and send
+  = candor 1; emiko -2; +essay
+  [sound buzz]
+  > You watch her read it. She starts typing, and stops, and starts again. "Thank you for sharing this with me!"
+  # One paragraph's a lot better than five. But it's still about how you grew up, and now she has to figure out what to say back to that, in the middle of work.
+{sorry} * Delete it, and don't bring it up again. <withdraw>
+  ~ don't send it | leave her alone | let it go | do nothing | I already said sorry
+  = repair 2, limits 3; emiko +2
+  > At 3:40 you get a message from her. "Hi! I think there might be a small mistake in column D? It might just be me." It's not just her.
+  # You already said sorry, so that part's done. You can still feel bad about it. You just don't need her for that.
+{!sorry} * Delete it, and don't bring it up again. <withdraw>
+  ~ let it go | do nothing | she's probably over it | just go back to work
+  = calm 1; emiko -1
+  > She sends you a question about column D at 3:40. It's really, really polite.
+  # It's good you didn't send that. But you never did say sorry, so now she doesn't know if you even noticed.
+{!sorry} * Delete it. Go over there and say it in one sentence. <own>
+  ~ go say sorry in person | just tell her sorry | keep it short and go say sorry | go apologize real quick
+  = repair 3, candor 2; emiko +3; +sorry
+  [EMIKO enter]
+  YOU: Hey, sorry about before. You said Columbus.
+  EMIKO surprised: Oh. Um, thanks.
+  # You hadn't said it yet, and now you have. It's late, and it still counts. And you left before she had to make you feel better.
+{sorry} * Go over there and make sure she's okay. <ask>
+  ~ apologize again in person | tell her I'm sorry again | sorry again about earlier | make sure she's ok
+  = perspective 1, repair 1; emiko -1
+  [EMIKO enter]
+  EMIKO neutral: You already said sorry. It's okay, I promise.
+  # You were checking on her. But you'd already said sorry, so now she has to make you feel better.
+* Get her a cupcake, and leave it on her desk. <appease>
+  ~ get her flowers | buy her a coffee to make up for it | bring her something nice
+  = repair 1; emiko -1; +cupcake
+  > Two different people stop at her desk to ask what the cupcake's for.
+  # It's a nice thought. But now she has to come up with a reason there's a cupcake on her desk.
+--
+
+== weeks
+[set breakroom day]
+{!slip} [EMIKO stand]
+{!slip} > The next Tuesday she's at the microwave again, and she says hi first.
+{slip & emiko>=1} [EMIKO stand]
+{slip & emiko>=1} > The next Tuesday she's at the microwave again, and neither of you tries to get out of there.
+{!slip} YOU: That smells good.
+{slip & emiko>=1} YOU: That smells good.
+{!slip} EMIKO neutral: Thanks! It's just tomato, though.
+{slip & emiko>=1} EMIKO neutral: Thanks! It's just tomato, though.
+{slip & emiko<1} > The next Tuesday at noon you've got the break room to yourself. You eat your sandwich standing up.
+{bowling & emiko>=1} > You ask how bowling's going. She says Thursday went pretty well.
+{dog_talk & emiko>=1} > You ask how Murray's doing. He ate a sock.
+{asked_city & emiko>=1} > There's a map of the Columbus Zoo on your desk. Somebody circled the hippos.
+{parents & emiko>=1} > She gives you a toothbrush. Her parents send her a box of them every month.
+{two_months & emiko>=1} EMIKO nervous: Um, so I thought of something we could talk about.
+{nosy & emiko>=1} EMIKO neutral: My grandma had a candy store, by the way. In Kyoto. You asked about my family that one time.
+{essay} > On Friday you're in the elevator with her. "How's your mom doing?" she asks. There was a lot about your mom in that message.
+{cupcake} > Somebody tells her happy birthday. That's what she told people the cupcake was for.
+{okay} > You hold the door for her, and she says, "We're good!" You didn't ask.
+
+== client
+[set hallway day]
+[music tense]
+[EMIKO stand]
+[MAN stand]
+{!slip} > It's a couple of weeks later, and Pete's here from Harlow, your biggest customer. He's going around shaking hands.
+{slip} > It's a couple of weeks later, and your biggest customer's in the hallway, shaking hands. That's Pete, from Harlow.
+{!slip} MAN warm: And where are you from?
+{!slip} EMIKO neutral: Columbus.
+{!slip} MAN warm: No, but, like, originally.
+{her_name} MAN warm: Emiko! That's so pretty. What's that mean?
+{her_name} EMIKO neutral: Um, my grandma picked it. I'm from Columbus.
+{her_name} MAN warm: Sure, sure. But where's she from?
+{born} MAN warm: So where are you from? Were you born here?
+{born} EMIKO neutral: Columbus? Like, I was born there.
+{born} MAN warm: Oh, okay! And what about your parents?
+{slip} > She smiles at him. It's the same smile you got.
+{almost} > She looks right at you. You almost asked her that, too.
+?key She already told him where she's from, and Pete's still asking. What do you do?
+* "Hey, Pete, did you find parking okay?" <deflect>
+  ~ change the subject | ask him about something else | so how was the drive | can I get you some coffee
+  = perspective 3, courage 2; emiko +3; +stepped, +parking
+  MAN annoyed: Oh, don't get me started on that parking lot!
+  > You get him started on it. Emiko looks over at you for a second.
+  # You didn't make a speech. You just gave him something else to talk about, and she got to be done with it.
+* "Emiko, you don't have to answer that." <boundary>
+  ~ she said columbus | she already answered you | you don't have to tell him | that's not really okay to ask | she just told you
+  = courage 2, candor 1; emiko +1; +stepped, +straight
+  MAN embarrassed: Right! Right, sure.
+  EMIKO nervous: It's okay, I get that one all the time.
+  # You stood up for her, to your biggest customer, and that takes guts. But she'd already answered it, and now everybody's looking at her to see if she minds.
+* Let her answer him. <wait>
+  ~ say nothing | stay out of it | she can handle it | it's not my place | let her handle it | let her answer
+  = calm 1; emiko -2; +froze
+  EMIKO neutral: Um, my grandparents are from Japan? But I'm from Columbus.
+  # He asked her, so you let her answer, and she's good at it. She's said it about a thousand times. She looked at you first, though.
+* "Emiko's the one who found that mistake in your last order." <praise-person>
+  ~ she's the best one on my team | she's really good, you should see her work | emiko saved you guys last month | she's the one who catches everything
+  = perspective 2, courage 2; emiko +2; +stepped, +bragged
+  MAN excited: Oh, that was you? Wow. Where'd you learn to do that?
+  EMIKO embarrassed: Um. Columbus.
+  # It got him talking about what she does, and not where she's from. She really doesn't love being talked about, though. It was a pretty good answer.
+{slip} * "Ha. I asked her the exact same thing." <joke>
+  ~ I did that too lol | don't feel bad, I said that too | everybody asks her that | same
+  = candor 1; emiko -3; +froze, +same_thing
+  EMIKO neutral: Yeah. You did.
+  # You were trying to make it less weird for him. She's the one who had to hear it, though, and now she's heard it from both of you.
+--
+[MAN exit]
+{stepped & emiko>=8} -> lane
+{stepped} -> tomato
+{emiko>=4} -> tomato
+-> eleven_thirty
+
+== lane
+[set office day]
+[music hopeful]
+[EMIKO enter]
+> After he leaves, she comes over to your desk. She never does that.
+{bragged} EMIKO amused: "Where'd you learn to do that."
+{straight} EMIKO neutral: You didn't have to do that. But, um, thanks.
+{parking} EMIKO amused: He talked about that parking lot for twenty minutes.
+{bowling} EMIKO neutral: So, um, we need one more person for bowling on Thursday. You don't have to be good at it.
+{!bowling} EMIKO neutral: Do you bowl, by any chance? We need one more person on Thursday, and you don't have to be good.
+[remember bowling_night]
+{bram} LATER: You're terrible at it. Bram comes too, and he tells everybody he's from Belgium, and nobody asks him a second time.
+{!bram} LATER: You're terrible at it. One of the retired guys tells you to bend your knees. She asks you to come again the next week anyway.
+END She asked you to go bowling
+
+== tomato
+[set breakroom day]
+[EMIKO stand]
+{parking} EMIKO neutral: Hey, thanks for the parking thing.
+{straight} EMIKO neutral: Thanks for saying that to that guy yesterday.
+{bragged} EMIKO neutral: Um, he emailed me, and now he wants me to look at all his orders.
+{froze} > She's at the microwave. She says hi, and she's nice about it. You keep thinking about how she looked over at you, and you didn't say anything.
+{froze} EMIKO neutral: You can go first. Mine's gonna take a while.
+[remember normal]
+{stepped & parking} LATER: You heat up your lunch. You two talk about the parking lot, and then about nothing. It's fine. It's nice, actually.
+{stepped & !parking} LATER: You heat up your lunch. You two talk about soup, and then about nothing. It's fine. It's nice, actually.
+{froze} LATER: The next time a customer comes in, you've got the parking question ready before he even gets his coat off.
+END It went back to normal
+
+== eleven_thirty
+[set breakroom day]
+> She eats at 11:30 now. You find out because you come in at noon, and her soup container's already washed and drying by the sink.
+{same_thing} > You see Pete's name in your inbox. "Great meeting you and your team! Tell the Japanese girl I said hi."
+{her_name} > She signs her emails "Em" now. Nobody asks her about that one.
+{born} > Somebody brings up Ohio in a meeting. She looks at her notes.
+[remember avoids]
+LATER: You think about going in there at 11:30 sometime. You could ask her about her keys.
+END She eats lunch at 11:30 now

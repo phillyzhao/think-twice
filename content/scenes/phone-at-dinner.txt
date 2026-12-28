@@ -1,0 +1,473 @@
+title: Phone at Dinner
+id: phone-at-dinner
+region: striatum
+role: parent
+level: 1
+minutes: 5
+skills: focus, notice, limits, candor
+cast: dot, remy
+set: kitchen, evening
+notes: none
+logline: Your daughter drew a picture of your family at dinner. Everybody has a face except you. You have a phone.
+before: Tonight your boss, Gwen, is picking who runs the big Harlow job in Chicago, you or Bram. She'll text you by six-thirty, so your phone's out. It's been out a lot since September, and your partner, Remy, keeps covering for you. Your daughter Dot is seven, and she has something to show you.
+goal: You want Dot to feel like you're really there tonight, and you also really want that job.
+strict: You lean strict, so you might already have a rule about phones at the table. Kids notice when a rule is only for them. Do something about yours before you fix anybody else's.
+easy: You lean easygoing, so you'll probably say sorry, really mean it, and have your phone back out by Thursday. Pick one place for it and one time. Small is better here.
+away: You lean hands-off, and you've probably had a lot going on. She isn't asking for your whole night. She's asking for one story, all the way to the end.
+steady: You probably already know what you should do with it. The hard part is the second it buzzes, and tonight it might be good news.
+principle: Put it away where she can see
+why: Big promises about screens usually don't last a week. A plan with a place and a time in it works a lot better (Gollwitzer and Sheeran, 2006), and a kid can check it herself.
+takeaway: The important part was at the very end of a really long story about a snail.
+mission: Tonight, put your phone in a drawer or a box, somewhere the people you live with can see you do it.
+ifthen: When someone starts telling me a long story | I'll put my phone away before I say "go on"
+---
+
+== start
+SPARE DOT
+rude hurt: You can't say that at dinner.
+huh confused: What? You have to use real words.
+nice happy: I love you too. You still can't touch it, though.
+ask confused: I don't know. I'm eating.
+joke annoyed: That's not even funny.
+off confused: Wait, what? That's not what we're talking about.
+quiet suspicious: Hello? Are you looking at your phone?
+--
+(wide)
+[REMY sit]
+[DOT raisehand]
+[show phone table]
+[show plate table]
+DOT annoyed: {Parent}. {Parent}. {Parent}.
+> You look up. She's got her hand in the air.
+[DOT stand]
+[show papers hand DOT]
+DOT proud: It's for school, and I did everybody, but you can't touch it cause you have sauce on you.
+> Across the top it says MY FAMLY AT DINER.
+{style_strict} > There's a rule about phones at the table. You're the one who made it, and it's kind of just for the kids.
+{style_easy} > You keep saying you're gonna stop bringing yours to dinner. You mean it every time.
+{style_away} > You've been eating at your desk a lot, so you were feeling pretty good about just being here.
+{style_steady} > You and Remy started doing no phones at dinner back in August. You were really good about it until work got crazy.
+LOOK 3 She holds it up so you can see. What does it tell you about dinner?
+* There's a big red spot on your shirt. @papers
+  # That's sauce. She just told you that you've got sauce on you.
+* She's got one hand up. ! @papers
+  = notice 3; +hand
+  # Nobody else in the picture does. She had hers up a minute ago, too.
+* You're all the way across the table from her. @papers
+  # That's where your chair is. She drew it the way it is.
+* Every plate's empty except yours. ! @papers
+  = notice 3
+  # Everybody else is done eating. They've been done for a while.
+* Your son Cal's bigger than you are. @papers
+  # He's fifteen. He really is bigger than you.
+* The gray part has really straight lines. ! @papers
+  = notice 2
+  # She used a ruler. That's your phone, and it's right where your face goes.
+--
+{style_away} DOT neutral: I had to do you from memory, cause you weren't here.
+DOT hopeful: Do you like it?
+?type Everybody in the picture has a face except you. "Do you like it?" she says. What do you tell her?
+* "Wait, where's my face?" <ask>
+  ~ why don't I have a face | what's that gray thing | is that my phone | why is my face a rectangle | wait, where's my face
+  = notice 2, candor 1; dot +0; +asked
+  DOT neutral: It's behind the phone.
+  # She's not being mean about it. That's just what she can see from her chair.
+* Put it on the fridge, down low where she can reach it. <praise-person>
+  ~ hang it on the fridge | great job, let's hang it up | this goes on the fridge | put it down low where she can see it
+  = empathy 2, notice 0; dot +0; +fridge, ^easy
+  DOT neutral: Okay.
+  # That was nice, and it was really fast. She was watching your face, and you were already looking for a magnet.
+* "And how come your hand's up?" <ask>
+  ~ why is your hand up | what's your hand doing | are you raising your hand | who's that with the hand up
+  = notice 3, empathy 3; dot +2; +turn, ^steady
+  DOT neutral: Cause I'm waiting till it's my turn.
+  # Most people would've talked about the phone. You asked about her, and now you know what she's doing in that picture.
+* "Yeah. That's what I look like, huh." <own>
+  ~ you got me | yep, that's what I look like | that's fair | you drew what you see
+  = candor 3, notice 2; dot +1; +gotme, ^steady
+  [DOT nod]
+  DOT relieved: I used a ruler for the phone so it'd be really, really straight.
+  # She was a little worried you'd be mad. You just said yep, that's me, so now she can relax about it.
+* "That's for work, cause Gwen's picking somebody at six-thirty." <defend>
+  ~ that's for work, I'm waiting to hear about something | I have to work | it's my job | I'm not always on it | it's just a work thing
+  = candor 2, empathy 0; dot -1; +work, ^away
+  DOT neutral: I know it's for work. I did the gray part really good, though.
+  # That's all true. But she wasn't asking you why. She just drew what dinner looks like.
+--
+{fridge} [hide papers]
+{!fridge} [show papers table]
+{asked} DOT thoughtful: I could do your face, but I'd have to see it first.
+{gotme} > She shows you how straight it is. It's really, really straight.
+{fridge} > It takes four magnets. She sits down across from you, so she can see it.
+{turn} > Remy looks at you. Then Dot leans the picture up against the milk, so it's facing you.
+{!fridge & !turn} > She leans it up against the milk, so it's facing you the whole time you're eating.
+{asked} -> spoon
+{turn} -> spoon
+
+== september
+[DOT sit]
+{work} DOT curious: Is it gonna buzz?
+{work} > It might. It's 6:28, and Gwen, your boss, is picking who gets the Harlow job tonight. It's you or Bram.
+{!work} REMY neutral: Anything from Gwen yet?
+{!work} YOU: Not yet.
+{!work} > It's 6:28. Gwen's your boss, and tonight she's picking who gets the Harlow job, you or Bram.
+{style_strict} DOT confused: But the rule is no phones at the table.
+{!far_remy} REMY warm: {Parent}'s just been really busy this month, bug. That's all it is.
+{far_remy} REMY tired: {Parent}'s just been busy this month, bug. That's what we're saying, right?
+? "This month," Remy says. Remy said that in September, and it's November now. What do you say?
+* "It's been going on since September. It's mostly Gwen." <inform>
+  ~ it's my boss | it's gwen, she's a lot | my boss is really demanding | it's all gwen | work's been crazy since september
+  = candor 2, empathy 0; dot +0, remy +0; +gwensfault, ^away
+  DOT curious: Is Gwen coming to dinner?
+  > She looks over at Cal's chair, cause nobody's in it.
+  # September's right, and it's good that somebody said it. But you gave her Gwen, and Gwen's not the one holding the phone.
+* "But it's not just this month." <own>
+  ~ it's been all year | it's been going on for a while | longer than that, honestly | I mean, it's been longer than a month
+  = candor 3, courage 2; dot +1, remy +1; +longer, ^steady
+  [REMY armscrossed]
+  REMY annoyed: Okay. I was trying to help you out here.
+  # {He} was sticking up for you, so that stung a little. But Dot can count, and now nobody has to pretend.
+* "You had yours in the bathroom for like forty minutes." <blame>
+  ~ you're on your phone too | what about you | everyone in this family does it | you do it too
+  = candor 1, calm 0; remy -3, dot -1; +fought, ^strict
+  [REMY armscrossed]
+  REMY cold: Wow. Okay. I was trying to help you.
+  > Dot looks at {him}, and then she looks at you.
+  # You might be right. But {he} was sticking up for you, and Dot didn't draw {his} phone. She drew yours.
+* "Yeah. Till Thanksgiving." <comply>
+  ~ it'll calm down soon | it's all done by thanksgiving | just this month | yes, work's been crazy | yeah it's almost over
+  = candor 0, empathy 1; dot +0, remy -1; +month, ^easy
+  DOT suspicious: You said Halloween.
+  > You look at Remy. Remy's looking at the spaghetti.
+  # {He} gave you an easy way out, and you took it. It even had a date on it. But that's the second date she's gotten.
+* "When am I on it like that, Dot?" <ask>
+  ~ when am I like that | tell me when I do it | is it all the time | when do I look like that
+  = notice 2, courage 2; dot +2, remy +1; +longpart, ^steady
+  [DOT think]
+  DOT thoughtful: Um, like when I'm telling you something and I get to the long part.
+  # That's kind of a scary thing to ask. But now you know exactly when you do it.
+--
+{fought} > Nobody says anything for a minute. Dot looks for something to talk about.
+{month} > Dot starts counting how many days that is. She runs out of fingers.
+{gwensfault} REMY tired: No, bug. Gwen's {parent}'s boss.
+-> buzz
+
+== spoon
+[remember spoon]
+> Then she takes the big spoon out of the spaghetti. It's dripping.
+DOT excited: Okay, we're doing it like at school. You can only talk if you have the spoon, and you have to say one thing about your day.
+{style_strict} > "And no phones," she says. "That's the rule."
+> She gives it to you first. It's 6:28, and Gwen, your boss, said she'd text you by six-thirty. She's picking who gets the Harlow job tonight, you or Bram.
+? You've got the spoon. "One thing about your day," Dot says. What do you say?
+* "It was good. It was really busy." <deflect>
+  ~ good | fine, busy | nothing much | it was okay | same as always
+  = calm 1; dot -2; +busy_good, ^away
+  DOT annoyed: You say that every time.
+  # It's true, and it's what everybody says. But she asked for one thing, and that isn't really a thing.
+* "I had a granola bar for lunch. In my car." <disclose>
+  ~ i ate lunch in my car | i spilled coffee on my shirt | i saw a dog on the way to work | i got stuck in the elevator
+  = candor 3, notice 2; dot +2; +lunch, ^steady
+  DOT curious: What kind?
+  YOU: Peanut butter.
+  # It's kind of a sad lunch, and you told her about it. It was one real thing, and it was small enough that she had a question.
+* "This is my favorite part. Right now, with you guys." <comfort>
+  ~ being here with you | my favorite thing is dinner with you | you're my one thing | seeing you two
+  = empathy 2; dot +0; +favorite, ^easy
+  DOT suspicious: You didn't even eat any yet.
+  # It's sweet, and you meant it. But your phone's right there next to your plate, and she can see that from her chair.
+* "I'm waiting for Gwen to text me. It's about a job in Chicago." <honest>
+  ~ i might get a big job tonight | i'm waiting to hear about work | i might have to go to chicago | i'm waiting for a text from my boss
+  = candor 3, courage 1; dot +1; +told_chicago
+  DOT confused: Are we moving?
+  > "Nobody's moving, bug," Remy says.
+  # That's what's really on your mind, and you told her. She's seven, so what she heard was "Chicago." But now she knows why you keep looking over there.
+* "You go first, bug. I wanna hear yours." <invite>
+  ~ no, you go first | tell me about yours | what about you | you start
+  = empathy 1, notice 1; dot +0; +you_first
+  DOT annoyed: You can't give it BACK! That's not how it works!
+  # You were being nice. But she made up a whole game so you'd tell her something, and you handed it right back to her.
+--
+{busy_good} > She takes the spoon and gives it to Remy. A kid in {his} third period ate a glue stick. "See?" Dot says to you. "That's a thing."
+{lunch} > Remy goes next. A kid in {his} third period ate a glue stick. Dot thinks about it, and she says it's a tie.
+{favorite} > She takes the spoon and gives it to Remy. A kid in {his} third period ate a glue stick. Dot wants to know what color it was.
+{told_chicago} > Remy goes next. A kid in {his} third period ate a glue stick. Dot's still thinking about Chicago.
+{you_first} > You end up telling her it rained. She was there. It rained on her, too.
+> Then it's her turn.
+
+== buzz
+[DOT stand]
+DOT excited: Okay, so there's this snail. At school. Okay, so there's this snail, and...
+[sound buzz]
+{!spoon} [DOT raisehand]
+{!spoon & hand} > It's 6:31, and your phone's buzzing next to your plate. Dot stops talking and puts her hand up. It's just like in the picture.
+{!spoon & !hand} > It's 6:31, and your phone's buzzing next to your plate. Dot stops talking and puts her hand up.
+{spoon} > It's 6:31, and your phone's buzzing next to your plate. Dot stops talking. She's holding the spoon up, so everybody can see she's still got it.
+GUT grab it | look at it | put it away | ignore it
+?key Your phone's buzzing, and Dot stopped in the middle of her story. What do you do?
+* "Hang on, two minutes, and then I want the whole snail." <honest>
+  ~ I have to take this | hold that thought | it's important, one sec | just let me answer her | give me two minutes
+  = candor 3, focus 1; dot +0; +two, +job
+  {style_easy} DOT neutral: You always say two minutes.
+  > It's Gwen. It's yours if you want it, and she needs a yes by 6:45. You say yes. Then she has a question, and then you have a question. It takes nine minutes.
+  DOT neutral: You missed the beginning. I already did the beginning.
+  # You told her what you were doing, and you got the job. That's a real thing, and so is the nine minutes. She counted.
+* Look at it for one second. <comply>
+  ~ I check it | just a glance | I read the message | I pick it up | let me just see who it is
+  = focus 1, candor 0; dot -2; +looked, +job, ^away
+  > It's Gwen. "It's yours if you want it. Need a yes by 6:45." So you type yes.
+  [DOT headdown]
+  DOT sad: Never mind. It's kinda long.
+  # You got the job, and it only took ten seconds. She was talking to the top of your head for all ten.
+* Slide it under your leg. "I'm listening." <stay>
+  ~ I flip it over | I ignore it | I turn it face down | keep going, sweetie | I'll look later | I sit on it
+  = focus 2, empathy 2; dot +1; +facedown, ^easy
+  [hide phone]
+  > It buzzes again, and now your whole chair's buzzing.
+  {the_cartwheel:caught} DOT suspicious: You said you saw my cartwheel, too.
+  {!the_cartwheel:caught} DOT suspicious: It's still going.
+  # You picked her, and she noticed. But it's right there under you, so now you're both waiting for it to buzz again.
+* Hand it to Remy. "If that's Gwen, tell her yes." <fix>
+  ~ can you get that for me | remy, can you look | babe, answer it for me | can you see who it is
+  = focus 1, candor 1; dot -1, remy -2; +handed, +job
+  [show phone hand REMY]
+  REMY tired: Sure. I'll do that one, too.
+  > It's Gwen. "It's yours if you want it. Need a yes by 6:45." Remy types yes, and then a smiley face.
+  DOT sad: Now you both have it.
+  # You got the job, and you kept looking at Dot the whole time. But Remy's been covering for you since September, and now there are two people who can't hear about the snail.
+* Put it in the bread box and close the lid. <act>
+  ~ I put it away | turn it off | I throw it in a drawer | not now, gwen | put it in the other room
+  = focus 3, limits 3; dot +3, remy +1; +breadbox, ^steady
+  [hide phone]
+  [DOT stand]
+  {!spoon} > It buzzes in there. Then it buzzes again. Dot puts her hand down.
+  {spoon} > It buzzes in there. Then it buzzes again. Dot waits till it's really done.
+  DOT excited: Okay, so the snail!
+  # She saw you put it away. Then it buzzed again, and she saw you not go get it.
+--
+{two} YOU: Can I get the beginning again?
+{looked} > You put it down and tell her you want to hear it. It takes her a minute to get going.
+{facedown} > She keeps going, but she stops a little every time your chair buzzes.
+{handed & !spoon} > Dot puts her hand down. Remy's still typing. You tell Dot to keep going.
+{handed & spoon} > Dot puts the spoon down on the table. Remy's still typing. You tell Dot to keep going.
+
+== snail
+[DOT stand]
+{longpart} DOT nervous: Okay, this is the long part.
+(close DOT)
+DOT excited: So his name's Gerald, and he was on the wall by the water fountain, and Wyatt said he was a booger, but he's not a booger, he's a snail!
+HOLD 12 This is going to be a really long story about a snail. Can you listen to the whole thing? | You listened to the whole thing. | You checked your phone. | Check your phone
+held:
+  = focus 3, empathy 3; dot +3; +heard
+  > It's really long. Gerald goes up the wall. Gerald comes back down. Wyatt wants to put salt on him, and she tells on Wyatt. Then, in the exact same voice, she says this.
+  DOT neutral: And then we had to get partners, and everybody already had one, so me and Gerald were partners.
+  > Remy stops eating. Dot sees that, and she gets really busy with the cheese.
+  # It was at the very end, and she said it like it was no big deal. You only heard it because you were still listening.
+left:
+  = focus 1; dot -1
+  {!job & breadbox} [show phone table]
+  {!job & breadbox} > You get up and take it back out of the bread box. It's Gwen. "It's yours if you want it. Need a yes by 6:45." You type yes. When you sit back down, Dot's asking for the cheese.
+  {!job & !breadbox} [show phone table]
+  {!job & !breadbox} > It's Gwen. "It's yours if you want it. Need a yes by 6:45." You type yes. When you look up, Dot's asking for the cheese.
+  {job & !handed} > It's Gwen, with one more question. You answer it. When you look up, Dot's asking for the cheese.
+  {handed} > Remy holds it up so you can see. It's Gwen, with one more question. When you're done answering it, Dot's asking for the cheese.
+  DOT neutral: Anyway, so that's Gerald.
+  {longpart} DOT sad: That was the long part.
+  # There was something at the end of that story, and you missed it. She's probably not gonna tell it again.
+--
+{!heard} -> goodnight
+
+== gerald
+? Everybody in her class had a partner, and hers was a snail. What do you say?
+* "That sounds kinda lonely." <comfort>
+  ~ that's so sad | poor baby | they left you out | that must have hurt | oh honey, were you sad
+  = empathy 2, notice 1; dot -1; +sadface, ^easy
+  [DOT turnaway]
+  DOT embarrassed: I didn't say that! I said I was partners with Gerald!
+  # You heard it, and that's good. But she kind of snuck it in there, and then everybody at the table was looking at her.
+* "What'd you and Gerald have to do?" <ask>
+  ~ what did you guys make | what was the project | how'd that go with gerald | what did he do
+  = empathy 3, notice 2; dot +2; ^steady
+  DOT thoughtful: Cut out leaves, but he can't do scissors, so I did mine and I did his.
+  DOT neutral: Nora's always my partner, but she was at the dentist.
+  # You stayed in the story, so she kept telling it. The part about her best friend came out all by itself.
+* "Well, Gerald got a pretty good partner." <joke>
+  ~ good partner for a snail | I'd want to be your partner | lucky snail | gerald's so lucky | well, I think gerald's pretty lucky, bug
+  = empathy 3, calm 3; dot +3; +lucky, ^steady
+  DOT thoughtful: Yeah, but he can't do scissors.
+  # She was telling you she got left out. You were nice about it, and you didn't turn it into a big sad thing.
+* "I'm gonna email your teacher about that tonight." <fix>
+  ~ did you tell the teacher | I'll talk to your teacher | that's not okay, I'm calling the school | your teacher should've done something | I'm gonna email your teacher
+  = limits 1, empathy 1; dot -1; +email, ^strict
+  DOT anxious: No! Then she's gonna make somebody do it with me!
+  # You might still want to. But that's a thing to do after she's in bed, and not a thing to say out loud.
+--
+{sadface} > She eats the rest of her spaghetti facing the fridge.
+{email} > Remy shakes {his} head at you, really small.
+-> late
+
+== goodnight
+[set kitchen night]
+[music tender]
+> It's 9:10. Gwen sent you a thumbs up and a plane ticket. Remy's drying the last pot.
+{handed} > {He} says congratulations, and {he} means it.
+{handed} REMY tired: Also, I'm not texting your boss for you again.
+{fought} REMY annoyed: It was ten minutes, by the way. In the bathroom.
+REMY sad: Did you hear the end of the snail thing? Everybody else had a partner, so she had to be partners with the snail.
+[set kidroom night]
+[DOT lie]
+{told_chicago} [show bag floor]
+> So you go upstairs. Dot's still awake.
+{told_chicago} > There's a bag next to her bed. She packed it in case you're all moving to Chicago. It's mostly socks.
+YOU: Hey, bug. Can you tell me the end of the Gerald one?
+DOT tired: I already told it, and it was like really long.
+{breadbox} > "You put it in the bread box," she says, "and then you took it back out."
+DOT curious: Where does your phone go, like, when it's away?
+{style_strict} > "Is there a rule for you, too?" she says.
+? "Where does your phone go, like, when it's away?" Dot says. What do you tell her?
+* "It can just stay in the car till you're in bed." <boundary>
+  ~ I'll leave it in the car | I'll keep it in my coat | I'll leave it in another room | it stays in my bag | I'll keep it on silent
+  = limits 2, candor 1; dot +0; +car, ^away
+  > She looks at the window. "But I can't see the car from my chair," she says.
+  # That would really work, for you. But she can't check the car, so all she gets is you saying so.
+* "It can go in the bread box every night, like at six." <boundary>
+  ~ it goes in the bread box, and you can check | phone goes away at dinner | I'll put it away every night at dinner | no phone at dinner, 6 to 8 | it goes in the bread box at six
+  = limits 3, focus 2, candor 1; dot +2; +rule, ^steady
+  DOT suspicious: Can I check?
+  YOU: You can check.
+  > She thinks about it. "Then where does the bread go?" she says.
+  # It's small, and it's got a time and a place, and she can see it from her chair. She's definitely gonna check.
+* "I'm gonna tell my boss tomorrow, like no more texts after six." <confront>
+  ~ I'll talk to gwen | I'll tell my boss | I'm setting some limits at work | work can wait till morning | work's gonna calm down soon
+  = limits 2, courage 1; dot -1; +tellgwen
+  DOT confused: But you're the one who looks at it.
+  # You could still tell her that, and it might help. But Dot didn't draw Gwen texting you. She drew you looking.
+* "Okay, so no phones at the table for anybody, like Cal too." <boundary>
+  ~ we should all do it | you too, though | let's make a rule for the whole house | okay, so no phones at the table for anybody
+  = limits 2, candor 1; dot -1; +allofus, ^strict
+  > "I don't have a phone," she says.
+  # It's a good rule, and you should probably have it. But she asked about yours, and you made it about everybody's.
+* "I'm done with it, it can live in the bread box now." <escalate>
+  ~ I'm deleting everything | I'm quitting | I'm throwing it in the river | no more phones ever | okay, that's it, no more phone in this house
+  = candor 1, limits 1; dot +0; +vow, ^easy
+  DOT tired: You said that at Easter.
+  # You mean it right now. But it's way too big to actually do, and she's heard you say it before.
+--
+{rule & fought & !looked & !handed} -> madface
+{rule} -> short
+-> everybody
+
+== late
+[set kitchen night]
+[music tender]
+{!job} > It's 9:10, and you and Remy are doing the dishes. You finally looked at your phone. There were three texts from Gwen. The last one said, "No worries, I'm going with Bram."
+{job} > It's 9:10, and you and Remy are doing the dishes. Gwen just sent you a thumbs up and a plane ticket.
+(two REMY)
+{!job} REMY sad: I'm sorry, babe. I know how bad you wanted that one.
+{job} REMY happy: So you got it! Seriously, that's huge.
+{fought} REMY annoyed: It was ten minutes, by the way. In the bathroom.
+{longer} REMY warm: And thanks for saying it's been longer than a month. I was getting really tired of covering for you.
+{handed} REMY tired: Also, I'm not texting your boss for you again.
+{breadbox} REMY amused: She said goodnight to the bread box, by the way.
+{lunch} > "She wants you to have the peanut butter one again tomorrow," Remy says. "She says that's a good kind."
+{told_chicago} > "She packed a bag," Remy says. "In case we're moving to Chicago. It's mostly socks."
+{!breadbox} REMY tired: She asked me where your phone goes when it's away. And I didn't know what to tell her.
+{sadface} REMY tired: She asked me if she's supposed to be sad about the snail.
+{email} REMY amused: She made me promise you're not gonna email anybody.
+{style_steady} REMY tired: We were doing so good with the no phones thing.
+REMY thoughtful: I told her she could just draw your face, right? And she's like, no, cause then it won't look like you.
+{style_easy} REMY tired: And please don't say you're gonna quit your phone. You always say that.
+? Remy's drying a plate and looking at the drawing. What do you say you'll do about the phone?
+* "It can just stay in the car till they're in bed." <boundary>
+  ~ I'll leave it in the car | I'll keep it in my coat | I'll leave it in another room | it stays in my bag | I'll keep it on silent
+  = limits 2, candor 1; remy +0; +car, ^away
+  REMY suspicious: So she just has to believe you?
+  # That would really work, for you. But she can't see the car from her chair, so all she gets is you saying so.
+* "It can go in the bread box every night, like at six." <boundary>
+  ~ it goes in the bread box, and she can check | phone goes away at dinner | I'll put it away every night at dinner | no phone at dinner, 6 to 8 | it goes in the bread box at six
+  = limits 3, focus 2, candor 1; remy +2; +rule, ^steady
+  REMY suspicious: Every night? Like even if Gwen texts?
+  YOU: Even if Gwen texts.
+  REMY amused: Where are we gonna put the bread, though?
+  # It's small, and it's got a time and a place. Dot can check if you're really doing it. She's definitely gonna check.
+* "I'm gonna tell Gwen tomorrow, like no more texts after six." <confront>
+  ~ I'll talk to gwen | I'll tell my boss | I'm setting some limits at work | work can wait till morning | work's gonna calm down soon
+  = limits 2, courage 1; remy -1; +tellgwen
+  REMY tired: Gwen's not the one who looks at it, babe.
+  # You could still tell her that, and it might help. But Dot didn't draw Gwen texting you. She drew you looking.
+* "Okay, so no phones at the table for anybody, like Cal too." <boundary>
+  ~ we should all do it | you too, though | let's make a rule for the whole house | okay, so no phones at the table for anybody
+  = limits 2, candor 1; remy -1; +allofus, ^strict
+  REMY neutral: Yeah, but she only drew yours.
+  # It's a good rule, and you should probably have it. But {he} was talking about your phone, and you made it about everybody's.
+* "I'm done with it, it can live in the bread box now." <escalate>
+  ~ I'm deleting everything | I'm quitting | I'm throwing it in the river | no more phones ever | okay, that's it, no more phone in this house
+  = candor 1, limits 1; remy +0; +vow, ^easy
+  [REMY shakehead]
+  REMY tired: Babe, you said that at Easter.
+  # You mean it right now. But it's way too big to actually do, and {he}'s heard you say it before.
+--
+{!rule & looked} -> everybody
+{!rule & handed} -> everybody
+{!rule} -> short
+{looked} -> short
+{handed} -> short
+{fought} -> madface
+{two} -> screen
+{dot<10} -> short
+
+== noses
+[set kitchen evening]
+[music hopeful]
+[show papers hand DOT]
+> Three weeks later she does a new drawing. You have a face in this one. The phone's in the bread box.
+[DOT stand]
+DOT proud: See, I gave you a nose! And that's your phone, and it's in there with the bread.
+> There's a snail on the table, too. He has his own plate.
+LATER: Bram goes to Chicago. He sends the whole team a picture of his steak. You're looking at it when Dot says it's six o'clock, and she holds the bread box open for you.
+END You have a face now
+
+== screen
+[set kitchen evening]
+[music hopeful]
+[show papers hand DOT]
+> Three weeks later you're in Chicago for the Harlow job. You call home at six, and Dot leans you up against the milk.
+[DOT stand]
+DOT proud: I did a new one! It's got your phone again, but this time your face is in it.
+{lucky} DOT happy: And Gerald's there, and he's saying hi.
+LATER: You call every night at six, and she does the whole story, even the long part. It's a really good job. You've missed nine dinners so far.
+END Your face is in the phone now
+
+== madface
+[set kitchen evening]
+[show papers hand DOT]
+> Three weeks later she does a new drawing. You have a face in this one, and so does Remy. They both have big slanted eyebrows.
+[DOT stand]
+DOT calm: That's from when you guys were fighting about the bathroom.
+LATER: The phone goes in the bread box every night at six, and she checks. The drawing stays up for a long time. Remy put it there.
+END You have a face now, and it's mad
+
+== everybody
+[set kitchen evening]
+[show phone table]
+{vow} > Your phone lives in the bread box for two days. Then it's back on the table.
+{allofus} > No phones for anybody lasts about a week. You're the first one who breaks it.
+{car} > It stays in the car for four nights. Then it rains.
+{tellgwen} > Gwen says of course, no problem. The next night she texts you at 6:10, and you look.
+[DOT stand]
+[show papers hand DOT]
+DOT neutral: I did a new one. It was way faster, cause everybody just has a phone.
+LATER: Her teacher hangs it up in the hall at school. A lot of the other kids' pictures look pretty much the same.
+END Everybody has a phone now
+
+== short
+[set kitchen evening]
+{vow} > Your phone lives in the bread box for two days. Then it's back on the table.
+{allofus} > No phones for anybody lasts about a week. You're the first one who breaks it.
+{car} > It stays in the car for four nights. Then it rains.
+{tellgwen} > Gwen says of course, no problem. The next night she texts you at 6:10, and you look.
+{rule} > The bread box works most nights. But she always checks it before she sits down.
+{!rule} [show phone table]
+[DOT stand]
+DOT neutral: I'm just gonna tell you the end first, in case your phone goes off.
+LATER: She does that for years. People tell her she's really good at getting to the point.
+END She tells you the end first

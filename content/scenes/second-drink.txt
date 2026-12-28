@@ -1,0 +1,362 @@
+title: Second Drink
+id: second-drink
+region: faces
+role: date
+level: 1
+minutes: 5
+skills: notice, perspective, candor, courage
+cast: date(Sasha)
+set: bar, evening
+notes: none
+whatif: In this one, you're single, and you just met Sasha.
+story: Sasha | 1
+logline: It's going pretty well, you think. But is Sasha having fun, or just being nice?
+before: You matched on an app two weeks ago, and there's been a text every day since. You haven't been this excited about anybody in a really long time. It's a Tuesday night, and you two finally met in person.
+goal: You want to find out if {he} likes you, and you don't want to make it weird.
+principle: Ask about them, and make it easy to leave
+why: People like you more when you ask a follow-up question (Huang, 2017). And if you want to know whether somebody really wants to stay, make it easy for them to go and see what they do.
+takeaway: If it's easy to go home and they stay anyway, they want to be there.
+mission: Ask someone a question today. When they answer, ask one more about what they just said.
+ifthen: When I notice I'm doing all the talking | I will ask a question about the last thing they said
+---
+
+== start
+SPARE DATE
+rude hurt: Oh. Okay. Wow.
+huh confused: Sorry, what?
+nice happy: Aw. Thank you.
+ask thoughtful: I don't know. Nobody's ever asked me that.
+joke amused: Oh my god. Okay.
+off confused: Wait, what are we talking about?
+quiet nervous: What? Do I have something in my teeth?
+--
+[DATE sit]
+[show beer counter]
+[show phone counter]
+[show coat wall]
+DATE nervous: Um, I do car insurance. Like, claims? So if you hit something, you call me and I figure out who has to pay for it.
+DATE embarrassed: It's so boring, I know, I should've just made something up.
+> That's Sasha. This is your first date, and you've been at this bar for almost an hour. {His} coat's hanging over by the dartboard. You already told {him} about your neighbor's goat, so now it's {his} turn.
+? "It's so boring, I know," {he} says. What do you say?
+* "What were you gonna make up?" <joke>
+  ~ okay, what's your fake job | what would you have said instead | wait, what was the lie gonna be | go ahead, make something up
+  = notice 3, perspective 2, candor 2; date +3; +pilot
+  DATE amused: I was gonna say pilot. And then you'd ask me something about planes, and that'd be it.
+  # You picked up the last little thing {he} said. Now {he}'s joking around, and {he} quit saying sorry for {his} job.
+* "Do you like it, though?" <ask>
+  ~ is it a good job | are you happy there | is that what you wanted to do | do you love it
+  = notice 2, candor 1; date +0; +like_it
+  DATE neutral: It's okay. It's got dental.
+  # It's a real question, and you wanted to know. But {he} just told you it's boring and tried to get out of it, and you went one step further in.
+* "Wait, so do people just lie to you all day?" <ask>
+  ~ do people lie a lot | what's that like | what kind of stuff do people say | do people make stuff up
+  = notice 3, perspective 2, courage 1; date +3; +boat
+  > {He} turns {his} whole chair around to face you.
+  DATE excited: Oh my god, all day! Everybody was going thirty, like I've never talked to one person who was going forty, and I've got the pictures right there and I'm like, sir, your car doesn't have a front anymore.
+  # You found the part of it that isn't boring. {He}'s got a ton of stories. People just never ask.
+* "My cousin hit a deer in May. She got six hundred bucks." <disclose>
+  ~ somebody backed into my car once | oh I need to ask you about my insurance | that's like my job | I work in an office so I get it
+  = candor 1; date -1; +deer
+  DATE neutral: Oh. Yeah. That's usually about what a deer is.
+  # You wanted {him} to know you get it. But now {he}'s at work. Everybody {he} meets has a deer.
+--
+{boat} DATE playful: Okay, so this guy calls me, and he's like, I hit a boat. And I'm like, were you out on the water? And he's like, no, I was on the highway.
+{boat} DATE amused: It fell off somebody's truck and it was just sitting there in the left lane! Is that only funny to me?
+{boat} YOU: No, that's really funny.
+{like_it} > {He} drinks some beer.
+{pilot} > {He} does the voice, too. "This is your captain speaking." The bartender looks over.
+{deer} > {He} asks what kind of car it was. You don't know.
+
+== signs
+[show note hand DATE]
+> {He} asks what ended up happening with that goat, and then the drinks come. {He} asks for a menu, too, and when you both reach for it, {he} touches your arm. "We should totally do this again sometime," {he} says. There's a dog show on the TV behind you, and you both keep looking at it.
+LOOK 3 {He}'s been laughing at your jokes. But is Sasha into this, or just being nice? What have you actually noticed?
+* {He} touched your arm. @hands
+  # You both grabbed the menu at the same time. That was probably an accident.
+* {He} asked for a menu. ! @note
+  = notice 3
+  # You two already had your drinks. People who want to get out of there don't order food.
+* {He} said, "We should totally do this again sometime." @said
+  # Everybody says that. If {he} says an actual day, that's different.
+* {He} wanted to know how it turned out with the goat. ! @said
+  = notice 3
+  # You only mentioned it once, like forty minutes ago. {He} remembered it, and people don't do that just to be nice.
+* {He} keeps looking at something behind you. @face
+  # That's the dog show. You keep turning around to look at it, too.
+* {His} coat's all the way over there by the dartboard. ! @coat
+  = notice 2
+  # People who want to leave usually keep their coat close. It doesn't prove anything, but it's a good sign.
+
+== story
+[show note counter]
+DATE embarrassed: Okay, you talk now. I've been going on about bumpers for like an hour.
+? "You talk now," {he} says. {He} asked about your neighbor's goat before, and then the drinks came. What do you say?
+* "No, keep going. I like the bumpers." <praise-work>
+  ~ I like hearing about it | no tell me more | you're not boring me | what's the weirdest claim you've ever gotten
+  = notice 2, perspective 1; date +0; +bumpers
+  DATE nervous: Nobody likes the bumpers.
+  # You meant it, and it's a nice thing to say. But {he} asked you to take a turn, and now {he}'s stuck coming up with more bumpers.
+* Tell the wedding cake story. It always works. <joke>
+  ~ tell my best story | do the cake story | make them laugh with a story | okay so I have a funny one
+  = courage 1, candor 3; date +1; +show
+  [DATE laugh]
+  DATE amused: Stop. No, you did not. The whole cake?
+  # {He} asked you to talk, and you talked, and it's a good story. You've told it on every first date you ever had, though, so {he} got the same thing everybody gets.
+* "What do you wanna know?" <ask>
+  ~ ask me anything | what should I talk about | I don't know, what do you want to hear | like what
+  = perspective 2, notice 1; date -1; +open_q
+  DATE nervous: Um. I don't know. Anything?
+  # You were being open about it. But {he} was trying to get a break from talking, and you gave {him} another thing to think of.
+* "So it wasn't even his goat." <disclose>
+  ~ tell them about the neighbor | so, my neighbor | okay so the goat | let me tell you what happened with the goat
+  = notice 3, perspective 2, candor 2; date +3; +neighbor
+  DATE surprised: Wait, what? Whose goat was it?
+  > You tell {him} the whole thing. {He} asks like nine questions.
+  # {He} asked about that forty minutes ago, and you didn't forget. That's the one story you've got that {he} already wanted to hear.
+--
+{bumpers} > {He} tells you what a bumper costs. It's more than you'd think.
+{show} > It takes fifteen minutes. By the time you're done, your glass is empty, and so is {hisp}.
+{open_q} > You tell {him} where you grew up. {He} tells you where {he} grew up. You both finish your beer.
+{neighbor} > "HIS OWN MOTHER," {he} says, really loud, and the bartender looks over.
+
+== round
+> The bartender comes by. "You guys want another one?"
+> Sasha looks at you. You look at Sasha.
+GUT say yes | ask for the check | ask {him} | check my phone
+?key You'd like to stay, and you can't tell if {he} would. The first time, {he} said, "I'm easy. Whatever you're having." What do you say?
+* "I'm good either way. What do you feel like?" <ask>
+  ~ up to you | whatever you want | I don't care, do you | do you want another one
+  = perspective 2; date -1; +either
+  DATE nervous: I'm easy! I'm good either way, too.
+  > The bartender goes to help somebody else.
+  # You asked, and that's usually good. But {he}'s the one who said "whatever you're having." If you ask {him} what {he} wants, you get that.
+* "You've got work tomorrow. I don't wanna keep you." <comfort>
+  ~ it's getting late | you probably have to go | we can call it a night | I should let you get home
+  = notice 1; date -2; +folded, +unsure
+  DATE sad: Oh. Right. No, yeah, I guess I do.
+  # You were being considerate. But {he} never said {he} wanted to leave. You got scared that {he} did, so you said it first.
+* "I'm gonna have one more." <honest>
+  ~ I kinda want one | I want another one but no pressure | I'd stay for one more | I'm having another one, you don't have to
+  = candor 3, perspective 3, courage 2; date +2; +door
+  > {He} looks over at {his} coat. It takes {him} a second.
+  # It sounds like you forgot about {him}. But you said what you want, and only for you, so {he} didn't have to guess the right answer. Whatever {he} does now, you can believe it.
+* "Are you hungry? We could go get tacos or something." <invite>
+  ~ do you wanna get food instead | let's get out of here | wanna walk a bit | want to get something to eat
+  = courage 3, candor 2, notice 1; date +2; +hungry
+  {date>=4} DATE happy: Oh my god, I'm starving. Do you know a place?
+  {date<4} DATE neutral: I kinda ate before I came. I should probably get home, though.
+  # You had an idea and you said it, and {he} could've said no to tacos without saying no to you.
+* "Yeah, we'll do two more." <act>
+  ~ same again | two more please | yeah another round | we'll have two more
+  = courage 2, candor 1; date +0; +ordered
+  DATE neutral: Oh. Um, sure! Yeah, sure.
+  # Somebody had to say something. But you answered for both of you, so now you don't know if {he} even wanted one.
+--
+{folded} -> coat
+{door & date>=5} -> stays
+{hungry & date>=4} -> stays
+{door} -> goes
+{hungry} -> goes
+-> limbo
+
+== stays
+[music hopeful]
+{door} DATE warm: I told my sister I'd be home by nine, by the way.
+{door} > It's 9:20.
+{door} DATE playful: So that's not happening.
+{hungry} [set restaurant night]
+{hungry} [DATE sit]
+{hungry} > So now it's 10:15, and you're at the taco place down the street. {He}'s on {his} third one.
+DATE curious: Your turn, cause now you know everything about car insurance. What's the dumbest thing you've ever done? And it has to be a real one.
+? "It has to be a real one," {he} says. What do you tell {him}?
+* "I told a guy at work I was a vegetarian. That was four years ago." <disclose>
+  ~ I lied about something dumb and I'm still doing it | this is really dumb but | I made something up at work and now it's too late | I'll tell you a dumb one
+  = candor 3, courage 2, notice 2; date +3; +veggie
+  DATE amused: Wait, so you're still a vegetarian?
+  YOU: At work.
+  # {He} asked for dumb, and it had to be real, and that's both. Now {he} knows something about you that nobody at your job does.
+* "I stayed at a job I hated for like three extra years. I was scared to tell my boss." <disclose>
+  ~ okay honestly I stayed at a job way too long | I said yes when I meant no | I'll tell you a real one | I didn't quit because I was scared
+  = candor 3, courage 2; date +2; +real
+  DATE thoughtful: I would totally do that. I would one hundred percent do that.
+  # That's real, and {he} got it right away. It's also kind of sad, and it got quiet for a second. {He} asked for dumb.
+* "I got married. That was pretty dumb." <disclose>
+  ~ let me tell you about my ex | my last relationship | marrying my ex | ugh my divorce, long story
+  = candor 2; date -3; +ex
+  > It's a long story. By the end {he} knows your ex's mom's name.
+  DATE neutral: Wow. Yeah. Deborah sounds like a lot.
+  # It's all true, and you probably needed to tell somebody. But {he} asked about you, and you told {him} about your ex.
+* "I almost didn't come tonight. I sat in my car for like twenty minutes." <disclose>
+  ~ I was so nervous I almost went home | I almost canceled on you | I sat outside for twenty minutes | I was scared to come in
+  = candor 3, courage 3; date +2; +sat_car
+  DATE surprised: Wait, really? I walked around the block twice!
+  # You told {him} something true about tonight, and {he} had the exact same night. {He} did ask for dumb, and that wasn't really dumb. It's still a good one.
+--
+{ex & date<6} -> cake
+{veggie & hungry} DATE amused: You're holding a pork taco right now.
+{veggie & !hungry} DATE playful: I'm gonna send you so many pictures of burgers.
+{sat_car} > So that's two people who almost didn't come tonight.
+{door} > You guys keep talking till the bartender turns the lights on.
+{hungry} > You guys stay there till they start putting the chairs up.
+-> sidewalk
+
+== goes
+{door} DATE warm: You know what, I'm gonna be good and go home. But this was nice. Like, this was really nice.
+[DATE stand]
+[show coat hand DATE]
+> {He} goes to get {his} coat, and now {he}'s got one arm in it. {His} bus stops right across the street.
+? {He}'s going home. {He}'s trying to find {his} other sleeve. What do you say?
+* "Already? It's only nine-thirty." <escalate>
+  ~ stay, please | just one more drink | don't go yet | aw, come on, one more | are you sure?
+  = courage 1; date -4; +pushed, +unsure
+  DATE neutral: I really should, though.
+  > {He}'s not looking at you anymore.
+  # You were having fun, and that's what you meant. But {he} just told you {he}'s going, and now {he} has to say it twice.
+* "Okay. Get home safe." <comply>
+  ~ goodnight this was fun | no worries, have a good night | okay cool, take care | I had a really nice time too
+  = perspective 3, candor 2, calm 2; date +2; +easy
+  > {He} turns around at the door. {He} waves, and you wave back.
+  # You let {him} go, and you didn't get weird about it, and you didn't hand {him} anything to answer. {He}'s the one who says "whatever you want." This time {he} said what {he} wants.
+* "Can I text you Thursday?" <ask>
+  ~ can I see you again | could I get your number | I'd like to do this again if you want | can I text you
+  = candor 3, courage 3; date +1; +texted
+  DATE thoughtful: Yeah, you can. I'm really bad at texting back, but you can.
+  # You asked for one thing, and now you know. {He} did say yes with one arm in {his} coat, though, and {he}'s somebody who says yes.
+* "I'll walk you to your bus." <act>
+  ~ let me walk you out | I'll wait with you | can I walk you home | I'll come with you
+  = empathy 2, courage 1; date -1; +unsure
+  DATE nervous: Oh, no, you don't have to do that. It's like right there.
+  # You were being nice, and it's dark out. But {he} was trying to leave, and now {he} has to say no to you on a first date.
+--
+{easy & date>=2} -> first
+{texted & date>=2} -> thursday
+{show} -> cake
+-> home
+
+== limbo
+{ordered} > The drinks come. {He} drinks a little bit of {hisp}. {He} laughs at something you said, and then {he} checks the time.
+{either} > The bartender gives up and just brings you two more. {He} takes one sip.
+? You've both got a full glass, and Sasha keeps looking at the time. What do you do?
+* "Are you having fun?" <ask>
+  ~ are you having a good time | is this okay | do you like it here | are you bored
+  = candor 1, courage 1, perspective 1; date +0
+  DATE warm: Yeah! No, yeah, I am. For sure.
+  {date<4} > {He} drinks about half of it, and then {he} says {he} should probably get home.
+  # What else could {he} say? Nobody says no to that.
+* "Mine's kinda gross. Is yours gross?" <joke>
+  ~ this isn't very good | I don't even like this one | do you like yours | I don't think I can finish this
+  = perspective 3, notice 2, candor 2; date +2; +easy
+  {date>=3} DATE relieved: Good, cause I don't even like this one, I just didn't wanna go home yet.
+  {date<3} DATE relieved: It's so gross. I've been up since like five in the morning, too.
+  # You went first, about something small. {He} says "whatever you're having," so if you don't like yours, {he}'s allowed to not like {hisp}.
+* "You don't have to finish that, you know." <invite>
+  ~ we can go whenever you want | do you wanna head home | no pressure to finish your drink | you can go if you're tired
+  = perspective 3, candor 1, courage 1; date +1; +easy
+  {date>=3} DATE relieved: Good, cause I don't even like this one, I just didn't wanna go home yet.
+  {date<3} DATE relieved: Thank you. I've been up since like five in the morning, I'm so tired.
+  # You made it easy to leave, so {he} could tell you the truth. It would've been good to do that before the drinks came, but it still worked.
+* "I can't tell if you wanna be here." <honest>
+  ~ I can't read you | I honestly don't know if you like me | tell me straight, do you want to stay | you're really hard to read
+  = candor 3, courage 3; date +2; +blunt
+  DATE surprised: What? No, I do! I've been up since five, so this is just my face right now. I'm so sorry about my face.
+  # That's pretty blunt, and it worked. {He} had no idea you were worried.
+--
+{blunt} -> sidewalk
+{easy & date>=3} -> sidewalk
+{date>=4} -> sidewalk
+{show} -> cake
+-> home
+
+== coat
+[DATE stand]
+[show coat hand DATE]
+> {He} goes to get {his} coat. It takes {him} a while to put it on.
+DATE neutral: Well, um, thanks for the drink.
+[hide coat]
+? {He}'s got {his} coat on, and {he}'s standing by the door. {He} hasn't left yet. What do you say?
+* "We should do this again sometime." <deflect>
+  ~ let's do this again | we'll have to hang out again sometime | I'll text you sometime | this was fun, we should do it again
+  = courage 1, candor 1; date -1
+  DATE neutral: Yeah, totally!
+  # Everybody says that, so {he} can't tell if you mean it. If you mean it, say a day.
+* "Text me when you get home." <comfort>
+  ~ get home safe | goodnight | see you | take care | bye, it was nice to meet you
+  = empathy 2; date -1
+  > "Yeah, okay," {he} says. {He} looks back at you one time, and then {he} goes.
+  # You'd say that to anybody who's leaving. So it means goodnight, and {he} said goodnight.
+* "I only said that cause I was nervous." <honest>
+  ~ actually I don't want you to go | I didn't mean that, stay | I was just being weird, don't go | I don't know why I said that
+  = candor 3, courage 2; date +2; +undid
+  DATE confused: Oh. So do you want me to go, or do you want me to stay?
+  YOU: Stay.
+  # That's true, and it took guts. {He} still couldn't tell what you wanted, so {he} had to ask, with {his} coat on.
+* "I'm starving. Are you starving?" <ask>
+  ~ are you hungry | do you wanna get food instead | wanna walk a bit | want to get tacos | stay for one more
+  = courage 2, candor 2, perspective 3; date +3; +undid
+  DATE surprised: I was gonna go home? But yeah, I'm starving, do you know a place?
+  # You didn't explain it or say sorry for it. You said what you want, and {he} got to say "me, too." That's how {he} works.
+--
+{undid} -> almost
+{show} -> cake
+-> home
+
+== almost
+[set restaurant night]
+[DATE sit]
+> So you get tacos. {He}'s on {his} third one.
+DATE amused: You literally told me to go home.
+YOU: I know. I panicked.
+DATE warm: I was putting my coat on like, what did I do?
+> They're putting the chairs up. Neither of you gets up.
+END You almost sent {him} home
+
+== sidewalk
+[set street night]
+[music hopeful]
+(two DATE)
+{blunt} > You guys stay for one more, and you both feel a lot better after that.
+{easy} > You leave the drinks on the bar and walk around for an hour, just talking.
+> It's late. You're outside waiting for {his} bus, and it's coming around the corner.
+{ex} DATE playful: Next time we're not talking about Deborah, okay?
+{boat} DATE playful: Text me when you get home. And watch out for boats.
+{boat} YOU: I'll stay out of the left lane.
+{!boat} DATE warm: So I'm free on Thursday. I mean, I'm free all week, actually, I don't know why I said Thursday.
+{pilot} LATER: At 11:50 {he} texts you: "landed safely." You two are still texting at one in the morning.
+{neighbor & !pilot} LATER: At 11:50 {he} texts you: "i told my sister about the goat." You two are still texting at one in the morning.
+{!neighbor & !pilot} LATER: At 11:50 {he} texts you: "wait you never told me what happened with the goat." You two are still texting at one in the morning.
+END You're getting a second date
+
+== first
+[set street night]
+[DATE exit]
+> You walk home by yourself. You don't know if you're going to see {him} again.
+[sound buzz]
+LATER: At 11:50 you get a text from {him}. "ok so i got home and i'm not even tired. do you wanna get tacos thursday"
+END {He} texted you first
+
+== thursday
+[set street night]
+[DATE exit]
+> You walk home by yourself. {He} said you can text, so you're not going to sit there and guess.
+{!show} LATER: You text {him} on Thursday. {He} writes back on Saturday. "told you i'm bad at this. do you wanna get tacos?"
+{show} LATER: You text {him} on Thursday. {He} writes back on Saturday. "told you i'm bad at this. do you wanna get tacos? i'm carrying them, i heard about the cake"
+END {He} texted you back
+
+== cake
+[set street night]
+[DATE exit]
+{ex} > You walk home. You think it went pretty well. You just can't believe you told {him} about Deborah.
+{!ex & !unsure} > You walk home. You think it went really well. The cake story killed.
+{!ex & unsure} > You walk home. You can't tell if {he} liked you or not. The cake story killed, at least.
+{ex} LATER: {He} tells a friend you were really nice. The friend asks what you're like. "I don't know," {he} says. "I know a lot about Deborah."
+{!ex} LATER: {He} tells a friend you were really funny. The friend asks what you're like, and it takes {him} a while. "I don't know," {he} says. "There was this whole thing with a cake."
+END {He} still doesn't really know you
+
+== home
+[set street night]
+[DATE exit]
+> You pay and walk home. It's not even ten.
+{texted} LATER: You text {him} on Thursday. {He} writes back, "you're really nice, i just don't think i'm feeling it. i'm sorry!" It stings for about a day. But you asked, so now you know.
+{pushed} LATER: You text {him} the next day. {He} writes back two days later, "hey! super busy this week." You text again on Friday, and {he} doesn't answer that one.
+{!pushed & !texted} LATER: You both wait three days to text, so you don't look too into it. Then it's been two weeks, and now it'd be weird.
+END You were home by ten

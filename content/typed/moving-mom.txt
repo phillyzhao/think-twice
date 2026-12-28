@@ -1,0 +1,105 @@
+? Val's got her pen out, and she's looking at you. What do you say?
+1 ~ Mom, what do you think? Which place do you like? | Mom, which one did you like when you saw them? | Mom, I know the tomatoes are important, but Val has been doing all of this by herself, and she's really scared. The doctor said you can only move once, and I'd like to hear what you think about Maple Court. Can we all look at it together? | Slow down. Mom, what do you want? | mom which one u like | Which one did you like, Mom? | Okay, Maple Court sounds fine to me, if Mom's okay with it. Let's talk to her. | mom what do you think about maple court | what do you want mom | let's ask mom first
+2 ~ Val, you did a ton of work on this and I didn't, I know. But Mom's talking about her tomatoes, and I think she's telling us something. Can we ask her? | mom, tell me about your tomatoes | why'd you bring up the tomatoes, mom | what's going on with the tomatoes
+3 ~ Maple Court sounds good to me, Val. Let's go with that | i put my hand on the binder and say maple court | let's do maple court | ok maple court, let's pay it | go with the one that has the nurse
+4 ~ mom isn't that dad's old cup | did dad fix that cup | that cup's still around?
+MOM neutral: Well, they don't really wait, honey. They come in when they come in.
+~ Mom, the tomatoes can wait. Let's talk about this | mom the tomatoes can wait lol | Can we not do the tomatoes thing again? Ugh. | forget the tomatoes mom | not the tomatoes right now | mom, focus
+MOM neutral: I'm not alone, honey. Valerie's here every night.
+~ Mom, you can't stay in that house alone anymore | you can't live by yourself anymore | it's not safe for you at home by yourself mom
+MOM neutral: Oh, I've got it, honey. You help your sister.
+~ Walk over, take the towel, and dry the cups with her | help her dry the cups | go stand by mom at the sink | take the towel from her
+VAL tired: No, please don't do that. I've been picking everything by myself for like five weekends.
+~ Whatever you think is best, Val. | you decide val | up to you | I trust you, just pick one
+VAL tired: Maple Court's got the room, and it's on the first. If they don't get the deposit by Friday, it goes to somebody else.
+~ Hang on, Friday's way too fast and Mom hasn't said anything. | I'll drive Mom to both this week so she can see them. | Wait, which one has the room in September? I want to know first. | why friday | can we wait a week | what's the rush | when is the room open
+* You close it. Val opens it right back up to the Maple Court page.
+~ close the binder | shut the binder | take the binder away from her
+VAL tired: It's clean, and the people were nice. And there's somebody up all night, so she's not on a floor for an hour.
+~ You've been doing this all by yourself. Tell me what you liked about Maple Court. | what's good about maple court | why do you like that one | tell me about maple court
+VAL tired: Okay. Thank you. But right now I just really need us to pick one before Friday.
+~ Val, I'm sorry. I should have helped more. What do you need from me right now? | I'm going to be here every Thursday, starting this week, I promise. | I know, Val. You've done so much. Let's just get Mom somewhere safe. | val u rite. i shuld b here more. i can do thurs n sat, promise | sorry I haven't been around | you've done so much val | I'll help more | what can I do
+VAL tired: I don't know, I think there's a patio? I didn't ask them about tomatoes.
+~ Does Maple Court let Mom bring her tomatoes, or can she have a garden? | Let's ask the nurse at Maple Court if they'll let Mom plant tomatoes on the patio. | can she have a garden there | can she bring her plants | is there a yard
+
+? Val's going down her list, and your mom's about four feet away. What do you do?
+1 ~ val, can we talk in the other room | go in the hallway with val | whisper to val outside
+2 ~ Walk over to the fridge and stand next to her | Go over by Mom and stay out of it. | get a towel and dry cups with Mom | dry cups with mom | stand next to mom at the sink | grab a towel and help
+3 ~ mom come sit down | get mom a chair | sit with us mom
+4 ~ Val, stop. Talk to her, not about her. | val shes right there | You're talking like she's not here. Knock it off. | quit talking about her like she's not here | val, she's standing right there | shut the binder
+MOM neutral: I'm listening, honey. I can listen and do cups.
+~ Mom, we really need to talk about this. Please turn around | mom pls just talk to us | mom look at us | mom can you stop for a second | mom are you listening
+MOM neutral: Well, everybody keeps telling me that, honey.
+~ Mom, I know you don't want to move, but it's not safe | you can't stay here mom | it's not safe here anymore | you need to move, mom
+MOM neutral: Oh, you two go on. Valerie's got it all written down.
+~ Val, let's slow down, I want to hear what Mom has to say | Mom, I know this is a lot, and I'm sorry I haven't been around as much as Val. I want you to be safe, and I want you to be okay with where you end up. Can you tell us what you're worried about? | Mom, you can say what you want. We want to hear it, not guess. | Val, stop for a second. Mom, what do you think? | mom, what do you want to say | let mom talk | what do you think about all this, mom
+MOM neutral: I'm not hungry, honey. She said there's nothing in there, and there's cheese.
+~ Mom, what about the cheese? Want me to make something? | Cheese? Great, that's helpful. Let's talk about the cheese, sure. | What's in the fridge that you want, Mom? I'll get it for you. | what kind of cheese | do you want something to eat | are you eating, mom | want me to go shopping
+MOM neutral: Oh, I just go out for a while, honey. I'm back by three.
+~ Mom, where do you go on Thursdays? | I'll take Thursdays off and go wherever she goes. | Where do you go on Thursdays, Mom? | Mom, I'm not on anybody's side yet. Val's scared because you were on that floor an hour. Where is it you go on Thursdays? | Mom, where do you go on Thursdays? You can tell me. | mom where do u go on thurs?? u can tell me, im not mad | what's on thursdays | where do you go every week | can I come with you on thursday
+MOM neutral: I know she has. I keep telling her to go home and sleep in her own bed.
+~ She's just scared, Mom. Val's been here every night since January. | val's just worried about you | val's here every night for you | she's tired, mom
+* She lets you hug her. She's still holding the cup.
+MOM warm: What's that for?
+~ i walk over to mom and give her a hug | hug mom | put my arm around her | give mom a kiss on the cheek
+MOM neutral: Oh, you know me, honey. I'm not picky.
+~ Mom, which place do you like? Just pick one, please. | which one do you want | pick one mom | maple court or the highway one
+MOM neutral: Oh, don't go to all that trouble for me.
+~ Mom, do you want to see the rooms first? We can go look together. | Let's go see the rooms at Maple Court and bring the tomatoes along for a look. | let's go look at them together | I'll drive you to see the rooms | want to go visit
+
+? Val's got her finger on the next page. What do you say to your mom?
+1 ~ what are you afraid of mom | what's the thing you don't want | is there something you're worried we'll do
+2 ~ what if it happens again | we're scared you'll fall | you were on the floor for an hour, mom
+3 ~ how's that lady's little boy | did her son get better | what was wrong with the boy
+4 ~ Mom, can we talk about Thursdays? Where do you go? | Mom, what do you do on Thursdays? | Mom, I'm sorry I haven't been here enough. I know you want to stay in your house, and I want that too. Can you tell me where you go on Thursdays, and what you want for the next few months? I want to help you make the choice that's right for you. | Where do you go on Thursdays, Mom? | so whats thursdays about | Mom, we're worried. Just tell us where you go. | Mom, you can stop drying cups and just tell us the truth about the place you go. | Mom, what's the place you go on Thursdays? Please tell me. | mom ur gonna put them away wrong lol. but srsly where do u go thurs | what's thursday mom | where've you been going | who do you see on thursdays
+MOM neutral: I'm not tired, honey. I just don't like that binder.
+~ Mom, I'm sorry, I know you're tired of this | mom im sorry, i know ur tired | you must be so tired | sorry about all this mom | are you tired
+MOM neutral: Well, I know where everything is here. And my tomatoes get the sun out back.
+~ Mom, I know you want to stay home, I get that | I like your tomatoes, Mom. What do you like about being here? | you want to stay here, don't you | what do you love about this house | I know you don't want to leave
+MOM amused: The little ones go on the left. It's not hard.
+~ Okay, Mom, you can put them away however you want | Mom, you're gonna put them away wrong, that's the only thing you care about? | Can you show me how you want them put away? | Well, you'll have to show me, cause I never did learn where the cups go. Are your tomatoes gonna make it if we're not out there with you? | Let's make a list of all the cups and put them in the right place, together. | where do the cups go | which shelf | show me where they go
+MOM amused: That one goes on the other shelf, honey.
+~ Keep drying the cups and let her talk | keep drying and stay quiet | i pick up a cup and dry it too | dry another cup | put a cup away | don't say anything and keep drying
+MOM neutral: Well, I'm sure they're both very nice.
+~ How about I take you to see Maple Court and you tell me what's wrong with it? | Mom, do you like the one by the highway, or Maple Court? Really tell me. | Did you like any of the rooms you saw, or are you still undecided? | what's wrong with maple court | do you like maple court or not | which of the two do you like
+MOM neutral: Oh, I don't know. I'd like everybody to stop fussing.
+~ What do you want to happen, Mom? | what do you want mom | what would make you happy | how do you want this to go
+MOM neutral: Oh, she can read it. I know what it says.
+~ Mom, is it okay if Val reads the next one? I want to hear what you think first. | can val keep going | is it ok if we go through the list | do you mind if she reads it
+MOM warm: Oh, honey. You've got work, and the kids.
+~ Mom, I'm sorry I didn't come more. I want to do better, and I'll be here. | I should've been here more | sorry I haven't come by | I'll come more often, mom
+
+? It's three months of nights on your mom's couch, and Val just asked you who's doing it. What do you tell her?
+1 ~ I'll sleep on the couch, Val. I'll be here every night | Val, I'll do it till September, I promise | I'll take the couch, it's only three months | ill do the couch till sept, i got u | Put the cups down and say I'm sleeping on the couch starting tonight | Val, I'll sleep on Mom's couch every night until September. I know I let you down in January, and I'm sorry. I'll bring my bag tomorrow and I'll stay as long as Mom needs me to. | Me. I owe you, Val. | I'll do it, Val. I'll sleep here every night until September. | i say i'll be there every night, i'm bringing my bag tmrw | ok val ill do it. i'll bring my bag fri, promise. wat nights u want | me, I'll do it | I'll sleep here till september | I got it, all of it
+2 ~ what if she goes to maple court for the summer | maple court for now and then the other one | she could stay at maple court till then
+3 ~ Let's split it up, I'll take the weekends and you take the rest | Me too. Give me a schedule and I'll take real nights. | ill do half | Um, I can do some weekends... | I'll do three nights a week and pay a night aide for two. | You've been on that couch since January, so you're done for a while. I'll take Monday, Wednesday, Friday, and we find somebody for some of the rest. Somebody Mom won't pay to leave. | Me. I'll take the couch on Mondays and Wednesdays, and you take the rest. | I can do three nights a week, and then we figure out the rest together. | I'll do fri sat sun | we split it, half and half | I can take a few nights a week
+4 ~ Let's hire a nurse from the place with the room, and split the cost three ways. | let's hire somebody | I'll pay for a nurse at night | can we get an aide, I'll cover it
+VAL tired: I don't know, like, all of them? She gets up around two every night.
+~ How many nights a week do you need me to be here? | What nights are the hardest for you, Val? | how many nights do you need | which nights are the worst | what do you need from me
+VAL annoyed: Cause it's been me since January. And I did get someone else, and Mom paid her to go home.
+~ Why does it have to be me? Can't you just get someone else to do it? | why me | can't you keep doing it | I can't, I have work | does somebody have to be here
+VAL tired: Okay, so what am I writing down? Like, which nights?
+~ get out my calendar and hand Val a pen | We'll figure it out. Let's make a schedule so nobody's stuck with it. | let's make a schedule | let's figure it out together | get out a calendar
+VAL tired: Okay, this week. And then what about next week?
+~ You've done more than your share. Go home and sleep, I've got this week. | go home tonight, I'll stay | take a break this week | I'll do tonight
+VAL tired: I don't know, like a hundred and fifty? I go home to get clean clothes.
+~ How many nights have you been there? I want the total number. | how long have you been doing this | how many nights have you done | have you been here every night
+VAL tired: I mean, bring them, Mom would love it. But which nights are you actually here?
+~ Can I bring my kids on the nights I'm there, or is it just me? | can the kids come too | what about my kids | is there room for my family
+
+? "So why would I believe you?" Val says. What do you tell her?
+1 ~ Because I'm sorry I didn't help, and I'm here now | You're right... I'm sorry. | You're right, I blew it. But I'm not the same as January. | I get why you don't. You did it alone and that's not fair to you. | You shouldn't, Val. I know I messed up, and I'm trying to fix it now. | I know you're tired, and I'm sorry. I'll make it right. | cause im gonna do it val. i screwed up but im here now. ur not alone | I let you down, I'm sorry | I messed up in january | I should've been here and I wasn't
+2 ~ Put it in writing, three nights, and if I miss one I pay for an aide. | write my nights in the binder | put it in writing | give me a page in there
+3 ~ you never asked me | I have a family too | you could've said something
+4 ~ text my partner right now to set it up, and show Val | text home that I'll be here | call my family right now | let val see me send the text
+VAL suspicious: Okay. I mean, I guess I'll see, right?
+~ Val, I'm going to prove it, I'll be here every night | Because I'm going to show up this time, I promise | You don't have to believe me, just watch what I do | cuz im gonna actually do it this time val | You shouldn't have to believe me yet. Just watch me show up every night this month, and if I miss one, you can tell Mom and me both. I know I let you carry this alone, and I want to fix that. | Don't believe me yet. Watch Friday, and the Friday after. | idk u just have to see | You shouldn't, not on my word. I came twice. So give me two nights this week, not all of them, and see if I show up. | I'm not asking you to believe me. I'm asking for one week, then you decide. | just watch me | I'll prove it | this time's different | give me a chance
+VAL tired: I don't know. Just be here when you say you're gonna be here.
+~ What would make you believe me, Val? What do you need from me? | What would make you believe me? | You're right, I didn't do enough. What do you need me to do first? | What do you want me to do, exactly? Give me a number of nights. | what can I do to prove it | what do you need from me | how do I fix it
+* She lets you, for about a second. Then she steps back.
+VAL tired: That's not an answer, though.
+~ Put the towel down and hug your sister | hug val | give her a hug | put my arm around my sister
+VAL cold: I did believe you in January. That's the problem.
+~ Believe you? Sure, Val, like you believed me in January, sure. | you never believe me | you didn't believe me last time either | when have you ever believed me
+VAL tired: Okay, but don't text me at like midnight. I'm gonna be asleep, hopefully.
+~ Because I'm going to show you. Check on me every night, I'll text you a picture. | i say ill text u every night when i get there | I'll send you a picture every night | I'll call you when I get here | you can check on me

@@ -1,0 +1,330 @@
+title: The Joke at Table Six
+id: table-six
+region: tpj
+role: citizen
+level: 2
+minutes: 6
+skills: courage, perspective, calm, candor
+cast: ray, tunde, remy
+set: restaurant, evening
+notes: A racist joke. It is never printed.
+logline: Your uncle Ray's about to tell a racist joke at a family party. Everybody loves Ray. Your friend Tunde is sitting right there.
+before: It's your aunt Carol's sixtieth birthday. You invited Tunde, your friend from work, because all his family's back in Baltimore. You two are at a table with Remy, your partner, and your uncle Ray. Ray taught you how to ride a bike, and he paid your first month's rent. He also gets going after a couple of drinks.
+goal: You want Tunde to have a good time tonight, and you don't want to wreck your aunt's birthday.
+principle: Stop it, then check on him
+why: With other people around, each person's less likely to step in (Fischer, 2011). One short sentence is enough to break that. Afterward, ask the person it happened to what they want. In the last of 25 experiments, people who got to ask did better than people who tried to imagine it (Eyal, 2018).
+takeaway: One short sentence while it's happening helps more than feeling bad about it all night.
+mission: Write down what you're going to say next time. Eight words or less. Say it out loud once.
+ifthen: When somebody I love says something racist in front of me | I'll say "not that one" before anybody laughs
+---
+
+== start
+SPARE RAY
+rude angry: Hey! Not at Carol's birthday.
+huh confused: What? It's loud in here, say it again.
+nice happy: See? This is what I'm talking about. Family!
+ask amused: How should I know? Ask Carol.
+joke happy: Ha! This one's funny, too!
+off confused: What are you talking about? Eat something.
+quiet amused: You're quiet tonight. Have some wine.
+--
+[RAY sit]
+[TUNDE sit]
+[REMY sit]
+[show wine table]
+[show plate table]
+RAY happy: Tunde! Eat, eat! Anybody who can put up with this one all day is family, okay? You're family.
+[TUNDE laugh]
+TUNDE warm: Okay, I'm gonna need that in writing, sir.
+{pass_the_potatoes:called_it} RAY amused: Watch what you say around this one, though. This one'll call you a racist over the turkey.
+{far_tunde} TUNDE neutral: I almost stayed home, to be honest.
+[show phone hand RAY]
+> Tunde's from your work, and Ray's your uncle. They met twenty minutes ago, and your uncle's already filled Tunde's glass twice. He's got a picture of his boat up on his phone.
+RAY curious: So where are you from?
+TUNDE neutral: Baltimore.
+RAY curious: No, but where are you from, from?
+> He's never asked Remy that.
+? Tunde was born in Baltimore. What do you do?
+* "He asked Remy that, too, the first time." <minimize>
+  ~ he asks everybody that | that's just ray | he doesn't mean anything by it | he's just curious | ignore him, he's like that
+  = calm 1; tunde -2; +excused
+  TUNDE to REMY neutral: Did he ask you that?
+  REMY embarrassed: Um. No.
+  # You were trying to make it smaller. But it isn't true, and now Tunde knows you'd rather make something up.
+* "Tell him about the boat, Ray." <deflect>
+  ~ how's the boat | ask him about his boat | change the subject | hey ray, did you ever sell the boat
+  = calm 3, perspective 2; tunde +1; +boat
+  RAY relieved: Oh, the boat! Don't get me started on the boat.
+  # You got Tunde out of it, and nobody had to feel bad. Ray doesn't know there was anything to get out of.
+* Let Tunde answer. He's good at this. <wait>
+  ~ let him handle it | I don't say anything | wait and see what tunde says | he can answer for himself
+  = perspective 2, calm 2; tunde +0; +let_him
+  TUNDE playful: Still Baltimore, sir. My parents are from Nigeria, if that's what you're asking.
+  # He handled it, and he was nice about it. He's really good at being nice about it. He gets a lot of practice.
+* "He told you, Ray, Baltimore." <defend>
+  ~ he said baltimore | he's from baltimore, ray | he already answered you | ray, come on, he told you
+  = courage 2, candor 2; tunde +1, ray -1; +backed
+  RAY confused: What? I'm just asking, I'm just making conversation here.
+  # It's four words, and you said it like it was nothing. Now Tunde knows he's not at this table by himself.
+--
+{excused} > Nobody says anything. Then Ray fills everybody's glass.
+{boat} > You get ten minutes of boat. Tunde asks really good questions about the boat.
+{let_him} > "Nigeria!" Ray says, like Tunde won something. He pours him some more wine.
+{backed} > Remy knocks your knee under the table. That means good.
+
+== joke
+[hide phone]
+> Then Ray puts both elbows on the table. You know that look.
+RAY playful: Okay, okay, I got one. So this Black guy walks into a bank...
+(close TUNDE)
+> Tunde's Black. He's still smiling, but he's not moving at all.
+GUT laugh along | look at your food | stop him | look at Tunde
+?key20 You've heard this one before, and Ray's about to get to the end of it. What do you do?
+* Laugh a little, so it's over faster. <comply>
+  ~ haha | I chuckle | smile politely | laugh along
+  = calm 1; tunde -4; +laughed
+  > He gets to the end of it, and you laugh a little. You didn't even think it was funny.
+  [RAY laugh]
+  RAY happy: See? This one gets it!
+  # You wanted it to be over, and that's all it was. But Tunde's sitting right there, and what he heard was you laughing.
+* "Why does he have to be Black, though?" <ask>
+  ~ what's him being black got to do with it | wait, why's he black in the joke | I don't get it, explain it | why does it matter that he's black
+  = courage 2, calm 2, candor 2; tunde +2, ray -1; +stopped, +explain
+  RAY embarrassed: It's... well, the guy, he's... come on, it's just a joke.
+  # That kind of joke only works if nobody says what it's about. You asked him to say it, and he didn't want to.
+* "No, Ray. Not that one." <confront>
+  ~ stop | don't tell that joke | uncle ray, no | ray don't | nope, not that joke
+  = courage 3, candor 3, calm 2; tunde +3, ray -2; +stopped
+  [RAY armscrossed]
+  RAY annoyed: What? I didn't even finish it!
+  YOU: Yeah, I know. I know how it ends.
+  # That's all you need. You said it fast, in a normal voice, and nobody had to hear the end of it.
+* Knock over your water. <act>
+  ~ spill something | I knock my glass over | spill my drink on purpose | make a mess so he stops
+  = calm 2, perspective 2; tunde +1; +spilled
+  [sound glass]
+  > It goes everywhere. Everybody jumps up and grabs napkins, and nobody hears the end of it.
+  # It worked, and Tunde saw you do it. The only person who doesn't know what happened is Ray.
+*! Look at your food. <withdraw>
+  ~ say nothing | I stay quiet | I look away | look at my plate
+  = perspective 1, calm 1; tunde -3; +silent
+  > He gets to the end of it. Two people at the next table laugh.
+  # Most people do this, and they're not bad people. But Tunde can't tell if you're uncomfortable or if you're fine with it.
+--
+{laughed} > Nobody else at your table's laughing, and Ray notices.
+{stopped} > Now nobody at your table's saying anything. Ray looks around at everybody.
+{spilled} > It takes five minutes and a lot of napkins. Then everybody sits back down.
+{spilled} RAY playful: Okay, so where was I? The bank.
+{spilled} > "Ray," Remy says, and that's all.
+{silent} > Nobody at your table's laughing. Ray looks around at everybody.
+
+== right_tunde
+(two RAY)
+RAY amused: Oh, come on, lighten up, everybody. Tunde knows I'm kidding. Right, Tunde?
+TUNDE neutral: I mean...
+? Now the whole table's looking at Tunde. What do you do?
+* Look at him, too, and let him answer for himself. <wait>
+  ~ wait for him to answer | see what tunde says | let tunde decide | I look at him
+  = perspective 1; tunde -2; +left_him
+  TUNDE calm: Nah, it's all good, Ray. We're good.
+  # It looks like respect. But there's only one answer he can give with everybody staring at him, so he gave it.
+* "Leave him alone, Ray." <boundary>
+  ~ don't make him answer that | don't ask him that | leave him out of it | that's not his job | don't put him on the spot
+  = perspective 3, courage 3; tunde +3, ray -1; +shielded
+  RAY annoyed: What, now I can't talk to the guy?
+  # You saw what that question was doing to him, and you got him out of it. If he says it's not fine, he's the guy who ruined the party.
+* Stand up. "Are you serious right now, Ray?" <escalate>
+  ~ what is wrong with you | that's disgusting, ray | how dare you | what the hell, ray
+  = courage 2, candor 1; tunde -1, ray -3; +blew_up
+  [RAY armscrossed]
+  RAY angry: Hey! Don't you raise your voice at me, it's your aunt's birthday!
+  # You're right to be mad. But everybody's still looking at your table, and now all they'll remember is you yelling.
+* "He's being nice about it, Ray." <inform>
+  ~ he's only being polite | he's too nice to say anything | he didn't like it, ray | he's not gonna tell you
+  = candor 1; tunde -3; +outed
+  RAY confused: Nice about what?
+  # You were right about that. But he was doing it so people would stop looking at him, and now he has to tell Ray what he's being nice about.
+* "Hey, isn't it time for cake? Remy, can you go get Carol?" <deflect>
+  ~ let's do the cake | who wants cake | change the subject | let's get dessert
+  = calm 3, perspective 2; tunde +1; +cake_save
+  REMY relieved: Yes! Cake. Okay, everybody, cake!
+  # That got everybody's eyes off him, and that really helps. But nobody's said a word about what just happened, and he noticed that, too.
+--
+{left_him} > His voice is a little higher than normal. Everybody breathes out.
+{shielded} > Nobody says anything. Then Remy goes, really loud, "So who wants cake?"
+{shielded} [show cake table]
+{blew_up} [show cake table]
+{blew_up} > The whole restaurant turns around. Your aunt Carol's standing there with the cake.
+{cake_save} [show cake table]
+{cake_save} > Carol blows out the candles. It takes her three tries.
+{outed} > Now everybody's really looking at Tunde. "It's nothing, sir," he says.
+
+== coats
+[set hallway evening]
+[music tender]
+[TUNDE enter]
+[show phone hand TUNDE]
+(close TUNDE)
+SPARE TUNDE
+rude cold: Okay. Wow. Not tonight.
+huh confused: Say what?
+nice warm: I'm good. We're good. It's fine.
+ask tired: I don't know. I really don't.
+joke amused: Ha. Okay, that's funny.
+off confused: What are we talking about right now?
+quiet neutral: You gonna say something?
+--
+> After the cake, Tunde gets up, and he doesn't come back. He's out by the coats.
+{shielded} TUNDE warm: Thanks for getting me out of that, by the way. The whole "right, Tunde?" thing.
+{laughed} TUNDE neutral: So you laughed.
+{blew_up & !laughed} TUNDE tired: That was... a lot of yelling.
+{silent & !shielded & !blew_up} TUNDE neutral: Hey. That fish was good.
+{stopped & !shielded & !blew_up} TUNDE neutral: So that's Uncle Ray, huh?
+{spilled & !shielded & !blew_up} TUNDE amused: You got water in my phone, you know that?
+?type He's got his phone out, but he's not really looking at it. What do you say to him?
+* "I mean, he's sixty-six, that's how he grew up." <defend>
+  ~ he's just from a different generation | he doesn't mean anything by it | he's old | he's a good guy, I swear
+  = calm 1; tunde -4; +excused, +generation
+  TUNDE cold: My grandma's ninety, and she doesn't do that.
+  # You love Ray, and you want Tunde to know there's more to him. But you came all the way out here to find Tunde, and you talked about Ray.
+{!laughed} * "That was racist, and I'm sorry you had to sit there for it." <honest>
+  ~ that was wrong and I'm sorry | what he said was racist | that was messed up | I'm sorry about my uncle
+  = candor 3, repair 2; tunde +2; +named
+  TUNDE tired: Yeah. It was.
+  TUNDE neutral: I get like two of those a year. You just never know which party it's gonna be.
+  # You said what it was, so he didn't have to. And you didn't ask him to tell you it's okay.
+{!laughed} * "You wanna go? I'll tell everybody you've got an early thing." <fix>
+  ~ I'll cover for you if you want to leave | do you want to get out of here | want me to get you out of here | I can say you're not feeling well
+  = perspective 3, calm 2, courage 1; tunde +3; +way_out
+  TUNDE thoughtful: Give me like ten minutes, and then I've got an early thing tomorrow.
+  # You gave him a way out, and he got to pick. He didn't have to explain anything, and he didn't have to make you feel better.
+{laughed} * "I was just trying to get it over with." <defend>
+  ~ I didn't think it was funny | I just wanted it to stop | it was a nervous laugh | I didn't know what else to do
+  = candor 1, calm 1; tunde -2; +over_with
+  TUNDE cold: Yeah. Me, too.
+  # That's really why you did it. It's also exactly what he was doing, and he didn't have anybody to laugh with.
+{laughed} * "Yeah. I shouldn't have." <own>
+  ~ I laughed and I'm sorry | I shouldn't have done that | that was wrong and so was laughing | I messed up
+  = repair 3, candor 3; tunde +4; +owned
+  TUNDE neutral: No. You shouldn't have.
+  # You didn't explain it, and you didn't make him say it's okay. That doesn't erase it. But now he knows you know.
+* "You okay?" <ask>
+  ~ are you alright | how are you doing | did that bother you | u good?
+  = perspective 2; tunde +0; +asked_okay
+  TUNDE neutral: Yeah, I'm good. I'm good.
+  # It's nice that you asked. But he just did that for an hour in there, and he can do it for you, too.
+--
+{generation} > He looks for his coat. There are a lot of coats.
+{named} > You both stand there for a while, next to forty coats.
+{way_out} > He doesn't have an early thing tomorrow. He wants to go home, and now that's easy.
+{owned} [hide phone]
+{owned} > He puts his phone away. Then he stands there with you for a minute.
+{over_with} > He finds his coat pretty fast after that.
+{asked_okay} > He said it really fast. He goes back in and tells your aunt happy birthday again.
+
+== ray
+[set restaurant night]
+[RAY sit]
+[show wine table]
+SPARE RAY
+rude angry: Hey! Not at Carol's birthday.
+huh confused: What? It's loud in here, say it again.
+nice happy: See? This is what I'm talking about. Family!
+ask amused: How should I know? Ask Carol.
+joke happy: Ha! This one's funny, too!
+off confused: What are you talking about? Eat something.
+quiet amused: You're quiet tonight. Have some wine.
+--
+> Later on they're putting the chairs up. Ray's by himself at table six with the last of the wine.
+{blew_up} RAY angry: You yelled at me like I'm a dog. In front of sixty people!
+{stopped & !blew_up} RAY hurt: You really embarrassed me tonight, you know that?
+{!stopped & !blew_up} RAY confused: Where'd Tunde go? He didn't even say goodbye.
+{explain} RAY annoyed: And who asks a guy to explain a joke? Like, nobody does that.
+RAY hurt: I like that kid! I told him he's family!
+{pass_the_potatoes:plate} RAY hurt: I made your neighbor a plate! What kind of a racist makes a plate?
+{laughed} RAY confused: And you laughed! You thought it was funny!
+? He's not kidding. What do you say to him?
+* "Forget it, Ray, it's Carol's birthday." <withdraw>
+  ~ never mind | it doesn't matter | let's drop it | it's fine
+  = calm 2; ray +2; +let_go
+  RAY relieved: That's what I'm saying! It's a party!
+  # It's midnight, and you love him. He's going to tell that one again at Christmas, and he'll think you don't mind.
+* "Call him tomorrow and say you're sorry." <fix>
+  ~ apologize to him | you owe him an apology | you should call tunde | just tell him you're sorry
+  = candor 2, perspective 1; ray -1; +call_him
+  RAY stern: For what? For a joke?
+  # He should. But he'd have to know what for, and he's not there. If he calls Tunde now, Tunde's the one who has to be nice about it.
+* "But you said he's family, Ray." <confront>
+  ~ that's not how you treat family | you told him he was family | is that how you talk to family | he's family, you said so yourself
+  = candor 2; ray +1; +family
+  RAY annoyed: He is! That's why I kid around with him!
+  # You used his own words on him. But that's the whole reason he thinks he's allowed to, so you kind of made his point for him.
+* "I mean, he wasn't laughing, Ray." <inform>
+  ~ did you see his face | did you look at tunde | tunde didn't laugh | he didn't think it was funny
+  = candor 3, perspective 3, courage 1; ray -1; +told_ray
+  RAY annoyed: He was smiling the whole time!
+  > You don't say anything. He looks at the chair where Tunde was sitting.
+  RAY cold: You know, everybody's so careful now.
+  # He didn't say you're right, and he's not going to. But you saw him look at that chair.
+* "I love you, but don't tell that one around me." <boundary>
+  ~ I love you, but don't do that again | not around me, ray | I don't want to hear that joke again | you can't tell that joke with me there
+  = candor 3, courage 2; ray -1; +told_ray
+  RAY hurt: Around you? What, so now I gotta watch what I say with you?
+  YOU: That one. Yeah.
+  # That's a clear thing to ask for, and he can actually do it. But now it's about you and him, and nobody's talking about Tunde.
+--
+{let_go} > He hugs you for a long time on the way out. He always hugs everybody.
+{call_him} > He says he'll think about it. He says it the way he says he'll go to the gym.
+{family} > He walks you out to the car, and he tells you how much he likes that kid.
+{told_ray} > He gets his coat. He always hugs everybody goodbye. He doesn't hug you.
+{tunde>=6} -> monday
+{tunde>=0} -> early
+-> desk
+
+== monday
+[set office morning]
+[music hopeful]
+[TUNDE enter]
+[show cake table]
+> It's Monday, and you're back at work. There's a piece of that birthday cake on your desk, wrapped in a napkin.
+TUNDE amused: Your aunt gave me like half that cake to take home. She kept saying sorry about Ray, and then she'd give me more cake.
+{call_him} TUNDE amused: And then your uncle left me this voicemail, and it's like four minutes, and it's all about his boat.
+YOU: Did Ray say anything? About the joke?
+TUNDE neutral: Nope. Not a word.
+{way_out} TUNDE playful: Oh, and my early thing went great, by the way.
+{told_ray} > Ray hasn't called you back. You called him yesterday, twice.
+{let_go} > Ray sent you a picture of the cake. Under it he wrote, "good party."
+{call_him} > So he did call. He just couldn't say what for.
+{family} > Ray sent you a text. "tell that kid hes family." You haven't.
+TUNDE warm: I mean, I'll come to the next one. I'm just not sitting with him.
+END He'll come to the next one
+
+== early
+[set office morning]
+[TUNDE enter]
+> It's Monday, and you're back at work. Tunde's friendly. He doesn't say anything about the party.
+TUNDE neutral: Hey, good weekend? Yeah, mine was good.
+YOU: My mom's doing a thing on the twentieth, if you wanna come.
+TUNDE neutral: Oh, the twentieth? Yeah, no, I think I've got something that day.
+> He didn't look at his phone or anything.
+{laughed & owned} > You told him you were sorry, and he heard you. He also heard you laugh.
+{laughed & !owned} > The last time he came, Ray told that joke, and you laughed.
+{!laughed & silent} > The last time he came, Ray told that joke, and you looked at your food.
+{!laughed & !silent & excused} > You keep thinking about what you said about Ray. You're pretty sure he does, too.
+{!laughed & !silent & !excused} > You keep going over that night. There was one part where he was on his own, and you both know which one.
+{told_ray} > Ray's not talking to you, either.
+{family} > Ray already asked you if Tunde's coming. "He's family," he says.
+END He says he's busy
+
+== desk
+[set office morning]
+[TUNDE enter]
+[TUNDE turnaway]
+> It's Monday, and you're back at work. Tunde's friendly, but he doesn't stop to talk. He says he's gonna start taking his lunch at 12:30.
+> You two get lunch every week, always at twelve.
+{laughed} > He saw you laugh at that joke.
+{!laughed & excused} > He heard you stick up for Ray.
+{!laughed & !excused} > He had to get through that whole night on his own.
+{let_go} > Your phone buzzes. It's Ray. He sent you a picture of the cake.
+{family} > Your phone buzzes. It's Ray. "tell that kid hes family," it says.
+END He moved his lunch

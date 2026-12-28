@@ -1,0 +1,106 @@
+? "That's not how {Parent} makes it," Ivy says. She hasn't touched it. She's looking at the phone. What do you say?
+1 ~ Why don't you tell me how your mom makes it? | Ivy, I know it's not the same as your mom's, and I'm sorry. Do you want to tell me how she makes it so I can try again? And if she doesn't call tonight, we can call her together tomorrow. | How does your mom make it? I'll learn. | ok how does she make it | Okay, Ivy, can you show me how your mom makes it? I'll try. | teach me how your {parent} makes it | show me and I'll fix it | can you help me make it right
+2 ~ Ivy, your mom's going to call, just eat a bite | just try one bite | taste it before you say no | take a couple bites
+3 ~ I'll keep it warm till the call | want me to save it for later | let's wait and eat when your {parent} calls
+4 ~ Oh, sorry... you don't have to eat it. | I'm sorry, sweetheart. Do you want me to make it a different way? | I'll make you something else | want a sandwich | you can have something different
+KID annoyed: I didn't say I wasn't gonna eat it. I said it's not how {Parent} makes it.
+~ ivy its good, eat it lol | Yeah, well, it's the macaroni you've got, so eat it. | It's what we've got tonight, kiddo. | just eat it | it's good, I promise | that's what's for dinner | it's this or nothing
+KID neutral: I know. It's Thursday.
+~ Ivy, I'm sure your mom's going to call soon | That's okay, you don't have to eat it. Your mom will call soon. | ivy its ok. u can eat it or not. ur mom probly calls soon | your {parent} will call | it'll ring any minute | don't worry, the call's coming
+KID stern: No. {Parent} calls me. That's how it works.
+~ Want me to try calling your mom for you? | I know it's not the same. Do you want to call her after dinner, or should I wait? | want to call your {parent} | you could call first | should we try calling
+KID annoyed: You don't have the right noodles, though.
+~ Okay, I'll make it your way next time, promise | Want to help me make it her way next time? | I'll make it your way next time | we can make it together next week | next time you can help
+KID annoyed: It's already there. Don't touch it.
+~ Take Jamie's old phone and set it by her plate | move the phone closer to her | pick up the phone | check the phone
+* You sit down with her. She looks at your plate, and then back at the phone.
+~ slide the plate a little closer and sit down with her | i sit down next to her and take a bite of mine | sit down and eat | I just eat mine | sit next to her
+KID annoyed: The noodles are supposed to be smaller. And it's not all wet like that.
+~ I bet it's not, your mom's had way more practice on it. You wanna tell me what she does different? It's only twenty after, she might be running late. | What's different about it? What does your mom put in it? | what's wrong with it | what's different | what's in your {parent}'s
+KID neutral: It's supposed to be seven. It's just a little late.
+~ Are you waiting on her call? | What time does your mom usually call, is it always seven? | are you waiting for the phone | when does your {parent} call | is it always at seven
+KID annoyed: I didn't say I miss it. I said it's not the same.
+~ It's okay if you want hers. I'd miss it too. | you miss your {parent}, huh | I get it, you want the real one | it's ok to miss it
+
+? "You're not my {parent}!" Ivy yells, and she's holding on to the phone. What do you say?
+1 ~ I'm not your mom, but I'm still the one who's here tonight | I'm not your mom, but I'm the grownup here. Hand it over. | I'm the grownup here tonight | maybe not, but I'm in charge right now | no, but I'm the one who's here
+2 ~ Ivy, I know, and that's okay. Your mom's the one who makes the rule, I'm sorry. | jamie made that rule | it's not my rule | take it up with jamie
+3 ~ Ivy, I know you're upset, and you're right, I'm not your mom. But Jamie made the rule about phones after eight, and I want to be fair to you. Let's go inside, and I'll make sure you can call her tomorrow. | You're right, I'm not. But it's after eight, and I want to help you. | You're right, I'm not your mom. But it's bedtime soon, and you know the rule. | I'm not trying to be your mom, Ivy. I'm just trying to help you. | true, I'm not | I know I'm not your {parent} | you're right about that
+4 ~ ok i know. 10 more mins | Keep it on the porch with me and if she calls you answer it, then bed. | You're right, I'm not your mom, and I'm not trying to be. It's your dad's rule, but I think tonight's special. You can stay out here a little while and I'll sit with you. | Okay, you can keep the phone for ten more minutes, then we'll talk about it. | i say okay keep the phone. i go sit down on the step | ivy ur rite im not ur mom lol. but its late. u can keep it 10 more min | ten more minutes | ok you can keep it for now | fine, hang on to it till it rings
+KID angry: But it could ring right now! You don't know!
+~ Ivy, it's eight, it's time to put the phone down | Okay, Ivy, I know you want to keep trying, but it's late | ivy its 8 pls put it down | it's eight, put it down | it's late, ivy | time's up, phone away
+KID angry: I'm not even mad! I just need the phone!
+~ Ivy, I can hear that you're upset, let's go inside | I'm sorry... I didn't mean to make you mad. | I know you're upset | sorry, I didn't mean to upset you | calm down
+KID angry: {Parent} always calls on Thursday! It's just late!
+~ Did your mom say she'd call tonight? | Are you worried something happened to her? | What's going on, is the phone not working or is it your mom not calling? | are you sure there's a call tonight | are you worried | what if nobody calls
+* She scoots away from you a little. She's holding the phone with both hands.
+~ Sit down next to her on the step and don't touch the phone | sit down on the step next to her | sit down next to her | sit with her and don't say anything | get down on her level
+KID angry: Good! Then leave me alone!
+~ Okay, you're not my kid either, so I'm not gonna fight you on this. | fine, do whatever you want | I'm not gonna fight with you | you're not my kid
+KID angry: I don't miss anybody! I'm just waiting!
+~ I know you miss her. That's a really hard thing on a Thursday. | I know you miss your {parent} | you really miss your {parent}, huh | it's hard when your {parent}'s far away
+KID angry: It's the same number! I know the number!
+~ Does your mom usually call from a different number, or is it the same one? | is it the right number | does your {parent} have a new number | maybe it's a different phone
+KID annoyed: I can do it myself. I know how to do it.
+~ Let's go outside and find the bars with the phone, I'll hold it up for you. | let me hold the phone for you | let me see if it's working | I'll help you find a signal
+
+? Ivy's waiting for a call that isn't coming, and Jamie asked you not to tell her. What do you do?
+1 ~ Sit beside her and say I don't know yet, but I'm right here with you. | Ivy, I'm not sure. Let's wait a few more minutes, okay? | i sit down next to her on the step | sit here with her | wait a little longer together | stay with her till it's late
+2 ~ I'm not lying to her. It's Jamie, and Mom's not calling. | ivy its not ur mom. its jamie, she says ur other mom canceled again. shes telling u at 11. im sry | tell her there's no call tonight | your {parent} can't call, I'm sorry | tell her the truth
+3 ~ It's from your mom's office, Ivy, I'll find out | your {parent}'s probably stuck at work | make something up | maybe your {parent} forgot the time
+4 ~ Take the phone out of her hand and put it in your pocket | take the phone | time's up, give me the phone | it's past eight, hand it over
+5 ~ Call Jamie and say she needs to tell her now. | call jamie | It's Jamie, bug, just checking on us. I walk a few steps away and call them, because she can't sit on this step till eleven waiting. | call jamie right now | get jamie to tell her | jamie needs to tell her, I'm calling
+KID suspicious: Why can't you just tell me?
+~ Ivy, I can't tell you who it is, but it's not your mom | Ivy, let's wait for Jamie to tell you when she gets home | Ivy, I can't say more right now, but I think it's better if you hear it from your mom when she gets home at eleven. Can we just wait together and maybe play a game until then? | Ask Jamie yourself, not me, I'm not the one lying to you. | Ivy, I think you should talk to Jamie about it. She knows more. | jamie will tell you later | ask jamie | I can't say | I'm not supposed to tell you
+KID suspicious: It's your phone. How do you not know?
+~ Ivy, I'm not sure, I'll let you know if I hear anything | ivy idk who it is lol | I don't know who it is | no idea | I'm not sure
+KID nervous: It's Thursday. So it's gonna be {Parent}.
+~ Who do you think it is? Did your mom say when she'd call? | Why do you think it's your mom? Did she say she'd call? | who do you think it is | did your {parent} say there'd be a call | why do you think that
+KID neutral: Oh. I thought it was mine.
+~ Say it's just work and put the phone away. | it's just work | it's nothing, it's for me | it's only a text for me
+* You text Jamie. Three dots come up, and then they go away.
+~ Text Jamie back that she's waiting outside, and can you talk to her now. | text Jamie that she needs to call now | text jamie back | text jamie to call her | tell jamie she's still waiting
+KID nervous: There's just the one number. It goes to voicemail.
+~ Is it okay if I call your mom or dad real quick? | I don't know, sweetheart. Let's call your mom again together. | I'm going to call your mom's phone right now, and we'll see what happens. | Does your mom have another number we can try? | let's call your {parent} | try calling again | I'll call your {parent} | is there another number
+KID stern: I can't go anywhere. What if I miss it?
+~ Put the phone in your pocket and let's go get ice cream, it's a Thursday. | let's go get ice cream | want to go do something else | let's go watch a movie
+
+? She's crying at the kitchen table. "Don't look at me," Ivy says. What do you do?
+1 ~ Okay, I'm going to give you some space, but I'm here | Get her a tissue and go in the other room. | leave the room | leave some tissues and go | give her a minute alone
+2 ~ ivy im sorry, ur mom sucks for doing that | It's okay to be mad at your mom. That was crummy. | your {parent} should have called you | your {parent} let you down | that was wrong of your {parent}
+3 ~ i turn around and walk over to the sink to get a napkin | wash the dishes | clean up with my back to her | go to the sink and do the pots
+4 ~ sit on the floor by her | sit down close to her | get down next to her chair
+KID crying: You can't turn around, though. Not till I say.
+~ Turn around and sit at the other end of the table | I'm not gonna look at you, I'm just gonna eat my macaroni, fine. | Okay. I won't look. I'm staying right here. | ok not looking. im here | turn my chair around and sit with my back to her | I'm looking at the fridge. That mustache you drew is pretty good, by the way. Cry as long as you want. | Ivy, it's okay. I won't look. I'm right here if you want anything. | I'm going to turn around, sweetheart, and get you a tissue. | ok ivy im turning around. u can cry tho its ok. want a napkin | I won't look | ok I'm not looking | turn around | I'm closing my eyes
+KID crying: I'm not even crying.
+~ Ivy, it's okay to cry. I'm right here | I'm not going anywhere, Ivy. You can cry as long as you need. | it's ok to cry | let it out | you can cry, I'm here
+KID crying: Why are you sorry? You didn't even do anything.
+~ I'm sorry, Ivy, that really sucks, I know you were waiting | Ivy, I'm sorry your mom canceled again | Ivy, I'm sorry your mom canceled again, and it's okay to be upset about it. You don't have to look at me, but I'm going to sit right here until you feel better. Do you want some water or your macaroni? | I'm sorry ivy | I'm so sorry about the call | that really sucks, I'm sorry
+KID crying: I don't know! I don't wanna talk.
+~ Do you want to talk about it, or do you want to be alone? | Do you want me to stay or go? | do you want to talk | should I stay or go | do you want to be alone
+* You put it down by her. She doesn't touch it, but she doesn't push it away, either.
+~ Make her a bowl of ice cream and set it by her. | get her a snack | bring her some ice cream | get her a glass of water
+KID crying: I waited so long.
+~ It's not your fault, sweetie. You waited so nice for her. | it's not your fault | you didn't do anything wrong | you were so patient
+KID crying: Then why didn't {Parent} call?
+~ Ivy, it's okay to be sad. Your mom loves you, even if she couldn't call. | your {parent} loves you | your {parent} still loves you | I'm sure your {parent} wanted to call
+KID crying: No! I just don't like it when people look.
+~ Why don't you want me to look at you? Is it because of me? | why can't I look | is it me | are you mad at me
+KID crying: No. Jamie's at work.
+~ Do you want to call Jamie at work? She'd want to know. | want to call jamie | should I get jamie | do you want to talk to jamie
+
+? She's crying on the porch steps. "Just don't look at me," Ivy says. What do you do?
+1 ~ Okay, I'll go inside, but I'll be right here if you need me | Ivy, I'm not lying, and I'm sorry your mom isn't calling tonight. I'm going to go inside and give you a minute, but I'm right here if you want me, and I'll leave the porch light on. | I'll go inside if you want... | I'll go inside and give you some space, Ivy, but I'll be right there. | go inside | leave her alone out there | go in and leave the door open
+2 ~ your {parent} should have called you | your {parent} let you down | that was wrong of your {parent}
+3 ~ take out the trash | go do something in the yard | sweep the porch with my back to her
+4 ~ Sit down on the step a few feet away and stay quiet | ok im just gonna sit here | Ivy, I'm sorry. I'm not going to look, but I'm going to sit close by. | I'm sorry about your mom, sweetheart. I'm going to sit right here. | sit down with her | sit by her on the steps | sit there quietly
+KID crying: You can't turn around, okay? Not till I say.
+~ I won't look. I'm not leaving you out here, though. | sit on the step with my back to hers | Okay, I'm looking at the street. I wasn't trying to keep your mom from calling, I'd never do that. I'm just gonna sit right here till you want to go in. | Okay, I'll stay right here by the door. Just tell me if you need me. | i turn around and sit on the other step, facing the street | ok ivy im turnin around. im right here if u need me. ur ok | I won't look | turn around | I'm looking at the street | I'm staying but I'm not looking
+KID crying: I tried it again. It just goes to voicemail.
+~ Ivy, I'm not lying, your mom's not calling tonight | ivy im not lying, she's not calling | Do you want me to call your mom for you? | I'm not lying to you, honey. I wish I was. | I wasn't lying | want me to call your {parent} | there's really no call tonight | try calling again
+KID crying: Why are you sorry? You didn't even do anything.
+~ I'm sorry, Ivy, I wish I could make her call | Ivy, I know you're upset, and I'm sorry | I'm so sorry. You really wanted to talk to her. | I'm so sorry ivy | I wish I could fix it | sorry about tonight
+KID crying: No. Jamie's at work.
+~ Let's call your dad at work so you can hear it from them. | Do you want to call Jamie? | Do you want me to call Jamie? She's the one who can help. | want to call jamie | let's get jamie on the phone | should I call jamie
+KID crying: No. I'm not cold.
+~ Is there anything else you want, a blanket or something to drink? | want a blanket | are you cold | do you want some water or a sweater

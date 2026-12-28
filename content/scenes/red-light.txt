@@ -1,0 +1,352 @@
+title: Red Light
+id: red-light
+region: amygdala
+role: citizen
+level: 1
+minutes: 6
+skills: calm, judgment, focus, perspective
+cast: man(Man from the truck: he beard cap), woman(Woman from the next car: she cap vest), remy
+set: car, day
+prop: lamp
+notes: Road rage. Shouting and a slap on the roof of the car. No one is hurt.
+logline: Some guy thinks you cut him off, and now you're both stuck at the same red light. You're pretty sure you signaled.
+before: You just bought a lamp, and you're driving it home. It's been a nice, boring day. A minute ago you put your blinker on and moved over, and somebody back there didn't like it.
+goal: You want to get home with your lamp and without anybody getting hurt.
+principle: Let him win this one
+why: An angry person needs somebody to fight with. If your doors are locked and you just put a hand up and say sorry, there's nobody to fight. The usual safety advice is the same: don't get out, don't race, don't drive home, go someplace busy like a police station, and call 911 if you're followed.
+takeaway: You can be right about the blinker and still get hurt. Just get out of there.
+mission: Next time somebody honks at you, put a hand up and say sorry, even if you don't think you did anything.
+ifthen: When somebody wants to fight me on the road | I'll lock the doors, put a hand up, and let him win
+---
+
+== start
+SPARE MAN
+rude furious: What'd you say? Say that again!
+huh angry: What? I can't hear you!
+nice angry: Don't tell me that! You almost hit us!
+ask angry: Why are you asking me questions? You almost hit us!
+joke furious: You think this is funny? Is this funny to you?
+off angry: What are you even talking about? You cut me off!
+quiet angry: Yeah, now you've got nothing to say!
+--
+[car park]
+(wide)
+[sound brakes]
+[sound horn]
+MAN furious: Hey! HEY!
+> You're stopped at the light on Clement Street, and it's a really long one. The truck behind you honked the whole way here. Now the driver's climbing out, and he leaves his door wide open.
+GUT get out | roll down the window | lock the doors | honk at him
+?9 He's walking up to your car, and he's walking fast. What do you do?
+* Open your window a little, so you two can talk like normal people. <inform>
+  ~ I open the window to talk to him | I'll tell him I signaled | roll down the window | I lower the window and say hi
+  = candor 2, judgment 0; man -1; +open
+  > It's halfway down when you get a look at his face.
+  MAN furious: What the fuck is wrong with you? Are you trying to kill somebody?
+  # You were going to talk it out, and with most people that works. He didn't come over here to talk, and now your window's open.
+* Get out of the car, so he's not standing over you. <confront>
+  ~ I get out of the car too | I stand up to him | I go meet him halfway
+  = courage 1, judgment 0, calm 0; man -3; +out
+  MAN furious: Oh yeah? Yeah? Come on, then! Come on!
+  > You've got one foot on the road when a bus goes by, really close. You get back in and shut the door.
+  # If you're both standing in the road, that's pretty much a fight already. You got back in. Good.
+* Lock the doors, and leave the window up. <act>
+  ~ I lock the car | I stay inside with the doors locked | I close the windows and wait | lock it
+  = judgment 3, calm 3; man +0; +locked
+  > You hear all four doors lock.
+  # It's not rude, and it doesn't mean you're scared. If he can't get to you, there's no fight.
+* Hold up your phone, so he can see you're recording. <inform>
+  ~ I record him | I take a video of him coming | I film it for evidence
+  = judgment 2, calm 1; man -2; +recorded
+  MAN furious: You're gonna record me now? Go ahead! Go ahead and record it!
+  # The video might help you later. Right now it's just one more thing for him to be mad about.
+*! Stay put. You signaled, so you've got nothing to hide. <wait>
+  ~ I don't do anything | I freeze | I just watch him come | I just sit there
+  = judgment 1, calm 1; man +0
+  > You keep going over it in your head. You definitely signaled.
+  # Maybe you did. It's not gonna help you right now, because he's almost at your window.
+--
+
+== glass
+[music tense]
+[MAN enter]
+(two MAN)
+{open} > You get the window back up as fast as you can, and you lock the doors.
+{!open & !locked} > You remember to lock the doors, about one second before he gets there.
+> He's a big guy, maybe forty. He slaps the roof of your car.
+[sound slam]
+MAN furious: You cut me off! You just came right over, man, you didn't even signal!
+?type You did signal. You heard it clicking. What do you do?
+* Point at your blinker, so he can hear it clicking. <defend>
+  ~ I did signal, I swear | I used my blinker | that's not true | you were speeding | you were right on my tail
+  = candor 2, judgment 0, calm 0; man -2; +pointed
+  > You turn it on again and point at it. He looks at the back of your car, and it makes him even madder.
+  MAN furious: No you didn't! You did not signal! You didn't signal and you didn't even look!
+  # You might be right. But you're arguing about a blinker with a guy who's hitting your car.
+* Look at the red light, and count to sixty. <withdraw>
+  ~ I ignore him | I don't react | I stay silent and wait for the light | I look straight ahead
+  = calm 2, judgment 2; man +0
+  MAN angry: Look at me when I'm talking to you!
+  # That's a lot better than yelling back. But from where he is, it looks like you don't care that you almost hit him.
+* "Back up, or I'm calling 911." <boundary>
+  ~ go back to your truck or I call the cops | I'm calling the cops | get away from my car right now
+  = courage 2, judgment 1, calm 1; man -2
+  MAN furious: Go ahead and call them! I'll wait here!
+  # You meant it as a limit, and he took it as a dare. If you need to call, call. You don't have to tell him first.
+* Put a hand up. "My bad, man." <appease>
+  ~ I'm sorry, that was my fault | sorry, man | my bad | I mouth sorry and wave
+  = calm 3, judgment 3, limits 1; man +3; +sorry
+  > It's hard to hear through the glass, but he can see your hand.
+  MAN confused: Yeah, well... yeah! You almost hit us!
+  # He was all ready for you to argue, and you didn't. You don't have to mean it. It just has to get you out of there.
+--
+{sorry} > He's still yelling, but he's not hitting your car anymore.
+{!sorry} > He slaps the roof again, right over your head.
+HOLD 10 He's not done. Can you keep both hands on the wheel and look at the light, not at him?
+held:
+  = calm 3, focus 3; man +1
+  > He calls you a couple of names. You keep looking at the light.
+  MAN angry: I've got my kid in that truck! I've got my kid in there!
+  > His voice cracks when he says it.
+  # You weren't busy thinking of a comeback, so you heard that. He got scared, and then he got mad.
+left:
+  = calm 0; man -1
+  > You look at him. That's what he was waiting for.
+  MAN furious: That's right, look at me! I've got my kid in that truck! I've got my kid in there!
+  # It's really hard not to look, and it got him going again. But at least now you know why he's so mad.
+--
+
+== kid
+> You look in the mirror. There's a little girl sitting in the front of the truck, holding a juice box. She's by herself in there.
+? The light's about to change, and he's still standing at your window. What do you do?
+* "I've got a seven-year-old. I'd be mad, too." <disclose>
+  ~ I'm a parent too | I know how you feel, I have kids | I get it, I'd be scared too | let's just go home
+  = empathy 2, calm 1; man -2
+  MAN furious: Then you should know better, man! You should know better!
+  # You meant that you understand. But he was talking about his kid, and you started talking about yours.
+* "You left your door open. She could climb out." <inform>
+  ~ so go back to your kid | why'd you leave her in the truck | go sit with her, she's alone in there | you shouldn't leave a kid in there
+  = perspective 2, judgment 0; man -3
+  MAN furious: What did you say to me? What did you say to me?
+  # You saw it, and you were looking out for her. But what he heard is that he's a bad dad, and he's standing right next to your car.
+* Point at the truck. "Is she okay?" <ask>
+  ~ is your kid okay | is your kid alright | are they okay back there | I ask if his kid is hurt
+  = empathy 3, calm 2, perspective 3; man +3; +kid
+  MAN furious: No, she's not okay! She was crying!
+  > But he turns around to look at her. She holds up the juice box, so he can see it.
+  MAN tired: Yeah. Yeah, she's okay, she just got scared.
+  # He yelled at you first, and then he had to check. That's what he was really upset about, and it's hard to keep screaming at somebody who's worried about your kid.
+* Put your hand on your chest, and nod. <validate>
+  ~ I show him I understand | I nod and mouth sorry again | I put my hand on my heart | I just keep nodding
+  = calm 3, empathy 2, judgment 2; man +2; +nodded
+  MAN angry: You need to watch where you're going! You need to watch where you're going!
+  > He's still loud, but he's backing up.
+  # You let him have the last word. That's mostly what he wanted, and it didn't cost you anything.
+--
+[sound horn]
+{kid} > The light's green, and people are honking. He puts a hand up at them and jogs back to his truck.
+{!kid} > The light's green, and everybody's honking. He walks back to his truck, and he takes his time.
+[MAN exit]
+[car drive]
+
+== mirror
+SPARE REMY
+rude hurt: Um, okay. What's going on with you?
+huh confused: What? I don't get it.
+nice warm: Aw, okay. Are you all right, though?
+ask confused: I don't know. Why, what's going on?
+joke amused: Ha ha. No, but seriously.
+off confused: What are you talking about?
+quiet nervous: Hello? You still there?
+--
+> You go two blocks, and the truck's behind you. You go four blocks, and it's still there.
+{kid} > He might be mad again. He might just live over here.
+{nodded} > He did back off when you nodded. But you can see his hat in the mirror, and he's not turning.
+{!kid & !nodded} > He's so close that you can't even see his headlights.
+?key Your street's the next left, and he's still behind you. What do you do?
+* Turn left. You're thirty seconds from your own front door. <withdraw>
+  ~ I drive home | go home and lock the door | I just want to get home | I go straight to my house
+  = calm 1, judgment 0; man -1; +home
+  > You pull into your driveway and shut off the car. The truck comes down your street really slow. He looks at your house, and then he keeps going.
+  # Home feels safe, and anybody would want to go there. But now he knows where you live, and you don't know what that look meant.
+* Pull over and let him go by. <wait>
+  ~ stop and let him pass | I pull over | I slow down so he can go around | let him get ahead
+  = calm 2, judgment 1; man +0; +pulled
+  {kid} > He goes right past you. The little girl waves.
+  {!kid} > He pulls over right behind you, and he just sits there with his engine on. It feels like an hour. Then he goes around you, really slow, looking in your window.
+  # If he only wanted to get home, that works fine. If he's still mad, you just stopped your car on an empty street for him.
+* Keep going, all the way to the fire station, and call 911 on speaker. <act>
+  ~ I drive to the police station | I go somewhere with lots of people | I call 911 and don't go home | go to the fire station
+  = judgment 3, calm 3, courage 1; man +0; +station
+  > "Stay on the line, and don't go home," the operator says. You pull into the fire station on Fourth, and the truck drives right past. A firefighter comes out and stands there with you for a while.
+  # Maybe he was following you, and maybe he just lives over there. You don't have to be sure. You go where there's lights and people, and you call.
+* Speed up and lose him before you get to your street. <escalate>
+  ~ I floor it | I drive faster | I try to shake him off | I outrun him
+  = focus 1, judgment 0; man -1; +sped
+  > You go through a light that was pretty much red. A woman with a stroller yells at you. When you look in the mirror again, the truck's gone.
+  # You lost him. But you almost did to that woman what he says you did to him.
+--
+{home} -> driveway
+
+== pump
+[set street day]
+[music tender]
+{station} > The firefighter has to go back in. You tell him you're fine, and you sit down in your car, and your leg won't stop shaking.
+{pulled} > You don't go home. You drive around for a while, and then you pull into a gas station, because your leg won't stop shaking.
+{sped} > You pull into a gas station and turn the car off. Your leg won't stop shaking.
+[sound knock]
+[WOMAN enter]
+{station} > Somebody knocks on your window and you jump. It's a woman in a vest. She was right behind you when you turned in here, and she waited till the firefighter left.
+{!station} > Somebody knocks on your window and you jump. It's a woman from the next pump, with a squeegee in her hand. She was right behind you when you turned in here.
+WOMAN warm: Sorry, hon, I didn't mean to scare you! I was behind you back there, and I just wanted to tell you your left blinker's out.
+> You try it. It clicks, like it always does. She's shaking her head. Nothing's lighting up.
+{pointed} > So that's what he saw when you pointed at it. Nothing.
+? So it was clicking the whole time, and nobody behind you could see it. What do you do?
+* "He still shouldn't have gotten out of his truck." <blame>
+  ~ that's no excuse for what he did | he had no right to scream at me | he was still wrong
+  = judgment 2, candor 2; +blamed
+  WOMAN confused: Wait, who got out of a truck?
+  # You're right, he shouldn't have. You were wrong about the blinker, and he was wrong to do that. It can be both.
+* "I used it, though. Can you look again?" <defend>
+  ~ no it isn't | that can't be right | I signaled, I know I did
+  = candor 1, judgment 1; +denied
+  WOMAN warm: I'm sure you did, hon. It's just not lighting up.
+  # You did use it. But nobody could see it, and that includes him. You're still arguing with a guy who isn't here.
+* Get a new bulb, and put it in yourself. <fix>
+  ~ I go fix it | I buy a new bulb | I replace the light | fix it right there
+  = judgment 3, focus 2; +bulb
+  WOMAN amused: Get the two-pack, cause the other one always goes next.
+  # You needed something to do with your hands. And that's the one part of today that you can actually fix.
+* Start laughing. You can't stop. <joke>
+  ~ I laugh | oh my god, of course it is | I lose it | that's hilarious
+  = perspective 3, calm 1; +laughed
+  WOMAN amused: Are you okay, hon? It's only a blinker.
+  # You were ready to fight a guy over that blinker, and it's been broken the whole time. That's pretty funny, and you needed it.
+--
+{blamed} > You tell her what happened. She says a guy followed her all the way to work one time, over a parking spot.
+{denied} > After she leaves, you get out and look at it yourself. It's not lighting up.
+{bulb} > There's an auto parts store right across the street, and it's four dollars and fifty cents. You find a video that shows you how, and it takes you nine minutes. By the end your hands aren't shaking.
+{laughed} > You tell her you're fine. She doesn't look sure about that, but she goes.
+[WOMAN exit]
+
+== lamp
+[light evening]
+[sound buzz]
+[REMY texts]
+{far_remy} REMY neutral: Did you get the lamp or not?
+{!far_remy} REMY playful: So how's the lamp? Is it huge? I feel like it's gonna be huge.
+?type It's getting dark, and that's Remy, your partner. {He} doesn't know about any of this. What do you text back?
+* "It's great. Home in ten." <minimize>
+  ~ all good | lamp's perfect | no problems | everything's fine | on my way
+  = calm 1, candor 0; remy +0; +hid
+  REMY happy: Yay. I'm making grilled cheese.
+  > You put your phone down. Your leg's shaking again.
+  # You didn't want to make it a big thing. But now nobody at home is gonna know why you're so jumpy tonight.
+* "Not that big. Don't take Clement Street lol." <joke>
+  ~ avoid that road | I hate that intersection | that light is cursed | haha good, long story
+  = calm 2, candor 1; remy +0; +told
+  REMY confused: Lol why? Wait, are you okay?
+  # You kind of hinted at it, and {he} noticed. Now {he} has to pull the rest of it out of you.
+* "Some guy got out of his truck and screamed at me. My blinker was out, so he was kinda right. I'm okay." <honest>
+  ~ I had a road rage thing, I'm okay but shaken | someone screamed at me and my blinker was out | I got yelled at and I'm still shaking
+  = candor 3, perspective 2; remy +2; +told
+  REMY shocked: Oh my god. Are you hurt? Okay, come home, but like, drive slow.
+  # You told {him} the whole thing, even the part that makes you look bad. The only thing you left out is how bad you were shaking.
+* "Can you come get me? I don't think I should drive yet." <ask>
+  ~ can you pick me up | I need you to come here | can you call me | I'm at a gas station, can you come
+  = candor 3, courage 3; remy +3; +told, +asked
+  {far_remy} REMY surprised: Oh. Yeah. Yeah, of course. Where are you?
+  {!far_remy} REMY afraid: Wait, what happened? Okay, never mind, just tell me where you are and I'll come get you.
+  # It's hard to text somebody that. You didn't tell {him} the story first, or make a joke out of it. You just said what you needed.
+--
+{hid} -> quiet_week
+{sorry & kid & !out & !sped} -> block
+-> flag
+
+== driveway
+[set porch day]
+[REMY enter]
+{far_remy} REMY neutral: There you are. Did you get the lamp or not?
+{!far_remy} REMY happy: Ooh, let me see it! Is it huge? I feel like it's gonna be huge.
+> That's Remy, your partner. {He} opens the car door to get the lamp out, and then {he} stops.
+REMY curious: Hey, did you know your left blinker's out? I saw you turn in.
+> So it was clicking the whole time, and nobody could see it. You look up. The truck's coming down your street again.
+REMY confused: Who's that? Do you know him?
+? That's the second time he's gone past your house. What do you say to Remy?
+* "No idea. Come on, let's see how the lamp looks." <lie>
+  ~ nobody | I don't know him | probably lost | never seen him before | don't worry about it
+  = calm 1, candor 0; remy -1; +hid
+  REMY neutral: Okay. Weird.
+  # You didn't want to scare {him}. But {he} lives here too, and now you're the only one who knows to look out for that truck.
+* "Go inside and lock the door. I'll tell you in a second, I'm calling somebody." <act>
+  ~ get in the house | let's go in, now | go in, I'm calling the cops | inside, I'll explain in there
+  = judgment 3, courage 2, candor 1; remy +2; +told, +reported
+  REMY afraid: What? Okay. Okay, you're scaring me.
+  > You tell the police what the truck looks like and what happened. They say you did the right thing, and they send a car down your street a couple times that night.
+  # It scared {him}, and you couldn't help that. Everybody's inside, and somebody else knows about the truck now too.
+* "It's just some guy from the red light. He says I cut him off. I kinda did, I guess." <minimize>
+  ~ some guy I cut off | he's mad about my driving | it's nothing, a guy from the road | he yelled at me at the light
+  = candor 3, judgment 1; remy +1; +told
+  REMY suspicious: So why's he here?
+  # You told {him} the truth, and you even said the part that was your fault. But "just some guy" is driving past your house.
+* "Wait here. I'm gonna go talk to him." <confront>
+  ~ I walk up to the truck | I go tell him to leave | I'll handle it | stay here, I'll go see what he wants
+  = courage 2, judgment 0; remy -1; +went_out
+  > You walk out to the end of the driveway. He looks at you for a second, and then he drives off. When you turn around, Remy's standing there holding the lamp.
+  # You wanted it to be over. But you walked up to a guy who was hitting your car ten minutes ago, and Remy had to watch and not know why.
+--
+-> number
+
+== block
+[set car morning]
+[car park]
+[music light]
+{asked} > Remy came and got you, in {his} slippers. You went back for your car in the morning.
+> A week later you're at the same light on Clement Street. You look in the mirror, and it's the same truck.
+> The little girl's in the front seat. She waves at you with her juice box. He looks at you too. Then he puts one hand up, and you put one up.
+{recorded} > You still have that video on your phone. You never showed it to anybody, and that night you delete it.
+{bulb} > Your blinker works now. You've checked it about ten times.
+{!bulb} > You got the blinker fixed the next day. You've checked it about ten times since then.
+LATER: You put your blinker on way earlier than you need to now. The people behind you probably think you forgot it's on.
+END You signal really early now
+
+== flag
+[set car morning]
+{asked} > Remy came and got you, in {his} slippers. You went back for your car in the morning.
+{!asked} > For a few days you keep checking your mirror.
+{station} > You wave whenever you drive past the fire station. One time somebody waves back.
+{sped} > You keep thinking about the woman with the stroller.
+{pulled & !kid} > You keep thinking about him sitting there behind you with his engine on.
+{out} > Some nights you still think about how close that bus was.
+{recorded} > You watch the video one time. You can hear him yelling about his kid the whole way through.
+{sorry} > It bugs you for a while that you said sorry to him. By Thursday it doesn't anymore.
+[set store day]
+[MAN think]
+> Then you see him again, at the hardware store. He's picking out a doorknob with his little girl, and he doesn't recognize you.
+MAN warm: Okay, which one do you like, the gold one or the black one? You pick.
+LATER: You never find out his name. When you tell the story now, you tell people about his kid too.
+END He was just some guy with his kid
+
+== number
+[set bedroom night]
+[REMY lie]
+> That night a truck goes down your street, and you get up to look. It's not him. Then you hear another one.
+{told} > Remy gets up and looks too.
+{reported} > It's a police car. It goes by really slow, and then the street's quiet again.
+{hid} REMY tired: What are you looking at?
+{hid} > You say it's nothing.
+{went_out} REMY nervous: So are you gonna tell me who that was?
+LATER: On Saturday your daughter, Dot, is out front with her chalk. You sit on the steps the whole time, and you look up every time a truck goes by. It's never him.
+END He knows where you live
+
+== quiet_week
+[set livingroom evening]
+[REMY stand]
+> The lamp's in the living room now, and it looks good in there. It's Thursday. Somebody honks outside.
+[sound horn]
+[sound glass]
+[show brokenglass floor]
+> You drop the glass you were holding.
+REMY hurt: Okay, did I do something? Cause you've been weird all week.
+> You say it's nothing. {He} picks up the big pieces, and {he} doesn't say anything else.
+LATER: You tell {him} about it on Sunday, like it's a funny story. {He} doesn't laugh. "Wait, that was the day with the lamp?" {he} says. "I asked you."
+END You said the lamp was great

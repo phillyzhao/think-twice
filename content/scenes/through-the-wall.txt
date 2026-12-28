@@ -1,0 +1,303 @@
+title: Through the Wall
+id: through-the-wall
+region: amygdala
+role: parent
+level: 2
+minutes: 6
+skills: perspective, notice, candor, courage
+cast: cal, avatar({Parent}: home)
+playing: dot
+set: kidroom, night
+notes: Parents arguing, heard by a child through a wall. No violence.
+whatif: In this one, your parents fight a lot.
+logline: It's way past your bedtime, and your parents are having a fight. You think it might be about you.
+before: You live with your parents and your big brother, Cal. Today you lost your coat at school. It was the new one, and you haven't told anybody yet.
+goal: You want to know if it's your fault.
+principle: Tell the kids what it was about
+why: Little kids usually think that whatever they overhear is about them. Regular arguments don't break them. What's hard is having to figure out the reason all alone, and one plain sentence in the morning takes care of a lot of that.
+takeaway: She heard her name, and she heard "too much," so she figured it was her.
+mission: If your kids heard you argue lately, tell them today what it was about, and tell them what it wasn't about. One sentence is plenty.
+ifthen: When a kid might've heard us fighting | I'll bring it up in the morning and tell them it wasn't about them
+---
+
+== start
+[sound muffled]
+(wide)
+> You're Dot. You're seven, and you're supposed to be asleep. {Parent}'s yelling in the kitchen, right on the other side of your wall. You can't hear all of it, because of the dishwasher. They always turn it on at night. You just get some of the words.
+LOOK 2 You want to know what it's about. Which words are the clues?
+* "...just LEAVE it, I said..." @sound
+  # It sounds like somebody's leaving. But "leave it" is what they say about the dishes.
+* "...every single month..." ! @sound
+  = notice 3; +month
+  # Every month what? It's something that keeps happening, like all the time.
+* "...and what about DOT..." @sound
+  # That's your name, and it's really scary to hear it. But you only got half of it. You don't know what came after.
+* "...too MUCH, we can't keep..." ! @sound
+  = notice 2, perspective 1
+  # They say that at the store, when something costs a lot.
+* "...because you NEVER..." @sound
+  # They both say that one, about everything. It could be anything.
+* "...FINE. No, it's FINE..." @sound
+  # They say that one a lot. It's never fine when they say it.
+--
+> So they said Dot, and then they said too much. And you lost your coat today, the brand-new one, and you didn't tell anybody. So it's probably about that.
+?type They're getting louder. What do you do?
+* Put your pillow on your head and sing the planets song. <withdraw>
+  ~ I hide under the covers | I put my hands over my ears | I hum | I sing | I sing really loud
+  = calm 3, notice 1; +planets
+  > You get all the way to Saturn. They get louder, so you do Saturn louder.
+  # It kind of works. You made that up by yourself, and nobody in the kitchen knows you do it.
+* Think about everything you did wrong today. <blame>
+  ~ I think about what I did | was it me | I try to remember if I was bad | what did I do
+  = perspective 3; +counted
+  > You spilled your juice, but that was an accident. You lost your coat, and that was your second coat. And you told Nora she can't be a vet, because you're already being a vet. So that's three things.
+  # You don't know what they're mad about, so you're looking for something you did. A lot of kids do that.
+* Go out there and say your tummy hurts. <deflect>
+  ~ I go out there and say my tummy hurts | I go to the kitchen | I say I'm sick | I ask for water | I call for them | I tell them my stomach hurts
+  = courage 3, perspective 2; +stomach
+  > They stop right away.
+  [AVATAR enter]
+  AVATAR warm: Hey. What are you doing up, baby? Does it hurt a lot?
+  > {Parent} carries you back to bed. {Parent}'s being really nice, and {Parent}'s face is all red.
+  [AVATAR exit]
+  # It works a lot of the time. When you're sick, they stop fighting and somebody comes. Nobody said what it was about, though.
+* Put your ear on the wall. <ask>
+  ~ I listen harder | I try to hear what they say | I press my ear on it | I get closer so I can hear
+  = notice 3, courage 1; +listened
+  > The wall's cold. You hear "not with the kids right there," and then it's just the dishwasher again.
+  # You want to know what it's about. Anybody would. But you only get little pieces, and then you have to guess the rest.
+--
+
+== cal
+{stomach} > It's quiet for about one minute. Then they start again. Then your door opens.
+{counted} > You're trying to think if there's a number four, and then your door opens.
+{planets} > Then your door opens.
+{listened} > Then your door opens, and you jump back in bed really fast.
+[CAL enter]
+> It's Cal. He's your brother, and he's fifteen.
+{planets} CAL neutral: You know I can hear you singing, right? Like, from my room.
+{stomach} CAL neutral: I used to do the stomach thing, too.
+{listened} CAL neutral: You can't hear anything through there. I already tried.
+{counted} CAL neutral: What are you counting?
+SPARE CAL
+rude annoyed: Okay, wow. Where'd you even hear that?
+huh confused: What? Talk normal.
+nice embarrassed: Okay. Don't be weird.
+ask neutral: I don't know, Dot.
+joke amused: Okay, that was kinda funny.
+off confused: What are you even talking about?
+quiet neutral: You can say stuff, you know.
+--
+{!stomach} [CAL shrug]
+{!stomach} CAL neutral: I'm just looking for my charger.
+{!stomach} > He's holding his charger. It's in his hand.
+CAL neutral: Why are you still awake?
+? "Why are you still awake?" Cal says. What do you tell him?
+* "Nora's mom and dad yelled a lot, and now she has two toothbrushes." <disclose>
+  ~ are they getting divorced | is somebody moving out | am I going to have two houses | are mom and dad getting a divorce | nora has two houses now
+  = candor 2, perspective 2, courage 1; cal +2; +toothbrush
+  > Nora's your best friend, and her parents got divorced. Cal doesn't say anything for a second.
+  CAL nervous: Okay, no. Nobody's moving out. Nobody's going anywhere.
+  > He says it really fast.
+  # You didn't want to say "divorced," so you said the toothbrush thing. He knew what you meant.
+* "I was sleeping. You can't come in my room." <lie>
+  ~ you can't just come in my room | I was asleep, you woke me up | I am asleep | I was dreaming | go away, I'm sleeping | I'm sleeping
+  = calm 3; cal -1; +hid
+  CAL amused: You were not sleeping. Your eyes are like, all the way open.
+  # You didn't want him to know you could hear them. But that's why he came in here. He can hear them too.
+* "Can you go make them stop?" <ask>
+  ~ can you tell them to stop | go and tell them | I want them to stop it | make them stop
+  = courage 2, candor 2; cal +1; +askedhim
+  [CAL headdown]
+  CAL sad: I tried that one time, when I was like eight. It doesn't work.
+  # He's way bigger than you, but he's still a kid too. He can't make them stop either.
+* "Are they mad cause I lost my coat?" <ask>
+  ~ is it because I lost the coat | are they mad about my coat | is it about my coat | is it cause of the coat
+  = candor 3, courage 3; cal +2; +coat
+  CAL confused: What? No. Why would it be about your coat?
+  YOU: Cause I lost it.
+  CAL surprised: Wait, did you lose the new one too? Like, the one you just got?
+  # You asked a real person, and he said no. That's good. Then he got kind of stuck on the coat.
+--
+
+== voices
+{hid} > He doesn't leave, though. He sits down on your floor with his back against the wall.
+{!hid & !coat} > He sits down on your floor with his back against the wall, and it gets a little bit quieter.
+{coat} > He looks in your closet, like maybe it's in there. Then he sits down on your floor with his back against the wall.
+[CAL ground]
+[sound muffled]
+[CAL point]
+> Then he starts doing their voices, but like a funny version, so it's not so scary.
+CAL playful: Okay, so that one's {Parent}. "Who ate my yogurt?"
+CAL playful: And then the other one's like, "I didn't know it was yours." And {Parent}'s like, "It had my name on it!"
+? They're still going in there, and Cal's doing the voices. What do you do?
+* Do a voice for the dishwasher. <joke>
+  ~ I do a voice too | I join in | I laugh | I'm the yogurt | I pretend to be the dishwasher | I do one too
+  = calm 3, courage 2, perspective 1; cal +3; +dishwasher
+  YOU: I wash all the dishes every single day, and nobody even says thank you!
+  [CAL laugh]
+  CAL amused: Oh my god, is that the dishwasher?
+  # You both know they're not really fighting about yogurt. It was still funny, and for a minute it wasn't so scary.
+* "They said my name, though. They said Dot." <disclose>
+  ~ they said my name | they said dot | I heard my name | they're talking about me | I heard them say dot
+  = candor 3, courage 2; cal +2; +named, +caltold
+  > He stops doing the voices.
+  [CAL turnback]
+  CAL neutral: What? No, they said Dot's after-school. Like, the after-school costs too much.
+  YOU: But they said DOT. I heard them.
+  CAL neutral: Yeah, cause it's your after-school. It's just money. They're not mad at you.
+  # You only heard half of it, and it was the scary half. He heard the rest.
+* Get all the way under your covers. <withdraw>
+  ~ I hide | I don't say anything | I pretend to sleep | I go under the blanket
+  = calm 3; cal -1; +hid, +covers
+  > You can still hear him. He keeps doing the yogurt voices for a little while.
+  # He didn't know if you were listening, so he kept going. You were.
+* "They're not talking about yogurt." <honest>
+  ~ that's not what they're saying | stop it, that's not it | tell me what they're really saying | I'm not a baby | no they're not
+  = candor 3, perspective 2; cal +1; +boring, +caltold
+  [CAL slump]
+  CAL tired: Yeah. No, I know.
+  CAL tired: It's money. It's always money. It's like the car, and then it's Grandma, and then it's the car again. It's so boring, Dot.
+  # He told you the truth, and it was boring. You didn't know it could be boring.
+--
+
+== quiet
+{dishwasher} > You're both laughing with your hands over your mouths.
+{named} > You try to think if "after-school" sounds like "Dot." It doesn't, really.
+{covers} > It's hot under there, but you stay.
+{boring} > He picks at your rug. You think about the car.
+[sound door]
+[music tense]
+{dishwasher} > Then a door shuts, and they stop. So you and Cal stop, too.
+{!dishwasher} > Then a door shuts, and they stop.
+> You don't like that. When they're yelling, at least you know they're both still here.
+HOLD 10 You want to know if somebody's leaving. Can you be really, really quiet and listen for the car?
+held:
+  = focus 3, courage 2; cal +1
+  > You don't hear the car. You hear the fridge open. So somebody's getting a snack, and you don't get a snack if you're leaving.
+  CAL relieved: Okay, they're done. You can go to sleep now.
+  # You and Cal both listen for the car. Your parents don't know that you do that.
+left:
+  = focus 1; cal +0
+  > You don't want to listen anymore. But Cal's still listening. You can tell.
+  CAL relieved: It's the fridge. It's okay, it's just the fridge.
+  # He was listening for the car too. He's been doing that a lot longer than you.
+--
+{toothbrush} [show backpack floor]
+{toothbrush} > Before you go to sleep, you put your extra toothbrush in your backpack. Just in case.
+
+== morning
+[set kitchen morning]
+[music none]
+[CAL sit]
+[CAL headdown]
+[show plate table]
+(wide)
+> Now it's morning, and {Parent}'s making pancakes. But it's Wednesday, and pancakes are only for Saturday.
+{!stomach} [AVATAR wave]
+{!stomach} AVATAR happy: Good morning! Who wants pancakes? I made so many pancakes!
+{stomach} AVATAR warm: How's your tummy, baby? All better?
+> {Parent} is being really, really happy. Cal's just looking at his plate.
+{!hid} > You can't stop thinking about it, so you just ask.
+{!hid} YOU: Are you guys still fighting?
+{hid} > You don't say anything. You cut your pancake up into really, really small pieces.
+{hid} AVATAR nervous: Did you, um, did you sleep okay?
+{hid} YOU: Yeah.
+> {Parent} stops flipping the pancakes and looks at you. You're still Dot. But this time, you get to decide what {Parent} says.
+GUT say it was nothing | say sorry | say what it was | change the subject
+?key {Parent}'s looking right at you, and you get to pick the words. What does {Parent} say to you?
+* "Oh, baby, you heard all that? I'm sorry. Come here." <apologize>
+  ~ I feel terrible, are we okay | I'm so sorry you heard that | I'm a terrible parent | can you forgive me | I feel so bad, come here
+  = empathy 3; avatar +1; +patting
+  [AVATAR hug]
+  > You pat {Parent} on the back and you say it's okay. You still don't know what it was about.
+  # {Parent}'s really sorry, and that's nice. But now you're the one making {Parent} feel better, and you're seven.
+* "That's for me to worry about. You worry about your pancake." <comfort>
+  ~ that was just grown-up stuff | that's grown-up stuff | don't worry about it | that's between us, okay | it's nothing for you to worry about | it's not your job to worry
+  = calm 2; avatar +0; +grownup
+  > You nod. So it was something, and you're not supposed to ask what.
+  # {Parent} doesn't want you to have to carry it, and that's kind. But you were already carrying it. You just don't get to put it down.
+* "That was a money fight. You didn't do anything." <honest>
+  ~ you heard us fighting, it was about money, it wasn't about you | we had a fight and it wasn't your fault | we were arguing about money, not you | you didn't do anything | that was about money, not you
+  = candor 3, perspective 3; avatar +3; +told, +money
+  > You eat your whole pancake before you say anything.
+  # {Parent} said what it was about, and then said what it wasn't about. You really needed that last part.
+* "You heard your name, huh? That was about your after-school. It costs a lot." <honest>
+  ~ we were talking about your after-school | it's about how much your after-school costs | your after-school is really expensive | it was about you, sort of, the after-school money
+  = candor 1; avatar -1; +after_school
+  > So it was your after-school. So it was you.
+  # That's all true, and {Parent} was trying to be straight with you. But you were scared it was your fault, and that sounded like a yes.
+* "We got really loud, and then we made up. We're all staying right here." <inform>
+  ~ we fight sometimes and we always make up | it's over and we're okay | we still love each other | we had a fight but nobody's leaving
+  = candor 3, repair 2; avatar +2; +told
+  > You think about that while you eat your pancake.
+  # You wanted to know if everybody's staying, and now you do. You still have to guess what it was about, though.
+--
+{told & hid} -> almost
+{told} -> pancakes
+{cal>=4} -> corner
+-> good
+
+== pancakes
+[music hopeful]
+{boring} YOU: Was it the car, or was it Grandma?
+{boring} AVATAR embarrassed: Um. The car. Mostly the car.
+{named} YOU: Is my after-school still too much?
+{named} AVATAR surprised: Oh. You heard that? It costs a lot, yeah, but we're gonna figure it out, okay?
+{month & !named & !boring} YOU: What's every single month?
+{month & !named & !boring} AVATAR surprised: Oh. You heard that? It costs a lot, yeah, but we're gonna figure it out, okay?
+{month & !named & !boring} > {Parent} means your after-school. It costs money every single month, and you didn't even know that.
+{toothbrush & money} YOU: So is anybody moving out?
+{toothbrush & money} AVATAR surprised: What? No! Nobody's moving out, baby.
+{toothbrush} [show backpack floor]
+{toothbrush} > You go take your extra toothbrush out of your backpack.
+{money} YOU: So it wasn't about the coat?
+{!money} YOU: Was it about my coat?
+AVATAR confused: What coat?
+{coat} CAL amused: The new one.
+> So then you have to tell {Parent} you lost it. {Parent} sighs, and then you get another pancake.
+{counted} > So it wasn't the juice, and it wasn't Nora, and it wasn't the coat.
+AVATAR tired: Okay. We'll go look in the lost and found. Eat your pancake.
+END It wasn't about the coat
+
+== almost
+{money} > So it was money. You want to ask if your coat counts as money. You don't ask.
+{!money} > So nobody's leaving. You want to ask if it was about the coat. You don't ask.
+{toothbrush} [show backpack floor]
+{toothbrush} > You leave your extra toothbrush in your backpack.
+AVATAR warm: You want another one?
+> You say yes, please. Then it's time for the bus, and it's really cold out.
+AVATAR confused: Where's your coat?
+YOU: It's at school.
+[CAL turnback]
+{coat} > Cal looks at you. He doesn't say anything.
+{!coat} > It is at school. You just don't know where.
+END You didn't tell {Parent} about the coat
+
+== corner
+[set street morning]
+{!after_school} > {Parent} never told you what it was about. But Cal walks you all the way to the bus stop, and he never does that.
+{after_school} > {Parent} said it was your after-school. So Cal walks you all the way to the bus stop, and he never does that.
+{planets} > He does the whole planets song with you on the way there.
+{coat} CAL neutral: I'll help you look for your coat after school, okay?
+{toothbrush} CAL neutral: You can take the toothbrush out of your backpack, too. I saw it.
+{askedhim} CAL neutral: I'm gonna tell them we can hear them. Like, tonight.
+[CAL kneel]
+CAL neutral: Hey. So it wasn't about you, okay? I'm only gonna say it one time.
+> He says it like three more times before the bus comes.
+LATER: You believe him, kind of. He's fifteen, and he heard the whole thing. But you wish {Parent} said it.
+END Cal told you it wasn't about you
+
+== good
+{after_school} > It's your after-school. If you didn't go there, they wouldn't have to fight.
+{caltold & !after_school} > Cal said it was just money. But {Parent} didn't say that, so you still think it might be you.
+{!caltold & grownup} > You're not supposed to ask, so you still think it was you.
+{!caltold & patting} > {Parent} said sorry a lot, but not what it was about. So you still think it was you.
+> Maybe if you're really, really good, they won't fight anymore.
+> So you make your bed, and then you make Cal's bed. You put your bowl in the dishwasher and nobody even told you to.
+{patting} > You go check on {Parent} two times before the bus comes.
+AVATAR warm: Look at you! What did I do to get such a good kid?
+{toothbrush} [show backpack floor]
+{toothbrush} > You leave your extra toothbrush in your backpack, just in case.
+LATER: You're really, really good for two whole weeks. Everybody keeps saying how good you're being. Nobody asks why.
+END Everybody says how good you're being

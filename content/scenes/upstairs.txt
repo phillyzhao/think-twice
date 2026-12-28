@@ -1,0 +1,419 @@
+title: Upstairs
+id: upstairs
+region: amygdala
+role: citizen
+level: 2
+minutes: 5
+skills: calm, notice, courage, limits
+cast: man(Russ: he heavy beard home), woman(Bev: she old robe)
+set: hallway, night
+notes: none
+whatif: In this one, you live in an apartment.
+logline: It's one in the morning, and the guy above you is at it again. You're going up there.
+before: You get up at five-thirty, five days a week. Somebody new moved in upstairs last month, and for four nights in a row it's been quiet, quiet, quiet, and then BANG, right over your bed. You've never met him.
+goal: You want to get some sleep, and you don't want a war with somebody you'll see at the mailboxes every day.
+principle: Find out what the noise is
+why: At one in the morning it feels like somebody's doing it to you. Mostly they've got no idea how loud it is. If you find out what it is before you yell about it, sometimes it turns out to be something you can actually fix. And the first few seconds at the door matter a lot, because anybody who gets a knock at that hour is scared. If it ever sounds like somebody's getting hurt in there, don't go to the door. Call 911.
+takeaway: He wasn't doing it to you. He just needed somebody to hold the other end.
+mission: Say hi to a neighbor you've never talked to, before there's ever a problem.
+ifthen: When somebody's noise is driving me crazy | I will find out what it is before I say what I think of it
+---
+
+== start
+[MAN unseen]
+[sound slam]
+MAN annoyed: Oh, come on! Stay up! Just stay up!
+SPARE MAN
+rude annoyed: Okay, man, it's one in the morning.
+huh confused: What?
+nice embarrassed: Oh. Uh, thanks.
+ask tired: I don't know. I'm really tired.
+joke confused: Is that a joke?
+off confused: What? Who are you, again?
+quiet nervous: Hello?
+--
+> That came from 4B. It's 1:07, and the rest of the floor's asleep. You're standing in the hall in your socks. You live right under this.
+? You're outside a stranger's door in the middle of the night. What do you do?
+* "Hey, it's 3B. You okay in there?" Say it through the door. <ask>
+  ~ is everything all right in there | hello? are you okay | hey, what's going on in there | hey! it's one in the morning | keep it down in there
+  = empathy 2, courage 1; +hall
+  > It gets really quiet in there. Then, across the hall, somebody's door opens.
+  # It's a nice thing to ask. But you had to say it pretty loud, and there are three other doors up here.
+* Knock twice, and wait. <act>
+  ~ knock and step back | knock quietly and wait | knock and take a few steps back | knock and stand where he can see me
+  = calm 3, perspective 2; man +1
+  [sound knock]
+  MAN nervous: Who is it?
+  > The little hole in the door goes dark. He's looking at you, standing there in your socks.
+  # He got to see who it was before he had to open up. Nobody's scared of somebody in socks.
+* Slide a note under the door. "Hi, 3B here. Everything okay?" <inform>
+  ~ leave a note | write him a note | put a note on his door | write please keep it down on a piece of paper
+  = calm 2, candor 1; +note
+  [show letter floor]
+  > You can hear him pick it up. A minute later it comes back out. He wrote on the bottom, "SORRY!! 10 more min"
+  [hide letter]
+  # It's quiet, and it's polite. It's also one in the morning, and a piece of paper just came in under his door.
+* Knock, and ring the bell. <escalate>
+  ~ bang on the door | pound on the door till he opens it | ring the doorbell | keep knocking until he comes
+  = calm 0, courage 1; man -1; +bell
+  [sound knock]
+  [sound doorbell]
+  MAN afraid: Who is that?
+  > Then three other doors open.
+  # You wanted to be sure he'd hear you, and he did. So did 4A, 4C, and 4D.
+--
+{hall} -> hall
+{bell} -> everybody
+
+== crack
+{!note} YOU: I'm 3B. I live right under you.
+[sound door]
+{!note} > The door opens about four inches, with the chain on.
+{note} > You're still reading it when he opens the door anyway, about four inches, with the chain on.
+MAN embarrassed: Oh, man. Is it that loud? I put a towel down. I'm almost done, I swear.
+? He's already closing it again. "I'm almost done," he says. What do you say?
+* "Done with what?" <ask>
+  ~ what are you doing in there | what is that noise | what are you building | almost done with what, though
+  = calm 2, notice 2; +what
+  MAN embarrassed: It's, um. It's a bed.
+  # That's a good question, and he answered it. He also felt a little bit like he was in trouble.
+* "Okay. Good night." <comply>
+  ~ sorry to bother you | no problem, thank you | all right, I'll let you finish | cool, thanks, night
+  = calm 1; man +1; +polite
+  > He shuts the door. You get as far as the stairs.
+  [sound slam]
+  > BANG.
+  # You were nice about it. But "almost done" is what he's been telling himself for four nights.
+* "Okay. I get up at five-thirty, though." <boundary>
+  ~ I have work in the morning | some of us have to get up | I need to sleep, I've got work at six | I've gotta be up in four hours
+  = limits 2, calm 1; +birds
+  MAN annoyed: Yeah, I know you do, I can hear your alarm. It's birds.
+  # That's fair, and you said it nicely. But he's been lying there listening to you, too.
+* "Did it stay up?" <joke>
+  ~ so is it staying up | I heard you yelling at it | who won | is it up yet
+  = calm 3, notice 3; man +2; +joked
+  > He doesn't say anything for a second.
+  MAN amused: No.
+  > The chain comes off.
+  # You heard him yelling at it, and you let him know that in four words. It's hard to be scared of somebody who just made you laugh.
+--
+{polite} > You turn around. The chain comes off. "Okay, so it's not almost done," he says.
+{birds} > Neither of you says anything for a second. Then he takes the chain off.
+{what} > He looks back over his shoulder. Then he takes the chain off.
+-> room
+
+== hall
+[WOMAN enter]
+WOMAN angry: It's one in the morning! What's the matter with you?
+> That's Bev, from 4C, in her robe. She's not looking at his door. She's looking at you.
+SPARE WOMAN
+rude angry: It's one in the morning! What's the matter with you?
+huh angry: It's one in the morning! What's the matter with you?
+nice angry: It's one in the morning! What's the matter with you?
+ask angry: It's one in the morning! What's the matter with you?
+joke angry: It's one in the morning! What's the matter with you?
+off angry: It's one in the morning! What's the matter with you?
+quiet angry: It's one in the morning! What's the matter with you?
+--
+? "What's the matter with you?" Bev says. What do you tell her?
+* "That was me, I haven't slept in four days." <disclose>
+  ~ I haven't slept in days | I'm exhausted, I'm sorry | I just need some sleep, I've got work at six | it's been four nights of this, and I lost it
+  = candor 3
+  WOMAN annoyed: I didn't ask for your life story, honey. Go to bed.
+  # It's all true, and you even said it was you. But she's standing in a cold hallway in her robe. She only wanted it to stop.
+* "Sorry, we're almost done." <apologize>
+  ~ sorry, we'll be quiet | that was us, we'll keep it down | sorry for the noise, we're done | we didn't mean to wake you up
+  = calm 2, limits 1
+  WOMAN suspicious: Who's "we"?
+  MAN nervous: It wasn't me this time!
+  # It was quick, and it was polite. But you put him in it, and this time it was only you.
+* "He's been doing this for four nights." <blame>
+  ~ it's not me, it's him | talk to the guy in 4b | he's the one making all the noise | can't you hear him
+  = candor 0, calm 0; man -3; +ratted
+  WOMAN confused: Him? No, I never hear a thing out of him, I heard you.
+  # You're right about him. But the only noise she heard tonight was yours, and he's standing right behind that door.
+* "I'm so sorry, that was me." <own>
+  ~ my bad, that was me | yeah, it was me | I did that, sorry | sorry, it won't happen again
+  = candor 3, calm 2; man +2
+  WOMAN annoyed: Well, cut it out.
+  MAN amused: She did that to me on Sunday.
+  # You said it was you, and that was the whole thing, so she had nothing left to yell about. He heard it through the door, too.
+--
+[sound slam]
+> Then something really big falls over, right behind his door. BANG. You both look at 4B.
+WOMAN annoyed: I heard that!
+{ratted} MAN cold: You know I can hear you, right?
+[sound door]
+[MAN enter]
+[show hammer hand MAN]
+> The door opens, all the way this time. It's a really big guy, and he's all sweaty, and he's holding a hammer. He sees you both looking at it, and he puts it down.
+[hide hammer]
+WOMAN suspicious: Is that a bed? Are you building a bed?
+MAN embarrassed: So, yeah, it's a bunk bed. The box says two people.
+> She leans over so she can see past him. It's lying there in two big pieces, and the directions are on the floor by his foot.
+MAN tired: I'm getting my kids at five tomorrow, and it's their first time staying here, and I already told them there's a bunk bed.
+WOMAN annoyed: Well, you've got the ladder on upside down.
+> He turns around and looks. He does.
+[show phone hand WOMAN]
+{!ratted} WOMAN stern: Yeah, no, I'm not listening to this till three in the morning, I'm calling the landlord.
+{ratted} WOMAN stern: Okay, so if this is like every night, I'm calling the landlord.
+SPARE WOMAN
+rude annoyed: I didn't ask for your life story, honey. Go to bed.
+huh annoyed: I didn't ask for your life story, honey. Go to bed.
+nice annoyed: I didn't ask for your life story, honey. Go to bed.
+ask annoyed: I didn't ask for your life story, honey. Go to bed.
+joke annoyed: I didn't ask for your life story, honey. Go to bed.
+off annoyed: I didn't ask for your life story, honey. Go to bed.
+quiet annoyed: I didn't ask for your life story, honey. Go to bed.
+--
+? She's already looking for the number. What do you do?
+* "Come on, Bev, he's got his kids coming." <defend>
+  ~ give him a break | it's for his kids | please don't call anybody | he's doing it for his kids, let him finish
+  = empathy 2, courage 1, candor 1; woman -1, man +1
+  > "I heard him," she says. She doesn't call. She doesn't put the phone away, either.
+  # You stuck up for him, and he noticed. But she already heard about the kids. What she wants to know is when it's gonna stop.
+* "He's not gonna pick up, it's like one in the morning." <inform>
+  ~ nobody's gonna answer | he's asleep, it's the middle of the night | you'll get his voicemail | he won't pick up at this hour
+  = candor 2, judgment 1; +landlord
+  > He doesn't. So she leaves him a voicemail, and it's a really long one.
+  # You were right about that. But a voicemail's still gonna be there in the morning.
+* "Can you read that? It's so small." Hand her the directions. <invite>
+  ~ ask her to read the directions | give her the instructions | you read it to him, you're good at this | can you help him with the instructions
+  = judgment 3, notice 2, calm 1; woman +2; +bev
+  [hide phone]
+  [show papers hand WOMAN]
+  WOMAN annoyed: Yeah, I can read it, give it here.
+  > She reads the whole thing, standing there in her robe. She forgets about her phone.
+  # She saw that ladder from out in the hall, in about two seconds. Somebody like that doesn't really want the landlord. She wants to tell him what he's doing wrong.
+* "Yeah, call him. I can't sleep, either." <comply>
+  ~ go ahead, call | do it | good, somebody has to | let her call the landlord
+  = limits 1, candor 1; man -2; +landlord
+  > It rings for a long time. She leaves a voicemail, and he has to stand there and listen to it.
+  # You're tired, and she's doing what you've wanted to do for four nights. But he just told you both why it has to be tonight.
+--
+{bev} > "It says two people," she tells you. "And don't look at me, I've got a bad hip."
+{landlord} [hide phone]
+{landlord} > She hangs up. She's got her arms crossed, and she's not going anywhere.
+{!bev & !landlord} > Nobody says anything. You're all three looking at the bed.
+-> pieces
+
+== everybody
+[WOMAN enter]
+> 4A and 4D only open theirs a crack. The lady from 4C comes all the way out, in her robe. That's Bev. They're all looking at you, because you're the one who rang the bell.
+> "Is this about the new guy?" says somebody in 4A. "It's every single night with that guy."
+WOMAN confused: Him? No, I never hear a thing out of him, I heard you.
+[sound slam]
+> Then something really big falls over, behind the new guy's door. BANG. "Sorry!" he yells. "Sorry, sorry!"
+WOMAN annoyed: I heard that!
+> "Okay, that's it, I'm calling the cops," says 4A.
+SPARE WOMAN
+rude confused: Him? No, I never hear a thing out of him, I heard you.
+huh confused: Him? No, I never hear a thing out of him, I heard you.
+nice confused: Him? No, I never hear a thing out of him, I heard you.
+ask confused: Him? No, I never hear a thing out of him, I heard you.
+joke confused: Him? No, I never hear a thing out of him, I heard you.
+off confused: Him? No, I never hear a thing out of him, I heard you.
+quiet confused: Him? No, I never hear a thing out of him, I heard you.
+--
+? You can hear him dialing in there. What do you do?
+* "Good. Tell them it's been four nights." <comply>
+  ~ yeah, call them | do it, call the cops | somebody should | tell them it's every night
+  = limits 1, candor 1; man -2; +cops
+  > "It's like a guy yelling at something," 4A tells them. They say they'll send somebody when they can.
+  # It has been four nights, and you've got a right to be mad. But nobody out here knows what it is yet, and now there's cops coming.
+* "Give me like two minutes, and leave your door open." <act>
+  ~ let me talk to him first | wait, let me find out what it is | hold on, I'll knock again | if it gets weird, then call them
+  = judgment 3, courage 2, calm 1; man +2
+  > "Two minutes," says 4A. So you knock, twice, and you step back.
+  # You didn't know who was in there, and neither did they. You wanted to find out first, and you made sure somebody was watching while you did.
+* "Open the door, man. You woke up three people." <escalate>
+  ~ open the door | everybody's up now, thanks to you | what is wrong with you | get out here right now
+  = courage 1, calm 0; man -3
+  > "I know!" he yells back. "I know, I'm sorry!"
+  # He did wake them up, and so did you. And now he's got one more reason not to open that door.
+* "Sorry, that was me. Everybody go back to bed." <own>
+  ~ I'm sorry, that was my fault | it's nothing, good night | sorry for waking you all up | my bad, I rang the bell
+  = candor 2, calm 1; man +0
+  [sound baby]
+  > Nobody goes back to bed. A baby starts crying in 4D.
+  # You did wake them up, and you said so. But they all heard that bang, and now they wanna know what it is.
+--
+[sound door]
+[MAN enter]
+[show hammer hand MAN]
+> His door opens. It's a really big guy, and he's all sweaty, and he's holding a hammer. He looks at you, and at Bev, and at all the other doors, and he puts it down.
+[hide hammer]
+MAN embarrassed: So, yeah, it's a bunk bed. The box says two people.
+> You can see it behind him, in two big pieces. There's nobody else in there.
+MAN tired: I'm getting my kids at five tomorrow, and it's their first time staying here, and I already told them there's a bunk bed.
+> "Aw," says somebody in 4D. "Well, good luck, man," says 4A. Then all the doors close, one after the other. Bev's is the last one.
+[WOMAN exit]
+{cops} > You can hear 4A through the wall, trying to call the cops back.
+-> pieces
+
+== room
+[sound door]
+[set kidroom night]
+[show hammer hand MAN]
+[show bedparts bed]
+[show boxes left]
+[show beer floor]
+[MAN stand]
+> He opens it all the way, and he leaves it open. He's a really big guy, and he's all sweaty, and he's got a hammer in his hand.
+{joked} MAN amused: You wanna see something really sad?
+{birds} MAN tired: Okay, so I'm not trying to be loud, just so you know.
+LOOK 2 You can see right past him into the next room. What tells you why he's up at one in the morning?
+* He's got a hammer in his hand. @hammer
+  # It looks bad at one in the morning. He's building something, that's all.
+* There's a teddy bear on the bed, and no kid. ! @bedparts
+  = notice 3; +kidroom
+  # It's all ready, and nobody's ever slept in it. Somebody's supposed to come here, and they haven't come yet.
+* There's a beer on the floor, right by the toys. @beer
+  # It's one beer, and it's full. He forgot about it hours ago.
+* The bed's in two pieces, and he's by himself. ! @bedparts
+  = notice 3; +alone
+  # It takes two people to put up a bunk bed. That's what you've been hearing for four nights.
+* He's all sweaty. @said
+  # He's been lifting furniture since nine o'clock. You would be, too.
+[hide hammer]
+> He sees you looking at the hammer, and he puts it down on the floor.
+{alone} YOU: Are you doing that all by yourself?
+{alone} MAN embarrassed: Yeah. The box says two people.
+{!alone} MAN embarrassed: So, yeah, it's a bunk bed. The box says two people.
+{!polite} [sound slam]
+{!polite} > Then the whole top half slides off and hits the floor. BANG. You both jump.
+{polite} > The whole top half of it's on the floor.
+{joked} MAN ashamed: So, no. It did not stay up.
+{!joked} MAN ashamed: So that's, uh, that's the noise.
+{kidroom} MAN tired: It's for my boys, like, I'm getting them at five tomorrow, and it's their first time staying here, and I already told them there's a bunk bed.
+{!kidroom} MAN tired: I'm getting my kids at five tomorrow, and it's their first time staying here, and I already told them there's a bunk bed.
+
+== pieces
+SPARE MAN
+rude annoyed: Okay, man, it's one in the morning.
+huh confused: What?
+nice embarrassed: Oh. Uh, thanks.
+ask tired: I don't know. I'm really tired.
+joke confused: Is that a joke?
+off confused: What? Who are you, again?
+quiet nervous: Hello?
+--
+GUT go back to bed | help him | yell | laugh
+?key It's 1:20. You've got to be up at five-thirty, and it's still lying there in two pieces. What do you do?
+* "I can come up tomorrow at six, and we'll do it together." <invite>
+  ~ I'll help you with it tomorrow | let's do it tomorrow after work | can it wait till tomorrow, I'll help | leave it for tonight and I'll come back up
+  = empathy 2, limits 1
+  MAN tired: They'll be here by then. No, it's okay, though. I'll stop. Thanks, man.
+  # That was a really nice thing to offer. But he'd just told you he's getting them at five.
+* "Okay, move over." <fix>
+  ~ let me help you | which end do you want me to hold | I'll hold it up while you screw it in | come on, let's just do it now | it'll go faster with two people
+  = judgment 3, empathy 2, courage 1; man +2; +helped
+  MAN embarrassed: No, no, you don't have to do that, I got it.
+  {hall} WOMAN annoyed: No, you don't.
+  {!hall} YOU: You don't, though. I've been listening to you not get it for four days.
+  # Four nights of noise, because it's a two-person job and he's one person. You'd seen what it was, his door's wide open, and it's the quickest way to get to sleep.
+* "Put the mattresses on the floor. Call it camping." <fix>
+  ~ let them sleep on the floor | they won't care, they're kids | just use the mattresses for now | kids love sleeping on the floor
+  = calm 2; +camping
+  MAN sad: Yeah. No, yeah. I just told them bunk bed, that's all.
+  # It'd work, and most kids would love it. But he told his a bunk bed, and it's the first thing he's promised them here.
+* "Okay, one more try, but then you're done for tonight." <boundary>
+  ~ one more time and then stop | just try to keep it down | last one, okay | finish up and then no more noise
+  = limits 1; +onemore
+  MAN relieved: Yeah. Yeah, for sure. One more.
+  # It sounds fair, and he means it. But it doesn't fall down because he's not trying. There's nobody on the other end.
+--
+{hall & !bev} > "Okay, well, I'm going to bed," Bev says, and she does.
+{hall & !bev} [WOMAN exit slam]
+{!helped} -> after
+{ratted} -> shut
+
+== done
+{hall} [set kidroom night]
+{hall} [show boxes left]
+{bell} [set kidroom night]
+{bell} [show boxes left]
+[MAN reach]
+{bev} [WOMAN stand]
+{bev} [show papers hand WOMAN]
+{bev} WOMAN stern: Do not tighten the screws yet. Did you tighten the screws?
+{bev} MAN ashamed: I tightened the screws.
+[show bunkbed bed]
+{bev} > So you have to start over. Bev reads, you hold up one end, and he does the screws last. Then it's just standing there, a whole bunk bed.
+{!bev} > It takes eleven minutes. You hold up one end, and he finally gets the screws in. Then it's just standing there, a whole bunk bed.
+{bev} [hide papers]
+{bev} > She pushes on it with one hand, to make sure. Then she goes to bed.
+{bev} [WOMAN exit]
+{!hall} [show calendar wall]
+{!hall} > There's a calendar taped up by the door. He wrote KIDS on every other weekend.
+MAN relieved: Oh my god, okay, wow. Thank you so much, man.
+MAN nervous: So they're out by, like, seven-thirty, but then they're up at six, and they're so loud. I'm just telling you now.
+? "They're out by seven-thirty, but then they're up at six," Russ says. What do you say?
+* "Okay, but nothing after nine at night." <boundary>
+  ~ keep it quiet after nine | no noise in the evening | I go to bed early, so no jumping at night | quiet at night, please
+  = limits 2; man +1; +nine
+  MAN relieved: Oh, yeah, that's easy. They're asleep way before that.
+  # You asked for something, and he said yes right away. That's because you asked for the wrong end of the day.
+* "Can you put a rug in here?" <fix>
+  ~ you need a rug | put some carpet down | get one of those foam mats | a rug would help a lot
+  = judgment 2, candor 1
+  MAN amused: With what money? I just bought a bunk bed.
+  # It'd really help, and he'll probably get one someday. You didn't tell him what you need, though.
+* "They can be as loud as they want after eight." <boundary>
+  ~ okay, but not before eight | can we say quiet until eight | no jumping before eight and we're good | not till eight in the morning
+  = limits 3, candor 2; man +1
+  {birds} MAN amused: Okay, eight, and then you'll do something about the birds?
+  {!birds} MAN amused: Okay, eight, and can you do something about your alarm? I hate those birds, man.
+  # You helped him first, and then you asked for something. So did he.
+* "I'm up at five-thirty anyway, so let them be loud." <appease>
+  ~ it's no big deal, I get up early | don't worry about it, kids are kids | I don't mind | no problem at all, let them have fun
+  = limits 0, empathy 2, calm 1; man +1; +whatever
+  MAN happy: Really? Oh man, okay, you're the best, good night.
+  # You are, five days a week. Then there's Saturday.
+--
+{whatever} -> feet
+{nine} -> feet
+
+== knocks
+[MAN exit]
+[set bedroom morning]
+> At 5:30 your alarm goes off. It's birds. You're so tired that you just lie there and let it go.
+[sound knock]
+> Three knocks, right over your bed.
+{!hall & !bell} > You turn it off. You can hear him laughing up there.
+{!hall & !bell} END Three knocks
+[sound knock]
+[WOMAN unseen]
+> Then there's somebody at your door, too.
+WOMAN annoyed: Is that birds?
+{landlord} > Then your phone rings. It's the landlord. He wants to know who's building a bed.
+END Now you've met everybody
+
+== feet
+[MAN exit]
+[set bedroom morning]
+[sound slam]
+> It's Saturday, 6:04 in the morning. It's only two kids, but it sounds like ten.
+> They're jumping off the top bunk. You know exactly how high that is, because you held up one end of it.
+END Saturday, 6:04 in the morning
+
+== shut
+MAN cold: No, I got it. Good night.
+[MAN exit]
+[set bedroom night]
+> Ten minutes ago you told Bev it was him. He's not letting you in his kids' room.
+[sound slam]
+> 1:52. BANG. And then, through the ceiling, "Sorry!"
+END Five nights in a row
+
+== after
+[MAN exit]
+[set bedroom night]
+{onemore} [sound slam]
+{onemore} > 1:52. BANG. And then, through the ceiling, "Sorry!"
+{onemore} END Five nights in a row
+{landlord} > It's quiet. In the morning there's a letter from the landlord under every door. It says no hammering after ten.
+{!landlord} > It's quiet.
+{!camping} > The next night, around eight, you hear feet, and then a little kid's voice, right through the ceiling. "Dad, where's the bunk bed?"
+{camping} > The next night, around eight, you hear feet, and then his voice, right through the ceiling. "Okay, so we're camping!" Then it's a little kid's. "Where's the bunk bed, though?"
+END They slept on the floor

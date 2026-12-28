@@ -1,0 +1,72 @@
+? "Why's the waffle iron out?" {he} says, and {he}'s looking at the envelope. What do you say?
+1 ~ How long has this been going on, Remy? | How long has this been going on? | How long has this been going on? Since when is the box a thing? | when did this start | how long have you had this | how long were you hiding this
+2 ~ is there more | is this everything | is this the only card
+3 ~ Eleven thousand four hundred dollars? You said we were good. | eleven thousand dollars, are you serious | what the hell did you do | you lied to me
+4 ~ I was just getting it for tomorrow... what is that? | I was getting the waffle iron down for Dot, and this was under it. It says you owe eleven thousand four hundred dollars. I'm not yelling, I just need you to tell me what it is. | i was making sure we had it for dot's birthday | for the waffles tomorrow | i wanted to get it down for you
+REMY ashamed: It's a credit card. It's mine. I, um... I don't even know where to start.
+~ Remy, what is that envelope? Is that money? | Babe, what's going on with the money? Tell me | Why does it say eleven thousand? What is this? | babe what is that envelope?? | What's this, hon? Sit down and tell me. | whats this | hold up the envelope | Remy, what is this envelope? It says eleven thousand dollars. | Where did the eleven thousand come from? Who did you borrow it from? | rem whats the envelope. its 11 grand?? explain pls | what is that | what's in the envelope | whose card is this | hold up the bill
+REMY ashamed: Okay. Okay. Just, can you give me a second?
+~ Remy, I found the bills, we need to talk about it | Babe, I found the envelope under the waffle iron, and it says you owe eleven thousand dollars. I'm not trying to start a fight, but I need to know what's going on with our money. Can you tell me the truth? | I'm not mad yet. I figure you had a reason, so just tell me. | I found the envelope in the box, Remy. Tell me what's going on. | Okay, I need you to explain this to me slowly, before I say anything else. | Babe, I'm not mad. I just need to understand what's going on with the money. | we need to talk | just tell me the truth | i'm not mad, just tell me | please explain this to me
+* You put it on the table and sit down. {He} stays standing, over by the door.
+~ Take the envelope and sit down at the table with her | Let's put it on the table and go through it together. | i put the envelope on the table and sit down | sit down | put the envelope on the table | come sit with me
+REMY ashamed: It's not from the bank. It's a card. It's all in there.
+~ Let's go to the bank tomorrow and get the account statements printed out. | let's go to the bank | i'm gonna check our account | let's look at the bank statements
+
+? "I've never missed one," {he} says. What do you say?
+1 ~ Why didn't you tell me the furnace was that much? | wait so its been 2 yrs?? why didnt u tell me | Remy, I know you were trying to protect me after I got laid off, but I needed to know. Two years is a long time to be carrying this alone. Is there anything else I should know before we figure out what to do? | I can tell you've been trying really hard. I wish you'd let me help. | Why didn't you tell me about the furnace, though? Two years ago? | why didn't you just tell me | i wish you'd told me | we could've handled it together
+2 ~ that's why you always run to the mailbox | you hid the mail | you never let me get the mail
+3 ~ thats like all interest rem | That's not the point, Remy. Twelve dollars a month isn't going to fix this. | I know you pay on time, but we're not paying off eleven thousand with that. | ok but twelve bucks a month is not gonna cut it rem. how much is the rest | that's only twelve dollars a month | that'll take forever | it's all going to interest
+4 ~ you paid it every single month? | you did that all by yourself | not even one, wow
+REMY crying: I know. I hated it. I hated it every single day.
+~ So you've been paying it off for two years and hid it? | I can't believe you kept this from me for two years | That's not the point. You lied to me for two years. | you hid this from me for two years | you lied to me | i can't believe you kept this from me
+REMY ashamed: Yeah. And then it was groceries, and then it was Christmas, and it just kept going.
+~ Remy, you're telling me this is from the furnace? Two years ago? | Oh great, so the furnace was the start. Wonderful, what's next, the car? | Which card was the first one, the one from the furnace? | so it started with the furnace | what else is on there | how did it get so high
+REMY ashamed: It's twenty-four percent. So like twelve bucks of it goes to the actual card.
+~ Never missing one doesn't get you out. What's the interest on this? | How much of that two forty goes to the actual balance? | what's the interest rate | how much is interest | how much of that comes off
+REMY crying: It feels like I'm failing, though.
+~ You've been carrying this every month by yourself, and you're only getting twelve dollars ahead. That's not you failing, that's the interest. We can fix that part together. | it's not your fault, it's the interest | you didn't fail | we can fix this together
+REMY nervous: It's all there. That's all the... yeah. It's on the table.
+~ How much more is there, Remy? Is it all in this envelope? | Okay, good, but what about the rest? That's the part I need you to tell me. | I believe you've been paying, Remy, but I still need to know all of it. | how much more is there | is there anything else | what about the rest | is that all of it
+REMY tired: It's not good. I know it's not.
+~ Okay... that's good, I guess. | that's good i guess | ok, good | well that's something
+REMY tired: I called them one time. I was on hold for like an hour, and then you came home.
+~ Let's call them tomorrow and get a lower rate or move it to a new card. | let's call the card company | can we get a lower rate | let's move it to another card
+* You put the envelope down and move your chair over. {He} wipes {his} nose on {his} sleeve.
+~ Put the envelope down and sit next to her | sit next to him | sit closer | hold his hand
+* {He} watches you write it all down. {He} already knows what it comes to.
+~ grab a pen and start adding it up | i pick up the envelope and count the money | Let's do the math on a napkin, and we can figure out how to pay it off together. | let's add it up | get a pen and do the math | write down the numbers | let's figure it out on paper
+
+? It's $11,400 so far, and {he} just looked at that cabinet again. What do you do?
+1 ~ give him a hug | hold him | come here, it's okay
+2 ~ I know you can do the math, and I'm not trying to make you feel bad. But at twelve dollars a month this will take forever, so we need a real plan. Also, you keep looking at the cabinet, and I need to know if there's anything else up there. | Do you wanna tell me anything else? | Let's get it all on the table tonight, whatever's up there too. | Is there something else up there? | I'm not trying to catch you. But you've looked up there three times, and those cash advances went somewhere. I'd rather hear it from you than find it. | Whatever it is, I'm not going anywhere. Just show me. | rem look at me. whats in the cabinet. is there more | is there more | if there's something else tell me tonight | is there another card
+3 ~ swear that's everything | promise me there's no more | just tell me that's it
+4 ~ look at the cabinet | stare at the cabinet and wait | look where he's looking
+5 ~ Get up and open the cabinet yourself | get a chair and open the cabinet over the fridge | i stand up and walk over to the cabinet | Let's go check the cabinet together, and then we figure it out. | go open the cabinet | check the cabinet | get up and look in there
+REMY afraid: Nothing. It's just, like, stuff we never use.
+~ What's in the cabinet, Remy? Are you looking at something? | What's in the cabinet, Remy? | whats up there | Remy, what's in the cabinet? Tell me right now. | I'm going to look in the cabinet myself, unless you tell me what's there. | Okay, let's just breathe, and you can tell me what's up there. | What's over the fridge, the other envelope, or is there something else? | what's in the cabinet | what's up there | tell me what's in there
+REMY afraid: I'm not! I'm not looking at anything.
+~ You keep looking up there. Stop hiding stuff. | Why do you keep looking at that cabinet? Is there more money up there? | why do you keep looking up there | you keep looking at that cabinet | stop hiding things from me
+REMY ashamed: I didn't buy anything. It was to pay, like, other stuff.
+~ Where did the cash advances go, Remy? Did you buy something? | what were the cash advances for | where did the cash go | what did you spend it on
+REMY tired: I don't have a plan. I just pay it, and then it's the next month.
+~ Remy, that's not a joke, we need a real plan | Okay, so what's the plan to pay it off? | We need to figure out how to pay this off faster | how do we pay this off | we need a plan | what do we do now | what's the plan
+REMY afraid: What rest? What do you mean?
+~ Babe, I'm not mad about the twelve dollars, I'm mad about the rest | i'm mad about the rest | i'm mad you didn't tell me the rest | it's the rest i'm worried about
+REMY tired: Yeah. I try not to look at it.
+~ babe that math is scary lol | Yeah, great, I'm sure the math is going to fix everything. | that's a scary number | that's so much money | wow, that's a lot
+
+? "Are you gonna leave?" {he} says. What do you say?
+1 ~ I don't know, Remy. I need to think about it tonight. | I'm not going anywhere tonight. But I don't know about tomorrow yet. | I'm going to sleep on the couch, and we'll talk about it at breakfast with the waffles. | i don't know yet | i need to think | ask me tomorrow
+2 ~ no, but i'm doing the bills from now on | no, i'll handle the money now | no, give me the cards
+3 ~ no, you have waffles to make | who else is gonna make the waffles | dot still needs her waffles
+4 ~ No, Remy, I'm not leaving. I'm angry and I'm scared, and I need you to be honest with me from now on. We're going to figure out the money together, and we'll both do the work. | No. I'm not leaving. But I'm upset. | I'm not leaving, but if you hide one more thing I might. | no but i'm pissed | i'm mad but i'm staying | no, i'm just really mad right now
+REMY crying: Are you sure? You can say it if you're not sure.
+~ Okay, babe, I'm glad you told me. We'll figure it out | No, I'm not going to leave. Let's sit down and make a plan | no babe im not leaving u | Hug her and say no, and don't let go | no. im not leaving | Of course not... I just need a minute. | I'm staying, and tomorrow we make waffles and Thursday we call a credit counselor. | No, Rem. It's fourteen thousand nine hundred dollars, and it's a lot, but I'm not walking out over it. What hurts is you did this alone, and we're done with that. | No. You were trying to protect me, I get that. I love you. | No, babe. We're going to get through this, I promise. | i say no and i pick up the envelopes | no | no, i'm not leaving | of course not | no, i love you
+REMY crying: I know. I'm trying. I'm really trying.
+~ Remy, I'm not going to leave you. Just tell me the truth | I'm not leaving, but I need you to stop lying to me | No. I'm not leaving, but I need you to be honest with me from now on. | no rem im not leaving. i just need u to tell me stuff from now on | no, but no more lies | no, but you have to be honest with me | i'm staying but tell me the truth
+REMY crying: No! No. I just, I would've gotten it, if you did.
+~ Why would you think I'd leave? Did you want me to? | Are you asking because you want me to leave? What do you want? | do you want me to leave | why would i leave | why are you asking me that
+REMY ashamed: I don't know. Yeah. I used to think about it in the car.
+~ Is that what you thought would happen? | Is that why you hid the envelopes, because you thought I'd leave? | is that why you didn't tell me | did you think i'd leave you | were you scared i'd leave
+* You sit down next to {him}. {He} keeps looking at you, waiting for you to say it.
+~ pull out a chair and sit down with her | sit down next to him | say nothing and sit | just look at him

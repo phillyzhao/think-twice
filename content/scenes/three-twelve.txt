@@ -1,0 +1,314 @@
+title: 3:12 A.M.
+id: three-twelve
+region: brainstem
+role: self
+level: 1
+minutes: 5
+skills: calm, judgment, focus
+cast: avatar(The 3 a.m. Voice: robe)
+set: bedroom, night
+notes: none
+logline: You've got a big day tomorrow. Your brain picked tonight to go over every dumb thing you've ever said.
+before: At nine o'clock you have to give a talk at work, in front of sixty people. You went to bed at eleven and fell asleep in five minutes. Then you woke up, and now you can't get back to sleep.
+goal: You want to get some rest before your alarm goes off at 6:45.
+principle: Don't argue with it at 3 a.m.
+why: A tired brain is good at finding problems and bad at telling how big they are, and arguing with it keeps you up. Putting a worry into plain words can take some of the heat out of it. And if you get up for a while when you can't sleep, your bed stays a place where you sleep.
+takeaway: You're not going to win that argument at three in the morning. Write it down, decide nothing, and go read something boring.
+mission: Put a pen and some paper next to your bed tonight. Then find the most boring thing you own to read, and leave it in another room.
+ifthen: When I'm up at 3 a.m. going over old stuff | I'll write down one line, get out of bed, and read something boring
+---
+
+== start
+SPARE AVATAR
+rude amused: Wow. Okay. That's going on the list.
+huh confused: What? Speak up. It's just us.
+nice warm: Aw. You know that doesn't really work on me, right?
+ask thoughtful: I don't know. We should talk about it, though. We've got all night.
+joke neutral: Ha. Okay. Anyway.
+off confused: That's not what we're talking about.
+quiet calm: That's fine. I can wait.
+--
+[AVATAR sit]
+(wide)
+AVATAR warm: You up?
+AVATAR calm: I just wanna go over a couple things real quick.
+> 3:12 a.m. That's the voice in your head, the one that only comes around at night. It's sitting on the end of your bed in your robe, and it sounds just like you.
+AVATAR thoughtful: Do you remember that funeral? Back in 2009?
+? It's bringing up 2009, and your alarm's set for 6:45. What do you do?
+* Check the time. <act>
+  ~ what time is it | check my phone | how long till the alarm goes off | I look at the clock
+  = judgment 1, calm 0; avatar +2; +did_math
+  AVATAR anxious: If you fall asleep right now, that's three hours and thirty-three minutes. No, wait. Thirty-two.
+  # Everybody does this. But now you're doing math at three in the morning, and that wakes you up more.
+* "What about it?" <ask>
+  ~ what happened in 2009 | what is it this time | fine, just tell me | what funeral | oh god, what
+  = judgment 1, calm 0; avatar +2; +asked
+  AVATAR excited: You know what you did. You know exactly what you did.
+  # Usually it's good to ask. But you already know what happened in 2009, and you just told it to go ahead and play the whole thing again.
+* Roll over, and breathe out really slow. <wait>
+  ~ I ignore it | I just breathe | long slow breaths | I don't say anything back
+  = calm 3, judgment 2; avatar -2
+  AVATAR neutral: Hello? Okay, that's fine. I can wait.
+  > It sits there and waits. You keep breathing out slow. Then it just starts in anyway.
+  # You didn't give it anything to argue with. It's still there, but it doesn't have much to say when you don't talk back.
+* "Not tonight. I've got sixty people at nine." <boundary>
+  ~ go away | leave me alone | I need to sleep | can we not do this right now | I have a really big day tomorrow
+  = calm 1, judgment 1; avatar +1; +tomorrow
+  AVATAR anxious: Oh god, tomorrow. What if you mess that up too?
+  # You set a limit, and with a person that would've been great. But you told it the one thing you're nervous about, so now it's got that too.
+--
+
+{did_math} > The clock on your phone says 3:13 now.
+{asked} > It moves up closer to you, like you're at a sleepover.
+{tomorrow} > "Sixty people," it says. "Okay. We'll come back to that."
+
+== congratulations
+(close AVATAR)
+AVATAR thoughtful: So your friend's dad died. And you waited in that whole long line, and you got up to her mom, and you took her hand and you looked right at her and you said, "Congratulations."
+AVATAR ashamed: Her husband was dead! Why would you say that? Who says that?
+GUT defend myself | pillow over my head | write it down | look her up online
+?type You've gone over this one about a hundred times. What do you do this time?
+* "I was nervous, and she smiled at me." <defend>
+  ~ she smiled at me | I was so nervous | she didn't even care, she smiled | I was nervous, okay
+  = calm 0, judgment 1; avatar +2; +argued
+  AVATAR thoughtful: Well, she had to smile. What was she gonna do, like, yell at you?
+  # You made a good point, and it already had an answer. It's always going to have an answer.
+* "That's kinda funny." <minimize>
+  ~ okay that's hilarious | lol who does that | I should tell people that story | haha
+  = calm 3, judgment 2; avatar -2; +laughed
+  AVATAR hurt: It's not funny. Why are you laughing? It was a funeral.
+  # It is pretty funny, though. And it's really hard to lie there feeling awful about something while you're laughing at it.
+* "So what should I have said?" <ask>
+  ~ what do people say at funerals | how do I not do that again | what would've been better | what was I supposed to say
+  = judgment 1, calm 1; avatar +2; +argued
+  AVATAR excited: Okay, good question. So there's like eight things you could've said. Let's go through them.
+  # It sounds like you're learning something. But nobody's asking you, and it's three in the morning, and you're practicing for a funeral that was over in 2009.
+* Find a pen, and write it on the back of a receipt. <act>
+  ~ write it down | make a list | put it on paper | I'll deal with it in the morning
+  = calm 1, judgment 3; avatar -2; +list
+  > You write, "2009. Said congratulations at a funeral."
+  AVATAR nervous: That's it? No, it was way worse than that.
+  # In your head it's this huge thing. On paper it's one line, and it'll still be there in the morning if you need it.
+--
+{list} [show receipt table]
+{list} > You put the pen down on the nightstand, on top of the receipt.
+{laughed} > You're still kind of smiling. It hates that.
+{argued} > You're sitting up now. You don't remember sitting up.
+
+== agenda
+AVATAR calm: Anyway. There's a bunch of other stuff too.
+{forty_dollars_over:told} AVATAR thoughtful: Like that cashier. You were trying to help, and she got in trouble anyway.
+{!forty_dollars_over:told & every_tuesday:lost} AVATAR thoughtful: Like Walter's little box. You were standing right there, and they just rolled it away.
+{poor_the_dishes} AVATAR nervous: And are we just not gonna talk about the thing with the dishes?
+{poor_i_hate_you & !poor_the_dishes} AVATAR sad: And Cal said he hates you. Like, he said it out loud.
+{red_light:hid} AVATAR suspicious: And you never told Remy what happened with that truck.
+LOOK 2 It just keeps going. Which of these could you actually fix tomorrow?
+* "You never said sorry to that lady." @said
+  # That was 2009. You'd be calling her up so that you feel better.
+* "You snapped at Dot, and she's gonna remember it forever." ! @said
+  = notice 3; +dot_item
+  # Dot's your daughter. She's seven, and that was at bedtime. You can tell her you're sorry at breakfast, and it'll take ten seconds.
+* "You said 'love you' to your boss on the phone." @said
+  # You did, and she laughed. There's nothing left to fix.
+* "You canceled the dentist in March." ! @said
+  = notice 3; +dentist
+  # That's one phone call. It doesn't mean there's something wrong with you.
+* "Your teeth are probably falling out." @said
+  # You don't know that. You can't fix "probably."
+* "You're gonna be so tired for your talk." @said
+  # Maybe. But you can't fix that one tomorrow. You'd have to do it now, and you're lying here listening to this.
+--
+{argued} AVATAR amused: And can we go back to the funeral for a second? Cause I don't think you won that one.
+{list} AVATAR nervous: Are you gonna write all of these down?
+
+== bed
+> It's 3:31 now. You've been lying here listening to this for nineteen minutes.
+{did_math} AVATAR anxious: Now it's three hours and fourteen minutes. And that's only if you fall asleep now.
+{!did_math} AVATAR afraid: What if you can't sleep anymore? What if this is just how it is now?
+? You're warm, and you really don't want to get up. What do you do?
+* "Ten minutes. Then we're done." <invite>
+  ~ fine, let's get it over with | tell me everything and then stop | one time and then I sleep | let's just talk about it
+  = judgment 1, calm 1; avatar +3; +whole_list
+  > It scoots up closer to you.
+  AVATAR happy: Great. Okay. So, first grade.
+  # You put a limit on it, and that works with people. This thing has never once stopped after ten minutes.
+* Count backwards from three hundred. <comply>
+  ~ close my eyes and force it | keep trying to sleep | count sheep | lie really still
+  = calm 1, focus 2; avatar +2; +tried
+  > You get down to two hundred and eleven. You're trying so hard that your jaw hurts.
+  AVATAR annoyed: Come on, just go to sleep. Why can't you just go to sleep? Everybody else can do it.
+  # That works for some people. But sleep's the one thing you can't do by trying harder, and now you're trying really hard.
+* Get out of bed. <withdraw>
+  ~ get up and go sit in the kitchen | leave the bedroom | go sit somewhere else | I'm getting up
+  = calm 2, judgment 3, focus 2; avatar -2; +got_up
+  AVATAR confused: Wait, where are you going? We're not done.
+  # It's at its worst when you're lying in the dark with nothing else to do. Getting up is annoying, and it helps.
+* Put on a video, really low. <deflect>
+  ~ scroll for a bit | look at the news | check social media | watch some videos | get on my phone
+  = calm 1, focus 1; avatar +1; +snake
+  > You watch a guy in Ohio who found a snake in his toilet.
+  AVATAR afraid: Wait, that can't happen here, right? Can that happen here?
+  # It did get your mind off the funeral. But now you've got a bright light in your face, and you're worried about snakes.
+--
+
+== kitchen
+[set kitchen night]
+[AVATAR stand]
+{got_up} > The floor's freezing. You just turn on the little light over the stove. The voice comes in right behind you.
+{!got_up} > Around ten to four you can't take it anymore, so you get up and go to the kitchen. The voice comes with you.
+{tried} > Your jaw still hurts from trying so hard.
+AVATAR nervous: What are we doing in here? It's so dark.
+{laughed} > You look at it, standing there in your robe, and you almost start laughing again.
+{list} [show receipt hand AVATAR]
+{list} > It brought your receipt along. It's adding things to it.
+{argued} > It's still going on about the funeral.
+? You need something to do in here. What do you pick?
+* See if anybody emailed you. <act>
+  ~ check my email | do some work | get something done | might as well be productive
+  = focus 1, judgment 0; avatar +3; +email
+  [show phone table]
+  > There's one from your boss, Gwen. All it says is, "Quick question."
+  AVATAR anxious: Oh no, is that bad? That sounds really bad.
+  # You were trying to get ahead. But you can't tell what "quick question" means at four in the morning, so now you've got a whole new thing.
+* Do Sunday's crossword. <deflect>
+  ~ do a puzzle | play a word game | do some sudoku | something quiet that keeps my brain busy
+  = focus 2, calm 2; avatar +0; +crossword
+  [show newspaper table]
+  > "Seven letters, 'guilty feeling,'" it says, over your shoulder. "Remorse. That's an easy one."
+  # It's quiet, and it's not a screen, so that was a good idea. But it's all words, and this thing loves words.
+* Write your friend's mom a letter. <apologize>
+  ~ write to her and apologize | say sorry for 2009 | look her up and message her | fix it tonight
+  = empathy 1, judgment 0; avatar +2; +letter
+  [show letter table]
+  > You're on page two when you realize you don't even know where she lives.
+  AVATAR hopeful: We could look her up. I bet we could find her.
+  # Saying sorry is usually a good thing to do. But it's four in the morning, and you're writing to a stranger about one word you said in 2009.
+* Read the dishwasher manual. <deflect>
+  ~ read something boring | find the most boring thing I own | read some instructions | an old phone bill
+  = calm 3, judgment 3, focus 2; avatar -3; +manual
+  [show book table]
+  > It's in the junk drawer. You open it to the middle. "Section 4. To adjust the level of rinse aid, first open the door."
+  AVATAR confused: Wait, what's rinse aid?
+  # It needs something to get upset about. It's not going to find anything in there.
+* Make toast, and watch a show you've already seen. <comfort>
+  ~ make a snack | watch something I've already seen | tea and tv | eat something and sit down
+  = calm 3, judgment 1, focus 1; avatar -1; +toast
+  [sound tv]
+  [AVATAR sit]
+  [show plate table]
+  > It sits down and watches with you. It doesn't say anything for like ten minutes.
+  # Not bad. The screen might keep you up a little longer. But it finally stopped talking.
+--
+
+== last_card
+[music tense]
+[show phone counter]
+{manual} > You've read two whole pages. It's almost out of things to say, and it knows it.
+{toast} > Then the show ends, and it turns around and looks at you.
+{email} > You read "Quick question" about nine more times.
+{letter} > You put the pen down. You've got no idea how to end it.
+{crossword} > You've got four of them. It's got eleven.
+{snake} > "And we should check the toilet," it says.
+{whole_list} > "Third grade," it says. "Okay. So there was this girl named Amy."
+AVATAR warm: You know what you could do? You could just text Gwen and say you're sick.
+{!email} > Gwen's your boss.
+AVATAR calm: One text. That's it. And then you could go back to bed.
+?key It's ten after four, and your phone's right there on the counter, with your alarm on it. What do you do?
+* "No. I'm ready." <refuse>
+  ~ I'm not doing that | I can do this | I'm giving the talk | no, I've practiced this like ten times
+  = courage 3, judgment 2, calm 1; avatar +0; +practiced
+  AVATAR curious: Okay. So do it right now. From the top.
+  > You get as far as "Good morning, everybody." Then you stop, and you turn off the light over the stove.
+  # You said no, and you meant it. It still wanted to argue about it, and you almost did.
+* Text her. "Stomach thing. I'm out today." <lie>
+  ~ I tell her I'm sick | call in sick | send the text | okay, I'll say I'm sick
+  = calm 2, judgment 0; avatar -1; +sick
+  AVATAR relieved: Oh, thank God.
+  > You're asleep in about four minutes.
+  # It worked right away, and that's what makes it so tempting. You let somebody make a big decision for you at four in the morning, and that somebody has never been right about anything.
+* Write the text. Decide at 6:45. <wait>
+  ~ write it but don't send it | save it as a draft | I'll decide in the morning | not now, ask me at 6:45 | leave it till I'm awake
+  = judgment 3, calm 3, focus 2; avatar -2; +draft
+  AVATAR confused: Wait, why not now?
+  > "Because it's four in the morning," you say. It doesn't have anything for that.
+  # You didn't say yes, and you didn't say no. You left it for somebody who's had some sleep.
+* Put your phone in the freezer. <act>
+  ~ get rid of the phone | I turn my phone off | I hide the phone | put it in another room
+  = focus 2, judgment 1; avatar +1; +freezer
+  > "What about your alarm?" it says. It's right. You take the phone back out.
+  # You were trying to get it out of your hands, and that's smart. But your alarm's on there, so now you're holding it again, and it's cold.
+* "What's the worst thing that could happen?" <ask>
+  ~ what's the worst case | so what if I mess up | what's really gonna happen | how bad could it be
+  = judgment 2, calm 1; avatar +2; +worst
+  AVATAR excited: Oh, okay. How much time do you have?
+  > It's got a list. Number one is you pass out. Number four is something with your pants.
+  # People tell you to ask yourself that, and it's good advice at two in the afternoon. At four in the morning it's got an answer for everything.
+--
+{sick} -> sick
+{manual & draft & avatar<=-7} -> rinse_aid
+{avatar<=2} -> six_out_of_ten
+-> thirty_one
+
+== rinse_aid
+[music tender]
+> You go back to your manual. "If the light stays on, turn the dial one step clockwise."
+AVATAR tired: One step clockwise. Okay...
+[AVATAR sit]
+[AVATAR headdown]
+> It falls asleep right there, with its head on the table. You didn't even know it could do that.
+{list} > You leave it there with your receipt and go back to bed. It's 4:20.
+{!list} > You turn the light off and go back to bed. It's 4:20.
+{laughed} > You're almost asleep when you think of that poor lady's face, and you start laughing again.
+> You sleep right up to the alarm. The text to Gwen's still sitting there. You read it, and it sounds like somebody else wrote it, and you delete it.
+{dot_item} > At breakfast you tell Dot you're sorry you were grumpy last night, and it wasn't her fault. "I know," she says. "Can I have the milk?"
+{dentist & !dot_item} > On your way to work you call the dentist. They say, "No problem, does Thursday work?" That's the whole call.
+LATER: Your talk goes fine. Sixty people, and you don't say congratulations to any of them.
+END You got back to sleep
+
+== six_out_of_ten
+[light morning]
+{manual} > You had to read eleven pages of the dishwasher manual before it finally quit. Then you fell asleep on the couch.
+{toast} > You put on another episode. You fell asleep on the couch around five.
+{letter} > You gave up on the letter around five, and you fell asleep on the couch.
+{email} > You thought about that email until around five, and then you fell asleep on the couch.
+{crossword} > It finished the crossword without you. You fell asleep on the couch around five.
+> Now it's 6:45 and your alarm's going off. You got maybe an hour and a half.
+AVATAR tired: We can finish this tonight.
+{draft} > The text to Gwen's still on your phone. You look at it for a while, and you delete it.
+{worst} > You never even got to the end of that list. You remember something about your pants.
+{freezer} > Your phone still smells a little bit like peas.
+{email} > Gwen's quick question was what kind of bagel you want.
+{letter} > There are two pages of a letter on the kitchen counter. It starts with, "You probably don't remember me." You throw it out.
+{dot_item} > At breakfast you tell Dot you're sorry you were grumpy last night, and it wasn't her fault. "I know," she says. "Can I have the milk?"
+{dentist & !dot_item} > On your way to work you call the dentist. They say, "No problem, does Thursday work?" That's the whole call.
+{practiced} LATER: You get stuck one time in your talk. It lasts about two seconds. Nobody notices, because nobody in there's ever heard it before.
+{!practiced} LATER: You're tired, but your talk goes fine. Nobody says anything about 2009. By lunch you can't even remember half the stuff you were worried about.
+END Nobody else was thinking about it
+
+== thirty_one
+[set bedroom morning]
+[sound alarm]
+> It's 6:45 and your alarm's going off. You didn't sleep at all. It talked all night, and it only got up to 2014.
+{whole_list} > You said ten minutes. After ten minutes it was still in first grade.
+{manual} > You read the whole dishwasher manual, and it still wouldn't quit. By then you'd given it way too much to talk about.
+{toast} > The show only kept it quiet for about ten minutes.
+{crossword} > It finished the whole crossword. Then it wanted to do another one.
+AVATAR happy: That was good. I feel like we got a lot done.
+{draft} > The text to Gwen's still on your phone. You said you'd decide when the alarm went off, so you do. You delete it.
+{snake} > You check the toilet for snakes before you sit down.
+{email} > Gwen's quick question was what kind of bagel you want.
+{letter} > There are four pages of a letter in the kitchen, to somebody you met one time. You throw them out.
+> You give your talk on no sleep. You read most of it off your phone, and you call one guy Greg twice. His name's Paul.
+LATER: You'll never find this out, but your friend's mom thought the "congratulations" thing was hilarious. She told her sister about it that night, and it was the first time she'd laughed all week.
+END She thought it was funny
+
+== sick
+[set bedroom day]
+[AVATAR sit]
+> You wake up at ten-thirty. You slept great. There's a text from Gwen. "Feel better! Don't worry about it, Emiko's doing it off your slides." Emiko's the newest person on your team.
+AVATAR calm: So that went well.
+{letter} > You find the letter in the kitchen. You don't throw it out. You don't know why.
+> It's really quiet in the house. You keep looking at the clock and thinking, okay, now she's on slide six.
+{dot_item} > When Dot gets home from school, she asks you where it hurts.
+LATER: Emiko did a really good job. Everybody says so. Three weeks later there's another talk, and that night, at 3:12, something sits down on the end of your bed. "You up?" it says.
+END You called in sick

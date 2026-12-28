@@ -1,0 +1,400 @@
+title: Waiting for the Call
+id: the-lump
+region: amygdala
+role: partner
+level: 1
+minutes: 6
+skills: empathy, candor, calm, notice
+cast: remy, man(Hal: cap uniform)
+set: waitingroom, day
+notes: Waiting for biopsy results, and getting them.
+whatif: In this one, Remy found a lump two weeks ago.
+logline: The doctor's calling with Remy's biopsy results sometime between two and five. You two are waiting it out at the tire place.
+before: Remy is your partner. A couple weeks ago {he} found a lump, and on Monday {he} had a biopsy. Today the doctor's going to call and say if it's cancer. {He} didn't want to sit at home and stare at the phone, so {he} made an appointment to get a tire fixed. You made sandwiches. You made six of them, for some reason.
+goal: You want to get through the next three hours together, without {him} having to do it alone.
+principle: It's okay to both be scared
+why: When you say "it's gonna be nothing," a scared person has to go be scared by themselves. If you stay close and listen to what they actually ask you for, you won't have to guess what to do when the phone rings.
+takeaway: You couldn't make the phone ring. You could sit there and be scared together.
+mission: Think of somebody who's waiting for news. Ask them what they want to do right after they get it, good or bad.
+ifthen: When someone I love is waiting for news | I will ask what they want me to do if it's bad, and remember it
+---
+
+== start
+[REMY write]
+[show papers hand REMY]
+[show bag table]
+[show tv wall]
+REMY neutral: Okay, so the boiler. The key's on the hook by the meter, and you turn it like a quarter turn, and then you wait for the clunk.
+REMY neutral: And the water bill's due on the fourth. Don't do it on the fifth, cause they charge you six bucks.
+> They've got your car in the back, and {he}'s writing all of this down for you. It's two pages, front and back. At the top it says "If."
+SPARE REMY
+rude hurt: Seriously? Today?
+huh confused: What?
+nice nervous: I know. I know. I'm okay.
+ask nervous: I don't know. Nobody knows. That's kinda the whole problem.
+joke amused: Okay, that was almost funny.
+off confused: What does that have to do with the tires?
+quiet nervous: Say something. It's too quiet in here.
+--
+(close REMY)
+?type The doctor hasn't called about the biopsy yet, and {he}'s teaching you how to run the house without {him}. What do you say?
+* "It's gonna be nothing. We'll be home by six." <minimize>
+  ~ it's gonna be nothing, you'll see | it'll be fine | I'm sure it's benign | don't worry about it | you're going to be okay
+  = empathy 1; remy -2; +nothing, +alone
+  REMY cold: Great. So then it won't hurt you to know where the key is.
+  # You both really want that to be true. But now {he} has to be scared all by {himself}, because you just said there's nothing to be scared of.
+* "I'll put the water bill on autopay." <fix>
+  ~ let's set that up online | I'll take care of the bills | we can automate that | that one's easy, I'll do it tonight
+  = calm 2, notice 1; remy +0; +autopay
+  REMY annoyed: I feel like somebody else in our house should know about the water bill.
+  # That'd work. But {he} wasn't asking you to get stuff off the list. {He} was trying to give it to you.
+* "What's the 'If' for?" <ask>
+  ~ how are you feeling about it | are you scared | do you want to talk about it | if what
+  = candor 2, empathy 1; remy -1; +the_if
+  REMY cold: You know what it's for.
+  # You wanted {him} to talk about it. {He} is talking about it. It just sounds like a boiler.
+* "Hang on. A quarter turn which way?" <ask>
+  ~ tell me about the clunk | go on, what's next on the list | say that again, I'm writing it down | show me the list
+  = notice 3, empathy 2, calm 2; remy +3; +boiler
+  [REMY closer]
+  REMY relieved: Left, like toward the window. And it's gonna sound like you broke it, but you didn't.
+  # You both know what that list is for. {He} wanted you to learn the boiler, so you learned the boiler.
+* "This is getting kinda morbid. You want a sandwich?" <deflect>
+  ~ don't talk like that | put that away and eat something | I don't want to hear it | stop, you're being morbid
+  = candor 1, calm 1; remy -1; +morbid
+  [REMY turnaway]
+  REMY hurt: I'm not being morbid. I'm being organized.
+  # You were trying to give {him} a break from it. But making the list is the break.
+--
+
+== six
+{boiler} > You write "left, toward the window" on your hand. {He} checks it.
+{nothing} > {He} doesn't look up from the list for a while.
+{morbid} > {He} puts the sandwich on {his} knee, and {he} keeps writing.
+{the_if} > {He} goes over the word "If" with {his} pen, till it's really dark.
+{autopay} > {He} crosses out "water bill." Then {he} writes it again, on the back.
+[REMY write]
+REMY neutral: Number five's the gutters. Number six, if it's bad, we go get milkshakes. Before we call my mom, before we call anybody. Okay?
+{did_the_call} REMY neutral: She already had one really bad day this year. So, milkshakes first.
+YOU: Okay.
+{boiler} REMY neutral: Number seven, Cal's retainer.
+{!boiler} REMY neutral: Are you gonna remember all this? Cause I can write it bigger.
+[sound phone]
+[REMY flinch]
+[show papers table]
+[show phone hand REMY]
+> It's 2:51, and {his} phone's ringing. {He} doesn't know the number. There are three other people in here, and they all look up. One of them's eating chips.
+REMY afraid: You get it. No, I'll get it. No, you. You get it.
+?9 {He} just pushed the phone at you, and it's still ringing. What do you do?
+* Answer it outside, where it's quiet. <fix>
+  ~ I'll answer it alone | let me take it | I step out with the phone | I'll go outside and answer it
+  = courage 1; remy -3; +took_it, +alone
+  [hide phone]
+  > You're out on the sidewalk, and you can see {him} through the window, standing up. It's a recording about your car's extended warranty. You go back in and tell {him}.
+  # {He} just watched you walk outside with {his} test results. It was a warranty call, and you'd still do anything to take that minute back.
+* Put your head next to {hisp}, and answer it. <act>
+  ~ we answer it together | I hold it between us | I pick it up where we can both hear | we both listen
+  = courage 3, calm 3, empathy 2; remy +3; +both, +heads
+  > You've each got one ear on it. It's a recording about your car's extended warranty.
+  # If it had been the doctor, you both would've heard it at the exact same time, and nobody else would've. Nobody has to go tell the other one.
+* Put it on speaker, on the table between you. <act>
+  ~ answer it on speaker | put it on speaker | speaker, so we both hear it | turn the volume up and answer it
+  = courage 2, calm 2, empathy 1; remy +1; +both, +speaker
+  [show phone table]
+  > You both lean in, and so does the guy with the chips. It's a recording about your car's extended warranty.
+  # You'd both hear it at the same time, and that part's good. But if it had been the doctor, three people you don't know would've heard it, too.
+* "It's your phone. You should hear it first." <refuse>
+  ~ you answer it | it's for you | you should get that | it should be you
+  = candor 2, empathy 1; remy -1
+  > {He} answers it with {his} eyes closed. It's a recording about your car's extended warranty.
+  # That's fair, it is {his} phone. But {he} asked you for help, and {he} ended up doing it alone.
+*! Let it ring. <wait>
+  ~ do nothing | freeze | don't answer it | I can't
+  = calm 3, empathy 2; remy +1
+  > It goes to voicemail, and you listen to it together. It's about your car's extended warranty.
+  # Neither of you could do it. At least neither of you had to do it alone.
+--
+[REMY laugh]
+{took_it} [show phone hand REMY]
+{took_it} > {He} laughs, one time. Then {he} takes the phone back.
+{speaker} > {He} starts laughing, and the guy with the chips starts laughing, too. Then {he}'s kind of crying, and the guy looks at his chips.
+{heads} > {He} starts laughing, right in your ear, and {he}'s laughing for way too long, and then {he}'s kind of crying.
+{!took_it & !both} > {He} starts laughing, and {he}'s laughing for way too long, and then {he}'s kind of crying.
+
+== between
+[music tender]
+(close REMY)
+[hide phone]
+{took_it} REMY hurt: Don't go outside with it, okay? You could've just let it ring. While it's ringing, I still don't know.
+{!took_it} REMY ashamed: I didn't want it to stop ringing. Cause while it's ringing, I still don't know.
+?type "While it's ringing, I still don't know," {he} says. What do you say or do?
+* "I'm scared too." <disclose>
+  ~ I'm frightened as well | me too, I'm terrified | I've been scared all week | honestly, I'm freaking out
+  = candor 3, empathy 3, notice 1; remy +2; +scared
+  REMY surprised: You are? But you've been so calm! You made sandwiches!
+  YOU: I made six sandwiches. There's two of us.
+  # {He} was acting fine so you wouldn't worry, and you were doing the same thing back. You can both stop now.
+* "Most of the time it's nothing. I looked it up." <inform>
+  ~ the odds are good | statistically it's probably fine | most lumps are benign | I read that most of them are nothing
+  = candor 2; remy -1; +odds
+  REMY tired: Yeah, I looked it up too. And then I looked up the other times.
+  # You're right, most of the time it is nothing. But {he} read all the same stuff you did, probably at four in the morning.
+* Hand {him} half a sandwich. <stay>
+  ~ I give them something to eat | I just sit close | eat something with me | I sit there with him
+  = empathy 3, notice 3, calm 1; remy +3; +fed
+  > {He} eats the whole thing in about a minute. {He} never had lunch.
+  REMY thoughtful: Why did you make six?
+  YOU: I don't know. I just kept making them.
+  # You couldn't do anything about the phone. {He} was hungry, and you could do something about that.
+* "Whatever it is, we're gonna beat it." <comfort>
+  ~ we'll get through this | we're in this together | we're stronger than this | we're gonna fight it
+  = courage 1; remy -2; +beat_it
+  REMY tired: Beat what? We don't even know what it is yet.
+  # You skipped ahead to the part where it's bad and you win. {He}'s still at the part where nobody knows.
+--
+
+== hal
+{scared} > You sit there being scared for a while. It's kind of better with two people.
+{fed} > {He} starts on the other half. There are still five more.
+{beat_it} > {He} picks the pen back up, and {he} doesn't write anything.
+{odds} > You both sit there not looking anything up.
+[MAN enter]
+{scared} > Then a guy named Hal comes out. He works on the cars. He looks at the two of you, takes off his hat, and talks really quietly.
+{!scared} > Then a guy named Hal comes out. He works on the cars. He sits down across from you, takes off his hat, and talks really quietly.
+MAN sad: Okay, so, uh. I don't really know how to tell you this.
+MAN sad: It's the left rear. It's bad, and I'm not gonna lie to you, the other three aren't looking too good either.
+{!alone} > He's talking about the tire. He sounds exactly like a doctor with bad news, and you and Remy can't look at each other, because you're both going to start laughing.
+{alone} > He's talking about the tire. But he sounds exactly like a doctor with bad news, and Remy's looking at the floor. {He} might be about to laugh. You can't tell.
+? Hal just told you about your tires like somebody died. What do you say?
+* "Do all four. I don't care what it costs." <act>
+  ~ just replace them all | do whatever you need to | four new ones, please | yeah, do all of them
+  = calm 3, candor 1; remy +1; +all_four
+  MAN relieved: Yeah, that's what I'd do. I'll go tell the guys.
+  # There was one thing you could fix today, and you fixed it.
+* "Can we have a minute? We're waiting on a call from a doctor." <boundary>
+  ~ not now please | we're dealing with something | can you come back later | can you give us a sec
+  = calm 2, candor 2, empathy 1; remy +1; +a_minute
+  MAN embarrassed: Oh. Oh, sure, yeah. Take your time. There's coffee, but I wouldn't drink it.
+  # You told him what was going on and you were nice about it, so he gave you some space. It got really quiet again after that, though.
+* "It's a tire, Hal." <dismiss>
+  ~ it's just a car | who cares about the tires | we've got bigger things going on | seriously? they're tires
+  = candor 1; remy -2; +snapped
+  MAN embarrassed: No, yeah. You're right. Sorry about that.
+  REMY annoyed: He's just doing his job.
+  # You're scared, and Hal's the one who got it for that.
+* "Is there anything you can do for it?" <joke>
+  ~ how long does it have | give it to us straight, Hal | did it suffer | is it in any pain
+  = empathy 3, notice 3, calm 1; remy +3; +hal
+  [REMY laugh]
+  MAN confused: Uh, I mean... I wouldn't take it on the highway.
+  # You said it with a totally straight face. {He} really, really needed to laugh. Hal's going to think you two are weird, and that's fine.
+--
+[MAN exit]
+
+== fourteen
+{all_four} > It's 4:20. The car's got four new tires on it, and it's ready to go. You two are still sitting there, because nobody's called.
+{!all_four} > In the end you told Hal to just do all four. Now it's 4:20, and the car's ready to go. You two are still sitting there, because nobody's called.
+{boiler} > You've still got "left, toward the window" on your hand. It's starting to come off.
+{hal} > {He}'s whispered "is there anything you can do for it" to you like three times, and it's still funny.
+{a_minute} > Hal's walked past four times. Every time, he holds up one finger, like, take your time.
+{snapped} > Hal hasn't come back out. He sent a kid with the keys.
+[REMY write]
+[show papers hand REMY]
+REMY thoughtful: Okay, number fourteen. If it's bad, like really bad, I want you to find somebody else. After.
+REMY thoughtful: But not Wendy from the office.
+? {He}'s joking about Wendy. {He}'s not joking about the rest of it. What do you say?
+* "You're gonna outlive me by twenty years." <minimize>
+  ~ you're not going anywhere | you'll live to be ninety | stop, you're healthy as a horse | you're gonna be fine
+  = empathy 2, calm 1; remy +0; +outlive
+  REMY numb: Yeah. Maybe.
+  # It's a sweet thing to say, and it kind of ended the conversation. {He} wasn't asking you to guess.
+* "Wait, what's wrong with Wendy? Wendy is nice." <joke>
+  ~ why not wendy | I like wendy | wendy is very organized | I always liked Wendy
+  = empathy 3, calm 3; remy +2; +denise
+  REMY amused: She laminates everything! She'd laminate you!
+  # That was the scariest thing on the whole list. {He} got to say it out loud, and you're both still okay.
+* "Cross that one out. I can't listen to that one." <refuse>
+  ~ stop it, please | don't say things like that | I'm not talking about that | don't even say that
+  = candor 2; remy -3; +no_list, +alone
+  REMY tired: Okay. Fine. It's crossed out.
+  > You can still read it.
+  # It hurt to hear that, so you shut it down. But {he}'d been working up to number fourteen since you got here.
+* "I'd be a mess. I'd just eat cereal every night and wear your sweatshirt." <disclose>
+  ~ there's nobody else | I'd fall apart | I'd never manage without you | I'd be useless
+  = candor 3, empathy 3, notice 1; remy +3; +mess
+  REMY sad: You'd have to wash the bowls, though. You can't just keep getting out new bowls.
+  # You told {him} you'd fall apart without {him}. {He} got it. That's why {he}'s talking about bowls.
+--
+
+== five
+{denise} > {He} writes "NOT WENDY," and {he} underlines it, twice.
+{mess} > {He} writes "bowls" at the bottom, and {he} underlines it.
+{outlive} > {He} folds the list up, really small.
+{outlive} [hide papers]
+{no_list} [show papers right]
+{no_list} > {He} puts the pen in {his} pocket. The list just sits there on the chair.
+[sound phone]
+{!no_list} [hide papers]
+[show phone hand REMY]
+> It's 4:49. The phone rings, and this time {he} knows the number. It's the doctor.
+{remy<0} -> lot
+{took_it} REMY stern: I'm getting this one.
+HOLD 8 {He} has to answer it. Can you hold {his} hand and not let go?
+held:
+  = calm 3, empathy 3; remy +1
+  > {He} squeezes your hand really hard, and then {he} answers it.
+  REMY nervous: Hello? Yeah, this is... yes. Yes. No, I'm with somebody.
+  # {He} had to be the one to answer it. You just made sure {he} wasn't doing it alone.
+left:
+  = calm 1; remy +0
+  > You get up to turn the TV down. When you turn around, {he}'s already answered it.
+  REMY nervous: Hello? Yeah, this is... yes. Yes.
+  # The TV was loud, and you had to do something with your hands. It happens. Go sit back down with {him}.
+--
+{both} > {He} tilts the phone, so you can both hear it. You hear all of it at the same time, and then it's quiet except for the TV.
+{!both} REMY numb: Okay. Okay. How big? Okay. Thursday? Yeah, I can do Thursday.
+{!both} > {He} hangs up. {He}'s looking at the phone, not at you.
+REMY numb: So it's cancer.
+REMY numb: She said it's small, and they caught it early. And I have to go see a surgeon.
+SPARE REMY
+rude hurt: Don't. Not right now.
+huh numb: What? Sorry, I wasn't listening.
+nice crying: I know. I know you do.
+ask numb: I don't know. She said a lot of stuff.
+joke numb: I can't. I can't laugh yet.
+off confused: What?
+quiet numb: You don't have to say anything.
+--
+[hide phone]
+GUT hug {him} | say something hopeful | call {his} mom | freeze
+?key "So it's cancer," {he} just said. The guy at the counter is still ringing somebody up. What do you say or do?
+* "Small and early. That's the good kind." <minimize>
+  ~ that's great news, considering | they caught it early, that's the main thing | it could be so much worse | early is really treatable
+  = empathy 2, calm 1; remy -1
+  REMY cold: There's no good kind.
+  # {He} told you those two things, so it felt safe to say them back. {He} needed a minute before anything about this was good.
+  -> clunk
+* "I'll call your mom, so you don't have to." <fix>
+  ~ let me make the calls | I'll tell everybody | I'll handle the phone calls | I'll let your mom know
+  = calm 1; remy -3
+  REMY hurt: No, not yet! I literally wrote it down, that was number six!
+  > Your phone's already ringing. It's Gloria, {his} mom. She's been waiting by hers all day.
+  # You were trying to take the worst part off {his} hands. But {he} told you what {he} wanted to do first, and you said okay.
+  -> phones
+* Hold on to {him}, right there in the chairs. <comfort>
+  ~ I hug {him} | I pull {him} in and don't say anything | I just hold {him} | I put my arms around {him}
+  = empathy 3, calm 3; remy +2
+  [REMY cry]
+  REMY crying: I didn't wanna do this at the tire place.
+  # You didn't say anything, and there wasn't anything to say. {He} did end up crying in front of a guy buying wiper blades. You both lived.
+  -> towels
+* "Okay. Number six." <comply>
+  ~ milkshakes | let's go get milkshakes | you said milkshakes first | come on, we're getting milkshakes
+  = notice 3, empathy 3, calm 2; remy +3
+  REMY confused: What?
+  YOU: Milkshakes. Before we call anybody.
+  {!alone} REMY crying: Oh my god. Yeah. Okay. Yeah, let's go.
+  {alone} REMY numb: I don't know, I don't really want one anymore. Can we just go home?
+  # {He} told you exactly what to do if it was bad, back when {he} could still think. You remembered it, and {he} didn't have to.
+  {!alone} -> milkshakes
+  -> clunk
+
+== lot
+{took_it} REMY stern: I'm getting this one.
+[REMY stand]
+> Remy gets up and takes the call outside. You can see {him} through the window, nodding.
+[REMY exit]
+[REMY enter]
+REMY neutral: It's fine. It's just some appointments and stuff, and there's one on Thursday.
+?key "It's fine," {he} says, and {he}'s putting on {his} coat. What do you say or do?
+* "Okay, good. I'll go get the car." <comfort>
+  ~ that's great news | see, I told you | oh thank god, let's go home | phew, okay
+  = calm 1; remy -1
+  REMY neutral: Yep. Let's go.
+  # It sounded like good news, and you really needed some, so you just took it. People don't get appointments on Thursday because it's fine.
+  -> that_night
+* "What's on Thursday?" <ask>
+  ~ what kind of appointments | what do they need to see you for | what's the appointment | who's it with
+  = courage 3, notice 3; remy +1
+  REMY numb: A surgeon.
+  > So that's how you find out. It's cancer. It's small, and they caught it early.
+  # {He} told you it's fine, and you heard the other part. It was one small question, and {he} could answer it.
+  -> clunk
+* Get out the list, and point at the milkshakes. <act>
+  ~ I point at number six | milkshakes? | I show {him} the list | number six, right?
+  = notice 3, empathy 3, courage 1; remy +3
+  [REMY cry]
+  REMY crying: Yeah. Yeah, it's that one.
+  # {He} couldn't say it, so you let {him} not say it. You had a pretty bad afternoon, and you still remembered the milkshakes.
+  -> milkshakes
+* "You don't look fine." <confront>
+  ~ it's not fine, is it | you're lying, tell me | tell me the truth | what did they really say
+  = courage 2; remy -2
+  REMY angry: I said it's fine! Can we please just go?
+  # You're right, and {he} knows you know. But {he} was barely holding it together, and now {he}'s got to do that and be mad at you.
+  -> that_night
+
+== milkshakes
+{hal} [MAN enter]
+{hal} MAN amused: So, uh, just so you know. The left rear didn't make it.
+{snapped} [MAN enter]
+{snapped} MAN sad: Hey, so there's no charge on the fourth one, okay? You guys take care.
+[set car golden]
+[car park]
+[music tender]
+> It's 5:20, and you're parked outside the drive-through. Nobody else in the world knows yet.
+{scared} REMY thoughtful: Are you still scared?
+{scared} YOU: Yeah.
+{scared} REMY relieved: Okay, good, cause me too. Is there any sandwich left?
+{!scared} REMY thoughtful: Is there any sandwich left?
+{denise} [show papers hand REMY]
+{denise} > {He} has the list out. {He} writes "Thursday" on it, right under "NOT WENDY."
+{outlive} > "You said twenty years," {he} says, with the straw in {his} mouth. You did say that.
+{mess} > {He} tells you these cups go in the trash, and the bowls at home go in the dishwasher. You get the point.
+LATER: {He} finishes the whole thing before {he} calls {his} mom. There are a lot of Thursdays after that one. You go to every one, and you make six sandwiches every time, and the nurses start asking if there's an extra.
+END You got milkshakes first
+
+== towels
+[MAN enter]
+> Hal comes out with a roll of those blue paper towels. He puts it on the chair next to you and goes back in. He doesn't say anything about tires.
+[MAN exit]
+{snapped} > You were pretty rude to him two hours ago.
+{scared} REMY crying: Are you still scared?
+{scared} YOU: Yeah.
+{!scared} REMY crying: You didn't say it's gonna be okay.
+{!scared} YOU: I don't know if it is.
+> {He} nods. After a while {he} blows {his} nose on a paper towel, and it's really loud, and you both kind of laugh.
+LATER: You sit there till they start turning off the lights. Nobody asks you to leave. You get milkshakes on the way home, and {he} calls {his} mom from the car.
+END You stayed till they closed
+
+== clunk
+[set car dusk]
+[car park]
+{both} > {He} goes over all of it with you again in the car. {He} doesn't look at you the whole time.
+{!both} > {He} tells you the rest of it in the car, really fast. {He} doesn't look at you the whole time.
+{nothing} REMY tired: So, yeah. It's not nothing.
+{no_list} REMY neutral: And we still have to do the list. Like, the whole list.
+{outlive} > "You said twenty years," {he} says at a red light. You say you're sticking with that.
+{boiler} REMY neutral: Okay, so the boiler. Say it back to me.
+{boiler} YOU: Left, toward the window, and wait for the clunk.
+{!boiler} REMY neutral: And I still have to show you the boiler.
+LATER: {He}'s in the hospital for two nights, and of course the boiler goes out at home. You call {him} from the basement, and {he} stays on the phone until you hear the clunk.
+END {He} talked you through it
+
+== phones
+[set car dusk]
+[car park]
+[show phone hand REMY]
+> By six, eleven people have called. Remy's in the front seat with {his} mom on speaker, and Gloria's crying.
+REMY tired: No, Mom, it's small. No, they caught it early. Mom. It's okay. You're okay.
+{scared} > You two were scared together for about an hour today. Now {he}'s busy making everybody else feel better.
+{!scared} > {He} hasn't gotten to be scared about it yet. {He}'s been busy making everybody else feel better.
+LATER: You drive past the milkshake place on the way home. {He}'s on the phone with {his} aunt. Neither of you says anything about it.
+END Everybody knew by six
+
+== that_night
+[set car dusk]
+> You drive home. {He} asks what you want for dinner. {He} asks if you locked the back door.
+REMY neutral: We should get Hal a card or something. He was nice.
+LATER: {He} tells you the rest that night, with the lights off. It's cancer, but it's small, and they caught it early. You finally tell {him} you're scared. "Oh, thank God," {he} says. "Me too."
+END You told {him} you were scared that night
